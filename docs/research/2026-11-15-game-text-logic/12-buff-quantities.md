@@ -1,0 +1,144 @@
+# 狀態的「強度」「回數」「層數」
+
+2026-11-28。依據是 2026-11-26 版的 `GameAssembly.dll` 與 `global-metadata.dat`（這一版 metadata 沒有加密，見 [method/](method/README.md)），以及 2026-11-12 版的靜態資料包（11-26 版沒有拿到，見第 6 節）。語言包是 `raw-20261126`。位址都是 11-26 版的 RVA。
+
+「確認」＝反組譯或資料裡直接讀到；「推定」＝有依據但沒有直接讀到。
+
+## 先講結論
+
+- 遊戲只在**一個地方**替狀態的數字加標題：角色資訊裡的狀態詳細框（`UnitInformationBuffDetailBox`）。戰鬥中的狀態圖示、資訊欄的狀態列表都只有數字，沒有標題。
+- 詳細框有兩列，標題由靜態資料的**兩個事實**決定，沒有逐個狀態指定的標題：
+  - 第一列一定顯示，數值是 `stack`。狀態的分類（`categoryKeywordList`）含 `SIN` 時標題是 `BattleUIText` 的 `power`（위력／威力／Potency／**強度**），否則是 `stack`（스택／スタック／Stack／**層數**）。
+  - 第二列數值是 `turn`，標題 `ability_turn`（횟수／回数／Count／**回數**），只有狀態的類別（`buffClass`）繼承自 `CountableBuff` 時才顯示。
+- 依 11-12 的靜態資料分類：**強度＋回數** 28 個（燒傷、流血、震顫與 12 種變體、破裂、沉淪、呼吸法、充能與 9 種特殊充能）；**層數＋回數** 18 個（煙氣、光牌、蝶、玫瑰之楔、時間租賃等）；**只有層數** 2,094 個（迅捷、守護、束縛、易損等都在這裡）；另有 70 個 id 無法分類（第 6 節）。
+- 專案指引的寫法（`1級 [Laceration] 強度`、`1回 [Laceration]`、`1層 [Vulnerable]`）和遊戲的分類一致，但**沒有說哪些狀態有「強度」**。「層數＋回數」那 18 個狀態，譯文有 73 處寫「級…強度」、24 處寫「層」，兩種都有；官方的狀態說明把它們的第一個數字叫「위력／Potency」，詳細框卻顯示「스택／Stack」。這要由你決定一種寫法（第 5 節）。
+- 另外找到 20 處譯文的量詞和遊戲的分類不合，多半是誤譯（第 5 節）。
+- **11-26 新增**：狀態被移除時，角色頭上會飄「名稱 - N」（以前只有獲得時的「名稱 + N」）。狀態名稱要能自然地接在「 + 3」「 回數 + 2」「 - 1」前面。
+
+## 1. 規則與依據
+
+| 列 | 標題 | 何時顯示 | 數值 |
+|---|---|---|---|
+| 第一列 | 分類含 `SIN` → `power`；否則 → `stack` | 一定 | `stack` |
+| 第二列 | `ability_turn` | 類別繼承自 `CountableBuff` | `turn` |
+
+| 主張 | 位置 | 狀態 |
+|---|---|---|
+| `Init` 讀 `power`、`stack`、`ability_turn` 三個文字 id（字串常值 #32728、#33811、#26692），存成兩個候選標題與第二列標題 | `UnitInformationBuffDetailBox.Init` 0x12AF360 | 確認 |
+| `SetData` 依 `IsSinBuff()` 在 `power` 與 `stack` 之間選第一列標題；第二列的標題與數值依「是否可計回數」顯示或隱藏 | `UnitInformationBuffDetailBox.SetData` 0x12AF680 | 確認 |
+| `IsSinBuff` ＝分類清單非空且含 `BUFF_CATEGORY_KEYWORD` 的 1（`SIN`） | `BuffInfo.IsSinBuff` 0x1E8B380 | 確認 |
+| 分類清單原樣取自靜態資料的 `categoryKeywordList` | `BuffModel..ctor` 0x1E8BBA0 | 確認 |
+| 「可計回數」＝執行期的狀態物件是 `CountableBuff`（或子類別）；物件由 `buffClass` 字串建立 | `BuffInfo..ctor` 0x1E89200、`TypeGetterUtils.GetBuffClass` 0x1E4DDF0 | 確認（型別檢查讀反編譯結果，是標準寫法） |
+| `CountableBuff` 的子類別：`SinBuff`、`ChargeSinBuff`、`CollapsableSinBuff`、`VariableSinBuff`、`UsedTurnReportSinBuff`、`CountableBuffNoRefreshTurn`、`CountableBuffWithCustomDescParams`、`SinkingWhite`、`TimeRentalTwo`、`TimeRentalTwoPersonality`、`TimeSuspend` | 型別宣告 | 確認 |
+| 沒寫上限時，`maxStack`、`maxTurn` 都是 99 | `BuffStaticData..ctor` 0x1AE2030 | 確認 |
+| 以上方法與 11-12 版逐位元組相同（去掉位址後） | 兩版反組譯比對 | 確認 |
+
+`SIN` 與「可計回數」是兩個獨立的條件，理論上有四種組合；資料裡只用到三種，沒有「只有強度」的狀態。
+
+遊戲內部一律把兩個數字叫 `stack` 與 `turn`；「強度」只是 `SIN` 狀態的 `stack` 在畫面上的名稱，「回數」是 `turn` 的名稱。
+
+## 2. 相關的介面文字
+
+都在 `BattleUIText`，其他介面文字檔沒有這類標題。
+
+| id | KR | JP | EN | 現行譯文 | 誰讀 |
+|---|---|---|---|---|---|
+| `power` | 위력 | 威力 | Potency | 強度 | 詳細框第一列（`SIN` 狀態） |
+| `stack` | 스택 | スタック | Stack | 層數 | 詳細框第一列（其他狀態） |
+| `ability_turn` | 횟수 | 回数 | Count | 回數 | 詳細框第二列；角色頭上的飄字（第 4 節） |
+| `continuous_turn` | 지속 턴 | 持続ターン | Turns | 持續時長 | **程式沒有讀**（可能在 prefab 上，或根本沒用到；未查） |
+| `SinkingWhite_stack`／`_turn` | 산나비／죽은나비 | 生きた蝶／死んだ蝶 | The Living／The Departed | 生蝶／亡蝶 | 只用在飄字，取代狀態名稱 |
+| `BulletLament_stack`／`_turn` | 산나비(탄환)／죽은나비(탄환) | … | The Living(Ammo)／The Departed(Ammo) | 生蝶（彈藥）／亡蝶（彈藥） | 同上 |
+
+- 詳細框的標題與數值是兩個分開的文字元件，數值是不帶符號、單位與上限的整數。所以 `power`、`stack`、`ability_turn` 要寫成**單純的名詞**，不加冒號、量詞或 `{0}`。現行譯文符合。
+
+## 3. 分類
+
+| 詳細框顯示 | 個數 | 類別 |
+|---|---|---|
+| **強度＋回數** | 28 | `SinBuff` 17、`UsedTurnReportSinBuff` 9、`ChargeSinBuff` 1、`CollapsableSinBuff` 1，全部有 `SIN` |
+| **層數＋回數** | 18 | `CountableBuff` 13、`CountableBuffWithCustomDescParams` 1、`SinkingWhite`、`TimeRentalTwo`、`TimeRentalTwoPersonality`、`TimeSuspend` 各 1 |
+| **只有層數** | 2,094 | `NonvolatileBuff` 1,124、`VolatileBuff` 542（含恐慌狀態）、`VariableBuff` 294、`TypoOnlyBuff` 63、其他 71；`ActivatedEgoPassive` 連數字都不顯示 |
+| 無法分類 | 70 | 見第 6 節 |
+
+逐個 id 的結果在 [data/buff-quantities.tsv](data/buff-quantities.tsv)（id、類別、是否可計回數、是否 `SIN`、詳細框顯示什麼、上限、所在的 KR 檔）。
+
+**強度＋回數（28）**：燒傷 `Combustion`、流血 `Laceration`、震顫 `Vibration` 與 12 種變體（`VibrationBleeding`、`VibrationChain`、`VibrationChainPersonality`、`VibrationCollapse`、`VibrationContinue`、`VibrationCrack`、`VibrationDistribution`、`VibrationEcho`、`VibrationFocusing`、`VibrationIgnition`、`VibrationNesting`、`VibrationSpring`）、破裂 `Burst`、沉淪 `Sinking`、呼吸法 `Breath`、充能 `Charge`，以及特殊充能 `ChargeBodyArt`（人體材料）、`ChargeKhaki`／`ChargeKhakiAlly`（漂流慣性）、`ChargeNoir`／`ChargeNoirAlly`（保存）、`ChargeRouge`／`ChargeRougeAlly`（脈動）、`NoirShield`、`ThePowerOfLoveAndHate`（愛/憎惡）。
+
+**層數＋回數（18）**：
+
+| id | KR | 現行譯文 | 上限（層數／回數） |
+|---|---|---|---|
+| `Smoke` | 연기 | 煙氣 | 10／5 |
+| `RoseWedge` | 장미 쐐기 | 玫瑰之楔 | 10／4 |
+| `HanafudaCombo` | 광【光】 | 光牌 | 5／3 |
+| `CondensedBloodRefraction` | 용혈[龍血] | 龍血 | 50／50 |
+| `FaustFlameMothEmber` | 잔불 | 餘火 | 3／6 |
+| `HideBlackYarn` | 검은 물 웅덩이 | 黑水窪 | 6／2 |
+| `HornetPoison` | 궁니르 공명 | 岡格尼爾共鳴 | 99／99 |
+| `NoirShieldUp` | 검은 신의 가호 | 漆黑之神的加護 | 999／99 |
+| `PowerOfLoveAndJustice` | 사랑/정의 | 愛/正義 | 99／99 |
+| `BulletLament` | 산나비·죽은나비 | 生蝶．亡蝶 | 20／20 |
+| `BulletPropellantSpecial` | 맹호표탄 | 猛虎標彈 | 6／18 |
+| `SinkingWhite` | 나비 | 蝶 | 15／15 |
+| `TimeRentalTwo` | T사의 시간 대여 | T公司的時間租賃 | 99／99 |
+| `TimeRentalTwoPersonality` | 시간 대여 | 時間租賃 | 99／99 |
+| `TimeSuspend` | 시간 유예 | 時間延付 | 99／99 |
+| `CanvasA`、`CompletedCanvasA`、`ArtworkBodyArt01` | （語言包沒有） | — | 99／10、99／1 |
+
+這些有的也帶別的分類（`SinkingWhite` 帶 `SINKING`、`PowerOfLoveAndJustice` 帶 `CHARGE`、子彈類帶 `BULLET`），但只有 `SIN` 會讓標題變成「強度」。
+
+## 4. 程式組出來的字
+
+- **狀態說明**：程式只代入數字。`Bufs*` 的 `desc` 依 `SIN` 與否代入 `(stack)`、`(stack, turn)` 或充能的 `(stack, turn, usedTurn)`，其餘文字都來自語言包（[08](08-placeholders.md) 第 3 節，這一版沒變）。
+- **角色頭上的飄字**（`BattleUnitView.ViewAbilityTextTypo` 0x12F5D10，確認）：
+
+  | 情況 | 組成 | 例 |
+  |---|---|---|
+  | 層數或強度變化 | `Bufs` 的 `name` ＋空格＋符號＋空格＋數字 | `燒傷 + 3` |
+  | 回數變化 | `name` ＋空格＋`ability_turn`＋空格＋符號＋空格＋數字 | `燒傷 回數 + 2` |
+  | `SinkingWhite`、`BulletLament` | `<id>_stack` 或 `<id>_turn` 取代名稱，不加 `ability_turn` | `生蝶 + 3` |
+
+  - 符號：獲得時是 `+`。**11-26 新增**移除時的 `-`（新類別 `AbilityTriggeredData_RemoveBuff`，`AbilityBase` 有 16 處移除狀態的呼叫會產生它）。
+  - 所以 `ability_turn` 也是接在名稱後面的詞，寫「回數」可以，寫「回」就不通；狀態名稱要能自然地接在「 + 3」「 回數 + 2」「 - 1」前面。
+  - 實際畫面的樣子（空格、`-` 的顏色）沒有截圖確認。
+
+## 5. 譯文與官方文字的對照
+
+**官方怎麼寫**：
+
+- KR 在 `[X]` 後面的數字通常不加名稱（`[X] N 부여`）；需要指名時才寫 위력 或 횟수。「只有層數」的狀態，KR 從不寫 스택 或 층。JP 同 KR。
+- EN 在回數增加時一律寫 `Count`，「只有層數」的狀態寫 `Stack`。
+- **「層數＋回數」的狀態，官方自己的說明把第一個數字叫「위력／威力／Potency」**：例如煙氣「위력 최댓값: 10 / 횟수 최댓값: 5」、蝶「산나비(위력)」。詳細框卻顯示「스택／Stack」。EN 這組也有幾處寫 `Stack`，並不一致。
+
+**現行譯文**（「強度」＝`級…強度`，「回」＝`N回`／`回數`，「層」＝`N層`／`層數`）：
+
+| 遊戲的分類 | 遊戲顯示 | 現行譯文 | 一致嗎 |
+|---|---|---|---|
+| 強度＋回數（28 個） | 強度＋回數 | 強度 9,965 處、回 6,676 處；層 13 處 | 13 處不合 |
+| 只有層數（2,094 個） | 層數 | 層 8,319 處；回 3 處、強度 4 處 | 7 處不合 |
+| 層數＋回數（18 個） | **層數**＋回數 | 強度 73 處、回 57 處、層 24 處 | **要決定寫法** |
+
+**不合的 20 處**（多半是誤譯；完整清單見第 7 節的 `buff-wording-conflicts.tsv`）：
+
+- `SIN` 狀態寫成「層」13 處，多半是把 KR 的 횟수（應寫「回」）或沒標名稱的強度（應寫「級…強度」）譯成了「層」：`EGOgift_MirrorDungeon` 的 19060、9121（`[Burst] 層數`）、9125、9126（`[Sinking] 層數`）、9132（`3層 [Charge]`）；`Passives_Abnormality-mr7-extreme` 139004（`7層 [Combustion]`）；`Skills_Abnormality-a1c7p3` 837404（`2層 [Breath]`）；`Skills_Abnormality-a1c8p2` 116002（`[Charge] 層數`、`10層 [Charge]`）；`Skills_Abnormality-a1c8p3` 115203；`Skills_Enemy-a1c7p2` 9015902；`Skills_Enemy-a1c8p2` 9020604；`Skills_personality-12` 1121204。
+- 「只有層數」的狀態寫成「回」3 處：`EGOgift_MirrorDungeon-EventTheme_2` 9777（`2回 [AttackDown]`）、`EGOgift_MirrorDungeon` 19062（`2回 [Agility]`）、`Skills_personality-03` 1031102（`[DianxueDonQuixote] 回數`）。
+- 「只有層數」的狀態寫成「強度」4 處：`Skills_personality-04` 1041603（`[NoirSuitAlly] 強度` 2 處）、`Passives_Enemy-a1c8p1` 9102203（`[Poison] 強度`）、`Passives_Abnormality-a1c10p2` 151903（`[ThreadDye] 強度`；這一處官方三語也寫 위력／威力／Potency）。
+
+**「層數＋回數」那 18 個要決定一種寫法**：
+
+- 現況：煙氣 39、光牌 15、蝶 10、龍血 5、玫瑰之楔 3、生蝶．亡蝶 1 處寫「級…強度」；時間租賃、時間延付、漆黑之神的加護、餘火等寫「層」。
+- 選項 A，照畫面：「N層 [X]」＋「N回 [X]」。和詳細框一致，玩家看到的標題與技能文字相同。
+- 選項 B，照官方說明：「N級 [X] 強度」＋「N回 [X]」。和這些狀態自己的說明（「強度上限」）一致，但和詳細框的「層數」不同。
+- 決定後寫進 `guides/shared/skill-text.md`「強度、回數、層數」：「強度」只用於上面 28 個 `SIN` 狀態，這 18 個依決定的寫法。
+
+## 6. 還不知道的事
+
+1. **70 個 id 無法分類**：24 個是 11-26 新增的狀態（例如 `BurningMatch`，KR 說明寫「위력/횟수 최대값 : 100/4」，推定可計回數，但是否 `SIN` 不知道；`RougeGreg*` 帶新的分類 `ROUGE_GREG`；`Rule*`、`*Joesu`、`SweeperSchema`、`InkwashShadow_*` 等）、30 個只存在於語言包（不是實際的狀態）、16 個是舊的狀態 id 但靜態資料沒有。要 **11-26 版的靜態資料包**才能分類，也才能確認既有狀態的類別或分類有沒有改。
+2. `continuous_turn`（持續時長）是不是放在某個 prefab 上：要 11-26 版的 `resources.assets`、`sharedassets*.assets`、`level*`（加上 `globalgamemanagers.assets`），用 `unityres.py` 查。
+3. `TypoOnlyBuff`（63 個）會不會出現在詳細框；`VariableBuff`（294 個）執行時的分類是否可能和靜態資料不同。兩者都不可計回數，只影響「層數」或「強度」，推定是層數。
+
+## 7. 重做的方法
+
+- 分類：`method/buffquantities.py`（讀靜態資料包解出的 JSON 與語言包，輸出 [data/buff-quantities.tsv](data/buff-quantities.tsv)）。拿到新版靜態資料包後先用 `staticdata.py unpack` 解開再跑。`CountableBuff` 的子類別清單寫在腳本裡，遊戲改版後要照型別宣告重新核對。
+- 文字對照的完整衝突清單（172 處，含官方三語與譯文）沒有放進版控，用同一支腳本的 `conflicts` 指令重產。

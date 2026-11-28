@@ -1,0 +1,2211 @@
+id	buffClass	countable	sin	shows	maxStack	maxTurn	categories	kr_file
+A1c971a	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9114.json
+A1c971b	NonvolatileBuff	false	false	Stack	3			Bufs-a1c9114.json
+A1c971c	CumulativeStackReportBuff	false	false	Stack	1			Bufs-a1c9114.json
+A1c971d	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9114.json
+A1c971e	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9114.json
+A1c971f	NonvolatileBuff	false	false	Stack	4			Bufs-a1c9114.json
+AStrokeOfDeath	VolatileBuff	false	false	Stack	1			Bufs.json
+ATL_Agility	NonvolatileBuff	false	false	Stack				Bufs.json
+ATL_Breath	VolatileBuff	false	false	Stack				Bufs.json
+ATL_EndureCombustion				unknown				Bufs.json
+ATL_EndureLaceration	NonvolatileBuff	false	false	Stack	10			Bufs.json
+ATL_Target	VolatileBuff	false	false	Stack	1			Bufs.json
+AaCePaBa	NonvolatileBuff	false	false	Stack	1			Bufs-a1c5p1.json
+AaCePbBa	NonvolatileBuff	false	false	Stack				Bufs-a1c5p2.json
+AaCePbBb	VolatileBuff	false	false	Stack	1			Bufs-a1c5p2.json
+AaCePbBc	VolatileBuff	false	false	Stack				Bufs-a1c5p2.json
+AaCePbBd	VolatileBuff	false	false	Stack				Bufs-a1c5p2.json
+AaCePbBe	VolatileBuff	false	false	Stack				Bufs-a1c5p2.json
+AaCePbBf	VolatileBuff	false	false	Stack				Bufs-a1c5p2.json
+AaCePbBg	VolatileBuff	false	false	Stack				Bufs-ycgd.json
+AaCePbBh	VolatileBuff	false	false	Stack				Bufs-ycgd.json
+AaCePbBi	NonvolatileBuff	false	false	Stack				Bufs-a1c5p2.json
+AaCePcBa	NonvolatileBuff	false	false	Stack	1			Bufs-a1c5p3.json
+AaCePcBb	NonvolatileBuff	false	false	Stack	1			Bufs-a1c5p3.json
+AaCePcBc	NonvolatileBuff	false	false	Stack	3			Bufs-a1c5p3.json
+AaCePcBe	VolatileBuff	false	false	Stack				Bufs-a1c5p3.json
+AaCePcBf	VolatileBuff	false	false	Stack				Bufs-a1c5p3.json
+AaCePcBg	NonvolatileBuff	false	false	Stack	10			Bufs-a1c5p3.json
+AaCePcBh	NonvolatileBuff	false	false	Stack	10			Bufs-a1c5p3.json
+AaCePcBi	VolatileBuff	false	false	Stack				Bufs-a1c5p3.json
+AaCePcBj	VolatileBuff	false	false	Stack				Bufs-a1c5p3.json
+AaCePcBk	VolatileBuff	false	false	Stack				Bufs-a1c5p3.json
+AaCePcBl	VolatileBuff	false	false	Stack				Bufs-a1c5p3.json
+AaCePcBm	VolatileBuff	false	false	Stack				
+AaCePcBn	VolatileBuff	false	false	Stack				Bufs-a1c5p3.json
+AaCePcBo	NonvolatileBuff	false	false	Stack				Bufs-a1c5p3.json
+AaCePcBp	NonvolatileBuff	false	false	Stack				Bufs-a1c5p3.json
+AaCePcBq	NonvolatileBuff	false	false	Stack				Bufs-a1c5p3.json
+AaCePcBr	TypoOnlyBuff	false	false	Stack				Bufs-a1c5p3.json
+AaCePcBs	TypoOnlyBuff	false	false	Stack				Bufs-a1c5p3.json
+AaCePcBt	TypoOnlyBuff	false	false	Stack				Bufs-a1c5p3.json
+AaCeSeBa	BuffClassAaCeSeBa	false	false	Stack	1			Bufs-a1c951.json
+AaCeSeBb	NonvolatileBuff	false	false	Stack	1			Bufs-a1c951.json
+AaCfPaBa	NonvolatileBuff	false	false	Stack	1			Bufs-a1c6p1.json
+AaCfPaBa_Alt1	NonvolatileBuff	false	false	Stack	1			Bufs.json
+AaCfPaBa_Alt2	NonvolatileBuff	false	false	Stack	1			Bufs.json
+AaCfPbBa	NonvolatileBuff	false	false	Stack			AACFPBBCA	Bufs-a1c6p2.json
+AaCfPbBb	NonvolatileBuff	false	false	Stack			AACFPBBCA	Bufs-a1c6p2.json
+AaCfPbBc	NonvolatileBuff	false	false	Stack			AACFPBBCA	Bufs-a1c6p2.json
+AaCfPbBd	NonvolatileBuff	false	false	Stack	1			Bufs-a1c6p2.json
+AaCfPbBe	VolatileBuff	false	false	Stack	1			Bufs-a1c6p2.json
+AaCfPbBf	NonvolatileBuff	false	false	Stack	5			Bufs-a1c6p2.json
+AaCfPbBg	VolatileBuff	false	false	Stack				Bufs-a1c6p2.json
+AaCfPbBh	VolatileBuff	false	false	Stack				Bufs-a1c6p2.json
+AaCfPbBi	VolatileBuff	false	false	Stack				Bufs-a1c6p2.json
+AaCfPbBj	VolatileBuff	false	false	Stack				Bufs-a1c6p2.json
+AaCfPcBa	NonvolatileBuff	false	false	Stack	1			Bufs-a1c6p3.json
+AaCfPcBa_Alt1	NonvolatileBuff	false	false	Stack	1			Bufs.json
+AaCfPcBa_Alt2	NonvolatileBuff	false	false	Stack	1			Bufs.json
+AaCfPcBa_Alt3	NonvolatileBuff	false	false	Stack	1			Bufs.json
+AaCfPcBa_Alt4	NonvolatileBuff	false	false	Stack	1			Bufs.json
+AaCfPcBa_Alt5	NonvolatileBuff	false	false	Stack	1			Bufs.json
+AaCfPcBb	NonvolatileBuff	false	false	Stack	1			Bufs-a1c6p3.json
+AaCfPcBc	NonvolatileBuff	false	false	Stack	3			Bufs-a1c6p3.json
+AaCfPcBe	NonvolatileBuff	false	false	Stack	1			Bufs-a1c6p3.json
+AaCfPcBf	NonvolatileBuff	false	false	Stack	3			Bufs-a1c6p3.json
+AaCfPcBg	NonvolatileBuff	false	false	Stack	1			Bufs-a1c6p3.json
+AaCfPcBh	NonvolatileBuff	false	false	Stack				Bufs-a1c6p3.json
+AaCfPcBi	VolatileBuff	false	false	Stack				Bufs-a1c6p3.json
+AaCfPcBiv2	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+AaCfPcBj	NonvolatileBuff	false	false	Stack	1			
+AaCfPcBk	NonvolatileBuff	false	false	Stack	1			
+AaCfPcBl	VolatileBuff	false	false	Stack	1			
+AaCfPcBm	VolatileBuff	false	false	Stack	1			Bufs-a1c6p3.json
+AaCfPcBn	NonvolatileBuff	false	false	Stack	3			Bufs-a1c6p3.json
+AaCfPcBo	NonvolatileBuff	false	false	Stack	1			Bufs-a1c6p3.json
+AaCfPcBp	NonvolatileBuff	false	false	Stack	1			Bufs-a1c6p3.json
+AaCfPcBq	NonvolatileBuff	false	false	Stack	1			Bufs-a1c6p3.json
+AaCfPcBr	NonvolatileBuff	false	false	Stack	1			Bufs-a1c6p3.json
+AaCfPcBs	NonvolatileBuff	false	false	Stack	999			Bufs-a1c6p3.json
+AbyssalVitality	NonvolatileBuff	false	false	Stack	100			Bufs-pilgrimage.json
+AccelBullet	NonvolatileBuff	false	false	Stack	10		BULLET,RESOURCE	Bufs-a1c9p3.json
+Acclamation_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c6p1.json
+Acclamation_Panic	VolatileBuff	false	false	Stack				Bufs-a1c6p1.json
+AccumulatedPast	NonvolatileBuff	false	false	Stack	999			Bufs_Refraction2.json
+AccumulatedPastMirror	NonvolatileBuff	false	false	Stack	999			Bufs_Mirror4.json
+AccumulatedPastSinner	NonvolatileBuff	false	false	Stack	12			Bufs-tkt-re.json
+ActivatedEgoPassive	EGOPassiveBuff	false	false	Stack	1			Bufs.json
+AddBullet	TypoOnlyBuff	false	false	Stack				
+AengduNewArm	NonvolatileBuff	false	false	Stack	1			Bufs-exme.json
+AengduNewArmIshmael	VolatileBuff	false	false	Stack	1			Bufs.json
+Aengdu_Lowmorale	VolatileBuff	false	false	Stack				Bufs-exme.json
+Aengdu_Panic	VolatileBuff	false	false	Stack				Bufs-exme.json
+AffectionTeddy	NonvolatileBuff	false	false	Stack	9			Bufs-a1c7p3.json
+AgainstMyWill_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+AgainstMyWill_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+Aggressive	NonvolatileBuff	false	false	Stack				Bufs.json
+AggressiveBokgak	NonvolatileBuff	false	false	Stack	5			Bufs-Refraction1BokGak.json
+Aggro	TypoOnlyBuff	false	false	Stack				Bufs.json
+Agility	VolatileBuff	false	false	Stack				Bufs.json
+AimForTheGoal	NonvolatileBuff	false	false	Stack	4			Bufs.json
+AlcoholKimPersonal	NonvolatileBuff	false	false	Stack	4			Bufs.json
+AllSetForShooting	NonvolatileBuff	false	false	Stack	1			Bufs-walpu5.json
+AlriuneEGOThey	NonvolatileBuff	false	false	Stack	30			Bufs.json
+AlriuneEGOWe	NonvolatileBuff	false	false	Stack	30			Bufs.json
+AlriunePetal	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p2.json
+AlriuneSillage	NonvolatileBuff	false	false	Stack	30			Bufs-a1c10p2.json
+AmberDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+AmberDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+AmberResistDown	VolatileResistBuff	false	false	Stack				Bufs.json
+AmberResistUp	VolatileResistBuff	false	false	Stack				Bufs.json
+AmberResultDown	VolatileBuff	false	false	Stack				Bufs.json
+AmberResultUp	VolatileBuff	false	false	Stack				Bufs.json
+AmberTakeDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+AmberTakeDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+Anger_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+Anger_Panic	VolatileBuff	false	false	Stack				Bufs.json
+AngryBlackYarn	VolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+AnnoyedDesigner	NonvolatileBuff	false	false	Stack	10			
+AntiSheepGround	VolatileBuff	false	false	Stack	1			Bufs_Refraction4.json
+ArcanaQueenOfHate	NonvolatileBuff	false	false	Stack	3			Bufs-walpu6.json
+ArrowInTheEyeFau	NonvolatileBuff	false	false	Stack	4			Bufs.json
+ArrowShiFau	CumulativeStackReportBuff	false	false	Stack	4			Bufs.json
+ArtifactBeeSting	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+ArtworkBodyArt01	CountableBuffWithCustomDescParams	true	false	Stack+Count		1		
+ArtworkBodyArt02	NonvolatileBuff	false	false	Stack	3			
+ArtworkBodyArt03	NonvolatileBuff	false	false	Stack	3			
+Assemble	VolatileBuff	false	false	Stack				Bufs.json
+AssemblePersonality	VolatileBuff	false	false	Stack				Bufs.json
+AttackDmgDown	VolatileBuff	false	false	Stack	10			Bufs.json
+AttackDmgUp	VolatileBuff	false	false	Stack	10			Bufs.json
+AttackDmgUp_Weak	VolatileBuff	false	false	Stack				Bufs.json
+AttackDown	VolatileBuff	false	false	Stack				Bufs.json
+AttackLevelAdder	VolatileBuff	false	false	Stack				Bufs.json
+AttackUp	VolatileBuff	false	false	Stack				Bufs.json
+AzureDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+AzureDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+AzureResistDown	VolatileResistBuff	false	false	Stack				Bufs.json
+AzureResistUp	VolatileResistBuff	false	false	Stack				Bufs.json
+AzureResultDown	VolatileBuff	false	false	Stack				Bufs.json
+AzureResultUp	VolatileBuff	false	false	Stack				Bufs.json
+AzureTakeDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+AzureTakeDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+B2Blue	NonvolatileBuff	false	false	Stack	1		B2COLOR	
+B2Color_LowMorale	VolatileBuff	false	false	Stack				
+B2Color_Panic	VolatileBuff	false	false	Stack				
+B2DyeingFailure	NonvolatileBuff	false	false	Stack	3			
+B2DyeingSuccess	NonvolatileBuff	false	false	Stack	4			
+B2Green	NonvolatileBuff	false	false	Stack	1		B2COLOR,B2COLOR_MIX	
+B2Orange	NonvolatileBuff	false	false	Stack	1		B2COLOR,B2COLOR_MIX	
+B2Pus	NonvolatileBuff	false	false	Stack	20			
+B2Red	NonvolatileBuff	false	false	Stack	1		B2COLOR	
+B2Violet	NonvolatileBuff	false	false	Stack	1		B2COLOR,B2COLOR_MIX	
+B2Yellow	NonvolatileBuff	false	false	Stack	1		B2COLOR	
+B3FreshMob	VolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+BabayagaTimeLimit	NonvolatileBuff	false	false	Stack				Bufs.json
+BackstreetsNight_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9116.json
+BackstreetsNight_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9116.json
+BandageOfTheBoundKing	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction4.json
+BattleFieldKnow	NonvolatileBuff	false	false	Stack	5			Bufs.json
+BattleSense	CumulativeStackReportBuff	false	false	Stack	25			Bufs-a1c8p3.json
+BattlefieldHorse	VolatileBuff	false	false	Stack	1			Bufs.json
+BearClawWound	NonvolatileBuff	false	false	Stack	9		FAUVISM_CLAW_WOUND	Bufs-twth.json
+BearClawWoundAlly	NonvolatileBuff	false	false	Stack	9		FAUVISM_CLAW_WOUND	Bufs.json
+BeastEyesAlly	CumulativeStackReportBuff	false	false	Stack	1			Bufs.json
+BeastEyes_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+BeastEyes_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+BeeSting	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+BeingGolden	NonvolatileBuff	false	false	Stack				Bufs.json
+BestWelfareTeamCaptain	NonvolatileBuff	false	false	Stack	1			Bufs-walpu8.json
+BestWelfareTeamMember	NonvolatileBuff	false	false	Stack	1			Bufs-walpu6.json
+BeyondDespair	NonvolatileBuff	false	false	Stack	1			Bufs-walpu10.json
+BigWelcome	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction4.json
+Binding	VolatileBuff	false	false	Stack				Bufs.json
+BirdCage	NonvolatileBuff	false	false	Stack	5			Bufs.json
+BitOfEmotion	NonvolatileBuff	false	false	Stack	1			Bufs-pilgrimage.json
+BlackCloud	VolatileBuff	false	false	Stack	1			Bufs.json
+BlackCloudBlade	VolatileBuff	false	false	Stack	1			Bufs.json
+BlackCloudBladeEnemy				unknown				Bufs-schema.json
+BlackNightmare	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+BlackNightmareYisang	VolatileBuff	false	false	Stack	1			Bufs.json
+BlackStigmata	TypoOnlyBuff	false	false	Stack				Bufs-a1c10p3.json
+BlackStigmata_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p3.json
+BlackStigmata_Main	ChangePanicTypeBuff	false	false	Stack				Bufs-a1c10p3.json
+BlackStigmata_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p3.json
+BlackStigmata_Sub	ChangePanicTypeBuff	false	false	Stack				Bufs-a1c10p3.json
+BlackSwanAwaken	NonvolatileBuff	false	false	Stack	1			
+BlackSwan_LowMorale	VolatileBuff	false	false	Stack				
+BlackSwan_Panic	VolatileBuff	false	false	Stack				
+BlackTearsAlly	NonvolatileBuff	false	false	Stack	20		CHARGE	Bufs-walpu6.json
+BlackWingHole	NonvolatileBuff	false	false	Stack	12			Bufs.json
+BlackWingHoleFaust				unknown				Bufs.json
+BlackYarn_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p2.json
+BlackYarn_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p2.json
+BladeResultUpTier1	VolatileBuff	false	false	Stack				Bufs.json
+BladeResultUpTier2	VolatileBuff	false	false	Stack				Bufs.json
+BladelineagePride	NonvolatileBuff	false	false	Stack	3			Bufs.json
+Blame_LowMorale				unknown				Bufs.json
+Blame_Panic				unknown				Bufs.json
+Blandishment	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+BlandishmentShinEnemyDelete	NonvolatileBuff	false	false	Stack	1			Bufs_Mirror7.json
+Blandishment_Enemy	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+Blandishment_Shin	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+Blandishment_Shin_Enemy	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+BlessingAlly	VolatileBuff	false	false	Stack	1			Bufs-walpu6.json
+BlessingOfIndexPrescriptAlly	NonvolatileBuff	false	false	Stack	9			Bufs-a1c9p1.json
+BlessingOfIndexPrescriptEnemy	NonvolatileBuff	false	false	Stack	9			Bufs-a1c9p2.json
+BlindFaith_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p2.json
+BlindFaith_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p2.json
+BloodArmor	NonvolatileBuff	false	false	Stack	30			Bufs-a1c7p3.json
+BloodArmorCasting	NonvolatileBuff	false	false	Stack	3			Bufs.json
+BloodArmorMeursault	NonvolatileBuff	false	false	Stack	5			Bufs.json
+BloodArmorPersonalityFirst	NonvolatileBuff	false	false	Stack	30			Bufs.json
+BloodArmorPersonalitySecond	NonvolatileBuff	false	false	Stack	30			Bufs.json
+BloodArmorPersonalityThird	NonvolatileBuff	false	false	Stack	30			Bufs.json
+BloodArmor_2nd	NonvolatileBuff	false	false	Stack	30			Bufs-a1c7p3.json
+BloodArmor_3rd	NonvolatileBuff	false	false	Stack	30			Bufs-a1c7p3.json
+BloodBranch	NonvolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+BloodDinner	NonvolatileBuff	false	false	Stack	999			Bufs-a1c7p1.json
+BloodDinner_Accumulation	NonvolatileBuff	false	false	Stack	999			Bufs-a1c7p1.json
+BloodDinner_Common_Accumulation	TypoOnlyBuff	false	false	Stack				Bufs-a1c7p3.json
+BloodPocket	NonvolatileBuff	false	false	Stack	3			Bufs.json
+BloodPocket_LowMorale	VolatileBuff	false	false	Stack				Bufs-mowe.json
+BloodPocket_Panic	VolatileBuff	false	false	Stack				Bufs-mowe.json
+BloodScissor	NonvolatileBuff	false	false	Stack	10			Bufs-a1c7p1.json
+BloodScissorPersonalityFirst	NonvolatileBuff	false	false	Stack	30			Bufs.json
+BloodScissorPersonalitySecond	NonvolatileBuff	false	false	Stack	30			Bufs.json
+BloodScissorPersonalityThird	NonvolatileBuff	false	false	Stack	30			Bufs.json
+BloodScissorScars	VolatileBuff	false	false	Stack				Bufs-a1c7p1.json
+BloodScissorThree	NonvolatileBuff	false	false	Stack	30			Bufs-a1c7p1.json
+BloodScissorTwo	NonvolatileBuff	false	false	Stack	20			Bufs-a1c7p1.json
+BloodShooting	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p1.json
+BloodborneDOQ	NonvolatileBuff	false	false	Stack	1			Bufs-pilgrimage.json
+BloodringUp_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c7p3.json
+BloodringUp_Panic	VolatileBuff	false	false	Stack				Bufs-a1c7p3.json
+Bloodthirst	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c971.json
+BloodthirstHard	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c971.json
+BloodyCrave	NonvolatileBuff	false	false	Stack	1			Bufs-mowe.json
+BloodyHand	NonvolatileBuff	false	false	Stack	10			Bufs-a1c7p2.json
+BloodyHandGregFirst	NonvolatileBuff	false	false	Stack	30			Bufs.json
+BloodyHandGregSecond	NonvolatileBuff	false	false	Stack	30			Bufs.json
+BloodyHandGregThird	NonvolatileBuff	false	false	Stack	30			Bufs.json
+BloodyHand_2nd	NonvolatileBuff	false	false	Stack	20			Bufs-a1c7p3.json
+BloodyHand_3rd	NonvolatileBuff	false	false	Stack	30			Bufs-a1c7p3.json
+BloodyMucus	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p1.json
+BloodyMucusAlly	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p2.json
+BloomingRose	BuffClassBloomingRose	false	false	Stack	4			Bufs_Refraction2.json
+BloomingThorns	NonvolatileBuff	false	false	Stack	10			Bufs-a1c7p2.json
+BloomingThornsRodionFirst	NonvolatileBuff	false	false	Stack	10			Bufs.json
+BloomingThornsRodionSecond	NonvolatileBuff	false	false	Stack	20			Bufs.json
+BloomingThornsRodionThird	NonvolatileBuff	false	false	Stack	30			Bufs.json
+BloomingThorns_2nd	NonvolatileBuff	false	false	Stack	10			Bufs-a1c7p2.json
+BloomingThorns_3rd	NonvolatileBuff	false	false	Stack	10			Bufs-a1c7p2.json
+Blue	NonvolatileBuff	false	false	Stack	1			Bufs.json
+BlueSand	TypoOnlyBuff	false	false	Stack				Bufs.json
+BlueSand_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+BlueSand_Main	ChangePanicTypeBuff	false	false	Stack				Bufs.json
+BlueSand_Panic	VolatileBuff	false	false	Stack				Bufs.json
+BlueSand_Sub	ChangePanicTypeBuff	false	false	Stack				Bufs.json
+Blue_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+Blue_Panic	VolatileBuff	false	false	Stack				Bufs.json
+BoldBrushstrokes	VolatileBuff	false	false	Stack	1			Bufs-twth.json
+BoldBrushstrokesRodion	NonvolatileBuff	false	false	Stack	2			Bufs.json
+BoneBladeTheRings	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p1.json
+BoneNail	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p3.json
+BoneNailSinclair	NonvolatileBuff	false	false	Stack	5		LACERATION	Bufs.json
+BongukGiftEnhance	VolatileBuff	false	false	Stack	1			Bufs.json
+BoseProjektil	VolatileBuff	false	false	Stack	7			Bufs.json
+BoseProjektilReplica	NonvolatileBuff	false	false	Stack	7			Bufs-a1c8p3.json
+Bothersome	VolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+BrandedKimSatgat	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-exme.json
+BreakthroughHorse	NonvolatileBuff	false	false	Stack	5			Bufs.json
+Breath	SinBuff	true	true	Potency+Count			SIN,BREATH	Bufs.json
+BreathLoss_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p1.json
+BreathLoss_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p1.json
+BreathSupport	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction4.json
+BudgetBulletPropellant	NonvolatileBuff	false	false	Stack	4		RESOURCE,BULLET	Bufs-a1c8p3.json
+BuffetDream	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p3.json
+BuffetDream1	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p3.json
+BuffetDream2	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p3.json
+BuffetDream3	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p3.json
+BuffetDream4	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p3.json
+BuffetDream5	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p3.json
+BuffetDreamEnd	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+BuffetFailed	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p1.json
+BuffetField	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p2.json
+BuffetField_0	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+BuffetField_1	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+BuffetField_2	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+BuffetFriendShield	VolatileBuff	false	false	Stack	1		SUPPORTIVE_PROTECT	Bufs.json
+BuffetGold	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p2.json
+BuffetGoldenClothes	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+BuffetResolve	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+BuffetRevival	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p3.json
+BuffetRouge	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p3.json
+BuffetScruple	NonvolatileBuff	false	false	Stack				Bufs-a1c10p3.json
+BuffetShoes	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+BuffetSick	NonvolatileBuff	false	false	Stack	30			Bufs-a1c10p1.json
+BuffetSinclair	NonvolatileBuff	false	false	Stack	3			Bufs.json
+BuffetThirst	VolatileBuff	false	false	Stack	1			Bufs.json
+Buffet_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p2.json
+Buffet_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p2.json
+Bull_BuzzingEmotion	NonvolatileBuff	false	false	Stack				Bufs.json
+Bull_FadedHeat	NonvolatileBuff	false	false	Stack				Bufs.json
+Bull_Fever	NonvolatileBuff	false	false	Stack	5			Bufs.json
+Bull_ReinforcedSadness	NonvolatileBuff	false	false	Stack				Bufs.json
+Bull_Sadness	NonvolatileBuff	false	false	Stack				Bufs.json
+Bullet	NonvolatileBuff	false	false	Stack			RESOURCE,BULLET	Bufs.json
+BulletFreischutz				unknown				Bufs.json
+BulletGodok	NonvolatileBuff	false	false	Stack	6		RESOURCE,BULLET,CAN_GET_ONLY_BY_SYSTEM	Bufs.json
+BulletHole	NonvolatileBuff	false	false	Stack	5		BULLET,RESOURCE,CAN_GET_ONLY_BY_SYSTEM	Bufs.json
+BulletJoesu				unknown				Bufs.json
+BulletLament	CountableBuff	true	false	Stack+Count	20	20	RESOURCE,BULLET,TURN_IS_ALSO_LOADED_BULLET	Bufs-walpu4.json
+BulletPropellant	NonvolatileBuff	false	false	Stack	6		BULLET,RESOURCE	Bufs-a1c8p3.json
+BulletPropellantAlly	CumulativeStackReportBuff	false	false	Stack	12		BULLET,RESOURCE	Bufs.json
+BulletPropellantSpecial	CountableBuff	true	false	Stack+Count	6	18	BULLET,RESOURCE	Bufs-a1c8p3.json
+BulletPropellantSpecialAlly	CumulativeStackReportBuff	false	false	Stack	8		BULLET,RESOURCE	Bufs.json
+BulletSpent	NonvolatileBuff	false	false	Stack	36			
+BulletWoundHole	NonvolatileBuff	false	false	Stack	5			Bufs.json
+Bullet_Crab	NonvolatileBuff	false	false	Stack	1			Bufs.json
+Bullet_LogicAtelier	NonvolatileBuff	false	false	Stack	1		RESOURCE,BULLET,CAN_GET_ONLY_BY_SYSTEM	Bufs.json
+BurningMatch				unknown				Bufs.json
+BurningWoundRien	NonvolatileBuff	false	false	Stack	5			Bufs-a1c9p3.json
+BurningWoundRien_Mask	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+BurningWoundYisang	NonvolatileBuff	false	false	Stack	1			Bufs.json
+BurningWoundYisangMask	NonvolatileBuff	false	false	Stack	1			Bufs.json
+Burst	SinBuff	true	true	Potency+Count			SIN,BURST	Bufs.json
+BurstAgility	NonvolatileBuff	false	false	Stack	3		BURSTREACTIVE	Bufs-a1c9116.json
+BurstHonglu	VolatileBuff	false	false	Stack	1			
+BurstPoison	NonvolatileBuff	false	false	Stack	5		BURSTREACTIVE	Bufs.json
+BurstProtection	VolatileBuff	false	false	Stack	10			Bufs.json
+BurstStop	NonvolatileBuff	false	false	Stack	4		BURSTREACTIVE	Bufs-a1c8p2.json
+BurstSuppress	NonvolatileBuff	false	false	Stack	10		BURSTREACTIVE	Bufs-a1c8p2.json
+BurstVulnerable	VolatileBuff	false	false	Stack	10			Bufs.json
+BurstVulnerableZilu	VolatileBuff	false	false	Stack	1			Bufs.json
+BurstWave	NonvolatileBuff	false	false	Stack	10		BURSTREACTIVE	Bufs-a1c8p2.json
+BurstWeakness	NonvolatileBuff	false	false	Stack	5		BURSTREACTIVE	Bufs-a1c8p2.json
+BurstZilu	NonvolatileBuff	false	false	Stack	3		BURSTREACTIVE	Bufs.json
+CallOfSea_LowMorale	VolatileBuff	false	false	Stack				Bufs-pilgrimage.json
+CallOfSea_Panic	VolatileBuff	false	false	Stack				Bufs-pilgrimage.json
+CalmAnalysisMoses	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p1.json
+CanDuelGuard	TypoOnlyBuff	false	false	Stack				Bufs.json
+CandyForCharon	NonvolatileBuff	false	false	Stack	1			Bufs-fools.json
+CandyForCharon_LowMorale	VolatileBuff	false	false	Stack				Bufs-fools.json
+CandyForCharon_Panic	VolatileBuff	false	false	Stack				Bufs-fools.json
+CanvasA	CountableBuff	true	false	Stack+Count		10		
+CaseOverheating	VolatileBuff	false	false	Stack	1			Bufs.json
+CentipedePoison	NonvolatileBuff	false	false	Stack	20			Bufs.json
+CentralCommandTeamCaptain	NonvolatileBuff	false	false	Stack	1			Bufs-walpu6.json
+CeremonialNail	NonvolatileBuff	false	false	Stack	9			Bufs-a1c10p3.json
+Charge	ChargeSinBuff	true	true	Potency+Count		20	SIN,CHARGE	Bufs.json
+ChargeBodyArt	UsedTurnReportSinBuff	true	true	Potency+Count		20	SIN,CHARGE	Bufs.json
+ChargeForceField	VolatileBuff	false	false	Stack				Bufs.json
+ChargeKhaki	UsedTurnReportSinBuff	true	true	Potency+Count		20	SIN,CHARGE	Bufs-a1c10p2.json
+ChargeKhakiAlly	UsedTurnReportSinBuff	true	true	Potency+Count		20	SIN,CHARGE	Bufs.json
+ChargeLoad	VolatileBuff	false	false	Stack	6		CHARGE	Bufs.json
+ChargeNoir	UsedTurnReportSinBuff	true	true	Potency+Count		20	SIN,CHARGE	Bufs-a1c10p1.json
+ChargeNoirAlly	UsedTurnReportSinBuff	true	true	Potency+Count		20	SIN,CHARGE	Bufs.json
+ChargeRouge	UsedTurnReportSinBuff	true	true	Potency+Count		20	SIN,CHARGE	Bufs-a1c10p1.json
+ChargeRougeAlly	UsedTurnReportSinBuff	true	true	Potency+Count		20	SIN,CHARGE	Bufs.json
+ChargedSting	NonvolatileBuff	false	false	Stack	5			Bufs.json
+ChasingArcana	NonvolatileBuff	false	false	Stack	3			Bufs-walpu6.json
+ChasingArcanahard	NonvolatileBuff	false	false	Stack	3			Bufs-walpu6.json
+CheerUpXichun	NonvolatileBuff	false	false	Stack	1			Bufs.json
+Chesed_Mercy	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+ChickenFightlust	NonvolatileBuff	false	false	Stack	20			Bufs.json
+ChickenStance	NonvolatileBuff	false	false	Stack	3			Bufs.json
+ChoSuperCharge	NonvolatileBuff	false	false	Stack	100			Bufs.json
+ChoiSword_LowMorale	VolatileBuff	false	false	Stack				Bufs-exme.json
+ChoiSword_Panic	VolatileBuff	false	false	Stack				Bufs-exme.json
+ChoiSwordsmanship	NonvolatileBuff	false	false	Stack	9			Bufs-exme.json
+ChoiSwordsmanshipMany	NonvolatileBuff	false	false	Stack	3			Bufs-exme.json
+ChoiSwordsmanshipOne	NonvolatileBuff	false	false	Stack	3			Bufs-exme.json
+ChoiSwordsmanshipShield	CumulativeStackReportBuff	false	false	Stack	8			Bufs-exme.json
+Choice_1030301	NonvolatileBuff	false	false	Stack				Bufs.json
+Choice_1030501	NonvolatileBuff	false	false	Stack				Bufs.json
+Choice_1031001	NonvolatileBuff	false	false	Stack				Bufs.json
+Choice_1040301	VolatileBuff	false	false	Stack				Bufs.json
+Choice_901001	NonvolatileBuff	false	false	Stack				Bufs.json
+Choice_901007	NonvolatileBuff	false	false	Stack				Bufs.json
+Choice_901009	NonvolatileBuff	false	false	Stack				Bufs.json
+Choice_901010	NonvolatileBuff	false	false	Stack				Bufs.json
+Choice_901019	NonvolatileBuff	false	false	Stack				Bufs.json
+Choice_90103301	NonvolatileBuff	false	false	Stack				Bufs.json
+Choice_90103402	NonvolatileBuff	false	false	Stack				Bufs.json
+Choice_90104001	VolatileBuff	false	false	Stack				Bufs.json
+Choice_9010400101	NonvolatileBuff	false	false	Stack				Bufs.json
+Choice_90104002	NonvolatileBuff	false	false	Stack				Bufs.json
+Church_LowMorale	VolatileBuff	false	false	Stack				Bufs-walpu5.json
+Church_Panic	VolatileBuff	false	false	Stack				Bufs-walpu5.json
+Cianjing	NonvolatileBuff	false	false	Stack	5			Bufs.json
+CleanUp_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c6p1.json
+CleanUp_Panic	VolatileBuff	false	false	Stack				Bufs-a1c6p1.json
+CloudWall	VolatileBuff	false	false	Stack	1			Bufs.json
+Coffin	NonvolatileBuff	false	false	Stack	10			Bufs.json
+ColdAirDOQ	NonvolatileBuff	false	false	Stack	3			Bufs-pilgrimage.json
+ColdBlackTear	NonvolatileBuff	false	false	Stack	5			Bufs-walpu6.json
+Collage_LowMorale	VolatileBuff	false	false	Stack				Bufs-exme.json
+Collage_Panic	VolatileBuff	false	false	Stack				Bufs-exme.json
+CollapseAmpoule	NonvolatileBuff	false	false	Stack				Bufs.json
+CollapsedPride	NonvolatileBuff	false	false	Stack	3			Bufs-walpu6.json
+ComboSkill	TypoOnlyBuff	false	false	Stack				Bufs.json
+ComboWedge	NonvolatileBuff	false	false	Stack	30			Bufs.json
+ComboWedgeDawn	NonvolatileBuff	false	false	Stack	5			Bufs.json
+Combustion	SinBuff	true	true	Potency+Count			SIN,COMBUSTION	Bufs.json
+ComeForwardToTheKing	NonvolatileBuff	false	false	Stack	2			Bufs_Refraction4.json
+CommonExit	TypoOnlyBuff	false	false	Stack				Bufs.json
+CommonReload	TypoOnlyBuff	false	false	Stack				
+Complacency	VolatileBuff	false	false	Stack	5			Bufs-a1c8p3.json
+CompletedCanvasA	CountableBuff	true	false	Stack+Count		10		
+ConcentratedAttack	NonvolatileBuff	false	false	Stack	3		CONCENTRATED_ATTACK	Bufs-a1c7p1.json
+ConcentratedAttackMeursault	NonvolatileBuff	false	false	Stack	3		CONCENTRATED_ATTACK	Bufs-a1c7p1.json
+ConcussionWei	NonvolatileBuff	false	false	Stack	3			Bufs-cultivation.json
+ConcussionYisang	NonvolatileBuff	false	false	Stack	2			Bufs.json
+CondensedBlood	NonvolatileBuff	false	false	Stack	5			Bufs.json
+CondensedBloodRefraction	CountableBuff	true	false	Stack+Count	50	50		Bufs_Refraction6.json
+ConfessionSecondPhase	TypoOnlyBuff	false	false	Stack				Bufs-a1c10p3.json
+ConfessionThirdPhase	TypoOnlyBuff	false	false	Stack				Bufs-a1c10p3.json
+ConfinementOfGoldenBranch	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c7p3.json
+ConnectedPlug	NonvolatileBuff	false	false	Stack	3			Bufs_Refraction4.json
+ConnectionError_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p3.json
+ConnectionError_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p3.json
+ContemptPersonality	VolatileBuff	false	false	Stack	1			Bufs.json
+ContemptReplica	VolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+ContemptRyoshu	VolatileBuff	false	false	Stack	1			Bufs.json
+CountSkillMidOutis	NonvolatileBuff	false	false	Stack	10			Bufs.json
+CoverAttack	TypoOnlyBuff	false	false	Stack				Bufs.json
+CoveringFire	TypoOnlyBuff	false	false	Stack				Bufs.json
+CrazyWei	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-cultivation.json
+Crazy_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+Crazy_Panic	VolatileBuff	false	false	Stack				Bufs.json
+CriHurtNightStiletto	NonvolatileBuff	false	false	Stack	3			Bufs.json
+CrimsonDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+CrimsonDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+CrimsonResistDown	VolatileResistBuff	false	false	Stack				Bufs.json
+CrimsonResistUp	VolatileResistBuff	false	false	Stack				Bufs.json
+CrimsonResultDown	VolatileBuff	false	false	Stack				Bufs.json
+CrimsonResultUp	VolatileBuff	false	false	Stack				Bufs.json
+CrimsonTakeDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+CrimsonTakeDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+CriticalDamageUp	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+CriticalDmgUpVespa	VolatileBuff	false	false	Stack				Bufs-a1c9p2.json
+Cromer_Boredom	NonvolatileBuff	false	false	Stack				Bufs.json
+Cromer_Ecstasy	VolatileBuff	false	false	Stack				Bufs.json
+Cromer_Madness	NonvolatileBuff	false	false	Stack				Bufs.json
+Cromer_Target	VolatileBuff	false	false	Stack	1			Bufs.json
+CrushMarks	TypoOnlyBuff	false	false	Stack				Bufs.json
+CrushMarks_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+CrushMarks_Main	ChangePanicTypeBuff	false	false	Stack				Bufs.json
+CrushMarks_Panic	VolatileBuff	false	false	Stack				Bufs.json
+CrushMarks_Sub	ChangePanicTypeBuff	false	false	Stack				Bufs.json
+CtrlTeamCaptain	NonvolatileBuff	false	false	Stack				Bufs.json
+Cubism_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+Cubism_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+CuredFilm	NonvolatileBuff	false	false	Stack	10			Bufs.json
+Curse	NonvolatileBuff	false	false	Stack				Bufs.json
+CursePackage	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p3.json
+CursedBlessing	NonvolatileBuff	false	false	Stack	1			Bufs-walpu10.json
+CutbondRyoshu	NonvolatileBuff	false	false	Stack	100			Bufs-a1c9p3.json
+CutoffRyoshu	NonvolatileBuff	false	false	Stack	100			Bufs-a1c9p3.json
+Cycle	NonvolatileBuff	false	false	Stack	108			Bufs.json
+CyclingKarma	VolatileBuff	false	false	Stack				Bufs.json
+DOQ_LowMorale	VolatileBuff	false	false	Stack				Bufs-pilgrimage.json
+DOQ_Panic	VolatileBuff	false	false	Stack				Bufs-pilgrimage.json
+DamageOverTime				unknown				Bufs.json
+DamagedFabric	NonvolatileBuff	false	false	Stack	30			Bufs-a1c10p2.json
+DarkBeastSnake_LowMorale	VolatileBuff	false	false	Stack				Bufs-cultivation.json
+DarkBeastSnake_Panic	VolatileBuff	false	false	Stack				Bufs-cultivation.json
+DarkBeast_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9116.json
+DarkBeast_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9116.json
+DarkFlame	VolatileBuff	false	false	Stack	7		COMBUSTION	Bufs.json
+DarkHongluParryGahwan	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DarkHongluQiuAndHonglu	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DarkHongluTeaching	CumulativeStackReportBuff	false	false	Stack	3			Bufs.json
+DarkHonglu_Ai	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DarkHonglu_EGOResourceup	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DarkHonglu_Le	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DarkHonglu_Nu	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DarkHonglu_Xi	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DaughterEducationSpider	NonvolatileBuff	false	false	Stack	10			Bufs-a1c9p3.json
+DaughterEducationSpiderOutis	NonvolatileBuff	false	false	Stack	10			Bufs.json
+Daunted_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+Daunted_Panic	VolatileBuff	false	false	Stack				Bufs.json
+DawnFaust	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DawnFaustDying	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DawnGregor	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DawnGregorDying	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DawnLight	NonvolatileBuff	false	false	Stack	3			Bufs.json
+DawnOfficeStigmaSOne	NonvolatileBuff	false	false	Stack	30			Bufs-walpu10.json
+DawnOfficeStigmaSThree	NonvolatileBuff	false	false	Stack	30			Bufs-walpu10.json
+DawnOfficeStigmaSTwo	NonvolatileBuff	false	false	Stack	30			Bufs-walpu10.json
+DawnOfficeStigmaYOne	NonvolatileBuff	false	false	Stack	30			Bufs-walpu10.json
+DawnOfficeStigmaYThree	NonvolatileBuff	false	false	Stack	30			Bufs-walpu10.json
+DawnOfficeStigmaYTwo	NonvolatileBuff	false	false	Stack	30			Bufs-walpu10.json
+DawnOffice_LowMorale	VolatileBuff	false	false	Stack				Bufs-walpu10.json
+DawnOffice_Panic	VolatileBuff	false	false	Stack				Bufs-walpu10.json
+DawnTeam	StaticNonvolatileBuff	false	false	Stack	3			Bufs.json
+DeadEGOResource	NonvolatileBuff	false	false	Stack	1			Bufs-Refraction1BokGak.json
+Decay	VolatileBuff	false	false	Stack				Bufs.json
+DecoyRegenerated	NonvolatileBuff	false	false	Stack				Bufs_Refraction2.json
+DecreamentalDefense	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p3.json
+DeepAngry_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+DeepAngry_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+DeepEvilHeart_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+DeepEvilHeart_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+DefenseBug	VolatileBuff	false	false	Stack	50			Bufs-a1c9p3.json
+DefenseDown	VolatileBuff	false	false	Stack				Bufs.json
+DefenseUp	VolatileBuff	false	false	Stack				Bufs.json
+DefensiveStance	RenewalTypeBuff	false	false	Stack	2			Bufs.json
+DeliciousSauce				unknown				Bufs-x1p1c1.json
+DelusionGregBigBird	TypoOnlyBuff	false	false	Stack	3			Bufs.json
+DelusionGregBigBird_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+DelusionGregBigBird_Main	ChangePanicTypeBuff	false	false	Stack				Bufs.json
+DelusionGregBigBird_Panic	VolatileBuff	false	false	Stack				Bufs.json
+DelusionGregBigBird_Sub	ChangePanicTypeBuff	false	false	Stack				Bufs.json
+DelusionHohenheimBigBird	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+DerivativeHugeIrritation	NonvolatileBuff	false	false	Stack				Bufs_Mirror6.json
+Desire	NonvolatileBuff	false	false	Stack				Bufs.json
+DesireToSave_LowMorale	VolatileBuff	false	false	Stack				Bufs-pilgrimage.json
+DesireToSave_Panic	VolatileBuff	false	false	Stack				Bufs-pilgrimage.json
+DespairAlly	VolatileBuff	false	false	Stack	1			Bufs-walpu6.json
+DespairKnightEGOAlly	NonvolatileBuff	false	false	Stack	3			Bufs.json
+DespairKnightEGOMind	NonvolatileBuff	false	false	Stack	999			Bufs.json
+DespairKnightEGOProtect	NonvolatileBuff	false	false	Stack	3			Bufs.json
+DespairKnightEGOSword	NonvolatileBuff	false	false	Stack	3			Bufs.json
+DesperadoBuff	VolatileBuff	false	false	Stack	2			Bufs-walpu8.json
+DeterioratingBody	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p1.json
+DevyatDimensionalSack	NonvolatileBuff	false	false	Stack				Bufs.json
+DevyatDimensionalSackSinclair	NonvolatileBuff	false	false	Stack				Bufs.json
+DianxueDonQuixote	NonvolatileBuff	false	false	Stack	3		DIANXUE	Bufs.json
+DianxueHongLu	NonvolatileBuff	false	false	Stack	3		DIANXUE	Bufs.json
+DicipleLittleFinger	NonvolatileBuff	false	false	Stack	50			Bufs-a1c9p1.json
+DimensionRift	VolatileBuff	false	false	Stack				Bufs.json
+DimensionalBagEzraA	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+DimensionalBagEzraB	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+DimensionalBagEzraC	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+DimensionalBagEzraD	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+DimensionalBagEzraDTwo	NonvolatileBuff	false	false	Stack	1			Bufs-exme.json
+DimensionalBagEzraE	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+DimensionalBagEzraETwo	NonvolatileBuff	false	false	Stack	1			Bufs-exme.json
+DinnerField	NonvolatileBuff	false	false	Stack	999			Bufs.json
+Disarming	VolatileBuff	false	false	Stack				Bufs.json
+Discard	TypoOnlyBuff	false	false	Stack				Bufs.json
+DisengageCombat	TypoOnlyBuff	false	false	Stack				Bufs-a1c8p3.json
+DistortedDongrangEarnestAchievement	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DistortedDongrangEmptiness	NonvolatileBuff	false	false	Stack	4			Bufs.json
+DistortedDongrangEmptyHonor	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DistortedDongrangEmptyMark	NonvolatileBuff	false	false	Stack	2			Bufs.json
+DistortedDongrangFruition	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DistortedDongrangMomentaryGlory	NonvolatileBuff	false	false	Stack	3			Bufs.json
+DistortedDongrangRadiantVanity	NonvolatileBuff	false	false	Stack	1			Bufs.json
+DogThunder	NonvolatileBuff	false	false	Stack				Bufs.json
+Dominion	NonvolatileBuff	false	false	Stack	25			Bufs-a1c10p3.json
+DongbaekFascination	NonvolatileBuff	false	false	Stack	3			Bufs.json
+DongbaekFlorescence	NonvolatileBuff	false	false	Stack	5			Bufs.json
+DongbaekFullBloom	NonvolatileBuff	false	false	Stack	3			Bufs.json
+DongbaekFullBloomDisplay	NonvolatileBuff	false	false	Stack				Bufs.json
+DongbaekGrow	NonvolatileBuff	false	false	Stack	3			Bufs.json
+DongbaekScatterPetal	NonvolatileBuff	false	false	Stack				Bufs.json
+DongbaekShowdown	NonvolatileBuff	false	false	Stack				Bufs.json
+DragonLance	NonvolatileBuff	false	false	Stack	3			Bufs.json
+DragonLanceRefraction	CumulativeStackReportBuff	false	false	Stack	3			Bufs_Refraction6.json
+Dreamy	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c7p3.json
+DriftingDimensionYisang	NonvolatileBuff	false	false	Stack	3			Bufs.json
+DrunkAwakening	NonvolatileBuff	false	false	Stack	1			Bufs-cultivation.json
+DrunkBlood	NonvolatileBuff	false	false	Stack	5		LACERATION	Bufs-cultivation.json
+DrunkDrifter_LowMorale	VolatileBuff	false	false	Stack				Bufs-cultivation.json
+DrunkDrifter_Panic	VolatileBuff	false	false	Stack				Bufs-cultivation.json
+DuelDeclaration				unknown				Bufs.json
+DuelDeclarationMeursault				unknown				Bufs-a1c7p1.json
+DuelDeclaration_Camille	NonvolatileBuff	false	false	Stack	1		DUEL_DECLARATION	Bufs-a1c7p1.json
+DuelDeclaration_DonQuixote	NonvolatileBuff	false	false	Stack	1		DUEL_DECLARATION	Bufs.json
+DuelDeclaration_Outis	NonvolatileBuff	false	false	Stack	1		DUEL_DECLARATION	Bufs.json
+DuelDeclaration_Sinclair	NonvolatileBuff	false	false	Stack	1		DUEL_DECLARATION	Bufs.json
+DuelEdge	NonvolatileBuff	false	false	Stack	20			Bufs-a1c9p1.json
+DuelEdgeAlly	NonvolatileBuff	false	false	Stack	5			Bufs.json
+DuelSousTemoinsEast	NonvolatileBuff	false	false	Stack	3			Bufs.json
+Duello_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c7p1.json
+Duello_Panic	VolatileBuff	false	false	Stack				Bufs-a1c7p1.json
+DukkhaRyoshu_LowMorale	VolatileBuff	false	false	Stack				
+DukkhaRyoshu_Panic	VolatileBuff	false	false	Stack				
+Duress	NonvolatileBuff	false	false	Stack				Bufs.json
+EagleClawWound	NonvolatileBuff	false	false	Stack	9		FAUVISM_CLAW_WOUND	Bufs-twth.json
+EagleClawWoundAlly	NonvolatileBuff	false	false	Stack	9		FAUVISM_CLAW_WOUND	Bufs.json
+EarlyBuffet_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+EarlyBuffet_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+EatingSin	BuffClassEatingSin	false	false	Stack	999			Bufs_Refraction2.json
+EchoOfMansion	TypoOnlyBuff	false	false	Stack				Bufs.json
+EchoOfMansion_Main	ChangePanicTypeBuff	false	false	Stack				Bufs.json
+EchoOfMansion_Sub	ChangePanicTypeBuff	false	false	Stack				Bufs.json
+EgoAwakenDongrangOverHeal	NonvolatileBuff	false	false	Stack	50			Bufs.json
+EgoAwakenDongrangRadiantDesire	NonvolatileBuff	false	false	Stack	1			Bufs.json
+EgoAwakenDongrangSeed	NonvolatileBuff	false	false	Stack				Bufs.json
+EgoAwakenDongrangShardOfBrokenConnection	NonvolatileBuff	false	false	Stack				Bufs.json
+EgoAwakenDongrangTree	NonvolatileBuff	false	false	Stack				Bufs.json
+EgoAwakenDongrangTreeDisplay	NonvolatileBuff	false	false	Stack				Bufs.json
+EgoErode	VolatileBuff	false	false	Stack				Bufs.json
+EgoErodeContempt_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+EgoErodeContempt_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+EgoErodeMemory_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+EgoErodeMemory_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+EgoErodeReplica	NonvolatileBuff	false	false	Stack	10			Bufs-a1c8p3.json
+ElectricPolePower				unknown				Bufs-schema.json
+ElectricShock	VolatileBuff	false	false	Stack				Bufs.json
+ElectricStorage	NonvolatileBuff	false	false	Stack	1			Bufs.json
+ElseRyoshuSlotPlusA1C9	NonvolatileBuff	false	false	Stack	1			
+EmbeddedSpearhead	NonvolatileBuff	false	false	Stack	1			Bufs-walpu10.json
+EmergencyChargeForceField	NonvolatileBuff	false	false	Stack	7			Bufs.json
+EmergencyFeed	NonvolatileBuff	false	false	Stack				Bufs.json
+Emergency_Operation				unknown				Bufs.json
+EmittedCurrent	NonvolatileBuff	false	false	Stack				Bufs.json
+EmotionLevelOne	NonvolatileBuff	false	false	Stack	19			Bufs-walpu10.json
+EmotionLevelThree	NonvolatileBuff	false	false	Stack	30			Bufs-walpu10.json
+EmotionLevelTwo	NonvolatileBuff	false	false	Stack	29			Bufs-walpu10.json
+EmotionLevelZero	NonvolatileBuff	false	false	Stack	9			Bufs-walpu10.json
+EmpathicDistressAlly	NonvolatileBuff	false	false	Stack	5			Bufs.json
+Emptiness	VolatileBuff	false	false	Stack	1			Bufs-walpu4.json
+Emulation	NonvolatileBuff	false	false	Stack	30			Bufs-walpu10.json
+EncompassingVoiceSecondPhase	NonvolatileBuff	false	false	Stack	100			Bufs-a1c10p3.json
+EncompassingVoiceThirdPhase	NonvolatileBuff	false	false	Stack	100			Bufs-a1c10p3.json
+Endurance	VolatileBuff	false	false	Stack				Bufs.json
+EngageToBattle	NonvolatileBuff	false	false	Stack	1			Bufs.json
+EngageToBattleEnemy				unknown				Bufs-schema.json
+EnhanceRose	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction2.json
+EnhanceRoseSign	NonvolatileBuff	false	false	Stack	1			Bufs_Mirror7.json
+EnhanceZilu	NonvolatileBuff	false	false	Stack	20			Bufs.json
+Enhancement	VolatileBuff	false	false	Stack				Bufs.json
+Enrage	VolatileBuff	false	false	Stack				Bufs.json
+EntangledCurseTalisman	VolatileBuff	false	false	Stack	10			Bufs.json
+EquitableDistribution	VolatileBuff	false	false	Stack				Bufs-tkt.json
+ErodingMind	VolatileBuff	false	false	Stack				Bufs.json
+EsteemNeeds	NonvolatileBuff	false	false	Stack	20			Bufs-a1c9p3.json
+EvilHeart_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+EvilHeart_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+EvolvingManual	NonvolatileBuff	false	false	Stack	3			Bufs.json
+Exalted	NonvolatileBuff	false	false	Stack	5			Bufs.json
+ExaminationOfQiu	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c8p2.json
+ExecutionNailSecondPhase	NonvolatileBuff	false	false	Stack	9			Bufs-a1c10p3.json
+ExecutionNailThirdPhase	NonvolatileBuff	false	false	Stack	9			Bufs-a1c10p3.json
+ExpensiveJade	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+ExternalUpgradeModule	NonvolatileBuff	false	false	Stack	1			Bufs-pilgrimage.json
+ExtractCoin	TypoOnlyBuff	false	false	Stack				Bufs.json
+EzraMiddle_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+EzraMiddle_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+FailedToAssistQueen	NonvolatileBuff	false	false	Stack	1			Bufs-walpu6.json
+FaintEternalLife	NonvolatileBuff	false	false	Stack	5			
+FaintMemory	NonvolatileBuff	false	false	Stack	10			Bufs-a1c7p3.json
+FairyCharm	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction2.json
+FamilyTreasure	NonvolatileBuff	false	false	Stack	3			Bufs-a1c8p3.json
+FamineBloodDolciServant_LowMorale	VolatileBuff	false	false	Stack				
+FamineBloodDolciServant_Panic	VolatileBuff	false	false	Stack				
+FamineBloodDolci_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c7p2.json
+FamineBloodDolci_Panic	VolatileBuff	false	false	Stack				Bufs-a1c7p2.json
+FamineBloodPriestServant_LowMorale				unknown				Bufs-a1c7p2.json
+FamineBloodPriestServant_Panic				unknown				Bufs-a1c7p2.json
+FamineBlood_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c7p1.json
+FamineBlood_Panic	VolatileBuff	false	false	Stack				Bufs-a1c7p1.json
+FanaticismRien	NonvolatileBuff	false	false	Stack	1			
+FasciaPersonality	NonvolatileBuff	false	false	Stack	1			Bufs.json
+FaubismMaskMeursault	NonvolatileBuff	false	false	Stack	1			Bufs.json
+FaubismWolfMask	NonvolatileBuff	false	false	Stack	1			Bufs-twth.json
+FaubismWolfMaskBlooded	NonvolatileBuff	false	false	Stack	1			Bufs-twth.json
+FaubismWolfMaskRodion	NonvolatileBuff	false	false	Stack	1			Bufs.json
+FaustFlameMothEmber	CountableBuff	true	false	Stack+Count	3	6		Bufs.json
+FauvismDocent_Lowmorale	VolatileBuff	false	false	Stack				Bufs-twth.json
+FauvismDocent_Panic	VolatileBuff	false	false	Stack				Bufs-twth.json
+Fauvism_Lowmorale	VolatileBuff	false	false	Stack				Bufs-twth.json
+Fauvism_Panic	VolatileBuff	false	false	Stack				Bufs-twth.json
+FavorBuff5001AllyFirst	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuff5001AllyTwo	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuff5001EnemyFirst	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuff5001EnemySecond	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuff5001FirstPhaseForUI				unknown				Bufs-BossRaid.json
+FavorBuff5001Hard	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuff5001HardForUI				unknown				Bufs-BossRaid.json
+FavorBuff5001HardTwo	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuff5001SecondPhaseForUI				unknown				Bufs-BossRaid.json
+FavorBuff5012AllyOne	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuff5012AllyOneForUI				unknown				Bufs-BossRaid.json
+FavorBuff5012AllyTwo	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuff5012AllyTwoForUI				unknown				Bufs-BossRaid.json
+FavorBuff5012EnemyOne	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuff5012HardOne	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuff5012HardTwo	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuff5012HardTwoForUI				unknown				Bufs-BossRaid.json
+FavorBuffLeiheng	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuffLeiheng1stPhaseForUI				unknown				Bufs-BossRaid.json
+FavorBuffLeiheng2ndPhaseForUI				unknown				Bufs-BossRaid.json
+FavorBuffLeihengHard	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuffLeihengHardForUI				unknown				Bufs-BossRaid.json
+FavorBuffLeihengHardTwo	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuffLeihengTwo	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuffTwth	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuffTwth1stPhaseForUI				unknown				Bufs-BossRaid.json
+FavorBuffTwth2ndPhaseForUI				unknown				Bufs-BossRaid.json
+FavorBuffTwthEnemy	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuffTwthEnemyTwo	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuffTwthHard	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuffTwthHardForUI				unknown				Bufs-BossRaid.json
+FavorBuffTwthHardTwo	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FavorBuffTwthTwo	NonvolatileBuff	false	false	Stack	1			Bufs-BossRaid.json
+FellBulletGroggy	NonvolatileBuff	false	false	Stack	5			Bufs_Refraction5.json
+FellBulletMark	VolatileBuff	false	false	Stack	1			Bufs_Refraction5.json
+FellBulletMarkReplica	VolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+FellBulletPersonality	VolatileBuff	false	false	Stack	1			Bufs.json
+FerrisWheel	NonvolatileBuff	false	false	Stack	7			Bufs-a1c7p3.json
+FestivalFever	NonvolatileBuff	false	false	Stack	10			Bufs-a1c7p2.json
+FestivalFeverRodion	VolatileBuff	false	false	Stack	10			Bufs.json
+FinishedFabric	NonvolatileBuff	false	false	Stack	30			Bufs-a1c10p2.json
+FireBulletPropellant	NonvolatileBuff	false	false	Stack	15		RESOURCE,BULLET	Bufs.json
+FireField	NonvolatileBuff	false	false	Stack	999			Bufs.json
+FirePunchFuel	CumulativeStackReportBuff	false	false	Stack	100			Bufs.json
+FirePunchFuelOverheated	CumulativeStackReportBuff	false	false	Stack	100			Bufs.json
+FirmWill	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction4.json
+Firstlight	NonvolatileBuff	false	false	Stack	3			Bufs.json
+FlowerLaurelWreath	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+FocusOnActing	NonvolatileBuff	false	false	Stack	3			Bufs.json
+ForwardToTheBoundKing	VolatileBuff	false	false	Stack				Bufs.json
+ForwardToTheKing	VolatileBuff	false	false	Stack				Bufs.json
+FourDimensionYisang	NonvolatileBuff	false	false	Stack	4			Bufs.json
+Fragile_Mind_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+Fragile_Mind_Panic	VolatileBuff	false	false	Stack				Bufs.json
+FragmentOfHope	NonvolatileBuff	false	false	Stack	4			Bufs-a1c7p3.json
+FragmentOfHopeFamilyMirror	NonvolatileBuff	false	false	Stack	4			Bufs_Mirror6.json
+FragmentOfHopeSancho	NonvolatileBuff	false	false	Stack	4			Bufs-a1c7p1.json
+FragmentOfHopeTwo	VolatileBuff	false	false	Stack	4			Bufs-a1c7p3.json
+FragmentOfHopeTwoFamilyMirror	VolatileBuff	false	false	Stack	4			Bufs_Mirror6.json
+FragmentOfHopeTwoSancho	VolatileBuff	false	false	Stack	4			Bufs-a1c7p1.json
+FreezingDOQ	VolatileBuff	false	false	Stack	1			Bufs-pilgrimage.json
+FreischutzShotCount	BuffClassFreischutzShotCount	false	false	Stack	7			Bufs.json
+FreishutzOutisEgoBulletCnt	TypoOnlyBuff	false	false	Stack				Bufs.json
+FreishutzOutisEgoBullet_1st	VolatileBuff	false	false	Stack	1		FREISHUTZ_OUTIS_EGO_BULLET	Bufs.json
+FreishutzOutisEgoBullet_2nd	VolatileBuff	false	false	Stack	1		FREISHUTZ_OUTIS_EGO_BULLET	Bufs.json
+FreishutzOutisEgoBullet_3rd	VolatileBuff	false	false	Stack	1		FREISHUTZ_OUTIS_EGO_BULLET	Bufs.json
+FreishutzOutisEgoBullet_4th	VolatileBuff	false	false	Stack	1		FREISHUTZ_OUTIS_EGO_BULLET	Bufs.json
+FreishutzOutisEgoBullet_5th	VolatileBuff	false	false	Stack	1		FREISHUTZ_OUTIS_EGO_BULLET	Bufs.json
+FreishutzOutisEgoBullet_6th	VolatileBuff	false	false	Stack	1		FREISHUTZ_OUTIS_EGO_BULLET	Bufs.json
+FreishutzOutisEgoBullet_7th	VolatileBuff	false	false	Stack	1		FREISHUTZ_OUTIS_EGO_BULLET	Bufs.json
+Fugacious	NonvolatileBuff	false	false	Stack	50			Bufs-a1c9p3.json
+FullBloomRose	VariableBuff	false	false	Stack				Bufs_Refraction2.json
+FullBloomRose_Amber	NonvolatileBuff	false	false	Stack				
+FullBloomRose_Azure	NonvolatileBuff	false	false	Stack				
+FullBloomRose_Crimson	NonvolatileBuff	false	false	Stack				
+FullBloomRose_Indigo	NonvolatileBuff	false	false	Stack				
+FullBloomRose_Scarlet	NonvolatileBuff	false	false	Stack				
+FullBloomRose_Shamrock	NonvolatileBuff	false	false	Stack				
+FullBloomRose_Violet	NonvolatileBuff	false	false	Stack				
+FullCharon	NonvolatileBuff	false	false	Stack				Bufs_Mirror6.json
+FullReload	TypoOnlyBuff	false	false	Stack				Bufs.json
+FusionVibration	TypoOnlyBuff	false	false	Stack				Bufs-tkt.json
+FutureEyeOff	NonvolatileBuff	false	false	Stack	30			Bufs-a1c9p3.json
+FutureEyeOffMirror	NonvolatileBuff	false	false	Stack	30			Bufs_Mirror7.json
+FutureEyeOffRodion	NonvolatileBuff	false	false	Stack	30			Bufs.json
+FutureEyeOn	NonvolatileBuff	false	false	Stack	30			Bufs-a1c9p3.json
+FutureEyeOnMirror	NonvolatileBuff	false	false	Stack	30			Bufs_Mirror7.json
+FutureEyeOnRodion	NonvolatileBuff	false	false	Stack	30			Bufs.json
+GahwanEgoContempt	NonvolatileBuff	false	false	Stack	5			Bufs-a1c8p3.json
+GainSinStockAdder	VolatileBuff	false	false	Stack				Bufs.json
+GazePersonality	VolatileBuff	false	false	Stack	7			Bufs.json
+GazeReplica	NonvolatileBuff	false	false	Stack	7			Bufs-a1c8p3.json
+GazeRyoshu	NonvolatileBuff	false	false	Stack	7			Bufs.json
+Gebura_Reinforcement	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+GhostKimPersonal	NonvolatileBuff	false	false	Stack	1			Bufs.json
+GiftCannon	VolatileBuff	false	false	Stack	10			Bufs_Mirror7.json
+GiftGlass	VolatileBuff	false	false	Stack	10			Bufs_Mirror7.json
+GiveMeCandy	NonvolatileBuff	false	false	Stack				Bufs_Mirror6.json
+GiveMeCandy_LowMorale	VolatileBuff	false	false	Stack				Bufs_Mirror6.json
+GiveMeCandy_Panic	VolatileBuff	false	false	Stack				Bufs_Mirror6.json
+GlowingLantern	NonvolatileBuff	false	false	Stack	5			Bufs.json
+GodokPanicType	TypoOnlyBuff	false	false	Stack	3			Bufs.json
+GodokPanicType_Main	ChangePanicTypeBuff	false	false	Stack				Bufs.json
+GodokPanicType_Sub	ChangePanicTypeBuff	false	false	Stack				Bufs.json
+Godok_Lowmorale	VolatileBuff	false	false	Stack				Bufs.json
+Godok_Panic	VolatileBuff	false	false	Stack				Bufs.json
+GoldBuffet				unknown				Bufs.json
+GoldenBoughSync	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c8p3.json
+GoldenBoughSyncDistorted	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c8p3.json
+GoldenFabricWarderFirstPhase	VolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+GoldenFabricWarderSecondPhase	VolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+GoldenFabricWarderThirdPhase	VolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+GoldenHideWarderFirstPhase	VolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+GoldenHideWarderSecondPhase	VolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+GoldenHideWarderThirdPhase	VolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+GoldenLeatherEnhance	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+GoldenManager	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+GoldenNail	NonvolatileBuff	false	false	Stack	9			Bufs-a1c10p3.json
+GoldenOpportunity	NonvolatileBuff	false	false	Stack	21			Bufs.json
+GotACompliment	NonvolatileBuff	false	false	Stack	10			Bufs-a1c9p3.json
+GotAComplimentIshmael	NonvolatileBuff	false	false	Stack	10			Bufs.json
+Gourmandise	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p1.json
+GourmandiseAlly	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p2.json
+GrandBuffet_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p3.json
+GrandBuffet_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p3.json
+GraspReplica	NonvolatileBuff	false	false	Stack	4			Bufs-a1c8p3.json
+GreatAesthetics	NonvolatileBuff	false	false	Stack	1			Bufs_Mirror7.json
+Greedy	VolatileBuff	false	false	Stack				Bufs.json
+GreedyReady				unknown				Bufs.json
+GrownHorns	NonvolatileBuff	false	false	Stack	3			Bufs.json
+Grudge	NonvolatileBuff	false	false	Stack	999			Bufs-ycgd.json
+GrudgePersonal	NonvolatileBuff	false	false	Stack	999			Bufs.json
+GuboEgoShooter	NonvolatileBuff	false	false	Stack	5			Bufs-a1c8p3.json
+Guilt_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c7p3.json
+Guilt_Panic	VolatileBuff	false	false	Stack				Bufs-a1c7p3.json
+HanafudaCombo	CountableBuff	true	false	Stack+Count	5	3		Bufs.json
+HanafudaOne	NonvolatileBuff	false	false	Stack	1			Bufs.json
+HanafudaThree	NonvolatileBuff	false	false	Stack	1			Bufs.json
+HanafudaTwo	NonvolatileBuff	false	false	Stack	1			Bufs.json
+HardenedBlood	NonvolatileBuff	false	false	Stack	5			Bufs-mowe.json
+Hardening				unknown				Bufs.json
+HeatedGasHarpoon	VolatileBuff	false	false	Stack				Bufs.json
+HeatedWingScales	Railway6PowderBuff	false	false	Stack	1			Bufs_Refraction6.json
+HeatedWingScalesExplain	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction6.json
+HeatingWireIshmael	NonvolatileBuff	false	false	Stack	2			Bufs.json
+HeatingWireOffSpider	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+HeatingWireOnSpider	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+HeatingWireOnSpiderTwo	NonvolatileBuff	false	false	Stack	1			Bufs-twth.json
+HeavenlyKillerStar	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+HeavyBlackYarn	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p2.json
+HeishouAttack	TypoOnlyBuff	false	false	Stack	1			Bufs.json
+HeishouCombo	VolatileBuff	false	false	Stack	1			Bufs.json
+HeishouComboCount	NonvolatileBuff	false	false	Stack	2			Bufs.json
+HeishouComboCountHonglu	OverlappingBuff	false	false	Stack	11			Bufs.json
+HeishouDeathCount	NonvolatileBuff	false	false	Stack	5			Bufs.json
+HeishouSupportProtect	VolatileBuff	false	false	Stack	3		SUPPORTIVE_PROTECT	Bufs.json
+HeishouSupportProtectTypo	TypoOnlyBuff	false	false	Stack				
+HeishouSynergy	NonvolatileBuff	false	false	Stack	11			Bufs.json
+HelplessTear	NonvolatileBuff	false	false	Stack	1			Bufs-walpu6.json
+HideBlackYarn	CountableBuff	true	false	Stack+Count	6	2		Bufs-a1c10p2.json
+HighVoltageExoshell	VolatileBuff	false	false	Stack	20			Bufs.json
+HistoryAshes	NonvolatileBuff	false	false	Stack	1			Bufs-walpu10.json
+HistoryGluttony	NonvolatileBuff	false	false	Stack	1			Bufs-walpu10.json
+HistoryNostalgicEmbraceOfTheOldDays	NonvolatileBuff	false	false	Stack	1			Bufs-walpu10.json
+HitDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+HitDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+HitResistDown	VolatileResistBuff	false	false	Stack				Bufs.json
+HitResistUp	VolatileResistBuff	false	false	Stack				Bufs.json
+HitResultDown	VolatileBuff	false	false	Stack				Bufs.json
+HitResultUp	VolatileBuff	false	false	Stack				Bufs.json
+HitTakeDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+HitTakeDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+HohenheimBigBird_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+HohenheimBigBird_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+Hohenheim_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+Hohenheim_Panic	VolatileBuff	false	false	Stack				Bufs.json
+HoldingBreath	NonvolatileBuff	false	false	Stack	20			Bufs.json
+HongluParryGahwan	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+Honglu_Ai	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+Honglu_Ai_Mirror	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+Honglu_EGOResourceup	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+Honglu_Le	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+Honglu_Le_Mirror	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+Honglu_Nu	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+Honglu_Nu_Mirror	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+Honglu_Xi	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+Honglu_Xi_Mirror	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+HonorableDuel_Don	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p2.json
+HonorableDuel_Knight	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p2.json
+HornetPoison	CountableBuff	true	false	Stack+Count				Bufs-a1c9p2.json
+HorrHurtNightStiletto	NonvolatileBuff	false	false	Stack	3			Bufs.json
+HorribleEat	NonvolatileBuff	false	false	Stack	15			Bufs-a1c10p1.json
+HorribleTerror	VolatileBuff	false	false	Stack	1			Bufs-a1c10p1.json
+HostageCharon	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p1.json
+HousekeepingAssistantModule	NonvolatileBuff	false	false	Stack	1			Bufs-pilgrimage.json
+HowDareYouApple	NonvolatileBuff	false	false	Stack	4			Bufs-a1c9p1.json
+HowlingCocoon	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+HowlingCocoonAlly	NonvolatileBuff	false	false	Stack	5			Bufs.json
+HowlingCocoonTwo	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+HowlingCocoonTwoAlly	NonvolatileBuff	false	false	Stack	1			Bufs.json
+HugeIrritation	NonvolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+HugeIrritationAlly	NonvolatileBuff	false	false	Stack	1			Bufs.json
+HugeIrritationReflectrial	NonvolatileBuff	false	false	Stack				Bufs-BossRaid.json
+HumanBloodTheRings	NonvolatileBuff	false	false	Stack	5		CHARGE	Bufs-a1c9p3.json
+HumanBoneTheRings	NonvolatileBuff	false	false	Stack	206		CHARGE	Bufs-a1c9p3.json
+HumanFleshTheRings	NonvolatileBuff	false	false	Stack	2		CHARGE	Bufs-a1c9p1.json
+Hunger	NonvolatileBuff	false	false	Stack	4			Bufs.json
+HungryCharon	NonvolatileBuff	false	false	Stack	3			Bufs_Mirror6.json
+HungryPeople_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+HungryPeople_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+HungrySinclair	NonvolatileBuff	false	false	Stack	150			Bufs.json
+HurtNightStiletto	NonvolatileBuff	false	false	Stack	2			Bufs.json
+HystericGauge	NonvolatileBuff	false	false	Stack	3			Bufs-walpu6.json
+IDMicroChip	NonvolatileBuff	false	false	Stack	2			Bufs.json
+ImpendingCollapse	NonvolatileBuff	false	false	Stack	4			Bufs-walpu4.json
+ImperfectEternalLife	NonvolatileBuff	false	false	Stack	5			Bufs-a1c8p3.json
+Inactible	VolatileBuff	false	false	Stack				Bufs.json
+IncompleteParade	CumulativeStackReportBuff	false	false	Stack	50			Bufs-a1c7p2.json
+IncrementalMotionFirmware	NonvolatileBuff	false	false	Stack	1			Bufs-pilgrimage.json
+IndelibleGoodwill	NonvolatileBuff	false	false	Stack	1			Bufs-pilgrimage.json
+IndexPrescriptDon_0	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+IndexPrescriptDon_1	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+IndexPrescriptDon_2	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+IndexPrescriptDon_3	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+IndexPrescriptEnemy_0	NonvolatileBuff	false	false	Stack	1			Bufs-twth.json
+IndexPrescriptEnemy_1	NonvolatileBuff	false	false	Stack	1			Bufs-twth.json
+IndexPrescriptEnemy_2	NonvolatileBuff	false	false	Stack	1			Bufs-twth.json
+IndexPrescriptEnemy_3	NonvolatileBuff	false	false	Stack	1			Bufs-twth.json
+IndexPrescriptFaust_0	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p1.json
+IndexPrescriptFaust_1	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p1.json
+IndexPrescriptFaust_2	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p1.json
+IndexPrescriptFaust_3	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p1.json
+IndexPrescriptRien_0	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+IndexPrescriptRien_1	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+IndexPrescriptRien_2	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+IndexPrescriptRien_3	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+IndexPrescriptStudent_0	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+IndexPrescriptStudent_1	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+IndexPrescriptStudent_2	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+IndexPrescriptStudent_3	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+IndexPrescriptTargetMarkToEnemy	TypoOnlyBuff	false	false	Stack				Bufs-a1c9p1.json
+IndexPrescriptTargetToEnemy	VolatileBuff	false	false	Stack	1			Bufs-a1c9p1.json
+IndexPrescriptTargetToPersonality	VolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+IndexPrescriptYi_0	NonvolatileBuff	false	false	Stack	1			Bufs.json
+IndexPrescriptYi_1	NonvolatileBuff	false	false	Stack	1			Bufs.json
+IndexPrescriptYi_2	NonvolatileBuff	false	false	Stack	1			Bufs.json
+IndexPrescriptYi_3	NonvolatileBuff	false	false	Stack	1			Bufs.json
+IndexPrescript_0	VolatileBuff	false	false	Stack	1			
+IndexPrescript_1	VolatileBuff	false	false	Stack	1			
+IndexPrescript_2	VolatileBuff	false	false	Stack	1			
+IndexPrescript_3	VolatileBuff	false	false	Stack	1			
+IndexPrescript_Base	TypoOnlyBuff	false	false	Stack				Bufs-a1c9p1.json
+IndexPrescript_Base_2nd	TypoOnlyBuff	false	false	Stack				Bufs-a1c9p2.json
+IndexPrescript_RienSecondPhase	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+IndigoDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+IndigoDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+IndigoResistDown	VolatileResistBuff	false	false	Stack				Bufs.json
+IndigoResistUp	VolatileResistBuff	false	false	Stack				Bufs.json
+IndigoResultDown	VolatileBuff	false	false	Stack				Bufs.json
+IndigoResultUp	VolatileBuff	false	false	Stack				Bufs.json
+IndigoTakeDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+IndigoTakeDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+InkwashShadow_LowMorale				unknown				Bufs-schema.json
+InkwashShadow_Panic				unknown				Bufs-schema.json
+Inspire	NonvolatileBuff	false	false	Stack	1			Bufs_Mirror7.json
+IntenseColors	VolatileBuff	false	false	Stack	4			Bufs-twth.json
+IntenseColorsRodion	NonvolatileBuff	false	false	Stack	4			Bufs.json
+InterlockingTime	NonvolatileBuff	false	false	Stack				Bufs.json
+InterlockingTimeBokGak	NonvolatileBuff	false	false	Stack				Bufs_Refraction2.json
+InterlockingTime_Re	NonvolatileBuff	false	false	Stack				Bufs_Refraction2.json
+IronMaidenPersonality	NonvolatileBuff	false	false	Stack	1			Bufs.json
+IronMaiden_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p1.json
+IronMaiden_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p1.json
+Irritation	NonvolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+IrritationAlly	NonvolatileBuff	false	false	Stack	1			Bufs.json
+JarMaster_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+JarMaster_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+JeanneBlueprint	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p3.json
+JeanneCheat	NonvolatileBuff	false	false	Stack				Bufs-a1c10p3.json
+JeanneDesign	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p3.json
+JeanneLogos	NonvolatileBuff	false	false	Stack	100			Bufs-a1c10p3.json
+JeanneManager	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+JeannePartner	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+JeannePartnerTwo	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+JeannePathos	NonvolatileBuff	false	false	Stack	100			Bufs-a1c10p3.json
+Jeanne_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p3.json
+Jeanne_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p3.json
+KAA1C9ActivateEffect	TypoOnlyBuff	false	false	Stack				Bufs-a1c9p3.json
+KAmpouleA1C9	NonvolatileBuff	false	false	Stack	1			
+KAmpouleA1C92ND	NonvolatileBuff	false	false	Stack	1			
+KAmpouleA1C93RD	NonvolatileBuff	false	false	Stack	1			
+KAmpouleA1C94TH	NonvolatileBuff	false	false	Stack	99			Bufs-a1c9p3.json
+KAmpouleMirror	NonvolatileBuff	false	false	Stack	1			Bufs_Mirror7.json
+KCorpSerum	NonvolatileBuff	false	false	Stack				Bufs.json
+KalpaVine	NonvolatileBuff	false	false	Stack				Bufs_Refraction2.json
+KarmaOfIndexAlly	NonvolatileBuff	false	false	Stack	100			Bufs-a1c9p1.json
+KarmaOfIndexEnemy	NonvolatileBuff	false	false	Stack	100			Bufs-twth.json
+KarmaOfIndexRien	NonvolatileBuff	false	false	Stack	100			Bufs-a1c9p3.json
+KarmaOfIndexRien_2Phase	NonvolatileBuff	false	false	Stack	200			Bufs-a1c9p3.json
+KarmaOfIndexStudent	NonvolatileBuff	false	false	Stack	100			Bufs-a1c9p2.json
+KeptBlood	NonvolatileBuff	false	false	Stack	10			Bufs-mowe.json
+KnightBless	NonvolatileBuff	false	false	Stack	1			Bufs-walpu6.json
+KnowledgeExplored	NonvolatileBuff	false	false	Stack				Bufs.json
+KnowledgeTraining	NonvolatileBuff	false	false	Stack	6			Bufs.json
+LCA_Bullet	NonvolatileBuff	false	false	Stack	16		BULLET,RESOURCE	Bufs.json
+LCEFireFly_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+LCEFireFly_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+LaNoirB3_LowMorale	VolatileBuff	false	false	Stack				
+LaNoirB3_Panic	VolatileBuff	false	false	Stack				
+LaNoirSuperior_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p2.json
+LaNoirSuperior_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p2.json
+LaNoir_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+LaNoir_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+LaRougeB3_LowMorale	VolatileBuff	false	false	Stack				
+LaRougeB3_Panic	VolatileBuff	false	false	Stack				
+LaRougeSuperior_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p3.json
+LaRougeSuperior_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p3.json
+LaRouge_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+LaRouge_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+Laceration	SinBuff	true	true	Potency+Count			SIN,LACERATION	Bufs.json
+LanternGregBigBird	NonvolatileBuff	false	false	Stack	8			Bufs.json
+LanternHohenheimBigBird	NonvolatileBuff	false	false	Stack	20			Bufs-a1c9p3.json
+LargeTailoringShears	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p2.json
+LastingHongwonWill_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+LastingHongwonWill_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+LeRegole_LowMorale	NonvolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+LeRegole_Panic	NonvolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+LeaderVoiceSecondPhase	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p3.json
+LeaderVoiceThirdPhase	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p3.json
+LeakedOutSauce				unknown				Bufs-x1p1c1.json
+LegStrength	NonvolatileBuff	false	false	Stack	3			Bufs-a1c9116.json
+LegStrengthHorse	NonvolatileBuff	false	false	Stack	3			Bufs-cultivation.json
+LegStrengthHorseYisang	NonvolatileBuff	false	false	Stack	3			Bufs.json
+LensmanNail	NonvolatileBuff	false	false	Stack	10			Bufs-exme.json
+LensmanPower	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-exme.json
+Lensman_LowMorale				unknown				Bufs-exme.json
+Lensman_Lowmorale	VolatileBuff	false	false	Stack				
+Lensman_Panic	VolatileBuff	false	false	Stack				Bufs-exme.json
+LibrarianOfHistoryHard	NonvolatileBuff	false	false	Stack	1			Bufs.json
+LibrarianOfHistoryNormal	NonvolatileBuff	false	false	Stack	1			Bufs.json
+LimitedAwakenSinclair	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+LimitedTime	NonvolatileBuff	false	false	Stack	1000			Bufs-tkt.json
+LineCutting	VolatileBuff	false	false	Stack				Bufs-a1c7p1.json
+LineCuttingPersonality	VolatileBuff	false	false	Stack	1			Bufs.json
+LittleCourage	NonvolatileBuff	false	false	Stack				Bufs.json
+LittleFingerBoss_Shin	NonvolatileBuff	false	false	Stack	3			Bufs-a1c9p2.json
+LittleFingerID	NonvolatileBuff	false	false	Stack	20			Bufs.json
+Liu_Meursault_Guard_Buff				unknown				Bufs.json
+LivingSpecimenPersonality	NonvolatileBuff	false	false	Stack	3			Bufs.json
+LivingSpecimenTheRings	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+LogicAtelierAM	NonvolatileBuff	false	false	Stack	4			Bufs.json
+LoneFixer	NonvolatileBuff	false	false	Stack	1			Bufs-walpu10.json
+LongLastingHongwonWill_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+LongLastingHongwonWill_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+LookingFuture	VolatileBuff	false	false	Stack	10			Bufs-a1c9p3.json
+LookingFutureMirror	VolatileBuff	false	false	Stack	5			Bufs_Mirror7.json
+LookingFutureRodion	NonvolatileBuff	false	false	Stack	5			Bufs.json
+Loss_LowMorale	VolatileBuff	false	false	Stack				
+Loss_Panic	VolatileBuff	false	false	Stack				
+LvDownLittleFingerBoss	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c9p2.json
+LvDownLittleFingerBossTwo	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c9p3.json
+LvUpFireFly	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c9p3.json
+LvUpFireFly_Over	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c9p3.json
+LvUpHohenheimBigBird	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+LvUpHohenheimBigBird_Over	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+MD511	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD512	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD513	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD514	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD515	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD516	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD521	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD522	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD523	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD524	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD525	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD526	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD527	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD531	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD532	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD533	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD534	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD535	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD536	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD537	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD538	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD541	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD542	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD543	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD544	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD545	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD546	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD547	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD548	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD549	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD551	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD552	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD553	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD554	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD555	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD556	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD557	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD558	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD561	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD562	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD563	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD564	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD565	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD566	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD567	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD568	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD571	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD572	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD573	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD574	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD575	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD576	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD577	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD578	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD581	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD582	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD583	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD584	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD585	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD586	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD587	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD588	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD591	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD592	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD593	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD594	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD595	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD596	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD597	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD598	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD5Base	VariableBuff	false	false	Stack				Bufs_Mirror5.json
+MD6101	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6102	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6103	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6104	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6105	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6106	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6107	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6111	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6112	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6113	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6114	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6115	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6116	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6117	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6121	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6122	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6123	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6124	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6125	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6126	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6127	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6131	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6132	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6133	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6134	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6135	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6136	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6137	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6141	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6142	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6143	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6144	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6145	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6146	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6147	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit101	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit102	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit103	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit104	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit105	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit111	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit112	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit113	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit114	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit115	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit121	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit122	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit123	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit124	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit125	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit131	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit132	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit133	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit134	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit135	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit141	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit142	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit143	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit144	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6Limit145	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6LimitBaseN	VariableBuff	false	false	Stack				Bufs_Mirror6.json
+MD6LimitTest101	VariableBuff	false	false	Stack				
+MD6LimitTest102	VariableBuff	false	false	Stack				
+MD6LimitTest103	VariableBuff	false	false	Stack				
+MD6LimitTest104	VariableBuff	false	false	Stack				
+MD6LimitTest105	VariableBuff	false	false	Stack				
+MD6LimitTest111	VariableBuff	false	false	Stack				
+MD6LimitTest112	VariableBuff	false	false	Stack				
+MD6LimitTest113	VariableBuff	false	false	Stack				
+MD6LimitTest114	VariableBuff	false	false	Stack				
+MD6LimitTest115	VariableBuff	false	false	Stack				
+MD6Test101	VariableBuff	false	false	Stack				
+MD6Test102	VariableBuff	false	false	Stack				
+MD6Test103	VariableBuff	false	false	Stack				
+MD6Test104	VariableBuff	false	false	Stack				
+MD6Test105	VariableBuff	false	false	Stack				
+MD6Test106	VariableBuff	false	false	Stack				
+MD6Test107	VariableBuff	false	false	Stack				
+MD6Test108	VariableBuff	false	false	Stack				
+MD6Test111	VariableBuff	false	false	Stack				
+MD6Test112	VariableBuff	false	false	Stack				
+MD6Test113	VariableBuff	false	false	Stack				
+MD6Test114	VariableBuff	false	false	Stack				
+MD6Test115	VariableBuff	false	false	Stack				
+MD6Test116	VariableBuff	false	false	Stack				
+MD6Test117	VariableBuff	false	false	Stack				
+MD6Test118	VariableBuff	false	false	Stack				
+MD7Limit101	VariableBuff	false	false	Stack				Bufs_Mirror7.json
+MD7Limit111	VariableBuff	false	false	Stack				Bufs_Mirror7.json
+MD7Limit121	VariableBuff	false	false	Stack				Bufs_Mirror7.json
+MD7Limit131	VariableBuff	false	false	Stack				Bufs_Mirror7.json
+MD7Limit141	VariableBuff	false	false	Stack				Bufs_Mirror7.json
+MD7LimitBaseN	VariableBuff	false	false	Stack				
+MDEMaa	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMab	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMac	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMad	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMae	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMca	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMcb	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMcc	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMcd	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMce	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMcf	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMcg	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMda	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMdb	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMdc	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMdd	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMde	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMdf	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMdg	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDEMdh	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMaa	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMab	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMac	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMad	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMae	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMba	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMbb	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMbc	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMbd	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMbe	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMbf	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMca	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMcb	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMcc	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMcd	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMce	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMcf	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMcg	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMda	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMdb	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMdc	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMdd	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMde	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMdf	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMdg	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHMdh	NonvolatileBuff	false	false	Stack				Bufs_Mirror4.json
+MDHcFaBa	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFaBb	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFaBc	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFaBd	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFbBa	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFbBb	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFbBc	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFbBd	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFcBa	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFcBb	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFcBc	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFcBd	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFcBe	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFcBf	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFdBa	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFdBb	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFdBc	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFdBd	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFdBe	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFdBf	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDHcFdBg	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFaBa	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFaBb	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFaBc	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFaBd	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFaBe	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFaBf	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFaBg	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFaBh	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFbBa	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFbBb	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFbBc	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFbBd	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFbBe	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFbBf	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFbBg	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFbBh	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFcBa	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFcBb	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFcBc	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFcBd	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFcBe	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFcBf	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFcBg	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MDcFcBh	NonvolatileBuff	false	false	Stack				Bufs_Mirror3.json
+MRR501	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR502	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR503	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR504	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR505	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR506	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR507	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR508	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR509	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR509P	VariableBuff	false	false	Stack				
+MRR510	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR510P	VariableBuff	false	false	Stack				
+MRR511	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR511P	VariableBuff	false	false	Stack				
+MRR512	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR513	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR514	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR515	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR516	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR517	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR518	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR518E	VariableBuff	false	false	Stack				
+MRR518P	VariableBuff	false	false	Stack				
+MRR519	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR519E	VariableBuff	false	false	Stack				
+MRR519P	VariableBuff	false	false	Stack				
+MRR520	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR520E	VariableBuff	false	false	Stack				
+MRR520P	VariableBuff	false	false	Stack				
+MRR521	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR522	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR523	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR524	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR524E	VariableBuff	false	false	Stack				
+MRR524P	VariableBuff	false	false	Stack				
+MRR525	VariableBuff	false	false	Stack				
+MRR526	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR526E	VariableBuff	false	false	Stack				
+MRR526P	VariableBuff	false	false	Stack				
+MRR527	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR527E	VariableBuff	false	false	Stack				
+MRR527P	VariableBuff	false	false	Stack				
+MRR528	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR528E	VariableBuff	false	false	Stack				
+MRR528P	VariableBuff	false	false	Stack				
+MRR529	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR530	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR531	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR532	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR533	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR534	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR535	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR536	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR537	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR538	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR539	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR540	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR541	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR542	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR543	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR544	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR545	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR546	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR546E	VariableBuff	false	false	Stack				
+MRR546P	VariableBuff	false	false	Stack				
+MRR547	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR548	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR549	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR550	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR551	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR552	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR553	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR553P	VariableBuff	false	false	Stack				
+MRR554	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR555	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR556	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR557	VariableBuff	false	false	Stack				
+MRR558	VariableBuff	false	false	Stack				
+MRR558E	VariableBuff	false	false	Stack				
+MRR558P	VariableBuff	false	false	Stack				
+MRR559	VariableBuff	false	false	Stack				
+MRR559E	VariableBuff	false	false	Stack				
+MRR559P	VariableBuff	false	false	Stack				
+MRR560	VariableBuff	false	false	Stack				
+MRR560E	VariableBuff	false	false	Stack				
+MRR560P	VariableBuff	false	false	Stack				
+MRR561	VariableBuff	false	false	Stack				
+MRR561E	VariableBuff	false	false	Stack				
+MRR561P	VariableBuff	false	false	Stack				
+MRR562	VariableBuff	false	false	Stack				
+MRR562E	VariableBuff	false	false	Stack				
+MRR562P	VariableBuff	false	false	Stack				
+MRR563	VariableBuff	false	false	Stack				
+MRR563E	VariableBuff	false	false	Stack				
+MRR563P	VariableBuff	false	false	Stack				
+MRR564	VariableBuff	false	false	Stack				
+MRR564E	VariableBuff	false	false	Stack				
+MRR564P	VariableBuff	false	false	Stack				
+MRR565	VariableBuff	false	false	Stack				
+MRR566	VariableBuff	false	false	Stack				
+MRR567	VariableBuff	false	false	Stack				
+MRR568	VariableBuff	false	false	Stack				
+MRR569	VariableBuff	false	false	Stack				
+MRR5BaseN	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRR5BaseP	VariableBuff	false	false	Stack				Bufs_Refraction5.json
+MRcAfBa	NonvolatileBuff	false	false	Stack	10			Bufs_Refraction3.json
+MRcAfBb	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction3.json
+MRcAiBa	NonvolatileBuff	false	false	Stack	5			Bufs_Refraction3.json
+MRcAiBb	NonvolatileBuff	false	false	Stack	5			Bufs_Refraction3.json
+MRcAiBc	NonvolatileBuff	false	false	Stack				Bufs_Refraction3.json
+MRcAmBa	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction3.json
+MRcAmBb	NonvolatileBuff	false	false	Stack	3			Bufs_Refraction3.json
+MRcAmBbDisplay	NonvolatileBuff	false	false	Stack	3			Bufs_Refraction3.json
+MRcAmBc	NonvolatileBuff	false	false	Stack	7			Bufs_Refraction3.json
+MRcAmBd	NonvolatileBuff	false	false	Stack				Bufs_Refraction3.json
+MadFeather	NonvolatileBuff	false	false	Stack	10			Bufs-a1c8p2.json
+MadFeather_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+MadFeather_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+MagicalGirlAppear	NonvolatileBuff	false	false	Stack	1			Bufs-walpu6.json
+MagicalGirlResponse	NonvolatileBuff	false	false	Stack	2			Bufs-walpu6.json
+Malkuth_Imperfect	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+MarkOfButler	NonvolatileBuff	false	false	Stack	3			Bufs.json
+MarkOfHeresy	VolatileBuff	false	false	Stack	1			Bufs.json
+MarkingNail	NonvolatileBuff	false	false	Stack	9			Bufs-a1c10p3.json
+MatchesPersonality	VolatileBuff	false	false	Stack	1			Bufs.json
+MaxHpMultiplier	NonvolatileBuff	false	false	Stack				Bufs.json
+MeatGearForce	NonvolatileBuff	false	false	Stack	1			Bufs-walpu5.json
+MeleeCover	TypoOnlyBuff	false	false	Stack				Bufs.json
+MelodyBodyArt	NonvolatileBuff	false	false	Stack	1			Bufs.json
+MelodyBodyArtChebello	NonvolatileBuff	false	false	Stack	1			Bufs.json
+MentalCrack	NonvolatileBuff	false	false	Stack	5			Bufs-walpu4.json
+MentalIncreaseDown	VolatileBuff	false	false	Stack	10			Bufs-a1c7p3.json
+MentalSystemResultDecrease_Typo	TypoOnlyBuff	false	false	Stack				Bufs.json
+MentalSystemResultIncrease_Typo	TypoOnlyBuff	false	false	Stack				Bufs.json
+MeursaultBeeGunLong	NonvolatileBuff	false	false	Stack	1			Bufs.json
+MeursaultBeeGunShort	NonvolatileBuff	false	false	Stack	1			Bufs.json
+MeursaultBeeSpore	NonvolatileBuff	false	false	Stack	15			Bufs.json
+MeursaultBuffWarderFirstPhase	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+MeursaultBuffWarderSecondPhase	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+MeursaultBuffWarderThirdPhase	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p3.json
+MeursaultBuffet	NonvolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+MeursaultBuffetEnd	NonvolatileBuff	false	false	Stack				Bufs-a1c10p3.json
+MeursaultSporeBulletLong	NonvolatileBuff	false	false	Stack	10		RESOURCE,BULLET	Bufs.json
+MeursaultSporeBulletReloading	TypoOnlyBuff	false	false	Stack				Bufs.json
+MeursaultSporeBulletShort	NonvolatileBuff	false	false	Stack	6		RESOURCE,BULLET	Bufs.json
+MeursaultWorkerBee	NonvolatileBuff	false	false	Stack	3			Bufs.json
+Meursault_Last_Remodeling	NonvolatileBuff	false	false	Stack				Bufs.json
+MidFamilyOutis	NonvolatileBuff	false	false	Stack	1			Bufs.json
+MiddleFatherGuts	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+MiddleFatherGutsMirror	NonvolatileBuff	false	false	Stack	1			Bufs_Mirror7.json
+MiddleFatherGutsOutis	NonvolatileBuff	false	false	Stack	3			Bufs.json
+MiddleFatherSwordFour	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+MiddleFatherSwordFourOutis	NonvolatileBuff	false	false	Stack	1			Bufs.json
+MiddleFatherSwordOne	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+MiddleFatherSwordOneOutis	NonvolatileBuff	false	false	Stack	1			Bufs.json
+MiddleFatherSwordThree	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+MiddleFatherSwordThreeOutis	NonvolatileBuff	false	false	Stack	1			Bufs.json
+MiddleFatherSwordTwo	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+MiddleFatherSwordTwoOutis	NonvolatileBuff	false	false	Stack	1			Bufs.json
+MiddleFingerBook	NonvolatileBuff	false	false	Stack	10			Bufs-a1c9116.json
+MiddleFingerDaddy_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+MiddleFingerDaddy_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+MiddleFingerDaughter_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+MiddleFingerDaughter_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+MiddleFingerEzraSin	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+MiddleFingerLeashBuff	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction6.json
+MiddleFingerTattooID	NonvolatileBuff	false	false	Stack	20			Bufs.json
+MineTheRings	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+MiniDecontaminationKit	NonvolatileBuff	false	false	Stack	1			Bufs-pilgrimage.json
+MinusCoinValueDown	VolatileBuff	false	false	Stack				Bufs.json
+MinusCoinValueUp	VolatileBuff	false	false	Stack				Bufs.json
+MlynarWaiting	NonvolatileBuff	false	false	Stack	40			Bufs.json
+MoodooJoesu				unknown				Bufs.json
+MoonLight				unknown				Bufs.json
+MoreJoesu				unknown				Bufs.json
+MosesMiddle_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+MosesMiddle_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+MosesPurpleBreathBind	NonvolatileBuff	false	false	Stack	4			Bufs-a1c9p3.json
+MosesRedBreathAttack	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+MosesRedBreathBody	NonvolatileBuff	false	false	Stack	2			Bufs-a1c9p3.json
+MosesRedBreathCharge	NonvolatileBuff	false	false	Stack	3			Bufs-a1c9p3.json
+MosesRedBreathShield	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+MosesSin	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+MosesWarPTSD	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c9p3.json
+MosesWhiteBreathMental	NonvolatileBuff	false	false	Stack	2			Bufs-a1c9p3.json
+MpTakeDamageDown	VolatileBuff	false	false	Stack				
+Muckworm	NonvolatileBuff	false	false	Stack				Bufs.json
+MuscleContraction	NonvolatileBuff	false	false	Stack	2			Bufs-a1c9p1.json
+NEgoFleshSpatula_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+NEgoFleshSpatula_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+Nail	NonvolatileBuff	false	false	Stack				Bufs.json
+NailPersonality	NonvolatileBuff	false	false	Stack			LACERATION	Bufs.json
+NebulizerExhale	NonvolatileBuff	false	false	Stack	5			Bufs.json
+NebulizerInhale	NonvolatileBuff	false	false	Stack	5			Bufs.json
+NeedlekinAlly	NonvolatileBuff	false	false	Stack	3			Bufs.json
+Nervous	NonvolatileBuff	false	false	Stack	1			Bufs.json
+NervousImpairment	NonvolatileBuff	false	false	Stack	30			Bufs-pilgrimage.json
+NetherseaBrand	NonvolatileBuff	false	false	Stack	4			Bufs-pilgrimage.json
+NetherseaBrandUnit	VolatileBuff	false	false	Stack	1			Bufs-pilgrimage.json
+NextHallway	TypoOnlyBuff	false	false	Stack				Bufs-walpu8.json
+NiddleEGO	NonvolatileBuff	false	false	Stack			LACERATION	Bufs.json
+NiddleExpected	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p1.json
+NiddlePin	NonvolatileBuff	false	false	Stack			LACERATION	Bufs-a1c10p1.json
+NiddlePinAlly	NonvolatileBuff	false	false	Stack	10		LACERATION	Bufs.json
+NiddlePinGather	NonvolatileBuff	false	false	Stack	30			Bufs.json
+NiddlePinned	NonvolatileBuff	false	false	Stack	2			Bufs-a1c10p1.json
+NiddlePinnedAlly	VolatileBuff	false	false	Stack	1			Bufs.json
+NightDrifterGuilty	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-cultivation.json
+NightPathfinding	NonvolatileBuff	false	false	Stack	3			Bufs.json
+NoVillain	NonvolatileBuff	false	false	Stack	1			Bufs-walpu6.json
+NoeulNageuneBuffA3	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction6.json
+NoeulNageuneBuffA4	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction6.json
+NoeulNageuneBuffA5	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction6.json
+NoeulNageuneBuffB3	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction6.json
+NoeulNageuneBuffB4	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction6.json
+NoeulNageuneBuffB5	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction6.json
+NoirBindArmor	NonvolatileBuff	false	false	Stack	15			Bufs-a1c10p1.json
+NoirBindArmorAlly	NonvolatileBuff	false	false	Stack	15			Bufs.json
+NoirField	NonvolatileBuff	false	false	Stack	2			Bufs-a1c10p2.json
+NoirNail	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p2.json
+NoirNailDonQuixote	NonvolatileBuff	false	false	Stack	30			Bufs.json
+NoirNoComply	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p1.json
+NoirScissorAlly	NonvolatileBuff	false	false	Stack	4			Bufs.json
+NoirScissorCut	NonvolatileBuff	false	false	Stack	2			Bufs.json
+NoirScissorShield	VolatileBuff	false	false	Stack	1			Bufs.json
+NoirShield	UsedTurnReportSinBuff	true	true	Potency+Count		30	SIN,CHARGE	
+NoirShieldPiece	NonvolatileBuff	false	false	Stack	2			Bufs-a1c10p2.json
+NoirShieldUp	CountableBuff	true	false	Stack+Count	999		SHIELD_MANAGER	Bufs-a1c10p2.json
+NoirShieldUpDonQuixote	NonvolatileBuff	false	false	Stack	100			Bufs.json
+NoirSquareCollapse	NonvolatileBuff	false	false	Stack	10			Bufs-a1c10p2.json
+NoirSuit	NonvolatileBuff	false	false	Stack	100			Bufs-a1c10p1.json
+NoirSuitAlly	NonvolatileBuff	false	false	Stack	100			Bufs.json
+NoneMp_LowMorale	VolatileBuff	false	false	Stack				
+NoneMp_Panic	VolatileBuff	false	false	Stack				
+Nutrition	VolatileBuff	false	false	Stack	5			Bufs-a1c10p1.json
+OathFieldDonQuixote	NonvolatileBuff	false	false	Stack	5			Bufs.json
+ObedienceGregBigBird	NonvolatileBuff	false	false	Stack	1			Bufs.json
+Obedient	NonvolatileBuff	false	false	Stack	3			Bufs-a1c8p3.json
+ObjectOfExploration	NonvolatileBuff	false	false	Stack	1			Bufs_Mirror7.json
+ObservationMoses	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p1.json
+ObservationTheRings	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c9p3.json
+ObservationTheRingsHidden	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs_Mirror7.json
+ObservationTheRingsRail	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs_Refraction6.json
+ObservedPerson	NonvolatileBuff	false	false	Stack	30			Bufs-a1c971.json
+ObsessedTeacher_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+ObsessedTeacher_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+ObsessionAndGreed	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+ObsessionAndGreedRodion	NonvolatileBuff	false	false	Stack	1			Bufs.json
+OffenseBug	NonvolatileBuff	false	false	Stack	50			Bufs-a1c9p3.json
+OminousTalisman	NonvolatileBuff	false	false	Stack	10			Bufs-a1c8p2.json
+OneDropNutrition	NonvolatileBuff	false	false	Stack	10			Bufs-a1c7p3.json
+OneOnOneDuel	TypoOnlyBuff	false	false	Stack				Bufs.json
+Operation	NonvolatileBuff	false	false	Stack				Bufs.json
+OutOfControl_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p2.json
+OutOfControl_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p2.json
+OutisNoHat	NonvolatileBuff	false	false	Stack	1			Bufs-tkt-re.json
+OutpouringAnger	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+OverHeatedGasHarpoon	VolatileBuff	false	false	Stack				Bufs.json
+Overwhelm_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+Overwhelm_Panic	VolatileBuff	false	false	Stack				Bufs.json
+OwnTime	NonvolatileBuff	false	false	Stack	200			Bufs-tkt.json
+PainfulScarRailway_LowMorale	VolatileBuff	false	false	Stack				Bufs_Refraction6.json
+PainfulScarRailway_Panic	VolatileBuff	false	false	Stack				Bufs_Refraction6.json
+PainfulScar_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+PainfulScar_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+PaintingMaterial	NonvolatileBuff	false	false	Stack	1			Bufs_Mirror7.json
+PanicChangeLock	NonvolatileBuff	false	false	Stack	1			Bufs-twth.json
+ParadeConcentration	NonvolatileBuff	false	false	Stack	4			Bufs.json
+Paralysis	VolatileBuff	false	false	Stack				Bufs.json
+ParryingResultDown	VolatileBuff	false	false	Stack				Bufs-tkt.json
+ParryingResultUp	VolatileBuff	false	false	Stack				Bufs-tkt.json
+ParticipationMod	NonvolatileBuff	false	false	Stack	1			Bufs-pilgrimage.json
+PassedPortal_Blue	NonvolatileBuff	false	false	Stack				Bufs_Refraction2.json
+PassedPortal_Green	NonvolatileBuff	false	false	Stack				Bufs_Refraction2.json
+PassedPortal_GreenBokGak	NonvolatileBuff	false	false	Stack				Bufs-Refraction2BokGak.json
+PassedPortal_Red	NonvolatileBuff	false	false	Stack				Bufs_Refraction2.json
+PassedPortal_Yellow	NonvolatileBuff	false	false	Stack				Bufs_Refraction2.json
+PatronLibrarianofHistorysPage	NonvolatileBuff	false	false	Stack	1			Bufs-walpu10.json
+PenanceFirst	NonvolatileBuff	false	false	Stack	20		CHARGE	Bufs-walpu4.json
+PenanceSecond	NonvolatileBuff	false	false	Stack	20		CHARGE	Bufs-walpu4.json
+PenanceThird	NonvolatileBuff	false	false	Stack	20		CHARGE	Bufs-walpu4.json
+PenetrateDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+PenetrateDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+PenetrateResistDown	VolatileResistBuff	false	false	Stack				Bufs.json
+PenetrateResistUp	VolatileResistBuff	false	false	Stack				Bufs.json
+PenetrateResultDown	VolatileBuff	false	false	Stack				Bufs.json
+PenetrateResultUp	VolatileBuff	false	false	Stack				Bufs.json
+PenetrateTakeDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+PenetrateTakeDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+PenetratingSword	VolatileBuff	false	false	Stack	5			Bufs-walpu6.json
+Penetration	NonvolatileBuff	false	false	Stack	2			Bufs-a1c7p3.json
+Perfected				unknown				Bufs.json
+Persistent	NonvolatileBuff	false	false	Stack	4			Bufs-a1c9116.json
+PersonalityBreath	TypoOnlyBuff	false	false	Stack				Bufs.json
+PersonalityBurst	TypoOnlyBuff	false	false	Stack				Bufs.json
+PersonalityCharge	TypoOnlyBuff	false	false	Stack				Bufs.json
+PersonalityCombustion	TypoOnlyBuff	false	false	Stack				Bufs.json
+PersonalityLaceration	TypoOnlyBuff	false	false	Stack				Bufs.json
+PersonalitySinking	TypoOnlyBuff	false	false	Stack				Bufs.json
+PersonalityVibration	TypoOnlyBuff	false	false	Stack				Bufs.json
+PhantomIncision	NonvolatileBuff	false	false	Stack	99			Bufs-a1c9p2.json
+PhantomIncisionID	NonvolatileBuff	false	false	Stack	100			Bufs.json
+PhantomIncisionTotal	NonvolatileBuff	false	false	Stack	999			Bufs-a1c9p2.json
+PhantomIncisionTotalID	NonvolatileBuff	false	false	Stack	70			Bufs.json
+PhilipPower	NonvolatileBuff	false	false	Stack	1			Bufs-walpu10.json
+PhilipReady	VolatileBuff	false	false	Stack	4			Bufs-walpu10.json
+PhilipShield	VolatileBuff	false	false	Stack	1			Bufs-walpu10.json
+PhilipSword	VolatileBuff	false	false	Stack	1			Bufs-walpu10.json
+PhilipWax	NonvolatileBuff	false	false	Stack	5			Bufs-walpu10.json
+PhotoElectricity	VolatileBuff	false	false	Stack	3			Bufs.json
+PhotoTransition	NonvolatileBuff	false	false	Stack	3			Bufs-exme.json
+PhotoTransitionChoi	NonvolatileBuff	false	false	Stack	3			Bufs-exme.json
+PhotoTransitionChoiCamera	NonvolatileBuff	false	false	Stack	3			Bufs-exme.json
+PileObedient	NonvolatileBuff	false	false	Stack	3			Bufs-a1c8p3.json
+PinkPetals	NonvolatileBuff	false	false	Stack	30			Bufs-walpu8.json
+PinkRibbon_Ishmael	VolatileBuff	false	false	Stack				Bufs.json
+PlayingWithWaterTogetherMirror	NonvolatileBuff	false	false	Stack	10			Bufs_Mirror7.json
+PlusCoinValueDown	VolatileBuff	false	false	Stack				Bufs.json
+PlusCoinValueUp	VolatileBuff	false	false	Stack				Bufs.json
+Poison	NonvolatileBuff	false	false	Stack				Bufs.json
+PowerOfLoveAndJustice	CountableBuff	true	false	Stack+Count			CHARGE	Bufs-walpu6.json
+Precarious	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p3.json
+Predation	VolatileBuff	false	false	Stack	1			Bufs.json
+PrepareSinRose	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction2.json
+PreparedMeat	NonvolatileBuff	false	false	Stack	1			Bufs.json
+PressureOfPrescript	NonvolatileBuff	false	false	Stack	2			Bufs-a1c9p2.json
+PressureOfPrescript_2nd	NonvolatileBuff	false	false	Stack	2			Bufs-a1c9p2.json
+Prey	VolatileBuff	false	false	Stack				Bufs-a1c8p3.json
+Prey_leiheng	VolatileBuff	false	false	Stack				Bufs-BossRaid.json
+PriceOfCare	NonvolatileBuff	false	false	Stack	999			Bufs.json
+PriestRefusal_LowMoral	VolatileBuff	false	false	Stack				
+PriestRefusal_Panic	VolatileBuff	false	false	Stack				
+ProtectStance	StaticNonvolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+ProtectStanceRyoshu	NonvolatileBuff	false	false	Stack	2			Bufs.json
+Protection	VolatileBuff	false	false	Stack	10			Bufs.json
+ProtectiveSword	VolatileBuff	false	false	Stack	5			Bufs-walpu6.json
+Prowl_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+Prowl_Panic	NonvolatileBuff	false	false	Stack				Bufs.json
+PseudoLastBoss_KingCrap				unknown				Bufs.json
+PumpkinJelly	NonvolatileBuff	false	false	Stack	1			Bufs-walpu8.json
+QiuAndHonglu	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p2.json
+Qiu_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+Qiu_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+QueenBeeMark	VolatileBuff	false	false	Stack	3			Bufs-walpu8.json
+QueenBeepheromone	NonvolatileBuff	false	false	Stack	3			Bufs-walpu8.json
+RageResonance	CumulativeStackReportBuff	false	false	Stack	1			Bufs-a1c6p3.json
+RailBuffForLine2_A_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_A_ENEMY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_B_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_B_ENEMY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_C_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_C_ENEMY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_D_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_D_ENEMY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_E_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_E_ENEMY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_F_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_F_ENEMY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_G_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_H_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_I_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_J_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_K_ALLY				unknown				Bufs.json
+RailBuffForLine2_L_ALLY				unknown				Bufs.json
+RailBuffForLine2_M_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_N_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_O_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_P_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_Q_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_R_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_S_ALLY	VariableBuff	false	false	Stack				Bufs.json
+RailBuffForLine2_T_ALLY				unknown				Bufs.json
+RailLine2Buff	VariableBuff	false	false	Stack				Bufs_Refraction2.json
+RapidGrowthApple	NonvolatileBuff	false	false	Stack	3			Bufs-a1c9p1.json
+ReCompulsion	NonvolatileBuff	false	false	Stack	1			Bufs.json
+ReadyToListenHonglu	NonvolatileBuff	false	false	Stack	2			Bufs.json
+RealPaperBear	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p1.json
+Realisation	NonvolatileBuff	false	false	Stack	100			Bufs-a1c10p1.json
+RealisationAlly	NonvolatileBuff	false	false	Stack	100			Bufs.json
+ReattachedCurseTag	NonvolatileBuff	false	false	Stack	15			Bufs.json
+ReattachedCurseTag_Re	NonvolatileBuff	false	false	Stack	12			Bufs_Refraction2.json
+ReboundWei	NonvolatileBuff	false	false	Stack	5			Bufs-cultivation.json
+RecklessDuel	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p1.json
+RedApricotBlossom	NonvolatileBuff	false	false	Stack	10		LACERATION	Bufs.json
+RedButterfly	NonvolatileBuff	false	false	Stack	1			Bufs_Mirror7.json
+RedEyeFirst	NonvolatileBuff	false	false	Stack	20		CHARGE	Bufs-walpu4.json
+RedEyeSecond	NonvolatileBuff	false	false	Stack	20		CHARGE	Bufs-walpu4.json
+RedEyeThird	NonvolatileBuff	false	false	Stack	20		CHARGE	Bufs-walpu4.json
+RedemptionTheRings	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+Reduction	VolatileBuff	false	false	Stack				Bufs.json
+RefractedWill	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction4.json
+Refraction4A	NonvolatileBuff	false	false	Stack				Bufs_Refraction4.json
+Refraction4B	NonvolatileBuff	false	false	Stack				Bufs_Refraction4.json
+Refraction4C	NonvolatileBuff	false	false	Stack				Bufs_Refraction4.json
+Refraction4D	NonvolatileBuff	false	false	Stack				Bufs_Refraction4.json
+Refraction4E	NonvolatileBuff	false	false	Stack				Bufs_Refraction4.json
+Refraction4F	NonvolatileBuff	false	false	Stack				Bufs_Refraction4.json
+Refraction4G	NonvolatileBuff	false	false	Stack				Bufs_Refraction4.json
+Refraction4H	NonvolatileBuff	false	false	Stack				Bufs_Refraction4.json
+Refraction4I	NonvolatileBuff	false	false	Stack				Bufs_Refraction4.json
+Refraction4J	NonvolatileBuff	false	false	Stack				Bufs_Refraction4.json
+Refraction4K	NonvolatileBuff	false	false	Stack				Bufs_Refraction4.json
+Refraction4L	NonvolatileBuff	false	false	Stack				Bufs_Refraction4.json
+RegainedStrength	NonvolatileBuff	false	false	Stack	10			Bufs-a1c7p3.json
+RegainedStrength_2nd	NonvolatileBuff	false	false	Stack	20			Bufs-a1c7p3.json
+RegainedStrength_3rd	NonvolatileBuff	false	false	Stack	30			Bufs-a1c7p3.json
+RegretSCorp	VolatileBuff	false	false	Stack	1			Bufs-exme.json
+ReinforcedAssemble	VolatileBuff	false	false	Stack				Bufs.json
+ReinforcedTattooIshmael	NonvolatileBuff	false	false	Stack	10			Bufs.json
+ReinforcedTattooSpider	VolatileBuff	false	false	Stack	2			Bufs-a1c9p3.json
+ReinforcedTattooSpiderDaughter	VolatileBuff	false	false	Stack	3			Bufs-a1c9p3.json
+ReinforcedTattooSpiderDaughterTwo	NonvolatileBuff	false	false	Stack	3			Bufs-twth.json
+ReinforcedTattooSpiderOutis	NonvolatileBuff	false	false	Stack	10			Bufs.json
+ReleaseBreath	VolatileBuff	false	false	Stack	1			Bufs.json
+ReliefSense	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p1.json
+ReloadKeepAmmo	TypoOnlyBuff	false	false	Stack				Bufs-a1c8p3.json
+ReloadLament	TypoOnlyBuff	false	false	Stack				Bufs-walpu4.json
+RemoveBreakSection				unknown				Bufs.json
+RepressedMurderousIntend	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c9116.json
+RepressedMurderousIntendHard	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-night-clean-up-re.json
+RepressedMurderousIntendTwo	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c8p2.json
+RequestedTarget	NonvolatileBuff	false	false	Stack	1			Bufs.json
+Resentment	VolatileBuff	false	false	Stack	5			
+ResentmentIshmael	NonvolatileBuff	false	false	Stack	15			Bufs.json
+ResentmentSpider	NonvolatileBuff	false	false	Stack	10			Bufs-a1c9p3.json
+ResentmentSpiderDaughter	NonvolatileBuff	false	false	Stack	10			Bufs-a1c9p3.json
+ResentmentSpiderDaughterTwo	NonvolatileBuff	false	false	Stack	10			Bufs-twth.json
+ResentmentSpiderOutis	NonvolatileBuff	false	false	Stack	15			Bufs.json
+Resonate	VolatileBuff	false	false	Stack	10			Bufs.json
+RestingKimSatgat_LowMorale	VolatileBuff	false	false	Stack				Bufs-exme.json
+RestingKimSatgat_Panic	VolatileBuff	false	false	Stack				Bufs-exme.json
+RestoredBattleSense	CumulativeStackReportBuff	false	false	Stack	50			Bufs-a1c8p3.json
+RestrainingNailSecondPhase	NonvolatileBuff	false	false	Stack	9			Bufs-a1c10p3.json
+RestrainingNailThirdPhase	NonvolatileBuff	false	false	Stack	9			Bufs-a1c10p3.json
+RestrictBoss	VolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+RestrictDef	VolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+RestrictDenied	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+RestrictFailed	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+RestrictMob	VolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+RestrictTier1	VolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+ResultEnhancement	VolatileBuff	false	false	Stack				Bufs.json
+ResultReduction	VolatileBuff	false	false	Stack				Bufs.json
+RetaliationBook	VolatileBuff	false	false	Stack	1			Bufs.json
+RetaliationBookFamily	VolatileBuff	false	false	Stack	1			Bufs.json
+RetaliationBookSpiderOutis	VolatileBuff	false	false	Stack	1			Bufs.json
+Retreat	TypoOnlyBuff	false	false	Stack				Bufs.json
+RetreatForCommon	TypoOnlyBuff	false	false	Stack				Bufs.json
+Retreat_FullStop	TypoOnlyBuff	false	false	Stack				Bufs.json
+RicardoBookRaid	NonvolatileBuff	false	false	Stack	30			Bufs-BossRaid.json
+RicardoJokeRaid	NonvolatileBuff	false	false	Stack				Bufs-BossRaid.json
+RicardoTattooRaid	NonvolatileBuff	false	false	Stack	300			Bufs-BossRaid.json
+RienWeapon01Hatchet	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon01Hatchet2phase	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon02Stiletto	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon02Stiletto2phase	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon03Greatsword	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon03Greatsword2phase	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon04Rapier	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon04Rapier2phase	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon05Sledgehammer	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon05Sledgehammer2phase	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon06Ultragreatsword	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon06Ultragreatsword2phase	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon07Lance	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon07Lance2phase	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon08Chain	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon08Chain2phase	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon09Scythe	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RienWeapon09Scythe2phase	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RighteousFeeling	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p1.json
+RighteousFeelingSancho	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p1.json
+RingFingerFauvism	VolatileBuff	false	false	Stack	1			Bufs_Mirror7.json
+RingFingerPhysical	VolatileBuff	false	false	Stack	1			Bufs_Mirror7.json
+RisingMadnessNoir	NonvolatileBuff	false	false	Stack	2			Bufs-a1c10p1.json
+RisingMadnessNoir2nd	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p1.json
+RisingMadnessRouge	NonvolatileBuff	false	false	Stack	2			Bufs-a1c10p1.json
+RisingMadnessRouge2nd	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p1.json
+RisingMadnessSisyphe	NonvolatileBuff	false	false	Stack	2			Bufs-a1c10p1.json
+RisingMadnessSisyphe2nd	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p1.json
+RootSoupKimPersonal	NonvolatileBuff	false	false	Stack	1			Bufs.json
+RootSoupKimSatgat	VolatileBuff	false	false	Stack				Bufs.json
+RoseThorn	NonvolatileBuff	false	false	Stack	9			Bufs.json
+RoseWedge	CountableBuff	true	false	Stack+Count	10	4		Bufs-a1c7p3.json
+RougeFamilySinclair	OverlappingBuff	false	false	Stack				Bufs.json
+RougeGregAutoHeal				unknown				Bufs.json
+RougeGregBlue				unknown				Bufs.json
+RougeGregLink				unknown				Bufs.json
+RougeGregRed				unknown				Bufs.json
+RougeGregWarmUp				unknown				Bufs.json
+RougeGregYellow				unknown				Bufs.json
+RougeIshmaelCocoon	NonvolatileBuff	false	false	Stack	2			Bufs.json
+RougeIshmaelEclose	NonvolatileBuff	false	false	Stack	1			Bufs.json
+RougeThreeCocoon	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p1.json
+RougeThreeCocoonHit	NonvolatileBuff	false	false	Stack	20			Bufs-a1c10p1.json
+RougeThreeCocoonShield	NonvolatileBuff	false	false	Stack	999		SHIELD_MANAGER	Bufs-a1c10p1.json
+RougeThreeNormal	NonvolatileBuff	false	false	Stack	20			Bufs-a1c10p1.json
+RouteBOneLeg	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+RuleDontA				unknown				Bufs.json
+RuleDontB				unknown				Bufs.json
+RuleDontC				unknown				Bufs.json
+RuleSanction				unknown				Bufs.json
+RuleViolation				unknown				Bufs.json
+RunHallway	NonvolatileBuff	false	false	Stack	3			Bufs-walpu8.json
+RunSinclair	NonvolatileBuff	false	false	Stack	1			Bufs.json
+Run_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+Run_Panic	VolatileBuff	false	false	Stack				Bufs.json
+RunawayHorseWei_LowMorale	VolatileBuff	false	false	Stack				Bufs-cultivation.json
+RunawayHorseWei_Panic	VolatileBuff	false	false	Stack				Bufs-cultivation.json
+RustedWingScales	Railway6PowderBuff	false	false	Stack	1			Bufs_Refraction6.json
+RustedWingScalesExplain	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction6.json
+RyoshuEGOPF	NonvolatileBuff	false	false	Stack	999			Bufs-a1c9p3.json
+RyoshuParryIndexFingerThey	TypoOnlyBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RyoshuParryIndexFingerWe	TypoOnlyBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RyoshuParrySoji	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+RyoshuParrySojiThey	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RyoshuParrySojiThree	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RyoshuParrySojiTwo	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RyoshuParrySojiWe	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+RyoshuSlotPlusA1C9	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p1.json
+RyoshuStartA1C9	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p1.json
+RyoshuStartA1C9P2	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+Ryoshu_Attackup	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+Ryoshu_IndexFightBuff	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+Ryoshu_RienBattle_1Phase	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+Ryoshu_RienBattle_2Phase	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+S2Mirror1stFloor	NonvolatileBuff	false	false	Stack				
+S2Mirror1stFloor_Hard	NonvolatileBuff	false	false	Stack				Bufs.json
+S2Mirror2ndFloor	NonvolatileBuff	false	false	Stack				Bufs.json
+S2Mirror2ndFloor_Hard	NonvolatileBuff	false	false	Stack				Bufs.json
+S2Mirror3rdFloor	NonvolatileBuff	false	false	Stack				Bufs.json
+S2Mirror3rdFloor_Hard	NonvolatileBuff	false	false	Stack				Bufs.json
+S2Mirror4thFloor	NonvolatileBuff	false	false	Stack				Bufs.json
+S2Mirror4thFloor_Hard	NonvolatileBuff	false	false	Stack				Bufs.json
+S2Mirror5thFloor	NonvolatileBuff	false	false	Stack				Bufs.json
+S2Mirror5thFloor_Hard	NonvolatileBuff	false	false	Stack				Bufs.json
+SadLamanchaland	NonvolatileBuff	false	false	Stack	1			Bufs.json
+SanchoMind_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c7p3.json
+SanchoMind_Panic	VolatileBuff	false	false	Stack				Bufs-a1c7p3.json
+SapsareeCooking	VolatileBuff	false	false	Stack	5			Bufs-a1c10p1.json
+SapsareeGold	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+SapsareeHungry	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p1.json
+SapsareeShield	VolatileBuff	false	false	Stack	1		SUPPORTIVE_PROTECT	Bufs-a1c10p1.json
+SapsareeSpices	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p1.json
+SapsareeYammi	NonvolatileBuff	false	false	Stack	5			Bufs-a1c10p1.json
+Sapsaree_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+Sapsaree_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+SatisfyingEsteemNeeds	VolatileBuff	false	false	Stack	1			Bufs.json
+SavePlacenta	VolatileBuff	false	false	Stack	1		SUPPORTIVE_PROTECT	Bufs-a1c10p1.json
+ScarBygoneDaysRefraction_LowMorale	VolatileBuff	false	false	Stack				Bufs_Refraction6.json
+ScarBygoneDaysRefraction_Panic	VolatileBuff	false	false	Stack				Bufs_Refraction6.json
+ScarBygoneDays_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p2.json
+ScarBygoneDays_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p2.json
+Scared	NonvolatileBuff	false	false	Stack	1			Bufs.json
+ScarletDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+ScarletDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+ScarletMothRodion	NonvolatileBuff	false	false	Stack	3			Bufs.json
+ScarletResistDown	VolatileResistBuff	false	false	Stack				Bufs.json
+ScarletResistUp	VolatileResistBuff	false	false	Stack				Bufs.json
+ScarletResultDown	VolatileBuff	false	false	Stack				Bufs.json
+ScarletResultUp	VolatileBuff	false	false	Stack				Bufs.json
+ScarletTakeDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+ScarletTakeDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+ScissorCutting	NonvolatileBuff	false	false	Stack	10			
+ScissorsMark	NonvolatileBuff	false	false	Stack	9			Bufs-a1c10p2.json
+ScratchesHurt	NonvolatileBuff	false	false	Stack	3			Bufs-exme.json
+ScratchesHurtID	NonvolatileBuff	false	false	Stack	3			Bufs.json
+SeaTerrorCell	NonvolatileBuff	false	false	Stack	5			Bufs-pilgrimage.json
+SelfCharge	NonvolatileBuff	false	false	Stack	20			Bufs.json
+SelfChargeAlly	NonvolatileBuff	false	false	Stack	20			Bufs.json
+SelfHarm_LowMorale				unknown				Bufs.json
+SelfHarm_Panic				unknown				Bufs.json
+SeniorCianjing	NonvolatileBuff	false	false	Stack	5			Bufs.json
+SeveredTendon	NonvolatileBuff	false	false	Stack	3			Bufs-a1c9p1.json
+SeveredTendonAlly	VolatileBuff	false	false	Stack	1			Bufs.json
+SewingKingMark	NonvolatileBuff	false	false	Stack	1			Bufs.json
+ShamrockDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+ShamrockDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+ShamrockResistDown	VolatileResistBuff	false	false	Stack				Bufs.json
+ShamrockResistUp	VolatileResistBuff	false	false	Stack				Bufs.json
+ShamrockResultDown	VolatileBuff	false	false	Stack				Bufs.json
+ShamrockResultUp	VolatileBuff	false	false	Stack				Bufs.json
+ShamrockTakeDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+ShamrockTakeDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+ShardOfUmbrella	VolatileBuff	false	false	Stack				Bufs.json
+ShareCharge	CumulativeStackReportBuff	false	false	Stack	999			Bufs.json
+SharpSensibility				unknown				Bufs-schema.json
+SheutFracture	NonvolatileBuff	false	false	Stack	10		SINKING	Bufs.json
+ShieldManagerCryingToad	NonvolatileBuff	false	false	Stack			SHIELD_MANAGER	Bufs.json
+Shin_IndexFingerYisang	NonvolatileBuff	false	false	Stack	1			Bufs.json
+Shin_Rien	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+SickBlackYarn	NonvolatileBuff	false	false	Stack	50			Bufs-a1c10p2.json
+SignAwakenSinclair	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+SignOfDespair	NonvolatileBuff	false	false	Stack	1			Bufs-walpu6.json
+SilverOpportunity	NonvolatileBuff	false	false	Stack	1			Bufs.json
+SingBulletSupport	TypoOnlyBuff	false	false	Stack	1			Bufs.json
+Sinking	SinBuff	true	true	Potency+Count			SIN,SINKING	Bufs.json
+SinkingBlack				unknown				Bufs-walpu4.json
+SinkingSurge	TypoOnlyBuff	false	false	Stack				Bufs.json
+SinkingVulnerable	VolatileBuff	false	false	Stack	10			Bufs.json
+SinkingWhite	SinkingWhite	true	false	Stack+Count	15	15	SINKING	Bufs-walpu4.json
+SipOfAlcohol	NonvolatileBuff	false	false	Stack	5			Bufs-a1c8p1.json
+SipOfAlcoholJin	NonvolatileBuff	false	false	Stack	5			Bufs-cultivation.json
+SisyphusAmber	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p1.json
+SisyphusAmethyst	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p1.json
+SisyphusDiamond	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+SisyphusEmerald	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p1.json
+SisyphusGold	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p1.json
+SisyphusOnyx	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+SisyphusRuby	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p1.json
+SisyphusSapphire	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+SisyphusTopaz	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p1.json
+SkillPowerUp	VolatileBuff	false	false	Stack				Bufs.json
+SlashDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+SlashDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+SlashResistDown	VolatileResistBuff	false	false	Stack				Bufs.json
+SlashResistUp	VolatileResistBuff	false	false	Stack				Bufs.json
+SlashResultDown	VolatileBuff	false	false	Stack				Bufs.json
+SlashResultUp	VolatileBuff	false	false	Stack				Bufs.json
+SlashTakeDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+SlashTakeDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+SlaveHunersPower	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-exme.json
+Smoke	CountableBuff	true	false	Stack+Count	10	5		Bufs-walpu5.json
+SnakePoisonJin	NonvolatileBuff	false	false	Stack	1			Bufs-cultivation.json
+SnakePoisonJinWeak	NonvolatileBuff	false	false	Stack	1			Bufs-cultivation.json
+SnakeStance	NonvolatileBuff	false	false	Stack	3			Bufs.json
+Snare	NonvolatileBuff	false	false	Stack	3			Bufs.json
+SnipingArrowMode	NonvolatileBuff	false	false	Stack	1			Bufs.json
+SojiAbiAgeFuture	VolatileBuff	false	false	Stack	20			Bufs-a1c9p3.json
+SojiAbiAgePast	VolatileBuff	false	false	Stack	20			Bufs-a1c9p3.json
+SojiAbiBuffFour	VolatileBuff	false	false	Stack	1			
+SojiAbiBuffOne	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+SojiAbiBuffThree	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+SojiAbiBuffTwo	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+SojiRyoshuEchoFuture	VolatileBuff	false	false	Stack	1			Bufs.json
+SojiRyoshuEchoPast	SojiRyoshuEchoPast	false	false	Stack	4			Bufs.json
+SojiRyoshuEntangle	OverlappingBuff	false	false	Stack	4			Bufs.json
+SojiRyoshuShin	NonvolatileBuff	false	false	Stack	1			Bufs.json
+SoundOfStorm	NonvolatileBuff	false	false	Stack	3			Bufs_Mirror8.json
+SpecimenTheRings	NonvolatileBuff	false	false	Stack	99			Bufs-a1c9p3.json
+SpreadingDye	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+SpreadingVoiceSecondPhase	NonvolatileBuff	false	false	Stack	100			Bufs-a1c10p3.json
+SpreadingVoiceThirdPhase	NonvolatileBuff	false	false	Stack	100			Bufs-a1c10p3.json
+StackFuture	NonvolatileBuff	false	false	Stack	30			Bufs_Refraction6.json
+StackFutureActivate	NonvolatileBuff	false	false	Stack	30			Bufs_Refraction6.json
+StackPast	NonvolatileBuff	false	false	Stack	30			Bufs_Refraction6.json
+StackPastActivate	NonvolatileBuff	false	false	Stack	30			Bufs_Refraction6.json
+StackPresent	NonvolatileBuff	false	false	Stack	30			Bufs_Refraction6.json
+StackPresentActivate	NonvolatileBuff	false	false	Stack	30			Bufs_Refraction6.json
+StackRienSpecialSkill	NonvolatileBuff	false	false	Stack	9			Bufs-a1c9p3.json
+StackYisangSpecialSkill	StackYisangSpecialSkill	false	false	Stack	9			Bufs.json
+StartXichun	NonvolatileBuff	false	false	Stack	6			Bufs.json
+StarvingBarberOne	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c7p1.json
+StarvingBarberTwo	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c7p1.json
+StarvingDolcineaOne	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c7p2.json
+StarvingDolcineaServant	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c7p2.json
+StarvingDonqui	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c7p3.json
+StarvingPriestOne	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c7p2.json
+StarvingPriestTwo	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c7p3.json
+StickCoinHeadAndTailToMaxPer				unknown				Bufs.json
+StickyDye	NonvolatileBuff	false	false	Stack	1			Bufs-a1c10p2.json
+StigmaWorkshopCelloCaseOne	NonvolatileBuff	false	false	Stack	30			Bufs.json
+StigmaWorkshopCelloCaseThree	NonvolatileBuff	false	false	Stack	30			Bufs.json
+StigmaWorkshopCelloCaseTwo	NonvolatileBuff	false	false	Stack	30			Bufs.json
+StigmaWorkshopHandStep1	NonvolatileBuff	false	false	Stack	30			Bufs.json
+StigmaWorkshopHandStep2	NonvolatileBuff	false	false	Stack	30			Bufs.json
+StigmaWorkshopHandStep3	NonvolatileBuff	false	false	Stack	30			Bufs.json
+Stressed	NonvolatileBuff	false	false	Stack	1			Bufs.json
+Strong_Chicken	NonvolatileBuff	false	false	Stack				Bufs.json
+StudySignSinclair	VolatileBuff	false	false	Stack	1			Bufs-cultivation.json
+StudyStatSinclair	TypoOnlyBuff	false	false	Stack				Bufs-cultivation.json
+StudyStatSinclair_A	NonvolatileBuff	false	false	Stack	1			Bufs-cultivation.json
+StudyStatSinclair_B	NonvolatileBuff	false	false	Stack	1			Bufs-cultivation.json
+StudyStatSinclair_C	NonvolatileBuff	false	false	Stack	1			Bufs-cultivation.json
+StudyStatSinclair_D	NonvolatileBuff	false	false	Stack	1			Bufs-cultivation.json
+StudyStatSinclair_E	NonvolatileBuff	false	false	Stack	1			Bufs-cultivation.json
+Suicide_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+Suicide_Panic	NonvolatileBuff	false	false	Stack				Bufs.json
+SuperCoin	TypoOnlyBuff	false	false	Stack				Bufs.json
+SupportAlly	TypoOnlyBuff	false	false	Stack				Bufs.json
+SupportEnemy	TypoOnlyBuff	false	false	Stack				Bufs.json
+SupportProtect	VolatileBuff	false	false	Stack	3		SUPPORTIVE_PROTECT	Bufs.json
+SupportProtectTypo	TypoOnlyBuff	false	false	Stack				Bufs.json
+SupremeEternalLife	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+SweeperA	NonvolatileBuff	false	false	Stack	5			Bufs-a1c9116.json
+SweeperB	NonvolatileBuff	false	false	Stack	5			Bufs-a1c9116.json
+SweeperC	NonvolatileBuff	false	false	Stack	5			Bufs-a1c9116.json
+SweeperSchema				unknown				Bufs-schema.json
+SweptAwayWei	NonvolatileBuff	false	false	Stack	10			Bufs-cultivation.json
+SwirlingBlood	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p3.json
+SwirlingBloodPersonality	VolatileBuff	false	false	Stack	50			Bufs.json
+Switch_Vibration	TypoOnlyBuff	false	false	Stack				Bufs.json
+Sword2ndTheRings	NonvolatileBuff	false	false	Stack	1			
+SwordCutwithTear	NonvolatileBuff	false	false	Stack	3			Bufs-walpu6.json
+SwordPlayOfTheHomeland	VolatileBuff	false	false	Stack				Bufs.json
+SwordPlayOfTheMemorial	VolatileBuff	false	false	Stack				Bufs.json
+SynergyActivationConditions_ForthMatchFlame				unknown				Bufs_Synergy.json
+TagGameBuff	NonvolatileBuff	false	false	Stack	3			Bufs_Refraction6.json
+TailoringTarget	NonvolatileBuff	false	false	Stack				Bufs-a1c10p2.json
+TakeBreath_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+TakeBreath_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+TakeHpHealIncrease	VolatileBuff	false	false	Stack	5			Bufs.json
+TakeHpHealReduce	VolatileBuff	false	false	Stack	5			Bufs.json
+TakePicture	TakePicture	false	false	Stack	1			Bufs-exme.json
+Talisman	NonvolatileBuff	false	false	Stack	6			Bufs.json
+TangleBlackYarn	NonvolatileBuff	false	false	Stack	30			Bufs-a1c10p2.json
+Target	VolatileBuff	false	false	Stack	1			Bufs.json
+Taunt				unknown				Bufs.json
+TcorpSpecialInvestigator	NonvolatileBuff	false	false	Stack	1			Bufs-tkt.json
+TeachersCommand	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p1.json
+TeachersPet_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p1.json
+TeachersPet_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p1.json
+TeachersPrey	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+TeachersPreyMirror	VolatileBuff	false	false	Stack	1			Bufs_Mirror7.json
+TeachersPreyRodion	VolatileBuff	false	false	Stack	1			Bufs.json
+Teaching	CumulativeStackReportBuff	false	false	Stack	3			Bufs-a1c8p2.json
+TensionUp	VolatileBuff	false	false	Stack	3			Bufs-walpu8.json
+TestWaitDocentRodion	NonvolatileBuff	false	false	Stack	2			Bufs.json
+TestWaitingMeursault	NonvolatileBuff	false	false	Stack	1			Bufs.json
+ThankyouDocentRodion	VolatileBuff	false	false	Stack	3			Bufs.json
+ThatIsRhythm	VolatileBuff	false	false	Stack	5			Bufs.json
+TheDrifter_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p1.json
+TheDrifter_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p1.json
+ThePowerOfLoveAndHate	UsedTurnReportSinBuff	true	true	Potency+Count		20	SIN,CHARGE	Bufs-walpu6.json
+TheUdjatOutis	NonvolatileBuff	false	false	Stack	2			Bufs.json
+ThirdTailor_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p2.json
+ThirdTailor_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p2.json
+Thirst	NonvolatileBuff	false	false	Stack				Bufs.json
+ThirstyRose	NonvolatileBuff	false	false	Stack	5			Bufs-a1c7p3.json
+Thorn	VolatileBuff	false	false	Stack	1			Bufs.json
+ThornNoose	NonvolatileBuff	false	false	Stack	3			Bufs-a1c7p3.json
+ThornyFall_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c7p2.json
+ThornyFall_Panic	VolatileBuff	false	false	Stack				Bufs-a1c7p2.json
+ThreadDye	NonvolatileBuff	false	false	Stack	3			Bufs-a1c10p2.json
+ThreeMirrorpartYiSang	VolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+ThundercloudFormation	NonvolatileBuff	false	false	Stack	5			Bufs_Refraction4.json
+TibiaPersonality	NonvolatileBuff	false	false	Stack	1			Bufs.json
+TickTockTickTock	NonvolatileBuff	false	false	Stack				Bufs-fools.json
+TiedRope	NonvolatileBuff	false	false	Stack	3			Bufs-exme.json
+TiedRopeHonglu	NonvolatileBuff	false	false	Stack	3			Bufs.json
+TiedWithRope	TiedWithRope	false	false	Stack	1			Bufs-exme.json
+TiedWithRopeID	NonVolatileWithCustomDesc	false	false	Stack	1			Bufs.json
+TimeAcceleration	VolatileBuff	false	false	Stack				Bufs-tkt.json
+TimeAccumulation	StaticNonvolatileBuff	false	false	Stack				Bufs-tkt.json
+TimeEntangleDesc	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+TimeEntangleFour	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+TimeEntangleOne	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+TimeEntangleThree	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+TimeEntangleTwo	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+TimeEntangleUnstable	NonvolatileBuff	false	false	Stack	10			Bufs-a1c9p3.json
+TimeGap	NonvolatileBuff	false	false	Stack	10			Bufs_Refraction6.json
+TimeGapAb	NonvolatileBuff	false	false	Stack	1600			Bufs-a1c9p2.json
+TimeKillerWatch	VolatileBuff	false	false	Stack	1			Bufs-tkt.json
+TimeRental	NonvolatileBuff	false	false	Stack				Bufs.json
+TimeRentalTwo	TimeRentalTwo	true	false	Stack+Count				Bufs-tkt.json
+TimeRentalTwoPersonality	TimeRentalTwoPersonality	true	false	Stack+Count				Bufs.json
+TimeRental_Re	NonvolatileBuff	false	false	Stack	3			Bufs_Refraction2.json
+TimeSuspend	TimeSuspend	true	false	Stack+Count				Bufs.json
+TimeToListenHonglu	NonvolatileBuff	false	false	Stack	2			Bufs.json
+TimesCoinValueDown				unknown				Bufs.json
+TimesCoinValueUp				unknown				Bufs.json
+TinyCarmilla	NonvolatileBuff	false	false	Stack	3			Bufs-a1c7p3.json
+Tiphereth_Heads	VolatileBuff	false	false	Stack	1			Bufs.json
+Tiphereth_Tails	VolatileBuff	false	false	Stack	1			Bufs.json
+Tipsiness	NonvolatileBuff	false	false	Stack	5			Bufs.json
+TipsinessRail	VolatileBuff	false	false	Stack	5			Bufs_Refraction2.json
+TouchBodyArt01	NonvolatileBuff	false	false	Stack	1			
+TrainTeamCaptain	NonvolatileBuff	false	false	Stack	1			Bufs-walpu4.json
+TransformSinclair	NonvolatileBuff	false	false	Stack	1			Bufs.json
+TransparentWingScales	Railway6PowderBuff	false	false	Stack	1			Bufs_Refraction6.json
+TransparentWingScalesExplain	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction6.json
+TraumaShield	NonvolatileBuff	false	false	Stack	2			Bufs-walpu6.json
+TrulyWeak	NonvolatileBuff	false	false	Stack	2			Bufs-a1c7p1.json
+UltraPrecisionTimeAcceleration	NonvolatileBuff	false	false	Stack	5			Bufs-tkt.json
+UncontrolledChargeAxe_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+UncontrolledChargeAxe_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+UnfairDistribution	VolatileBuff	false	false	Stack				Bufs-tkt.json
+UnfinishedDream	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p3.json
+UnfinishedDreamMirror	NonvolatileBuff	false	false	Stack	1			Bufs_Mirror6.json
+UnfinishedDreamSancho	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p1.json
+UnfinishedDreamSanchoMirror				unknown				Bufs_Mirror6.json
+UnfinishedDreamTwo	NonvolatileBuff	false	false	Stack	1			
+UnfinishedDreamTwoMirror	NonvolatileBuff	false	false	Stack	1			
+UninvitedGuest	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction4.json
+UninvitedGuestPersonality	RenewalTypeBuff	false	false	Stack	2			Bufs.json
+Unjust_Enrichment	NonvolatileBuff	false	false	Stack	4			Bufs.json
+UnlockBuffAlly_1	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+UnlockBuffAlly_2	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+UnlockBuffAlly_3	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+UnlockBuff_1	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+UnlockBuff_2	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+UnlockBuff_3	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+UnlockBuff_Base	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+UnlockBuff_Rien1	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+UnlockBuff_Rien2	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+UnlockBuff_Rien3	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+UnresolvedFeelings	NonvolatileBuff	false	false	Stack	30			Bufs-a1c10p1.json
+UnstableConnection	NonvolatileBuff	false	false	Stack	2			Bufs-a1c10p3.json
+UnstableFeeling	NonvolatileBuff	false	false	Stack	8			Bufs.json
+Unstable_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c6p1.json
+Unstable_Panic	VolatileBuff	false	false	Stack				Bufs-a1c6p1.json
+UnsteadyTheRings	NonvolatileBuff	false	false	Stack	3			Bufs-a1c9p1.json
+UnstoppableFunny	NonvolatileBuff	false	false	Stack	1			Bufs-a1c7p2.json
+UsedTooMuchPower	VolatileBuff	false	false	Stack	1			Bufs-walpu6.json
+VendettaMark	NonvolatileBuff	false	false	Stack	10			Bufs.json
+VengeanceBookHeathcliff	NonvolatileBuff	false	false	Stack	30			Bufs.json
+VengeanceBookSinclair	NonvolatileBuff	false	false	Stack	30			Bufs.json
+VengeanceBookSpider	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+Vengeance_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c6p2.json
+Vengeance_Panic	VolatileBuff	false	false	Stack				Bufs-a1c6p2.json
+VerEmergencyCandy	NonvolatileBuff	false	false	Stack	3			Bufs_Mirror6.json
+VerHunger	NonvolatileBuff	false	false	Stack	3			Bufs_Mirror6.json
+VerShiningFullness	NonvolatileBuff	false	false	Stack	1			Bufs_Mirror6.json
+VergiliusSin	NonvolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+Vespa_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p2.json
+Vespa_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p2.json
+Veteran_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+Veteran_Panic	VolatileBuff	false	false	Stack				Bufs-a1c9p3.json
+Vibration	SinBuff	true	true	Potency+Count			SIN,VIBRATION	Bufs.json
+VibrationAssimilation	VolatileBuff	false	false	Stack	1			Bufs.json
+VibrationBleeding	SinBuff	true	true	Potency+Count			SIN,VIBRATION,VIBRATION_CONVERTED	Bufs.json
+VibrationChain	SinBuff	true	true	Potency+Count			SIN,VIBRATION,VIBRATION_CONVERTED	Bufs-tkt.json
+VibrationChainPersonality	SinBuff	true	true	Potency+Count			SIN,VIBRATION	Bufs.json
+VibrationCollapse	SinBuff	true	true	Potency+Count			SIN,VIBRATION,VIBRATION_CONVERTED	Bufs.json
+VibrationContinue	SinBuff	true	true	Potency+Count			SIN,VIBRATION,VIBRATION_CONVERTED	Bufs.json
+VibrationCrack	SinBuff	true	true	Potency+Count			SIN,VIBRATION,VIBRATION_CONVERTED	Bufs.json
+VibrationDistribution	SinBuff	true	true	Potency+Count			SIN,VIBRATION,VIBRATION_CONVERTED	Bufs-tkt.json
+VibrationEcho	SinBuff	true	true	Potency+Count			SIN,VIBRATION,VIBRATION_CONVERTED	Bufs.json
+VibrationExplosion	TypoOnlyBuff	false	false	Stack				Bufs.json
+VibrationFocusing	SinBuff	true	true	Potency+Count			SIN,VIBRATION,VIBRATION_CONVERTED	Bufs-a1c10p3.json
+VibrationIgnition	SinBuff	true	true	Potency+Count			SIN,VIBRATION,VIBRATION_CONVERTED	Bufs-a1c8p3.json
+VibrationNesting	CollapsableSinBuff	true	true	Potency+Count			SIN,VIBRATION,VIBRATION_MERGED	Bufs-tkt.json
+VibrationResonance	NonvolatileBuff	false	false	Stack	2			Bufs-a1c10p2.json
+VibrationSpring	SinBuff	true	true	Potency+Count			SIN,VIBRATION,VIBRATION_CONVERTED	Bufs.json
+VillainMark	VolatileBuff	false	false	Stack	1			Bufs-walpu6.json
+VioletDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+VioletDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+VioletPeccatulumTwo	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction4.json
+VioletResistDown	VolatileResistBuff	false	false	Stack				Bufs.json
+VioletResistUp	VolatileResistBuff	false	false	Stack				Bufs.json
+VioletResultDown	VolatileBuff	false	false	Stack				Bufs.json
+VioletResultUp	VolatileBuff	false	false	Stack				Bufs.json
+VioletTakeDamageDown	VolatileBuff	false	false	Stack	10			Bufs.json
+VioletTakeDamageUp	VolatileBuff	false	false	Stack	10			Bufs.json
+VioletUnderstand	NonvolatileBuff	false	false	Stack	5			Bufs-walpu4.json
+Vulnerable	VolatileBuff	false	false	Stack	10			Bufs.json
+WOverCharge	VolatileBuff	false	false	Stack	1			Bufs.json
+WaitingXichun	NonvolatileBuff	false	false	Stack	3			Bufs.json
+WaitingforCommandMod	NonvolatileBuff	false	false	Stack	1			Bufs-pilgrimage.json
+WalpuTenBattleFieldKnow	NonvolatileBuff	false	false	Stack	4			Bufs-walpu10.json
+WalpuTenComboWedge	NonvolatileBuff	false	false	Stack	30			Bufs-walpu10.json
+WalpuTenHard	NonvolatileBuff	false	false	Stack	1			Bufs-walpu10.json
+WalpuTenWedgeMarkGold	NonvolatileBuff	false	false	Stack	5			Bufs-walpu10.json
+WalpuTenWedgeMarkSilver	NonvolatileBuff	false	false	Stack	5			Bufs-walpu10.json
+WalpuTenWedgeOffice	NonvolatileBuff	false	false	Stack	3			Bufs-walpu10.json
+WanderingFootsteps	TypoOnlyBuff	false	false	Stack				Bufs.json
+WanderingFootsteps_LowMorale	VolatileBuff	false	false	Stack				Bufs.json
+WanderingFootsteps_Main	ChangePanicTypeBuff	false	false	Stack				Bufs.json
+WanderingFootsteps_Panic	VolatileBuff	false	false	Stack				Bufs.json
+WanderingFootsteps_Sub	ChangePanicTypeBuff	false	false	Stack				Bufs.json
+Wariness	NonvolatileBuff	false	false	Stack	10			Bufs-a1c10p1.json
+WarinessHonglu	NonvolatileBuff	false	false	Stack	2			Bufs.json
+WaterPocket	NonvolatileBuff	false	false	Stack	3			Bufs.json
+WaveFoxUmbrella	NonvolatileBuff	false	false	Stack	6			Bufs_Refraction2.json
+WaveSinking	NonvolatileBuff	false	false	Stack	3			Bufs.json
+WaxWing_LowMorale	VolatileBuff	false	false	Stack				Bufs-walpu10.json
+WaxWing_Panic	VolatileBuff	false	false	Stack				Bufs-walpu10.json
+WeakWithering_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+WeakWithering_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p1.json
+Weak_Chicken	NonvolatileBuff	false	false	Stack				Bufs.json
+WeakenDOQ	NonvolatileBuff	false	false	Stack	1			Bufs-pilgrimage.json
+WeaknessAnalysis	VolatileBuff	false	false	Stack				Bufs.json
+WedgeMarkGreen	NonvolatileBuff	false	false	Stack	8			Bufs.json
+WedgeMarkYellow	NonvolatileBuff	false	false	Stack	8			Bufs.json
+WedgeOffice	VolatileBuff	false	false	Stack	3			Bufs.json
+WedgeOffice_LowMorale	VolatileBuff	false	false	Stack				Bufs-walpu10.json
+WedgeOffice_Panic	VolatileBuff	false	false	Stack				Bufs-walpu10.json
+WeighedMurderousIntend	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c9116.json
+WeighedMurderousIntendHard	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-night-clean-up-re.json
+WeightOfResponsibility_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c7p3.json
+WeightOfResponsibility_Panic	VolatileBuff	false	false	Stack				Bufs-a1c7p3.json
+Whistle_Courage	NonvolatileBuff	false	false	Stack				Bufs.json
+Whistle_Fear	NonvolatileBuff	false	false	Stack				Bufs.json
+WideAreaRampage	TypoOnlyBuff	false	false	Stack				Bufs.json
+WildHunt	NonvolatileBuff	false	false	Stack	1			Bufs.json
+WildernessSurvivalModule	NonvolatileBuff	false	false	Stack	1			Bufs-pilgrimage.json
+WillAwakenSinclair	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p3.json
+WindBlade	NonvolatileBuff	false	false	Stack	20			Bufs-exme.json
+WindBladeIshmael	NonvolatileBuff	false	false	Stack	20			Bufs.json
+WitheredWood_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+WitheredWood_Panic	VolatileBuff	false	false	Stack				Bufs-a1c8p2.json
+WornHeart	NonvolatileBuff	false	false	Stack	10			Bufs-a1c7p3.json
+WornHeartGreg	NonvolatileBuff	false	false	Stack	10			Bufs.json
+WornOutKnight	NonvolatileBuff	false	false	Stack	1			Bufs-walpu6.json
+WrappedCurseTag	NonvolatileBuff	false	false	Stack	10			Bufs.json
+WrappedCurseTagRe	NonvolatileBuff	false	false	Stack	9			Bufs_Refraction2.json
+YellowHarpoon	NonvolatileBuff	false	false	Stack	1			Bufs-a1c9p2.json
+YellowHarpoonSin	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c9p2.json
+YesdragonBurst	VolatileBuff	false	false	Stack	5			Bufs.json
+YesdragonNodie	NonvolatileBuff	false	false	Stack	1			Bufs.json
+YesdragonPower	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction6.json
+YesdragonScale	NonvolatileBuff	false	false	Stack	20			Bufs_Refraction6.json
+YesdragonSelf	NonvolatileBuff	false	false	Stack	20			Bufs.json
+YesdragonSelfRefraction	NonvolatileBuff	false	false	Stack	10			Bufs_Refraction6.json
+YesdragonWind	NonvolatileBuff	false	false	Stack	1			Bufs_Refraction6.json
+YisangParryGubo	NonvolatileBuff	false	false	Stack	1			Bufs-a1c8p3.json
+YisangWeapon01Hatchet	VolatileBuff	false	false	Stack	1			Bufs.json
+YisangWeapon02Stiletto	VolatileBuff	false	false	Stack	1			Bufs.json
+YisangWeapon03Greatsword	VolatileBuff	false	false	Stack	1			Bufs.json
+YisangWeapon04Rapier	VolatileBuff	false	false	Stack	1			Bufs.json
+YisangWeapon05Sledgehammer	VolatileBuff	false	false	Stack	1			Bufs.json
+YisangWeapon06Ultragreatsword	VolatileBuff	false	false	Stack	1			Bufs.json
+YisangWeapon07Lance	VolatileBuff	false	false	Stack	1			Bufs.json
+YisangWeapon08Chain	VolatileBuff	false	false	Stack	1			Bufs.json
+YisangWeapon09Scythe	VolatileBuff	false	false	Stack	1			Bufs.json
+Yummy_Lowmorale				unknown				Bufs-x1p1c1.json
+Yummy_Panic				unknown				Bufs-x1p1c1.json
+Yurodivy_LowMorale	VolatileBuff	false	false	Stack				Bufs-tkt.json
+Yurodivy_Panic	VolatileBuff	false	false	Stack				Bufs-tkt.json
+Zazen	NonvolatileBuff	false	false	Stack	108			Bufs.json
+ZiluDebuff	NonvolatileBuff	false	false	Stack	1		IGNORE_CHECED_CORRECTION_EXCLUSION	Bufs-a1c8p2.json
+targetDye_LowMorale	VolatileBuff	false	false	Stack				Bufs-a1c10p2.json
+targetDye_Panic	VolatileBuff	false	false	Stack				Bufs-a1c10p2.json
