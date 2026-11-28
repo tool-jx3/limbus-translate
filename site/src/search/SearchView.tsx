@@ -4,7 +4,7 @@ import { loadFile } from '../data'
 import { fileHref, searchHref } from '../route'
 import { LANGS } from '../settings'
 import { TmpText } from '../tmp/TmpText'
-import { LANG_ATTR, type FileSummary, type Index, type Lang, type Unit } from '../types'
+import { LANG_ATTR, type FileSummary, type Index, type Lang, type SearchLang, type Unit } from '../types'
 import { LANG_LABEL } from '../view/Cell'
 import { searchClient, type SearchClient } from './client'
 import type { Hit } from './engine'
@@ -14,10 +14,16 @@ const number = new Intl.NumberFormat('en-US')
 
 const LANG_NAME: Record<Lang, string> = { kr: '韓文', jp: '日文', en: '英文', zh: '繁體中文' }
 
+/** What the search can look in, in the order of the menu: the languages, then the ids. */
+const TARGETS: readonly { value: SearchLang; label: string }[] = [
+  ...LANGS.map((l) => ({ value: l, label: `${LANG_LABEL[l]} ${LANG_NAME[l]}` })),
+  { value: 'id', label: 'ID 項目 id' },
+]
+
 type Outcome = { key: string } & ({ status: 'done'; hits: Hit[]; total: number } | { status: 'error'; message: string })
 
 /** The outcome of searching `lang` for q; undefined while the search is on its way (and for an empty q, which is not searched). */
-function useSearch(client: SearchClient, q: string, lang: Lang, re: boolean, raw: boolean): Outcome | undefined {
+function useSearch(client: SearchClient, q: string, lang: SearchLang, re: boolean, raw: boolean): Outcome | undefined {
   const key = `${lang}\n${re ? 1 : 0}\n${raw ? 1 : 0}\n${q}`
   const [outcome, setOutcome] = useState<Outcome>()
   useEffect(() => {
@@ -91,8 +97,8 @@ function Marked({ text, ranges }: { text: string; ranges: Ranges }) {
 interface HitRowProps {
   path: string
   hit: Hit
-  /** The language that was searched. */
-  lang: Lang
+  /** The language that was searched, or 'id'. */
+  lang: SearchLang
   /** The strings are shown as they are, tags and all, as the hit was matched. */
   raw: boolean
   /** The units of the file; undefined while it loads. */
@@ -100,10 +106,14 @@ interface HitRowProps {
   failed: boolean
 }
 
-/** One hit: the string that holds the query, marked, and the KR and the TW of the same unit. */
+/**
+ * One hit: the string that holds the query, marked, and the KR and the TW of
+ * the same unit. An id hit is the id of the element, marked, over the KR and the
+ * TW of the first string of the element that is searched.
+ */
 function HitRow({ path, hit, lang, raw, units, failed }: HitRowProps) {
   const unit = units?.get(hit.ptr)
-  const shown: Lang[] = lang === 'kr' || lang === 'zh' ? ['kr', 'zh'] : ['kr', lang, 'zh']
+  const shown: Lang[] = lang === 'kr' || lang === 'zh' || lang === 'id' ? ['kr', 'zh'] : ['kr', lang, 'zh']
   // The field of the unit, once the file is in; until then (and where it cannot be loaded) the last segment of the pointer.
   // For a string in a list that is a number, which says nothing, and the field is the name of the list.
   const field = unit?.f ?? hit.ptr.slice(hit.ptr.lastIndexOf('/') + 1)
@@ -113,6 +123,14 @@ function HitRow({ path, hit, lang, raw, units, failed }: HitRowProps) {
         <span class="hit-field" title={hit.ptr}>
           {field}
         </span>
+        {lang === 'id' && (
+          <div class="hit-line hit-id is-hit" data-lang="id">
+            <span class="hit-lang">ID</span>
+            <span class="hit-text">
+              <Marked text={hit.text} ranges={hit.ranges} />
+            </span>
+          </div>
+        )}
         {shown.map((l) => {
           const found = l === lang
           let body: ComponentChildren
@@ -139,7 +157,7 @@ function HitRow({ path, hit, lang, raw, units, failed }: HitRowProps) {
 interface GroupProps {
   summary: FileSummary
   hits: Hit[]
-  lang: Lang
+  lang: SearchLang
   raw: boolean
 }
 
@@ -181,8 +199,8 @@ function groupByFile(hits: Hit[], index: Index): { summary: FileSummary; hits: H
 
 export interface SearchViewProps {
   q: string
-  /** The language searched. */
-  lang: Lang
+  /** The language searched, or 'id': the ids of the dataList elements. */
+  lang: SearchLang
   /** Take q as a regular expression. */
   re: boolean
   /** Match and show the strings with their tags, as the raw-tag switch of the header shows them. */
@@ -196,7 +214,7 @@ export interface SearchViewProps {
 export function SearchView({ q, lang, re, raw = false, index, client = searchClient }: SearchViewProps) {
   const outcome = useSearch(client, q, lang, re, raw)
   const groups = useMemo(() => (outcome?.status === 'done' ? groupByFile(outcome.hits, index) : []), [outcome, index])
-  const go = (nextLang: Lang, nextRe: boolean) => {
+  const go = (nextLang: SearchLang, nextRe: boolean) => {
     location.hash = searchHref(q, nextLang, nextRe)
   }
 
@@ -228,10 +246,10 @@ export function SearchView({ q, lang, re, raw = false, index, client = searchCli
       <div class="search-opts">
         <label>
           <span>搜尋語言</span>
-          <select name="lang" value={lang} onChange={(e) => go(e.currentTarget.value as Lang, re)}>
-            {LANGS.map((l) => (
-              <option key={l} value={l}>
-                {LANG_LABEL[l]} {LANG_NAME[l]}
+          <select name="lang" value={lang} onChange={(e) => go(e.currentTarget.value as SearchLang, re)}>
+            {TARGETS.map((t) => (
+              <option key={t.value} value={t.value}>
+                {t.label}
               </option>
             ))}
           </select>
@@ -241,6 +259,12 @@ export function SearchView({ q, lang, re, raw = false, index, client = searchCli
           <span>正規表示式</span>
         </label>
       </div>
+      {lang === 'id' && (
+        <p class="search-hint">
+          搜尋 <code>dataList</code> 每個項目的 <code>id</code>（狀態的 <code>Smoke</code>、技能的 <code>1010501</code> 這類），每個項目一筆，顯示它的第一個字串。要完全相同的 id 請勾正規表示式，寫成{' '}
+          <code>^Smoke$</code>。
+        </p>
+      )}
       {outcome?.status === 'error' ? (
         <div class="notice" role="alert">
           <p>{outcome.message}</p>

@@ -113,7 +113,7 @@ func TestExportWritesSpecLayout(t *testing.T) {
 		"files/Skills.json", "files/StoryData/S10.json", "files/StoryData/S2.json",
 		"glossary/index.json", "gold.json", "index.json", "meta.json", "names.json",
 		"review/notes.json", "review/scope.json", "review/suggestions.json", "review/todo.json", "review/warnings.json",
-		"search/en.json", "search/jp.json", "search/keys.json", "search/kr.json", "search/zh.json",
+		"search/en.json", "search/id.json", "search/jp.json", "search/keys.json", "search/kr.json", "search/zh.json",
 	}
 	if got := listFiles(t, out); !slices.Equal(got, want) {
 		t.Fatalf("files =\n%v\nwant\n%v", got, want)
@@ -437,8 +437,8 @@ func TestExportClearsOutDir(t *testing.T) {
 			t.Errorf("%s is still there (%v)", rel, err)
 		}
 	}
-	if got := len(listFiles(t, out)); got != 18 {
-		t.Errorf("%d files, want the 18 of the layout", got)
+	if got := len(listFiles(t, out)); got != 19 {
+		t.Errorf("%d files, want the 19 of the layout", got)
 	}
 }
 
@@ -806,5 +806,56 @@ func TestExportWritesGold(t *testing.T) {
 	}
 	if got.Report.Total.Sampled != 4 || got.Report.Total.Stale != 2 || got.Report.Total.Correct != 3 {
 		t.Errorf("report total = %+v", got.Report.Total)
+	}
+}
+
+// TestExportSearchIDs: search/id.json gives the id of each dataList element,
+// a number id as written and a string id as it is, on the first searched unit
+// of the element only; a string outside dataList has none.
+func TestExportSearchIDs(t *testing.T) {
+	in := exportInputs(t)
+	const buffs = "Bufs.json"
+	in.KR = writePack(t, "KR_", map[string]string{
+		"StoryData/S10.json": `{"dataList":[{"id":1,"teller":"가","content":"셋 <color=#f8c200>& 넷</color>"}]}`,
+		"StoryData/S2.json":  `{"dataList":[{"id":1,"teller":"가","content":"하나"},{"id":2.50,"teller":"나","content":"둘"}]}`,
+		"Skills.json":        `{"dataList":[{"id":1,"name":"기술","model":"M1"}]}`,
+		buffs:                `{"title":"제목","dataList":[{"id":"Smoke","name":"연기","desc":"설명"},{"name":"이름"}]}`,
+	})
+	in.ZH = writePack(t, "", map[string]string{
+		"StoryData/S10.json": `{"dataList":[{"id":1,"teller":"甲","content":"三 <color=#f8c200>& 四</color>"}]}`,
+		"StoryData/S2.json":  `{"dataList":[{"id":1,"teller":"甲","content":"一"},{"id":2.50,"teller":"乙","content":"二"}]}`,
+		"Skills.json":        `{"dataList":[{"id":1,"name":"技能","model":"M1"}]}`,
+		buffs:                `{"title":"標題","dataList":[{"id":"Smoke","name":"煙霧","desc":"說明"},{"name":"名字"}]}`,
+	})
+	in.Records[buffs+"|/dataList/0/id"] = store.Record{ZH: "Smoke", Origin: store.OriginCopy}
+	out := filepath.Join(t.TempDir(), "data")
+	if _, err := Export(in, Meta{}, out); err != nil {
+		t.Fatal(err)
+	}
+	var idx Index
+	readJSON(t, out, "index.json", &idx)
+	var keys [][]any
+	readJSON(t, out, "search/keys.json", &keys)
+	var ids []string
+	readJSON(t, out, "search/id.json", &ids)
+	if len(ids) != len(keys) {
+		t.Fatalf("id.json has %d strings, keys.json %d entries", len(ids), len(keys))
+	}
+	var got []string
+	for n, key := range keys {
+		if ids[n] != "" {
+			got = append(got, idx.Files[int(key[0].(float64))].Path+key[1].(string)+"="+ids[n])
+		}
+	}
+	want := []string{
+		"StoryData/S2.json/dataList/0/teller=1", "StoryData/S2.json/dataList/1/teller=2.50",
+		"StoryData/S10.json/dataList/0/teller=1",
+		"Bufs.json/dataList/0/name=Smoke",
+		"Skills.json/dataList/0/name=1",
+	}
+	slices.Sort(got)
+	slices.Sort(want)
+	if !slices.Equal(got, want) {
+		t.Errorf("ids on\n%v\nwant\n%v", got, want)
 	}
 }

@@ -4,7 +4,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { clearDataCache } from '../data'
 import { fileHref } from '../route'
 import { fixture, fixtureFetch, runEffectsAtOnce } from '../testdata'
-import type { Index, Lang } from '../types'
+import type { Index, SearchLang } from '../types'
 import { createSearchClient, type SearchClient } from './client'
 import { LIMIT, type Reply } from './engine'
 import { SearchView } from './SearchView'
@@ -48,7 +48,7 @@ afterEach(() => {
 })
 
 interface Options {
-  lang?: Lang
+  lang?: SearchLang
   re?: boolean
   raw?: boolean
   client?: SearchClient
@@ -115,6 +115,29 @@ describe('SearchView', () => {
     const zh = await search('警告', { lang: 'zh' })
     expect([...zh.querySelectorAll('.hit-line')].map((l) => l.getAttribute('data-lang'))).toEqual(['kr', 'zh'])
     expect(zh.querySelector('.hit-line.is-hit')?.getAttribute('data-lang')).toBe('zh')
+  })
+
+  it('finds the id of a dataList element, once, with the KR and the TW of its first string', async () => {
+    const el = await search('10299', { lang: 'id' })
+    expect(text(el.querySelector('.search-status'))).toContain('共 3 筆')
+    expect(text(el.querySelector('.search-hint'))).toContain('^Smoke$')
+    expect([...el.querySelectorAll('.hit-link')].map((a) => a.getAttribute('href'))).toEqual([
+      fileHref(SKILLS, '/dataList/0/levelList/0/name'),
+      fileHref(SKILLS, '/dataList/1/levelList/0/name'),
+      fileHref(SKILLS, '/dataList/2/levelList/0/coinlist/0/coindescs/1/desc'),
+    ])
+    const lines = [...(el.querySelector('.hit')?.querySelectorAll('.hit-line') ?? [])]
+    expect(lines.map((l) => l.getAttribute('data-lang'))).toEqual(['id', 'kr', 'zh'])
+    expect(lines[0]?.classList.contains('is-hit')).toBe(true)
+    expect(text(lines[0]?.querySelector('.hit-text'))).toBe('1029901')
+    expect(lines[0]?.querySelector('mark')?.textContent).toBe('10299')
+    await vi.waitFor(() => expect(text(lines[1]?.querySelector('.hit-text'))).toBe('시험용 베기'))
+    expect(fetched()).toContain('search/id.json')
+  })
+
+  it('finds a whole id by regular expression', async () => {
+    const el = await search('^1$', { lang: 'id', re: true })
+    expect([...el.querySelectorAll('.hit-link')].map((a) => a.getAttribute('href'))).toEqual([fileHref(STORY, '/dataList/0/place')])
   })
 
   it('shows the hit before its file has come in', async () => {
@@ -346,6 +369,7 @@ describe('SearchView', () => {
       ['jp', 'JP 日文'],
       ['en', 'EN 英文'],
       ['zh', 'TW 繁體中文'],
+      ['id', 'ID 項目 id'],
     ])
     expect(select?.value).toBe('zh')
     act(() => {

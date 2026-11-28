@@ -22,6 +22,7 @@ describe('parseHash', () => {
   it('reads a search', () => {
     expect(parseHash('#/s?q=%E5%BE%9E&lang=zh&re=1')).toEqual({ kind: 'search', q: '從', lang: 'zh', re: true })
     expect(parseHash('#/s?q=cinq&lang=en')).toEqual({ kind: 'search', q: 'cinq', lang: 'en', re: false })
+    expect(parseHash('#/s?q=Smoke&lang=id')).toEqual({ kind: 'search', q: 'Smoke', lang: 'id', re: false })
   })
 
   it('falls back to zh and substring for what a search link gets wrong', () => {

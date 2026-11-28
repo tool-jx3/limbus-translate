@@ -107,6 +107,9 @@ export type Origin = 'paratranz' | 'claude' | 'human' | 'copy' | 'fallback' | 's
 /** The four languages of a unit; zh is the TW text. */
 export type Lang = 'kr' | 'jp' | 'en' | 'zh'
 
+/** What a full-text search looks in: the strings of a language, or the ids of the dataList elements (search/id.json). */
+export type SearchLang = Lang | 'id'
+
 /** One string of a file in the four languages. */
 export interface Unit {
   /** JSON pointer. */
