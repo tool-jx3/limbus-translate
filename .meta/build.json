@@ -1,8 +1,8 @@
 {
   "raw_tag": "raw-20261126",
   "raw_token": "l20261126_CyAvkL3PNEtM8xcoews6",
-  "rules_commit": "89d320c43bc8bde14543c165ad660f56f6b872e2",
-  "built_at": "2026-11-27T08:23:30Z",
+  "rules_commit": "ed429164e1d309e1301f2cd4be487da3ce19e9fa",
+  "built_at": "2026-11-28T23:46:09Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
@@ -10,15 +10,15 @@
   },
   "notes_seen": 1149,
   "zips": {
-    "zh-TW_complete_raw-20261126.zip": "c84f3f814187ced3a6e10b0c0339376b294d011573384c38b7d57ec5af25ea08",
-    "zh-TW_text_raw-20261126.zip": "0c3370b5bd5da43e376ce8e6c1169747cf981bae4e8e463c55206d2b9d20cfdb"
+    "zh-TW_complete_raw-20261126.zip": "d3987f615531af4d467cc536dfa6127b02c661b93da4382708c3af66c2962714",
+    "zh-TW_text_raw-20261126.zip": "f7a106373b040c79c1f166eae63de51c9c41584c1a563d3e4feb16626265a4f7"
   },
   "report": {
     "origins": {
-      "claude": 21779,
+      "claude": 21765,
       "copy": 93572,
-      "human": 423,
-      "paratranz": 163787
+      "human": 455,
+      "paratranz": 163769
     },
     "pending": 0,
     "needs_review": 0,
@@ -567,12 +567,12 @@
       }
     ],
     "notes": [],
-    "new_translated": 1942,
+    "new_translated": 1928,
     "shown": {
-      "claude": 21779,
+      "claude": 21765,
       "copy": 93572,
-      "human": 423,
-      "paratranz": 163787
+      "human": 455,
+      "paratranz": 163769
     },
     "misaligned": [
       {
@@ -6022,7 +6022,7 @@
       "kr": "[CanDuelGuard]\n[StartBattle] 다음 턴에 [SnakeStance] 3 얻음\n<style=\"highlight\">[WhenUse] 자신의 [Breath]이 10 이상이면, 코인 위력 +1</style>",
       "zh": [
         "[CanDuelGuard]\n[StartBattle] 使自身在下回合獲得3層 [SnakeStance]\n<style=\"highlight\">[WhenUse] 若自身的 [Breath] 強度不低於10級，則使硬幣威力+1</style>",
-        "[CanDuelGuard] \n[StartBattle] 下回合使自身獲得3層 [SnakeStance]\n<style=\"highlight\">[WhenUse] 若自身帶有的 [Breath] 層數不低於10層，則使硬幣威力+1</style>"
+        "[CanDuelGuard] \n[StartBattle] 下回合使自身獲得3層 [SnakeStance]\n<style=\"highlight\">[WhenUse] 若自身帶有的 [Breath] 強度不低於10級，則使硬幣威力+1</style>"
       ],
       "keys": [
         "Skills_personality-09.json|/dataList/25/levelList/1/desc",
@@ -6543,7 +6543,7 @@
       "field": "desc",
       "kr": "[OnSucceedAttack] [Laceration] 횟수 3, [Burst] 횟수 3 증가",
       "zh": [
-        "[OnSucceedAttack] 使目標增加3層 [Laceration] 與3回 [Burst]",
+        "[OnSucceedAttack] 使目標增加3回 [Laceration] 與3回 [Burst]",
         "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度與3回 [Burst]"
       ],
       "keys": [
@@ -8649,7 +8649,7 @@
       "field": "simpleDesc",
       "kr": "다음 턴 시작 시 [Charge] 횟수 3 증가",
       "zh": [
-        "下回合開始時獲得3層 [Charge]",
+        "下回合開始時獲得3回 [Charge]",
         "下回合開始時獲得3回 [Charge] "
       ],
       "keys": [

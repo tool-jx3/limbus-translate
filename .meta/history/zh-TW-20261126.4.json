@@ -1,0 +1,650 @@
+{
+  "tag": "zh-TW-20261126.4",
+  "prev_tag": "zh-TW-20261126.3",
+  "released_at": "2026-11-28T23:46:47Z",
+  "prev_released_at": "2026-11-27T08:24:15Z",
+  "raw_tag": "raw-20261126",
+  "prev_raw_tag": "raw-20261126",
+  "rules_commit": "ed429164e1d309e1301f2cd4be487da3ce19e9fa",
+  "prev_rules_commit": "89d320c43bc8bde14543c165ad660f56f6b872e2",
+  "counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 32
+  },
+  "copy_counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 0
+  },
+  "other_files": [],
+  "entries": [
+    {
+      "file": "EGOgift_MirrorDungeon-EventTheme_2.json",
+      "field": "desc",
+      "ptr": "/dataList/39/desc",
+      "kind": "zh-changed",
+      "new_kr": "[Burst]을 보유한 적이 아군으로부터 [Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬(E.G.O 스킬 포함)로 적중받아 [Burst]이 3회 발동할 때마다 다음 턴에 [AttackDown] 2 얻음 (적 별로 턴 당 3회, 환상체일 경우 부위별로 계산)\n\n[Burst] 횟수를 부여하는 기본 공격 스킬로 적 처치 시, 사망한 대상이 보유한 남은 [Burst] 횟수를 다음 턴에 무작위 적에게 부여 (턴 당 2회).",
+      "old_zh": "帶有 [Burst] 的敵方單位因受到友方單位增加 [Burst] 強度或 [Burst] 回數的攻擊技能(包括E.G.O技能)的攻擊而觸發 [Burst] 3次時，下回合對該敵方單位施加2回 [AttackDown] (每回合每名敵方單位最多3次，若是異想體則改為每個部位)\n\n透過增加 [Burst] 回數的基礎攻擊技能擊殺敵方單位時，下回合將陣亡單位的 [Burst] 回數隨機施加給1名敵方單位(每回合最多2次)",
+      "new_zh": "帶有 [Burst] 的敵方單位因受到友方單位增加 [Burst] 強度或 [Burst] 回數的攻擊技能(包括E.G.O技能)的攻擊而觸發 [Burst] 3次時，下回合對該敵方單位施加2層 [AttackDown] (每回合每名敵方單位最多3次，若是異想體則改為每個部位)\n\n透過增加 [Burst] 回數的基礎攻擊技能擊殺敵方單位時，下回合將陣亡單位的 [Burst] 回數隨機施加給1名敵方單位(每回合最多2次)",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），[AttackDown] 只有層數，KR「[AttackDown] 2 얻음」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "EGOgift_MirrorDungeon.json",
+      "field": "simpleDesc",
+      "ptr": "/dataList/116/simpleDesc/1/simpleDesc",
+      "kind": "zh-changed",
+      "new_kr": "([Burst] 위력 x [Burst] 횟수)만큼 탐식 체력 피해, 대상의 [Burst] 횟수 1 감소",
+      "old_zh": "造成( [Burst] 強度 × [Burst] 層數)的暴食傷害並使目標減少1回 [Burst]",
+      "new_zh": "造成( [Burst] 強度 × [Burst] 回數)的暴食傷害並使目標減少1回 [Burst]",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），KR「[Burst] 횟수」是回數。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "EGOgift_MirrorDungeon.json",
+      "field": "desc",
+      "ptr": "/dataList/120/desc",
+      "kind": "zh-changed",
+      "new_kr": "턴 종료 시, [Charge] 횟수와 특수 충전을 합하여 7 이상 보유한 아군이 다음 턴에 <style=\"upgradeHighlight\">[Agility] 2 얻음.</style>\n\n우울 속성 공격 스킬을 보유한 아군의 경우, 효과가 강화되어 다음 턴에 <style=\"upgradeHighlight\">[Agility] 3</style>, [ResultEnhancement] 1 얻음.",
+      "old_zh": "回合結束時， [Charge] 與特殊充能回數之和不低於7回的友方單位在下回合<style=\"upgradeHighlight\">獲得2回 [Agility] 。</style>\n\n若該友方單位擁有憂鬱攻擊技能，則改為<style=\"upgradeHighlight\">獲得3層 [Agility] </style>與1層 [ResultEnhancement] 。",
+      "new_zh": "回合結束時， [Charge] 與特殊充能回數之和不低於7回的友方單位在下回合<style=\"upgradeHighlight\">獲得2層 [Agility] 。</style>\n\n若該友方單位擁有憂鬱攻擊技能，則改為<style=\"upgradeHighlight\">獲得3層 [Agility] </style>與1層 [ResultEnhancement] 。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），[Agility] 只有層數，KR「[Agility] 2 얻음」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "EGOgift_MirrorDungeon.json",
+      "field": "simpleDesc",
+      "ptr": "/dataList/234/simpleDesc/1/simpleDesc",
+      "kind": "zh-changed",
+      "new_kr": "E.G.O 등급에 비례하여 [Burst] 횟수를 추가로 부여하고 피해량 +(사용한 E.G.O 자원 종류의 수x15)% (ZAYIN의 경우 2, 등급이 오를수록 +1)",
+      "old_zh": "根據E.G.O等級，相應額外對目標施加 [Burst] 層數(ZAYIN施加2回，等級每提升1級，額外施加1回)並使造成的傷害+(消耗的罪孽碎片種類數×15)%",
+      "new_zh": "根據E.G.O等級，相應額外對目標施加 [Burst] 回數(ZAYIN施加2回，等級每提升1級，額外施加1回)並使造成的傷害+(消耗的罪孽碎片種類數×15)%",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），KR「[Burst] 횟수」是回數。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "EGOgift_MirrorDungeon.json",
+      "field": "desc",
+      "ptr": "/dataList/244/desc",
+      "kind": "zh-changed",
+      "new_kr": "[Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하거나 획득하는 기본 공격 스킬을 사용하여 적에게 적중 시, 대상이 보유한 [Sinking] 효과(특수 침잠을 포함)를 발동시킬 때마다 턴 종료 시 자신의 정신력 3 회복 (인격 별로 턴 당 2회).\n\n턴 시작 시 정신력이 45일 경우 효과가 변경되어, 기본 공격 스킬을 사용하여 적중 시 대상이 보유한 [Sinking] 효과(특수 침잠을 포함)를 발동시킬 때마다 대상 적에게 [Sinking] 횟수 2 부여 (인격 별로 턴 당 2회)",
+      "old_zh": "使用增加 [Sinking] 強度、[Sinking] 層數或施加特殊沉淪(包括使自身增加或對自身施加)的基礎攻擊技能命中敵方單位時，每觸發1次目標的 [Sinking] 效果(包括特殊沉淪)，在回合結束時，使自身恢復3點理智值(每回合每名友方單位最多2次)\n\n若該友方單位在回合開始時理智值為45點，則改為使用基礎攻擊技能命中敵方單位並觸發目標的 [Sinking] 效果(包括特殊沉淪)時，使目標增加2回 [Sinking] (每回合每名友方單位最多2次)",
+      "new_zh": "使用增加 [Sinking] 強度、[Sinking] 回數或施加特殊沉淪(包括使自身增加或對自身施加)的基礎攻擊技能命中敵方單位時，每觸發1次目標的 [Sinking] 效果(包括特殊沉淪)，在回合結束時，使自身恢復3點理智值(每回合每名友方單位最多2次)\n\n若該友方單位在回合開始時理智值為45點，則改為使用基礎攻擊技能命中敵方單位並觸發目標的 [Sinking] 效果(包括特殊沉淪)時，使目標增加2回 [Sinking] (每回合每名友方單位最多2次)",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），KR「[Sinking] 횟수」是回數。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "EGOgift_MirrorDungeon.json",
+      "field": "simpleDesc",
+      "ptr": "/dataList/245/simpleDesc/1/simpleDesc",
+      "kind": "zh-changed",
+      "new_kr": "조건 만족시, 공격 시작 전에 [Sinking] 횟수를 추가로 부여(ZAYIN의 경우 2, 등급이 오를수록 +1)하고 피해량 +(E.G.O 스킬 사용 시 소모한 정신력x2.5)%",
+      "old_zh": "滿足條件時，攻擊前額外對目標施加 [Sinking] 層數(ZAYIN施加2回，等級每提升1級，額外施加1回)並使該技能造成的傷害+(使用該E.G.O技能時消耗的理智值×2.5)%",
+      "new_zh": "滿足條件時，攻擊前額外對目標施加 [Sinking] 回數(ZAYIN施加2回，等級每提升1級，額外施加1回)並使該技能造成的傷害+(使用該E.G.O技能時消耗的理智值×2.5)%",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），KR「[Sinking] 횟수」是回數。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "EGOgift_MirrorDungeon.json",
+      "field": "simpleDesc",
+      "ptr": "/dataList/257/simpleDesc/0/simpleDesc",
+      "kind": "zh-changed",
+      "new_kr": "다음 턴 시작 시 [Charge] 횟수 3 증가",
+      "old_zh": "下回合開始時獲得3層 [Charge]",
+      "new_zh": "下回合開始時獲得3回 [Charge]",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），KR「[Charge] 횟수 3 증가」是回數。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/257/content",
+      "kind": "zh-changed",
+      "new_kr": "진행 중인 도상구축을 그대로 두고 로비로 나가시겠습니까?\n입장 화면의 '이어하기'로 돌아올 수 있습니다.",
+      "old_zh": "要保留進行中的圖式構築，回到大廳嗎？\n可以從入場畫面的「繼續」回來。",
+      "new_zh": "要保留進行中的圖式構築，回到大廳嗎？\n可以從入場畫面的「繼續遊戲」回來。",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：指的是入場畫面的「이어하기」按鈕，按鈕文字是「繼續遊戲」（limtochess_entrance_continue）。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/500/content",
+      "kind": "zh-changed",
+      "new_kr": "골목 파수견·포레그",
+      "old_zh": "後巷看門犬．四腳",
+      "new_zh": "巷弄惡犬．四腳",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：戰前簡報顯示的敵人名稱是「巷弄惡犬」「四腳」（Enemies 8032、1482），詞彙表 골목파수견 → 巷弄惡犬。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/545/content",
+      "kind": "zh-changed",
+      "new_kr": "흑수 - 오 필두 이상 + 가주 후보 이스마엘",
+      "old_zh": "黑獸-午 筆頭 李箱 + 家主候選人 以實瑪利",
+      "new_zh": "黑獸 - 午 筆頭 李箱 + 家主候選人 以實瑪利",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：協同組合名稱要和成員人格稱號「黑獸 - 午 筆頭」一致。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/555/content",
+      "kind": "zh-changed",
+      "new_kr": "거미집 약지",
+      "old_zh": "蜘蛛巢 無名指",
+      "new_zh": "蜘蛛巢 環指",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：協同組合名稱是成員人格稱號的共同部分，成員稱號是「蜘蛛巢 環指 父輩」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/557/content",
+      "kind": "zh-changed",
+      "new_kr": "약지 야수파",
+      "old_zh": "無名指 野獸派",
+      "new_zh": "環指 野獸派",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：協同組合名稱是成員人格稱號的共同部分，成員稱號是「環指 野獸派 導覽員」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/588/content",
+      "kind": "zh-changed",
+      "new_kr": "료.고.파",
+      "old_zh": "R.B.",
+      "new_zh": "良．派",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：協同組合名稱是成員人格稱號的共同部分，成員稱號是「良．派 幫廚／廚師長」，所屬名稱（UnitKeyword）也是「良．派」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/689/content",
+      "kind": "zh-changed",
+      "new_kr": "진행 중인 데이터가 확인되었습니다. 이어하기로 진행해 주세요.",
+      "old_zh": "偵測到進行中的資料。請從「繼續」進行。",
+      "new_zh": "偵測到進行中的資料。請從「繼續遊戲」進行。",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：指的是入場畫面的「이어하기」按鈕，按鈕文字是「繼續遊戲」（limtochess_entrance_continue）。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/930/content",
+      "kind": "zh-changed",
+      "new_kr": "사완이 없고 다음 턴에 얻을 예정도 없을 때, 스킬 1을 사용할 차례에 수비 사용",
+      "old_zh": "沒有巳腕且下回合也不會獲得時，在輪到使用技能1時使用防守",
+      "new_zh": "沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用防守",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：사완 = SnakeStance「巳臂」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/938/content",
+      "kind": "zh-changed",
+      "new_kr": "사완이 없고 다음 턴에 얻을 예정도 없을 때, 스킬 1을 사용할 차례에 수비 사용",
+      "old_zh": "沒有巳腕且下回合也不會獲得時，在輪到使用技能1時使用防守",
+      "new_zh": "沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用防守",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：사완 = SnakeStance「巳臂」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/947/content",
+      "kind": "zh-changed",
+      "new_kr": "혈찬이 10 이상이고 경혈이 10 미만이며 체력이 60% 이상일 때, 스킬 1을 사용할 차례에 수비 사용",
+      "old_zh": "血餐不低於10、硬血低於10，且體力不低於60%時，在輪到使用技能1時使用防守",
+      "new_zh": "血宴不低於10、硬血低於10，且體力不低於60%時，在輪到使用技能1時使用防守",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：혈찬 = BloodDinner「血宴」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/957/content",
+      "kind": "zh-changed",
+      "new_kr": "체력 40% 미만이고 혈찬이 있으면 수비 사용. 그 외에는 닳아버린 마음이 3 미만이고 출혈 비용을 낸 뒤 체력이 60% 이상이면 스킬 1을 사용할 차례에 수비 사용",
+      "old_zh": "體力低於40%且有血餐時，使用防守。除此之外，若磨滅的心低於3，且支付流血代價後體力不低於60%，則在輪到使用技能1時使用防守",
+      "new_zh": "體力低於40%且有血宴時，使用防守。除此之外，若磨滅的心低於3，且支付流血代價後體力不低於60%，則在輪到使用技能1時使用防守",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：혈찬 = BloodDinner「血宴」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/958/content",
+      "kind": "zh-changed",
+      "new_kr": "램프가 8 미만이고 체력 비용을 낸 뒤 체력이 60% 이상일 때, 스킬 1을 사용할 차례에 수비 사용",
+      "old_zh": "燈低於8，且支付體力代價後體力不低於60%時，在輪到使用技能1時使用防守",
+      "new_zh": "目燈低於8，且支付體力代價後體力不低於60%時，在輪到使用技能1時使用防守",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：램프 = LanternHohenheimBigBird「目燈」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/968/content",
+      "kind": "zh-changed",
+      "new_kr": "공격받을 때, 반격으로 얻을 적안 또는 참회가 7 미만이면 수비 사용",
+      "old_zh": "受到攻擊時，若透過反擊可獲得的赤眼或懺悔低於7，則使用防守",
+      "new_zh": "受到攻擊時，若透過反擊可獲得的赤瞳或懺悔低於7，則使用防守",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：적안 = RedEyeFirst「赤瞳」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1003/content",
+      "kind": "zh-changed",
+      "new_kr": "적뢰 발동 임박",
+      "old_zh": "赤雷即將發動",
+      "new_zh": "赤色閃電即將發動",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-schemacraft-terms.yaml",
+          "reason": "13-schemacraft：부위 카드的「적뢰」是同一頭目的技能，技能名稱是「赤色閃電」（Skills_Enemy-schema）。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Abnormality-mr7-extreme.json",
+      "field": "desc",
+      "ptr": "/dataList/2/desc",
+      "kind": "zh-changed",
+      "new_kr": "3페이즈 동안 매 턴마다 모든 적에게 [Combustion] 7을 부여함",
+      "old_zh": "第3階段期間，每回合對全體敵方單位施加7層 [Combustion]",
+      "new_zh": "第3階段期間，每回合對全體敵方單位施加7級 [Combustion] 強度",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），KR「[Combustion] 7」沒標名稱，[Combustion] 是強度。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-a1c8p1.json",
+      "field": "desc",
+      "ptr": "/dataList/11/desc",
+      "kind": "zh-changed",
+      "new_kr": "턴 종료 시, 등장하고 진행된 턴 수에 따라 모든 적에게 [Poison]을 부여함 (최대 5)\n자신이 스스로 사망할 경우, 다음 턴에 모든 적에게 (진행된 턴 x 5)만큼 [Poison]을 부여함 (최대 25), [Burst] 횟수 2 증가",
+      "old_zh": "回合結束時，對全體敵方單位施加等同於自身登場後經過回合數的 [Poison] 強度(最多5級)\n若此單位自行死亡，則對全體敵方單位施加 (經過回合數×5) 級的 [Poison] (最多25級)及2回 [Burst] ",
+      "new_zh": "回合結束時，對全體敵方單位施加等同於自身登場後經過回合數的 [Poison] 層數(最多5層)\n若此單位自行死亡，則對全體敵方單位施加 (經過回合數×5) 層的 [Poison] (最多25層)及2回 [Burst] ",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），[Poison] 只有層數。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-a1c7p3.json",
+      "field": "desc",
+      "ptr": "/dataList/22/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[OnSucceedAttack] 다음 턴에 [Breath] 횟수 2 증가",
+      "old_zh": "[OnSucceedAttack] 下回合使自身獲得2層 [Breath]",
+      "new_zh": "[OnSucceedAttack] 下回合使自身獲得2回 [Breath]",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），KR「[Breath] 횟수 2 증가」是回數。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-a1c8p2.json",
+      "field": "desc",
+      "ptr": "/dataList/51/levelList/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[WhenUse] 대상의 [Burst] 5당, 최종 위력 +1 (최대 2)\n[WhenUse] [Charge] 횟수를 5 소모하여, 최종 위력 + 1\n[WhenUse] [Charge] 횟수가 5 이상 10 미만이면, [Burst] 위력 2 × (13 - 현재 [Charge] 횟수)만큼 획득하여 [Charge] 횟수가 10으로 증가 (턴 당 1회)\n[WhenUse] 자신의 [Charge] 횟수 5 증가",
+      "old_zh": "[WhenUse] 目標每帶有5級 [Burst] 強度，則使本技能的最終威力+1(最多+2)\n[WhenUse] 消耗自身的5回 [Charge] 並使本技能的最終威力+1\n[WhenUse] 若自身的 [Charge] 回數在5~9回之間，則使自身增加2×(13-現存 [Charge] 層數)級 [Burst] 強度並使自身獲得10層 [Charge] (每回合最多1次)\n[WhenUse] 使自身獲得5回 [Charge]",
+      "new_zh": "[WhenUse] 目標每帶有5級 [Burst] 強度，則使本技能的最終威力+1(最多+2)\n[WhenUse] 消耗自身的5回 [Charge] 並使本技能的最終威力+1\n[WhenUse] 若自身的 [Charge] 回數在5~9回之間，則使自身增加2×(13-現存 [Charge] 回數)級 [Burst] 強度並使自身獲得10回 [Charge] (每回合最多1次)\n[WhenUse] 使自身獲得5回 [Charge]",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），KR「현재 [Charge] 횟수」是回數；KR「[Charge] 횟수가 10으로」是回數。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-a1c8p3.json",
+      "field": "desc",
+      "ptr": "/dataList/31/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[OnSucceedAttack] [Laceration] 횟수 3, [Burst] 횟수 3 증가",
+      "old_zh": "[OnSucceedAttack] 使目標增加3層 [Laceration] 與3回 [Burst]",
+      "new_zh": "[OnSucceedAttack] 使目標增加3回 [Laceration] 與3回 [Burst]",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），KR「[Laceration] 횟수 3」是回數。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-a1c7p2.json",
+      "field": "desc",
+      "ptr": "/dataList/5/levelList/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[WhenUse] 대상의 [Laceration]이 5 이상이면, 코인 위력 +1\n[WhenUse] 자신에게 [HardenedBlood]이 3 이상 있고 이 스킬의 코인에 [Burst]을 부여하는 효과가 있으면, 추가로 [Laceration] 1 부여",
+      "old_zh": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能的硬幣威力+1\n[WhenUse] 若自身的 [HardenedBlood] 層數不低於3層且本技能的硬幣帶有施加 [Burst] 的效果，則額外對目標施加1層 [Laceration]",
+      "new_zh": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能的硬幣威力+1\n[WhenUse] 若自身的 [HardenedBlood] 層數不低於3層且本技能的硬幣帶有施加 [Burst] 的效果，則額外對目標施加1級 [Laceration] 強度",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），KR「[Laceration] 1 부여」沒標名稱，[Laceration] 是強度。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-a1c8p2.json",
+      "field": "desc",
+      "ptr": "/dataList/19/levelList/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[OnSucceedEvade] [Burst] 횟수 2 증가 (턴당 2회)",
+      "old_zh": "[OnSucceedEvade] 使目標增加2層 [Burst] (每回合最多2次)",
+      "new_zh": "[OnSucceedEvade] 使目標增加2回 [Burst] (每回合最多2次)",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），KR「[Burst] 횟수 2 증가」是回數。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-03.json",
+      "field": "desc",
+      "ptr": "/dataList/26/levelList/2/desc",
+      "kind": "zh-changed",
+      "new_kr": "<style=\"highlight\">자신의 속도가 대상보다 높을수록 코인 위력 +1 (속도 차이 2당 코인 위력 +1. 최대 2)</style>\n[WinDuel] [Breath] 3 얻음\n<style=\"highlight\">- 대상의 [DianxueDonQuixote]만큼 추가로 [Breath] 횟수 증가</style>",
+      "old_zh": "<style=\"highlight\">若自身的速度值高於目標，則根據速度值之差，相應使本技能的硬幣威力增加(速度值每相差2點，使本技能的硬幣威力+1，最多+2)</style>\n[WinDuel] 使自身增加3級 [Breath] 強度\n<style=\"highlight\">- 使自身獲得回數等同於目標 [DianxueDonQuixote] 回數的 [Breath]</style>",
+      "new_zh": "<style=\"highlight\">若自身的速度值高於目標，則根據速度值之差，相應使本技能的硬幣威力增加(速度值每相差2點，使本技能的硬幣威力+1，最多+2)</style>\n[WinDuel] 使自身增加3級 [Breath] 強度\n<style=\"highlight\">- 使自身獲得回數等同於目標 [DianxueDonQuixote] 層數的 [Breath]</style>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），[DianxueDonQuixote] 只有層數，KR「대상의 [DianxueDonQuixote]만큼」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-04.json",
+      "field": "desc",
+      "ptr": "/dataList/55/levelList/0/coinlist/2/coindescs/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "피해량 +([NoirSuitAlly] 수치/2)% (최대 50%)",
+      "old_zh": "使本技能造成的傷害+(自身的 [NoirSuitAlly] 強度÷2)% (最多+50%)",
+      "new_zh": "使本技能造成的傷害+(自身的 [NoirSuitAlly] 層數÷2)% (最多+50%)",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），[NoirSuitAlly] 只有層數，KR「[NoirSuitAlly] 수치」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-04.json",
+      "field": "desc",
+      "ptr": "/dataList/55/levelList/1/coinlist/2/coindescs/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "피해량 +(<style=\"highlight\">[NoirSuitAlly] 수치</style>)% (최대 <style=\"highlight\">100%</style>)",
+      "old_zh": "使本技能造成的傷害+(<style=\"highlight\">自身的 [NoirSuitAlly] 強度</style>)% (最多+<style=\"highlight\">100</style>%)",
+      "new_zh": "使本技能造成的傷害+(<style=\"highlight\">自身的 [NoirSuitAlly] 層數</style>)% (最多+<style=\"highlight\">100</style>%)",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），[NoirSuitAlly] 只有層數，KR「[NoirSuitAlly] 수치」。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-12.json",
+      "field": "desc",
+      "ptr": "/dataList/27/levelList/1/desc",
+      "kind": "zh-changed",
+      "new_kr": "[CanDuelGuard]\n[StartBattle] 다음 턴에 [SnakeStance] 3 얻음\n<style=\"highlight\">[WhenUse] 자신의 [Breath]이 10 이상이면, 코인 위력 +1</style>",
+      "old_zh": "[CanDuelGuard] \n[StartBattle] 下回合使自身獲得3層 [SnakeStance]\n<style=\"highlight\">[WhenUse] 若自身帶有的 [Breath] 層數不低於10層，則使硬幣威力+1</style>",
+      "new_zh": "[CanDuelGuard] \n[StartBattle] 下回合使自身獲得3層 [SnakeStance]\n<style=\"highlight\">[WhenUse] 若自身帶有的 [Breath] 強度不低於10級，則使硬幣威力+1</style>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-28-buff-quantity.yaml",
+          "reason": "12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），KR「[Breath]이 10 이상」沒標名稱，[Breath] 是強度。使用者同意依據明確者照改 2026-11-28"
+        }
+      ]
+    }
+  ],
+  "causes_version": 1,
+  "rules": {
+    "adjustment:2026-11-28-buff-quantity.yaml": {
+      "kind": "adjustment",
+      "id": "2026-11-28-buff-quantity.yaml",
+      "path": "rules/adjustments/2026-11-28-buff-quantity.yaml",
+      "title": "2026-11-28-buff-quantity.yaml",
+      "commit": "ed429164e1d309e1301f2cd4be487da3ce19e9fa"
+    },
+    "adjustment:2026-11-28-schemacraft-terms.yaml": {
+      "kind": "adjustment",
+      "id": "2026-11-28-schemacraft-terms.yaml",
+      "path": "rules/adjustments/2026-11-28-schemacraft-terms.yaml",
+      "title": "2026-11-28-schemacraft-terms.yaml",
+      "commit": "ed429164e1d309e1301f2cd4be487da3ce19e9fa"
+    }
+  }
+}

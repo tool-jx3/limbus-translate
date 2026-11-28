@@ -1653,7 +1653,7 @@
         {
           "level": 4,
           "name": "返蹴",
-          "desc": "[CanDuelGuard] \n[StartBattle] 下回合使自身獲得3層 [SnakeStance]\n<style=\"highlight\">[WhenUse] 若自身帶有的 [Breath] 層數不低於10層，則使硬幣威力+1</style>",
+          "desc": "[CanDuelGuard] \n[StartBattle] 下回合使自身獲得3層 [SnakeStance]\n<style=\"highlight\">[WhenUse] 若自身帶有的 [Breath] 強度不低於10級，則使硬幣威力+1</style>",
           "coinlist": [
             {
               "coindescs": [

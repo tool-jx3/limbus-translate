@@ -1715,7 +1715,7 @@
         {
           "level": 4,
           "name": "翠炎掌",
-          "desc": "<style=\"highlight\">若自身的速度值高於目標，則根據速度值之差，相應使本技能的硬幣威力增加(速度值每相差2點，使本技能的硬幣威力+1，最多+2)</style>\n[WinDuel] 使自身增加3級 [Breath] 強度\n<style=\"highlight\">- 使自身獲得回數等同於目標 [DianxueDonQuixote] 回數的 [Breath]</style>",
+          "desc": "<style=\"highlight\">若自身的速度值高於目標，則根據速度值之差，相應使本技能的硬幣威力增加(速度值每相差2點，使本技能的硬幣威力+1，最多+2)</style>\n[WinDuel] 使自身增加3級 [Breath] 強度\n<style=\"highlight\">- 使自身獲得回數等同於目標 [DianxueDonQuixote] 層數的 [Breath]</style>",
           "coinlist": [
             {
               "coindescs": [

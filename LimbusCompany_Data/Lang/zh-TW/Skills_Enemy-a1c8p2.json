@@ -500,7 +500,7 @@
         {
           "level": 1,
           "name": "蜷縮",
-          "desc": "[OnSucceedEvade] 使目標增加2層 [Burst] (每回合最多2次)",
+          "desc": "[OnSucceedEvade] 使目標增加2回 [Burst] (每回合最多2次)",
           "coinlist": [
             {}
           ]

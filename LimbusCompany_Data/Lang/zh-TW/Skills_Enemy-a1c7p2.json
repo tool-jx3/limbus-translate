@@ -159,7 +159,7 @@
         {
           "level": 1,
           "name": "失去目的的暴怒",
-          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能的硬幣威力+1\n[WhenUse] 若自身的 [HardenedBlood] 層數不低於3層且本技能的硬幣帶有施加 [Burst] 的效果，則額外對目標施加1層 [Laceration]",
+          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能的硬幣威力+1\n[WhenUse] 若自身的 [HardenedBlood] 層數不低於3層且本技能的硬幣帶有施加 [Burst] 的效果，則額外對目標施加1級 [Laceration] 強度",
           "coinlist": [
             {
               "coindescs": [

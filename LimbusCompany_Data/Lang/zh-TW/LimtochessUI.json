@@ -1030,7 +1030,7 @@
     },
     {
       "id": "limtochess_confirm_leave_desc",
-      "content": "要保留進行中的圖式構築，回到大廳嗎？\n可以從入場畫面的「繼續」回來。"
+      "content": "要保留進行中的圖式構築，回到大廳嗎？\n可以從入場畫面的「繼續遊戲」回來。"
     },
     {
       "id": "limtochess_confirm_abandon_title",
@@ -2002,7 +2002,7 @@
     },
     {
       "id": "limtochess_event_boss_name_alley",
-      "content": "後巷看門犬．四腳"
+      "content": "巷弄惡犬．四腳"
     },
     {
       "id": "limtochess_event_boss_name_blackcloud",
@@ -2182,7 +2182,7 @@
     },
     {
       "id": "limtochess_synergy_set_black_beast_horse_family_ga",
-      "content": "黑獸-午 筆頭 李箱 + 家主候選人 以實瑪利"
+      "content": "黑獸 - 午 筆頭 李箱 + 家主候選人 以實瑪利"
     },
     {
       "id": "limtochess_synergy_set_blade_lineage",
@@ -2222,7 +2222,7 @@
     },
     {
       "id": "limtochess_synergy_set_spider_house_ring",
-      "content": "蜘蛛巢 無名指"
+      "content": "蜘蛛巢 環指"
     },
     {
       "id": "limtochess_synergy_set_ring_finger",
@@ -2230,7 +2230,7 @@
     },
     {
       "id": "limtochess_synergy_set_ring_finger_fauvism",
-      "content": "無名指 野獸派"
+      "content": "環指 野獸派"
     },
     {
       "id": "limtochess_synergy_set_index_finger",
@@ -2354,7 +2354,7 @@
     },
     {
       "id": "limtochess_synergy_set_backstreet_cook",
-      "content": "R.B."
+      "content": "良．派"
     },
     {
       "id": "limtochess_sync_change",
@@ -2758,7 +2758,7 @@
     },
     {
       "id": "limtochess_notice_run_in_progress",
-      "content": "偵測到進行中的資料。請從「繼續」進行。"
+      "content": "偵測到進行中的資料。請從「繼續遊戲」進行。"
     },
     {
       "id": "limtochess_notice_already_picked",
@@ -3722,7 +3722,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10912",
-      "content": "沒有巳腕且下回合也不會獲得時，在輪到使用技能1時使用防守"
+      "content": "沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用防守"
     },
     {
       "id": "limtochess_defense_identity_condition_10914",
@@ -3754,7 +3754,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_11212",
-      "content": "沒有巳腕且下回合也不會獲得時，在輪到使用技能1時使用防守"
+      "content": "沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用防守"
     },
     {
       "id": "limtochess_defense_identity_condition_11215",
@@ -3790,7 +3790,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10310",
-      "content": "血餐不低於10、硬血低於10，且體力不低於60%時，在輪到使用技能1時使用防守"
+      "content": "血宴不低於10、硬血低於10，且體力不低於60%時，在輪到使用技能1時使用防守"
     },
     {
       "id": "limtochess_defense_identity_condition_10414",
@@ -3830,11 +3830,11 @@
     },
     {
       "id": "limtochess_defense_identity_condition_11210",
-      "content": "體力低於40%且有血餐時，使用防守。除此之外，若磨滅的心低於3，且支付流血代價後體力不低於60%，則在輪到使用技能1時使用防守"
+      "content": "體力低於40%且有血宴時，使用防守。除此之外，若磨滅的心低於3，且支付流血代價後體力不低於60%，則在輪到使用技能1時使用防守"
     },
     {
       "id": "limtochess_defense_identity_condition_11214",
-      "content": "燈低於8，且支付體力代價後體力不低於60%時，在輪到使用技能1時使用防守"
+      "content": "目燈低於8，且支付體力代價後體力不低於60%時，在輪到使用技能1時使用防守"
     },
     {
       "id": "limtochess_defense_identity_condition_10215",
@@ -3874,7 +3874,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10410",
-      "content": "受到攻擊時，若透過反擊可獲得的赤眼或懺悔低於7，則使用防守"
+      "content": "受到攻擊時，若透過反擊可獲得的赤瞳或懺悔低於7，則使用防守"
     },
     {
       "id": "limtochess_defense_identity_condition_11116",
@@ -4014,7 +4014,7 @@
     },
     {
       "id": "limtochess_part_focus_6011_pole_imminent",
-      "content": "赤雷即將發動"
+      "content": "赤色閃電即將發動"
     },
     {
       "id": "limtochess_report_axis_round",

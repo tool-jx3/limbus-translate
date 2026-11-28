@@ -3595,7 +3595,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "使本技能造成的傷害+(自身的 [NoirSuitAlly] 強度÷2)% (最多+50%)"
+                  "desc": "使本技能造成的傷害+(自身的 [NoirSuitAlly] 層數÷2)% (最多+50%)"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
@@ -3629,7 +3629,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "使本技能造成的傷害+(<style=\"highlight\">自身的 [NoirSuitAlly] 強度</style>)% (最多+<style=\"highlight\">100</style>%)"
+                  "desc": "使本技能造成的傷害+(<style=\"highlight\">自身的 [NoirSuitAlly] 層數</style>)% (最多+<style=\"highlight\">100</style>%)"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]<style=\"highlight\"></style>"

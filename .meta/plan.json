@@ -1,7 +1,7 @@
 {
   "raw_tag": "raw-20261126",
   "prev_raw_tag": "raw-20261119",
-  "rules_commit": "89d320c43bc8bde14543c165ad660f56f6b872e2",
+  "rules_commit": "ed429164e1d309e1301f2cd4be487da3ce19e9fa",
   "changes": {
     "unchanged": 275860,
     "moved": 496,
@@ -64,25 +64,12 @@
   "reused": 0,
   "number_patched": 0,
   "adjustments": {
-    "applied": 423,
+    "applied": 455,
     "moved": [],
     "expired": []
   },
   "requeue_applied": [],
-  "rewrite_applied": [
-    {
-      "id": "2026-11-27-term-auto-team",
-      "units": 1
-    },
-    {
-      "id": "2026-11-27-term-elite-reward",
-      "units": 5
-    },
-    {
-      "id": "2026-11-27-term-elite-room",
-      "units": 2
-    }
-  ],
+  "rewrite_applied": [],
   "frozen_changed": [],
   "new_speakers": [],
   "field_changes": [],

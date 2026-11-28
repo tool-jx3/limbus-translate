@@ -1622,7 +1622,7 @@
         {
           "level": 1,
           "name": "充拳流 - 揮打",
-          "desc": "[WhenUse] 目標每帶有5級 [Burst] 強度，則使本技能的最終威力+1(最多+2)\n[WhenUse] 消耗自身的5回 [Charge] 並使本技能的最終威力+1\n[WhenUse] 若自身的 [Charge] 回數在5~9回之間，則使自身增加2×(13-現存 [Charge] 層數)級 [Burst] 強度並使自身獲得10層 [Charge] (每回合最多1次)\n[WhenUse] 使自身獲得5回 [Charge]",
+          "desc": "[WhenUse] 目標每帶有5級 [Burst] 強度，則使本技能的最終威力+1(最多+2)\n[WhenUse] 消耗自身的5回 [Charge] 並使本技能的最終威力+1\n[WhenUse] 若自身的 [Charge] 回數在5~9回之間，則使自身增加2×(13-現存 [Charge] 回數)級 [Burst] 強度並使自身獲得10回 [Charge] (每回合最多1次)\n[WhenUse] 使自身獲得5回 [Charge]",
           "coinlist": [
             {
               "coindescs": [
