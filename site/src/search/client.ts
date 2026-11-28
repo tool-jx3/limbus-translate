@@ -2,7 +2,7 @@
 // ends the one before it. A worker that is matching cannot be told to stop, so
 // a search that is replaced while it matches, or that matches too long, takes
 // its worker with it, and the next search gets a new one.
-import type { Lang } from '../types'
+import type { SearchLang } from '../types'
 import type { Hit, Query, WorkerMessage } from './engine'
 
 /** What a search comes to: its hits, an error to show, or "a newer search took its place". */
@@ -18,9 +18,9 @@ export interface SearchWorker {
 
 export interface SearchClient {
   /** Search language `lang` for q, as text or (re) as a regular expression, in the strings with their tags (raw) or without. Never rejects. */
-  search(q: string, lang: Lang, re: boolean, raw?: boolean): Promise<SearchResult>
+  search(q: string, lang: SearchLang, re: boolean, raw?: boolean): Promise<SearchResult>
   /** Whether the worker holds the corpus of `lang`: a search of it has been answered, so it downloads nothing. */
-  has(lang: Lang): boolean
+  has(lang: SearchLang): boolean
 }
 
 /**
@@ -50,10 +50,10 @@ export function createSearchClient(make: () => SearchWorker = defaultWorker): Se
   let worker: SearchWorker | undefined
   let nextId = 0
   /** The search that has no answer yet and was not replaced. */
-  let current: { id: number; q: string; lang: Lang; re: boolean; raw: boolean; resolve: (result: SearchResult) => void } | undefined
+  let current: { id: number; q: string; lang: SearchLang; re: boolean; raw: boolean; resolve: (result: SearchResult) => void } | undefined
   /** The language of each query that has no answer yet, by id. */
-  const asked = new Map<number, Lang>()
-  const loaded = new Set<Lang>()
+  const asked = new Map<number, SearchLang>()
+  const loaded = new Set<SearchLang>()
   /** The query the worker said it is matching, with the timer that ends the worker if it takes too long. */
   let busy: { id: number; timer: ReturnType<typeof setTimeout> } | undefined
 

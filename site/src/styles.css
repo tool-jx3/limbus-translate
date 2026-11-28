@@ -1066,6 +1066,12 @@ button.link {
   color: var(--muted);
 }
 
+.search-hint {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.9em;
+}
+
 .hit-group {
   margin: 0 0 1rem;
   background: var(--surface);

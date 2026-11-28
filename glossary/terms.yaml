@@ -3058,6 +3058,14 @@
   notes: Paratranz 詞彙表：異想體
   sources: ["game:AbnormalityGuides.json#/dataList/33/name"]
 
+- kr: 골목 파수견
+  jp: 路地の番犬
+  en: Alleyway Watchdog
+  zh: 巷弄惡犬
+  status: approved
+  category: [abnormality]
+  notes: 「골목파수견」的有空格寫法（圖式構築 LimtochessUI 的「골목 파수견·포레그」）。上一條沒有空格，比對不到這種寫法，2026-11-26 的新譯因此寫成「後巷看門犬」（研究報告 13-schemacraft.md）。2026-11-28
+
 - kr: 종말 달력
   jp: 終末カレンダー
   en: Doomsday Calendar

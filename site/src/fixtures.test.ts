@@ -119,6 +119,16 @@ describe('fixtures', () => {
     expect(corpus.zh).toEqual(searchable.map(([, u]) => u.zh))
   })
 
+  it('has an id in search/id.json on the first searched unit of each dataList element, and on no other', () => {
+    const ids = at('search/id.json') as string[]
+    expect(ids).toHaveLength(keys.length)
+    const searchable = files.flatMap((f, n) => f.units.filter((u) => u.o !== 'copy').map((u) => `${n}:${u.i}`))
+    searchable.forEach((element, k) => {
+      const first = !element.endsWith(':-1') && searchable.indexOf(element) === k
+      expect(ids[k] !== '', `${k} ${element}`).toBe(first)
+    })
+  })
+
   it('covers what the viewer has to show', () => {
     const all = files.flatMap((f) => f.units)
     expect(files.some((f) => f.units.length === 0)).toBe(true)

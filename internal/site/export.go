@@ -12,6 +12,7 @@ import (
 	"github.com/tool-jx3/limbus-translate/internal/align"
 	"github.com/tool-jx3/limbus-translate/internal/fields"
 	"github.com/tool-jx3/limbus-translate/internal/gold"
+	"github.com/tool-jx3/limbus-translate/internal/jsonx"
 	"github.com/tool-jx3/limbus-translate/internal/rubyx"
 	"github.com/tool-jx3/limbus-translate/internal/rules"
 	"github.com/tool-jx3/limbus-translate/internal/scope"
@@ -27,6 +28,11 @@ const FormatVersion = 2
 // searchLangs are the languages of the search corpus, in the order of
 // Meta.Langs: search/<lang>.json holds one string per entry of search/keys.json.
 var searchLangs = []string{"kr", "jp", "en", "zh"}
+
+// search/id.json holds, for each entry of search/keys.json, the id of its
+// dataList element (a string id as it is, a number id as written) on the first
+// searched unit of the element, and "" on the others and outside dataList: an
+// id search finds each element once. A number id is in no unit of the file.
 
 // Meta is data/meta.json: where the data comes from and how much there is.
 type Meta struct {
@@ -152,6 +158,7 @@ func Export(in Inputs, meta Meta, outDir string) (Result, error) {
 	idx := Index{Families: []IndexFamily{}, Files: make([]FileSummary, 0, len(paths))}
 	var keys [][2]any
 	corpus := make([][]string, len(searchLangs)) // by searchLangs
+	var ids []string                             // search/id.json
 	total := 0
 	var previewBytes int64
 	var guides *guideTable
@@ -226,10 +233,20 @@ func Export(in Inputs, meta Meta, outDir string) (Result, error) {
 			idx.Families = append(idx.Families, indexFamily(in.Rules, sum.Family, n))
 		}
 		total += len(file.Units)
+		elementIDs, err := entryIDs(in, p)
+		if err != nil {
+			return Result{}, err
+		}
+		idGiven := map[int]bool{} // by dataList index
 		for _, u := range file.Units {
 			if u.O == store.OriginCopy && !searchedCopy[u.P] {
 				continue
 			}
+			id := ""
+			if u.I >= 0 && u.I < len(elementIDs) && !idGiven[u.I] {
+				id, idGiven[u.I] = elementIDs[u.I], true
+			}
+			ids = append(ids, id)
 			keys = append(keys, [2]any{n, u.P})
 			corpus[0] = append(corpus[0], u.KR)
 			corpus[1] = append(corpus[1], deref(u.JP))
@@ -252,6 +269,12 @@ func Export(in Inputs, meta Meta, outDir string) (Result, error) {
 		if err := w.writeJSON("search/"+lang+".json", texts); err != nil {
 			return Result{}, err
 		}
+	}
+	if ids == nil {
+		ids = []string{}
+	}
+	if err := w.writeJSON("search/id.json", ids); err != nil {
+		return Result{}, err
 	}
 	if err := w.writeJSON("names.json", buildNames(in.Names, in.Rules.Glossary, declinedOf(in.Review), rev.Suggestions)); err != nil {
 		return Result{}, err
@@ -496,4 +519,33 @@ func declinedOf(rv *ReviewInputs) []suggest.Declined {
 		return nil
 	}
 	return rv.Declined
+}
+
+// entryIDs returns the id of each element of the dataList of path in the KR
+// pack, by index: a string id as it is, a number id as written, and "" for an
+// element with neither. A file with no dataList has none.
+func entryIDs(in Inputs, path string) ([]string, error) {
+	doc, err := in.KR.Doc(path)
+	if err != nil {
+		return nil, err
+	}
+	list, ok := doc.Get("/dataList")
+	if !ok || list.Kind != jsonx.Array {
+		return nil, nil
+	}
+	out := make([]string, len(list.Items))
+	for i, item := range list.Items {
+		if item.Kind != jsonx.Object {
+			continue
+		}
+		id, ok := item.Get("/id")
+		switch {
+		case !ok:
+		case id.Kind == jsonx.String:
+			out[i] = id.Str
+		case id.Kind == jsonx.Number:
+			out[i] = id.Lit
+		}
+	}
+	return out, nil
 }

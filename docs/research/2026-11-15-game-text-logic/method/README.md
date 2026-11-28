@@ -17,6 +17,7 @@
 | [`fingerprint.py`](fingerprint.py) | 把報告依賴的程式事實抽成一份「指紋」（`fingerprints/<日期>.json`），遊戲更新後比對哪些變了、要重看哪幾章；`watch.json` 是要盯的方法清單 |
 | [`filelist.py`](filelist.py) | 官方檔案清單（`RemoteLocalizeFileList.json`）和語言包的檔案互相比對：哪些檔不會被載入、清單有而資料夾沒有的檔、同一張表的重複 id |
 | [`catalog.py`](catalog.py) | 解讀 Addressables 的 JSON 目錄（`catalog_S1.json`）：每個資源的型別，在哪個 bundle 還是在遊戲本體。只讀得懂 JSON 格式；遊戲現在用的是二進位的 `catalog_S1.bin`，快取裡的 `catalog_S1.json` 是 2026-05 版留下來的舊檔 |
+| [`buffquantities.py`](buffquantities.py) | 狀態的詳細框顯示「強度／層數」與「回數」的分類，以及各語言的量詞和分類不合的地方（[12-buff-quantities.md](../12-buff-quantities.md)）；需要靜態資料包解出的 JSON 與 `raw`、`tw` 分支的資料 |
 | [`staticdata.py`](staticdata.py) | 讀遊戲的靜態資料包（`static_s1` bundle，沒有加密）：把裡面的 JSON 寫成檔案；從劇情劇場清單與載入設定產生劇情檔的順序表 `rules/story-order.yaml`（[11-story-order.md](../11-story-order.md)） |
 | [`unityres.py`](unityres.py) | 讀遊戲本體的 `resources.assets` 與場景檔（`level*`、`sharedassets*.assets`）：文字資源（啟動用清單與文字、換行規則）、樣式表、下載設定、靜態標籤對應的文字 id、任一個文字元件的字級／縮字／換行／框的大小（戰鬥氣泡、劇情對話框） |
 | `re_common.py` | 共用：工作目錄、PE 檔讀取、方法位址索引 |
@@ -38,6 +39,14 @@ pip install -r $RE_WORK/il2csharp/requirements.txt numpy
 ```bash
 python3 -I md_decrypt.py          # → $RE_WORK/global-metadata.std.dat（約 10 秒）
 ```
+
+2026-11-26 版的 `global-metadata.dat` **沒有加密**：開頭就是標準的 `0xFAB11BAF`、版本 39，`md_decrypt.py` 會說「找不到唯一的 metadata 載入函式」。這時不必解密，直接把原檔當成標準格式：
+
+```bash
+ln -s global-metadata.dat $RE_WORK/global-metadata.std.dat
+```
+
+之後的版本要先看檔頭：`head -c 8 global-metadata.dat | od -An -tx1` 是 `af 1b b1 fa 27 00 00 00` 就是沒加密。
 
 ```bash
 ./lift.sh decls                   # → $RE_WORK/decls：25,318 個型別的宣告、script.json、stringliteral.json（約 1.5 分鐘）

@@ -2,15 +2,17 @@
 // what was downloaded, and the matching of a corpus. The worker script and the
 // tests both drive this.
 import { toRecordForm } from '../tmp/parse'
-import type { Lang } from '../types'
+import type { SearchLang } from '../types'
 import { makeMatcher, stripTags, type Matcher, type Ranges } from './match'
 
 /**
  * A search, as the page sends it. `base` is where data/ is, as an absolute URL
  * ending in a slash. With `raw`, the strings are matched with their tags, as
- * the raw tags show them; without it, with their tags stripped.
+ * the raw tags show them; without it, with their tags stripped. With lang
+ * 'id', the corpus is search/id.json, the ids of the dataList elements, which
+ * have no tags.
  */
-export type Query = { id: number; q: string; lang: Lang; re: boolean; raw: boolean; base: string }
+export type Query = { id: number; q: string; lang: SearchLang; re: boolean; raw: boolean; base: string }
 
 /** A string that holds the query: `ranges` are offsets in `text`, the string as it was matched (stripped, or raw). */
 export type Hit = { file: number; ptr: string; text: string; ranges: Ranges }

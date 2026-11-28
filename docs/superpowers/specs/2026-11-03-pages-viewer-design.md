@@ -109,6 +109,7 @@ site/（Preact＋Vite 原始碼）───────────────�
 
 - `keys.json`：`[[檔案編號, "指標"], …]`
 - `<lang>.json`（`kr`、`jp`、`en`、`zh`）：字串陣列，長度與 `keys.json` 相同、位置一一對應；該語言沒有對應時為空字串
+- `id.json`：字串陣列，長度與 `keys.json` 相同；每個 `dataList` 元素的第一個收進搜尋的單位放該元素的 `id`（字串照原樣，數字照原文寫法），其他單位與 `dataList` 外的字串為空字串。搜尋語言選「ID」時用它，每個元素一筆；只有照抄單位的元素找不到。（2026-11-28 新增）
 
 ### 5.5 大小
 
@@ -120,7 +121,7 @@ site/（Preact＋Vite 原始碼）───────────────�
 
 - `#/`：首頁（目錄與搜尋）
 - `#/f/<檔案路徑>?u=<指標>`：檔案檢視；`u` 有值時捲到該單位並高亮
-- `#/s?q=<字串>&lang=<kr|jp|en|zh>&re=1`：全文搜尋結果
+- `#/s?q=<字串>&lang=<kr|jp|en|zh|id>&re=1`：全文搜尋結果；`id` 搜 `search/id.json`
 - `#/r/<suggestions|warnings|notes|todo>?family=…&kind=…&q=…&all=1&id=…`：審核頁；`#/r` 等於 `#/r/suggestions`，`all=1` 顯示已確認的項目，`id` 捲到並高亮該項（見 `2026-11-03-review-page-design.md` §8）
 
 顯示哪些語言、是否顯示 copy、來源篩選、標籤顯示方式存在 `localStorage`（不放進網址，避免連結過長）。

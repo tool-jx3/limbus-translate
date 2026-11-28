@@ -1,8 +1,8 @@
-import type { DataLang, JPENClass, Lang, ReviewTab, UpdateKind } from './types'
+import type { DataLang, JPENClass, ReviewTab, SearchLang, UpdateKind } from './types'
 import type { UpdateFilter } from './updates/filter'
 
 /**
- * Where the page is, as the hash of its URL says: #/, #/f/<path>?u=<pointer>, #/pv/<path>?u=<pointer> (the translation preview of a unit), #/s?q=…&lang=…&re=1,
+ * Where the page is, as the hash of its URL says: #/, #/f/<path>?u=<pointer>, #/pv/<path>?u=<pointer> (the translation preview of a unit), #/s?q=…&lang=…&re=1 (lang is a language or id),
  * #/r/<tab>?family=…&kind=…&q=…&all=1&id=… (sub is the kind of the query: of a suggestion, the code of a warning),
  * #/gold (the gold sample to judge),
  * #/u, #/u/<tag>?k=<kinds>&o=<origin>&f=<file>&copy=1,
@@ -14,7 +14,7 @@ export type Route =
   | { kind: 'home' }
   | { kind: 'file'; path: string; ptr?: string }
   | { kind: 'preview'; path: string; ptr: string }
-  | { kind: 'search'; q: string; lang: Lang; re: boolean }
+  | { kind: 'search'; q: string; lang: SearchLang; re: boolean }
   | { kind: 'review'; tab: ReviewTab; family: string; sub: string; q: string; all: boolean; mode: ReviewMode; jpen: JPENFilter; id?: string }
   | { kind: 'updates' }
   | { kind: 'gold' }
@@ -88,7 +88,7 @@ export type JPENFilter = '' | JPENClass
 
 const JPEN_CLASSES: readonly string[] = ['explained', 'partial', 'same']
 
-const LANGS: readonly string[] = ['kr', 'jp', 'en', 'zh']
+const SEARCH_LANGS: readonly string[] = ['kr', 'jp', 'en', 'zh', 'id']
 const REVIEW_TABS: readonly string[] = ['suggestions', 'warnings', 'notes', 'todo', 'scope']
 const UPDATE_KINDS: readonly string[] = ['new', 'kr-changed', 'deleted', 'zh-changed']
 const GLOSSARY_ONLY: readonly string[] = ['missing', 'hard']
@@ -148,7 +148,7 @@ export function parseHash(hash: string): Route {
     return {
       kind: 'search',
       q: query.get('q') ?? '',
-      lang: LANGS.includes(lang) ? (lang as Lang) : 'zh',
+      lang: SEARCH_LANGS.includes(lang) ? (lang as SearchLang) : 'zh',
       re: query.get('re') === '1',
     }
   }
@@ -241,7 +241,7 @@ export function previewHref(path: string, ptr: string): string {
 }
 
 /** The hash of a full-text search. */
-export function searchHref(q: string, lang: Lang, re: boolean): string {
+export function searchHref(q: string, lang: SearchLang, re: boolean): string {
   return `#/s?q=${encodeURIComponent(q)}&lang=${lang}${re ? '&re=1' : ''}`
 }
 
