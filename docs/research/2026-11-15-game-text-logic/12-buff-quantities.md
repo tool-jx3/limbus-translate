@@ -120,7 +120,7 @@
 | 只有層數（2,117 個） | 層數 | 層 8,398 處；回 3 處、強度 4 處 | 7 處不合 |
 | 層數＋回數（19 個） | **層數**＋回數 | 強度 74 處、回 58 處、層 24 處 | **要決定寫法** |
 
-**不合的 20 處**（多半是誤譯；完整清單見第 7 節的 `buff-wording-conflicts.tsv`）：
+**不合的 20 處**（多半是誤譯；完整清單見第 7 節的 `buff-wording-conflicts.tsv`）。**2026-11-28 已修正其中 19 處**（另含 `[Poison]` 同一句裡正則沒抓到的一處），寫成人工調整 `rules/adjustments/2026-11-28-buff-quantity.yaml`（18 個單位）；`[ThreadDye]` 那一處官方三語自己就寫「위력／Potency」，沒有動：
 
 - `SIN` 狀態寫成「層」13 處，多半是把 KR 的 횟수（應寫「回」）或沒標名稱的強度（應寫「級…強度」）譯成了「層」：`EGOgift_MirrorDungeon` 的 19060、9121（`[Burst] 層數`）、9125、9126（`[Sinking] 層數`）、9132（`3層 [Charge]`）；`Passives_Abnormality-mr7-extreme` 139004（`7層 [Combustion]`）；`Skills_Abnormality-a1c7p3` 837404（`2層 [Breath]`）；`Skills_Abnormality-a1c8p2` 116002（`[Charge] 層數`、`10層 [Charge]`）；`Skills_Abnormality-a1c8p3` 115203；`Skills_Enemy-a1c7p2` 9015902；`Skills_Enemy-a1c8p2` 9020604；`Skills_personality-12` 1121204。
 - 「只有層數」的狀態寫成「回」3 處：`EGOgift_MirrorDungeon-EventTheme_2` 9777（`2回 [AttackDown]`）、`EGOgift_MirrorDungeon` 19062（`2回 [Agility]`）、`Skills_personality-03` 1031102（`[DianxueDonQuixote] 回數`）。
@@ -133,10 +133,42 @@
 - 選項 B，照官方說明：「N級 [X] 強度」＋「N回 [X]」。和這些狀態自己的說明（「強度上限」）一致，但和詳細框的「層數」不同。
 - 決定後寫進 `guides/shared/skill-text.md`「強度、回數、層數」：「強度」只用於上面 28 個 `SIN` 狀態，這 19 個依決定的寫法。
 
+**這 19 個逐項**（`raw-20261126` 與 `tw` 的 `raw-20261126` 建置）：
+
+- 「自己的說明」是該狀態的 `Bufs` 說明怎麼稱呼第一個數字（KR／EN／譯文）。
+- 「其他文字的譯法」是技能、被動、飾品等譯文裡，這個狀態的量詞各出現幾次。
+
+| id | 名稱（KR／譯文） | 上限（層數／回數） | 自己的說明 | 其他文字的譯法：強度／層／回 | 出現在 |
+|---|---|---|---|---|---|
+| `Smoke` | 연기／煙氣 | 10／5 | 위력／Potency／強度 | **39**／0／18 | `Skills_Enemy-walpu5`、`Passives_Enemy-walpu5`、`PanicInfo-walpu5` |
+| `HanafudaCombo` | 광【光】／光牌 | 5／3 | 위력／Potency、Stack／強度、層 | **15**／0／1 | `Skills_personality-08`、`Passives` |
+| `SinkingWhite` | 나비／蝶 | 15／15 | 위력（「산나비(위력)」）／Value、Potency／強度 | **10**／0／10 | `Skills_Ego_Personality-01`、`-12`、`Passive_Ego` |
+| `CondensedBloodRefraction` | 용혈[龍血]／龍血 | 50／50 | 위력／Potency／強度 | **5**／0／8 | `Skills_Abnormality_Refraction6` |
+| `RoseWedge` | 장미 쐐기／玫瑰之楔 | 10／4 | 위력／Potency／強度 | **3**／0／12 | `Skills_Ego_Personality-05` |
+| `BulletLament` | 산나비·죽은나비／生蝶．亡蝶 | 20／20 | 위력／Potency／強度 | **1**／0／0 | `Passive_Ego` |
+| `BurningMatch`（11-26 新增） | 4번째 성냥불／第四根火柴 | 100／4 | 위력／Potency／強度 | **1**／0／1 | `Passive_Ego` |
+| `TimeRentalTwoPersonality` | 시간 대여／時間租賃 | 99／99 | 위력／Count、Stack／層 | 0／**6**／0 | `Skills_personality-03`、`-09`、`-11` |
+| `TimeSuspend` | 시간 유예／時間延付 | 99／99 | 위력／Count、Stack／層數 | 0／**6**／0 | `Skills_personality-03`、`-09`、`-11` |
+| `NoirShieldUp` | 검은 신의 가호／漆黑之神的加護 | 999／99 | 위력／Potency、Stack／強度 | 0／**4**／0 | `Skills_Abnormality-a1c10p2` |
+| `TimeRentalTwo` | T사의 시간 대여／T公司的時間租賃 | 99／99 | 위력／Count、Stack／層 | 0／**3**／6 | `Skills_Enemy-tkt`、`Passives_Enemy-tkt` |
+| `FaustFlameMothEmber` | 잔불／餘火 | 3／6 | 위력／Potency／強度 | 0／**3**／0 | `Skills_Ego_Personality-02` |
+| `PowerOfLoveAndJustice` | 사랑/정의／愛/正義 | 99／99 | 위력／Stack、Potency／層、強度 | 0／**2**／2 | `Skills_Assist-walpu6`、`Passives_Assist-walpu6` |
+| `HideBlackYarn` | 검은 물 웅덩이／黑水窪 | 6／2 | 위력／Potency／強度 | 0／0／0 | — |
+| `HornetPoison` | 궁니르 공명／岡格尼爾共鳴 | 99／99 | 위력／Potency／強度 | 0／0／0 | — |
+| `BulletPropellantSpecial` | 맹호표탄／猛虎標彈 | 6／18 | 위력／Potency／強度 | 0／0／0 | — |
+| `CanvasA`、`CompletedCanvasA`、`ArtworkBodyArt01` | （語言包沒有） | 99／10、99／1 | — | 0／0／0 | — |
+
+觀察：
+
+- KR 的狀態說明一律把第一個數字叫「위력」。
+- EN 有一半跟著叫 Potency，時間租賃、時間延付卻寫 Stack。
+- 譯文的狀態說明大多跟著 KR 寫「強度」，但其他文字裡，前 7 個寫「強度」、接下來 6 個寫「層」，同一類狀態分成兩派。
+- 選項 A 要改的是前 7 個的 74 處，加上這些狀態自己說明裡的「強度」；選項 B 要改的是 6 個狀態的 24 處。
+
 ## 6. 還不知道的事
 
 1. **46 個 id 靜態資料沒有**：30 個只存在於語言包、不在狀態 id 清單裡（不是實際的狀態），16 個是舊的狀態 id 但靜態資料沒有（`FavorBuff*ForUI`、`DeliciousSauce` 等）。推定不會出現在詳細框。這版新增的 24 個狀態都已在 11-26 的靜態資料裡分類：`BurningMatch` 是層數＋回數，其餘 23 個（`RougeGreg*`、`Rule*`、`*Joesu`、`SweeperSchema`、`InkwashShadow_*` 等）只有層數。
-2. `continuous_turn`（持續時長）：11-26 版的 `resources.assets` 與 11-12 版的 `level*`、`sharedassets*.assets` 都沒有這個 id。推定在下載的介面 bundle 裡，或根本沒用到。
+2. `continuous_turn`（持續時長）：11-26 版遊戲本體的檔案（`resources.assets`、`level0`～`8`、`sharedassets0`～`8`、`globalgamemanagers.assets`）都沒有這個 id。推定在下載的介面 bundle 裡，或根本沒用到。
 3. `TypoOnlyBuff`（63 個）會不會出現在詳細框；`VariableBuff`（294 個）執行時的分類是否可能和靜態資料不同。兩者都不可計回數，只影響「層數」或「強度」，推定是層數。
 
 ## 7. 重做的方法
