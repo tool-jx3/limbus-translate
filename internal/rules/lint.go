@@ -182,6 +182,11 @@ func (l *linter) glossary() {
 				}
 			}
 		}
+		for _, f := range t.NotForms {
+			if !strings.HasPrefix(f, t.KR) || f == t.KR {
+				l.report(GlossaryFile, "%s: not_forms holds %q, which is not a longer word starting with the kr %q", label, f, t.KR)
+			}
+		}
 		if t.Match != "" && t.Match != MatchWord && t.Match != MatchSubstring {
 			l.report(GlossaryFile, "%s: match is %q, want %q (hit only where the KR stands as a word; the default) or %q (hit inside a longer word too)", label, t.Match, MatchWord, MatchSubstring)
 		}

@@ -41,6 +41,10 @@ type Term struct {
 	Files []string `yaml:"files" json:"files,omitempty"`
 	// NotFiles are the files the term does not apply to (patterns as Files).
 	NotFiles []string `yaml:"not_files" json:"not_files,omitempty"`
+	// NotForms are longer words that start with KR but are other words, such
+	// as "부적합" (unsuitable) for "부적" (talisman): a hit where the text
+	// there starts with one of them does not count (see OccursIn).
+	NotForms []string `yaml:"not_forms" json:"not_forms,omitempty"`
 	// Match is MatchWord, or empty for the same, for a term that hits only
 	// where its KR stands as a word (see standsAsWord), and MatchSubstring for
 	// one that hits wherever its KR occurs, inside a longer word too.
@@ -212,10 +216,14 @@ func (r *Rules) scopedTo(t Term, file string) bool {
 }
 
 // OccursIn reports whether the KR text of t occurs in kr: as a word, unless t
-// asks for MatchSubstring. An empty KR text occurs nowhere.
+// asks for MatchSubstring, and not as the start of one of NotForms. An empty
+// KR text occurs nowhere.
 func (t Term) OccursIn(kr string) bool {
 	if t.KR == "" {
 		return false
+	}
+	if len(t.NotForms) > 0 {
+		return len(t.Spans(kr)) > 0
 	}
 	if t.Match == MatchSubstring {
 		return strings.Contains(kr, t.KR)
@@ -241,7 +249,7 @@ func (t Term) Spans(kr string) [][2]int {
 		at := from + i
 		_, size := utf8.DecodeRuneInString(kr[at:])
 		from = at + size
-		if !word || wordAt(kr, t.KR, at) {
+		if (!word || wordAt(kr, t.KR, at)) && !t.notFormAt(kr, at) {
 			out = append(out, [2]int{at, at + len(t.KR)})
 		}
 	}
@@ -336,6 +344,17 @@ var wordFollowers = []string{
 
 func isHangulSyllable(r rune) bool { return r >= 0xAC00 && r <= 0xD7A3 }
 
+// notFormAt reports whether kr, at byte at where the KR text of t occurs,
+// starts with one of NotForms.
+func (t Term) notFormAt(kr string, at int) bool {
+	for _, f := range t.NotForms {
+		if strings.HasPrefix(kr[at:], f) {
+			return true
+		}
+	}
+	return false
+}
+
 // standsAsWord reports whether term occurs in text as a word of its own: not
 // right after a Hangul syllable, and followed by no Hangul syllable, or by
 // one that starts a particle or an ending (wordFollowers).
@@ -394,7 +413,7 @@ func (t Term) Used(zh string) bool { return t.ToValidate().Used(zh) }
 var termFields = map[string]bool{
 	"kr": true, "jp": true, "en": true, "zh": true, "status": true,
 	"forbidden": true, "also": true, "category": true, "evidence": true, "notes": true, "files": true, "not_files": true, "match": true, "check": true,
-	"meaning": true, "sources": true,
+	"meaning": true, "sources": true, "not_forms": true,
 }
 
 // parseGlossary decodes the glossary. unknown[i] lists the keys of entry i

@@ -65,7 +65,7 @@ func NewIndex(t *Table, r *rules.Rules, declined map[string]bool) *Index {
 			continue
 		}
 		ix.byKR[kr] = n
-		if p := Plain(kr); p != "" {
+		if p := oneLine(Plain(kr)); p != "" {
 			ix.order = append(ix.order, entry{n, p, utf8.RuneCountInString(p)})
 		}
 	}
@@ -142,9 +142,14 @@ func (ix *Index) Lookup(kr string) *Name {
 	return ix.byKR[strings.TrimSpace(kr)]
 }
 
-// IsName reports whether field is a name field and kr is a known name.
-func (ix *Index) IsName(field, kr string) bool {
-	return ix != nil && slices.Contains(ix.fields, field) && ix.Lookup(kr) != nil
+// IsName reports whether field is a name field in every file and kr is a
+// known name. IsNameAt also knows the fields named for one file.
+func (ix *Index) IsName(field, kr string) bool { return ix.IsNameAt("", field, kr) }
+
+// IsNameAt reports whether field of file is a name field (see IsNameField)
+// and kr is a known name.
+func (ix *Index) IsNameAt(file, field, kr string) bool {
+	return ix != nil && IsNameField(ix.fields, file, field) && ix.Lookup(kr) != nil
 }
 
 // Declined reports whether the suggestion about the name kr was declined.
@@ -162,7 +167,7 @@ func (ix *Index) Mentions(kr string, always map[string]bool) []*Name {
 	if ix == nil || len(ix.order) == 0 {
 		return nil
 	}
-	plain := validate.MatchText(kr)
+	plain := oneLine(validate.MatchText(kr))
 	set := rules.NewRuneSet(plain)
 	var hits []entry
 	var terms []rules.Term
@@ -203,6 +208,13 @@ func (ix *Index) Mentions(kr string, always map[string]bool) []*Name {
 		}
 	}
 	return out
+}
+
+// oneLine turns each line break of s into a space, for Mentions: a name such
+// as a personality title is often written on two lines ("LCB\n수감자") and
+// mentioned on one ("LCB 수감자").
+func oneLine(s string) string {
+	return strings.NewReplacer("\r\n", " ", "\n", " ", "\r", " ").Replace(s)
 }
 
 // quoted reports whether kr stands in plain between a pair of quotes.

@@ -547,7 +547,7 @@ func (s *submission) unit(o OutUnit) error {
 		} else if a != nil {
 			en = a.Value
 		}
-		if is := s.env.Names.Differs(fd.units[pos].Field, kr, zh, o.Note, jp, en); is != nil {
+		if is := s.env.Names.DiffersAt(fd.file, fd.units[pos].Field, kr, zh, o.Note, jp, en); is != nil {
 			issues = append(issues, *is)
 		}
 	}

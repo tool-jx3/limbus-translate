@@ -829,10 +829,17 @@ func (b *builder) comparing() bool {
 // the variant of the name that en or jp, the texts aligned to the unit, point
 // at (see existing.Index.Differs).
 func (b *builder) nameIssue(u units.Unit, key string, rec store.Record, en, jp *align.LangAligned) *validate.Issue {
-	if !b.comparing() || rec.Origin != store.OriginClaude || !b.opt.Names.IsName(u.Field, u.KR) {
+	file := keyFile(key)
+	if !b.comparing() || rec.Origin != store.OriginClaude || !b.opt.Names.IsNameAt(file, u.Field, u.KR) {
 		return nil
 	}
-	return b.opt.Names.Differs(u.Field, u.KR, rec.ZH, b.noteOn(u, key), alignedText(jp), alignedText(en))
+	return b.opt.Names.DiffersAt(file, u.Field, u.KR, rec.ZH, b.noteOn(u, key), alignedText(jp), alignedText(en))
+}
+
+// keyFile is the file of a unit key ("<file>|<pointer>").
+func keyFile(key string) string {
+	file, _, _ := strings.Cut(key, "|")
+	return file
 }
 
 // noteOn is what the translator noted on unit u (key) when translating the KR
@@ -889,7 +896,7 @@ func (b *builder) compareWithExisting(u units.Unit, key string, rec store.Record
 	}
 	ix := b.opt.Names
 	var exact *existing.Name // the name a name field is, warned of by nameIssue
-	if ix.IsName(u.Field, u.KR) {
+	if ix.IsNameAt(keyFile(key), u.Field, u.KR) {
 		exact = ix.Lookup(u.KR)
 	}
 	lines := keptLines(rec.PrevKR, rec.PrevZH, u.KR, rec.ZH)

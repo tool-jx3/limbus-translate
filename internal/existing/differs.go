@@ -20,7 +20,13 @@ const CodeNameDiffers = "name-differs"
 // they point at and the note does not write the KR name. The warning is
 // about the variant that matches best (see bestVariant): its main rendering.
 func (ix *Index) Differs(field, kr, zh, note, jp, en string) *validate.Issue {
-	if !ix.IsName(field, kr) || ix.Declined(kr) {
+	return ix.DiffersAt("", field, kr, zh, note, jp, en)
+}
+
+// DiffersAt is Differs for a unit of file, so that a field named for that
+// file only (see IsNameField) counts as a name field.
+func (ix *Index) DiffersAt(file, field, kr, zh, note, jp, en string) *validate.Issue {
+	if !ix.IsNameAt(file, field, kr) || ix.Declined(kr) {
 		return nil
 	}
 	name := ix.Lookup(kr)

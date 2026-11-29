@@ -2690,3 +2690,45 @@ func TestCharacterByItemID(t *testing.T) {
 		}
 	}
 }
+
+// A hit where the text starts with one of not_forms, another word that begins
+// with the KR, does not count; the other hits of the same text still do.
+func TestTermNotForms(t *testing.T) {
+	term := rules.Term{KR: "부적", NotForms: []string{"부적합"}}
+	for text, want := range map[string]bool{
+		"부적을 붙인다":         true,
+		"부적합한 물리 피해":      false,
+		"부적합한 피해와 부적이 있다": true,
+	} {
+		if got := term.OccursIn(text); got != want {
+			t.Errorf("OccursIn(%q) = %v, want %v", text, got, want)
+		}
+	}
+	if got := term.Spans("부적합한 부적"); !reflect.DeepEqual(got, [][2]int{{len("부적합한 "), len("부적합한 부적")}}) {
+		t.Errorf("Spans = %v, want only the second hit", got)
+	}
+	verb := rules.Term{KR: "중지", NotForms: []string{"중지하", "중지되"}}
+	if verb.OccursIn("일시 중지하라는 명령") || verb.OccursIn("기능이 중지되었군요") || !verb.OccursIn("중지의 해결사") {
+		t.Error("not_forms of 중지 wrong")
+	}
+	sub := rules.Term{KR: "충전", Match: rules.MatchSubstring, NotForms: []string{"충전지"}}
+	if sub.OccursIn("충전지 케이스") || !sub.OccursIn("재충전") {
+		t.Error("not_forms with MatchSubstring wrong")
+	}
+}
+
+func TestLintGlossaryNotForms(t *testing.T) {
+	root := copyRules(t)
+	edit(t, root, "glossary/terms.yaml", func(s string) string {
+		return s + "\n- kr: 백화\n  zh: 百花\n  not_forms: [백화점, 백화, 상점]\n  status: approved\n"
+	})
+	msg := lintMessages(rules.Lint(root))
+	for _, want := range []string{`not_forms holds "백화"`, `not_forms holds "상점"`} {
+		if !strings.Contains(msg, want) {
+			t.Errorf("lint lacks %q:\n%s", want, msg)
+		}
+	}
+	if strings.Contains(msg, `not_forms holds "백화점"`) || strings.Contains(msg, "unknown") && strings.Contains(msg, "not_forms") {
+		t.Errorf("a valid not_forms is reported:\n%s", msg)
+	}
+}

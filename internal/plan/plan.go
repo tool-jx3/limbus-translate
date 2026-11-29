@@ -495,7 +495,9 @@ func (p *planner) writeNames(st *store.Store) error {
 	if err != nil {
 		return err
 	}
-	keepTable, keepIndex := table != nil && table.RawTag == tag, index != nil && index.RawTag == tag
+	// A table of other fields (names.fields of lct.yaml changed) is made again.
+	keepTable := table != nil && table.RawTag == tag && slices.Equal(table.Fields, p.in.NameFields)
+	keepIndex := index != nil && index.RawTag == tag
 	if !keepTable || !keepIndex {
 		sources, texts, err := p.collectSources(!keepTable, !keepIndex)
 		if err != nil {
@@ -539,7 +541,7 @@ func (p *planner) collectSources(names, texts bool) ([]existing.Source, []existi
 		for _, u := range f.units {
 			key := units.Key(f.name, u.Pointer)
 			rec, usable := p.usableRecord(key)
-			if names && usable && slices.Contains(p.in.NameFields, u.Field) {
+			if names && usable && existing.IsNameField(p.in.NameFields, f.name, u.Field) {
 				if al == nil {
 					al = align.NewFileAligner(f.name, f.doc, p.in.Src.EN, p.in.Src.JP)
 				}

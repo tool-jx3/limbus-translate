@@ -59,7 +59,15 @@ type Rendering struct {
 // Source is a unit as Collect reads it. JP and EN are "" when none is aligned.
 type Source struct{ Key, Field, KR, ZH, Origin, JP, EN string }
 
-// Collect builds the table of the units whose Field is one of fields. Units
+// IsNameField reports whether field of file is one of fields: an entry is a
+// field name, which counts in every file, or "<file>:<field>", which counts in
+// that file of the pack only (for example "Personalities.json:title").
+func IsNameField(fields []string, file, field string) bool {
+	return slices.Contains(fields, field) || (file != "" && slices.Contains(fields, file+":"+field))
+}
+
+// Collect builds the table of the units whose Field is one of fields (see
+// IsNameField; the file is that of the unit's Key). Units
 // copied, fallen back or without an origin are skipped, and so are those
 // whose KR is shorter than two runes or holds no letter once its tags are
 // gone (punctuation such as "..." is no name), or whose translation is empty
@@ -85,7 +93,8 @@ func Collect(rawTag string, fields []string, units []Source) *Table {
 	byKR := map[string]*entry{}
 
 	for _, u := range sorted {
-		if !slices.Contains(fields, u.Field) {
+		file, _, _ := strings.Cut(u.Key, "|")
+		if !IsNameField(fields, file, u.Field) {
 			continue
 		}
 		switch u.Origin {

@@ -5,6 +5,9 @@
       逐個狀態 id 判斷詳細框顯示什麼，寫成 TSV（data/buff-quantities.tsv 的格式），並印出各類的個數。
   python3 -I buffquantities.py conflicts <分類.tsv> <raw 資料夾> <譯文資料夾> <輸出.tsv>
       找出 KR／JP／EN／譯文裡，量詞與分類不合的地方（例如「只有層數」的狀態寫了「回」），印出統計。
+  python3 -I buffquantities.py check <靜態資料 JSON 資料夾> <raw 資料夾> <譯文資料夾> <狀態 id,…>
+      逐處核對譯文裡這些狀態的數字：技能等有 buffData 的，「N級 [X] 強度」「N層 [X]」要等於某個 stack、
+      「N回 [X]」要等於某個 turn。印出不相符與沒有 buffData 可比的地方，和各類的次數。
 
 靜態資料 JSON 資料夾是 staticdata.py unpack 解出來的；raw 資料夾是 raw 分支（含 kr/、en/、jp/）；
 譯文資料夾是 tw 分支的 LimbusCompany_Data/Lang/zh-TW。
@@ -162,12 +165,94 @@ def cmd_conflicts(tsv, raw, tw, out_path):
     print("和分類不合：", len(found), "處", dict(collections.Counter((r[0], r[1], r[2]) for r in found)))
 
 
+def static_scripts(folder, ids):
+    """靜態資料裡每個技能、被動等（有 id 的物件），給這些狀態的 (狀態, stack, turn, value)。"""
+    out = collections.defaultdict(list)
+
+    def scripts(node, acc):
+        if isinstance(node, dict):
+            data = node.get("buffData")
+            if "scriptName" in node and isinstance(data, dict) and data.get("buffKeyword") in ids:
+                acc.append((data["buffKeyword"], str(data.get("stack")), str(data.get("turn")), data.get("value")))
+            for value in node.values():
+                scripts(value, acc)
+        elif isinstance(node, list):
+            for value in node:
+                scripts(value, acc)
+
+    def entities(node, kind):
+        if isinstance(node, dict):
+            if isinstance(node.get("id"), (int, str)) and ("skillData" in node or kind == "passive"):
+                acc = []
+                scripts(node, acc)
+                if acc:
+                    out[(kind, node["id"])] += acc
+            for value in node.values():
+                entities(value, kind)
+        elif isinstance(node, list):
+            for value in node:
+                entities(value, kind)
+
+    for path in glob.glob(os.path.join(folder, "*.json")):
+        name = os.path.basename(path)
+        entities(read(path), "skill" if "skill" in name else "passive" if "passive" in name else "")
+    return out
+
+
+def at(node, pointer):
+    for tok in pointer.split("/")[1:]:
+        if node is None:
+            return None
+        node = node[int(tok)] if isinstance(node, list) else node.get(tok)
+    return node
+
+
+def cmd_check(static_dir, raw, tw, id_list):
+    ids = set(id_list.split(","))
+    given = static_scripts(static_dir, ids)
+    alt = "|".join(sorted(ids))
+    rx = re.compile(r"(\d+)\s*(級|回|層)\s*\[(" + alt + r")\]|\[(" + alt + r")\]\s*(強度|回數|層數)")
+    totals = collections.Counter()
+    for path in sorted(glob.glob(os.path.join(tw, "**", "*.json"), recursive=True)):
+        name = os.path.relpath(path, tw)
+        base = os.path.basename(name)
+        if base.startswith(("Bufs", "BattleKeywords")):
+            continue
+        doc = read(path)
+        kr = read(os.path.join(raw, "kr", os.path.dirname(name), "KR_" + base))
+        if not isinstance(doc, dict) or not isinstance(kr, dict):
+            continue
+        kind = "skill" if base.startswith("Skills") else "passive" if base.startswith("Passive") else ""
+        for pointer, text in strings(doc):
+            for m in rx.finditer(text):
+                buff, word = m.group(3) or m.group(4), m.group(2) or {"強度": "級", "回數": "回", "層數": "層"}[m.group(5)]
+                index = re.match(r"(\d+)/", pointer[len("dataList/"):] + "/") if pointer.startswith("dataList/") else None
+                entry = at(kr, "/dataList/" + index.group(1)) if index else None
+                pairs = [g for g in given.get((kind, entry.get("id") if isinstance(entry, dict) else None), []) if g[0] == buff]
+                if not pairs or m.group(1) is None:
+                    verdict = "無數字或無 buffData"
+                else:
+                    n = m.group(1)
+                    if word == "回":
+                        ok = any(t == n for _, _, t, _ in pairs)
+                    else:
+                        ok = any(s == n or str(v) == n for _, s, _, v in pairs)
+                    verdict = "相符" if ok else "不符"
+                totals[(buff, word, verdict)] += 1
+                if verdict != "相符":
+                    print(verdict, name + "|/" + pointer, buff, (m.group(1) or "") + word, pairs[:4], sep="\t")
+    for key, n in sorted(totals.items()):
+        print(n, *key)
+
+
 def main():
     args = sys.argv[1:]
     if len(args) == 4 and args[0] == "classify":
         cmd_classify(*args[1:])
     elif len(args) == 5 and args[0] == "conflicts":
         cmd_conflicts(*args[1:])
+    elif len(args) == 5 and args[0] == "check":
+        cmd_check(*args[1:])
     else:
         sys.exit(__doc__)
 
