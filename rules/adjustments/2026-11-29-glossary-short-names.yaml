@@ -1,0 +1,142 @@
+- key: Skills_Ego_Personality-02.json|/dataList/10/levelList/1/coinlist/0/coindescs/1/desc
+  raw: raw-20261126
+  kr_sha: f9b1a34e5b7144a8265ac408993bd55f30efe0eff9126958a527ba3f23cb3876
+  zh: <style="highlight">[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)</style>
+  reason: 14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: Skills_Ego_Personality-02.json|/dataList/10/levelList/2/coinlist/0/coindescs/1/desc
+  raw: raw-20261126
+  kr_sha: ee3e7a4e06ad7e11714e6c9a107d78e0106c11eb9f96503343d86a7b7162cb97
+  zh: '[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)<style="highlight"></style>'
+  reason: 14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: Skills_Ego_Personality-02.json|/dataList/10/levelList/2/coinlist/1/coindescs/0/desc
+  raw: raw-20261126
+  kr_sha: 4ae214c4412d6a301af74df80737b79aa2b742ab6902cc50328098d7caa58c43
+  zh: <style="highlight">[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 3)回 [Combustion] (最多2回；無條件捨去)</style>
+  reason: 14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: Skills_Ego_Personality-02.json|/dataList/11/levelList/1/coinlist/1/coindescs/1/desc
+  raw: raw-20261126
+  kr_sha: f9b1a34e5b7144a8265ac408993bd55f30efe0eff9126958a527ba3f23cb3876
+  zh: <style="highlight">[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)</style>
+  reason: 14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: Skills_Ego_Personality-02.json|/dataList/11/levelList/2/coinlist/0/coindescs/1/desc
+  raw: raw-20261126
+  kr_sha: 4ae214c4412d6a301af74df80737b79aa2b742ab6902cc50328098d7caa58c43
+  zh: <style="highlight">[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 3)回 [Combustion] (最多2回；無條件捨去)</style>
+  reason: 14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: Skills_Ego_Personality-02.json|/dataList/11/levelList/2/coinlist/1/coindescs/1/desc
+  raw: raw-20261126
+  kr_sha: ee3e7a4e06ad7e11714e6c9a107d78e0106c11eb9f96503343d86a7b7162cb97
+  zh: '[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)<style="highlight"></style>'
+  reason: 14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: BattleKeywords-BossRaid.json|/dataList/21/summary
+  raw: raw-20261126
+  kr_sha: 1eaeea894d5f9c7a2966dbe7a2dcc809c2449241fb92a6ee6b1f8a437fc7256d
+  zh: 燒傷技能造成的傷害增加；混亂閾值前移改為造成暴怒傷害
+  reason: 14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: BattleKeywords.json|/dataList/630/desc
+  raw: raw-20261126
+  kr_sha: e9d08e197cfa6a45dbb96fe3c2d1a734a77faa5d1cea14a59c661425071f70ca
+  zh: |-
+    - 強度/回數最大值：100/4
+    - 受到施加燒傷強度、回數或特殊燒傷的技能攻擊後，於該技能攻擊結束時，強度增加5(每個技能最多1次)
+    - 回合結束時，回數增加1
+    - 回數為4時，受到(強度x回數+44)點暴怒傷害，並使本效果消失
+  reason: 14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: Bufs-BossRaid.json|/dataList/21/summary
+  raw: raw-20261126
+  kr_sha: 1eaeea894d5f9c7a2966dbe7a2dcc809c2449241fb92a6ee6b1f8a437fc7256d
+  zh: 燒傷技能造成的傷害增加；混亂閾值前移改為造成暴怒傷害
+  reason: 14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: Bufs.json|/dataList/714/desc
+  raw: raw-20261126
+  kr_sha: e9d08e197cfa6a45dbb96fe3c2d1a734a77faa5d1cea14a59c661425071f70ca
+  zh: |-
+    - 強度/回數最大值：100/4
+    - 受到施加燒傷強度、回數或特殊燒傷的技能攻擊後，於該技能攻擊結束時，強度增加5(每個技能最多1次)
+    - 回合結束時，回數增加1
+    - 回數為4時，受到(強度x回數+44)點暴怒傷害，並使本效果消失
+  reason: 14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: ActionEvents-walpu10.json|/dataList/1/options/1/messageDesc
+  raw: raw-20261126
+  kr_sha: ac53ba7935d996bef892747395c6aac4c8dcc3b7b893d7b869aa4abb399e065b
+  zh: 暴怒優勢判定 成功後，獲得1件突刺E.G.O飾品
+  reason: 14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）；「유리 판정」其他地方寫「優勢判定」（11 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: EGOgift_MirrorDungeon.json|/dataList/203/desc
+  raw: raw-20261126
+  kr_sha: f63c87286ee4f99ed56b40af56d647f6d81de891944f18978a1de4674792303e
+  zh: |-
+    暴怒共鳴不低於3時，使施加 [Combustion] 或特殊燒傷的技能獲得拚點威力 +1
+    - 若是不低於3的憤怒完全共鳴或不低於6的暴怒共鳴，則改為獲得拚點威力 +2
+
+    [第1、第2順位友方單位專屬]
+
+    友方單位攻擊敵方單位時，若目標現存體力不高於(目標的 [Combustion] 強度)%(若是異想體，則改為本體體力)，則使該友方單位增加 [Combustion] 強度、[Combustion] 回數或施加特殊燒傷的攻擊技能造成的傷害+50%。
+  reason: 14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: BattleKeywords-schema.json|/dataList/3/desc
+  raw: raw-20261126
+  kr_sha: 463302fcd13d55a26b4a55e10340eb1e78b9feed0ca424cb63827abb6cb0feda
+  zh: |-
+    - 士氣低落
+    - 回合開始時，獲得1層傷害強化、1層易損
+  reason: 14-short-names：狀態「취약」（Fragile）的譯名是「易損」（詞彙表、Bufs 名稱）；這裡是狀態，不是抗性等級。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: BattleKeywords-schema.json|/dataList/4/desc
+  raw: raw-20261126
+  kr_sha: 2814ae6af727d50f9c675a5c7e031857d01a00c88a73b41ea554b401947c8136
+  zh: |-
+    - 陷入恐慌
+    - 回合開始時，獲得2層傷害強化、2層易損
+  reason: 14-short-names：狀態「취약」（Fragile）的譯名是「易損」（詞彙表、Bufs 名稱）；這裡是狀態，不是抗性等級。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: Bufs-schema.json|/dataList/3/desc
+  raw: raw-20261126
+  kr_sha: 463302fcd13d55a26b4a55e10340eb1e78b9feed0ca424cb63827abb6cb0feda
+  zh: |-
+    - 士氣低落
+    - 回合開始時，獲得1層傷害強化、1層易損
+  reason: 14-short-names：狀態「취약」（Fragile）的譯名是「易損」（詞彙表、Bufs 名稱）；這裡是狀態，不是抗性等級。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: Bufs-schema.json|/dataList/4/desc
+  raw: raw-20261126
+  kr_sha: 2814ae6af727d50f9c675a5c7e031857d01a00c88a73b41ea554b401947c8136
+  zh: |-
+    - 陷入恐慌
+    - 回合開始時，獲得2層傷害強化、2層易損
+  reason: 14-short-names：狀態「취약」（Fragile）的譯名是「易損」（詞彙表、Bufs 名稱）；這裡是狀態，不是抗性等級。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: LimtochessUI.json|/dataList/948/content
+  raw: raw-20261126
+  kr_sha: 757ba436aa15214fbc50dacfb3b4cf62bb092f7ff0603364ef0f26ade6fd99b1
+  zh: 受到攻擊時，若體力不低於80%、花瓣低於10且沒有易損，則使用防守
+  reason: 14-short-names：狀態「취약」（Fragile）的譯名是「易損」（詞彙表、Bufs 名稱）；這裡是狀態，不是抗性等級（EN「no Fragile」）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: StoryData/8D102B.json|/dataList/21/content
+  raw: raw-20261126
+  kr_sha: c03cf35a0ee00e8c13efda4dadf1103326a7fcd2b3dc54caf562c1fef4528cd4
+  zh: 鴻璐先生。你果然來過這裡吧……？
+  reason: 14-short-names：홍루 的譯名是「鴻璐」（詞彙表；名稱表 40 處），「鴻潞」是錯字。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: StoryData/8D102B.json|/dataList/100/content
+  raw: raw-20261126
+  kr_sha: cb5a6390c902e561aa914626dd3d1582b7aae84f025a26d58a5121b6dcf9d3b8
+  zh: ……鴻璐似乎仍不打算做出任何選擇。
+  reason: 14-short-names：홍루 的譯名是「鴻璐」（詞彙表；名稱表 40 處），「鴻潞」是錯字。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: StoryData/8D102B.json|/dataList/138/content
+  raw: raw-20261126
+  kr_sha: 848f1e7dc3d663d40d4527f5d97b0eaa45cdd210701ab435101f90a90681a7a0
+  zh: 和現在不同，小時候的鴻璐……
+  reason: 14-short-names：홍루 的譯名是「鴻璐」（詞彙表；名稱表 40 處），「鴻潞」是錯字。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml

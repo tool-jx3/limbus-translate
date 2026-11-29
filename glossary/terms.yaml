@@ -6294,7 +6294,8 @@
   zh: 輕蔑
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 77 處當名稱用（EN 在句中寫出名稱），其中 77 處已用此譯名。2026-11-29
+  not_files: ["group:BgmLyrics/"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 77 處當名稱用（EN 在句中寫出名稱），其中 77 處已用此譯名。另排除敘事檔群組（BgmLyrics：1 個單位，0 個用此譯名）。2026-11-29
 
 - kr: 경외
   jp: 畏敬
@@ -6318,10 +6319,10 @@
   zh: 昂揚
   status: approved
   category: [buff]
-  not_files: ["Passives_Assist-a1c8p2.json"]
+  not_files: ["Passives_Assist-a1c8p2.json", "family:story-main", "family:identity", "family:announcer"]
   meaning: 狀態「고양」（Morale Boost，id Exalted）：每回合獲得傷害強化，帶有醉意時不生效。
   sources: ["game:Bufs.json#/dataList/176/desc"]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 24 處當名稱用（EN 在句中寫出名稱），其中 24 處已用此譯名。名稱表另有「高揚」（Passives_Assist-a1c8p2 支援被動 40000204，EN 也是 Morale Boost），是同名的不同被動，保留原譯名，用 not_files 排除；這個檔只有被動名稱提到 고양。2026-11-29
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 24 處當名稱用（EN 在句中寫出名稱），其中 24 處已用此譯名。名稱表另有「高揚」（Passives_Assist-a1c8p2 支援被動 40000204，EN 也是 Morale Boost），是同名的不同被動，保留原譯名，用 not_files 排除；這個檔只有被動名稱提到 고양。2026-11-29 依實際譯文排除劇情、語音等族群（story-main、identity、announcer：6 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
 
 - kr: 골단
   jp: 骨断
@@ -6345,10 +6346,10 @@
   zh: 狂暴
   status: approved
   category: [buff]
-  not_files: ["Skills_personality-06.json", "Skills_Enemy-pilgrimage.json"]
+  not_files: ["Skills_personality-06.json", "Skills_Enemy-pilgrimage.json", "family:identity"]
   meaning: 狀態「광란」（Frenzy，id Enrage）：本回合獲得強壯與易損並改變行動；異想體被動「進入狂暴狀態時…」也指它。
   sources: ["game:Bufs.json#/dataList/127/desc", "game:Passives_Abnormality.json#/dataList/29/desc"]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 5 處當名稱用（EN 在句中寫出名稱），其中 5 處已用此譯名。名稱表另有「喪心病狂」（Skills_personality-06 技能 1060703，EN Rampage）與「狂亂」（Skills_Enemy-pilgrimage 敵人技能 9102902），是同名的不同技能，各保留原譯名，用 not_files 排除；這兩個檔只有技能名稱提到 광란。2026-11-29
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 5 處當名稱用（EN 在句中寫出名稱），其中 5 處已用此譯名。名稱表另有「喪心病狂」（Skills_personality-06 技能 1060703，EN Rampage）與「狂亂」（Skills_Enemy-pilgrimage 敵人技能 9102902），是同名的不同技能，各保留原譯名，用 not_files 排除；這兩個檔只有技能名稱提到 광란。2026-11-29 依實際譯文排除劇情、語音等族群（identity：1 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
 
 - kr: 광신
   jp: 狂信
@@ -6487,7 +6488,10 @@
   zh: 泛用
   status: approved
   category: [ego]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 98 處當名稱用（EN 在句中寫出名稱），其中 98 處已用此譯名。2026-11-29
+  not_files: ["family:story-interlude", "family:identity"]
+  meaning: E.G.O 飾品的類別「범용」（Keywordless，泛用）。圖式構築的「범용」資源（通用碎片）、一般的「通用」不是這個詞。
+  sources: ["game:EgoGiftCategory.json#/dataList/11/name"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 98 處當名稱用（EN 在句中寫出名稱），其中 98 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-interlude、identity：2 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
 
 - kr: 본체
   jp: 本体
@@ -6495,7 +6499,8 @@
   zh: 本體
   status: approved
   category: [combat]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 164 處當名稱用（EN 在句中寫出名稱），其中 158 處已用此譯名。2026-11-29
+  not_files: ["family:story-interlude", "family:identity", "group:StageNode"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 164 處當名稱用（EN 在句中寫出名稱），其中 158 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-interlude、identity：2 個單位，0 個用此譯名，多是一般詞義）。另排除敘事檔群組（StageNode：1 個單位，0 個用此譯名）。2026-11-29
 
 - kr: 부적
   jp: お札
@@ -6503,7 +6508,8 @@
   zh: 符咒
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 76 處當名稱用（EN 在句中寫出名稱），其中 76 處已用此譯名。2026-11-29
+  not_files: ["family:rpg"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 76 處當名稱用（EN 在句中寫出名稱），其中 76 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（rpg：1 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
 
 - kr: 분노
   jp: 憤怒
@@ -6511,7 +6517,8 @@
   zh: 暴怒
   status: approved
   category: [general, combat, sin]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 260 處當名稱用（EN 在句中寫出名稱），其中 249 處已用此譯名。罪孽屬性 Wrath；現行譯文有 11 處寫「憤怒」。2026-11-29
+  not_files: ["family:story-main", "family:announcer", "family:rpg", "group:AbEvents", "group:BattleSpeechBubbleDlg", "group:IntroduceCharacter", "group:StoryTheaterMain", "group:StoryTheaterPersonality"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 260 處當名稱用（EN 在句中寫出名稱），其中 249 處已用此譯名。罪孽屬性 Wrath；現行譯文有 11 處寫「憤怒」。2026-11-29 依實際譯文排除劇情、語音等族群（story-main、announcer、rpg：36 個單位，0 個用此譯名，多是一般詞義）。另排除敘事檔群組（AbEvents、BattleSpeechBubbleDlg、IntroduceCharacter、StoryTheaterMain、StoryTheaterPersonality：27 個單位，0 個用此譯名）。2026-11-29
 
 - kr: 빙결
   jp: 凍結
@@ -6559,7 +6566,10 @@
   zh: 索德
   status: approved
   category: [city]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 80 處當名稱用（EN 在句中寫出名稱），其中 80 處已用此譯名。2026-11-29
+  not_files: ["family:ally", "family:keywords", "family:mirror"]
+  meaning: 人物「소드」（Saude）。「바스타드 소드」（變種劍）、「케인 소드」等一般的劍不是這個詞。
+  sources: ["game:ScenarioModelCodes-AutoCreated.json#/dataList/50/name"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 80 處當名稱用（EN 在句中寫出名稱），其中 80 處已用此譯名。2026-11-29 依實際譯文排除一般的劍（바스타드 소드、케인 소드）所在的族群（ally、keywords、mirror：12 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
 
 - kr: 속박
   jp: 束縛
@@ -6583,7 +6593,8 @@
   zh: 迅捷
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 199 處當名稱用（EN 在句中寫出名稱），其中 199 處已用此譯名。2026-11-29
+  not_files: ["family:story-main", "family:story-interlude", "family:identity", "family:announcer", "group:AbEvents", "group:AbnormalityGuides"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 199 處當名稱用（EN 在句中寫出名稱），其中 199 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-main、story-interlude、identity、announcer：38 個單位，0 個用此譯名，多是一般詞義）。另排除敘事檔群組（AbEvents、AbnormalityGuides：8 個單位，0 個用此譯名）。2026-11-29
 
 - kr: 약지
   jp: 薬指
@@ -6607,7 +6618,8 @@
   zh: 業報
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 13 處當名稱用（EN 在句中寫出名稱），其中 13 處已用此譯名。2026-11-29
+  not_files: ["family:story-main"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 13 處當名稱用（EN 在句中寫出名稱），其中 13 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-main：2 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
 
 - kr: 역린
   jp: 逆鱗
@@ -6647,7 +6659,8 @@
   zh: 憂鬱
   status: approved
   category: [general, combat, sin]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 245 處當名稱用（EN 在句中寫出名稱），其中 243 處已用此譯名。2026-11-29
+  not_files: ["family:story-main"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 245 處當名稱用（EN 在句中寫出名稱），其中 243 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-main：1 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
 
 - kr: 유충
   jp: 幼虫
@@ -6687,7 +6700,8 @@
   zh: 餘火
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 2 處當名稱用（EN 在句中寫出名稱），其中 0 處已用此譯名。2026-11-29
+  not_files: ["family:story-main"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 2 處當名稱用（EN 在句中寫出名稱），其中 0 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-main：1 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
 
 - kr: 적안
   jp: 赤眼
@@ -6711,6 +6725,8 @@
   zh: 中指
   status: approved
   category: [city]
+  meaning: 指派組織「中指」（The Middle）。「중지하다／중지되다」（中止、停止）是同音的另一個詞。
+  sources: ["game:ScenarioModelCodes-AutoCreated.json#/dataList/408/nickName"]
   notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 495 處當名稱用（EN 在句中寫出名稱），其中 494 處已用此譯名。2026-11-29
 
 - kr: 지령
@@ -6727,7 +6743,8 @@
   zh: 震顫
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 558 處當名稱用（EN 在句中寫出名稱），其中 556 處已用此譯名。2026-11-29
+  not_files: ["family:story-main", "family:story-interlude", "family:identity", "family:announcer", "group:AbEvents", "group:StageNode"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 558 處當名稱用（EN 在句中寫出名稱），其中 556 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-main、story-interlude、identity、announcer：28 個單位，0 個用此譯名，多是一般詞義）。另排除敘事檔群組（AbEvents、StageNode：7 個單位，0 個用此譯名）。2026-11-29
 
 - kr: 참회
   jp: 懺悔
@@ -6743,7 +6760,8 @@
   zh: 燭臺
   status: approved
   category: [general]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 8 處當名稱用（EN 在句中寫出名稱），其中 0 處已用此譯名。有 8 處寫「燭台」（異體字）。2026-11-29
+  also: ["燭台"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 8 處當名稱用（EN 在句中寫出名稱），其中 0 處已用此譯名。有 8 處寫「燭台」（異體字）。敵人名稱「형벌 촛대」（刑罰的燭台）在名稱表與 10 個單位都寫「燭台」，兩字是異體字，都接受（also）。2026-11-29
 
 - kr: 출혈
   jp: 出血
@@ -6751,7 +6769,8 @@
   zh: 流血
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 1036 處當名稱用（EN 在句中寫出名稱），其中 1036 處已用此譯名。2026-11-29
+  not_files: ["family:story-main", "family:story-interlude", "family:identity"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 1036 處當名稱用（EN 在句中寫出名稱），其中 1036 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-main、story-interlude、identity：4 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
 
 - kr: 충전
   jp: 充電
@@ -6759,7 +6778,10 @@
   zh: 充能
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 589 處當名稱用（EN 在句中寫出名稱），其中 581 處已用此譯名。2026-11-29
+  not_files: ["family:story-interlude", "group:AbEvents", "group:AbnormalityGuides", "group:LoginUIText", "group:ShopUI"]
+  meaning: 狀態「충전」（Charge）：消耗時強化特定技能，回數最多 20。一般的「充電」（電池、裝置）、腦啡肽的「補充」不是這個詞。
+  sources: ["game:Bufs.json#/dataList/14/desc"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 589 處當名稱用（EN 在句中寫出名稱），其中 581 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-interlude：1 個單位，0 個用此譯名，多是一般詞義）。另排除敘事檔群組（AbEvents、AbnormalityGuides：10 個單位，0 個用此譯名）。另排除 LoginUIText、ShopUI（30 個單位，0 個用此譯名）：這兩組的「충전」是「補充」腦啡肽、儲值。2026-11-29
 
 - kr: 취기
   jp: 酔い
@@ -6775,7 +6797,10 @@
   zh: 易損
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 369 處當名稱用（EN 在句中寫出名稱），其中 364 處已用此譯名。圖式構築的狀態說明有 5 處寫「脆弱」。2026-11-29
+  not_files: ["family:story-main", "family:story-interlude", "family:identity", "family:announcer", "group:AbnormalityGuides", "group:TutorialDesc"]
+  meaning: 狀態「취약」（Fragile，id Vulnerable）：本回合受到的傷害增加。抗性等級的「취약」（致命）、一般的「脆弱」不是這個詞。
+  sources: ["game:Bufs.json#/dataList/5/desc"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 369 處當名稱用（EN 在句中寫出名稱），其中 364 處已用此譯名。圖式構築的狀態說明有 5 處寫「脆弱」。2026-11-29 依實際譯文排除劇情、語音等族群（story-main、story-interlude、identity、announcer：8 個單位，0 個用此譯名，多是一般詞義）。另排除敘事檔群組（AbnormalityGuides、TutorialDesc：4 個單位，0 個用此譯名）。2026-11-29
 
 - kr: 침식
   jp: 侵蝕
@@ -6791,7 +6816,8 @@
   zh: 沉淪
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 571 處當名稱用（EN 在句中寫出名稱），其中 571 處已用此譯名。2026-11-29
+  not_files: ["family:story-interlude", "family:identity"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 571 處當名稱用（EN 在句中寫出名稱），其中 571 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-interlude、identity：3 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
 
 - kr: 탁류
   jp: 濁流
@@ -6831,7 +6857,8 @@
   zh: 捕縛
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 7 處當名稱用（EN 在句中寫出名稱），其中 7 處已用此譯名。2026-11-29
+  not_files: ["family:story-main", "family:story-interlude"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 7 處當名稱用（EN 在句中寫出名稱），其中 7 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-main、story-interlude：3 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
 
 - kr: 포자
   jp: 胞子
@@ -6855,7 +6882,8 @@
   zh: 誘惑
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 10 處當名稱用（EN 在句中寫出名稱），其中 10 處已用此譯名。2026-11-29
+  not_files: ["family:story-interlude", "family:identity"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 10 處當名稱用（EN 在句中寫出名稱），其中 10 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-interlude、identity：2 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
 
 - kr: 혈찬
   jp: 血餐
@@ -6887,7 +6915,10 @@
   zh: 呼吸法
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 375 處當名稱用（EN 在句中寫出名稱），其中 374 處已用此譯名。名稱表另有「喘息未定」：Passives.json 被動 19 的名稱（同名的另一個被動），保留原譯名；該檔內文也提到狀態，不整檔排除。2026-11-29
+  not_files: ["family:story-main", "family:story-interlude", "family:identity", "family:ego-voice", "family:rpg", "group:AbEvents", "group:AbnormalityGuides"]
+  meaning: 狀態「호흡」（Poise）：命中時提高暴擊機率。一般的「呼吸」、被動「호흡」（喘息未定）不是這個詞。
+  sources: ["game:Bufs.json#/dataList/47/desc"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 375 處當名稱用（EN 在句中寫出名稱），其中 374 處已用此譯名。名稱表另有「喘息未定」：Passives.json 被動 19 的名稱（同名的另一個被動），保留原譯名；該檔內文也提到狀態，不整檔排除。2026-11-29 依實際譯文排除劇情、語音等族群（story-main、story-interlude、identity、ego-voice、rpg：37 個單位，0 個用此譯名，多是一般詞義）。另排除敘事檔群組（AbEvents、AbnormalityGuides：5 個單位，0 個用此譯名）。2026-11-29
 
 - kr: 홍루
   jp: ホンル
@@ -6911,7 +6942,8 @@
   zh: 燒傷
   status: approved
   category: [buff]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 519 處當名稱用（EN 在句中寫出名稱），其中 519 處已用此譯名。2026-11-29
+  not_files: ["family:story-main"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 519 處當名稱用（EN 在句中寫出名稱），其中 519 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-main：1 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
 
 - kr: 휴고
   jp: ヒューゴ
