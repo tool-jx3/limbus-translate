@@ -140,3 +140,105 @@
   zh: 和現在不同，小時候的鴻璐……
   reason: 14-short-names：홍루 的譯名是「鴻璐」（詞彙表；名稱表 40 處），「鴻潞」是錯字。使用者同意依據明確者照改 2026-11-29
   rule: glossary/terms.yaml
+- key: BattleKeywords.json|/dataList/436/desc
+  raw: raw-20261126
+  kr_sha: f593a0375ccc9697ace879cfcdfb3df531bab2587bd2f309cde5d90777614c8e
+  zh: |-
+    - 特殊沉淪
+    - 最大值：10
+    - 每帶有1層本效果，使本單位受到來自怠惰、憂鬱攻擊技能的傷害+1%
+    - 本效果於最大層數時，使本單位獲得1層憂鬱易損(每回合最多1次)。使本單位受到與自身帶有的沉淪強度等量的憂鬱傷害，並解除本效果(消耗1回沉淪)
+    - 若本單位帶有本效果時陣亡，則使其1名理智值最高的友方單位獲得其死亡時帶有的一半效果層數(無條件捨去)
+    - 回合開始時，若戰場上沒有隸屬於LCA的人格，則使本效果解除
+  reason: 14-short-names：「우울」是罪孽屬性憂鬱（Gloom），譯文寫成「暴食」（탐식）是錯的；KR 只提到 나태、우울。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: Bufs.json|/dataList/520/desc
+  raw: raw-20261126
+  kr_sha: f593a0375ccc9697ace879cfcdfb3df531bab2587bd2f309cde5d90777614c8e
+  zh: |-
+    - 特殊沉淪
+    - 最大值：10
+    - 每帶有1層本效果，使本單位受到來自怠惰、憂鬱攻擊技能的傷害+1%
+    - 本效果於最大層數時，使本單位獲得1層憂鬱易損(每回合最多1次)。使本單位受到與自身帶有的沉淪強度等量的憂鬱傷害，並解除本效果(消耗1回沉淪)
+    - 若本單位帶有本效果時陣亡，則使其1名理智值最高的友方單位獲得其死亡時帶有的一半效果層數(無條件捨去)
+    - 回合開始時，若戰場上沒有隸屬於LCA的人格，則使本效果解除
+  reason: 14-short-names：「우울」是罪孽屬性憂鬱（Gloom），譯文寫成「暴食」（탐식）是錯的；KR 只提到 나태、우울。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: StoryData/E719B.json|/dataList/97/teller
+  raw: raw-20261126
+  kr_sha: 6b8b196a54e36006258fafffe0054994eeca9b97c2e0398b0df0931b5cc773fc
+  zh: 杉三
+  reason: 14-short-names：人名「삼삼」譯「杉三」（詞彙表、名稱表），「衫三」是錯字。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: StoryData/P10814.json|/dataList/47/content
+  raw: raw-20261126
+  kr_sha: e96d99e247b209f8e1ae816fa0acebea069cf9488352fd4926b102e54d7bb181
+  zh: 我是為了向太陽事務所報仇的。那個，聽說他們殺了去討保護費的中指成員……
+  reason: 14-short-names：「중지 사람」是指派組織「中指」的成員（詞彙表），「中止」是錯字。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: StoryData/P10514.json|/dataList/13/content
+  raw: raw-20261126
+  kr_sha: a86c429bca79f297d4ae7655f988c8bdced94548f32c973db0913149d82f5498
+  zh: 從十名以上的受害者身上，收集到在吸入孢子後的23小時06分21秒後，對腦活動沒有影響的情報。
+  reason: 14-short-names：「포자」譯「孢子」（詞彙表；「胞子」是日文用字）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: StoryData/P10514.json|/dataList/14/content
+  raw: raw-20261126
+  kr_sha: e68e10d84fe61f413290b458940d39419526cc0cc361fe0366fa1150190f3838
+  zh: 基於資訊作出結論：在吸入孢子的末期……被視為「最終孵化」的症狀的枕葉肥大症狀，會在不明的特定時間急速增長，對初期階段找到「卵」並抹除的方案的研究價值提升了7.1409%。
+  reason: 14-short-names：「포자」譯「孢子」（詞彙表；「胞子」是日文用字）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: BattleKeywords-BossRaid.json|/dataList/13/desc
+  raw: raw-20261126
+  kr_sha: 92c61db4fe080e448045ede02f7a02dac8fbfaaf311519894f90be4bf279f6e0
+  zh: |-
+    - 關卡開始時，若登場的<color=#f8c200>屬於中指</color>的人格不低於4名，則<color=#f8c200>改變</color>里卡多第1、2階段的模式
+    - <color=#f8c200>裝備了守備技能</color>的人格不會被里卡多的技能效果<color=#f8c200>施加麻痺 </color>
+  reason: 14-short-names：狀態「마비」譯「麻痺」（詞彙表，其他 220 處），「麻痹」是異體字。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: Bufs-BossRaid.json|/dataList/13/desc
+  raw: raw-20261126
+  kr_sha: 92c61db4fe080e448045ede02f7a02dac8fbfaaf311519894f90be4bf279f6e0
+  zh: |-
+    - 關卡開始時，若登場的<color=#f8c200>屬於中指</color>的人格不低於4名，則<color=#f8c200>改變</color>里卡多第1、2階段的模式
+    - <color=#f8c200>裝備了守備技能</color>的人格不會被里卡多的技能效果<color=#f8c200>施加麻痺 </color>
+  reason: 14-short-names：狀態「마비」譯「麻痺」（詞彙表，其他 220 處），「麻痹」是異體字。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: StoryData/P10713.json|/dataList/50/content
+  raw: raw-20261126
+  kr_sha: 4e9e5ffff2c5e0890dc80a155bb52d52d4ae56c034a68f14106f6e07ca400c51
+  zh: 你有看見之前來的那群代理人混帳東西嗎？說是食指的指令，全部的人就衝進去經濟艙佔位了。
+  reason: 14-short-names：「검지의 지령」是食指的「指令」（Prescript，詞彙表；其他 417 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: PersonalityVoiceDlg/Voice_Yisang_KumoIndex_10115.json|/dataList/8/dlg
+  raw: raw-20261126
+  kr_sha: 1f17a658747665bb86000470e68830676fbc1b6386a9538e2ecccd65551b3d07
+  zh: |-
+    這座都市無論晝夜……無論何時眺望，只見如浸雨般的迷濛蒼白。因此對我而言，無需雨傘。反之，晴朗之時也無需陽傘。
+    我只需抓著指令授予的事物揮舞……縱使眼前始終白濛也沒有問題。
+  reason: 14-short-names：食指人格的「지령」是「指令」（Prescript，詞彙表；其他 417 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: StoryData/S813B.json|/dataList/167/content
+  raw: raw-20261126
+  kr_sha: 4564feba31c60a24217f7a4de8167e08ce0afb218ef3f839bba360515ec76b60
+  zh: 住在鴻園的兄弟姊妹，一直以來都是這樣打招呼的嗎？
+  reason: 14-short-names：地名「홍원」譯「鴻園」（詞彙表；其他 869 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: StoryData/8D209A.json|/dataList/85/place
+  raw: raw-20261126
+  kr_sha: 92ca27fc5336872480b56aa740d19323a568a916b34e08856e5b7b3c8aaaec43
+  zh: 過去，某日的鴻園
+  reason: 14-short-names：地名「홍원」譯「鴻園」（詞彙表；其他 869 處）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: Passives_Abnormality-a1c6p3.json|/dataList/11/name
+  raw: raw-20261126
+  kr_sha: 6c148ca5d79b82d94f32d47d618315cb1278f520e5d2ae598e7ba21a3495252a
+  zh: 捕縛解除
+  reason: 14-short-names：狀態「포박」（Trussed）譯「捕縛」（詞彙表、Bufs 名稱）。使用者同意依據明確者照改 2026-11-29
+  rule: glossary/terms.yaml
+- key: EGOgift_MirrorDungeon_2.json|/dataList/1/simpleDesc/2/simpleDesc
+  raw: raw-20261126
+  kr_sha: 8df51c8864b18c1543affd9a0936beb83ca32f5d72c2b4d5bce69fe786851979
+  zh: 施加等同於陣亡單位剩餘燒傷強度的 [Combustion] 強度
+  reason: 14-short-names：KR「사망한 적의 남은 화상 위력 수치만큼」、JP「残った火傷威力の数値だけ」、EN「equal to (remaining [Combustion] Stack on defeated enemy)」都是等量，譯文的「一半」是錯的。使用者同意依據明確者照改 2026-11-29
+  rule: guides/shared/skill-text.md

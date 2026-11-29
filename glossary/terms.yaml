@@ -6489,10 +6489,10 @@
   zh: 泛用
   status: approved
   category: [ego]
-  not_files: ["family:story-interlude", "family:identity"]
+  not_files: ["family:story-interlude", "family:identity", "LimtochessUI.json"]
   meaning: E.G.O 飾品的類別「범용」（Keywordless，泛用）。圖式構築的「범용」資源（通用碎片）、一般的「通用」不是這個詞。
   sources: ["game:EgoGiftCategory.json#/dataList/11/name"]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 98 處當名稱用（EN 在句中寫出名稱），其中 98 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-interlude、identity：2 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 98 處當名稱用（EN 在句中寫出名稱），其中 98 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-interlude、identity：2 個單位，0 個用此譯名，多是一般詞義）。排除 LimtochessUI.json：圖式構築的「범용」是資源「通用碎片」（4 個單位，0 個用此譯名）。2026-11-29
 
 - kr: 본체
   jp: 本体
