@@ -1,8 +1,8 @@
 {
   "raw_tag": "raw-20261126",
   "raw_token": "l20261126_CyAvkL3PNEtM8xcoews6",
-  "rules_commit": "ed429164e1d309e1301f2cd4be487da3ce19e9fa",
-  "built_at": "2026-11-28T23:46:09Z",
+  "rules_commit": "cbd8b9247c838f407c24f1b996ccf8a6a71144a1",
+  "built_at": "2026-11-29T11:54:34Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
@@ -10,15 +10,15 @@
   },
   "notes_seen": 1149,
   "zips": {
-    "zh-TW_complete_raw-20261126.zip": "d3987f615531af4d467cc536dfa6127b02c661b93da4382708c3af66c2962714",
-    "zh-TW_text_raw-20261126.zip": "f7a106373b040c79c1f166eae63de51c9c41584c1a563d3e4feb16626265a4f7"
+    "zh-TW_complete_raw-20261126.zip": "ccba2aa43ad9e0a960f4ca420b7f992fe3ca616f0f51b901b40c9268c5ac3f43",
+    "zh-TW_text_raw-20261126.zip": "26f7786fa5c1b0552f5f4bf0ec0b680be663db9dbc47b2e7c2802839f6293cda"
   },
   "report": {
     "origins": {
-      "claude": 21765,
+      "claude": 21757,
       "copy": 93572,
-      "human": 455,
-      "paratranz": 163769
+      "human": 505,
+      "paratranz": 163727
     },
     "pending": 0,
     "needs_review": 0,
@@ -428,24 +428,6 @@
         "units": 11
       },
       {
-        "family": "story-interlude",
-        "field": "teller",
-        "kr": "삼삼",
-        "zh": [
-          "杉三",
-          "衫三"
-        ],
-        "keys": [
-          "StoryData/E719B.json|/dataList/71/teller",
-          "StoryData/E719B.json|/dataList/97/teller"
-        ],
-        "counts": [
-          10,
-          1
-        ],
-        "units": 11
-      },
-      {
         "family": "enemy",
         "field": "desc",
         "kr": "[OnSucceedAttack] 개화 1 부여",
@@ -564,15 +546,33 @@
           1
         ],
         "units": 9
+      },
+      {
+        "family": "abnormality",
+        "field": "story",
+        "kr": "어떻게 싸워야 할지 알 것 같네요.\n쓰러진 깡통들에게 가까이 갔더니, 안에서 기계가 이것저것 고치는 소리가 났었어요.\n아마도… 자동으로 몸을 수복 하는 장치가 안에 달려있는 것 같아요.\n그런데, 그 장치에 한계가 있는 건지 다섯 번 이상은 수리 되지 않았어요.\n문제는 되살아 날 때 마다 점점 강해진다는 건데…\n아무래도 자동으로 수복 하지 못하게 처리하는 방법을 찾아야 할 것 같아요. 그때까진 다섯 번이나 버티는 수 밖엔 없겠지만…\n아, 그런데.\n대체 안에 들어있는 ‘인간’은 어떻게 수복 되고 있는 걸까요?\n→ 환상체에게 물리적 의심을 가지지 마세요.",
+        "zh": [
+          "我想我知道該如何戰鬥了。\n當我靠近那些暈過去的罐頭人時，裡面響起了機器運作修復東西的聲音。\n也許……它們體內裝有自動修復身體的裝置。\n但是，那裝置似乎有限制，無法修復五次以上。\n問題是它們每次復活之後都會變得比之前更強……\n我們最好找到讓它們停止自動修復的方法。在那之前，我們就不得不堅持五回了……\n啊，不過。\n那裡面人類的部分是如何被修復的呢？\n→ 不要對異想體產生物理上的懷疑。",
+          "我想我明白了什麼。\n當我靠近那些暈過去的罐頭人時，我聽到了機器運作的聲音。聽上去就好像內部構造正在被修復。\n如果非要我猜的話……它們體內應該是裝有什麼自動修復設備。\n但是，那設備似乎最多只能修復五處受損點。\n問題是，每次它們被修好之後，都會變得比之前更強……\n我們應該找個方法完全解決它們，並讓那修復機器停下來。在那之前，我們不得不承受住他們的五次自我修復。\n噢，對了，\n你覺得那裡面人類的部分要怎麼修復？\n→不要懷疑異想體的身體構造。"
+        ],
+        "keys": [
+          "AbnormalityGuides.json|/dataList/12/storyList/2/story",
+          "AbnormalityGuides.json|/dataList/60/storyList/2/story"
+        ],
+        "counts": [
+          8,
+          1
+        ],
+        "units": 9
       }
     ],
     "notes": [],
-    "new_translated": 1928,
+    "new_translated": 1920,
     "shown": {
-      "claude": 21765,
+      "claude": 21757,
       "copy": 93572,
-      "human": 455,
-      "paratranz": 163769
+      "human": 505,
+      "paratranz": 163727
     },
     "misaligned": [
       {
@@ -682,17 +682,6 @@
     "provisional_terms": [],
     "kept_rewrites": [],
     "retranslated": [
-      {
-        "key": "ActionEvents-walpu10.json|/dataList/1/options/1/messageDesc",
-        "hunks": [
-          {
-            "old_kr": "분노 유리 판정 성공 시, 범용 E.G.O GIFT 획득",
-            "new_kr": "분노 유리 판정 성공 시, 관통 E.G.O GIFT 획득",
-            "old_zh": "憤怒有利判定 成功後，獲得1件泛用E.G.O飾品",
-            "new_zh": "憤怒有利判定 成功後，獲得1件突刺E.G.O飾品"
-          }
-        ]
-      },
       {
         "key": "BattleKeywords.json|/dataList/608/desc",
         "hunks": [
@@ -952,24 +941,6 @@
       "counts": [
         2,
         9
-      ],
-      "units": 11
-    },
-    {
-      "family": "story-interlude",
-      "field": "teller",
-      "kr": "삼삼",
-      "zh": [
-        "杉三",
-        "衫三"
-      ],
-      "keys": [
-        "StoryData/E719B.json|/dataList/71/teller",
-        "StoryData/E719B.json|/dataList/97/teller"
-      ],
-      "counts": [
-        10,
-        1
       ],
       "units": 11
     },
@@ -6837,24 +6808,6 @@
       "keys": [
         "Skills_Abnormality-a1c9p2.json|/dataList/9/levelList/0/desc",
         "Skills_Abnormality_Refraction2_bokgak.json|/dataList/35/levelList/0/desc"
-      ],
-      "counts": [
-        1,
-        1
-      ],
-      "units": 2
-    },
-    {
-      "family": "enemy",
-      "field": "desc",
-      "kr": "[StartBattle] [Vibration] 횟수 4를 소모하여, 자신의 [TimeRentalTwo] 횟수 3 증가\n[StartBattle] 자신의 [Vibration] 횟수 2 증가",
-      "zh": [
-        "[StartBattle] 消耗4回 [Vibration] 並使自身獲得3回 [TimeRentalTwo]\n[StartBattle] 對自身施加2回 [Vibration]",
-        "[StartBattle] 消耗4回 [Vibration] 並使自身獲得3層 [TimeRentalTwo]\n[StartBattle] 對自身施加2回 [Vibration]"
-      ],
-      "keys": [
-        "Skills_Enemy-tkt.json|/dataList/23/levelList/0/desc",
-        "Skills_Enemy-tkt.json|/dataList/28/levelList/0/desc"
       ],
       "counts": [
         1,

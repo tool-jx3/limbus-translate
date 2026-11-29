@@ -652,7 +652,7 @@
         {
           "level": 1,
           "name": "強制執行徵收。",
-          "desc": "[WhenUse] 對自身施加3回 [Vibration]\n[WhenUse] 自身每帶有4回 [Vibration]，則使本技能的基礎威力+1(最多+3)\n[WinDuel] 消耗自身的5回 [Vibration] 並使自身獲得3層 [TimeRentalTwo]",
+          "desc": "[WhenUse] 對自身施加3回 [Vibration]\n[WhenUse] 自身每帶有4回 [Vibration]，則使本技能的基礎威力+1(最多+3)\n[WinDuel] 消耗自身的5回 [Vibration] 並使自身獲得3回 [TimeRentalTwo]",
           "coinlist": [
             {
               "coindescs": [
@@ -791,7 +791,7 @@
         {
           "level": 1,
           "name": "強制執行徵收。",
-          "desc": "[WhenUse] 對自身施加3回 [Vibration]\n[WhenUse] 自身每帶有4回 [Vibration]，則使本技能的基礎威力+1(最多+3)\n[WinDuel] 消耗自身的5回 [Vibration] 並使自身獲得3層 [TimeRentalTwo]",
+          "desc": "[WhenUse] 對自身施加3回 [Vibration]\n[WhenUse] 自身每帶有4回 [Vibration]，則使本技能的基礎威力+1(最多+3)\n[WinDuel] 消耗自身的5回 [Vibration] 並使自身獲得3回 [TimeRentalTwo]",
           "coinlist": [
             {
               "coindescs": [
@@ -834,7 +834,7 @@
         {
           "level": 1,
           "name": "時間租賃",
-          "desc": "[StartBattle] 消耗4回 [Vibration] 並使自身獲得3層 [TimeRentalTwo]\n[StartBattle] 對自身施加2回 [Vibration]",
+          "desc": "[StartBattle] 消耗4回 [Vibration] 並使自身獲得3回 [TimeRentalTwo]\n[StartBattle] 對自身施加2回 [Vibration]",
           "coinlist": [
             {
               "coindescs": [

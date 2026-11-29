@@ -939,7 +939,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加1級 [Combustion] 強度"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(憤怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)</style>"
                 }
               ]
             },
@@ -964,14 +964,14 @@
                   "desc": "[OnSucceedAttack] 使目標增加1級 [Combustion] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加(憤怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(憤怒共鳴數 ÷ 3)回 [Combustion] (最多2回；無條件捨去)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 3)回 [Combustion] (最多2回；無條件捨去)</style>"
                 },
                 {
                   "desc": "[EndCoin] 若自身帶有的 [Combustion] 強度至少15級，則對所有攻擊目標施加1層 [FaustFlameMothEmber] (每回合最多1次；集中遭遇戰時，以部位為準)<style=\"highlight\"></style>"
@@ -1033,7 +1033,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加2級 [Combustion] 強度"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(憤怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)</style>"
                 }
               ]
             },
@@ -1058,7 +1058,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加1回 [Combustion]"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(憤怒共鳴數 ÷ 3)回 [Combustion] (最多2回；無條件捨去)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 3)回 [Combustion] (最多2回；無條件捨去)</style>"
                 }
               ]
             },
@@ -1068,7 +1068,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加2級 [Combustion] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加(憤怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)<style=\"highlight\"></style>"
                 }
               ]
             },

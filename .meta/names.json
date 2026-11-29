@@ -5,7 +5,9 @@
     "abName",
     "displayName",
     "nickName",
-    "chaptertitle"
+    "chaptertitle",
+    "Personalities.json:title",
+    "UnitKeyword.json:content"
   ],
   "names": [
     {
@@ -836,6 +838,25 @@
           ],
           "examples": [
             "UserBanner.json|/dataList/24/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "20구\n유로지비",
+      "variants": [
+        {
+          "jp": "20区\nユロージヴィ",
+          "en": "District 20\nYurodivy",
+          "renderings": [
+            {
+              "zh": "20區\n聖愚",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/104/title",
+            "Personalities.json|/dataList/105/title"
           ]
         }
       ]
@@ -1881,13 +1902,13 @@
           "renderings": [
             {
               "zh": "第四根火柴",
-              "units": 29
+              "units": 32
             }
           ],
           "examples": [
-            "Egos.json|/dataList/1/name",
-            "Egos.json|/dataList/21/name",
-            "Egos.json|/dataList/9/name"
+            "BattleKeywords.json|/dataList/630/name",
+            "Bufs.json|/dataList/714/name",
+            "Egos.json|/dataList/1/name"
           ]
         }
       ]
@@ -2606,6 +2627,114 @@
       ]
     },
     {
+      "kr": "<color=#d40000><s>가씨 가문</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#d40000><s>ジア家</s></color>",
+          "en": "<color=#d40000><s>Jia Family</s></color>",
+          "renderings": [
+            {
+              "zh": "賈氏家族",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/58/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<color=#d40000><s>지혜성</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#d40000><s>地慧星</s></color>",
+          "en": "<color=#d40000><s>Dihui Star</s></color>",
+          "renderings": [
+            {
+              "zh": "地慧星",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/80/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<color=#d40000><s>큰 누님</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#d40000><s>長姉</s></color>",
+          "en": "<color=#d40000><s>Great Sister</s></color>",
+          "renderings": [
+            {
+              "zh": "長姐",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/81/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<color=#d40000><s>흑수 필두</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#d40000><s>黒獣 筆頭</s></color>",
+          "en": "<color=#d40000><s>Heishou Pack Adept</s></color>",
+          "renderings": [
+            {
+              "zh": "黑獸 筆頭",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/62/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<s>거미집</s>",
+      "variants": [
+        {
+          "jp": "<s>蜘蛛の巣</s>",
+          "en": "<s>The House of Spiders</s>",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/77/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<s>손가락</s>",
+      "variants": [
+        {
+          "jp": "<s>指</s>",
+          "en": "<s>The Fingers</s>",
+          "renderings": [
+            {
+              "zh": "手指",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/75/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "<s>중지</s>",
       "variants": [
         {
@@ -2614,11 +2743,12 @@
           "renderings": [
             {
               "zh": "中指",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Passives_Assist-twth.json|/dataList/1/name"
+            "Passives_Assist-twth.json|/dataList/1/name",
+            "UnitKeyword.json|/dataList/76/content"
           ]
         }
       ]
@@ -2978,6 +3108,24 @@
       ]
     },
     {
+      "kr": "E.G.O 장비",
+      "variants": [
+        {
+          "jp": "E.G.O装備",
+          "en": "E.G.O Gear",
+          "renderings": [
+            {
+              "zh": "E.G.O裝備",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/55/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "E.G.O 장비 숙련 매뉴얼",
       "variants": [
         {
@@ -3280,11 +3428,48 @@
           "renderings": [
             {
               "zh": "G公司",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "KeywordDictionary.json|/dataList/0/name",
+            "UnitKeyword.json|/dataList/7/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "G사\n부장",
+      "variants": [
+        {
+          "jp": "G社\n部長",
+          "en": "G Corp.\nHead Manager",
+          "renderings": [
+            {
+              "zh": "G公司\n部長",
               "units": 1
             }
           ],
           "examples": [
-            "KeywordDictionary.json|/dataList/0/name"
+            "Personalities.json|/dataList/33/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "G사\n일등대리",
+      "variants": [
+        {
+          "jp": "G社\n課長代理",
+          "en": "G Corp.\nManager Corporal",
+          "renderings": [
+            {
+              "zh": "G公司\n科長代理",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/34/title"
           ]
         }
       ]
@@ -3421,6 +3606,24 @@
       ]
     },
     {
+      "kr": "H사",
+      "variants": [
+        {
+          "jp": "H社",
+          "en": "H Corp.",
+          "renderings": [
+            {
+              "zh": "H公司",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/57/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "H사 연구원",
       "variants": [
         {
@@ -3468,6 +3671,37 @@
           ],
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/137/nickName"
+          ]
+        },
+        {
+          "jp": "K社",
+          "en": "K Corp.",
+          "renderings": [
+            {
+              "zh": "K公司",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/6/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "K사 3등급\n적출직 직원",
+      "variants": [
+        {
+          "jp": "K社 3級\n摘出職職員",
+          "en": "K Corp. Class 3\nExcision Staff",
+          "renderings": [
+            {
+              "zh": "K公司 3級\n摘除人員",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/54/title"
           ]
         }
       ]
@@ -3732,6 +3966,24 @@
       ]
     },
     {
+      "kr": "LCA\n우제트 선봉 3팀 팀장",
+      "variants": [
+        {
+          "jp": "LCA\nウアジェト先鋒三隊隊長",
+          "en": "LCA Udjat Vanguard\nTeam 3 Leader",
+          "renderings": [
+            {
+              "zh": "LCA 瓦吉特\n第三先鋒部隊\n隊長",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/161/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "LCA 균열탄",
       "variants": [
         {
@@ -3782,6 +4034,26 @@
           ],
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/220/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "LCB\n수감자",
+      "variants": [
+        {
+          "jp": "LCB\n囚人",
+          "en": "LCB\nSinner",
+          "renderings": [
+            {
+              "zh": "LCB\n罪人",
+              "units": 12
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/0/title",
+            "Personalities.json|/dataList/1/title",
+            "Personalities.json|/dataList/10/title"
           ]
         }
       ]
@@ -3863,6 +4135,26 @@
       ]
     },
     {
+      "kr": "LCCB\n대리",
+      "variants": [
+        {
+          "jp": "LCCB\n係長",
+          "en": "LCCB\nAssistant Manager",
+          "renderings": [
+            {
+              "zh": "LCCB\n系長",
+              "units": 3
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/31/title",
+            "Personalities.json|/dataList/35/title",
+            "Personalities.json|/dataList/75/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "LCCB 과장",
       "variants": [
         {
@@ -3918,6 +4210,24 @@
       ]
     },
     {
+      "kr": "LCD\n현장추리팀",
+      "variants": [
+        {
+          "jp": "LCD\n現場推理チーム",
+          "en": "LCD OSIR Team",
+          "renderings": [
+            {
+              "zh": "LCD\n現場推理小組",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/179/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "LCD 팀 앵두",
       "variants": [
         {
@@ -3931,6 +4241,60 @@
           ],
           "examples": [
             "Announcer-a1c9p3.json|/dataList/3/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "LCE E.G.O::\n차원찢개",
+      "variants": [
+        {
+          "jp": "LCE E.G.O::\n次元裂き",
+          "en": "LCE E.G.O::\nDimension Shredder",
+          "renderings": [
+            {
+              "zh": "LCE E.G.O::\n次元撕裂者",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/185/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "LCE E.G.O::\n초롱",
+      "variants": [
+        {
+          "jp": "LCE E.G.O::\n提灯",
+          "en": "LCE E.G.O::\nLantern",
+          "renderings": [
+            {
+              "zh": "LCE E.G.O::\n提燈",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/128/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "LCE E.G.O::\n홍염살",
+      "variants": [
+        {
+          "jp": "LCE E.G.O::\n紅炎殺",
+          "en": "LCE E.G.O::\nArdor Blossom\nStar",
+          "renderings": [
+            {
+              "zh": "LCE E.G.O::\n紅艷煞",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/127/title"
           ]
         }
       ]
@@ -4097,12 +4461,104 @@
           "renderings": [
             {
               "zh": "N公司",
-              "units": 2
+              "units": 3
             }
           ],
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/733/nickName",
-            "ScenarioModelCodes-AutoCreated.json|/dataList/736/nickName"
+            "ScenarioModelCodes-AutoCreated.json|/dataList/736/nickName",
+            "UnitKeyword.json|/dataList/5/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "N사\n작은 망치",
+      "variants": [
+        {
+          "jp": "N社\n小鎚",
+          "en": "N Corp.\nKleinhammer",
+          "renderings": [
+            {
+              "zh": "N公司\n小鎚",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/41/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "N사\n중간 망치",
+      "variants": [
+        {
+          "jp": "N社\n中鎚",
+          "en": "N Corp.\nMittelhammer",
+          "renderings": [
+            {
+              "zh": "N公司\n中鎚",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/39/title",
+            "Personalities.json|/dataList/46/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "N사\n큰 망치",
+      "variants": [
+        {
+          "jp": "N社\n大鎚",
+          "en": "N Corp.\nGroßhammer",
+          "renderings": [
+            {
+              "zh": "N公司\n大鎚",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/38/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "N사 E.G.O::\n경멸, 경외",
+      "variants": [
+        {
+          "jp": "N社E.G.O::\n軽蔑、畏敬",
+          "en": "N Corp. E.G.O::\nContempt, Awe",
+          "renderings": [
+            {
+              "zh": "N公司 E.G.O::\n輕蔑，敬畏",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/151/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "N사 E.G.O::\n흉탄",
+      "variants": [
+        {
+          "jp": "N社E.G.O::\n凶弾",
+          "en": "N Corp. E.G.O::\nFell Bullet",
+          "renderings": [
+            {
+              "zh": "N公司 E.G.O::\n凶彈",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/144/title"
           ]
         }
       ]
@@ -4157,6 +4613,24 @@
           ],
           "examples": [
             "EGOgift_MirrorDungeon_7.json|/dataList/45/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "N사 광신도",
+      "variants": [
+        {
+          "jp": "N社の狂信者",
+          "en": "N Corp. Fanatic",
+          "renderings": [
+            {
+              "zh": "N公司狂信徒",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/42/content"
           ]
         }
       ]
@@ -4381,6 +4855,80 @@
       ]
     },
     {
+      "kr": "R사",
+      "variants": [
+        {
+          "jp": "R社",
+          "en": "R Corp.",
+          "renderings": [
+            {
+              "zh": "R公司",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/9/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "R사 제 4무리\n순록팀",
+      "variants": [
+        {
+          "jp": "R社第4群\nトナカイチーム",
+          "en": "R Corp. 4th Pack\nReindeer",
+          "renderings": [
+            {
+              "zh": "R公司 \n第四集團軍\n馴鹿隊",
+              "units": 3
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/137/title",
+            "Personalities.json|/dataList/160/title",
+            "Personalities.json|/dataList/19/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "R사 제 4무리\n코뿔소팀",
+      "variants": [
+        {
+          "jp": "R社第4群\nサイチーム",
+          "en": "R Corp. 4th Pack\nRhino",
+          "renderings": [
+            {
+              "zh": "R公司 \n第四集團軍\n犀牛隊",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/57/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "R사 제 4무리\n토끼팀",
+      "variants": [
+        {
+          "jp": "R社第4群\nウサギチーム",
+          "en": "R Corp. 4th Pack\nRabbit",
+          "renderings": [
+            {
+              "zh": "R公司 \n第四集團軍\n兔子隊",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/29/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "S사",
       "variants": [
         {
@@ -4414,6 +4962,24 @@
             "ScenarioModelCodes-AutoCreated.json|/dataList/680/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/681/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/688/nickName"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "S사 추노꾼",
+      "variants": [
+        {
+          "jp": "S社\nチュノックン",
+          "en": "S Corp. Ch'unokkun",
+          "renderings": [
+            {
+              "zh": "S公司\n推奴手",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/178/title"
           ]
         }
       ]
@@ -4457,6 +5023,42 @@
       ]
     },
     {
+      "kr": "T사",
+      "variants": [
+        {
+          "jp": "T社",
+          "en": "T Corp.",
+          "renderings": [
+            {
+              "zh": "T公司",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/10/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "T사 2등급\n징수직 직원",
+      "variants": [
+        {
+          "jp": "T社 2級\n徴収職職員",
+          "en": "T Corp. Class 2\nCollection Staff",
+          "renderings": [
+            {
+              "zh": "T公司 2級\n徵收人員",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/107/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "T사 2등급 징수직",
       "variants": [
         {
@@ -4470,6 +5072,42 @@
           ],
           "examples": [
             "Enemies-tkt.json|/dataList/3/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "T사 3등급\n강력징수직 직원",
+      "variants": [
+        {
+          "jp": "T社3級\n強制徴収職 職員",
+          "en": "T Corp. Class 3\nVDCU Staff",
+          "renderings": [
+            {
+              "zh": "T公司 3級\n強制徵收人員",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/147/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "T사 3등급\n징수직 직원",
+      "variants": [
+        {
+          "jp": "T社 3級\n徴収職職員",
+          "en": "T Corp. Class 3\nCollection Staff",
+          "renderings": [
+            {
+              "zh": "T公司 3級\n徵收人員",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/106/title"
           ]
         }
       ]
@@ -4884,6 +5522,100 @@
       ]
     },
     {
+      "kr": "W사",
+      "variants": [
+        {
+          "jp": "W社",
+          "en": "W Corp.",
+          "renderings": [
+            {
+              "zh": "W公司",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/8/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "W사 2등급\n정리 요원",
+      "variants": [
+        {
+          "jp": "W社 2級\n整理要員",
+          "en": "W Corp. L2\nCleanup Agent",
+          "renderings": [
+            {
+              "zh": "W公司 2級\n清掃人員",
+              "units": 3
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/13/title",
+            "Personalities.json|/dataList/27/title",
+            "Personalities.json|/dataList/65/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "W사 3등급\n정리 요원",
+      "variants": [
+        {
+          "jp": "W社 3級\n整理要員",
+          "en": "W Corp. L3\nCleanup Agent",
+          "renderings": [
+            {
+              "zh": "W公司 3級\n清掃人員",
+              "units": 3
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/14/title",
+            "Personalities.json|/dataList/64/title",
+            "Personalities.json|/dataList/73/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "W사 3등급\n정리 요원 팀장",
+      "variants": [
+        {
+          "jp": "W社 3級\n整理要員チーフ",
+          "en": "W Corp. L3\nCleanup Captain",
+          "renderings": [
+            {
+              "zh": "W公司 3級\n清掃組長",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/109/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "W사 4등급\n정리 요원 - CCA",
+      "variants": [
+        {
+          "jp": "W社 4級\n整理要員 - CCA",
+          "en": "W Corp. L4\nCleanup Agent -\nCCA",
+          "renderings": [
+            {
+              "zh": "W公司 4級\n清掃人員 - CCA",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/154/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "W사 보급 모자",
       "variants": [
         {
@@ -5167,6 +5899,44 @@
           ],
           "examples": [
             "Passives.json|/dataList/609/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "[발동 조건]",
+      "variants": [
+        {
+          "jp": "[発動条件]",
+          "en": "[Activation Conditions]",
+          "renderings": [
+            {
+              "zh": "[觸發條件]",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "SkillTag.json|/dataList/75/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "[발동 효과]",
+      "variants": [
+        {
+          "jp": "[発動効果]",
+          "en": "[Activation Effects]",
+          "renderings": [
+            {
+              "zh": "[觸發效果]",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "SkillTag.json|/dataList/76/name"
           ]
         }
       ]
@@ -7965,6 +8735,42 @@
       ]
     },
     {
+      "kr": "가주",
+      "variants": [
+        {
+          "jp": "家主",
+          "en": "Family Hierarch",
+          "renderings": [
+            {
+              "zh": "家主",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/61/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "가주 후보",
+      "variants": [
+        {
+          "jp": "家主候補",
+          "en": "Family Hierarch Candidate",
+          "renderings": [
+            {
+              "zh": "家主候選人",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/141/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "가주 후보 견제",
       "variants": [
         {
@@ -7991,11 +8797,13 @@
           "renderings": [
             {
               "zh": "剝皮",
-              "units": 1
+              "units": 4
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/49/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/49/levelList/0/name",
+            "Skills_personality-01.json|/dataList/51/levelList/0/name",
+            "Skills_personality-01.json|/dataList/51/levelList/1/name"
           ]
         }
       ]
@@ -8834,6 +9642,42 @@
           ],
           "examples": [
             "Skills_Enemy-a1c5p1.json|/dataList/4/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "갈고리 사무소",
+      "variants": [
+        {
+          "jp": "鈎事務所",
+          "en": "Hook Office",
+          "renderings": [
+            {
+              "zh": "吊鉤事務所",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/30/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "갈고리 사무소\n해결사",
+      "variants": [
+        {
+          "jp": "鈎事務所\nフィクサー",
+          "en": "Hook Office\nFixer",
+          "renderings": [
+            {
+              "zh": "吊鉤事務所\n收尾人",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/72/title"
           ]
         }
       ]
@@ -10661,6 +11505,24 @@
       ]
     },
     {
+      "kr": "개화 E.G.O::\n동백",
+      "variants": [
+        {
+          "jp": "開花 E.G.O::\n壇香梅",
+          "en": "Effloresced E.G.O::Spicebush",
+          "renderings": [
+            {
+              "zh": "綻放E.G.O::\n山茶花",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/52/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "개화 E.G.O::가스하푼",
       "variants": [
         {
@@ -11161,6 +12023,168 @@
             "ScenarioModelCodes-AutoCreated.json|/dataList/583/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/584/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/603/nickName"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "거미집\n검지 아비",
+      "variants": [
+        {
+          "jp": "蜘蛛の巣\n人差し指の親方",
+          "en": "The House of Spiders:\nThe Index Nursefather",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢 \n食指 父輩",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/167/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "거미집\n소지 제자",
+      "variants": [
+        {
+          "jp": "蜘蛛の巣\n小指の子方",
+          "en": "The House of Spiders:\nThe Pinky Apprentice",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢\n小指 弟子",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/165/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "거미집\n약지 아비",
+      "variants": [
+        {
+          "jp": "蜘蛛の巣\n薬指の親方",
+          "en": "The House of Spiders:\nThe Ring Nursefather",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢\n環指 父輩",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/171/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "거미집\n약지 제자",
+      "variants": [
+        {
+          "jp": "蜘蛛の巣\n薬指の子方",
+          "en": "The House of Spiders:\nThe Ring Apprentice",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢\n環指 弟子",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/172/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "거미집\n엄지 아비",
+      "variants": [
+        {
+          "jp": "蜘蛛の巣\n親指の親方",
+          "en": "The House of Spiders:\nThe Thumb Nursefather",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢\n拇指 父輩",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/182/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "거미집\n엄지 제자",
+      "variants": [
+        {
+          "jp": "蜘蛛の巣\n親指の子方",
+          "en": "The House of Spiders:\nThe Thumb Apprentice",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢\n拇指 弟子",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/181/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "거미집\n중지 아비",
+      "variants": [
+        {
+          "jp": "蜘蛛の巣\n中指の親方",
+          "en": "The House of Spiders:\nThe Middle Nursefather",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢\n中指 父輩",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/177/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "거미집\n중지 제자",
+      "variants": [
+        {
+          "jp": "蜘蛛の巣\n中指の子方",
+          "en": "The House of Spiders:\nThe Middle Apprentice",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢\n中指 弟子",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/164/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "거미집의 검",
+      "variants": [
+        {
+          "jp": "蜘蛛の巣の刀",
+          "en": "Blade of the House of Spiders",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢之刀",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/176/title"
           ]
         }
       ]
@@ -12346,6 +13370,57 @@
           "examples": [
             "ActionEvents_exme.json|/dataList/6/name"
           ]
+        },
+        {
+          "jp": "剣契",
+          "en": "Blade Lineage",
+          "renderings": [
+            {
+              "zh": "劍契組",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/0/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "검계\n살수",
+      "variants": [
+        {
+          "jp": "剣契\n殺手",
+          "en": "Blade Lineage\nSalsu",
+          "renderings": [
+            {
+              "zh": "劍契組\n殺手",
+              "units": 5
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/21/title",
+            "Personalities.json|/dataList/22/title",
+            "Personalities.json|/dataList/24/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "검계\n우두머리",
+      "variants": [
+        {
+          "jp": "剣契\n頭目",
+          "en": "Blade Lineage\nMentor",
+          "renderings": [
+            {
+              "zh": "劍契組\n頭領",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/87/title"
+          ]
         }
       ]
     },
@@ -13106,6 +14181,24 @@
       ]
     },
     {
+      "kr": "검지 대행자 -\n개화 E.G.O::\n대행",
+      "variants": [
+        {
+          "jp": "人差し指代行者 -\n開花E.G.O::\n代行",
+          "en": "The Index Proxy - \nEffloresced E.G.O::\nProcuration",
+          "renderings": [
+            {
+              "zh": "食指 代行者 -\n綻放E.G.O::\n代行",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/163/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "검지 수행자",
       "variants": [
         {
@@ -13119,6 +14212,24 @@
           ],
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/670/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "검지 수행자:\n【쪽지】",
+      "variants": [
+        {
+          "jp": "人差し指遂行者:\n【紙片】",
+          "en": "The Index Proselyte:\n【Paper Slip】",
+          "renderings": [
+            {
+              "zh": "食指 修行者：\n【紙片】",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/162/title"
           ]
         }
       ]
@@ -16609,6 +17720,26 @@
       ]
     },
     {
+      "kr": "고압 방전",
+      "variants": [
+        {
+          "jp": "高圧放電",
+          "en": "High-voltage Discharge",
+          "renderings": [
+            {
+              "zh": "高壓放電",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords-schema.json|/dataList/5/name",
+            "Bufs-schema.json|/dataList/5/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "고압 전류 방전",
       "variants": [
         {
@@ -17493,6 +18624,24 @@
       ]
     },
     {
+      "kr": "고향을 떠나야 했던 어느 밤",
+      "variants": [
+        {
+          "jp": "故郷を発たねばならなかった、ある夜",
+          "en": "A Moonlit Farewell to Home",
+          "renderings": [
+            {
+              "zh": "被迫離開故鄉的那個夜晚",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/180/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "고혈",
       "variants": [
         {
@@ -17904,6 +19053,25 @@
             "Skills_Abnormality-a1c9p2.json|/dataList/21/levelList/0/name",
             "Skills_personality-04.json|/dataList/47/levelList/0/name",
             "Skills_personality-04.json|/dataList/47/levelList/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "공간참[쿠로쿠모]",
+      "variants": [
+        {
+          "jp": "空間斬[黒雲]",
+          "en": "Rend Space [Kurokumo]",
+          "renderings": [
+            {
+              "zh": "空間斬[黑雲]",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_Enemy-schema.json|/dataList/6/levelList/0/name"
           ]
         }
       ]
@@ -20760,6 +21928,25 @@
           "examples": [
             "Skills_Abnormality.json|/dataList/12/levelList/0/name",
             "Skills_Abnormality.json|/dataList/241/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "구름 걷기",
+      "variants": [
+        {
+          "jp": "雲払い",
+          "en": "Cloudwalking",
+          "renderings": [
+            {
+              "zh": "撥雲",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_Enemy-schema.json|/dataList/0/levelList/0/name"
           ]
         }
       ]
@@ -25344,6 +26531,26 @@
       ]
     },
     {
+      "kr": "규칙: 공격 스킬 지정 금지",
+      "variants": [
+        {
+          "jp": "規則：攻撃スキルの指定禁止",
+          "en": "Rule: Targeting Attack Skills Prohibited",
+          "renderings": [
+            {
+              "zh": "規則：禁止指定攻擊技能",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/634/name",
+            "Bufs.json|/dataList/718/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "규칙: 공격적 태도 금지",
       "variants": [
         {
@@ -25359,6 +26566,26 @@
           "examples": [
             "BattleKeywords-a1c10p2.json|/dataList/41/name",
             "Bufs-a1c10p2.json|/dataList/41/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "규칙: 르누아르 지정 금지",
+      "variants": [
+        {
+          "jp": "規則：ル・ノワールの指定禁止",
+          "en": "Rule: Targeting Le Noir Prohibited",
+          "renderings": [
+            {
+              "zh": "規則：禁止指定漆黑派",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/633/name",
+            "Bufs.json|/dataList/717/name"
           ]
         }
       ]
@@ -25404,6 +26631,26 @@
       ]
     },
     {
+      "kr": "규칙: 수비 스킬 지정 금지",
+      "variants": [
+        {
+          "jp": "規則：守備スキルの指定禁止",
+          "en": "Rule: Targeting Defense Skills Prohibited",
+          "renderings": [
+            {
+              "zh": "規則：禁止指定守備技能",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/635/name",
+            "Bufs.json|/dataList/719/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "규칙: 원피 손상 금지",
       "variants": [
         {
@@ -25419,6 +26666,45 @@
           "examples": [
             "BattleKeywords-a1c10p2.json|/dataList/39/name",
             "Bufs-a1c10p2.json|/dataList/39/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "규칙과 법칙의 차이",
+      "variants": [
+        {
+          "jp": "規則と法則の違い",
+          "en": "The Difference Between a Rule and a Law",
+          "renderings": [
+            {
+              "zh": "規則與法則的差異",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/656/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "규칙위반에의하는벌칙",
+      "variants": [
+        {
+          "jp": "規則違反ニ依ル罰則",
+          "en": "<size=120%>V</size>IOLENCE<size=120%>F</size>OR<size=120%>R</size>ULES<size=120%>V</size>IOLATED",
+          "renderings": [
+            {
+              "zh": "違反規則之罰則",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/637/name",
+            "Bufs.json|/dataList/721/name"
           ]
         }
       ]
@@ -26870,6 +28156,24 @@
       ]
     },
     {
+      "kr": "기계 융화 생명체",
+      "variants": [
+        {
+          "jp": "機械融和生命体",
+          "en": "Mechanical Amalgam",
+          "renderings": [
+            {
+              "zh": "機械融合生命體",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/3/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "기계 정신",
       "variants": [
         {
@@ -28008,6 +29312,24 @@
           "examples": [
             "Passives-a1c9116.json|/dataList/4/name",
             "Passives_Abnormality-a1c9116.json|/dataList/2/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "기술해방연합",
+      "variants": [
+        {
+          "jp": "技術解放連合",
+          "en": "Technology Liberation Alliance",
+          "renderings": [
+            {
+              "zh": "技術解放聯盟",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/19/content"
           ]
         }
       ]
@@ -35503,6 +36825,356 @@
           ],
           "examples": [
             "Skills_Abnormality-a1c10p3.json|/dataList/69/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 디에치 협회\n4과",
+      "variants": [
+        {
+          "jp": "南部ディエーチ協会\n4課",
+          "en": "Dieci Assoc.\nSouth Section 4",
+          "renderings": [
+            {
+              "zh": "Dieci協會\n南部4科",
+              "units": 3
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/70/title",
+            "Personalities.json|/dataList/84/title",
+            "Personalities.json|/dataList/85/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 디에치 협회\n4과 부장",
+      "variants": [
+        {
+          "jp": "南部ディエーチ協会\n4課 部長",
+          "en": "Dieci Assoc.\nSouth Section 4 Director",
+          "renderings": [
+            {
+              "zh": "Dieci協會\n南部4科 科長",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/108/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 리우 협회\n3과",
+      "variants": [
+        {
+          "jp": "南部リウ協会\n3課",
+          "en": "Liu Assoc.\nSouth Section 3",
+          "renderings": [
+            {
+              "zh": "六協會\n南部3科",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/131/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 리우 협회\n4과",
+      "variants": [
+        {
+          "jp": "南部リウ協会\n4課",
+          "en": "Liu Assoc.\nSouth Section 4",
+          "renderings": [
+            {
+              "zh": "六協會\n南部4科",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/56/title",
+            "Personalities.json|/dataList/92/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 리우 협회\n4과 부장",
+      "variants": [
+        {
+          "jp": "南部リウ協会\n4課 部長",
+          "en": "Liu Assoc.\nSouth Section 4 Director",
+          "renderings": [
+            {
+              "zh": "六協會\n南部4科 科長",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/91/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 리우 협회\n5과",
+      "variants": [
+        {
+          "jp": "南部リウ協会\n5課",
+          "en": "Liu Assoc.\nSouth Section 5",
+          "renderings": [
+            {
+              "zh": "六協會\n南部5科",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/43/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 리우 협회\n6과",
+      "variants": [
+        {
+          "jp": "南部リウ協会\n6課",
+          "en": "Liu Assoc.\nSouth Section 6",
+          "renderings": [
+            {
+              "zh": "六協會\n南部6科",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/16/title",
+            "Personalities.json|/dataList/23/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 섕크 협회\n4과",
+      "variants": [
+        {
+          "jp": "南部センク協会\n4課",
+          "en": "Cinq Assoc.\nSouth Section 4",
+          "renderings": [
+            {
+              "zh": "Cinq協會\n南部4科",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/81/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 섕크 협회\n4과 부장",
+      "variants": [
+        {
+          "jp": "南部センク協会\n4課 部長",
+          "en": "Cinq Assoc.\nSouth Section 4 Director",
+          "renderings": [
+            {
+              "zh": "Cinq協會\n南部4科 科長",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/80/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 섕크 협회\n5과 부장",
+      "variants": [
+        {
+          "jp": "南部センク協会\n5課 部長",
+          "en": "Cinq Assoc.\nSouth Section 5 Director",
+          "renderings": [
+            {
+              "zh": "Cinq協會\n南部5科 科長",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/59/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 세븐 협회\n4과",
+      "variants": [
+        {
+          "jp": "南部セブン協会\n4課",
+          "en": "Seven Assoc.\nSouth Section 4",
+          "renderings": [
+            {
+              "zh": "Seven協會\n南部4科",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/66/title",
+            "Personalities.json|/dataList/67/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 세븐 협회\n6과",
+      "variants": [
+        {
+          "jp": "南部セブン協会\n6課",
+          "en": "Seven Assoc.\nSouth Section 6",
+          "renderings": [
+            {
+              "zh": "Seven協會\n南部6科",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/12/title",
+            "Personalities.json|/dataList/15/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 세븐 협회\n6과 부장",
+      "variants": [
+        {
+          "jp": "南部セブン協会\n6課部長",
+          "en": "Seven Assoc.\nSouth Section 6 Director",
+          "renderings": [
+            {
+              "zh": "Seven協會\n南部6科 科長",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/42/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 시 협회\n5과",
+      "variants": [
+        {
+          "jp": "南部シ協会\n5課",
+          "en": "Shi Assoc.\nSouth Section 5",
+          "renderings": [
+            {
+              "zh": "し協會\n南部5科",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/18/title",
+            "Personalities.json|/dataList/30/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 시 협회\n5과 부장",
+      "variants": [
+        {
+          "jp": "南部シ協会\n5課 部長",
+          "en": "Shi Assoc.\nSouth Section 5 Director",
+          "renderings": [
+            {
+              "zh": "し協會\n南部5科 科長",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/37/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 외우피 협회\n3과",
+      "variants": [
+        {
+          "jp": "南部ウーフィ協会\n3課",
+          "en": "Öufi Assoc.\nSouth Section 3",
+          "renderings": [
+            {
+              "zh": "Öufi協會\n南部3科",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/93/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 츠바이 협회\n4과",
+      "variants": [
+        {
+          "jp": "南部ツヴァイ協会\n4課",
+          "en": "Zwei Assoc.\nSouth Section 4",
+          "renderings": [
+            {
+              "zh": "Zwei協會\n南部4科",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/62/title",
+            "Personalities.json|/dataList/63/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 츠바이 협회\n5과",
+      "variants": [
+        {
+          "jp": "南部ツヴァイ協会\n5課",
+          "en": "Zwei Assoc.\nSouth Section 5",
+          "renderings": [
+            {
+              "zh": "Zwei協會\n南部5科",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/58/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "남부 츠바이 협회\n6과",
+      "variants": [
+        {
+          "jp": "南部ツヴァイ協会\n6課",
+          "en": "Zwei Assoc.\nSouth Section 6",
+          "renderings": [
+            {
+              "zh": "Zwei協會\n南部6科",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/32/title"
           ]
         }
       ]
@@ -43595,6 +45267,25 @@
       ]
     },
     {
+      "kr": "덧바느질",
+      "variants": [
+        {
+          "jp": "重ね縫い",
+          "en": "Darning",
+          "renderings": [
+            {
+              "zh": "疊縫",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/660/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "덧붙여진 경멸",
       "variants": [
         {
@@ -43812,6 +45503,42 @@
             "RPGSystem/rpg-loc-npc-floor-1-a-enemy.json|/dataList/5/displayName",
             "RPGSystem/rpg-loc-npc-floor-1-b-enemy.json|/dataList/5/displayName",
             "RPGSystem/rpg-loc-npc-floor-b1-a-enemy.json|/dataList/4/displayName"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "데드레빗츠",
+      "variants": [
+        {
+          "jp": "デッドラビッツ",
+          "en": "The Dead Rabbits",
+          "renderings": [
+            {
+              "zh": "死兔幫",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/25/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "데드레빗츠\n보스",
+      "variants": [
+        {
+          "jp": "デッドラビッツ\nボス",
+          "en": "Dead Rabbits\nBoss",
+          "renderings": [
+            {
+              "zh": "死兔幫\n老大",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/95/title"
           ]
         }
       ]
@@ -44305,6 +46032,107 @@
       ]
     },
     {
+      "kr": "도상구축",
+      "variants": [
+        {
+          "jp": "スキーマ構築",
+          "en": "Schemacraft",
+          "renderings": [
+            {
+              "zh": "圖式構築",
+              "units": 5,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives_Enemy-schema.json|/dataList/0/name",
+            "Passives_Enemy-schema.json|/dataList/3/name",
+            "Passives_Enemy-schema.json|/dataList/4/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "도상구축 Beta",
+      "variants": [
+        {
+          "jp": "スキーマ構築Beta",
+          "en": "Schemacraft Beta",
+          "renderings": [
+            {
+              "zh": "圖式構築 Beta",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UserTicket-EGOBg.json|/dataList/81/name",
+            "UserTicket-L.json|/dataList/81/name",
+            "UserTicket-R.json|/dataList/81/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "도상구축 Beta - 특별 티켓",
+      "variants": [
+        {
+          "jp": "スキーマ構築Beta - 特別チケット",
+          "en": "Schemacraft Beta - Special Banner",
+          "renderings": [
+            {
+              "zh": "圖式構築 Beta - 特別票券",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UserTicket-EGOBg.json|/dataList/82/name",
+            "UserTicket-L.json|/dataList/82/name",
+            "UserTicket-R.json|/dataList/82/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "도상구축 Beta 기념 배너",
+      "variants": [
+        {
+          "jp": "スキーマ構築Beta 記念バナー",
+          "en": "Schemacraft Beta Celebratory Banner",
+          "renderings": [
+            {
+              "zh": "圖式構築 Beta 紀念橫幅",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UserBanner.json|/dataList/97/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "도상구축 Beta 기념 특별 배너",
+      "variants": [
+        {
+          "jp": "スキーマ構築Beta 記念特別バナー",
+          "en": "Schemacraft Beta Celebratory Special Banner",
+          "renderings": [
+            {
+              "zh": "圖式構築 Beta 紀念特別橫幅",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UserBanner.json|/dataList/98/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "도서관의 책장 - 그리웠던 옛날의 포옹",
       "variants": [
         {
@@ -44360,6 +46188,24 @@
           "examples": [
             "BattleKeywords-walpu10.json|/dataList/27/name",
             "Bufs-walpu10.json|/dataList/27/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "도슨트",
+      "variants": [
+        {
+          "jp": "ドーセント",
+          "en": "Docent",
+          "renderings": [
+            {
+              "zh": "導覽員",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/70/content"
           ]
         }
       ]
@@ -45938,6 +47784,79 @@
       ]
     },
     {
+      "kr": "동부 섕크 협회\n3과",
+      "variants": [
+        {
+          "jp": "東部センク協会\n3課",
+          "en": "Cinq Assoc.\nEast Section 3",
+          "renderings": [
+            {
+              "zh": "Cinq協會\n東部3科",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/132/title",
+            "Personalities.json|/dataList/186/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "동부 시 협회\n3과",
+      "variants": [
+        {
+          "jp": "東部シ協会\n3課",
+          "en": "Shi Assoc.\nEast Section 3",
+          "renderings": [
+            {
+              "zh": "し協會\n東部3科",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/152/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "동부 엄지\n솔다토II",
+      "variants": [
+        {
+          "jp": "東部親指\nソルダートII",
+          "en": "The Thumb\nEast Soldato II",
+          "renderings": [
+            {
+              "zh": "東部拇指\n士兵II",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/143/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "동부 엄지\n카포IIII",
+      "variants": [
+        {
+          "jp": "東部親指\nカポIIII",
+          "en": "The Thumb\nEast Capo IIII",
+          "renderings": [
+            {
+              "zh": "東部拇指\n指揮官IIII",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/142/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "동부십검",
       "variants": [
         {
@@ -47488,6 +49407,24 @@
       ]
     },
     {
+      "kr": "뒷골목",
+      "variants": [
+        {
+          "jp": "裏路地",
+          "en": "The Backstreets",
+          "renderings": [
+            {
+              "zh": "後巷",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/43/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "뒷골목 청소",
       "variants": [
         {
@@ -47534,7 +49471,7 @@
           "renderings": [
             {
               "zh": "後巷深宵",
-              "units": 7
+              "units": 8
             }
           ],
           "examples": [
@@ -48230,7 +50167,7 @@
           "renderings": [
             {
               "zh": "恆壓追擊",
-              "units": 4
+              "units": 5
             }
           ],
           "examples": [
@@ -48291,6 +50228,24 @@
           ],
           "examples": [
             "EGOgift_MirrorDungeon.json|/dataList/113/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "디에치 협회",
+      "variants": [
+        {
+          "jp": "ディエーチ協会",
+          "en": "Dieci Association",
+          "renderings": [
+            {
+              "zh": "Dieci協會",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/16/content"
           ]
         }
       ]
@@ -49966,7 +51921,7 @@
           "renderings": [
             {
               "zh": "拉．曼查領",
-              "units": 28
+              "units": 29
             }
           ],
           "examples": [
@@ -49984,6 +51939,96 @@
           ],
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/339/nickName"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "라만차랜드\n공주",
+      "variants": [
+        {
+          "jp": "ラ・マンチャランドの姫",
+          "en": "The Princess\nof La Manchaland",
+          "renderings": [
+            {
+              "zh": "拉．曼查領\n公主",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/122/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "라만차랜드\n신부",
+      "variants": [
+        {
+          "jp": "ラ・マンチャランド\n神父",
+          "en": "The Priest\nof La Manchaland",
+          "renderings": [
+            {
+              "zh": "拉．曼查領\n神父",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/121/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "라만차랜드\n실장",
+      "variants": [
+        {
+          "jp": "ラ・マンチャランド\n室長",
+          "en": "The Manager\nof La Manchaland",
+          "renderings": [
+            {
+              "zh": "拉．曼查領\n總督",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/124/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "라만차랜드\n왕자",
+      "variants": [
+        {
+          "jp": "ラ・マンチャランドの王子",
+          "en": "The Prince of La Manchaland",
+          "renderings": [
+            {
+              "zh": "拉．曼查領\n王子",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/153/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "라만차랜드\n이발사",
+      "variants": [
+        {
+          "jp": "ラ・マンチャランド\n理髪師",
+          "en": "The Barber\nof La Manchaland",
+          "renderings": [
+            {
+              "zh": "拉．曼查領\n理髮師",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/119/title"
           ]
         }
       ]
@@ -50535,6 +52580,240 @@
       ]
     },
     {
+      "kr": "로보토미 E.G.O::\n눈물로 벼려낸 검",
+      "variants": [
+        {
+          "jp": "ロボトミーE.G.O::\n涙で研ぎ澄まされた剣",
+          "en": "Lobotomy E.G.O::\nThe Sword Sharpened\nwith Tears",
+          "renderings": [
+            {
+              "zh": "腦葉公司E.G.O::\n淚鋒之劍",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/146/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "로보토미 E.G.O::\n램프",
+      "variants": [
+        {
+          "jp": "ロボトミーE.G.O::\nランプ",
+          "en": "Lobotomy E.G.O::Lamp",
+          "renderings": [
+            {
+              "zh": "腦葉公司E.G.O::\n目燈",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/166/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "로보토미 E.G.O::\n마탄",
+      "variants": [
+        {
+          "jp": "ロボトミーE.G.O::\n魔弾",
+          "en": "Lobotomy E.G.O::Magic Bullet",
+          "renderings": [
+            {
+              "zh": "腦葉公司E.G.O::\n魔彈",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/82/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "로보토미 E.G.O::\n사랑과 증오의 이름으로",
+      "variants": [
+        {
+          "jp": "ロボトミーE.G.O::\n愛と憎悪の名の下に",
+          "en": "Lobotomy E.G.O::\nIn the Name of\nLove and Hate",
+          "renderings": [
+            {
+              "zh": "腦葉公司 E.G.O::\n以愛與憎惡\n之名",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/145/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "로보토미 E.G.O::\n엄숙한 애도",
+      "variants": [
+        {
+          "jp": "ロボトミーE.G.O::\n厳粛な哀悼",
+          "en": "Lobotomy E.G.O::\nSolemn Lament",
+          "renderings": [
+            {
+              "zh": "腦葉公司E.G.O::\n莊嚴哀悼",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/113/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "로보토미 E.G.O::\n여우비",
+      "variants": [
+        {
+          "jp": "ロボトミーE.G.O::\n狐雨",
+          "en": "Lobotomy E.G.O::\nSunshower",
+          "renderings": [
+            {
+              "zh": "腦葉公司E.G.O::\n狐雨",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/50/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "로보토미 E.G.O::\n잔향・외로움",
+      "variants": [
+        {
+          "jp": "ロボトミーE.G.O::\n残香・寂しさ",
+          "en": "Lobotomy E.G.O::\nFaint Aroma & Solitude",
+          "renderings": [
+            {
+              "zh": "腦葉公司E.G.O::\n餘香．孤獨",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/169/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "로보토미 E.G.O::\n적안・참회",
+      "variants": [
+        {
+          "jp": "ロボトミーE.G.O::\n赤眼・懺悔",
+          "en": "Lobotomy E.G.O::\nRed Eyes &\nPenitence",
+          "renderings": [
+            {
+              "zh": "腦葉公司E.G.O::\n赤瞳．懺悔",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/114/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "로보토미 E.G.O::\n초롱",
+      "variants": [
+        {
+          "jp": "ロボトミーE.G.O::\n提灯",
+          "en": "Lobotomy E.G.O::Lantern",
+          "renderings": [
+            {
+              "zh": "腦葉公司E.G.O::\n提燈",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/83/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "로보토미 E.G.O::\n출렁임",
+      "variants": [
+        {
+          "jp": "ロボトミーE.G.O::\nたぷつき",
+          "en": "Lobotomy E.G.O::Sloshing",
+          "renderings": [
+            {
+              "zh": "腦葉公司E.G.O::\n蕩漾",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/53/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "로보토미 E.G.O::\n호넷【변조】",
+      "variants": [
+        {
+          "jp": "ロボトミーE.G.O::\nホーネット【変調】",
+          "en": "Lobotomy E.G.O::\nHornet 【Alteration】",
+          "renderings": [
+            {
+              "zh": "腦葉公司E.G.O::\n黃蜂【變調】",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/168/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "로보토미 E.G.O::\n홍적",
+      "variants": [
+        {
+          "jp": "ロボトミーE.G.O::\n紅籍",
+          "en": "Lobotomy E.G.O::Red Sheet",
+          "renderings": [
+            {
+              "zh": "腦葉公司E.G.O::\n朱符",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/55/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "로보토미 E.G.O::\n후회",
+      "variants": [
+        {
+          "jp": "ロボトミーE.G.O::\n後悔",
+          "en": "Lobotomy E.G.O::Regret",
+          "renderings": [
+            {
+              "zh": "腦葉公司E.G.O::\n悔恨",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/71/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "로보토미 E.G.O::램프 호엔하임",
       "variants": [
         {
@@ -50668,6 +52947,24 @@
       ]
     },
     {
+      "kr": "로보토미 본사",
+      "variants": [
+        {
+          "jp": "ロボトミー本社",
+          "en": "Lobotomy Corp. Headquarters",
+          "renderings": [
+            {
+              "zh": "腦葉公司本部",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/37/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "로보토미 중앙본부팀",
       "variants": [
         {
@@ -50683,6 +52980,24 @@
             "UserTicket-EGOBg.json|/dataList/57/name",
             "UserTicket-L.json|/dataList/57/name",
             "UserTicket-R.json|/dataList/57/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "로보토미 지부",
+      "variants": [
+        {
+          "jp": "ロボトミー支部",
+          "en": "Lobotomy Corp. Branch",
+          "renderings": [
+            {
+              "zh": "腦葉公司分部",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/38/content"
           ]
         }
       ]
@@ -50987,6 +53302,60 @@
           ],
           "examples": [
             "EGOgift_walpu10.json|/dataList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "료. 고. 파.\n조수",
+      "variants": [
+        {
+          "jp": "りょ・ミ・パ\n助手",
+          "en": "R.B.\nSous-chef",
+          "renderings": [
+            {
+              "zh": "良．派\n幫廚",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/45/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "료. 고. 파.\n주방장",
+      "variants": [
+        {
+          "jp": "りょ・ミ・パ\n厨房長",
+          "en": "R.B.\nChef de Cuisine",
+          "renderings": [
+            {
+              "zh": "良．派\n廚師長",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/44/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "료.고.파",
+      "variants": [
+        {
+          "jp": "りょ・ミ・パ",
+          "en": "R.B.",
+          "renderings": [
+            {
+              "zh": "良．派",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/34/content"
           ]
         }
       ]
@@ -52934,7 +55303,7 @@
           "renderings": [
             {
               "zh": "卡其派",
-              "units": 3
+              "units": 4
             }
           ],
           "examples": [
@@ -53121,6 +55490,24 @@
       ]
     },
     {
+      "kr": "리우 협회",
+      "variants": [
+        {
+          "jp": "リウ協会",
+          "en": "Liu Association",
+          "renderings": [
+            {
+              "zh": "六協會",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/14/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "리카르도",
       "variants": [
         {
@@ -53252,13 +55639,13 @@
           "renderings": [
             {
               "zh": "邊獄公司",
-              "units": 3
+              "units": 4
             }
           ],
           "examples": [
+            "UnitKeyword.json|/dataList/27/content",
             "UserTicket-EGOBg.json|/dataList/0/name",
-            "UserTicket-L.json|/dataList/0/name",
-            "UserTicket-R.json|/dataList/0/name"
+            "UserTicket-L.json|/dataList/0/name"
           ]
         }
       ]
@@ -53647,6 +56034,37 @@
             "ScenarioModelCodes-AutoCreated.json|/dataList/44/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/45/nickName"
           ]
+        },
+        {
+          "jp": "マリアッチ",
+          "en": "Los Mariachis",
+          "renderings": [
+            {
+              "zh": "流浪樂隊",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/29/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "마리아치\n보스",
+      "variants": [
+        {
+          "jp": "マリアッチ\nボス",
+          "en": "Los Mariachis\nJefe",
+          "renderings": [
+            {
+              "zh": "流浪樂隊\n領袖",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/36/title"
+          ]
         }
       ]
     },
@@ -53886,6 +56304,24 @@
           ],
           "examples": [
             "Skills_personality-x1p1c1.json|/dataList/33/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "마에스트로",
+      "variants": [
+        {
+          "jp": "マエストロ",
+          "en": "Maestro",
+          "renderings": [
+            {
+              "zh": "大師",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/69/content"
           ]
         }
       ]
@@ -54747,6 +57183,42 @@
           ],
           "examples": [
             "Announcer.json|/dataList/24/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "마침표 사무소\n대표",
+      "variants": [
+        {
+          "jp": "終止符事務所\n代表",
+          "en": "Full-Stop Office\nRep",
+          "renderings": [
+            {
+              "zh": "句點事務所\n代表",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/125/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "마침표 사무소\n해결사",
+      "variants": [
+        {
+          "jp": "終止符事務所\nフィクサー",
+          "en": "Full-Stop Office\nFixer",
+          "renderings": [
+            {
+              "zh": "句點事務所\n收尾人",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/126/title"
           ]
         }
       ]
@@ -56188,6 +58660,25 @@
       ]
     },
     {
+      "kr": "매듭 짓기",
+      "variants": [
+        {
+          "jp": "結び目を作る",
+          "en": "Tying Up Loose Ends",
+          "renderings": [
+            {
+              "zh": "打結",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-12.json|/dataList/53/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "매서운 데드레빗츠 단원",
       "variants": [
         {
@@ -56597,6 +59088,27 @@
           ],
           "examples": [
             "Passives_Assist-a1c10p2.json|/dataList/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "맥동하는 실",
+      "variants": [
+        {
+          "jp": "脈動する糸",
+          "en": "Pulsating Thread",
+          "renderings": [
+            {
+              "zh": "脈動的線",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-12.json|/dataList/49/levelList/0/name",
+            "Skills_personality-12.json|/dataList/49/levelList/1/name",
+            "Skills_personality-12.json|/dataList/49/levelList/2/name"
           ]
         }
       ]
@@ -57616,6 +60128,60 @@
           ],
           "examples": [
             "Skills_personality-x1p1c1.json|/dataList/27/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "멀티크랙 사무소",
+      "variants": [
+        {
+          "jp": "マルチクラック事務所",
+          "en": "MultiCrack Office",
+          "renderings": [
+            {
+              "zh": "多裂紋事務所",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/33/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "멀티크랙 사무소\n대표",
+      "variants": [
+        {
+          "jp": "マルチクラック事務所\n代表",
+          "en": "MultiCrack Office\nRep",
+          "renderings": [
+            {
+              "zh": "多裂紋事務所\n代表",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/110/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "멀티크랙 사무소\n해결사",
+      "variants": [
+        {
+          "jp": "マルチクラック事務所\nフィクサー",
+          "en": "MultiCrack Office\nFixer",
+          "renderings": [
+            {
+              "zh": "多裂紋事務所\n收尾人",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/111/title"
           ]
         }
       ]
@@ -60500,13 +63066,13 @@
           "renderings": [
             {
               "zh": "被鞣製的罪犯",
-              "units": 3
+              "units": 5
             }
           ],
           "examples": [
-            "Enemies-a1c10p2.json|/dataList/16/name",
-            "Passives_Abnormality-a1c10p2.json|/dataList/31/name",
-            "RPGSystem/rpg-loc-npc-floor-b3-b-enemy.json|/dataList/22/displayName"
+            "BattleKeywords.json|/dataList/632/name",
+            "Bufs.json|/dataList/716/name",
+            "Enemies-a1c10p2.json|/dataList/16/name"
           ]
         }
       ]
@@ -62082,6 +64648,25 @@
           ],
           "examples": [
             "RPGSystem/rpg-loc-item-common-a1c10p2.json|/dataList/44/displayName"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "물레를 돌려주도록 할까",
+      "variants": [
+        {
+          "jp": "糸車を回してやろうか",
+          "en": "All right, suppose I'll get wheeling then, huh?",
+          "renderings": [
+            {
+              "zh": "就幫你轉轉紡車吧",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/657/name"
           ]
         }
       ]
@@ -64540,6 +67125,25 @@
       ]
     },
     {
+      "kr": "반짝",
+      "variants": [
+        {
+          "jp": "閃光",
+          "en": "Sparkle",
+          "renderings": [
+            {
+              "zh": "閃爍",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives_Enemy-schema.json|/dataList/7/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "반짝☆반짝 돌아!?",
       "variants": [
         {
@@ -64915,6 +67519,44 @@
       ]
     },
     {
+      "kr": "발도 자세",
+      "variants": [
+        {
+          "jp": "抜刀姿勢",
+          "en": "Battō Shisei",
+          "renderings": [
+            {
+              "zh": "拔刀姿勢",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_Enemy-schema.json|/dataList/2/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "발도술[쿠로쿠모]",
+      "variants": [
+        {
+          "jp": "抜刀術[黒雲]",
+          "en": "Battōjutsu [Kurokumo]",
+          "renderings": [
+            {
+              "zh": "拔刀術[黑雲]",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives_Enemy-schema.json|/dataList/1/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "발레스트라 팡트",
       "variants": [
         {
@@ -65282,6 +67924,37 @@
           "examples": [
             "Skills_personality-12.json|/dataList/33/levelList/0/name",
             "Skills_personality-12.json|/dataList/33/levelList/1/name"
+          ]
+        },
+        {
+          "jp": "夜の錐",
+          "en": "Night Awls",
+          "renderings": [
+            {
+              "zh": "夜錐組",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/63/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "밤의 송곳\n카피타노",
+      "variants": [
+        {
+          "jp": "夜の錐\nカピターノ",
+          "en": "Night Awls Capitano",
+          "renderings": [
+            {
+              "zh": "夜錐組\n隊長",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/155/title"
           ]
         }
       ]
@@ -66349,6 +69022,19 @@
           "examples": [
             "Passives_Enemy-a1c5p2.json|/dataList/1/name"
           ]
+        },
+        {
+          "jp": "白化",
+          "en": "Pallidified",
+          "renderings": [
+            {
+              "zh": "白化",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/41/content"
+          ]
         }
       ]
     },
@@ -66791,7 +69477,7 @@
           "renderings": [
             {
               "zh": "帶電狀態",
-              "units": 4
+              "units": 5
             }
           ],
           "examples": [
@@ -66853,6 +69539,25 @@
           "examples": [
             "Passives_Abnormality_Refraction2.json|/dataList/92/name",
             "Passives_Abnormality_Refraction2BokGak.json|/dataList/67/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "번잡하게 얽힌 타래",
+      "variants": [
+        {
+          "jp": "煩雑に絡み合った糸玉",
+          "en": "Skein in a Snarl",
+          "renderings": [
+            {
+              "zh": "紛亂交纏的線團",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/659/name"
           ]
         }
       ]
@@ -70152,12 +72857,13 @@
           "renderings": [
             {
               "zh": "破裂的碎片",
-              "units": 2
+              "units": 3
             }
           ],
           "examples": [
             "Passives_Abnormality.json|/dataList/50/name",
-            "Passives_Abnormality_Refraction1BokGak.json|/dataList/8/name"
+            "Passives_Abnormality_Refraction1BokGak.json|/dataList/8/name",
+            "Passives_Enemy-schema.json|/dataList/10/name"
           ]
         }
       ]
@@ -71113,6 +73819,25 @@
           ],
           "examples": [
             "Bufs.json|/dataList/281/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "북부 제뱌찌 협회\n3과",
+      "variants": [
+        {
+          "jp": "北部ヂェーヴィチ協会\n3課",
+          "en": "Devyat' Assoc.\nNorth Section 3",
+          "renderings": [
+            {
+              "zh": "Девять協會\n北部3科",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/115/title",
+            "Personalities.json|/dataList/123/title"
           ]
         }
       ]
@@ -72975,11 +75700,30 @@
           "renderings": [
             {
               "zh": "炎拳事務所",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "ScenarioModelCodes-AutoCreated.json|/dataList/314/nickName",
+            "UnitKeyword.json|/dataList/84/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "불주먹 사무소\n생존자",
+      "variants": [
+        {
+          "jp": "炎拳事務所\n生存者",
+          "en": "Firefist Office\nSurvivor",
+          "renderings": [
+            {
+              "zh": "炎拳事務所\n倖存者",
               "units": 1
             }
           ],
           "examples": [
-            "ScenarioModelCodes-AutoCreated.json|/dataList/314/nickName"
+            "Personalities.json|/dataList/133/title"
           ]
         }
       ]
@@ -73430,6 +76174,26 @@
           ],
           "examples": [
             "EGOgift_MirrorDungeon_7.json|/dataList/43/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "붉은 결속",
+      "variants": [
+        {
+          "jp": "赤き結束",
+          "en": "Bound in Crimson",
+          "renderings": [
+            {
+              "zh": "赤紅羈絆",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/642/name",
+            "Bufs.json|/dataList/726/name"
           ]
         }
       ]
@@ -73939,12 +76703,13 @@
           "renderings": [
             {
               "zh": "猩紅凝視",
-              "units": 2
+              "units": 3
             }
           ],
           "examples": [
             "Passives.json|/dataList/255/name",
-            "Passives_Assist-a1c9p3.json|/dataList/21/name"
+            "Passives_Assist-a1c9p3.json|/dataList/21/name",
+            "Personalities.json|/dataList/98/title"
           ]
         }
       ]
@@ -79532,6 +82297,24 @@
       ]
     },
     {
+      "kr": "살아남은 로보토미 직원",
+      "variants": [
+        {
+          "jp": "生き残った\nロボトミー職員",
+          "en": "Lobotomy Corp. Remnant",
+          "renderings": [
+            {
+              "zh": "腦葉公司\n倖存者",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/25/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "살아있는 신경",
       "variants": [
         {
@@ -80944,6 +83727,25 @@
       ]
     },
     {
+      "kr": "새롭게 들려오는 붉은 목소리",
+      "variants": [
+        {
+          "jp": "新たに聞こえてくる赤き声",
+          "en": "A new Voice... A new, <i>Crimson</i> Voice",
+          "renderings": [
+            {
+              "zh": "新傳來的赤紅之聲",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/658/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "새벽 뒤 꿰뚫어 오는 쐐기",
       "variants": [
         {
@@ -80972,13 +83774,50 @@
           "renderings": [
             {
               "zh": "黎明事務所",
-              "units": 18
+              "units": 19
             }
           ],
           "examples": [
             "ActionEvents-walpu10.json|/dataList/1/name",
             "Announcer.json|/dataList/18/name",
             "BattleKeywords-walpu10.json|/dataList/30/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "새벽 사무소\n대표",
+      "variants": [
+        {
+          "jp": "夜明事務所\n代表",
+          "en": "Dawn Office Rep",
+          "renderings": [
+            {
+              "zh": "黎明事務所\n代表",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/183/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "새벽 사무소\n해결사",
+      "variants": [
+        {
+          "jp": "夜明事務所\nフィクサー",
+          "en": "Dawn Office\nFixer",
+          "renderings": [
+            {
+              "zh": "黎明事務所\n收尾人",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/101/title",
+            "Personalities.json|/dataList/184/title"
           ]
         }
       ]
@@ -82213,6 +85052,24 @@
       ]
     },
     {
+      "kr": "섕크 협회",
+      "variants": [
+        {
+          "jp": "センク協会",
+          "en": "Cinq Association",
+          "renderings": [
+            {
+              "zh": "Cinq協會",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/12/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "서글픈 노을",
       "variants": [
         {
@@ -82342,6 +85199,24 @@
       ]
     },
     {
+      "kr": "서부 섕크 협회\n3과",
+      "variants": [
+        {
+          "jp": "西部センク協会\n3課",
+          "en": "Cinq Assoc.\nWest Section 3",
+          "renderings": [
+            {
+              "zh": "Cinq協會\n西部3科",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/117/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "서부 츠바이 협회",
       "variants": [
         {
@@ -82355,6 +85230,25 @@
           ],
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/308/nickName"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "서부 츠바이 협회\n3과",
+      "variants": [
+        {
+          "jp": "西部ツヴァイ協会\n3課",
+          "en": "Zwei Assoc.\nWest Section 3",
+          "renderings": [
+            {
+              "zh": "Zwei協會\n西部3科",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/116/title",
+            "Personalities.json|/dataList/118/title"
           ]
         }
       ]
@@ -84158,6 +87052,24 @@
       ]
     },
     {
+      "kr": "세븐 협회",
+      "variants": [
+        {
+          "jp": "セブン協会",
+          "en": "Seven Association",
+          "renderings": [
+            {
+              "zh": "Seven協會",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/11/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "세븐 협회의 티타임",
       "variants": [
         {
@@ -85357,10 +88269,12 @@
           "renderings": [
             {
               "zh": "贖罪浮雕",
-              "units": 1
+              "units": 3
             }
           ],
           "examples": [
+            "Passives.json|/dataList/652/name",
+            "Passives.json|/dataList/655/name",
             "Skills_Abnormality-a1c10p2.json|/dataList/58/levelList/0/name"
           ]
         }
@@ -85628,6 +88542,42 @@
       ]
     },
     {
+      "kr": "솔다토 II",
+      "variants": [
+        {
+          "jp": "ソルダートII",
+          "en": "Soldato II",
+          "renderings": [
+            {
+              "zh": "士兵II",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/53/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "솔다토 III",
+      "variants": [
+        {
+          "jp": "ソルダートIII",
+          "en": "Soldato III",
+          "renderings": [
+            {
+              "zh": "士兵III",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/54/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "솔다토ⅠⅠ",
       "variants": [
         {
@@ -85697,6 +88647,24 @@
             "ScenarioModelCodes-AutoCreated.json|/dataList/304/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/305/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/337/nickName"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "송곳니 사냥 사무소\n해결사",
+      "variants": [
+        {
+          "jp": "牙狩事務所\nフィクサー",
+          "en": "Fanghunt Office\nFixer",
+          "renderings": [
+            {
+              "zh": "獵牙事務所\n收尾人",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/120/title"
           ]
         }
       ]
@@ -87484,6 +90452,24 @@
       ]
     },
     {
+      "kr": "스튜던트",
+      "variants": [
+        {
+          "jp": "スチューデント",
+          "en": "Student",
+          "renderings": [
+            {
+              "zh": "學徒",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/71/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "스트레스",
       "variants": [
         {
@@ -87556,6 +90542,26 @@
           ],
           "examples": [
             "Passives.json|/dataList/589/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "스티치",
+      "variants": [
+        {
+          "jp": "ステッチ",
+          "en": "Stitched",
+          "renderings": [
+            {
+              "zh": "縫線",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/644/name",
+            "Bufs.json|/dataList/728/name"
           ]
         }
       ]
@@ -87664,11 +90670,13 @@
           "renderings": [
             {
               "zh": "切割",
-              "units": 1
+              "units": 4
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/52/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/52/levelList/0/name",
+            "Skills_personality-01.json|/dataList/52/levelList/0/name",
+            "Skills_personality-01.json|/dataList/52/levelList/1/name"
           ]
         }
       ]
@@ -88031,6 +91039,24 @@
           ],
           "examples": [
             "Passives.json|/dataList/55/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "시 협회",
+      "variants": [
+        {
+          "jp": "シ協会",
+          "en": "Shi Association",
+          "renderings": [
+            {
+              "zh": "し協會",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/15/content"
           ]
         }
       ]
@@ -88738,6 +91764,26 @@
           ],
           "examples": [
             "Passives_Abnormality_Refraction2.json|/dataList/89/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "시너지 발동 조건",
+      "variants": [
+        {
+          "jp": "シナジー発動条件",
+          "en": "Synergy Activation Condition",
+          "renderings": [
+            {
+              "zh": "協同效果觸發條件",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords_Synergy.json|/dataList/0/name",
+            "Bufs_Synergy.json|/dataList/0/name"
           ]
         }
       ]
@@ -94349,6 +97395,19 @@
             "Passives_Abnormality-a1c9p3.json|/dataList/14/name",
             "Passives_Abnormality-a1c9p3.json|/dataList/44/name"
           ]
+        },
+        {
+          "jp": "身体派",
+          "en": "School of Corporism",
+          "renderings": [
+            {
+              "zh": "人體派",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/74/content"
+          ]
         }
       ]
     },
@@ -94393,6 +97452,24 @@
       ]
     },
     {
+      "kr": "신탁 대행자",
+      "variants": [
+        {
+          "jp": "神託代行者",
+          "en": "The Oracle's Proxy",
+          "renderings": [
+            {
+              "zh": "神諭代行者",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/68/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "신탁 대행자 / 해금",
       "variants": [
         {
@@ -94424,6 +97501,26 @@
           ],
           "examples": [
             "Skills_Abnormality-a1c10p2.json|/dataList/20/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "실 엮기",
+      "variants": [
+        {
+          "jp": "糸を縒る",
+          "en": "Where the Thread Entwines",
+          "renderings": [
+            {
+              "zh": "撚線",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-12.json|/dataList/52/levelList/0/name",
+            "Skills_personality-12.json|/dataList/52/levelList/1/name"
           ]
         }
       ]
@@ -95450,6 +98547,42 @@
       ]
     },
     {
+      "kr": "쌍갈고리 해적단",
+      "variants": [
+        {
+          "jp": "双鉤海賊団",
+          "en": "Twinhook Pirates",
+          "renderings": [
+            {
+              "zh": "雙鉤海盜團",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/31/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "쌍갈고리 해적단\n부선장",
+      "variants": [
+        {
+          "jp": "双鉤海賊団\n副船長",
+          "en": "Twinhook Pirates\nFirst Mate",
+          "renderings": [
+            {
+              "zh": "雙鉤海盜團\n大副",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/74/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "쌍갈고리 해적단 날렵한 조직원",
       "variants": [
         {
@@ -96143,7 +99276,7 @@
           "renderings": [
             {
               "zh": "楔事務所",
-              "units": 19,
+              "units": 20,
               "own": true
             }
           ],
@@ -96151,6 +99284,45 @@
             "ActionEvents-walpu10.json|/dataList/4/name",
             "ActionEvents-walpu10.json|/dataList/5/name",
             "BattleKeywords-walpu10.json|/dataList/32/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "쐐기 사무소\n대표",
+      "variants": [
+        {
+          "jp": "楔事務所\n代表",
+          "en": "Wedge Office\nRep",
+          "renderings": [
+            {
+              "zh": "楔事務所\n代表",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/194/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "쐐기 사무소\n해결사",
+      "variants": [
+        {
+          "jp": "楔事務所\nフィクサー",
+          "en": "Wedge Office\nFixer",
+          "renderings": [
+            {
+              "zh": "楔事務所\n收尾人",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/195/title",
+            "Personalities.json|/dataList/196/title"
           ]
         }
       ]
@@ -96276,11 +99448,12 @@
           "renderings": [
             {
               "zh": "垃圾處理",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Enemy-a1c9116.json|/dataList/10/levelList/0/name"
+            "Skills_Enemy-a1c9116.json|/dataList/10/levelList/0/name",
+            "Skills_Enemy-schema.json|/dataList/10/levelList/0/name"
           ]
         }
       ]
@@ -96484,6 +99657,25 @@
           ],
           "examples": [
             "Passives_Enemy.json|/dataList/10/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "아나운서 선택권 [이상 교환] (도상구축 Beta)",
+      "variants": [
+        {
+          "jp": "アナウンサー選択券 [イサン交換] (スキーマ構築Beta)",
+          "en": "Nominable Announcer Ticket [Yisang Exchange] (Schemacraft Beta)",
+          "renderings": [
+            {
+              "zh": "播報員選擇券 [李箱交換]（圖式構築 Beta）",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Items.json|/dataList/106/name"
           ]
         }
       ]
@@ -96935,6 +100127,25 @@
           ],
           "examples": [
             "Skills_Abnormality.json|/dataList/193/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "아메기리",
+      "variants": [
+        {
+          "jp": "雨斬り",
+          "en": "Amegiri",
+          "renderings": [
+            {
+              "zh": "雨斬",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_Enemy-schema.json|/dataList/4/levelList/0/name"
           ]
         }
       ]
@@ -97909,6 +101120,26 @@
       ]
     },
     {
+      "kr": "안락의 푸른 실",
+      "variants": [
+        {
+          "jp": "安楽の青い糸",
+          "en": "Sapphire Thread of Comfort",
+          "renderings": [
+            {
+              "zh": "安樂的藍線",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/641/name",
+            "Bufs.json|/dataList/725/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "안락함",
       "variants": [
         {
@@ -98031,6 +101262,27 @@
           ],
           "examples": [
             "ActionEvents-walpu4.json|/dataList/2/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "안하무인",
+      "variants": [
+        {
+          "jp": "傍若無人",
+          "en": "Overbearing Hubris",
+          "renderings": [
+            {
+              "zh": "目中無人",
+              "units": 4,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords-schema.json|/dataList/3/name",
+            "BattleKeywords-schema.json|/dataList/4/name",
+            "Bufs-schema.json|/dataList/3/name"
           ]
         }
       ]
@@ -98553,6 +101805,25 @@
             "BattleKeywords-cultivation.json|/dataList/11/name",
             "BattleKeywords-cultivation.json|/dataList/12/name",
             "Bufs-cultivation.json|/dataList/11/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "암운",
+      "variants": [
+        {
+          "jp": "暗雲",
+          "en": "Gloomcloud",
+          "renderings": [
+            {
+              "zh": "暗雲",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_Enemy-schema.json|/dataList/1/levelList/0/name"
           ]
         }
       ]
@@ -99792,6 +103063,24 @@
       ]
     },
     {
+      "kr": "야수파",
+      "variants": [
+        {
+          "jp": "野獣派",
+          "en": "School of Fauvism",
+          "renderings": [
+            {
+              "zh": "野獸派",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/72/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "야수파 - 마스크 드 루",
       "variants": [
         {
@@ -100380,7 +103669,7 @@
           "renderings": [
             {
               "zh": "環指",
-              "units": 7
+              "units": 8
             }
           ],
           "examples": [
@@ -100505,6 +103794,42 @@
       ]
     },
     {
+      "kr": "약지 야수파\n도슨트",
+      "variants": [
+        {
+          "jp": "薬指 野獣派\nドーセント",
+          "en": "The Ring Fauvist\nDocent",
+          "renderings": [
+            {
+              "zh": "環指 野獸派\n導覽員",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/174/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "약지 야수파\n스튜던트",
+      "variants": [
+        {
+          "jp": "薬指 野獣派\nスチューデント",
+          "en": "The Ring Fauvist\nStudent",
+          "renderings": [
+            {
+              "zh": "環指 野獸派\n學徒",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/173/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "약지 야수파 도슨트",
       "variants": [
         {
@@ -100607,6 +103932,25 @@
           ],
           "examples": [
             "ActionEvents_twth.json|/dataList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "약지 점묘파\n스튜던트",
+      "variants": [
+        {
+          "jp": "薬指点描派\nスチューデント",
+          "en": "The Ring Pointillist\nStudent",
+          "renderings": [
+            {
+              "zh": "環指 點描派\n學徒",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/102/title",
+            "Personalities.json|/dataList/103/title"
           ]
         }
       ]
@@ -101107,6 +104451,25 @@
       ]
     },
     {
+      "kr": "어금니 보트 센터\n해결사",
+      "variants": [
+        {
+          "jp": "奥歯ボートセンター\nフィクサー",
+          "en": "Molar Boatworks\nFixer",
+          "renderings": [
+            {
+              "zh": "臼齒修船廠\n收尾人",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/60/title",
+            "Personalities.json|/dataList/61/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "어금니 사무소",
       "variants": [
         {
@@ -101115,11 +104478,31 @@
           "renderings": [
             {
               "zh": "臼齒事務所",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Announcer.json|/dataList/16/name"
+            "Announcer.json|/dataList/16/name",
+            "UnitKeyword.json|/dataList/20/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "어금니 사무소\n해결사",
+      "variants": [
+        {
+          "jp": "奥歯事務所\nフィクサー",
+          "en": "Molar Office\nFixer",
+          "renderings": [
+            {
+              "zh": "臼齒事務所\n收尾人",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/68/title",
+            "Personalities.json|/dataList/69/title"
           ]
         }
       ]
@@ -103407,13 +106790,67 @@
           "renderings": [
             {
               "zh": "埃德加家族",
-              "units": 4
+              "units": 5
             }
           ],
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/227/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/228/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/257/nickName"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "에드가 가문\n버틀러",
+      "variants": [
+        {
+          "jp": "エドガー家\nバトラー",
+          "en": "Edgar Family\nButler",
+          "renderings": [
+            {
+              "zh": "埃德加家族\n管家",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/100/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "에드가 가문\n승계자",
+      "variants": [
+        {
+          "jp": "エドガー家\n継承者",
+          "en": "Edgar Family\nHeir",
+          "renderings": [
+            {
+              "zh": "埃德加家族\n繼承人",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/96/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "에드가 가문\n치프 버틀러",
+      "variants": [
+        {
+          "jp": "エドガー家\nチーフバトラー",
+          "en": "Edgar Family\nChief Butler",
+          "renderings": [
+            {
+              "zh": "埃德加家族\n首席管家",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/99/title"
           ]
         }
       ]
@@ -107878,6 +111315,170 @@
       ]
     },
     {
+      "kr": "오트쿠튀르::\n르누아르\n브랜드 매니저",
+      "variants": [
+        {
+          "jp": "オートクチュール::\nル・ノワール\nブランドマネージャー",
+          "en": "Haute Couture::\nLe Noir\nBrand Manager",
+          "renderings": [
+            {
+              "zh": "高級訂製服::\n漆黑派\n品牌經理",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/190/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오트쿠튀르::\n르누아르 3F 방송실",
+      "variants": [
+        {
+          "jp": "オートクチュール::\nル・ノワール 3F 放送室",
+          "en": "Haute Couture::\nLe Noir\n3F Public\nAddress Room",
+          "renderings": [
+            {
+              "zh": "高級訂製服::\n漆黑派 \n3F 廣播室",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/193/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오트쿠튀르::\n르누아르 B3F 건조장",
+      "variants": [
+        {
+          "jp": "オートクチュール::\nル・ノワール B3F 乾燥場",
+          "en": "Haute Couture::\nLe Noir\nB3F\nDrying Room",
+          "renderings": [
+            {
+              "zh": "高級訂製服::\n漆黑派 B3F 乾燥室",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/197/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오트쿠튀르::\n르누아르 신발관",
+      "variants": [
+        {
+          "jp": "オートクチュール::\nル・ノワール シューズフロア",
+          "en": "Haute Couture::\nLe Noir\nFootwear Hall",
+          "renderings": [
+            {
+              "zh": "高級訂製服::\n漆黑派 \n名品鞋室",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/187/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오트쿠튀르::\n르루주 B2F 타래둥지",
+      "variants": [
+        {
+          "jp": "オートクチュール::\nル・ルージュ B2F 糸玉の巣",
+          "en": "Haute Couture::\nLe Rouge\nB2F\nSkein Nest",
+          "renderings": [
+            {
+              "zh": "高級訂製服::\n丹紅派 B2F 線團之巢",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/198/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오트쿠튀르::\n르루주 바느질의 왕",
+      "variants": [
+        {
+          "jp": "オートクチュール::\nル・ルージュ 裁縫の王",
+          "en": "Haute Couture::\nLe Rouge\nKing of\nNeedleworks",
+          "renderings": [
+            {
+              "zh": "高級訂製服::\n丹紅派\n裁縫之王",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/192/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오트쿠튀르::\n르루주 부티크",
+      "variants": [
+        {
+          "jp": "オートクチュール::\nル・ルージュ ブティーク",
+          "en": "Haute Couture::\nBoutique du Rouge",
+          "renderings": [
+            {
+              "zh": "高級訂製服::\n丹紅派 \n精品專櫃",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/188/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오트쿠튀르::\n르루주 붉은 신",
+      "variants": [
+        {
+          "jp": "オートクチュール::\nル・ルージュ 赤き神",
+          "en": "Haute Couture::\nThe Crimson\nGod of Le Rouge",
+          "renderings": [
+            {
+              "zh": "高級訂製服::\n丹紅派\n丹紅之神",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/191/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오트쿠튀르::\n수선실",
+      "variants": [
+        {
+          "jp": "オートクチュール::\nお直し室",
+          "en": "Haute Couture::\nAlteration Shop",
+          "renderings": [
+            {
+              "zh": "高級訂製服::\n改衣坊",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/189/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "오티스",
       "variants": [
         {
@@ -108549,12 +112150,26 @@
           "renderings": [
             {
               "zh": "狂獵",
-              "units": 2
+              "units": 3
             }
           ],
           "examples": [
             "BattleKeywords.json|/dataList/284/name",
-            "Bufs.json|/dataList/361/name"
+            "Bufs.json|/dataList/361/name",
+            "Personalities.json|/dataList/112/title"
+          ]
+        },
+        {
+          "jp": "ワイルドハント",
+          "en": "The Wild Hunt",
+          "renderings": [
+            {
+              "zh": "狂獵",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/26/content"
           ]
         }
       ]
@@ -109171,6 +112786,24 @@
       ]
     },
     {
+      "kr": "외우피 협회",
+      "variants": [
+        {
+          "jp": "ウーフィ協会",
+          "en": "Öufi Association",
+          "renderings": [
+            {
+              "zh": "Öufi協會",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/17/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "외우피협회F",
       "variants": [
         {
@@ -109743,6 +113376,26 @@
           "examples": [
             "Enemies-mirror4.json|/dataList/8/name",
             "Enemies.json|/dataList/373/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "욕망의 붉은 실",
+      "variants": [
+        {
+          "jp": "欲望の赤い糸",
+          "en": "Ruby Thread of Desire",
+          "renderings": [
+            {
+              "zh": "欲望的紅線",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/639/name",
+            "Bufs.json|/dataList/723/name"
           ]
         }
       ]
@@ -111356,13 +115009,49 @@
           "renderings": [
             {
               "zh": "咆哮山莊",
-              "units": 7
+              "units": 8
             }
           ],
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/224/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/229/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/230/nickName"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "워더링하이츠\n버틀러",
+      "variants": [
+        {
+          "jp": "ワザリング・ハイツ\nバトラー",
+          "en": "Wuthering Heights\nButler",
+          "renderings": [
+            {
+              "zh": "咆哮山莊\n管家",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/97/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "워더링하이츠\n치프 버틀러",
+      "variants": [
+        {
+          "jp": "ワザリング・ハイツ\nチーフバトラー",
+          "en": "Wuthering Heights\nChief Butler",
+          "renderings": [
+            {
+              "zh": "咆哮山莊\n首席管家",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/94/title"
           ]
         }
       ]
@@ -111750,6 +115439,47 @@
       ]
     },
     {
+      "kr": "원망과 욕망을 한 가닥에",
+      "variants": [
+        {
+          "jp": "願望と欲望を一本に",
+          "en": "Yearning and Desire into a Single Strand",
+          "renderings": [
+            {
+              "zh": "將願望與欲望撚成一縷",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-12.json|/dataList/50/levelList/0/name",
+            "Skills_personality-12.json|/dataList/50/levelList/1/name",
+            "Skills_personality-12.json|/dataList/50/levelList/2/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "원망의 황금 실",
+      "variants": [
+        {
+          "jp": "願望の黄金の糸",
+          "en": "Golden Thread of Yearning",
+          "renderings": [
+            {
+              "zh": "願望的金線",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/640/name",
+            "Bufs.json|/dataList/724/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "원망하는 검계 살수",
       "variants": [
         {
@@ -111869,11 +115599,13 @@
           "renderings": [
             {
               "zh": "原罪腦脂滾磨處理",
-              "units": 1
+              "units": 3
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/54/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/54/levelList/0/name",
+            "Skills_personality-01.json|/dataList/53/levelList/0/name",
+            "Skills_personality-01.json|/dataList/53/levelList/1/name"
           ]
         }
       ]
@@ -111887,11 +115619,12 @@
           "renderings": [
             {
               "zh": "原罪式原皮供應",
-              "units": 1,
+              "units": 2,
               "own": true
             }
           ],
           "examples": [
+            "Passives.json|/dataList/653/name",
             "Passives_Abnormality-a1c10p2.json|/dataList/27/name"
           ]
         }
@@ -113268,6 +117001,24 @@
           ],
           "examples": [
             "Passives.json|/dataList/620/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "유로지비",
+      "variants": [
+        {
+          "jp": "ユロージヴィ",
+          "en": "Yurodiviye",
+          "renderings": [
+            {
+              "zh": "聖愚",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/2/content"
           ]
         }
       ]
@@ -117236,6 +120987,26 @@
       ]
     },
     {
+      "kr": "이어진 실",
+      "variants": [
+        {
+          "jp": "繋がった糸",
+          "en": "Thread Tether",
+          "renderings": [
+            {
+              "zh": "相連之線",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/643/name",
+            "Bufs.json|/dataList/727/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "이연 - 잔[二連 - 殘]",
       "variants": [
         {
@@ -117955,6 +121726,26 @@
           "examples": [
             "Skills_personality-06.json|/dataList/11/levelList/0/name",
             "Skills_personality-06.json|/dataList/11/levelList/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "인력 충원",
+      "variants": [
+        {
+          "jp": "人員補充",
+          "en": "Replenish Personnel",
+          "renderings": [
+            {
+              "zh": "人力補充",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/638/name",
+            "Bufs.json|/dataList/722/name"
           ]
         }
       ]
@@ -119046,18 +122837,18 @@
           "en": "Battle Ready",
           "renderings": [
             {
-              "zh": "刀戎接刃",
-              "units": 2
+              "zh": "未雨綢繆",
+              "units": 4
             },
             {
-              "zh": "未雨綢繆",
+              "zh": "刀戎接刃",
               "units": 2
             }
           ],
           "examples": [
-            "Passives.json|/dataList/368/name",
-            "Passives.json|/dataList/372/name",
-            "BattleKeywords.json|/dataList/340/name"
+            "BattleKeywords-schema.json|/dataList/1/name",
+            "BattleKeywords.json|/dataList/340/name",
+            "Bufs-schema.json|/dataList/1/name"
           ]
         }
       ]
@@ -120075,6 +123866,25 @@
           ],
           "examples": [
             "Items.json|/dataList/69/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "자아내기",
+      "variants": [
+        {
+          "jp": "紡ぎ出す",
+          "en": "Draw Forth the Thread",
+          "renderings": [
+            {
+              "zh": "紡出絲線",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-12.json|/dataList/54/levelList/0/name"
           ]
         }
       ]
@@ -122193,6 +126003,73 @@
       ]
     },
     {
+      "kr": "장미스패너 공방",
+      "variants": [
+        {
+          "jp": "バラのスパナ工房",
+          "en": "Rosespanner Workshop",
+          "renderings": [
+            {
+              "zh": "玫瑰扳手工坊",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/18/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "장미스패너 공방\n대표",
+      "variants": [
+        {
+          "jp": "バラのスパナ工房\n代表",
+          "en": "Rosespanner Workshop\nRep",
+          "renderings": [
+            {
+              "zh": "玫瑰扳手工坊\n代表",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/48/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "장미스패너 공방\n해결사",
+      "variants": [
+        {
+          "jp": "バラのスパナ工房\nフィクサー",
+          "en": "Rosespanner Workshop\nFixer",
+          "renderings": [
+            {
+              "zh": "玫瑰扳手工坊\n收尾人",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/51/title"
+          ]
+        },
+        {
+          "jp": "バラのスパナ工房\nフィクサー",
+          "en": "Rosespanner Workshop Fixer",
+          "renderings": [
+            {
+              "zh": "玫瑰扳手工坊\n收尾人",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/49/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "장미스패너 공방 대표",
       "variants": [
         {
@@ -124214,7 +128091,7 @@
           "renderings": [
             {
               "zh": "赤色閃電",
-              "units": 4
+              "units": 5
             }
           ],
           "examples": [
@@ -126667,6 +130544,24 @@
       ]
     },
     {
+      "kr": "점묘파",
+      "variants": [
+        {
+          "jp": "点描派",
+          "en": "School of Pointillism",
+          "renderings": [
+            {
+              "zh": "點描派",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/73/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "점묘파 약지 연구원?",
       "variants": [
         {
@@ -127335,6 +131230,42 @@
           ],
           "examples": [
             "Passives-x1p1c1.json|/dataList/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "정사무소",
+      "variants": [
+        {
+          "jp": "定事務所",
+          "en": "Jeong's Office",
+          "renderings": [
+            {
+              "zh": "定事務所",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/64/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "정사무소\n대표",
+      "variants": [
+        {
+          "jp": "定事務所\n代表",
+          "en": "Jeong's Office Rep",
+          "renderings": [
+            {
+              "zh": "定事務所\n代表",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/156/title"
           ]
         }
       ]
@@ -128400,6 +132331,24 @@
       ]
     },
     {
+      "kr": "제뱌찌 협회",
+      "variants": [
+        {
+          "jp": "ヂェーヴィチ協会",
+          "en": "Devyat' Association",
+          "renderings": [
+            {
+              "zh": "Девять協會",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/44/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "제복소드",
       "variants": [
         {
@@ -129371,6 +133320,24 @@
           ],
           "examples": [
             "Enemies.json|/dataList/332/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "조직",
+      "variants": [
+        {
+          "jp": "組織",
+          "en": "Syndicate",
+          "renderings": [
+            {
+              "zh": "幫派",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/40/content"
           ]
         }
       ]
@@ -131233,12 +135200,63 @@
           "renderings": [
             {
               "zh": "中指",
-              "units": 2
+              "units": 3
             }
           ],
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/408/nickName",
-            "ScenarioModelCodes-AutoCreated.json|/dataList/409/nickName"
+            "ScenarioModelCodes-AutoCreated.json|/dataList/409/nickName",
+            "UnitKeyword.json|/dataList/21/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "중지\n작은 아우",
+      "variants": [
+        {
+          "jp": "中指\n末弟",
+          "en": "The Middle\nLittle Brother",
+          "renderings": [
+            {
+              "zh": "中指\n幼弟",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/136/title",
+            "Personalities.json|/dataList/77/title"
+          ]
+        },
+        {
+          "jp": "中指\n末妹",
+          "en": "The Middle\nLittle Sister",
+          "renderings": [
+            {
+              "zh": "中指\n幼妹",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/76/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "중지\n작은 형님",
+      "variants": [
+        {
+          "jp": "中指\n末兄",
+          "en": "The Middle\nBig Brother",
+          "renderings": [
+            {
+              "zh": "中指\n幼兄",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/175/title"
           ]
         }
       ]
@@ -131617,6 +135635,24 @@
       ]
     },
     {
+      "kr": "쥐는 자",
+      "variants": [
+        {
+          "jp": "握る者",
+          "en": "The One Who Grips",
+          "renderings": [
+            {
+              "zh": "執柄者",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/40/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "쥐는 자의 망치",
       "variants": [
         {
@@ -131740,6 +135776,24 @@
           ],
           "examples": [
             "Skills_Enemy-a1c6p3.json|/dataList/4/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "쥐어들 자",
+      "variants": [
+        {
+          "jp": "握らんとする者",
+          "en": "The One Who Shall Grip",
+          "renderings": [
+            {
+              "zh": "準執柄者",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/47/title"
           ]
         }
       ]
@@ -133698,7 +137752,7 @@
           "renderings": [
             {
               "zh": "地慧星",
-              "units": 8
+              "units": 9
             }
           ],
           "examples": [
@@ -137855,6 +141909,26 @@
       ]
     },
     {
+      "kr": "찬란하게 엉킨 실",
+      "variants": [
+        {
+          "jp": "まばゆくもつれ合った糸",
+          "en": "A Radiant Tangle of Thread",
+          "renderings": [
+            {
+              "zh": "燦爛交纏的線",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-12.json|/dataList/51/levelList/0/name",
+            "Skills_personality-12.json|/dataList/51/levelList/1/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "찬란한 봄바람",
       "variants": [
         {
@@ -139539,6 +143613,19 @@
             "ScenarioModelCodes-AutoCreated.json|/dataList/41/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/42/nickName"
           ]
+        },
+        {
+          "jp": "鉄工会",
+          "en": "Tieqiu Crew",
+          "renderings": [
+            {
+              "zh": "鐵工會",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/35/content"
+          ]
         }
       ]
     },
@@ -139819,6 +143906,26 @@
           ],
           "examples": [
             "Skills_Enemy-a1c6p1.json|/dataList/49/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "청소 시간",
+      "variants": [
+        {
+          "jp": "掃除の時間",
+          "en": "Time to <i>Sweep</i>",
+          "renderings": [
+            {
+              "zh": "打掃時間",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords-schema.json|/dataList/6/name",
+            "Bufs-schema.json|/dataList/6/name"
           ]
         }
       ]
@@ -143783,6 +147890,24 @@
       ]
     },
     {
+      "kr": "츠바이 협회",
+      "variants": [
+        {
+          "jp": "ツヴァイ協会",
+          "en": "Zwei Association",
+          "renderings": [
+            {
+              "zh": "Zwei協會",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/13/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "층 울리기",
       "variants": [
         {
@@ -144849,6 +148974,24 @@
       ]
     },
     {
+      "kr": "카포 IIII",
+      "variants": [
+        {
+          "jp": "カポIIII",
+          "en": "Capo IIII",
+          "renderings": [
+            {
+              "zh": "指揮官IIII",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/52/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "카포를 위하여",
       "variants": [
         {
@@ -145033,6 +149176,26 @@
             "Skills_Abnormality-a1c9p3.json|/dataList/49/levelList/0/name",
             "Skills_Abnormality_Mirror7.json|/dataList/15/levelList/0/name",
             "Skills_personality-11.json|/dataList/45/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "칼질의 재미",
+      "variants": [
+        {
+          "jp": "斬る楽しみ",
+          "en": "Delightful Swordbutchery",
+          "renderings": [
+            {
+              "zh": "揮刀的樂趣",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords-schema.json|/dataList/2/name",
+            "Bufs-schema.json|/dataList/2/name"
           ]
         }
       ]
@@ -145648,6 +149811,37 @@
             "ScenarioModelCodes-AutoCreated.json|/dataList/37/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/38/nickName"
           ]
+        },
+        {
+          "jp": "ぽんぽん派",
+          "en": "Tingtang Gang",
+          "renderings": [
+            {
+              "zh": "豆豆幫",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/28/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "콩콩이파\n두목",
+      "variants": [
+        {
+          "jp": "ぽんぽん派\nボス",
+          "en": "Tingtang Gang\nGangleader",
+          "renderings": [
+            {
+              "zh": "豆豆幫\n幫主",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/28/title"
+          ]
         }
       ]
     },
@@ -145926,6 +150120,44 @@
             "Skills.json|/dataList/109/levelList/0/name",
             "Skills.json|/dataList/109/levelList/1/name",
             "Skills.json|/dataList/111/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "쿠로쿠모기리",
+      "variants": [
+        {
+          "jp": "黒雲斬り",
+          "en": "Kurokumogiri",
+          "renderings": [
+            {
+              "zh": "黑雲斬",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_Enemy-schema.json|/dataList/5/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "쿠모기리",
+      "variants": [
+        {
+          "jp": "雲斬り",
+          "en": "Kumogiri",
+          "renderings": [
+            {
+              "zh": "雲斬",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_Enemy-schema.json|/dataList/3/levelList/0/name"
           ]
         }
       ]
@@ -147536,6 +151768,26 @@
       ]
     },
     {
+      "kr": "탄환 - 죄수",
+      "variants": [
+        {
+          "jp": "弾丸 - 罪人",
+          "en": "Ammo - Prisoner",
+          "renderings": [
+            {
+              "zh": "子彈 - 罪犯",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/631/name",
+            "Bufs.json|/dataList/715/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "탄환 상납",
       "variants": [
         {
@@ -148222,10 +152474,11 @@
           "renderings": [
             {
               "zh": "製革規範",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Passives.json|/dataList/654/name",
             "Passives_Abnormality-a1c10p2.json|/dataList/30/name"
           ]
         }
@@ -148240,11 +152493,12 @@
           "renderings": [
             {
               "zh": "違反製革規範",
-              "units": 2
+              "units": 4
             }
           ],
           "examples": [
             "BattleKeywords-a1c10p2.json|/dataList/43/name",
+            "BattleKeywords.json|/dataList/636/name",
             "Bufs-a1c10p2.json|/dataList/43/name"
           ]
         }
@@ -148829,6 +153083,27 @@
       ]
     },
     {
+      "kr": "통제를위한통제",
+      "variants": [
+        {
+          "jp": "統制ノ為ノ統制",
+          "en": "<size=120%>C</size>ONTROLLING<size=120%>O</size>VERSIGHT<size=120%>F</size>OR<size=120%>C</size>ONTROL",
+          "renderings": [
+            {
+              "zh": "為管控而管控",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-01.json|/dataList/54/levelList/0/name",
+            "Skills_personality-01.json|/dataList/54/levelList/1/name",
+            "Skills_personality-01.json|/dataList/54/levelList/2/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "통제자",
       "variants": [
         {
@@ -148851,10 +153126,11 @@
           "renderings": [
             {
               "zh": "監工",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Announcer.json|/dataList/58/name",
             "Enemies-a1c10p2.json|/dataList/15/name"
           ]
         }
@@ -151637,11 +155913,13 @@
           "renderings": [
             {
               "zh": "拋光、塗漆、精密加工",
-              "units": 1
+              "units": 3
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/55/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/55/levelList/0/name",
+            "Skills_personality-01.json|/dataList/55/levelList/0/name",
+            "Skills_personality-01.json|/dataList/55/levelList/1/name"
           ]
         }
       ]
@@ -152401,7 +156679,7 @@
           "en": "Release From Binds",
           "renderings": [
             {
-              "zh": "捆縛解除",
+              "zh": "捕縛解除",
               "units": 1
             }
           ],
@@ -154323,7 +158601,7 @@
           "renderings": [
             {
               "zh": "落雷牽引",
-              "units": 4
+              "units": 5
             }
           ],
           "examples": [
@@ -154343,7 +158621,7 @@
           "renderings": [
             {
               "zh": "避雷針",
-              "units": 3
+              "units": 4
             }
           ],
           "examples": [
@@ -155233,13 +159511,67 @@
           "renderings": [
             {
               "zh": "裴廓德號",
-              "units": 8
+              "units": 9
             }
           ],
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/186/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/188/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/190/nickName"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "피쿼드호\n선장",
+      "variants": [
+        {
+          "jp": "ピークォド号\n船長",
+          "en": "The Pequod\nCaptain",
+          "renderings": [
+            {
+              "zh": "裴廓德號\n船長",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/86/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "피쿼드호\n일등 항해사",
+      "variants": [
+        {
+          "jp": "ピークォド号\n1等航海士",
+          "en": "The Pequod\nFirst Mate",
+          "renderings": [
+            {
+              "zh": "裴廓德號\n大副",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/79/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "피쿼드호\n작살잡이",
+      "variants": [
+        {
+          "jp": "ピークォド号\n銛使い",
+          "en": "The Pequod\nHarpooneer",
+          "renderings": [
+            {
+              "zh": "裴廓德號\n魚叉手",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/78/title"
           ]
         }
       ]
@@ -157447,6 +161779,24 @@
           ],
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/429/nickName"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "해결사",
+      "variants": [
+        {
+          "jp": "フィクサー",
+          "en": "Fixer",
+          "renderings": [
+            {
+              "zh": "收尾人",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/39/content"
           ]
         }
       ]
@@ -159926,6 +164276,24 @@
       ]
     },
     {
+      "kr": "협력 사무소 - 외우피",
+      "variants": [
+        {
+          "jp": "協力事務所 - ウーフィ",
+          "en": "Associate Office - Öufi",
+          "renderings": [
+            {
+              "zh": "合作事務所 - Öufi協會",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/65/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "협상 시작",
       "variants": [
         {
@@ -160422,6 +164790,24 @@
           ],
           "examples": [
             "MirrorDungeonTheme-1.json|/dataList/101/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "호수의 존재",
+      "variants": [
+        {
+          "jp": "湖の存在",
+          "en": "Lake Entity",
+          "renderings": [
+            {
+              "zh": "大湖生物",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/4/content"
           ]
         }
       ]
@@ -161160,6 +165546,42 @@
             "ScenarioModelCodes-AutoCreated.json|/dataList/435/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/463/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/464/nickName"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "홍원 군주",
+      "variants": [
+        {
+          "jp": "鴻園の君主",
+          "en": "The Lord\nof Hongyuan",
+          "renderings": [
+            {
+              "zh": "鴻園君主",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/148/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "홍원 방랑무사",
+      "variants": [
+        {
+          "jp": "鴻園の放浪武者",
+          "en": "Drifting Blade of Hongyuan",
+          "renderings": [
+            {
+              "zh": "鴻園 流浪武士",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/159/title"
           ]
         }
       ]
@@ -162115,13 +166537,13 @@
           "renderings": [
             {
               "zh": "黃金壽衣",
-              "units": 3
+              "units": 5
             }
           ],
           "examples": [
             "BattleKeywords-a1c10p2.json|/dataList/36/name",
-            "Bufs-a1c10p2.json|/dataList/36/name",
-            "RPGSystem/rpg-loc-item-common-a1c10p2.json|/dataList/8/displayName"
+            "BattleKeywords.json|/dataList/645/name",
+            "Bufs-a1c10p2.json|/dataList/36/name"
           ]
         }
       ]
@@ -164691,6 +169113,44 @@
       ]
     },
     {
+      "kr": "흑수",
+      "variants": [
+        {
+          "jp": "黒獣",
+          "en": "Heishou Pack",
+          "renderings": [
+            {
+              "zh": "黑獸",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/50/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑수 - 묘",
+      "variants": [
+        {
+          "jp": "黒獣 - 卯",
+          "en": "Heishou Pack - Mao Branch",
+          "renderings": [
+            {
+              "zh": "黑獸 - 卯",
+              "units": 3
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/134/title",
+            "Personalities.json|/dataList/135/title",
+            "UnitKeyword.json|/dataList/49/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "흑수 - 묘 : 암격",
       "variants": [
         {
@@ -164722,6 +169182,75 @@
           ],
           "examples": [
             "Enemies-sweep.json|/dataList/4/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑수 - 묘 필두",
+      "variants": [
+        {
+          "jp": "黒獣 - 卯 筆頭",
+          "en": "Heishou Pack -\nMao Branch Adept",
+          "renderings": [
+            {
+              "zh": "黑獸 - 卯 筆頭",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/140/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑수 - 미",
+      "variants": [
+        {
+          "jp": "黒獣 - 未",
+          "en": "Heishou Pack -\nWei Branch",
+          "renderings": [
+            {
+              "zh": "黑獸 - 未",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/157/title"
+          ]
+        },
+        {
+          "jp": "黒獣 - 未",
+          "en": "Heishou Pack - Wei Branch",
+          "renderings": [
+            {
+              "zh": "黑獸 - 未",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/66/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑수 - 사",
+      "variants": [
+        {
+          "jp": "黒獣 - 巳",
+          "en": "Heishou Pack - Si Branch",
+          "renderings": [
+            {
+              "zh": "黑獸 - 巳",
+              "units": 3
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/138/title",
+            "Personalities.json|/dataList/139/title",
+            "UnitKeyword.json|/dataList/51/content"
           ]
         }
       ]
@@ -164776,6 +169305,91 @@
           ],
           "examples": [
             "Enemies-cultivation.json|/dataList/4/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑수 - 오",
+      "variants": [
+        {
+          "jp": "黒獣 - 午",
+          "en": "Heishou Pack - Wu Branch",
+          "renderings": [
+            {
+              "zh": "黑獸 - 午",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/59/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑수 - 오 필두",
+      "variants": [
+        {
+          "jp": "黒獣 - 午 筆頭",
+          "en": "Heishou Pack -\nWu Branch Adept",
+          "renderings": [
+            {
+              "zh": "黑獸 - 午 筆頭",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/150/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑수 - 유",
+      "variants": [
+        {
+          "jp": "黒獣 - 酉",
+          "en": "Heishou Pack -\nYou Branch",
+          "renderings": [
+            {
+              "zh": "黑獸 - 酉",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/149/title"
+          ]
+        },
+        {
+          "jp": "黒獣 - 酉",
+          "en": "Heishou Pack - You Branch",
+          "renderings": [
+            {
+              "zh": "黑獸 - 酉",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/60/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑수 - 유 필두",
+      "variants": [
+        {
+          "jp": "黒獣 - 酉 筆頭",
+          "en": "Heishou Pack -\nYou Branch Adept",
+          "renderings": [
+            {
+              "zh": "黑獸 - 酉 筆頭",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/158/title"
           ]
         }
       ]
@@ -164836,6 +169450,24 @@
           ],
           "examples": [
             "ActionEvents_night-clean-up-re.json|/dataList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑수 필두",
+      "variants": [
+        {
+          "jp": "黒獣 筆頭",
+          "en": "Heishou Pack Adept",
+          "renderings": [
+            {
+              "zh": "黑獸 筆頭",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/56/content"
           ]
         }
       ]
@@ -165165,13 +169797,13 @@
           "renderings": [
             {
               "zh": "黑雲刀",
-              "units": 6
+              "units": 8
             }
           ],
           "examples": [
+            "BattleKeywords-schema.json|/dataList/0/name",
             "BattleKeywords.json|/dataList/339/name",
-            "Bufs.json|/dataList/416/name",
-            "Passives.json|/dataList/225/name"
+            "Bufs-schema.json|/dataList/0/name"
           ]
         },
         {
@@ -165204,6 +169836,63 @@
       ]
     },
     {
+      "kr": "흑운회",
+      "variants": [
+        {
+          "jp": "黒雲会",
+          "en": "Kurokumo Clan",
+          "renderings": [
+            {
+              "zh": "黑雲會",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/1/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑운회\n부조장",
+      "variants": [
+        {
+          "jp": "黒雲会\n副組長",
+          "en": "Kurokumo Clan\nCaptain",
+          "renderings": [
+            {
+              "zh": "黑雲會\n副會長",
+              "units": 2
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/129/title",
+            "Personalities.json|/dataList/90/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑운회\n와카슈",
+      "variants": [
+        {
+          "jp": "黒雲会\n若衆",
+          "en": "Kurokumo Clan\nWakashu",
+          "renderings": [
+            {
+              "zh": "黑雲會\n若眾",
+              "units": 4
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/130/title",
+            "Personalities.json|/dataList/17/title",
+            "Personalities.json|/dataList/20/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "흑운회 부조장 쥰",
       "variants": [
         {
@@ -165217,6 +169906,44 @@
           ],
           "examples": [
             "Enemies-ycgd.json|/dataList/4/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑운회 제3조장",
+      "variants": [
+        {
+          "jp": "黒雲会第3組長",
+          "en": "Patriarch of the Third Family, a Kurokumo Clan Subsidiary",
+          "renderings": [
+            {
+              "zh": "黑雲會 第3組長",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives_Enemy-schema.json|/dataList/2/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑운회 제3조장 미네",
+      "variants": [
+        {
+          "jp": "黒雲会第3組長 ミネ",
+          "en": "Mine, Patriarch of the Kurokumo Clan's Third Family",
+          "renderings": [
+            {
+              "zh": "黑雲會 第3組長 美音",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Enemies-schema.json|/dataList/0/name"
           ]
         }
       ]

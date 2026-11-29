@@ -971,7 +971,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若目標的 [Vibration] 強度不低於10級，則消耗其10級 [Vibration] 強度並對其施加2層 [TimeSuspend]\n- 若自身帶有 [TimeRentalTwoPersonality]，則本效果不消耗目標的 [Vibration]"
+                  "desc": "[OnSucceedAttack] 若目標的 [Vibration] 強度不低於10級，則消耗其10級 [Vibration] 強度並對其施加2回 [TimeSuspend]\n- 若自身帶有 [TimeRentalTwoPersonality]，則本效果不消耗目標的 [Vibration]"
                 },
                 {
                   "desc": "[OnSucceedAttack] 若目標的速度值低於自身，則使目標 [Switch_Vibration] 為 [VibrationChainPersonality]"
@@ -1003,7 +1003,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若目標的 [Vibration] 強度不低於10級，則消耗其10級 [Vibration] 強度並對其施加2層 [TimeSuspend]\n- 若自身帶有 [TimeRentalTwoPersonality]，則本效果不消耗目標的 [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 若目標的 [Vibration] 強度不低於10級，則消耗其10級 [Vibration] 強度並對其施加2回 [TimeSuspend]\n- 若自身帶有 [TimeRentalTwoPersonality]，則本效果不消耗目標的 [Vibration]<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]</style>"
@@ -1023,7 +1023,7 @@
         {
           "level": 1,
           "name": "抽取時間吧",
-          "desc": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4層 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內自身受到敵方單位攻擊時，下回合使目標增加2級 [Vibration] 強度(每回合最多2次)",
+          "desc": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4回 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內自身受到敵方單位攻擊時，下回合使目標增加2級 [Vibration] 強度(每回合最多2次)",
           "coinlist": [
             {}
           ]
@@ -1031,7 +1031,7 @@
         {
           "level": 4,
           "name": "抽取時間吧",
-          "desc": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4層 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內自身受到敵方單位攻擊時，下回合使目標增加<style=\"highlight\">3</style>級 [Vibration] 強度(每回合最多<style=\"highlight\">6</style>次)",
+          "desc": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4回 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內自身受到敵方單位攻擊時，下回合使目標增加<style=\"highlight\">3</style>級 [Vibration] 強度(每回合最多<style=\"highlight\">6</style>次)",
           "coinlist": [
             {}
           ]

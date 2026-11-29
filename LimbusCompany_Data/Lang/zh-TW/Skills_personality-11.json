@@ -2014,7 +2014,7 @@
                   "desc": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則使目標 [VibrationExplosion]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2層 [TimeSuspend]"
+                  "desc": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2回 [TimeSuspend]"
                 }
               ]
             }
@@ -2054,7 +2054,7 @@
                   "desc": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則使目標 [VibrationExplosion]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2層 [TimeSuspend]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2回 [TimeSuspend]<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -2068,7 +2068,7 @@
         {
           "level": 1,
           "name": "時間租賃 - 共振",
-          "desc": "[CanDuelGuard]\n[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4層 [TimeRentalTwoPersonality] (每回合最多1次)\n[WinDuel] 對目標及自身施加2回 [Vibration]\n[DefeatDuel] 對自身施加4回 [Vibration]",
+          "desc": "[CanDuelGuard]\n[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4回 [TimeRentalTwoPersonality] (每回合最多1次)\n[WinDuel] 對目標及自身施加2回 [Vibration]\n[DefeatDuel] 對自身施加4回 [Vibration]",
           "coinlist": [
             {
               "coindescs": [
@@ -2082,7 +2082,7 @@
         {
           "level": 4,
           "name": "時間租賃 - 共振",
-          "desc": "[CanDuelGuard]\n[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4層 [TimeRentalTwoPersonality] (每回合最多1次)\n[WinDuel] 對目標及自身施加2回 [Vibration]\n[DefeatDuel] 對自身施加4回 [Vibration]<style=\"highlight\"></style>",
+          "desc": "[CanDuelGuard]\n[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4回 [TimeRentalTwoPersonality] (每回合最多1次)\n[WinDuel] 對目標及自身施加2回 [Vibration]\n[DefeatDuel] 對自身施加4回 [Vibration]<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [

@@ -26,7 +26,7 @@
         },
         {
           "abilityID": 91582,
-          "simpleDesc": "施加陣亡單位一半的 [Combustion] 強度"
+          "simpleDesc": "施加等同於陣亡單位剩餘燒傷強度的 [Combustion] 強度"
         },
         {
           "abilityID": 91583,

@@ -629,7 +629,7 @@
                   "desc": "[OnSucceedAttack] 下回合對目標施加1層 [Binding]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2層 [TimeSuspend]"
+                  "desc": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2回 [TimeSuspend]"
                 }
               ]
             }
@@ -670,7 +670,7 @@
                   "desc": "<style=\"highlight\">[OnSucceedAttack] 若自身使用技能時消耗了 [Vibration] 回數，則下回合對目標施加2層 [Binding]</style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2層 [TimeSuspend]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2回 [TimeSuspend]<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]</style>"
@@ -692,7 +692,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得3層 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內受到敵方單位攻擊時，使目標增加2級 [Vibration] 強度(每回合最多2次)"
+                  "desc": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得3回 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內受到敵方單位攻擊時，使目標增加2級 [Vibration] 強度(每回合最多2次)"
                 }
               ]
             }
@@ -706,7 +706,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得3層 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內受到敵方單位攻擊時，使目標增加2級 [Vibration] 強度(每回合最多<style=\"highlight\">6</style>次)"
+                  "desc": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得3回 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內受到敵方單位攻擊時，使目標增加2級 [Vibration] 強度(每回合最多<style=\"highlight\">6</style>次)"
                 }
               ]
             }

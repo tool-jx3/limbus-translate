@@ -25,13 +25,13 @@
     {
       "id": "InkwashShadow_LowMorale",
       "name": "目中無人",
-      "desc": "- 士氣低落\n- 回合開始時，獲得1層傷害強化、1層脆弱",
+      "desc": "- 士氣低落\n- 回合開始時，獲得1層傷害強化、1層易損",
       "summary": ""
     },
     {
       "id": "InkwashShadow_Panic",
       "name": "目中無人",
-      "desc": "- 陷入恐慌\n- 回合開始時，獲得2層傷害強化、2層脆弱",
+      "desc": "- 陷入恐慌\n- 回合開始時，獲得2層傷害強化、2層易損",
       "summary": ""
     },
     {

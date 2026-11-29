@@ -3794,7 +3794,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10414",
-      "content": "受到攻擊時，若體力不低於80%、花瓣低於10且沒有脆弱，則使用防守"
+      "content": "受到攻擊時，若體力不低於80%、花瓣低於10且沒有易損，則使用防守"
     },
     {
       "id": "limtochess_defense_identity_condition_10513",

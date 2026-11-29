@@ -1,0 +1,992 @@
+{
+  "tag": "zh-TW-20261126.5",
+  "prev_tag": "zh-TW-20261126.4",
+  "released_at": "2026-11-29T11:55:18Z",
+  "prev_released_at": "2026-11-28T23:46:48Z",
+  "raw_tag": "raw-20261126",
+  "prev_raw_tag": "raw-20261126",
+  "rules_commit": "cbd8b9247c838f407c24f1b996ccf8a6a71144a1",
+  "prev_rules_commit": "ed429164e1d309e1301f2cd4be487da3ce19e9fa",
+  "counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 50
+  },
+  "copy_counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 0
+  },
+  "other_files": [],
+  "entries": [
+    {
+      "file": "ActionEvents-walpu10.json",
+      "field": "messageDesc",
+      "ptr": "/dataList/1/options/1/messageDesc",
+      "kind": "zh-changed",
+      "new_kr": "분노 유리 판정 성공 시, 관통 E.G.O GIFT 획득",
+      "old_zh": "憤怒有利判定 成功後，獲得1件突刺E.G.O飾品",
+      "new_zh": "暴怒優勢判定 成功後，獲得1件突刺E.G.O飾品",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）；「유리 판정」其他地方寫「優勢判定」（11 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/13/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 스테이지 시작 시 <color=#f8c200>중지 소속</color> 인격이 4명 이상 출전한 상태면, 리카르도의 첫 번째, 두 번째 <color=#f8c200>패턴이 변경</color>됨\n- <color=#f8c200>수비 스킬을 장착</color>한 인격에게는 리카르도의 스킬 효과로 <color=#f8c200>마비가 부여되지 않음</color>",
+      "old_zh": "- 關卡開始時，若登場的<color=#f8c200>屬於中指</color>的人格不低於4名，則<color=#f8c200>改變</color>里卡多第1、2階段的模式\n- <color=#f8c200>裝備了守備技能</color>的人格不會被里卡多的技能效果<color=#f8c200>施加麻痹 </color>",
+      "new_zh": "- 關卡開始時，若登場的<color=#f8c200>屬於中指</color>的人格不低於4名，則<color=#f8c200>改變</color>里卡多第1、2階段的模式\n- <color=#f8c200>裝備了守備技能</color>的人格不會被里卡多的技能效果<color=#f8c200>施加麻痺 </color>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：狀態「마비」譯「麻痺」（詞彙表，其他 220 處），「麻痹」是異體字。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/21/summary",
+      "kind": "zh-changed",
+      "new_kr": "화상 스킬 피해량 증가, 흐트러짐 손상으로 분노 피해",
+      "old_zh": "燒傷技能造成的傷害增加；混亂閾值前移改為造成憤怒傷害",
+      "new_zh": "燒傷技能造成的傷害增加；混亂閾值前移改為造成暴怒傷害",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/3/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 사기 저하\n- 턴 시작 시 피해량 증가 1, 취약 1을 얻음",
+      "old_zh": "- 士氣低落\n- 回合開始時，獲得1層傷害強化、1層脆弱",
+      "new_zh": "- 士氣低落\n- 回合開始時，獲得1層傷害強化、1層易損",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：狀態「취약」（Fragile）的譯名是「易損」（詞彙表、Bufs 名稱）；這裡是狀態，不是抗性等級。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/4/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 패닉\n- 턴 시작 시 피해량 증가 2, 취약 2를 얻음",
+      "old_zh": "- 陷入恐慌\n- 回合開始時，獲得2層傷害強化、2層脆弱",
+      "new_zh": "- 陷入恐慌\n- 回合開始時，獲得2層傷害強化、2層易損",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：狀態「취약」（Fragile）的譯名是「易損」（詞彙表、Bufs 名稱）；這裡是狀態，不是抗性等級。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords.json",
+      "field": "desc",
+      "ptr": "/dataList/436/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 특수 침잠\n- 최댓값: 10\n- 수치 1당, 나태 속성, 우울 속성 스킬로 피격 시 받는 피해량 +1%\n- 수치가 최댓값에 도달하면 우울 취약 1 얻음(턴당 1회). 자신의 침잠 위력만큼 우울 피해를 받은 후 소멸 (침잠 횟수 1 감소)\n- 효과를 가진 채 사망하면 정신력이 가장 높은 아군 1명에게 수치의 절반만큼 부여 (소수점 버림)\n- 턴 시작 시 출전 인원 중 LCA 소속 인격이 없으면 소멸",
+      "old_zh": "- 特殊沉淪\n- 最大值：10\n- 每帶有1層本效果，使本單位受到來自怠惰、暴食攻擊技能的傷害+1%\n- 本效果於最大層數時，使本單位獲得1層暴食易損(每回合最多1次)。使本單位受到與自身帶有的沉淪強度等量的暴食傷害，並解除本效果(消耗1回沉淪)\n- 若本單位帶有本效果時陣亡，則使其1名理智值最高的友方單位獲得其死亡時帶有的一半效果層數(無條件捨去)\n- 回合開始時，若戰場上沒有隸屬於LCA的人格，則使本效果解除",
+      "new_zh": "- 特殊沉淪\n- 最大值：10\n- 每帶有1層本效果，使本單位受到來自怠惰、憂鬱攻擊技能的傷害+1%\n- 本效果於最大層數時，使本單位獲得1層憂鬱易損(每回合最多1次)。使本單位受到與自身帶有的沉淪強度等量的憂鬱傷害，並解除本效果(消耗1回沉淪)\n- 若本單位帶有本效果時陣亡，則使其1名理智值最高的友方單位獲得其死亡時帶有的一半效果層數(無條件捨去)\n- 回合開始時，若戰場上沒有隸屬於LCA的人格，則使本效果解除",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：「우울」是罪孽屬性憂鬱（Gloom），譯文寫成「暴食」（탐식）是錯的；KR 只提到 나태、우울。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords.json",
+      "field": "desc",
+      "ptr": "/dataList/630/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 위력/횟수 최대값 : 100/4\n- 화상 위력, 횟수, 특수 화상을 부여하는 스킬로 피격 후 피격받은 스킬의 공격 종료 시, 위력 5 증가 (스킬당 1회)\n- 턴 종료 시, 횟수 1 증가\n- 횟수가 4이면, (위력 x 횟수 + 44)만큼 분노 피해를 받고 이 효과 소멸",
+      "old_zh": "- 強度/回數最大值：100/4\n- 受到施加燒傷強度、回數或特殊燒傷的技能攻擊後，於該技能攻擊結束時，強度增加5(每個技能最多1次)\n- 回合結束時，回數增加1\n- 回數為4時，受到(強度x回數+44)點憤怒傷害，並使本效果消失",
+      "new_zh": "- 強度/回數最大值：100/4\n- 受到施加燒傷強度、回數或特殊燒傷的技能攻擊後，於該技能攻擊結束時，強度增加5(每個技能最多1次)\n- 回合結束時，回數增加1\n- 回數為4時，受到(強度x回數+44)點暴怒傷害，並使本效果消失",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/13/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 스테이지 시작 시 <color=#f8c200>중지 소속</color> 인격이 4명 이상 출전한 상태면, 리카르도의 첫 번째, 두 번째 <color=#f8c200>패턴이 변경</color>됨\n- <color=#f8c200>수비 스킬을 장착</color>한 인격에게는 리카르도의 스킬 효과로 <color=#f8c200>마비가 부여되지 않음</color>",
+      "old_zh": "- 關卡開始時，若登場的<color=#f8c200>屬於中指</color>的人格不低於4名，則<color=#f8c200>改變</color>里卡多第1、2階段的模式\n- <color=#f8c200>裝備了守備技能</color>的人格不會被里卡多的技能效果<color=#f8c200>施加麻痹 </color>",
+      "new_zh": "- 關卡開始時，若登場的<color=#f8c200>屬於中指</color>的人格不低於4名，則<color=#f8c200>改變</color>里卡多第1、2階段的模式\n- <color=#f8c200>裝備了守備技能</color>的人格不會被里卡多的技能效果<color=#f8c200>施加麻痺 </color>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：狀態「마비」譯「麻痺」（詞彙表，其他 220 處），「麻痹」是異體字。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/21/summary",
+      "kind": "zh-changed",
+      "new_kr": "화상 스킬 피해량 증가, 흐트러짐 손상으로 분노 피해",
+      "old_zh": "燒傷技能造成的傷害增加；混亂閾值前移改為造成憤怒傷害",
+      "new_zh": "燒傷技能造成的傷害增加；混亂閾值前移改為造成暴怒傷害",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/3/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 사기 저하\n- 턴 시작 시 피해량 증가 1, 취약 1을 얻음",
+      "old_zh": "- 士氣低落\n- 回合開始時，獲得1層傷害強化、1層脆弱",
+      "new_zh": "- 士氣低落\n- 回合開始時，獲得1層傷害強化、1層易損",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：狀態「취약」（Fragile）的譯名是「易損」（詞彙表、Bufs 名稱）；這裡是狀態，不是抗性等級。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/4/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 패닉\n- 턴 시작 시 피해량 증가 2, 취약 2를 얻음",
+      "old_zh": "- 陷入恐慌\n- 回合開始時，獲得2層傷害強化、2層脆弱",
+      "new_zh": "- 陷入恐慌\n- 回合開始時，獲得2層傷害強化、2層易損",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：狀態「취약」（Fragile）的譯名是「易損」（詞彙表、Bufs 名稱）；這裡是狀態，不是抗性等級。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Bufs.json",
+      "field": "desc",
+      "ptr": "/dataList/344/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 이 효과가 있는 동안 모든 피해를 받지 않고 저장함\n- 전투 종료 시 횟수가 1이면, {3}만큼 나태 피해를 입히고 진동 폭발 {0}회 발동.\n- 턴 종료 시 위력 1 증가, 횟수 1 감소\n- 시간 유예가 적용된 대상에게 시간 유예를 추가로 부여 시, 시간 유예의 나태 피해와 진동 폭발 효과가 즉시 발동하고 버프 해제\n- 저장된 피해량: {2}",
+      "old_zh": "- 帶有本效果時，受到的傷害將被暫存。\n- 戰鬥結束時，若本效果的層數為1回，則自身受到{3}點怠惰傷害並使自身震顫引爆{0}次\n- 回合結束時，本效果層數增加1層，回數減少1回\n- 對帶有時間延付的目標施加時間延付時，立即對其造成怠惰傷害並使其震顫引爆，解除本效果\n- 暫存的傷害量：{2}",
+      "new_zh": "- 帶有本效果時，受到的傷害將被暫存。\n- 戰鬥結束時，若本效果的回數為1回，則自身受到{3}點怠惰傷害並使自身震顫引爆{0}次\n- 回合結束時，本效果層數增加1層，回數減少1回\n- 對帶有時間延付的目標施加時間延付時，立即對其造成怠惰傷害並使其震顫引爆，解除本效果\n- 暫存的傷害量：{2}",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「전투 종료 시 횟수가 1이면」、JP「回数が1なら」、EN「only 1 Count left」：是回數。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Bufs.json",
+      "field": "desc",
+      "ptr": "/dataList/520/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 특수 침잠\n- 최댓값: 10\n- 수치 1당, 나태 속성, 우울 속성 스킬로 피격 시 받는 피해량 +1%\n- 수치가 최댓값에 도달하면 우울 취약 1 얻음(턴당 1회). 자신의 침잠 위력만큼 우울 피해를 받은 후 소멸 (침잠 횟수 1 감소)\n- 효과를 가진 채 사망하면 정신력이 가장 높은 아군 1명에게 수치의 절반만큼 부여 (소수점 버림)\n- 턴 시작 시 출전 인원 중 LCA 소속 인격이 없으면 소멸",
+      "old_zh": "- 特殊沉淪\n- 最大值：10\n- 每帶有1層本效果，使本單位受到來自怠惰、暴食攻擊技能的傷害+1%\n- 本效果於最大層數時，使本單位獲得1層暴食易損(每回合最多1次)。使本單位受到與自身帶有的沉淪強度等量的暴食傷害，並解除本效果(消耗1回沉淪)\n- 若本單位帶有本效果時陣亡，則使其1名理智值最高的友方單位獲得其死亡時帶有的一半效果層數(無條件捨去)\n- 回合開始時，若戰場上沒有隸屬於LCA的人格，則使本效果解除",
+      "new_zh": "- 特殊沉淪\n- 最大值：10\n- 每帶有1層本效果，使本單位受到來自怠惰、憂鬱攻擊技能的傷害+1%\n- 本效果於最大層數時，使本單位獲得1層憂鬱易損(每回合最多1次)。使本單位受到與自身帶有的沉淪強度等量的憂鬱傷害，並解除本效果(消耗1回沉淪)\n- 若本單位帶有本效果時陣亡，則使其1名理智值最高的友方單位獲得其死亡時帶有的一半效果層數(無條件捨去)\n- 回合開始時，若戰場上沒有隸屬於LCA的人格，則使本效果解除",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：「우울」是罪孽屬性憂鬱（Gloom），譯文寫成「暴食」（탐식）是錯的；KR 只提到 나태、우울。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Bufs.json",
+      "field": "desc",
+      "ptr": "/dataList/714/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 위력/횟수 최대값 : 100/4\n- 화상 위력, 횟수, 특수 화상을 부여하는 스킬로 피격 후 피격받은 스킬의 공격 종료 시, 위력 5 증가 (스킬당 1회)\n- 턴 종료 시, 횟수 1 증가\n- 횟수가 4이면, (위력 x 횟수 + 44)만큼 분노 피해를 받고 이 효과 소멸",
+      "old_zh": "- 強度/回數最大值：100/4\n- 受到施加燒傷強度、回數或特殊燒傷的技能攻擊後，於該技能攻擊結束時，強度增加5(每個技能最多1次)\n- 回合結束時，回數增加1\n- 回數為4時，受到(強度x回數+44)點憤怒傷害，並使本效果消失",
+      "new_zh": "- 強度/回數最大值：100/4\n- 受到施加燒傷強度、回數或特殊燒傷的技能攻擊後，於該技能攻擊結束時，強度增加5(每個技能最多1次)\n- 回合結束時，回數增加1\n- 回數為4時，受到(強度x回數+44)點暴怒傷害，並使本效果消失",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "EGOgift_MirrorDungeon.json",
+      "field": "desc",
+      "ptr": "/dataList/203/desc",
+      "kind": "zh-changed",
+      "new_kr": "분노 공명이 3 이상이면 [Combustion] 위력, 횟수 또는 특수 화상을 부여하는 스킬의 합 위력 +1\n- 분노 완전 공명 3 이상이거나 분노 공명이 6 이상이면, 대신 합 위력 +2\n\n[편성 1번, 2번 인격 전용 효과]\n\n아군이 적을 공격할 때 대상의 남은 체력이 최대 체력의 (보유한 [Combustion] 위력)% 이하일 경우 (환상체일 경우, 본체 체력으로 계산), [Combustion] 위력 또는 [Combustion] 횟수 또는 특수 화상을 부여하는 공격 스킬로 입히는 피해량 +50%",
+      "old_zh": "憤怒共鳴不低於3時，使施加 [Combustion] 或特殊燒傷的技能獲得拚點威力 +1\n- 若是不低於3的憤怒完全共鳴或不低於6的憤怒共鳴，則改為獲得拚點威力 +2\n\n[第1、第2順位友方單位專屬]\n\n友方單位攻擊敵方單位時，若目標現存體力不高於(目標的 [Combustion] 強度)%(若是異想體，則改為本體體力)，則使該友方單位增加 [Combustion] 強度、[Combustion] 回數或施加特殊燒傷的攻擊技能造成的傷害+50%。",
+      "new_zh": "暴怒共鳴不低於3時，使施加 [Combustion] 或特殊燒傷的技能獲得拚點威力 +1\n- 若是不低於3的憤怒完全共鳴或不低於6的暴怒共鳴，則改為獲得拚點威力 +2\n\n[第1、第2順位友方單位專屬]\n\n友方單位攻擊敵方單位時，若目標現存體力不高於(目標的 [Combustion] 強度)%(若是異想體，則改為本體體力)，則使該友方單位增加 [Combustion] 強度、[Combustion] 回數或施加特殊燒傷的攻擊技能造成的傷害+50%。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "EGOgift_MirrorDungeon_2.json",
+      "field": "simpleDesc",
+      "ptr": "/dataList/1/simpleDesc/2/simpleDesc",
+      "kind": "zh-changed",
+      "new_kr": "사망한 적의 남은 화상 위력 수치만큼 [Combustion] 위력 부여",
+      "old_zh": "施加陣亡單位一半的 [Combustion] 強度",
+      "new_zh": "施加等同於陣亡單位剩餘燒傷強度的 [Combustion] 強度",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：KR「사망한 적의 남은 화상 위력 수치만큼」、JP「残った火傷威力の数値だけ」、EN「equal to (remaining [Combustion] Stack on defeated enemy)」都是等量，譯文的「一半」是錯的。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/948/content",
+      "kind": "zh-changed",
+      "new_kr": "공격받을 때, 체력이 80% 이상이고 꽃잎이 10 미만이며 취약이 없으면 수비 사용",
+      "old_zh": "受到攻擊時，若體力不低於80%、花瓣低於10且沒有脆弱，則使用防守",
+      "new_zh": "受到攻擊時，若體力不低於80%、花瓣低於10且沒有易損，則使用防守",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：狀態「취약」（Fragile）的譯名是「易損」（詞彙表、Bufs 名稱）；這裡是狀態，不是抗性等級（EN「no Fragile」）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Abnormality-a1c6p3.json",
+      "field": "name",
+      "ptr": "/dataList/11/name",
+      "kind": "zh-changed",
+      "new_kr": "포박 해제",
+      "old_zh": "捆縛解除",
+      "new_zh": "捕縛解除",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：狀態「포박」（Trussed）譯「捕縛」（詞彙表、Bufs 名稱）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "PersonalityVoiceDlg/Voice_Yisang_KumoIndex_10115.json",
+      "field": "dlg",
+      "ptr": "/dataList/8/dlg",
+      "kind": "zh-changed",
+      "new_kr": "이 도시는 낮이든, 밤이든… 언제 바라보아도 비에 젖은듯 보얗게 흐리기만 하오. 그러니 내겐, 우산이 필요하지 않소. 반대로 화창할 때에도 양산은 필요가 없겠소.\n지령이 내어주는 것을 내가 잡아 휘두르면 될 뿐이니… 나는 내내 눈 앞이 보얗더라도 문제가 없을 것이오.",
+      "old_zh": "這座都市無論晝夜……無論何時眺望，只見如浸雨般的迷濛蒼白。因此對我而言，無需雨傘。反之，晴朗之時也無需陽傘。\n我只需抓著命令授予的事物揮舞……縱使眼前始終白濛也沒有問題。",
+      "new_zh": "這座都市無論晝夜……無論何時眺望，只見如浸雨般的迷濛蒼白。因此對我而言，無需雨傘。反之，晴朗之時也無需陽傘。\n我只需抓著指令授予的事物揮舞……縱使眼前始終白濛也沒有問題。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：食指人格的「지령」是「指令」（Prescript，詞彙表；其他 417 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Ego_Personality-02.json",
+      "field": "desc",
+      "ptr": "/dataList/10/levelList/1/coinlist/0/coindescs/1/desc",
+      "kind": "zh-changed",
+      "new_kr": "<style=\"highlight\">[OnSucceedAttack] (분노 공명 수 / 2)만큼 [Combustion] 부여 (최대 3, 소수점 버림)</style>",
+      "old_zh": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(憤怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)</style>",
+      "new_zh": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)</style>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Ego_Personality-02.json",
+      "field": "desc",
+      "ptr": "/dataList/10/levelList/2/coinlist/0/coindescs/1/desc",
+      "kind": "zh-changed",
+      "new_kr": "[OnSucceedAttack] (분노 공명 수 / 2)만큼 [Combustion] 부여 (최대 3, 소수점 버림)<style=\"highlight\"></style>",
+      "old_zh": "[OnSucceedAttack] 使目標增加(憤怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)<style=\"highlight\"></style>",
+      "new_zh": "[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)<style=\"highlight\"></style>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Ego_Personality-02.json",
+      "field": "desc",
+      "ptr": "/dataList/10/levelList/2/coinlist/1/coindescs/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "<style=\"highlight\">[OnSucceedAttack] (분노 공명 수 / 3)만큼 [Combustion] 횟수 증가 (최대 2, 소수점 버림)</style>",
+      "old_zh": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(憤怒共鳴數 ÷ 3)回 [Combustion] (最多2回；無條件捨去)</style>",
+      "new_zh": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 3)回 [Combustion] (最多2回；無條件捨去)</style>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Ego_Personality-02.json",
+      "field": "desc",
+      "ptr": "/dataList/11/levelList/1/coinlist/1/coindescs/1/desc",
+      "kind": "zh-changed",
+      "new_kr": "<style=\"highlight\">[OnSucceedAttack] (분노 공명 수 / 2)만큼 [Combustion] 부여 (최대 3, 소수점 버림)</style>",
+      "old_zh": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(憤怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)</style>",
+      "new_zh": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)</style>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Ego_Personality-02.json",
+      "field": "desc",
+      "ptr": "/dataList/11/levelList/2/coinlist/0/coindescs/1/desc",
+      "kind": "zh-changed",
+      "new_kr": "<style=\"highlight\">[OnSucceedAttack] (분노 공명 수 / 3)만큼 [Combustion] 횟수 증가 (최대 2, 소수점 버림)</style>",
+      "old_zh": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(憤怒共鳴數 ÷ 3)回 [Combustion] (最多2回；無條件捨去)</style>",
+      "new_zh": "<style=\"highlight\">[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 3)回 [Combustion] (最多2回；無條件捨去)</style>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Ego_Personality-02.json",
+      "field": "desc",
+      "ptr": "/dataList/11/levelList/2/coinlist/1/coindescs/1/desc",
+      "kind": "zh-changed",
+      "new_kr": "[OnSucceedAttack] (분노 공명 수 / 2)만큼 [Combustion] 부여 (최대 3, 소수점 버림)<style=\"highlight\"></style>",
+      "old_zh": "[OnSucceedAttack] 使目標增加(憤怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)<style=\"highlight\"></style>",
+      "new_zh": "[OnSucceedAttack] 使目標增加(暴怒共鳴數 ÷ 2)級 [Combustion] 強度 (最多3級；無條件捨去)<style=\"highlight\"></style>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：罪孽屬性「분노」（Wrath）的譯名是「暴怒」（詞彙表；其他地方「暴怒共鳴」22 處、「暴怒傷害」85 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-tkt.json",
+      "field": "desc",
+      "ptr": "/dataList/22/levelList/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[WhenUse] 자신의 [Vibration] 횟수 3 증가\n[WhenUse] [Vibration] 횟수 4 당 기본 위력 +1 (최대 3)\n[WinDuel] 자신의 [Vibration] 횟수 5를 소모하여, 자신의 [TimeRentalTwo] 횟수 3 증가",
+      "old_zh": "[WhenUse] 對自身施加3回 [Vibration]\n[WhenUse] 自身每帶有4回 [Vibration]，則使本技能的基礎威力+1(最多+3)\n[WinDuel] 消耗自身的5回 [Vibration] 並使自身獲得3層 [TimeRentalTwo]",
+      "new_zh": "[WhenUse] 對自身施加3回 [Vibration]\n[WhenUse] 自身每帶有4回 [Vibration]，則使本技能的基礎威力+1(最多+3)\n[WinDuel] 消耗自身的5回 [Vibration] 並使自身獲得3回 [TimeRentalTwo]",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeRentalTwo] 횟수 3 증가」、JP「回数が3増加」、EN「+3 [TimeRentalTwo] Count」，靜態資料 turn 3：是回數。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-tkt.json",
+      "field": "desc",
+      "ptr": "/dataList/27/levelList/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[WhenUse] 자신의 [Vibration] 횟수 3 증가\n[WhenUse] [Vibration] 횟수 4 당 기본 위력 +1 (최대 3)\n[WinDuel] 자신의 [Vibration] 횟수 5를 소모하여, 자신의 [TimeRentalTwo] 횟수 3 증가",
+      "old_zh": "[WhenUse] 對自身施加3回 [Vibration]\n[WhenUse] 自身每帶有4回 [Vibration]，則使本技能的基礎威力+1(最多+3)\n[WinDuel] 消耗自身的5回 [Vibration] 並使自身獲得3層 [TimeRentalTwo]",
+      "new_zh": "[WhenUse] 對自身施加3回 [Vibration]\n[WhenUse] 自身每帶有4回 [Vibration]，則使本技能的基礎威力+1(最多+3)\n[WinDuel] 消耗自身的5回 [Vibration] 並使自身獲得3回 [TimeRentalTwo]",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeRentalTwo] 횟수 3 증가」、JP「回数が3増加」、EN「+3 [TimeRentalTwo] Count」，靜態資料 turn 3：是回數。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-tkt.json",
+      "field": "desc",
+      "ptr": "/dataList/28/levelList/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[StartBattle] [Vibration] 횟수 4를 소모하여, 자신의 [TimeRentalTwo] 횟수 3 증가\n[StartBattle] 자신의 [Vibration] 횟수 2 증가",
+      "old_zh": "[StartBattle] 消耗4回 [Vibration] 並使自身獲得3層 [TimeRentalTwo]\n[StartBattle] 對自身施加2回 [Vibration]",
+      "new_zh": "[StartBattle] 消耗4回 [Vibration] 並使自身獲得3回 [TimeRentalTwo]\n[StartBattle] 對自身施加2回 [Vibration]",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeRentalTwo] 횟수 3 증가」、JP「回数が3増加」、EN「+3 [TimeRentalTwo] Count」，靜態資料 turn 3：是回數。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-03.json",
+      "field": "desc",
+      "ptr": "/dataList/15/levelList/0/coinlist/3/coindescs/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[OnSucceedAttack] 대상의 [Vibration]이 10 이상이면, 대상의 [Vibration]을 10 소모하여 [TimeSuspend] 2 부여\n- 자신이 [TimeRentalTwoPersonality] 상태면, 대상의 [Vibration]을 소모하지 않음",
+      "old_zh": "[OnSucceedAttack] 若目標的 [Vibration] 強度不低於10級，則消耗其10級 [Vibration] 強度並對其施加2層 [TimeSuspend]\n- 若自身帶有 [TimeRentalTwoPersonality]，則本效果不消耗目標的 [Vibration]",
+      "new_zh": "[OnSucceedAttack] 若目標的 [Vibration] 強度不低於10級，則消耗其10級 [Vibration] 強度並對其施加2回 [TimeSuspend]\n- 若自身帶有 [TimeRentalTwoPersonality]，則本效果不消耗目標的 [Vibration]",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeSuspend] 2 부여」沒寫量詞，靜態資料給的是 turn 2、stack 0，是回數（時間延付獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-03.json",
+      "field": "desc",
+      "ptr": "/dataList/15/levelList/1/coinlist/3/coindescs/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[OnSucceedAttack] 대상의 [Vibration]이 10 이상이면, 대상의 [Vibration]을 10 소모하여 [TimeSuspend] 2 부여\n- 자신이 [TimeRentalTwoPersonality] 상태면, 대상의 [Vibration]을 소모하지 않음<style=\"highlight\"></style>",
+      "old_zh": "[OnSucceedAttack] 若目標的 [Vibration] 強度不低於10級，則消耗其10級 [Vibration] 強度並對其施加2層 [TimeSuspend]\n- 若自身帶有 [TimeRentalTwoPersonality]，則本效果不消耗目標的 [Vibration]<style=\"highlight\"></style>",
+      "new_zh": "[OnSucceedAttack] 若目標的 [Vibration] 強度不低於10級，則消耗其10級 [Vibration] 強度並對其施加2回 [TimeSuspend]\n- 若自身帶有 [TimeRentalTwoPersonality]，則本效果不消耗目標的 [Vibration]<style=\"highlight\"></style>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeSuspend] 2 부여」沒寫量詞，靜態資料給的是 turn 2、stack 0，是回數（時間延付獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-03.json",
+      "field": "desc",
+      "ptr": "/dataList/16/levelList/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[StartBattle] [TimeRentalTwoPersonality] 상태가 아니면, 턴 종료 시 [TimeRentalTwoPersonality] 4 얻음 (턴 당 1회)\n[WhenUse] 이번 턴 동안 적에게 피격 시, 다음 턴에 대상에게 [Vibration] 2 부여 (턴 당 2회)",
+      "old_zh": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4層 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內自身受到敵方單位攻擊時，下回合使目標增加2級 [Vibration] 強度(每回合最多2次)",
+      "new_zh": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4回 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內自身受到敵方單位攻擊時，下回合使目標增加2級 [Vibration] 強度(每回合最多2次)",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeRentalTwoPersonality] 4 얻음」沒寫量詞，靜態資料給的是 turn 4、stack 0，是回數（時間租賃獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-03.json",
+      "field": "desc",
+      "ptr": "/dataList/16/levelList/1/desc",
+      "kind": "zh-changed",
+      "new_kr": "[StartBattle] [TimeRentalTwoPersonality] 상태가 아니면, 턴 종료 시 [TimeRentalTwoPersonality] 4 얻음 (턴 당 1회)\n[WhenUse] 이번 턴 동안 적에게 피격 시, 다음 턴에 대상에게 [Vibration] <style=\"highlight\">3</style> 부여 (턴 당 <style=\"highlight\">6</style>회)",
+      "old_zh": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4層 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內自身受到敵方單位攻擊時，下回合使目標增加<style=\"highlight\">3</style>級 [Vibration] 強度(每回合最多<style=\"highlight\">6</style>次)",
+      "new_zh": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4回 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內自身受到敵方單位攻擊時，下回合使目標增加<style=\"highlight\">3</style>級 [Vibration] 強度(每回合最多<style=\"highlight\">6</style>次)",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeRentalTwoPersonality] 4 얻음」沒寫量詞，靜態資料給的是 turn 4、stack 0，是回數（時間租賃獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-09.json",
+      "field": "desc",
+      "ptr": "/dataList/10/levelList/0/coinlist/3/coindescs/1/desc",
+      "kind": "zh-changed",
+      "new_kr": "[OnSucceedAttack] 자신이 [TimeRentalTwoPersonality] 상태면, [TimeSuspend] 2 부여",
+      "old_zh": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2層 [TimeSuspend]",
+      "new_zh": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2回 [TimeSuspend]",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeSuspend] 2 부여」沒寫量詞，靜態資料給的是 turn 2、stack 0，是回數（時間延付獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-09.json",
+      "field": "desc",
+      "ptr": "/dataList/10/levelList/1/coinlist/3/coindescs/2/desc",
+      "kind": "zh-changed",
+      "new_kr": "[OnSucceedAttack] 자신이 [TimeRentalTwoPersonality] 상태면, [TimeSuspend] 2 부여<style=\"highlight\"></style>",
+      "old_zh": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2層 [TimeSuspend]<style=\"highlight\"></style>",
+      "new_zh": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2回 [TimeSuspend]<style=\"highlight\"></style>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeSuspend] 2 부여」沒寫量詞，靜態資料給的是 turn 2、stack 0，是回數（時間延付獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-09.json",
+      "field": "desc",
+      "ptr": "/dataList/11/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[StartBattle] [TimeRentalTwoPersonality] 상태가 아니면, 턴 종료 시 [TimeRentalTwoPersonality] 3 얻음 (턴 당 1회)\n[WhenUse] 이번 턴 동안 적에게 피격 시, 다음 턴에 대상에게 [Vibration] 2 부여 (턴 당 2회)",
+      "old_zh": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得3層 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內受到敵方單位攻擊時，使目標增加2級 [Vibration] 強度(每回合最多2次)",
+      "new_zh": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得3回 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內受到敵方單位攻擊時，使目標增加2級 [Vibration] 強度(每回合最多2次)",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeRentalTwoPersonality] 3 얻음」沒寫量詞，靜態資料給的是 turn 3、stack 0，是回數（時間租賃獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-09.json",
+      "field": "desc",
+      "ptr": "/dataList/11/levelList/1/coinlist/0/coindescs/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[StartBattle] [TimeRentalTwoPersonality] 상태가 아니면, 턴 종료 시 [TimeRentalTwoPersonality] 3 얻음 (턴 당 1회)\n[WhenUse] 이번 턴 동안 적에게 피격 시, 다음 턴에 대상에게 [Vibration] 2 부여 (턴 당 <style=\"highlight\">6</style>회)",
+      "old_zh": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得3層 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內受到敵方單位攻擊時，使目標增加2級 [Vibration] 強度(每回合最多<style=\"highlight\">6</style>次)",
+      "new_zh": "[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得3回 [TimeRentalTwoPersonality] (每回合最多1次)\n[WhenUse] 本回合內受到敵方單位攻擊時，使目標增加2級 [Vibration] 強度(每回合最多<style=\"highlight\">6</style>次)",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeRentalTwoPersonality] 3 얻음」沒寫量詞，靜態資料給的是 turn 3、stack 0，是回數（時間租賃獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-11.json",
+      "field": "desc",
+      "ptr": "/dataList/34/levelList/0/coinlist/2/coindescs/3/desc",
+      "kind": "zh-changed",
+      "new_kr": "[OnSucceedAttack] 자신이 [TimeRentalTwoPersonality]를 보유한 상태면, [TimeSuspend] 2 부여",
+      "old_zh": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2層 [TimeSuspend]",
+      "new_zh": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2回 [TimeSuspend]",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeSuspend] 2 부여」沒寫量詞，靜態資料給的是 turn 2、stack 0，是回數（時間延付獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-11.json",
+      "field": "desc",
+      "ptr": "/dataList/34/levelList/1/coinlist/2/coindescs/3/desc",
+      "kind": "zh-changed",
+      "new_kr": "[OnSucceedAttack] 자신이 [TimeRentalTwoPersonality]를 보유한 상태면, [TimeSuspend] 2 부여<style=\"highlight\"></style>",
+      "old_zh": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2層 [TimeSuspend]<style=\"highlight\"></style>",
+      "new_zh": "[OnSucceedAttack] 若自身帶有 [TimeRentalTwoPersonality]，則對目標施加2回 [TimeSuspend]<style=\"highlight\"></style>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeSuspend] 2 부여」沒寫量詞，靜態資料給的是 turn 2、stack 0，是回數（時間延付獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-11.json",
+      "field": "desc",
+      "ptr": "/dataList/35/levelList/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "[CanDuelGuard]\n[StartBattle] [TimeRentalTwoPersonality] 상태가 아니면, 턴 종료 시 [TimeRentalTwoPersonality] 4 얻음 (턴 당 1회)\n[WinDuel] 대상과 자신의 [Vibration] 횟수 2 증가\n[DefeatDuel] 자신의 [Vibration] 횟수 4 증가",
+      "old_zh": "[CanDuelGuard]\n[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4層 [TimeRentalTwoPersonality] (每回合最多1次)\n[WinDuel] 對目標及自身施加2回 [Vibration]\n[DefeatDuel] 對自身施加4回 [Vibration]",
+      "new_zh": "[CanDuelGuard]\n[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4回 [TimeRentalTwoPersonality] (每回合最多1次)\n[WinDuel] 對目標及自身施加2回 [Vibration]\n[DefeatDuel] 對自身施加4回 [Vibration]",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeRentalTwoPersonality] 4 얻음」沒寫量詞，靜態資料給的是 turn 4、stack 0，是回數（時間租賃獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-11.json",
+      "field": "desc",
+      "ptr": "/dataList/35/levelList/1/desc",
+      "kind": "zh-changed",
+      "new_kr": "[CanDuelGuard]\n[StartBattle] [TimeRentalTwoPersonality] 상태가 아니면, 턴 종료 시 [TimeRentalTwoPersonality] 4 얻음 (턴 당 1회)\n[WinDuel] 대상과 자신의 [Vibration] 횟수 2 증가\n[DefeatDuel] 자신의 [Vibration] 횟수 4 증가<style=\"highlight\"></style>",
+      "old_zh": "[CanDuelGuard]\n[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4層 [TimeRentalTwoPersonality] (每回合最多1次)\n[WinDuel] 對目標及自身施加2回 [Vibration]\n[DefeatDuel] 對自身施加4回 [Vibration]<style=\"highlight\"></style>",
+      "new_zh": "[CanDuelGuard]\n[StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得4回 [TimeRentalTwoPersonality] (每回合最多1次)\n[WinDuel] 對目標及自身施加2回 [Vibration]\n[DefeatDuel] 對自身施加4回 [Vibration]<style=\"highlight\"></style>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-buff-count.yaml",
+          "reason": "12-buff-quantities：KR「[TimeRentalTwoPersonality] 4 얻음」沒寫量詞，靜態資料給的是 turn 4、stack 0，是回數（時間租賃獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D102B.json",
+      "field": "content",
+      "ptr": "/dataList/21/content",
+      "kind": "zh-changed",
+      "new_kr": "홍루 씨. 여기 와 본 적이 있는 거죠, 역시…?",
+      "old_zh": "鴻潞先生。你果然來過這裡吧……？",
+      "new_zh": "鴻璐先生。你果然來過這裡吧……？",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：홍루 的譯名是「鴻璐」（詞彙表；名稱表 40 處），「鴻潞」是錯字。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D102B.json",
+      "field": "content",
+      "ptr": "/dataList/100/content",
+      "kind": "zh-changed",
+      "new_kr": "…홍루는 여전히 아무런 선택도 할 생각이 없는 것 같다.",
+      "old_zh": "……鴻潞似乎仍不打算做出任何選擇。",
+      "new_zh": "……鴻璐似乎仍不打算做出任何選擇。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：홍루 的譯名是「鴻璐」（詞彙表；名稱表 40 處），「鴻潞」是錯字。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D102B.json",
+      "field": "content",
+      "ptr": "/dataList/138/content",
+      "kind": "zh-changed",
+      "new_kr": "지금과는 다르게 어렸을 적의 홍루는…",
+      "old_zh": "和現在不同，小時候的鴻潞……",
+      "new_zh": "和現在不同，小時候的鴻璐……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：홍루 的譯名是「鴻璐」（詞彙表；名稱表 40 處），「鴻潞」是錯字。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D209A.json",
+      "field": "place",
+      "ptr": "/dataList/85/place",
+      "kind": "zh-changed",
+      "new_kr": "과거, 어느 날의 홍원",
+      "old_zh": "過去，某日的大觀園",
+      "new_zh": "過去，某日的鴻園",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：地名「홍원」譯「鴻園」（詞彙表；其他 869 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/E719B.json",
+      "field": "teller",
+      "ptr": "/dataList/97/teller",
+      "kind": "zh-changed",
+      "new_kr": "삼삼",
+      "old_zh": "衫三",
+      "new_zh": "杉三",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：人名「삼삼」譯「杉三」（詞彙表、名稱表），「衫三」是錯字。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10514.json",
+      "field": "content",
+      "ptr": "/dataList/13/content",
+      "kind": "zh-changed",
+      "new_kr": "이로써 열 명 이상의 피해자에게서 포자 흡입 후 23시간 06분 21초가 지나는 시점에서의 두뇌활동은 영향이 없다는 정보를 수집했다.",
+      "old_zh": "從十名以上的受害者身上，收集到在吸入胞子後的23小時06分21秒後，對腦活動沒有影響的情報。",
+      "new_zh": "從十名以上的受害者身上，收集到在吸入孢子後的23小時06分21秒後，對腦活動沒有影響的情報。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：「포자」譯「孢子」（詞彙表；「胞子」是日文用字）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10514.json",
+      "field": "content",
+      "ptr": "/dataList/14/content",
+      "kind": "zh-changed",
+      "new_kr": "따라서 도출되는 결론은, 포자 흡입 말기… ‘최종 부화’ 증상에서 보여지는 후두엽 비대 증상은 불명한 특정 시점에 급격히 진행되는 것으로, 초기 시점에 ‘알’을 찾아 제거하는 프로토콜의 연구 가치가 7.1409% 상승했다고 볼 수 있다.",
+      "old_zh": "基於資訊作出結論：在吸入胞子的末期……被視為「最終孵化」的症狀的枕葉肥大症狀，會在不明的特定時間急速增長，對初期階段找到「卵」並抹除的方案的研究價值提升了7.1409%。",
+      "new_zh": "基於資訊作出結論：在吸入孢子的末期……被視為「最終孵化」的症狀的枕葉肥大症狀，會在不明的特定時間急速增長，對初期階段找到「卵」並抹除的方案的研究價值提升了7.1409%。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：「포자」譯「孢子」（詞彙表；「胞子」是日文用字）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10713.json",
+      "field": "content",
+      "ptr": "/dataList/50/content",
+      "kind": "zh-changed",
+      "new_kr": "며칠 전에 왔던 그 대행자 새끼들 봤냐?  검지의 지령이라면서 죄다 일반석에 타겠다고 몰려왔잖아.",
+      "old_zh": "你有看見之前來的那群代理人混帳東西嗎？說是食指的命令，全部的人就衝進去經濟艙佔位了。",
+      "new_zh": "你有看見之前來的那群代理人混帳東西嗎？說是食指的指令，全部的人就衝進去經濟艙佔位了。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：「검지의 지령」是食指的「指令」（Prescript，詞彙表；其他 417 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10814.json",
+      "field": "content",
+      "ptr": "/dataList/47/content",
+      "kind": "zh-changed",
+      "new_kr": "솔 사무소에 보복하려고 왔어요. 그, 보호세가 밀린 데다가 찾아간 중지 사람을 죽였다고 해서…",
+      "old_zh": "我是為了向太陽事務所報仇的。那個，聽說他們殺了去討保護費的中止成員……",
+      "new_zh": "我是為了向太陽事務所報仇的。那個，聽說他們殺了去討保護費的中指成員……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：「중지 사람」是指派組織「中指」的成員（詞彙表），「中止」是錯字。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S813B.json",
+      "field": "content",
+      "ptr": "/dataList/167/content",
+      "kind": "zh-changed",
+      "new_kr": "홍원의 형제자매끼리는 항상 저런 식으로 인사를 주고받는 게 일상인가 보죠?",
+      "old_zh": "住在大觀園的兄弟姊妹，一直以來都是這樣打招呼的嗎？",
+      "new_zh": "住在鴻園的兄弟姊妹，一直以來都是這樣打招呼的嗎？",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-11-29-glossary-short-names.yaml",
+          "reason": "14-short-names：地名「홍원」譯「鴻園」（詞彙表；其他 869 處）。使用者同意依據明確者照改 2026-11-29"
+        }
+      ]
+    }
+  ],
+  "causes_version": 1,
+  "rules": {
+    "adjustment:2026-11-29-buff-count.yaml": {
+      "kind": "adjustment",
+      "id": "2026-11-29-buff-count.yaml",
+      "path": "rules/adjustments/2026-11-29-buff-count.yaml",
+      "title": "2026-11-29-buff-count.yaml",
+      "commit": "cbd8b9247c838f407c24f1b996ccf8a6a71144a1"
+    },
+    "adjustment:2026-11-29-glossary-short-names.yaml": {
+      "kind": "adjustment",
+      "id": "2026-11-29-glossary-short-names.yaml",
+      "path": "rules/adjustments/2026-11-29-glossary-short-names.yaml",
+      "title": "2026-11-29-glossary-short-names.yaml",
+      "commit": "cbd8b9247c838f407c24f1b996ccf8a6a71144a1"
+    }
+  }
+}
