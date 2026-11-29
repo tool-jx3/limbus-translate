@@ -504,7 +504,7 @@ func assemble(
 			if g := SameTextGroup(TextGroupOf(env.Rules, fd.doc, u)); inOtherGroup(env.SameText, u.KR, g) {
 				same = append(same, sameAsk{len(b.Units), g})
 			}
-			if env.Names.IsName(u.Field, u.KR) {
+			if env.Names.IsNameAt(fd.file, u.Field, u.KR) {
 				use := nameUse{name: env.Names.Lookup(u.KR), exact: true, key: item.Key}
 				if jp != nil {
 					use.jp = jp.Value

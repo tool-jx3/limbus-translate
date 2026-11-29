@@ -214,3 +214,25 @@ func TestCollectMarksOwnRenderings(t *testing.T) {
 		t.Errorf("JSON = %s, want %s", data, want)
 	}
 }
+
+func TestCollectFileField(t *testing.T) {
+	u := func(key, field, kr, zh string) Source {
+		return Source{Key: key, Field: field, KR: kr, ZH: zh, Origin: store.OriginParatranz}
+	}
+	units := []Source{
+		u("UnitKeyword.json|/dataList/0/content", "content", "료.고.파", "良．派"),
+		u("Other.json|/dataList/0/content", "content", "다른 내용", "其他內容"),
+		u("Skills.json|/dataList/0/name", "name", "이름하나", "名稱一"),
+	}
+	tbl := Collect("raw1", []string{"name", "UnitKeyword.json:content"}, units)
+	var got []string
+	for _, n := range tbl.Names {
+		got = append(got, n.KR)
+	}
+	if want := []string{"료.고.파", "이름하나"}; !reflect.DeepEqual(got, want) {
+		t.Errorf("names = %v, want %v", got, want)
+	}
+	if !IsNameField(tbl.Fields, "UnitKeyword.json", "content") || IsNameField(tbl.Fields, "Other.json", "content") || IsNameField(tbl.Fields, "", "content") {
+		t.Error("IsNameField wrong")
+	}
+}

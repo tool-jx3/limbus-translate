@@ -332,3 +332,26 @@ func TestMentionsDropsANameInsideAGlossaryTerm(t *testing.T) {
 		t.Errorf("Mentions without the glossary = %v", got)
 	}
 }
+
+func TestIsNameAtFileField(t *testing.T) {
+	tab := tableOf("료.고.파")
+	tab.Fields = []string{"name", "UnitKeyword.json:content"}
+	ix := NewIndex(tab, &rules.Rules{}, nil)
+	if !ix.IsNameAt("UnitKeyword.json", "content", "료.고.파") || !ix.IsNameAt("Other.json", "name", "료.고.파") {
+		t.Error("IsNameAt misses a name field")
+	}
+	if ix.IsNameAt("Other.json", "content", "료.고.파") || ix.IsName("content", "료.고.파") {
+		t.Error("a field named for one file counts in another")
+	}
+}
+
+func TestMentionsAcrossALineBreak(t *testing.T) {
+	ix := NewIndex(tableOf("LCB\n수감자"), &rules.Rules{}, nil)
+	if got := krs(ix.Mentions("모든 LCB 수감자에게", nil)); !reflect.DeepEqual(got, []string{"LCB\n수감자"}) {
+		t.Errorf("Mentions = %v, want the two-line name", got)
+	}
+	ix = NewIndex(tableOf("흑수 - 오 필두"), &rules.Rules{}, nil)
+	if got := krs(ix.Mentions("흑수 - 오\r\n필두 이상", nil)); !reflect.DeepEqual(got, []string{"흑수 - 오 필두"}) {
+		t.Errorf("Mentions = %v, want the name written over a CRLF", got)
+	}
+}

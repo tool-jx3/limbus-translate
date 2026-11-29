@@ -61,7 +61,8 @@ type Build struct {
 }
 
 // Names lists the fields whose current translations make up the table of
-// existing names.
+// existing names: a field name counts in every file, "<file>:<field>" in that
+// file only (existing.IsNameField).
 type Names struct {
 	Fields []string `yaml:"fields"`
 }

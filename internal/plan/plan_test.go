@@ -2048,3 +2048,48 @@ func TestApplyRewritesKeepsRubyCustomizeInTheWhitelist(t *testing.T) {
 		t.Errorf("RewriteApplied = %+v, want %+v", sum.RewriteApplied, want)
 	}
 }
+
+// TestPlanRebuildsNameTableForOtherFields: within one raw tag the table is
+// kept, unless names.fields changed; then it is made again for the new fields
+// (a "<file>:<field>" entry counts in that file only).
+func TestPlanRebuildsNameTableForOtherFields(t *testing.T) {
+	e := newPlanEnv(t)
+	tag := e.snapshotLangs(
+		map[string]string{
+			"Skills_A.json":     dataList(obj{"id": 1, "name": "이름하나"}),
+			"UnitKeyword.json":  dataList(obj{"id": "a", "content": "료.고.파"}),
+			"OtherKeyword.json": dataList(obj{"id": "b", "content": "다른 내용"}),
+		},
+		map[string]string{
+			"Skills_A.json":     dataList(obj{"id": 1, "name": "Name One"}),
+			"UnitKeyword.json":  dataList(obj{"id": "a", "content": "R.B."}),
+			"OtherKeyword.json": dataList(obj{"id": "b", "content": "Other"}),
+		},
+		map[string]string{
+			"Skills_A.json":     dataList(obj{"id": 1, "name": "名前一"}),
+			"UnitKeyword.json":  dataList(obj{"id": "a", "content": "りょ・ミ・パ"}),
+			"OtherKeyword.json": dataList(obj{"id": "b", "content": "他"}),
+		},
+	)
+	e.seed([]store.Record{
+		paratranz(at("Skills_A.json", "/dataList/0/name"), "이름하나", "名稱一"),
+		paratranz(at("UnitKeyword.json", "/dataList/0/content"), "료.고.파", "良．派"),
+		paratranz(at("OtherKeyword.json", "/dataList/0/content"), "다른 내용", "其他內容"),
+	}, nil)
+	e.runNames("", "name")
+	second := e.runNames("", "name", "UnitKeyword.json:content")
+	tab, err := existing.LoadTable(e.store())
+	if err != nil || tab == nil {
+		t.Fatalf("LoadTable = %v, %v", tab, err)
+	}
+	var krs []string
+	for _, n := range tab.Names {
+		krs = append(krs, n.KR)
+	}
+	if want := []string{"료.고.파", "이름하나"}; !reflect.DeepEqual(krs, want) || tab.RawTag != tag {
+		t.Errorf("names = %v of %s, want %v of %s", krs, tab.RawTag, want, tag)
+	}
+	if !second.NameTable.Built {
+		t.Errorf("NameTable = %+v, want built again for the new fields", second.NameTable)
+	}
+}
