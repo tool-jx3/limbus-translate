@@ -6263,3 +6263,668 @@
   status: approved
   category: [system]
   notes: 2026-11-27 暫定詞「精英獎勵」改譯法：遊戲其他地方的「정예」有 33 處寫「菁英」（同檔就有「菁英遭遇戰」），圖式構築的新譯 5 個「精英獎勵」與 2 個房間類型「精英」由 rules/rewrite/2026-11-27-term-elite-*.yaml 改成「菁英」
+
+- kr: 가환
+  jp: ジア・ファン
+  en: Jia Huan
+  zh: 賈環
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 36 處當名稱用（EN 在句中寫出名稱），其中 36 處已用此譯名。2026-11-29
+
+- kr: 거인
+  jp: 巨人
+  en: Giant
+  zh: 巨人
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 55 處當名稱用（EN 在句中寫出名稱），其中 55 處已用此譯名。2026-11-29
+
+- kr: 겁화
+  jp: 劫火
+  en: Kalpāgni
+  zh: 劫火
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 6 處當名稱用（EN 在句中寫出名稱），其中 6 處已用此譯名。2026-11-29
+
+- kr: 경멸
+  jp: 軽蔑
+  en: Contempt
+  zh: 輕蔑
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 77 處當名稱用（EN 在句中寫出名稱），其中 77 處已用此譯名。2026-11-29
+
+- kr: 경외
+  jp: 畏敬
+  en: Awe
+  zh: 敬畏
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 21 處當名稱用（EN 在句中寫出名稱），其中 21 處已用此譯名。2026-11-29
+
+- kr: 경혈
+  jp: 硬血
+  en: Hardblood
+  zh: 硬血
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 37 處當名稱用（EN 在句中寫出名稱），其中 35 處已用此譯名。2026-11-29
+
+- kr: 고양
+  jp: 高揚
+  en: Morale Boost
+  zh: 昂揚
+  status: approved
+  category: [buff]
+  not_files: ["Passives_Assist-a1c8p2.json"]
+  meaning: 狀態「고양」（Morale Boost，id Exalted）：每回合獲得傷害強化，帶有醉意時不生效。
+  sources: ["game:Bufs.json#/dataList/176/desc"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 24 處當名稱用（EN 在句中寫出名稱），其中 24 處已用此譯名。名稱表另有「高揚」（Passives_Assist-a1c8p2 支援被動 40000204，EN 也是 Morale Boost），是同名的不同被動，保留原譯名，用 not_files 排除；這個檔只有被動名稱提到 고양。2026-11-29
+
+- kr: 골단
+  jp: 骨断
+  en: To Claim Their Bones
+  zh: 骨斷
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 12 處當名稱用（EN 在句中寫出名稱），其中 12 處已用此譯名。2026-11-29
+
+- kr: 공진
+  jp: 共振
+  en: Resonant
+  zh: 共振
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 2 處當名稱用（EN 在句中寫出名稱），其中 2 處已用此譯名。2026-11-29
+
+- kr: 광란
+  jp: 狂乱
+  en: Frenzy
+  zh: 狂暴
+  status: approved
+  category: [buff]
+  not_files: ["Skills_personality-06.json", "Skills_Enemy-pilgrimage.json"]
+  meaning: 狀態「광란」（Frenzy，id Enrage）：本回合獲得強壯與易損並改變行動；異想體被動「進入狂暴狀態時…」也指它。
+  sources: ["game:Bufs.json#/dataList/127/desc", "game:Passives_Abnormality.json#/dataList/29/desc"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 5 處當名稱用（EN 在句中寫出名稱），其中 5 處已用此譯名。名稱表另有「喪心病狂」（Skills_personality-06 技能 1060703，EN Rampage）與「狂亂」（Skills_Enemy-pilgrimage 敵人技能 9102902），是同名的不同技能，各保留原譯名，用 not_files 排除；這兩個檔只有技能名稱提到 광란。2026-11-29
+
+- kr: 광신
+  jp: 狂信
+  en: Fanatic
+  zh: 狂信
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 32 處當名稱用（EN 在句中寫出名稱），其中 32 處已用此譯名。2026-11-29
+
+- kr: 구보
+  jp: クボ
+  en: Gubo
+  zh: 仇甫
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 30 處當名稱用（EN 在句中寫出名稱），其中 30 處已用此譯名。2026-11-29
+
+- kr: 꼬미
+  jp: コミ
+  en: Kkomi
+  zh: 可米
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 5 處當名稱用（EN 在句中寫出名稱），其中 5 處已用此譯名。2026-11-29
+
+- kr: 냉기
+  jp: 寒冷
+  en: Cold
+  zh: 寒冷
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 4 處當名稱用（EN 在句中寫出名稱），其中 4 處已用此譯名。2026-11-29
+
+- kr: 뇌횡
+  jp: レイホン
+  en: Lei Heng
+  zh: 雷橫
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 47 處當名稱用（EN 在句中寫出名稱），其中 47 處已用此譯名。2026-11-29
+
+- kr: 라비
+  jp: ラヴィ
+  en: Ravi
+  zh: 拉維
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 10 處當名稱用（EN 在句中寫出名稱），其中 10 處已用此譯名。2026-11-29
+
+- kr: 루포
+  jp: ルフォ
+  en: Rufo
+  zh: 盧峯
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 5 處當名稱用（EN 在句中寫出名稱），其中 5 處已用此譯名。2026-11-29
+
+- kr: 뤼엔
+  jp: リアン
+  en: Rien
+  zh: 禮恩
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 25 處當名稱用（EN 在句中寫出名稱），其中 25 處已用此譯名。2026-11-29
+
+- kr: 마비
+  jp: 麻痺
+  en: Paralyze
+  zh: 麻痺
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 173 處當名稱用（EN 在句中寫出名稱），其中 171 處已用此譯名。2026-11-29
+
+- kr: 마튼
+  jp: マートン
+  en: Marton
+  zh: 馬頓
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 15 處當名稱用（EN 在句中寫出名稱），其中 15 處已用此譯名。2026-11-29
+
+- kr: 만개
+  jp: 満開
+  en: Full Bloom
+  zh: 盛放
+  status: approved
+  category: [buff]
+  not_files: ["Skills_personality-04.json"]
+  meaning: 冬柏的狀態「만개」（Fully Bloomed，id DongbaekFullBloom）：無法行動、回合結束失去理智值；同名的異想體技能與被動（Passives 1010401）也寫「盛放」。
+  sources: ["game:Bufs.json#/dataList/208/desc", "game:Skills_Abnormality.json#/dataList/208/levelList/0/desc"]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 6 處當名稱用（EN 在句中寫出名稱），其中 6 處已用此譯名。名稱表另有「盛開」（Skills_personality-04 技能 1041403，EN Full Bloom），是同名的不同技能，保留原譯名，用 not_files 排除；這個檔只有技能名稱提到 만개。2026-11-29
+
+- kr: 맥동
+  jp: 脈動
+  en: Pulsation
+  zh: 脈動
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 30 處當名稱用（EN 在句中寫出名稱），其中 30 處已用此譯名。2026-11-29
+
+- kr: 명흔
+  jp: 溟痕
+  en: Nethersea Brand
+  zh: 溟痕
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 11 處當名稱用（EN 在句中寫出名稱），其中 11 處已用此譯名。2026-11-29
+
+- kr: 목화
+  jp: 綿花
+  en: Gossypium
+  zh: 棉花
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 20 處當名稱用（EN 在句中寫出名稱），其中 20 處已用此譯名。2026-11-29
+
+- kr: 바리
+  jp: バリ
+  en: Bari
+  zh: 巴里
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 10 處當名稱用（EN 在句中寫出名稱），其中 10 處已用此譯名。2026-11-29
+
+- kr: 박사
+  jp: ドクター
+  en: Doctor
+  zh: 博士
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 21 處當名稱用（EN 在句中寫出名稱），其中 21 處已用此譯名。2026-11-29
+
+- kr: 범용
+  jp: 汎用
+  en: Keywordless
+  zh: 泛用
+  status: approved
+  category: [ego]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 98 處當名稱用（EN 在句中寫出名稱），其中 98 處已用此譯名。2026-11-29
+
+- kr: 본체
+  jp: 本体
+  en: Core
+  zh: 本體
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 164 處當名稱用（EN 在句中寫出名稱），其中 158 處已用此譯名。2026-11-29
+
+- kr: 부적
+  jp: お札
+  en: Talisman
+  zh: 符咒
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 76 處當名稱用（EN 在句中寫出名稱），其中 76 處已用此譯名。2026-11-29
+
+- kr: 분노
+  jp: 憤怒
+  en: Wrath
+  zh: 暴怒
+  status: approved
+  category: [general, combat, sin]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 260 處當名稱用（EN 在句中寫出名稱），其中 249 處已用此譯名。罪孽屬性 Wrath；現行譯文有 11 處寫「憤怒」。2026-11-29
+
+- kr: 빙결
+  jp: 凍結
+  en: Frozen
+  zh: 凍結
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 2 處當名稱用（EN 在句中寫出名稱），其中 2 處已用此譯名。2026-11-29
+
+- kr: 사샤
+  jp: サーシャ
+  en: Sasha
+  zh: 薩莎
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 10 處當名稱用（EN 在句中寫出名稱），其中 10 處已用此譯名。2026-11-29
+
+- kr: 사완
+  jp: 巳腕
+  en: Serpent Arm
+  zh: 巳臂
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 2 處當名稱用（EN 在句中寫出名稱），其中 0 處已用此譯名。2026-11-29
+
+- kr: 삼삼
+  jp: シャン・サン
+  en: Shan San
+  zh: 杉三
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 5 處當名稱用（EN 在句中寫出名稱），其中 5 處已用此譯名。2026-11-29
+
+- kr: 삼조
+  jp: サムジョ
+  en: Samjo
+  zh: 三朝
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 34 處當名稱用（EN 在句中寫出名稱），其中 34 處已用此譯名。2026-11-29
+
+- kr: 소드
+  jp: ソード
+  en: Saude
+  zh: 索德
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 80 處當名稱用（EN 在句中寫出名稱），其中 80 處已用此譯名。2026-11-29
+
+- kr: 속박
+  jp: 束縛
+  en: Bind
+  zh: 束縛
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 312 處當名稱用（EN 在句中寫出名稱），其中 312 處已用此譯名。2026-11-29
+
+- kr: 스텁
+  jp: スタッブ
+  en: Stubb
+  zh: 斯塔布
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 11 處當名稱用（EN 在句中寫出名稱），其中 11 處已用此譯名。2026-11-29
+
+- kr: 신속
+  jp: クイック
+  en: Haste
+  zh: 迅捷
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 199 處當名稱用（EN 在句中寫出名稱），其中 199 處已用此譯名。2026-11-29
+
+- kr: 약지
+  jp: 薬指
+  en: The Ring
+  zh: 環指
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 419 處當名稱用（EN 在句中寫出名稱），其中 417 處已用此譯名。2026-11-29
+
+- kr: 엄폐
+  jp: 掩蔽
+  en: Taking Cover
+  zh: 掩護
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 2 處當名稱用（EN 在句中寫出名稱），其中 2 處已用此譯名。2026-11-29
+
+- kr: 업보
+  jp: 業報
+  en: Karma
+  zh: 業報
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 13 處當名稱用（EN 在句中寫出名稱），其中 13 處已用此譯名。2026-11-29
+
+- kr: 역린
+  jp: 逆鱗
+  en: Inverted Scale
+  zh: 逆鱗
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 4 處當名稱用（EN 在句中寫出名稱），其中 4 處已用此譯名。2026-11-29
+
+- kr: 연참
+  jp: 連斬
+  en: Slash Series
+  zh: 連斬
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 2 處當名稱用（EN 在句中寫出名稱），其中 2 處已用此譯名。2026-11-29
+
+- kr: 예지
+  jp: 予知
+  en: Precognition
+  zh: 預知
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 14 處當名稱用（EN 在句中寫出名稱），其中 14 處已用此譯名。2026-11-29
+
+- kr: 오혈
+  jp: 汚血
+  en: Tarnished Blood
+  zh: 汙血
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 5 處當名稱用（EN 在句中寫出名稱），其中 5 處已用此譯名。2026-11-29
+
+- kr: 우울
+  jp: 憂鬱
+  en: Gloom
+  zh: 憂鬱
+  status: approved
+  category: [general, combat, sin]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 245 處當名稱用（EN 在句中寫出名稱），其中 243 處已用此譯名。2026-11-29
+
+- kr: 유충
+  jp: 幼虫
+  en: Larva
+  zh: 幼蟲
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 8 處當名稱用（EN 在句中寫出名稱），其中 8 處已用此譯名。2026-11-29
+
+- kr: 육참
+  jp: 肉斬
+  en: Yield My Flesh
+  zh: 肉斬
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 31 處當名稱用（EN 在句中寫出名稱），其中 31 處已用此譯名。2026-11-29
+
+- kr: 응룡
+  jp: 応龍
+  en: Yinglong
+  zh: 應龍
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 3 處當名稱用（EN 在句中寫出名稱），其中 3 處已用此譯名。2026-11-29
+
+- kr: 자공
+  jp: ズーゴン
+  en: Zigong
+  zh: 子貢
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 15 處當名稱用（EN 在句中寫出名稱），其中 15 處已用此譯名。2026-11-29
+
+- kr: 잔불
+  jp: 残り火
+  en: Embers
+  zh: 餘火
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 2 處當名稱用（EN 在句中寫出名稱），其中 0 處已用此譯名。2026-11-29
+
+- kr: 적안
+  jp: 赤眼
+  en: Red Eyes
+  zh: 赤瞳
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 9 處當名稱用（EN 在句中寫出名稱），其中 8 處已用此譯名。2026-11-29
+
+- kr: 적참
+  jp: 赤斬
+  en: Crimson Cleave
+  zh: 赤斬
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 3 處當名稱用（EN 在句中寫出名稱），其中 3 處已用此譯名。2026-11-29
+
+- kr: 중지
+  jp: 中指
+  en: The Middle
+  zh: 中指
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 495 處當名稱用（EN 在句中寫出名稱），其中 494 處已用此譯名。2026-11-29
+
+- kr: 지령
+  jp: 指令
+  en: Prescript
+  zh: 指令
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 210 處當名稱用（EN 在句中寫出名稱），其中 208 處已用此譯名。2026-11-29
+
+- kr: 진동
+  jp: 振動
+  en: Tremor
+  zh: 震顫
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 558 處當名稱用（EN 在句中寫出名稱），其中 556 處已用此譯名。2026-11-29
+
+- kr: 참회
+  jp: 懺悔
+  en: Penitence
+  zh: 懺悔
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 16 處當名稱用（EN 在句中寫出名稱），其中 16 處已用此譯名。2026-11-29
+
+- kr: 촛대
+  jp: 燭台
+  en: Candle
+  zh: 燭臺
+  status: approved
+  category: [general]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 8 處當名稱用（EN 在句中寫出名稱），其中 0 處已用此譯名。有 8 處寫「燭台」（異體字）。2026-11-29
+
+- kr: 출혈
+  jp: 出血
+  en: Bleed
+  zh: 流血
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 1036 處當名稱用（EN 在句中寫出名稱），其中 1036 處已用此譯名。2026-11-29
+
+- kr: 충전
+  jp: 充電
+  en: Charge
+  zh: 充能
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 589 處當名稱用（EN 在句中寫出名稱），其中 581 處已用此譯名。2026-11-29
+
+- kr: 취기
+  jp: 酔い
+  en: Tipsy
+  zh: 醉意
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 26 處當名稱用（EN 在句中寫出名稱），其中 26 處已用此譯名。2026-11-29
+
+- kr: 취약
+  jp: 脆弱
+  en: Fragile
+  zh: 易損
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 369 處當名稱用（EN 在句中寫出名稱），其中 364 處已用此譯名。圖式構築的狀態說明有 5 處寫「脆弱」。2026-11-29
+
+- kr: 침식
+  jp: 侵蝕
+  en: Corrosion
+  zh: 侵蝕
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 187 處當名稱用（EN 在句中寫出名稱），其中 187 處已用此譯名。2026-11-29
+
+- kr: 침잠
+  jp: 沈潜
+  en: Sinking
+  zh: 沉淪
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 571 處當名稱用（EN 在句中寫出名稱），其中 571 處已用此譯名。2026-11-29
+
+- kr: 탁류
+  jp: 濁流
+  en: Siltcurrent
+  zh: 濁流
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 3 處當名稱用（EN 在句中寫出名稱），其中 3 處已用此譯名。2026-11-29
+
+- kr: 파사
+  jp: 破邪
+  en: Smite the Wicked
+  zh: 破邪
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 6 處當名稱用（EN 在句中寫出名稱），其中 6 處已用此譯名。2026-11-29
+
+- kr: 파열
+  jp: 破裂
+  en: Rupture
+  zh: 破裂
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 600 處當名稱用（EN 在句中寫出名稱），其中 600 處已用此譯名。2026-11-29
+
+- kr: 펠트
+  jp: フェルト
+  en: Felt
+  zh: 毛氈
+  status: approved
+  category: [general]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 6 處當名稱用（EN 在句中寫出名稱），其中 6 處已用此譯名。2026-11-29
+
+- kr: 포박
+  jp: 捕縛
+  en: Trussed
+  zh: 捕縛
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 7 處當名稱用（EN 在句中寫出名稱），其中 7 處已用此譯名。2026-11-29
+
+- kr: 포자
+  jp: 胞子
+  en: Spore
+  zh: 孢子
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 7 處當名稱用（EN 在句中寫出名稱），其中 7 處已用此譯名。2026-11-29
+
+- kr: 폴라
+  jp: ポーラ
+  en: Paula
+  zh: 葆拉
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 3 處當名稱用（EN 在句中寫出名稱），其中 3 處已用此譯名。2026-11-29
+
+- kr: 현혹
+  jp: 眩惑
+  en: Dazzle
+  zh: 誘惑
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 10 處當名稱用（EN 在句中寫出名稱），其中 10 處已用此譯名。2026-11-29
+
+- kr: 혈찬
+  jp: 血餐
+  en: Bloodfeast
+  zh: 血宴
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 38 處當名稱用（EN 在句中寫出名稱），其中 36 處已用此譯名。2026-11-29
+
+- kr: 혈화
+  jp: 血花
+  en: Bloodflower
+  zh: 血花
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 6 處當名稱用（EN 在句中寫出名稱），其中 6 處已用此譯名。2026-11-29
+
+- kr: 호드
+  jp: ホド
+  en: Hod
+  zh: Hod
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 9 處當名稱用（EN 在句中寫出名稱），其中 9 處已用此譯名。2026-11-29
+
+- kr: 호흡
+  jp: 呼吸
+  en: Poise
+  zh: 呼吸法
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 375 處當名稱用（EN 在句中寫出名稱），其中 374 處已用此譯名。名稱表另有「喘息未定」：Passives.json 被動 19 的名稱（同名的另一個被動），保留原譯名；該檔內文也提到狀態，不整檔排除。2026-11-29
+
+- kr: 홍루
+  jp: ホンル
+  en: Hong Lu
+  zh: 鴻璐
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 400 處當名稱用（EN 在句中寫出名稱），其中 394 處已用此譯名。2026-11-29
+
+- kr: 홍원
+  jp: 鴻園
+  en: Hongyuan
+  zh: 鴻園
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 751 處當名稱用（EN 在句中寫出名稱），其中 746 處已用此譯名。2026-11-29
+
+- kr: 화상
+  jp: 火傷
+  en: Burn
+  zh: 燒傷
+  status: approved
+  category: [buff]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 519 處當名稱用（EN 在句中寫出名稱），其中 519 處已用此譯名。2026-11-29
+
+- kr: 휴고
+  jp: ヒューゴ
+  en: Hugo
+  zh: 雨果
+  status: approved
+  category: [city]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 3 處當名稱用（EN 在句中寫出名稱），其中 3 處已用此譯名。2026-11-29
+
+- kr: 흉통
+  jp: 胸痛
+  en: Thoracalgia
+  zh: 胸痛
+  status: approved
+  category: [combat]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 6 處當名稱用（EN 在句中寫出名稱），其中 6 處已用此譯名。2026-11-29
