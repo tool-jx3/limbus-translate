@@ -167,7 +167,7 @@
   - 前 7 個：技能文字裡有數字、能和靜態資料比對的 89 處（強度 46、回數 43）全部相符；玫瑰之楔「위력이 추가로 4 증가」3 處是 `…SetStackAsValue…`（`value` 4），也是強度。其餘 28 處是沒有數字的「[X] 強度／回數」，或被動、恐慌、E.G.O 被動等沒有 `buffData` 的文字：KR 明寫 위력／횟수 的照寫；沒寫名稱的有煙氣的被動（`[Smoke] 8 얻음`、`추가로 1 얻음`，譯成強度，屬於上面選項 A／B 的問題）與蝶的 E.G.O 被動（`[SinkingWhite](산나비) 1`、`(죽은나비) 1`，依蝶自己的說明「산나비(위력)」譯成強度與回數）。沒有把回數誤譯成強度的地方。
   - 核對用的是 `method/buffquantities.py check`（第 7 節）。
   - 後 6 個：原本寫「層」的 24 處，時間租賃 6 處、時間延付 6 處、T公司的時間租賃 3 處其實是回數，譯成「層」是誤譯。已修正，寫成人工調整 `rules/adjustments/2026-11-29-buff-count.yaml`（另含時間延付自己說明裡「層數為1回」→「回數為1回」，KR「횟수가 1이면」）。
-  - **遊戲畫面驗證（2026-11-29，時間租賃）**：T 公司唐吉訶德第一回合使用防守技能（「若自身未帶有時間租賃，回合結束時獲得 4」，靜態資料 `turn` 4、`stack` 0），沒有帶 T 公司飾品；第二回合開始時詳細框顯示「層數 2、回數 3」。照「給回數 4」推算：獲得時回數 4，層數由 0 補成 1（只給回數、原本沒有這個狀態時，第一個數字補成 1；這是由截圖反推的，程式裡還沒確認），同一個回合結束時狀態自己的效果使層數 +1、回數 −1，成為層數 2、回數 3，和畫面一致。照舊譯「獲得4層」則回數為 0，狀態應該消失，和畫面不符。同一張截圖也證實這個狀態的詳細框第一列是「層數」（`stack`），不是「強度」。時間延付的靜態資料給法相同（`turn` 2、`stack` 0），但還沒有截圖驗證。
+  - **遊戲畫面驗證（2026-11-29，時間租賃）**：T 公司唐吉訶德第一回合使用防守技能（「若自身未帶有時間租賃，回合結束時獲得 4」，靜態資料 `turn` 4、`stack` 0），沒有帶 T 公司飾品；第二回合開始時詳細框顯示「層數 2、回數 3」。照「給回數 4」推算：獲得時回數 4，層數由 0 補成 1（只給回數、原本沒有第一個數字時，補成 1：`CountableBuff.OverWriteForSinBuff`，見第 6 節第 4 項），同一個回合結束時狀態自己的效果使層數 +1、回數 −1，成為層數 2、回數 3，和畫面一致。照舊譯「獲得4層」則回數為 0，狀態應該消失，和畫面不符。同一張截圖也證實這個狀態的詳細框第一列是「層數」（`stack`），不是「強度」。時間延付的靜態資料給法相同（`turn` 2、`stack` 0），但還沒有截圖驗證。
   - 沒有動、無法用靜態資料確認的：`EGOgift_tktRe` 三個等級的「獲得時間租賃時額外再獲得1層」（KR「1 추가로 얻음」、EN「when gaining a Stack of it」），飾品效果寫在程式裡，靜態資料看不出加的是哪一種數字。
 - 選項 A 要改的是前 7 個的 74 處，加上這些狀態自己說明裡的「強度」；選項 B 要改的是漆黑之神的加護、餘火、愛/正義的 9 處，加上時間租賃類說明裡把第一個數字寫成「層」的地方。
 
@@ -176,28 +176,44 @@
 1. **46 個 id 靜態資料沒有**：30 個只存在於語言包、不在狀態 id 清單裡（不是實際的狀態），16 個是舊的狀態 id 但靜態資料沒有（`FavorBuff*ForUI`、`DeliciousSauce` 等）。推定不會出現在詳細框。這版新增的 24 個狀態都已在 11-26 的靜態資料裡分類：`BurningMatch` 是層數＋回數，其餘 23 個（`RougeGreg*`、`Rule*`、`*Joesu`、`SweeperSchema`、`InkwashShadow_*` 等）只有層數。
 2. `continuous_turn`（持續時長）：11-26 版遊戲本體的檔案（`resources.assets`、`level0`～`8`、`sharedassets0`～`8`、`globalgamemanagers.assets`）都沒有這個 id。推定在下載的介面 bundle 裡，或根本沒用到。
 3. `TypoOnlyBuff`（63 個）會不會出現在詳細框；`VariableBuff`（294 個）執行時的分類是否可能和靜態資料不同。兩者都不可計回數，只影響「層數」或「強度」，推定是層數。
-4. **KR 沒寫名稱的數字，各是哪一種數字**：只驗證了時間租賃一例，不能當成通則。2026-11-29 初步掃過技能文字裡「`[X] N 부여／얻음／증가`」（沒有 위력／횟수）的數字，和同一個技能靜態資料裡給 `X` 的 `stack`／`turn` 比對（以整個技能為單位，還沒對到個別硬幣）：
+4. **KR 沒寫名稱的數字，各是哪一種數字**：只用遊戲畫面驗證了時間租賃一例，不能當成通則。2026-11-29 用兩個方法查了技能文字：
 
-   | 狀態的分類 | 只等於第一個數字 | 只等於回數 | 兩者都等於 | 都不等於 | 沒有 `buffData` |
-   |---|---|---|---|---|---|
-   | 強度＋回數 | 3,419 | 9 | 1,046 | 44 | 48 |
-   | 層數＋回數 | 18 | 12 | 12 | 6 | 8 |
-   | 只有層數 | 3,150 | — | — | 51 | 288 |
+   **(a) 程式怎麼給狀態**（11-26 版）：
+   - 一般的給狀態效果（`CoinAbility_BasicBuff.GiveBuff`）把靜態資料 `buffData.stack`、`turn` 原樣傳給 `GiveBuff_BySkillCoin(目標, 行動, 狀態, stack, turn, activeRound, …)`；`BuffModel.AddBuffStackOrTurn` 把 `stack` 加到第一個數字、`turn` 加到回數，各自以上限截斷。
+   - **補 1 的規則**：`CountableBuff.OverWriteForSinBuff`（0x1257FE0，反組譯確認）。只給回數、而目標身上這個狀態的第一個數字是 0 時，第一個數字補成 1；只給第一個數字、回數是 0 時，回數補成 1。例外：充能（`Charge`）在下回合才生效的給法不補；靜態資料 `destroyableOnZero` 為 false 的狀態不補（預設是 true，`BuffStaticData` 建構子）。罪孽類狀態（`SinBuff`）、時間租賃、時間延付都繼承這條，沒有改寫；`CountableBuffNoRefreshTurn` 另有自己的版本。
+   - 條件式效果（`CoinAbility_ConditionalBuff`）條件成立時改給 `conditionalData.resultBuffData` 的數字；條件本身的門檻寫在 `conditionBuffData.stack`，但比的是哪一個數字由 `category`（例如 `Buff_Turn`）決定，不能從欄位名稱判斷。
+   - 有些效果的數字寫死在程式裡，靜態資料沒有，例如 `GiveParalysisAndVibrationOnSucceedAttackIfUsedVibration` 給震顫 `stack` 2、`turn` 0。
 
-   - 大部分是第一個數字；「層數＋回數」的 12 處「只等於回數」就是已修正的時間租賃、時間延付。
-   - 「強度＋回數」的 9 處要個別看，不能直接改：
-     - `Skills_Abnormality-a1c7p1` 837102、`-a1c7p3` 837502 的第二枚硬幣「`[Breath] 3 얻음`」（EN `Gain 3 [Breath]`），這個技能給 `Breath` 的只有 `stack` 2（使用時）、`turn` 2、`turn` 3，3 只對得上回數。若是如此，官方三語都沒寫出它是回數。
-     - `Skills_Abnormality_Mirror7` 136402「`[Laceration] 2 부여`」、`Skills_Enemy-a1c7p2` 9017601「`[Laceration] 2 부여, [Laceration] 횟수 3 증가`」，靜態資料都是 `stack` 3、`turn` 2：後者看起來是官方文字把兩個數字寫反，前者文字少寫了一個數字。
-     - `Skills_Abnormality-a1c7p3` 837602「5 이상이면, 대신하여 [Burst] 2 부여」、`Skills_Enemy-tkt` 9014402「`[Vibration] 2 부여`」：效果寫在程式裡（`GiveBuffOSAConditional`、`GiveParalysisAndVibrationOnSucceedAttackIfUsedVibration`），靜態資料看不出給的是哪一種。
-   - 「兩者都等於」多半是同一個技能裡別的效果剛好用了同一個數字；要對到個別硬幣才分得開。
-   - 比較全面的驗證方法：
-     1. 把文字對到個別效果：技能說明的 `levelList`、`coinlist`、`coindescs` 位置對到靜態資料 `skillData`、`coinList`、`abilityScriptList` 的位置，逐個比對，消掉「兩者都等於」的誤判。
-     2. 看程式：`buffData.stack`／`turn` 怎麼加到狀態上，以及「只給回數時第一個數字補成 1」的規則（`BuffModel` 的加成與建立狀態的函式）；效果寫在程式裡的腳本（`…Conditional`、`…IfUsed…`、被動、飾品）也要看它們各自的實作。
-     3. 遊戲畫面：對 1、2 找出的候選，以及程式看不出的地方，各挑一個在遊戲裡看詳細框的數字變化。
+   **(b) 文字逐段對到個別效果**（`method/barenumbers.py`）：技能的 `levelList[k]` 對到同等級的 `skillData`，`desc` 對到技能本身的效果，`coinlist[c]` 對到 `coinList[c]` 的效果，比對「`[X] N 부여／얻음／증가`」：
+
+   | 狀態的分類 | 等於第一個數字 | 等於回數 | 兩者都等於 | 數字不同、只給第一個數字 | 數字不同、只給回數 | 都不等於 | 沒有資料可比 |
+   |---|---|---|---|---|---|---|---|
+   | 強度＋回數 | 4,168 | **7** | 284 | 30 | 4 | 6 | 67 |
+   | 層數＋回數 | 23 | **11** | — | — | — | — | 22 |
+   | 只有層數 | 3,138 | — | — | 31 | — | 17 | 300 |
+
+   - 明寫 횟수 的數字有 3,127 處對到回數（只對到第一個數字的 61 處多是「減少」或寫死在程式裡的效果），可見逐段的對應大致正確；「兩者都等於」幾乎都是「`[X] N 부여, [X] 횟수 N 증가`」而效果給 `stack` N、`turn` N，沒寫名稱的那個仍是第一個數字。
+   - 「層數＋回數」的 11 處：10 處是已修正的時間租賃、時間延付；另 1 處見下。
+   - 「數字不同、只給回數」4 處是 `Skills_personality-02` 同一段裡別的效果，不是候選。
+   - 「沒有資料可比」是效果寫在程式裡（被動、特殊硬幣等），要個別看程式。
+   - **候選**（KR 沒寫名稱，靜態資料卻給回數；一般給狀態效果，程式照資料給）：
+
+     | 位置 | KR／EN | 靜態資料 | 現行譯文 |
+     |---|---|---|---|
+     | `Skills_Abnormality-a1c7p1` 837102、`-a1c7p3` 837502 第 2 枚硬幣 | `[Breath] 3 얻음`／`Gain 3 [Breath]` | 自身 `stack` 0、`turn` 3 | 3級 [Breath] 強度 |
+     | `Skills_Abnormality-a1c9p3` 134803 | `[WhenUse] [Breath] 1 얻음` | 自身 `stack` 0、`turn` 1 | 1級 [Breath] 強度 |
+     | `Skills_Enemy-tkt` 9014302 第 1 枚硬幣 | `[Vibration] 2 부여`／`Inflict 2 [Vibration]` | 目標 `stack` 0、`turn` 2 | 2級 [Vibration] 強度 |
+     | `Skills_Abnormality_Refraction6` 956909 第 3 枚硬幣 | `[CondensedBloodRefraction] 2 부여` | 目標 `stack` 0、`turn` 2（同組其他硬幣是 `stack` 1、2） | 2級 … 強度 |
+     | `Skills_Abnormality_Mirror7` 136402 | `[Laceration] 2 부여` | `stack` 3、`turn` 2 | 2級 … 強度 |
+     | `Skills_Enemy-a1c7p2` 9017601 | `[Laceration] 2 부여, [Laceration] 횟수 3 증가` | `stack` 3、`turn` 2（文字兩個數字寫反） | 2級 強度與3回 |
+
+     這些是官方文字和資料不合，或官方用沒寫名稱的數字表示回數。照資料，前四列實際是「N回」（目標原本沒有時強度補 1）。還沒改譯文，要先在遊戲裡看一處（例如 T 公司的敵人對我方施加震顫後，看我方的震顫是強度 2 還是回數 2、強度 1）。
+   - 已排除：`Skills_Enemy-tkt` 9014402「`[Vibration] 2 부여`」由寫死的程式給 `stack` 2；`Skills_Abnormality-a1c7p3` 837602「5 이상이면, 대신하여 [Burst] 2 부여」給的是 `resultBuffData` 的 `stack` 2。兩處都是強度，現行譯文正確。
+   - 沒查到的：被動、E.G.O 被動、飾品、恐慌等文字（效果多半寫在程式裡），以及上表「沒有資料可比」的部分。
 
 ## 7. 重做的方法
 
 - 分類：`method/buffquantities.py`（讀靜態資料包解出的 JSON 與語言包，輸出 [data/buff-quantities.tsv](data/buff-quantities.tsv)）。拿到新版靜態資料包後先用 `staticdata.py unpack` 解開再跑。`CountableBuff` 的子類別清單寫在腳本裡，遊戲改版後要照型別宣告重新核對。
 - 文字對照的完整衝突清單（176 處，含官方三語與譯文）沒有放進版控，用同一支腳本的 `conflicts` 指令重產。
-- KR 沒寫名稱的數字和靜態資料的比對（第 6 節第 4 項）：`method/barenumbers.py`。
+- KR 沒寫名稱的數字和靜態資料的比對（第 6 節第 4 項）：`method/barenumbers.py`。程式的部分（補 1 的規則等）列在 `method/watch.json`，遊戲改版後用 `fingerprint.py` 比對。
 - 數字和靜態資料的逐處核對：同一支腳本的 `check` 指令（`check <靜態資料 JSON> <raw> <譯文> <狀態 id,…>`）。它比對技能文字裡「N級／N層 [X]」與 `buffData.stack`（或 `value`）、「N回 [X]」與 `buffData.turn`；被動、恐慌、飾品等沒有 `buffData` 的文字只列出來，要人看原文判斷。2026-11-29 對 19 個「層數＋回數」狀態跑出的不符正好是第 5 節那 15 處。
