@@ -96,6 +96,11 @@
             "type": "array",
             "items": { "type": "string" }
           },
+          "not_forms": {
+            "description": "Longer words that start with the term's KR but are other words (for example 부적합, unsuitable, for 부적, talisman): where the KR there is one of them, the term does not apply.",
+            "type": "array",
+            "items": { "type": "string" }
+          },
           "units": {
             "description": "The keys of the units of this batch that use the term. The scope (files, not_files) and the longer-entry rule are already counted in: a unit not listed here need not use the term, even if its KR holds the word.",
             "type": "array",

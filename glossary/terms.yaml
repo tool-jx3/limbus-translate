@@ -6319,10 +6319,11 @@
   zh: 昂揚
   status: approved
   category: [buff]
+  not_forms: [고양되]
   not_files: ["Passives_Assist-a1c8p2.json", "family:story-main", "family:identity", "family:announcer"]
   meaning: 狀態「고양」（Morale Boost，id Exalted）：每回合獲得傷害強化，帶有醉意時不生效。
   sources: ["game:Bufs.json#/dataList/176/desc"]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 24 處當名稱用（EN 在句中寫出名稱），其中 24 處已用此譯名。名稱表另有「高揚」（Passives_Assist-a1c8p2 支援被動 40000204，EN 也是 Morale Boost），是同名的不同被動，保留原譯名，用 not_files 排除；這個檔只有被動名稱提到 고양。2026-11-29 依實際譯文排除劇情、語音等族群（story-main、identity、announcer：6 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 24 處當名稱用（EN 在句中寫出名稱），其中 24 處已用此譯名。名稱表另有「高揚」（Passives_Assist-a1c8p2 支援被動 40000204，EN 也是 Morale Boost），是同名的不同被動，保留原譯名，用 not_files 排除；這個檔只有被動名稱提到 고양。2026-11-29 依實際譯文排除劇情、語音等族群（story-main、identity、announcer：6 個單位，0 個用此譯名，多是一般詞義）。not_forms 排除「고양되다」（情緒高漲）：KR 相同開頭的另一個詞，比對規則會把後面的語尾算成同一個詞（研究報告 14 第 6 節）。2026-11-29
 
 - kr: 골단
   jp: 骨断
@@ -6499,8 +6500,9 @@
   zh: 本體
   status: approved
   category: [combat]
+  not_forms: [본체만체]
   not_files: ["family:story-interlude", "family:identity", "group:StageNode"]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 164 處當名稱用（EN 在句中寫出名稱），其中 158 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-interlude、identity：2 個單位，0 個用此譯名，多是一般詞義）。另排除敘事檔群組（StageNode：1 個單位，0 個用此譯名）。2026-11-29
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 164 處當名稱用（EN 在句中寫出名稱），其中 158 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-interlude、identity：2 個單位，0 個用此譯名，多是一般詞義）。另排除敘事檔群組（StageNode：1 個單位，0 個用此譯名）。not_forms 排除「본체만체하다」（視若無睹）：KR 相同開頭的另一個詞，比對規則會把後面的語尾算成同一個詞（研究報告 14 第 6 節）。2026-11-29
 
 - kr: 부적
   jp: お札
@@ -6508,8 +6510,9 @@
   zh: 符咒
   status: approved
   category: [buff]
+  not_forms: [부적합]
   not_files: ["family:rpg"]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 76 處當名稱用（EN 在句中寫出名稱），其中 76 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（rpg：1 個單位，0 個用此譯名，多是一般詞義）。2026-11-29
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 76 處當名稱用（EN 在句中寫出名稱），其中 76 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（rpg：1 個單位，0 個用此譯名，多是一般詞義）。not_forms 排除「부적합하다」（不適合、不利）：KR 相同開頭的另一個詞，比對規則會把後面的語尾算成同一個詞（研究報告 14 第 6 節）。2026-11-29
 
 - kr: 분노
   jp: 憤怒
@@ -6550,7 +6553,8 @@
   zh: 杉三
   status: approved
   category: [city]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 5 處當名稱用（EN 在句中寫出名稱），其中 5 處已用此譯名。2026-11-29
+  not_forms: ["삼삼한 "]
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 5 處當名稱用（EN 在句中寫出名稱），其中 5 處已用此譯名。not_forms 排除「삼삼하다」（味道清淡）：KR 相同開頭的另一個詞，比對規則會把後面的語尾算成同一個詞（研究報告 14 第 6 節）；只列「삼삼한 」（後接空格），因為「삼삼한테」「삼삼하고」是人名加助詞。2026-11-29
 
 - kr: 삼조
   jp: サムジョ
@@ -6725,9 +6729,10 @@
   zh: 中指
   status: approved
   category: [city]
+  not_forms: [중지하라, 중지하는, 중지했, 중지합, 중지해, 중지되, 중지된, 중지될, 중지돼, 중지됐, 중지됨, 중지됩]
   meaning: 指派組織「中指」（The Middle）。「중지하다／중지되다」（中止、停止）是同音的另一個詞。
   sources: ["game:ScenarioModelCodes-AutoCreated.json#/dataList/408/nickName"]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 495 處當名稱用（EN 在句中寫出名稱），其中 494 處已用此譯名。2026-11-29
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 495 處當名稱用（EN 在句中寫出名稱），其中 494 處已用此譯名。not_forms 排除動詞「중지하다／중지되다」（中止、停止）：KR 相同開頭的另一個詞，比對規則會把後面的語尾算成同一個詞（研究報告 14 第 6 節）；不列「중지하／중지한」，因為「중지하고」「중지한테」也可能是助詞「하고」「한테」。2026-11-29
 
 - kr: 지령
   jp: 指令
@@ -6778,10 +6783,11 @@
   zh: 充能
   status: approved
   category: [buff]
+  not_forms: [충전지]
   not_files: ["family:story-interlude", "group:AbEvents", "group:AbnormalityGuides", "group:LoginUIText", "group:ShopUI"]
   meaning: 狀態「충전」（Charge）：消耗時強化特定技能，回數最多 20。一般的「充電」（電池、裝置）、腦啡肽的「補充」不是這個詞。
   sources: ["game:Bufs.json#/dataList/14/desc"]
-  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 589 處當名稱用（EN 在句中寫出名稱），其中 581 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-interlude：1 個單位，0 個用此譯名，多是一般詞義）。另排除敘事檔群組（AbEvents、AbnormalityGuides：10 個單位，0 個用此譯名）。另排除 LoginUIText、ShopUI（30 個單位，0 個用此譯名）：這兩組的「충전」是「補充」腦啡肽、儲值。2026-11-29
+  notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 589 處當名稱用（EN 在句中寫出名稱），其中 581 處已用此譯名。2026-11-29 依實際譯文排除劇情、語音等族群（story-interlude：1 個單位，0 個用此譯名，多是一般詞義）。另排除敘事檔群組（AbEvents、AbnormalityGuides：10 個單位，0 個用此譯名）。另排除 LoginUIText、ShopUI（30 個單位，0 個用此譯名）：這兩組的「충전」是「補充」腦啡肽、儲值。not_forms 排除「충전지」（充電電池）：KR 相同開頭的另一個詞，比對規則會把後面的語尾算成同一個詞（研究報告 14 第 6 節）。2026-11-29
 
 - kr: 취기
   jp: 酔い
