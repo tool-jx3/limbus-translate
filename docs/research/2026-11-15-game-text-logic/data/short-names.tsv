@@ -1,0 +1,686 @@
+group	kr	jp	en	zh	other_zh	source	in_glossary	hits	name_uses	name_uses_with_zh
+A	가환	ジア・ファン	Jia Huan	賈環		ScenarioModelCodes	false	55	36	36
+A	간수	看守	The Warden	獄卒		Enemies,RPGSystem/rpg	true	43	36	36
+A	거인	巨人	Giant	巨人		ScenarioModelCodes	false	102	55	55
+A	겁화	劫火	Kalpāgni	劫火		Skills	false	6	6	6
+A	경멸	軽蔑	Contempt	輕蔑		BattleKeywords	false	116	77	77
+A	경외	畏敬	Awe	敬畏		Skills	false	35	21	21
+A	경혈	硬血	Hardblood	硬血		BattleKeywords,Bufs	false	38	37	35
+A	고양	高揚	Morale Boost	昂揚	高揚	BattleKeywords,Bufs	false	42	24	24
+A	골단	骨断	To Claim Their Bones	骨斷		Skills	false	19	12	12
+A	골드	ゴールド	Gold	黃金		BattleKeywords,Bufs	false	4	2	0
+A	공진	共振	Resonant	共振		BattleKeywords,Bufs	false	2	2	2
+A	관통	貫通	Pierce	突刺		EgoGiftCategory,Skills	true	329	249	248
+A	광기	狂気	Lunacy	狂氣	瘋狂	IAPProduct,Items	true	100	70	70
+A	광란	狂乱	Frenzy	狂暴	狂亂；喪心病狂	Skills,BattleKeywords	false	6	5	5
+A	광신	狂信	Fanatic	狂信	狂信	BattleKeywords,Bufs	false	45	32	32
+A	교단	教団	The Church	教團		BattleKeywords,Bufs	false	7	4	2
+A	교본	教本	Textbook	教材		Bufs,MirrorDungeonTheme	true	25	17	17
+A	구보	クボ	Gubo	仇甫		ScenarioModelCodes	false	44	30	30
+A	꼬미	コミ	Kkomi	可米		Enemies	false	9	5	5
+A	나태	怠惰	Sloth	怠惰		Passives,AttributeText	true	238	183	183
+A	냉기	寒冷	Cold	寒冷		BattleKeywords,Bufs	false	4	4	4
+A	뇌횡	レイホン	Lei Heng	雷橫		Announcer,Enemies	false	88	47	47
+A	라비	ラヴィ	Ravi	拉維		ScenarioModelCodes	false	12	10	10
+A	루포	ルフォ	Rufo	盧峯		Enemies,ScenarioModelCodes	false	7	5	5
+A	뤼엔	リアン	Rien	禮恩		ScenarioModelCodes	false	50	25	25
+A	마비	麻痺	Paralyze	麻痺		BattleKeywords,Bufs	false	219	173	171
+A	마튼	マートン	Marton	馬頓		ScenarioModelCodes	false	26	15	15
+A	만개	満開	Full Bloom	盛放	盛開；盛放	Skills,BattleKeywords	false	11	6	6
+A	망치	金鎚	Hammer	鐵鎚		EGOgift,RPGSystem/rpg	false	399	202	5
+A	맥동	脈動	Pulsation	脈動		BattleKeywords,Bufs	false	50	30	30
+A	명흔	溟痕	Nethersea Brand	溟痕		BattleKeywords,Bufs	false	20	11	11
+A	목화	綿花	Gossypium	棉花		BattleKeywords,Bufs	false	24	20	20
+A	묘각	卯脚	Harestride	卯足		EGOgift	false	2	2	0
+A	바리	バリ	Bari	巴里		ScenarioModelCodes	false	13	10	10
+A	박사	ドクター	Doctor	博士		ScenarioModelCodes	false	31	21	21
+A	반격	反撃	Counter	反擊	反擊	Skills	true	108	59	59
+A	범용	汎用	Keywordless	泛用		EgoGiftCategory	false	125	98	98
+A	본체	本体	Core	本體		Enemies	false	233	164	158
+A	부적	お札	Talisman	符咒		BattleKeywords,Bufs	false	139	76	76
+A	분노	憤怒	Wrath	暴怒	暴怒	Passives,AttributeText	false	451	260	249
+A	빙결	凍結	Frozen	凍結		BattleKeywords,Bufs	false	3	2	2
+A	뿌이	プイ	Pwie	普依		Assist,Announcer	true	202	126	126
+A	사샤	サーシャ	Sasha	薩莎		AbnormalityGuides,Enemies	false	19	10	10
+A	사완	巳腕	Serpent Arm	巳臂		BattleKeywords,Bufs	false	2	2	0
+A	사출	射出	Eject	紛射		Skills	true	16	8	8
+A	삼삼	シャン・サン	Shan San	杉三		ScenarioModelCodes	false	10	5	5
+A	삼조			三朝	三朝	ScenarioModelCodes,Announcer	false	59	34	34
+A	색욕	色欲	Lust	色慾		Passives,AttributeText	true	269	217	217
+A	소드	ソード	Saude	索德	索德	ScenarioModelCodes	false	122	80	80
+A	소라	ソラ	Sora	索拉	外殼	ScenarioModelCodes,Enemies91	false	31	18	18
+A	속박	束縛	Bind	束縛		BattleKeywords,Bufs	false	381	312	312
+A	순환	循環	Cycle	巡迴		Bufs	false	129	96	71
+A	스텁	スタッブ	Stubb	斯塔布		ScenarioModelCodes	false	21	11	11
+A	신속	クイック	Haste	迅捷		BattleKeywords,Bufs	false	308	199	199
+A	애증	愛憎	Affection and Resentment	愛恨		BattleKeywords	false	4	2	1
+A	약지	薬指	The Ring	環指		ScenarioModelCodes	false	675	419	417
+A	얽힘	もつれ	Entanglement	纏結		BattleKeywords,Bufs	false	33	28	16
+A	엄폐	掩蔽	Taking Cover	掩護		Skills	false	3	2	2
+A	업보	業報	Karma	業報		BattleKeywords,Bufs	false	23	13	13
+A	역린	逆鱗	Inverted Scale	逆鱗		Enemies	false	4	4	4
+A	연참	連斬	Slash Series	連斬		Skills	false	2	2	2
+A	예지	予知	Precognition	預知		Skills	false	25	14	14
+A	오만	傲慢	Pride	傲慢		Passives,AttributeText	true	276	207	207
+A	오혈	汚血	Tarnished Blood	汙血		BattleKeywords,Bufs	false	6	5	5
+A	우울	憂鬱	Gloom	憂鬱	憂鬱	Passives,BattleKeywords	false	335	245	243
+A	유충	幼虫	Larva	幼蟲		BattleKeywords,Bufs	false	13	8	8
+A	육참	肉斬	Yield My Flesh	肉斬		ActionEvents,Passives	false	44	31	31
+A	응룡	応龍	Yinglong	應龍		Skills,AbnormalityGuides	false	3	3	3
+A	자공	ズーゴン	Zigong	子貢		ScenarioModelCodes	false	26	15	15
+A	잔불	残り火	Embers	餘火		BattleKeywords,Bufs	false	4	2	0
+A	재봉	裁縫	Sewing	縫紉		Skills	false	8	4	2
+A	적안	赤眼	Red Eyes	赤瞳		BattleKeywords,Bufs	false	18	9	8
+A	적참	赤斬	Crimson Cleave	赤斬		Skills	false	6	3	3
+A	중지	中指	The Middle	中指		ScenarioModelCodes	false	743	495	494
+A	지령	指令	Prescript	指令		BattleKeywords,Bufs	false	298	210	208
+A	진동	振動	Tremor	震顫		BattleKeywords,Bufs	false	902	558	556
+A	질투	嫉妬	Envy	嫉妒		Passives,AttributeText	true	321	236	236
+A	참격	斬撃	Slash	斬擊		EgoGiftCategory	true	399	325	325
+A	참회	懺悔	Penitence	懺悔		BattleKeywords,Bufs	false	31	16	16
+A	초롱	提灯	Lantern	提燈		Egos,Passive	true	28	15	15
+A	촛대	燭台	Candle	燭臺		RPGSystem/rpg	false	13	8	0
+A	출혈	出血	Bleed	流血		BattleKeywords,Bufs	false	1127	1036	1036
+A	충전	充電	Charge	充能		BattleKeywords,Bufs	false	696	589	581
+A	취기	酔い	Tipsy	醉意	醉意	BattleKeywords,Bufs	false	35	26	26
+A	취약	脆弱	Fragile	易損		BattleKeywords,Bufs	false	592	369	364
+A	침식	侵蝕	Corrosion	侵蝕		Passives	false	288	187	187
+A	침잠	沈潜	Sinking	沉淪		BattleKeywords,Bufs	false	594	571	571
+A	키라	キラ	Kira	綺羅		Announcer,Assist	true	63	38	38
+A	타격	打撃	Baton	棍棒打擊	當頭一棒；打擊；打擊	Skills,EgoGiftCategory	true	389	308	308
+A	탁류	濁流	Siltcurrent	濁流		Passives	false	5	3	3
+A	탐식	暴食	Gluttony	暴食	暴食	Passives,AttributeText	true	236	185	184
+A	파사	破邪	Smite the Wicked	破邪		Skills	false	6	6	6
+A	파열	破裂	Rupture	破裂		BattleKeywords,Bufs	false	724	600	600
+A	펠트	フェルト	Felt	毛氈		RPGSystem/rpg	false	6	6	6
+A	포박	捕縛	Trussed	捕縛		BattleKeywords,Bufs	false	10	7	7
+A	포자	胞子	Spore	孢子		BattleKeywords,Bufs	false	14	7	7
+A	폴라	ポーラ	Paula	葆拉		ScenarioModelCodes	false	3	3	3
+A	현혹	眩惑	Dazzle	誘惑		BattleKeywords	false	17	10	10
+A	혈찬	血餐	Bloodfeast	血宴		BattleKeywords,Bufs	false	41	38	36
+A	혈화	血花	Bloodflower	血花		Skills	false	6	6	6
+A	호드	ホド	Hod	Hod		Announcer,ScenarioModelCodes	false	11	9	9
+A	호흡	呼吸	Poise	呼吸法	喘息未定	BattleKeywords,Bufs	false	588	375	374
+A	홍루	ホンル	Hong Lu	鴻璐	鴻璐	Announcer,Characters	false	703	400	394
+A	홍원	鴻園	Hongyuan	鴻園		ScenarioModelCodes	false	815	751	746
+A	홍적	紅籍	Red Sheet	朱符		Skills,Egos	true	8	5	5
+A	화상	火傷	Burn	燒傷		BattleKeywords,Bufs	false	635	519	519
+A	휴고	ヒューゴ	Hugo	雨果		ScenarioModelCodes	false	4	3	3
+A	흉통	胸痛	Thoracalgia	胸痛		Egos,Skills	false	6	6	6
+B	가드	ガード	Guard	防禦		Skills	false	24	4	4
+B	가마	輿	Palanquin	轎子		Enemies	false	72	10	9
+B	가모	ジア・ムー	Jia Mu	賈母		ScenarioModelCodes,Enemies	false	191	91	90
+B	가정	ジア・ジォン	Jia Zheng	賈政		ScenarioModelCodes	false	23	3	3
+B	갈증	渇き	Appetite	飢渴	飢渴	Bufs,BattleKeywords	false	37	5	5
+B	감전	感電	Shock	感電		BattleKeywords,Bufs	false	8	1	1
+B	강박	強迫	Compulsion	強迫		BattleKeywords,Bufs	false	6	1	1
+B	강타	強打	Loggerhead	強擊	強擊	Skills	false	1	1	1
+B	개화	開花	Blooming	開花		BattleKeywords,Bufs	true	93	16	16
+B	검계	<ruby=コムゲ>剣契</ruby>	Blade Lineage	劍契組		ActionEvents	true	238	106	105
+B	검지	人差し指	The Index	食指		ScenarioModelCodes	false	815	337	337
+B	격정	激情	Passion	激情		Passives	false	14	6	0
+B	결박	結縛	Tangle	捆縛		BattleKeywords,Bufs	false	11	4	4
+B	경도	チンタオ	Qingtao	輕逃		ScenarioModelCodes	false	20	9	9
+B	경의	敬意	L'Hommage	敬意		BattleKeywords,Bufs	false	6	2	2
+B	고난	苦難	Tribulation	苦難		BattleKeywords	true	84	9	9
+B	고독	孤独	Solitude	孤獨		BattleKeywords	false	31	4	4
+B	고치	繭	Cocoon	繭		RPGSystem/rpg	false	111	12	12
+B	고혈	膏血	Blood, Sweat, and Tears	膏血		EGOgift	false	3	1	1
+B	관망	観望	Silent Regard	觀望		BattleKeywords,Bufs	false	5	1	1
+B	구속	拘束	Binds	拘束	禁錮；拘束；緊縛；禁錮	Egos,Skills	false	22	3	3
+B	굴절	屈折	Refraction	折射		Passives	false	66	11	11
+B	껍질	殻	Shell	殼		Enemies	false	43	9	9
+B	꽃잎	花びら	Petals	花瓣		BattleKeywords,Bufs	false	63	7	5
+B	나비	蝶	Butterfly	蝶		BattleKeywords,Bufs	false	117	31	31
+B	낙인	烙印	Stigmatize	烙印		Skills	false	23	4	4
+B	날개	翼	Wings	翼		Enemies	true	340	81	78
+B	남색	藍色	Indigo	傲慢		SkillTag	false	1	1	1
+B	넬리	ネリー	Nelly	奈莉		Announcer,Enemies	false	138	57	57
+B	눈물	涙	Tears	眼淚		BattleKeywords,Bufs	false	167	25	1
+B	단결	団結	Unite	團結		Skills	false	8	2	0
+B	단절	断絶	Severance	斷絕		Passive	false	6	1	1
+B	단죄	断罪	Condemnation	判罪		Skills	false	16	2	2
+B	단추	ボタン	Button	按鈕		RPGSystem/rpg	false	9	1	0
+B	단테	ダンテ	Dante	但丁		RPGSystem/rpg,Announcer	false	1043	429	429
+B	대결	対決	Dueling	對決		BattleKeywords,Bufs	false	15	3	3
+B	동백			冬柏	冬柏	ScenarioModelCodes,UserTicket	false	130	61	60
+B	떡밥	撒き餌	Paste Bait	魚餌		RPGSystem/rpg	false	5	1	1
+B	램프	ランプ	Lamp	目燈		BattleKeywords,Bufs	false	47	9	5
+B	로쟈	ロージャ	Rodion	羅佳	羅佳	Announcer,Characters	false	492	105	105
+B	료슈	良秀	Ryōshū	良秀	良秀	Announcer,Characters	false	1143	424	424
+B	르네	ルネ	Renée	蕾妮		RPGSystem/rpg	false	24	5	5
+B	린튼	リントン	Linton	林頓	林頓	ScenarioModelCodes	false	103	50	50
+B	마탄	魔弾	Magic Bullet	魔彈		BattleKeywords,Bufs	false	12	5	5
+B	매혹	魅了	Charmed	魅惑		BattleKeywords,Bufs	false	23	4	4
+B	맹목	盲目	Blind Obsession	盲目		BattleKeywords,Bufs	false	14	5	5
+B	몸통	胴体	Body	軀幹		Assist	false	130	52	48
+B	무아	無我	Anatman	無我		Passives	false	13	2	2
+B	박동	鼓動	Thumping Pulse	鼓動	鼓動	BattleKeywords,RPGSystem/rpg	false	36	10	10
+B	발검	抜剣	Draw of the Sword	出鞘		Skills	false	6	2	0
+B	번개	雷	Lightning	帶電狀態		BattleKeywords,Bufs	false	28	3	3
+B	범블	バンブル	Bumble	班布爾		ScenarioModelCodes	false	9	4	4
+B	보존	保存	Preservation	保存	保存	Passives,BattleKeywords	false	125	30	30
+B	보호	保護	Protection	守護		BattleKeywords,Bufs	false	861	207	191
+B	복종	服従	Obedience	服從		RPGSystem/rpg	false	3	1	1
+B	본능	本能	Instincts	本能		BattleKeywords,Bufs	false	73	15	15
+B	분쇄	粉砕	Pulverization	粉碎	碾碎	Skills	false	4	1	1
+B	불씨	火種	Ember	火種	火種	Passive,BattleKeywords	false	30	7	7
+B	붕괴	崩壊	Decay	崩壞		Skills	false	37	5	2
+B	뷔페	ビュッフェ	Buffet	自助餐		RPGSystem/rpg	false	209	25	25
+B	사랑	愛	Love	愛		Skills	false	179	27	27
+B	사슬	鎖	The Chain	鎖鏈		Enemies	false	84	10	5
+B	사탕	キャンディー	Candy	糖果		BattleKeywords	false	39	11	11
+B	산손	サンソン	Sansón	參孫		ScenarioModelCodes	false	19	8	8
+B	산초	サンチョ	Sancho	桑丘		Enemies,Announcer	false	121	56	56
+B	살뤼	サリュー	Salut	向您致敬		Skills	false	1	1	1
+B	선배	先輩	Seonbae	前輩		Passives	false	56	8	8
+B	설반	シュエ・パン	Xue Pan	薛蟠		ScenarioModelCodes,Enemies	false	22	6	6
+B	소다	ソーダ	Soda	美味蘇打		Egos,Skills	true	34	12	0
+B	소지	小指	The Pinky	小指		ScenarioModelCodes	false	494	123	123
+B	쇠약	衰弱	Frailness	衰老		BattleKeywords	false	4	1	1
+B	수선	お直し	Alteration	修補		Passives	false	188	24	3
+B	습인	シィレン	Xiren	襲人		ScenarioModelCodes	false	82	28	28
+B	시본	シーボーン	Seaborn	海嗣		Passives,ScenarioModelCodes	false	83	19	19
+B	신부	神父	The Priest	神父	牧師	ScenarioModelCodes,Enemies	true	265	112	112
+B	심판	審判	Judgment	審判		Skills	false	44	14	14
+B	씨앗	種	Seeds	種子		BattleKeywords,Bufs	false	24	8	8
+B	압착	圧搾	Compression	壓縮		Skills	false	1	1	0
+B	애도	哀悼	Lament	哀悼		Passive	false	35	8	8
+B	애착	愛着	Attachment	依戀		BattleKeywords,Bufs	false	12	3	0
+B	앨런	アレン	Alan	亞倫		ScenarioModelCodes	false	58	26	26
+B	앵두	エンドゥ	Aeng-du	櫻桃	櫻桃	ScenarioModelCodes,Announcer	false	163	69	69
+B	약점	弱点	Weakness	弱點		Passive	false	89	9	9
+B	양말	靴下	Socks	襪子		RPGSystem/rpg	false	11	2	2
+B	언약	言約	Covenant	誓言		Skills	false	6	1	1
+B	역류	逆流	Reflux	逆流		BattleKeywords,Bufs	false	9	4	4
+B	연기	煙	Smoke	煙氣		BattleKeywords,Bufs	false	169	48	5
+B	열매	果実	Fruit	果實		Enemies	false	21	7	7
+B	왕인	ワン・レン	Wang Ren	王仁		ScenarioModelCodes	false	5	2	2
+B	왼팔	左腕	Left Arm	左臂		Enemies	false	7	2	2
+B	요정	妖精	Fairy	精靈		Enemies	false	185	69	65
+B	욕망	欲望	Urge	慾望	慾望	BattleKeywords,Bufs	false	125	13	13
+B	우산	傘	Umbrella	傘		Enemies	false	74	16	16
+B	우화	羽化	Eclosion	羽化		Skills	false	8	3	3
+B	웨이	ウェイ	Wei	衛		ScenarioModelCodes,Enemies	false	201	47	47
+B	유나	ユナ	Yuna	尤娜		Enemies,ScenarioModelCodes	true	17	4	4
+B	유리	ユーリ	Yuri	尤莉		ScenarioModelCodes,Announcer	false	501	53	53
+B	의리	義理	Loyalty	情義		Passives	false	27	6	3
+B	일벌	働き蜂	Worker Bee	工蜂		Passives	false	3	1	1
+B	자로	ズールゥ	Zilu	子路		Enemies,ScenarioModelCodes	false	184	43	42
+B	잔느	ジャンヌ	Jeanne	簡		Announcer,RPGSystem/rpg	true	176	43	43
+B	잔향	残香	Faint Aroma	餘香	殘響	BattleKeywords,Bufs	false	18	6	6
+B	장엄	荘厳	Grandeur	莊嚴		EGOgift	true	5	1	1
+B	저주	呪い	Curse	詛咒		BattleKeywords,Bufs	false	127	49	9
+B	적격	赤撃	Crimson Strike	赤擊		Skills	false	6	2	2
+B	적응	適応	Adaptation	適應		Passive,Passives	false	36	10	10
+B	적춘	赤春	Crimson Spring	赤春		Skills	false	6	1	1
+B	절망	絶望	Despair	絕望		BattleKeywords,Bufs	false	81	21	21
+B	점화	点火	Spark	點燃		BattleKeywords,Bufs	false	11	4	4
+B	정오	正午	High Noon	正午		BattleKeywords,Bufs	false	45	14	14
+B	증오	憎悪	Hatred	憎惡		Bufs,Passives	false	102	20	18
+B	진주	真珠	Pearl	珍珠		Enemies	false	11	4	4
+B	징표	マーク	Stigmatized	標記		BattleKeywords	false	20	5	5
+B	차원	次元	Dimension	次元		Enemies	false	188	25	25
+B	참전	臨戦態勢	Combat-Ready State	臨戰狀態	備戰	BattleKeywords,Bufs	false	20	2	2
+B	처분	処分	Disposal	處分		Skills	false	38	8	8
+B	촛불	蝋燭	Candle	蠟燭		Enemies	false	32	4	4
+B	축전	蓄電	Capacitor	蓄能		BattleKeywords,Bufs	false	12	4	4
+B	카론	カロン	Charon	卡戎		Announcer,ScenarioModelCodes	false	195	96	96
+B	커팅	カッティング	Cutting	裁剪		Skills	false	1	1	1
+B	켈시	ケルシー	Kal'tsit	凱爾希		Skills,ScenarioModelCodes	false	20	3	3
+B	탄환	弾丸	Ammo	彈藥		BattleKeywords,Bufs	false	222	96	91
+B	탐욕	貪欲	Desirous	渴望		BattleKeywords,Bufs	false	35	4	4
+B	테너	タナー	Tanner	鞣皮匠		RPGSystem/rpg	false	3	1	1
+B	테드	テッド	Ted	泰德		ScenarioModelCodes	false	1	1	1
+B	파동	波動	Ripple	脈衝轟炸		Skills	false	6	1	0
+B	파탄	破綻	Ruin	破滅		BattleKeywords,Bufs	false	11	4	4
+B	퍼티	パテ	Putty	補土		RPGSystem/rpg,Enemies	false	12	5	5
+B	포착	捕捉	Focusing	捕捉		Skills	false	18	5	5
+B	포획	捕獲	Capture	捕獲	捕殺	Skills,BattleKeywords	false	13	4	4
+B	폭우	暴雨	Downpour	暴雨		EGOgift	false	1	1	1
+B	폭주	暴走	Uncontrollable Rampage	暴走		BattleKeywords	false	43	10	10
+B	필립	フィリップ	Philip	菲利普		Enemies,ScenarioModelCodes	true	41	18	18
+B	해금	解禁	Unlock	解放		BattleKeywords,Bufs	false	90	37	37
+B	화력	火力	Firepower	火力		BattleKeywords,Bufs	false	6	1	1
+B	회피	回避	Evade	閃避	迴避	Skills	true	61	16	16
+B	흉탄	凶弾	Fell Bullet	凶彈		BattleKeywords,Bufs	false	14	4	4
+C	가속	加速	Accelerating	加速		Bufs	false	60	1	1
+C	가시	棘	Thorns	荊棘		BattleKeywords	false	988	2	2
+C	가척	加斥	Paired Assault	加斥		Passives	false	2	0	0
+C	가호	加護	Blessing	加護		BattleKeywords,Bufs	false	122	11	10
+C	각오	覚悟	Determination	覺悟	覺悟；覺悟；覺悟；覺悟；覺悟	Passives,Bufs	false	53	0	0
+C	갈망	渇望	Yearning	渴望		Passives	false	34	3	3
+C	감사	感謝	Gratitude	感謝		Passives	false	202	4	4
+C	강습	強襲	Assault	強襲		Skills	false	3	0	0
+C	검사	検事	Prosecutor	檢察官		ScenarioModelCodes	false	44	0	0
+C	격돌	激突	Collision	交鋒		Skills	true	8	0	0
+C	격차	格差	Disparity	差距		Passives	false	10	0	0
+C	견제	牽制	Careful Obstruction	牽制戰術	牽制；牽制	Skills	false	3	0	0
+C	결단	決断	Decision	決定		BattleKeywords,Bufs	false	10	0	0
+C	결의	決意	Determination	決意	決意	Passives,EGOgift	false	14	0	0
+C	경계	警戒	Lookout	警惕		Skills	false	125	0	0
+C	경고	警告	Warning	警告		Skills	false	118	5	3
+C	경화	硬化	Hardening	硬化		Bufs	false	2	0	0
+C	계시	啓示	Revelations	啟示		Skills	false	122	0	0
+C	고뇌	苦悩	Anguish	煩惱		BattleKeywords,Bufs	false	8	0	0
+C	고찰	考察	Contemplation	考察		Skills	false	5	0	0
+C	고통	苦痛	Pain	痛苦		Skills,Passive	false	375	1	1
+C	관찰	観察	Observation	觀察	觀察；觀察	Passives,Passive	false	185	17	17
+C	관철	貫徹	Uncompromising Imposition	貫徹		BattleKeywords,Bufs	false	3	0	0
+C	광분	狂奔	Mad Rampage	狂暴		BattleKeywords,Bufs	false	2	0	0
+C	광소	狂笑	Cackle	狂笑		Skills	false	1	0	0
+C	광인	狂人	Maddened	瘋狂		BattleKeywords,Bufs	false	6	0	0
+C	광폭	狂暴	Rampage	狂暴		Passives	false	1	0	0
+C	괴리	乖離	Disjunction	脫節		BattleKeywords,Bufs	false	7	0	0
+C	괴한	怪漢	Stranger	怪人		ScenarioModelCodes	false	11	0	0
+C	구멍	穴	Hollow	空洞		Egos,Skills	false	84	4	4
+C	구원	救い	Salvation	拯救		Skills	false	8	0	0
+C	구출	救出	Rescue	解救		Passives	false	31	3	3
+C	굴레	くびき	Bridle	枷鎖		BattleKeywords,Bufs	false	20	0	0
+C	권위	権威	Authority	權威		RPGSystem/rpg	false	14	0	0
+C	권태	倦怠	Ennui	倦怠		Passive	false	4	0	0
+C	귀도			圭多		ScenarioModelCodes	false	24	0	0
+C	귀로	帰路	Homeward	歸途		EGOgift	false	10	0	0
+C	규율	規律	Le Regole	紀律		BattleKeywords,Bufs	false	40	0	0
+C	급습	急襲	Ambush	突擊		Skills	false	10	0	0
+C	기대	期待	Expectation	期盼		Skills	false	317	0	0
+C	기쁨	喜び	Happiness	喜		BattleKeywords,Bufs	false	45	0	0
+C	기이	ギイ	Kii	嘰		Skills	false	65	0	0
+C	기절	気絶	Stun	暈眩		BattleKeywords	false	24	0	0
+C	기합	気合	Focus	懾敵氣勢		Passives,Skills	false	7	0	0
+C	꼬리	尾	Tail	尾部		Enemies	false	28	0	0
+C	꽂기	刺す	Jab	戳擊		Skills	false	2	0	0
+C	꾸악	グアッ	Gwah	呱啊		Skills	false	2	0	0
+C	꿈결	夢心地	In Dreams	如在夢中		Passives	false	24	0	0
+C	끄극	ククッ	Khgh	咕咕	咕咕	Skills	false	1	0	0
+C	나무	木	Tree	樹		Enemies	false	170	1	1
+C	낙화	落花	Falling Flowers	落花		MirrorDungeonTheme	false	2	0	0
+C	냉정	冷静	Poised	冷靜	冷靜	Passives	false	21	0	0
+C	넝마	ぼろ切れ	Rags	破布		EGOgift	false	12	1	1
+C	노쇠	老衰	Withered	衰老		BattleKeywords	false	17	0	0
+C	노예			奴隸	奴隸	ScenarioModelCodes,Enemies	false	12	0	0
+C	노크	ノック	Knocking	敲擊		Skills	false	7	0	0
+C	농락	籠絡	Jugar con Enemigos	戲敵為樂		Passives	false	3	0	0
+C	늑대			狼		ScenarioModelCodes	false	39	0	0
+C	니코			尼柯		ScenarioModelCodes	false	6	0	0
+C	다리	脚	Legs	腿部		Enemies	false	204	1	0
+C	다음	次	Next	下一個		Passive	false	5575	5	0
+C	달빛	月の光	Moonlight	月華		BattleKeywords,Bufs	false	24	1	0
+C	담요	毛布	Blanket	毛巾		EGOgift,RPGSystem/rpg	false	8	0	0
+C	덧칠	上塗り	Paint Over	塗佈		Skills	false	11	0	0
+C	도발	挑発	Taunt	嘲諷		BattleKeywords,Bufs	false	107	0	0
+C	도약	跳躍	Leap	騰躍速攻		Skills	false	88	0	0
+C	도주	逃走	Running	潰退		Bufs	false	25	0	0
+C	독경	読経	Cantillation	誦經		Passives	false	3	0	0
+C	독백	独白		獨白		ScenarioModelCodes	true	2	0	0
+C	돌격	突撃	Raid	突襲		Skills	false	15	0	0
+C	돌진	突進	Charge In	猛撞	突進	Skills	false	35	0	0
+C	돌파	突破	Assault	正拳突破	突破	Skills	false	18	0	0
+C	동랑			東朗		ScenarioModelCodes	false	143	0	0
+C	동맥	動脈	The Artery	動脈		ActionEvents	false	22	1	1
+C	동생			弟弟		ScenarioModelCodes	false	60	0	0
+C	동전	銅銭	Coin	銅錢		EGOgift	false	200	2	2
+C	돛대	ラスト一本	The Lucky Cig	獨頭煙	獨頭菸	Passives	false	3	0	0
+C	레인			雷恩		ScenarioModelCodes	false	12	0	0
+C	리듬	リズム	Rhythm	旋律		BattleKeywords,Bufs	false	15	0	0
+C	마이			麥		ScenarioModelCodes	false	23	0	0
+C	막기	防ぐ	Block	格擋		Skills	false	16	0	0
+C	만발	花盛り	Into Full Bloom	綻放		Passives	false	1	0	0
+C	머리	頭	Head	頭部	首腦	Enemies,ScenarioModelCodes	false	872	58	53
+C	먹칠	墨塗り	Ink Over	墨跡翻覆		Skills	false	1	0	0
+C	몰린	追い立てられる	Cornering	無處可逃		Passives	false	5	0	0
+C	몰입	没入	Concentration	專注		Passives	false	15	0	0
+C	못질	釘打ち	Nail Pin	釘擊		Skills	false	1	0	0
+C	무상	無常	Anitya	無常		Skills	false	8	0	0
+C	무전	無電	Radio Comms	無線通訊		Passives	false	135	0	0
+C	묵시	黙示	Witness Ye in Silence	默示		Skills	false	9	0	0
+C	문답	問答	Dialogues	問答		BattleKeywords,Bufs	false	22	0	0
+C	물레	糸車	Spinning Wheel	紡車		RPGSystem/rpg	false	7	0	0
+C	미련	未練	Finifugality	留戀		EGOgift	false	31	0	0
+C	미카			美香		ScenarioModelCodes	false	20	0	0
+C	믿음	信仰	Devotion	信仰	信仰；信念	BattleKeywords,Bufs	false	74	0	0
+C	바늘	針	Needle	針		BattleKeywords,Bufs	false	149	2	2
+C	박도	朴刀	Podao	朴刀		BattleKeywords,Bufs	false	2	0	0
+C	반동	反動	Recoiling	反衝		BattleKeywords,Bufs	false	13	0	0
+C	반복	反復	Repetition	反覆		RPGSystem/rpg	false	143	0	0
+C	발사	発射	Take the Shot	火力壓制		Skills	false	24	0	0
+C	발아	発芽	Sprout	發芽		Skills	false	1	0	0
+C	발악	足掻く	Rampage	掙扎	最後一搏	BattleKeywords,Bufs	false	19	0	0
+C	발톱	足爪	Claw	爪牙		ScenarioModelCodes	false	41	1	1
+C	발화	発火	Ignition	引燃		Passives	false	6	0	0
+C	밧줄	縄	Rope	繩		RPGSystem/rpg	false	22	0	0
+C	방랑	放浪	Drifter	流浪		Passives	false	11	0	0
+C	방어	防御	Guard	防禦	防禦；防禦；持盾猛擊	Skills	false	1093	2	2
+C	방호	防護	Shelter	防護	防護	Skills	false	3	0	0
+C	배회	徘徊	Wandering	徘徊		BattleKeywords,Bufs	false	18	0	0
+C	백화	白化	Pallidification	白化		Passives	true	513	8	8
+C	버림	捨てる	Discard	丟棄		BattleKeywords,Bufs	false	425	17	14
+C	범작	凡作	Average Artwork	凡作		EGOgift	false	4	0	0
+C	베기	斬る	Swipe	揮砍	揮砍；揮砍	Skills	false	11	0	0
+C	보시	布施	Dāna	佈施		Skills	false	77	0	0
+C	보옥	宝玉	Baoyu, the Precious Jade	寶玉		Enemies	false	180	2	2
+C	보좌	補佐	Attending the Divine	輔佐		BattleKeywords,Bufs	false	17	0	0
+C	복수	復讐	Revenge	復仇		Bufs	false	67	0	0
+C	부동	不動	Unbending	不動		EGOgift	false	3	0	0
+C	부식	腐食	Corrosive Disintegration	腐蝕		Skills	false	13	0	0
+C	부자	扶刺	Aiding Stab	扶刺		Passives	false	39	0	0
+C	부하	負荷	Load	負荷		BattleKeywords,Bufs	false	95	5	5
+C	부활	復活	Resurrect	復活		Bufs	false	48	0	0
+C	분석	分析	Analytic Eye	分析	分析	Passives	false	65	0	0
+C	분열	分裂	Inner Schism	分裂	分裂	Bufs,BattleKeywords	false	18	0	0
+C	분출	噴出	Discharge	噴發		Skills	false	9	0	0
+C	분해	分解	Dismantle	分解		Skills	false	15	0	0
+C	불상	仏像	Buddha Mūrti	佛像		Enemies	false	11	1	1
+C	불순	不順	Impurity	不潔		BattleKeywords,Bufs	false	23	0	0
+C	불신	不信	Distrust	懷疑猜忌	猜忌	Skills	false	26	0	0
+C	불안	不安	Anxiety	不安		Passives	false	235	0	0
+C	비나	ビナー	Binah	Binah		Announcer	false	2	0	0
+C	비난	非難	Outlash	遷怒		BattleKeywords,Bufs	false	7	0	0
+C	비탄	悲嘆	Angst	哀嘆		AttributeText	false	8	0	0
+C	빨대	ストロー	Straw	吸管		RPGSystem/rpg	false	6	0	0
+C	뿌리	根	Roots	根部		Enemies	false	72	6	6
+C	사람	人間	Person	人類	人	Enemies	false	2291	3	3
+C	사사	師事	Bestow	指點		Passives	false	78	0	0
+C	사심	邪心	Heart of Evil	邪心		BattleKeywords,Bufs	false	42	0	0
+C	사자			獅		ScenarioModelCodes	false	10	0	0
+C	살수	撒水	Water Jet	灑水	殺手	Skills,Passives	false	109	1	0
+C	상실	喪失	Bereavement	喪失		Bufs	false	19	0	0
+C	상이			箱李		ScenarioModelCodes	false	11	0	0
+C	상처	傷	Open Wound	傷口		BattleKeywords,Bufs	false	172	4	4
+C	새장	鳥かご	Birdcage	鳥籠		RPGSystem/rpg	false	15	0	0
+C	생명	生命	Life	生命		Passive	false	120	11	9
+C	선물	プレゼント	Gift	禮物		EGOgift	false	183	9	8
+C	설법	説法	Expound Sutras	闡經		Skills	false	2	0	0
+C	섭취	摂取	Consumption	攝取		RPGSystem/rpg	false	39	0	0
+C	성장	成長	Growing	生長	生長	BattleKeywords,Bufs	false	105	3	2
+C	셔터			鐵捲門		ScenarioModelCodes	false	3	0	0
+C	소냐	ソーニャ		索尼亞		ScenarioModelCodes	false	36	0	0
+C	소화	消化	Churning	消化		Skills	false	17	0	0
+C	속사	速射	Rapid Fire	速射		Skills	false	5	0	0
+C	수복	修復	Bhaishajya	修復	修復	Passives	false	27	0	0
+C	수작	秀作	Exquisite Artwork	佳作		EGOgift	false	12	1	1
+C	수호	守護	Ward	保護		Skills	false	13	0	0
+C	수회	秀回	Adept Evasion	秀回		Skills	false	1	0	0
+C	순수	純粋	Purity	純粹		BattleKeywords,Bufs	false	75	2	2
+C	순찰	巡察	Patrolling	地區巡查		Skills	false	14	1	0
+C	술래	おに	"It"	鬼		BattleKeywords,Bufs	false	10	0	0
+C	술통	酒樽	Wine Barrel	酒桶		Enemies	false	6	0	0
+C	스미			斯米		ScenarioModelCodes	false	9	0	0
+C	슬픔	哀しみ	Dejection	悲傷		Bufs	false	77	0	0
+C	습격	襲撃	The Raid	襲擊		UserTicket	false	119	0	0
+C	승기	勝機	Momentum	勝機		BattleKeywords,Bufs	false	10	0	0
+C	시기	猜忌	Jealousness	猜疑		Passives	false	79	0	0
+C	시동	始動	Revving Up	始動		Skills	false	10	0	0
+C	시선	視線	Gaze	視線		BattleKeywords	false	416	18	18
+C	시술	施術	Surgery	手術		BattleKeywords,Bufs	false	99	6	6
+C	시작	開始	Beginning	開始		Passive	false	3712	6	0
+C	시체	死体	Corpse	屍體		KeywordDictionary	false	262	1	0
+C	식탐	食い意地	Gluttony	貪食		Passive,Skills	false	2	0	0
+C	심장	心臓	Heart	心臟		Enemies	false	228	21	14
+C	아야			阿雅		ScenarioModelCodes	false	18	0	0
+C	악몽	悪夢	Nightmare	噩夢		Passives	false	43	4	2
+C	안식	安息	Rest	安息		EGOgift	false	37	0	0
+C	알레	アレ	Allez	來吧		Skills	false	46	1	1
+C	암수	暗手	Deception	暗算		BattleKeywords,Bufs	false	1	0	0
+C	압도	圧倒	Overwhelm	壓制	威壓；無措；無措	Skills,Bufs	false	19	0	0
+C	압수	押収	Confiscation	沒收		Skills	false	7	0	0
+C	앙심	復讐心	Grudge	復仇決意		Passives	false	1	0	0
+C	앰버	アンバー	Amber	琥珀		BattleKeywords,Bufs	false	1	0	0
+C	약자	弱者	The Weak	弱者		BattleKeywords,Bufs	false	6	0	0
+C	억제	抑制	Restraint	抑制		Skills	false	15	0	0
+C	언쇼			恩肖		ScenarioModelCodes	false	7	0	0
+C	얼굴	顔	Face	面部		Enemies	false	398	1	0
+C	엄호	援護	Cover	掩護		Skills	false	7	0	0
+C	에피			埃菲		ScenarioModelCodes	false	52	0	0
+C	여정	旅路	The Adventure	旅程		Passives	false	67	0	0
+C	연격	連撃	Des Coups	連擊	連擊	Skills	false	2	0	0
+C	연계	連携	Seconded Offensive	聯手		Skills	true	22	2	2
+C	연골	軟骨	Cartilage	軟骨		EGOgift,RPGSystem/rpg	false	2	0	0
+C	연약	軟弱	Delicateness	易碎		BattleKeywords,Bufs	false	14	1	1
+C	열기	熱気	Frenzy	熱氣		Passives	false	57	0	0
+C	열선	熱線	Thermal Blades	熱線		BattleKeywords,Bufs	false	20	0	0
+C	영감	着想	Spark of Inspiration	靈感		BattleKeywords,Bufs	false	38	0	0
+C	예술	芸術	Art	藝術		Passive	false	204	7	7
+C	예열	予熱	Preheat	預熱		Skills	false	2	0	0
+C	오기	傲気	Vying Spirit	傲氣		Passive,Passives	false	60	0	0
+C	오물	汚物	Contamination	穢物		BattleKeywords,Bufs	false	19	0	0
+C	오일	オイル	Oil	油		RPGSystem/rpg	false	2	0	0
+C	올가			奧爾佳		ScenarioModelCodes	false	32	0	0
+C	왼손	左手	Left Hand	左手		Enemies	false	15	0	0
+C	요란	揺乱	Chaotic Turmoil	騷亂		Skills	false	32	0	0
+C	우레	雷鳴	Thundercrack	雷鳴		BattleKeywords,Bufs	false	5	0	0
+C	우위	優位	Superiority	優勢		Passives	false	8	0	0
+C	울분	鬱憤	Angst	鬱憤		BattleKeywords,Bufs	false	5	0	0
+C	원망	恨み	Resentment	怨恨		BattleKeywords,Bufs	false	90	6	0
+C	원한	怨恨	Resentment	怨恨	仇怨	BattleKeywords	false	130	2	2
+C	위압	威圧	Domineer	威嚴		Passives,Skills	false	11	0	0
+C	위축	萎縮	Atrophied	畏縮		Bufs	false	2	0	0
+C	유체	幼体	Larva	幼蟲		RPGSystem/rpg	true	45	3	3
+C	유희	ゆうぎ	Entewtainment	玩四不工	玩世不恭	Passives	false	13	0	0
+C	은혜	恩義	Grace	恩義		Passives	false	39	0	0
+C	응사	応射	Return Fire	火力反擊		Skills	false	1	0	0
+C	응수	応酬	Parry	回應		Skills	false	5	0	0
+C	응원	おーえん	Support	吶罕住威	吶喊助威	Passives	false	26	0	0
+C	응징	成敗	Retribution	懲戒		Passives	false	9	0	0
+C	의문	疑問	Doubt	疑問		Passive	false	112	5	5
+C	의사	医師	Doctor	醫生		Passive	false	58	0	0
+C	이빨	歯	Teeth	牙齒		Passive	false	37	2	2
+C	이상	イサン	Yi Sang	李箱	李箱；李箱	Announcer,ScenarioModelCodes	false	5071	309	307
+C	이해	理解	Understanding	理解		BattleKeywords,Bufs	false	525	7	7
+C	익명	匿名	Anonymous	匿名		ScenarioModelCodes	false	7	0	0
+C	인지	認知	Perception	認知		Skills	false	70	0	0
+C	인형	人形	Stuffed Toy	布偶		Enemies	false	116	1	1
+C	자루	袋	Sack	袋子		Passives	false	21	0	0
+C	자비	慈悲	Mercy	慈悲		Skills	false	33	2	2
+C	자살	自殺	Suicidal	自盡		BattleKeywords,Bufs	false	24	0	0
+C	잔영	残影	Phantom Trace	殘影		BattleKeywords,Bufs	false	6	0	0
+C	장관	壮観	Sublimity	壯觀		EGOgift	false	5	0	0
+C	장치	装置	Device	裝置		Enemies	false	165	1	1
+C	재단	裁断	Tailoring	裁剪		Passives	false	37	0	0
+C	재생	再生	Regenerate	再生		BattleKeywords,Bufs	false	158	0	0
+C	저격	狙撃	Snipe	遠程狙殺		Passives	false	15	0	0
+C	저지	阻止	Blockade	阻截		Skills	false	50	0	0
+C	적뢰	赤雷	Red Bolts	赤色閃電		Skills	false	1	0	0
+C	적의	敵意	Antagonism	敵意		Passives	false	338	0	0
+C	적출	摘出	Extraction	截除		Skills	false	61	0	0
+C	전화	伝火	Spread Flame	傳遞火焰		Passives	false	24	0	0
+C	절경	絶景	Resplendence	絕景		EGOgift	false	3	0	0
+C	절단	切断	Rip	撕裂		Skills	false	33	1	1
+C	절명	絶命	Liferender	絕命		BattleKeywords,Bufs	false	5	0	0
+C	절박	切迫	Desperation	迫切		Passives	false	32	0	0
+C	정돈	整頓	Cleaning	整頓		Passives	false	31	0	0
+C	정리	整理	Organizing	整理		Passives	false	430	0	0
+C	정지	停止	Stillness	停止	止步；靜止；止步	BattleKeywords,Skills	false	50	2	2
+C	정화	浄化	Purify	淨化		Skills	false	44	0	0
+C	제압	制圧	Suppress	鎮壓	制服；鎮壓；鎮壓	Skills	false	296	2	1
+C	조명	照明	The Lights	照明		RPGSystem/rpg	false	177	0	0
+C	존명	尊命	Exalted Command	尊之命		BattleKeywords,Bufs	false	3	0	0
+C	주스	ジュース	Juice	果汁		RPGSystem/rpg	false	2	0	0
+C	주시	注視	Gaze	凝視		BattleKeywords,Bufs	false	124	0	0
+C	중계	中継	Relay	轉播		Passives	false	3	0	0
+C	증기	蒸気	Vapour	蒸氣噴發		Skills	false	24	0	0
+C	지지	支持	Backing	援護		Passives	false	30	0	0
+C	지혈	止血	Hemostasis	止血		Skills	false	8	0	0
+C	지휘	指揮	Order	戰術指揮		Skills	false	176	0	0
+C	직감	直感	Intuition	直覺		Skills	false	30	0	0
+C	진압	鎮圧	Subdue	鎮壓	鎮壓	Skills	false	8	0	0
+C	집결	集結	Congregate	集結		Skills	false	19	0	0
+C	집념	執念	Doggedness	執念	執念；執念	Passives	false	19	0	0
+C	집중	集中	Concentration	心神凝聚	集中精神	Skills,Passives	false	403	1	1
+C	집착	執着	Obsession	執念		Passive	false	55	1	1
+C	집행	執行	Pursuance	執行		Egos,Skills	false	70	0	0
+C	징벌	懲罰	Divine Retribution	懲罰		Skills	false	4	0	0
+C	째깍	チクタク	Tick	滴答		Skills	false	82	0	0
+C	찍기	突く	Thwack	刺擊		Skills	false	2	0	0
+C	착화	着火	Ignition	點火	著火	Skills	false	1	0	0
+C	참관	斬貫	Slice then Stab	斬葉穿眉		Skills	false	8	0	0
+C	참수	斬首	Beheading	斬首		Skills	false	3	0	0
+C	채색	彩色	Coloring	上色		Skills	false	1	0	0
+C	처단	処断	Slay	處決	處決	Skills	false	12	0	0
+C	처형	処刑	Executor	處決		Passives	false	36	0	0
+C	척살	刺殺	Perforating Kill	刺殺		Skills	false	1	0	0
+C	초격	初撃	Startling Strike	先發制人		Skills	false	1	0	0
+C	촉진	促進	Facilitate	助長		Skills	false	3	0	0
+C	추격	追撃	Pursuit	追擊		Skills	false	8	0	0
+C	추모	追慕	Remembrance	追慕	追慕	BattleKeywords,Bufs	false	8	0	0
+C	추억	追憶	Reminiscence	追憶		EGOgift	false	40	0	0
+C	추위	寒気	Coldness	寒氣		Passive	false	21	0	0
+C	추적	追跡	Track	追跡		Skills	false	25	0	0
+C	출가	出家	Departure	出家		Passives	false	13	0	0
+C	치기	打つ	Strike	打擊		Skills	false	15	0	0
+C	침묵	沈黙	Silence	沉默		Passive	false	108	1	0
+C	칼춤	剣舞	Blade Dance	劍舞		Passives,Skills	false	2	0	0
+C	쾌감	快感	Thrill	快感		EGOgift	false	2	0	0
+C	쾌검	快剣	Swiftblade	快劍		Passives	false	1	0	0
+C	쾌도	快刀	Blinkblade	快刀		Passives	false	13	0	0
+C	키이	キイ	Kihh	嘰咿		Skills	false	2	0	0
+C	키익	キイッ	Ksssh	嘰		Skills	false	1	0	0
+C	탄닌	タンニン	Tannin	鞣質		RPGSystem/rpg	false	1	0	0
+C	탈진	疲労困憊	Exhausted	疲勞		BattleKeywords,Bufs	false	4	0	0
+C	태동	胎動	Quickening of the Unborn	胎動		Passives	false	2	0	0
+C	태산	泰山	Great Mountain	堅如泰山	安若泰山	BattleKeywords,Bufs	false	1	0	0
+C	투계	闘鶏	Gamefowl	鬥雞		Passives	false	39	0	0
+C	투구	兜	Topfhelm	鋼盔		EGOgift	false	29	0	0
+C	투쟁	闘争	Strife	鬥爭		Passives	false	6	0	0
+C	파괴	破壊	Destruction	破壞		Skills	false	582	0	0
+C	파문	波紋	Ripple	漣漪		Passive	false	2	0	0
+C	판사	裁判官	Judge	法官		ScenarioModelCodes	false	4	0	0
+C	편견	偏見	Prejudice	偏見		EGOgift	false	7	0	0
+C	평등	平等	Equalizer	平等		EGOgift	false	11	0	0
+C	포로	捕虜	Prisoner	俘虜		ScenarioModelCodes	false	8	0	0
+C	포식	捕食	Predation	捕食	捕食	BattleKeywords,Bufs	false	22	0	0
+C	포효	咆哮	Roar	咆哮		Passive	false	7	0	0
+C	폭식	暴食	Voracious Overindulgence	貪食		Passives	false	4	0	0
+C	표범			豹		ScenarioModelCodes	false	2	0	0
+C	표식	表号	Marked	標識	標記	BattleKeywords,Bufs	false	60	5	5
+C	표적	標的	Marked	標記		BattleKeywords,Bufs	false	20	1	1
+C	피뢰	避雷	Lightning Rod	落雷牽引		Skills	false	3	0	0
+C	핍박	迫害	Persecution	迫害		BattleKeywords,Bufs	false	11	0	0
+C	한심	呆れた	Mediocre	無能		Skills	false	32	0	0
+C	한울	ハンウル	Han-ul	韓蔚		ScenarioModelCodes	false	1	0	0
+C	해체	解体	Anatomize	解體		Skills	false	46	0	0
+C	햇살	陽射し	Sunshine	陽光		BattleKeywords	false	90	0	0
+C	허기	餓え	Hunger	飢餓		Passives	false	57	1	1
+C	협객	遊侠	Loyal Warrior	俠客	俠客	Passives,Passive	false	1	0	0
+C	호령	号令	Commanding Cry	號令		BattleKeywords,Bufs	false	2	0	0
+C	호위	護衛	Lordsguard	護衛	護衛	Skills,BattleKeywords	false	77	2	2
+C	후회	後悔	Regret	悔恨	悔恨交加；後悔	Skills,Egos	false	81	2	2
+C	휴식	休息	Respite	喘息	休息	Skills,Passives	false	113	5	5
+C	흡입	吸入	Inhaling	吸血		Bufs	false	8	0	0
+C	흡혈	吸血	Bloodsucking	吸血		Passives	false	2	0	0
+C	흥분	興奮	Fervor	狂熱	狂熱	BattleKeywords,Bufs	false	41	0	0
+C	희열	喜悦	Ecstatic	狂喜		BattleKeywords,Bufs	false	12	1	1
+C	흰색	白	White	瘋狂		SkillTag	false	13	0	0
+C	힘내	頑張って	Perk Up	加油		Skills	false	31	3	3
+D	각주	刻呪	Cursewrit	刻咒		Skills	false	0	0	0
+D	검궤	剣軌	Blade Arc	劍跡		Skills	false	0	0	0
+D	게판	蟹バリズム	A Crab-eat-crab World	自相蟹肉		Passives	false	0	0	0
+D	격세	撃勢	Striker’s Stance	攻擊架勢		Skills	false	0	0	0
+D	격화	激火	Intense Blaze	烈火		Passives	false	0	0	0
+D	경작	耕作	Cultivate	耕作		Skills	false	0	0	0
+D	고곡	ゴゴッ	Bwoghkh	咯咯		Skills	false	0	0	0
+D	고초	苦難	Hardship	苦難		EGOgift	false	0	0	0
+D	고투	苦闘	Struggle	苦戰		Passives	false	0	0	0
+D	관짤	かんさちゅ	Keen Obsewashun	觀茶		Passives	false	0	0	0
+D	광염	狂炎	Mad Flame	狂炎		Passives	false	0	0	0
+D	광전	光電	Photoelectricity	光電		BattleKeywords,Bufs	false	0	0	0
+D	극검	極剣	Extreme Edge	極意之劍		Skills	false	0	0	0
+D	깍오	かくご	Pwuckinesh	決悟	決悟	Passives	false	0	0	0
+D	꼬곡	コゴッ	Khgwok	咕咯		Skills	false	0	0	0
+D	꾸엉	ぐぇん	Croohoo	呱呱		Skills	false	0	0	0
+D	꾸옥	クウッ	Kwogh	咕嗚		Skills	false	0	0	0
+D	끄긱	クギッ	Screecoo!	咕嘰		Skills	false	0	0	0
+D	낙주	落酒	Waterfall	落酒		Skills	false	0	0	0
+D	난격	乱撃	Fluttering Havoc	亂擊		Skills	false	0	0	0
+D	내화	耐火	Fireproof	耐火		Passives	false	0	0	0
+D	냠냠	もぐもぐ	Nom Nom	嚼嚼		Skills	false	0	0	0
+D	노획	虜獲	Looting	劫掠		Skills	false	0	0	0
+D	누전	漏電	Power Leakage	漏電		Passives	false	0	0	0
+D	단각	丹脚	Red Kick	丹腳		Skills	false	0	0	0
+D	단격	単撃	Sole Strike	單段斬擊		Skills	false	0	0	0
+D	단악	断悪	Split Evil	斷惡		Passives	false	0	0	0
+D	단야	鍛冶	Temper and Cast	鍛冶		Skills	false	0	0	0
+D	닭통	チキンバケツ	Chicken Bucket	炸雞桶		Enemies	false	0	0	0
+D	덧댐	当て布	Gusset	襯料		Skills	false	0	0	0
+D	도신	刀身	God of Gamblers	賭神		Passives	false	0	0	0
+D	동티	祟り	Burial Curse	作祟		EGOgift	false	0	0	0
+D	등압	等圧	Constant Voltage	恆定電壓		Skills	false	0	0	0
+D	디깅	ディギング	Digging	挖掘		Passives	false	0	0	0
+D	딴악	だんあきゅ	Spwit Ewil	段惡		Passives	false	0	0	0
+D	뚝심	馬鹿力	Stubbornness	固執己見		Passives	false	0	0	0
+D	뜰채	すくい網	Scoop Net	撈網		RPGSystem/rpg	false	0	0	0
+D	루비	ルビー	Ruby	紅寶石		BattleKeywords,Bufs	false	0	0	0
+D	맹습	猛襲	Fierce Assault	猛烈攻勢		Skills	false	0	0	0
+D	묘화	描画	Pointillism	描畫		Skills	false	0	0	0
+D	반축	反蹴	Reversal Kick	返蹴		Skills	false	0	0	0
+D	발경	発勁	Fa Jin	發勁	猛勁斬擊；發勁	Skills	false	0	0	0
+D	본봉	本縫い	Chainstitch	車縫		Skills	false	0	0	0
+D	분함	悔しさ	Agitated	憤怒		Bufs	false	0	0	0
+D	불굴	不屈	Unrelenting	不屈		Passives	false	0	0	0
+D	불티	火の粉	Ember	火星		Passive	false	0	0	0
+D	비검	飛剣	Flying Sword	飛劍刺殺		Skills	false	0	0	0
+D	빨악	あがくゅ	Las-ditch Stwuggle	爭炸		Passives	false	0	0	0
+D	뿐석	ぶんしぇき	Anawytic Ewe	分西		Passives	false	0	0	0
+D	사섬	巳閃	Serpent Glint	巳閃		Skills	false	0	0	0
+D	살주	殺主	Overthrow	弒主		Skills	false	0	0	0
+D	석좌	石座	Stone Seat	石頭底座		Enemies	false	0	0	0
+D	선풍	旋風	Whirlwind	旋風		Skills	false	0	0	0
+D	선화	線画	Line Art	線稿		Skills	false	0	0	0
+D	섬격	閃撃	Flashing Strike	閃擊戰術		Skills	false	0	0	0
+D	세법	勢法	Rending Arts	劍勢		Skills	false	0	0	0
+D	소훼	焼燬	Immolation	焚燒		Skills	false	0	0	0
+D	순보	瞬歩	Blinkstep	瞬步		Skills	false	0	0	0
+D	암격	暗撃	Umbra Strike	暗襲		Skills	false	0	0	0
+D	암약	暗躍	Shadowlurking	暗中活動		EGOgift	false	0	0	0
+D	암완	暗腕	Shadow Arm	影臂		BattleKeywords,Bufs	false	0	0	0
+D	앙씸	ふくちゅうしん	Gwudge	付仇決一		Passives	false	0	0	0
+D	약진	躍進	Charge Forth	躍進		Passives	false	0	0	0
+D	양단	両断	Divide in Two	一分為二		Passives	false	0	0	0
+D	염반	炎反	Flame Counter	炎反		Skills	false	0	0	0
+D	염재	染材	Dyestuff	染材		RPGSystem/rpg	false	0	0	0
+D	염절	炎絶	Flame Cleave	炎絕		Skills	false	0	0	0
+D	염참	炎斬	Flame Hew	炎斬		Skills	false	0	0	0
+D	영속	永続	Everlasting	永恆		Skills,Egos	false	0	0	0
+D	유열	愉悦	Gaiety	愉悅		Passives	false	0	0	0
+D	유흥	遊興	Júbilo Hedonista	隨興遊樂		Passives	false	0	0	0
+D	읍루	泣涙	Crying Tears	泣淚		Passive	false	0	0	0
+D	이격	双撃	Dual Strike	二連斬擊		Skills	false	0	0	0
+D	임전	臨戦	Battle Ready	刀戎接刃	未雨綢繆	Passives,BattleKeywords	false	0	0	0
+D	입춘	立春	Spring's Advent	立春		Passives	false	0	0	0
+D	자법	刺法	Acupuncture	穿刺		Skills	false	0	0	0
+D	자해	自傷	Compulsion	自殘		BattleKeywords,Bufs	false	0	0	0
+D	작렬	炸裂	Explosive Blast	爆裂打擊		Skills	false	0	0	0
+D	잔열	残熱	Residual Heat	餘熱		Passives	false	0	0	0
+D	잔화	残り火	Embers	餘火		Passives	false	0	0	0
+D	적봉	赤鳳	Crimson Phoenix	赤鳳		Skills	false	0	0	0
+D	절동	切動	Paralyzer	止動		Skills	false	0	0	0
+D	정각	定刻	'O Clock	準點		Passives	false	0	0	0
+D	조망	眺望	Viewing the Tableau	眺望		BattleKeywords	false	0	0	0
+D	종혈	凝血	Clotting	血液凝結		Skills	false	0	0	0
+D	진각	震脚	Stalwart Stance	泰山震腳		Skills	false	0	0	0
+D	진혼	鎮魂	Soothe the Dead	鎮魂		EGOgift	false	0	0	0
+D	쩌형	ちょけい	Executewor	楚決		Passives	false	0	0	0
+D	쩝쩝	くちゃくちゃ	Munch Munch	猛嚼猛嚼		Skills	false	0	0	0
+D	참선	禅定	Dhyāna	禪那		BattleKeywords,Bufs	false	0	0	0
+D	천공	穿空	Skypiercer	穿空		Skills	false	0	0	0
+D	총상	銃創	Gunshot Wound	槍傷		BattleKeywords,Bufs	false	0	0	0
+D	취고	酔靠	Intoxicated Leaning	醉靠		Skills	false	0	0	0
+D	치성	致誠	Devotion	虔誠		EGOgift	false	0	0	0
+D	쾌격	快撃	Feather Strike	迅擊		Skills	false	0	0	0
+D	큰입	大口	Maw	大嘴		Enemies	false	0	0	0
+D	키긱	キキッ	Knnh	嘰嘰		Skills	false	0	0	0
+D	탁마	琢磨	Cultivation	琢磨		EGOgift	false	0	0	0
+D	투창	投槍	Javelin	標槍		Skills	false	0	0	0
+D	파종	播種	Dissemination	播種		Skills	false	0	0	0
+D	팡트	フォント	Fente	長刺		Skills	false	0	0	0
+D	편광	偏光	Polarization	偏振光		EGOgift	true	0	0	0
+D	표각	標刻	Etching Strike	鐫刻		Skills	false	0	0	0
+D	혈갑	血甲	Armadura de Sangre	血甲		Passives	false	0	0	0
+D	혈점	血点	Bloody Point	血點		Passives	false	0	0	0
+D	혈희	血喜	Sanguine Joy	血喜		Skills	false	0	0	0
+D	화전	火伝	Flame Spread	火焰傳遞		Passives	false	0	0	0
+D	환봉	環縫い	Lockstitch	鎖鏈縫		Skills	false	0	0	0
+D	회모	懐慕	Longing	思慕		BattleKeywords,Bufs	false	0	0	0
+D	후멸	朽滅	Rotting Annihilation	朽滅		Skills	false	0	0	0
+D	흑염	黒炎	Dark Flame	黑焰		BattleKeywords,Bufs	false	0	0	0
+D	흡조	吸找	Siphoning Fulfillment	吸找		Passives	false	0	0	0
