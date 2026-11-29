@@ -6941,6 +6941,15 @@
   category: [city]
   notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 400 處當名稱用（EN 在句中寫出名稱），其中 394 處已用此譯名。2026-11-29
 
+- kr: 홍루
+  jp: ホンル
+  en: Hong Lu
+  zh: 紅露
+  status: approved
+  category: [city]
+  files: ["StoryData/P10613.json", "PersonalityVoiceDlg/Voice_Honglu_Monarch_10613.json", "PersonalityVoiceDlg/Voice_Yisang_Blackwater_10114.json"]
+  notes: 人格「鴻園君主 鴻璐」（10613）的劇情與語音，以及提到他的「黑獸 - 午 筆頭 李箱」（10114）語音：KR 寫「홍루(紅露)」，以「紅露」雙關，現行譯文這三個檔的 홍루 都寫「紅露」（11 個單位，0 個寫「鴻璐」），照用。其他檔照上一條寫「鴻璐」（研究報告 14-short-names.md）。2026-11-29
+
 - kr: 홍원
   jp: 鴻園
   en: Hongyuan
