@@ -171,6 +171,58 @@
   - 沒有動、無法用靜態資料確認的：`EGOgift_tktRe` 三個等級的「獲得時間租賃時額外再獲得1層」（KR「1 추가로 얻음」、EN「when gaining a Stack of it」），飾品效果寫在程式裡，靜態資料看不出加的是哪一種數字。
 - 選項 A 要改的是前 7 個的 74 處，加上這些狀態自己說明裡的「強度」；選項 B 要改的是漆黑之神的加護、餘火、愛/正義的 9 處，加上時間租賃類說明裡把第一個數字寫成「層」的地方。
 
+### 同一個狀態的第一個數字，不同地方叫法不同（2026-11-30）
+
+以 `tw` 的 `raw-20261126` 建置加上 2026-11-28、11-29 合併的人工調整為準，逐一看每個狀態自己的說明（`Bufs*`、`BattleKeywords*`）和其他文字（技能、被動、飾品等）怎麼稱呼第一個數字。譯文都還沒改，要等選項 A／B 決定。
+
+**「層數＋回數」19 個的現況**（詳細框第一列顯示「層數」）：
+
+| 狀態 | 自己的說明 | 其他文字 | 判斷 |
+|---|---|---|---|
+| 煙氣、光牌、蝶、龍血、玫瑰之楔、生蝶．亡蝶、第四根火柴 | 強度 | 強度 | 一致（B） |
+| 黑水窪、岡格尼爾共鳴、猛虎標彈 | 強度 | 沒有提到數字 | 一致（B） |
+| 時間租賃、T公司的時間租賃、時間延付 | 層（「本效果層數增加1層」，KR 위력） | 只提到回數 | 一致（A） |
+| **餘火**、**漆黑之神的加護**、**愛/正義** | 強度 | 層 | **同一個狀態兩種叫法** |
+| `CanvasA`、`CompletedCanvasA`、`ArtworkBodyArt01` | 語言包沒有 | — | — |
+
+**同一個狀態兩種叫法，逐個**：
+
+1. **餘火** `FaustFlameMothEmber`（`CountableBuff`，層數上限 3、回數上限 6）
+   - 自己的說明（`Bufs.json` 574、`BattleKeywords.json` 490）：「最大強度：3」「使本效果強度減少1級」「若本效果強度不低於1級」。KR「최대 위력」「잔불 위력」，EN「Max Potency」。
+   - 浮士德 E.G.O 技能（`Skills_Ego_Personality-02`）：第 10 項 3 個等級「對所有攻擊目標施加1層 [FaustFlameMothEmber]」；第 11 項 3 個等級「對隨機目標施加總計3層（第 3 級 6層）的 [FaustFlameMothEmber]（…已帶有最大層數的目標除外）」，EN 寫「maximum [FaustFlameMothEmber] Potency」。
+   - 靜態資料：這兩個效果給的都是第一個數字（`stack` 1、3、6，`turn` 0），不是回數誤譯。
+2. **漆黑之神的加護** `NoirShieldUp`（`CountableBuff`，層數上限 999）
+   - 自己的說明（`Bufs-a1c10p2`、`BattleKeywords-a1c10p2`）：「強度最大值：999」「使部位獲得等同於本效果強度的護盾」「相應使本效果強度減少」。KR「위력 최댓값」「수치」，EN「Max Potency」「equal to Stack」「Lose Stack」。
+   - 異想體技能（`Skills_Abnormality-a1c10p2` 35～37）：「使自身獲得999層」「使自身減少150層」「自身每帶有100層」「自身每帶有200層」。KR 沒寫名稱。
+   - 靜態資料：`stack` 999（回數 2）、150、100、200，都是第一個數字。
+3. **愛/正義** `PowerOfLoveAndJustice`（`CountableBuff`）
+   - 自己的說明（`Bufs-walpu6`）：「每帶有1層本效果強度」——一句裡兩種都有。KR「위력 당」，EN「For every Stack」。
+   - 支援被動（`Passives_Assist-walpu6` 3）：「使自身獲得1層 [PowerOfLoveAndJustice]」「[PowerOfLoveAndJustice] 層數不低於3層」，KR 明寫「위력을 1 얻음」「위력이 3이면」，EN「Potency」。
+   - 支援技能（`Skills_Assist-walpu6` 0、1）的「10回」是回數，正確。
+
+**「只有層數」的狀態也有一個**：
+
+4. **染紗** `ThreadDye`（只有層數，上限 3）
+   - 自己的說明（`Bufs-a1c10p2`）：「下回合對自身施加等同於本效果強度的束縛，隨後本效果減少1層」——同一句裡兩種都有。KR「위력 만큼」「1 감소」，EN「equal to Potency」「lose 1 Stack」。
+   - 異想體技能（`Skills_Abnormality-a1c10p2` 21～23）：「施加1層」「施加3層」5 處。
+   - 異想體被動（`Passives_Abnormality-a1c10p2` 10）：「…增加等同於 [ThreadDye] 強度的數值」，KR「위력」、EN「Potency」（11-28 因官方三語都寫위력而沒改）。
+   - 遊戲的詳細框顯示「層數」；官方三語自己就混用 위력 與 스택。
+
+**另外發現：震顫變體把「回數」寫成「層」**（這不是 A／B 的問題，是誤譯）：
+
+震顫的特殊變體是罪孽類（強度＋回數），說明裡的「턴 종료 후 횟수 1 감소」（回合結束後回數減 1，EN「reduce the Count by 1」）譯成了「本效果的層數減少1層」；有的「진동 위력 및 횟수」（強度與回數）譯成「強度與層數」。
+
+| 狀態 | 位置 | 譯文 | KR |
+|---|---|---|---|
+| 震顫 - 大量出血 `VibrationBleeding` | `Bufs.json` 480、`BattleKeywords.json` 404 | 「本效果的層數減少1層」「本效果強度與層數的增減」 | 횟수 1 감소、진동 위력 및 횟수 |
+| 震顫 - 裂痕 `VibrationCrack` | `BattleKeywords.json` 264 | 「本效果的層數減少1層」「本效果強度與層數的增減」 | 同上 |
+| 震顫 - 永恆 `VibrationContinue` | `Bufs.json` 343、`BattleKeywords.json` 273 | 「本效果的層數減少1層」 | 횟수 1 감소 |
+| 震顫 - 迴響 `VibrationEcho` | `Bufs.json` 341、`BattleKeywords.json` 271 | 「本效果的層數減少1層」 | 횟수 1 감소 |
+| 震顫 - 分配 `VibrationDistribution` | `BattleKeywords-tkt.json` 2 | 「本效果的層數減少1回」 | 횟수 1 감소 |
+
+共 9 個單位。依據明確（KR 횟수、EN Count、詳細框顯示回數），但照使用者指示先不改。
+
+
 ## 6. 還不知道的事
 
 1. **46 個 id 靜態資料沒有**：30 個只存在於語言包、不在狀態 id 清單裡（不是實際的狀態），16 個是舊的狀態 id 但靜態資料沒有（`FavorBuff*ForUI`、`DeliciousSauce` 等）。推定不會出現在詳細框。這版新增的 24 個狀態都已在 11-26 的靜態資料裡分類：`BurningMatch` 是層數＋回數，其餘 23 個（`RougeGreg*`、`Rule*`、`*Joesu`、`SweeperSchema`、`InkwashShadow_*` 等）只有層數。
