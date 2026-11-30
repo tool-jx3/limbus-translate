@@ -1,0 +1,84 @@
+- key: Bufs.json|/dataList/480/desc
+  raw: raw-20261126
+  kr_sha: 4c57e96c26b9d9141cac6272530ca93083a8388a01468b62d6effafedf34cb92
+  zh: |-
+    - 被震顫引爆 時，受到(自身的震顫 強度與流血 強度之和/2)點色慾傷害，並使自身的流血 回數減少1回
+    - 受到造成震顫引爆 的攻擊時，混亂閾值前移等同於本效果強度的數值
+    - 回合結束時，本效果的回數減少1回
+    (本效果強度與回數的增減同樣受普通震顫 影響)
+  reason: 震顫變體的說明：KR「턴 종료 시／후 횟수 1 감소」「진동 위력 및 횟수」、JP「回数が1減少」「振動威力および回数」、EN「reduce the Count by 1」「Tremor Potency/Count」三語都是回數，震顫變體是罪孽類（詳細框顯示強度、回數），譯成「層數」是誤譯（研究報告 12-buff-quantities.md）。使用者同意照依據修正 2026-11-30
+  rule: guides/shared/skill-text.md
+- key: BattleKeywords.json|/dataList/404/desc
+  raw: raw-20261126
+  kr_sha: 4c57e96c26b9d9141cac6272530ca93083a8388a01468b62d6effafedf34cb92
+  zh: |-
+    - 被震顫引爆 時，受到(自身的震顫 強度與流血 強度之和/2)點色慾傷害，並使自身的流血 回數減少1回
+    - 受到造成震顫引爆 的攻擊時，混亂閾值前移等同於本效果強度的數值
+    - 回合結束時，本效果的回數減少1回
+    (本效果強度與回數的增減同樣受普通震顫 影響)
+  reason: 震顫變體的說明：KR「턴 종료 시／후 횟수 1 감소」「진동 위력 및 횟수」、JP「回数が1減少」「振動威力および回数」、EN「reduce the Count by 1」「Tremor Potency/Count」三語都是回數，震顫變體是罪孽類（詳細框顯示強度、回數），譯成「層數」是誤譯（研究報告 12-buff-quantities.md）。使用者同意照依據修正 2026-11-30
+  rule: guides/shared/skill-text.md
+- key: BattleKeywords.json|/dataList/264/desc
+  raw: raw-20261126
+  kr_sha: 6fcc21711eff328e1db454ecfd9b035bf99bc7210f0e1be4d5d3b9b647f0a219
+  zh: |-
+    - 若處於混亂時，自身的震顫 強度與回數之和不低於20，則使自身的混亂階段加深1層
+    - 該效果不能超過最大混亂階段
+
+    受到造成震顫引爆 的攻擊時，混亂閾值前移等同於本效果強度的數值
+    回合結束時，本效果的回數減少1回
+    (本效果強度與回數的增減同樣受普通震顫 影響)
+  reason: 震顫變體的說明：KR「턴 종료 시／후 횟수 1 감소」「진동 위력 및 횟수」、JP「回数が1減少」「振動威力および回数」、EN「reduce the Count by 1」「Tremor Potency/Count」三語都是回數，震顫變體是罪孽類（詳細框顯示強度、回數），譯成「層數」是誤譯（研究報告 12-buff-quantities.md）。使用者同意照依據修正 2026-11-30
+  rule: guides/shared/skill-text.md
+- key: Bufs.json|/dataList/343/desc
+  raw: raw-20261126
+  kr_sha: 1a1cbecdcc569b5718dd01629db7e80263c1822044e6875f3a190f274bfec8dd
+  zh: |-
+    - 受到造成震顫引爆 的技能或硬幣效果的攻擊時，有(自身的震顫 強度)%的機率額外震顫引爆 1次。(最多50%機率)
+    - 受到造成震顫引爆 的技能或硬幣效果的攻擊時，有(自身的震顫 回數)%的機率額外震顫引爆 1次。(最多50%機率)
+    - 受到造成震顫引爆 的攻擊時，混亂閾值前移等同於本效果強度的數值。
+    - 回合結束時，本效果的回數減少1回。
+    (本效果強度與回數的增減同樣受普通震顫 影響)
+  reason: 震顫變體的說明：KR「턴 종료 시／후 횟수 1 감소」「진동 위력 및 횟수」、JP「回数が1減少」「振動威力および回数」、EN「reduce the Count by 1」「Tremor Potency/Count」三語都是回數，震顫變體是罪孽類（詳細框顯示強度、回數），譯成「層數」是誤譯（研究報告 12-buff-quantities.md）。使用者同意照依據修正 2026-11-30
+  rule: guides/shared/skill-text.md
+- key: BattleKeywords.json|/dataList/273/desc
+  raw: raw-20261126
+  kr_sha: 1a1cbecdcc569b5718dd01629db7e80263c1822044e6875f3a190f274bfec8dd
+  zh: |-
+    - 受到造成震顫引爆 的技能或硬幣效果的攻擊時，有(自身的震顫 強度)%的機率額外震顫引爆 1次。(最多50%機率)
+    - 受到造成震顫引爆 的技能或硬幣效果的攻擊時，有(自身的震顫 回數)%的機率額外震顫引爆 1次。(最多50%機率)
+    - 受到造成震顫引爆 的攻擊時，混亂閾值前移等同於本效果強度的數值。
+    - 回合結束時，本效果的回數減少1回。
+    (本效果強度與回數的增減同樣受普通震顫 影響)
+  reason: 震顫變體的說明：KR「턴 종료 시／후 횟수 1 감소」「진동 위력 및 횟수」、JP「回数が1減少」「振動威力および回数」、EN「reduce the Count by 1」「Tremor Potency/Count」三語都是回數，震顫變體是罪孽類（詳細框顯示強度、回數），譯成「層數」是誤譯（研究報告 12-buff-quantities.md）。使用者同意照依據修正 2026-11-30
+  rule: guides/shared/skill-text.md
+- key: Bufs.json|/dataList/341/desc
+  raw: raw-20261126
+  kr_sha: eb3c43b974750da7e6c0200661994b7599cde2b897898949cdb65fb4cfbc41f1
+  zh: |-
+    - 在{1}回合內，被震顫引爆 時，受到{0}點怠惰傷害
+    - 在{1}回合內，受到造成震顫引爆 的攻擊時，混亂閾值前移{0}
+    - 回合結束時，本效果的回數減少1回
+    (本效果強度與回數的增減同樣受普通震顫 影響)
+  reason: 震顫變體的說明：KR「턴 종료 시／후 횟수 1 감소」「진동 위력 및 횟수」、JP「回数が1減少」「振動威力および回数」、EN「reduce the Count by 1」「Tremor Potency/Count」三語都是回數，震顫變體是罪孽類（詳細框顯示強度、回數），譯成「層數」是誤譯（研究報告 12-buff-quantities.md）。使用者同意照依據修正 2026-11-30
+  rule: guides/shared/skill-text.md
+- key: BattleKeywords.json|/dataList/271/desc
+  raw: raw-20261126
+  kr_sha: 2b9a31f4e03194c886698305b8347f0df38bd8ad360ee702b77dddacc96af714
+  zh: |-
+    - 被震顫引爆 時，受到等同於本效果強度的怠惰傷害。
+    - 受到造成震顫引爆 的攻擊時，混亂閾值前移等同於本效果強度的數值
+    - 回合結束時，本效果的回數減少1回
+    (本效果強度與回數的增減同樣受普通震顫 影響)
+  reason: 震顫變體的說明：KR「턴 종료 시／후 횟수 1 감소」「진동 위력 및 횟수」、JP「回数が1減少」「振動威力および回数」、EN「reduce the Count by 1」「Tremor Potency/Count」三語都是回數，震顫變體是罪孽類（詳細框顯示強度、回數），譯成「層數」是誤譯（研究報告 12-buff-quantities.md）。使用者同意照依據修正 2026-11-30
+  rule: guides/shared/skill-text.md
+- key: BattleKeywords-tkt.json|/dataList/2/desc
+  raw: raw-20261126
+  kr_sha: 9ed3f8f8fe53545b95a36a47e38d5038713cc63641e5828deef10d8891d11384
+  zh: |-
+    - 回合結束時，下回合使自身獲得(全體友方單位震顫 回數之和/友方單位存活數)層攻擊等級提升 (最多5層)
+    - 受到造成震顫引爆 的攻擊時，混亂閾值前移等同於本效果強度的數值
+    - 回合結束時，本效果的回數減少1回
+    (本效果強度與回數的增減同樣受普通震顫影響)
+  reason: 震顫變體的說明：KR「턴 종료 시／후 횟수 1 감소」「진동 위력 및 횟수」、JP「回数が1減少」「振動威力および回数」、EN「reduce the Count by 1」「Tremor Potency/Count」三語都是回數，震顫變體是罪孽類（詳細框顯示強度、回數），譯成「層數」是誤譯（研究報告 12-buff-quantities.md）。使用者同意照依據修正 2026-11-30
+  rule: guides/shared/skill-text.md
