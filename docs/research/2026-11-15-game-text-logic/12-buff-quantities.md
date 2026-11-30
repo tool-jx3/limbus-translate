@@ -217,10 +217,10 @@
 | 震顫 - 大量出血 `VibrationBleeding` | `Bufs.json` 480、`BattleKeywords.json` 404 | 「本效果的層數減少1層」「本效果強度與層數的增減」 | 횟수 1 감소、진동 위력 및 횟수 |
 | 震顫 - 裂痕 `VibrationCrack` | `BattleKeywords.json` 264 | 「本效果的層數減少1層」「本效果強度與層數的增減」 | 同上 |
 | 震顫 - 永恆 `VibrationContinue` | `Bufs.json` 343、`BattleKeywords.json` 273 | 「本效果的層數減少1層」 | 횟수 1 감소 |
-| 震顫 - 迴響 `VibrationEcho` | `Bufs.json` 341、`BattleKeywords.json` 271 | 「本效果的層數減少1層」 | 횟수 1 감소 |
+| 震顫 - 迴響 `VibrationEcho` | `Bufs.json` 341、`BattleKeywords.json` 271 | 「本效果的層數減少1層」（271 是「層數減少1回」） | 횟수 1 감소 |
 | 震顫 - 分配 `VibrationDistribution` | `BattleKeywords-tkt.json` 2 | 「本效果的層數減少1回」 | 횟수 1 감소 |
 
-共 9 個單位。依據明確（KR 횟수、EN Count、詳細框顯示回數），但照使用者指示先不改。
+共 8 個單位（2026-11-30 逐處核對更正，原寫 9）。KR「턴 종료 시／후 횟수 1 감소」「진동 위력 및 횟수」、JP「回数が1減少」「振動威力および回数」、EN「reduce the Count by 1」「Tremor Potency/Count」三語都是回數；同一份說明裡提到流血的「流血回數減少1回」譯對了，錯的只有指本效果的部分。依據明確（三語都寫回數，詳細框也顯示回數），但照使用者指示先不改。
 
 
 ## 6. 還不知道的事
