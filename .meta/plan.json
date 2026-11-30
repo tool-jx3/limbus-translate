@@ -1,7 +1,7 @@
 {
   "raw_tag": "raw-20261126",
   "prev_raw_tag": "raw-20261119",
-  "rules_commit": "cbd8b9247c838f407c24f1b996ccf8a6a71144a1",
+  "rules_commit": "2822c1950408da713e47901a900dbd38b7cd71e0",
   "changes": {
     "unchanged": 275860,
     "moved": 496,
@@ -64,7 +64,7 @@
   "reused": 0,
   "number_patched": 0,
   "adjustments": {
-    "applied": 505,
+    "applied": 513,
     "moved": [],
     "expired": []
   },
@@ -79,7 +79,7 @@
   "pending": 0,
   "name_table": {
     "raw_tag": "raw-20261126",
-    "built": true,
+    "built": false,
     "names": 8974,
     "same_texts": 1250
   }
