@@ -121,7 +121,9 @@ class Zip:
             return self.remote.read(start, start + want - 1) if want else b""
         inflate, out, pos = zlib.decompressobj(-15), b"", 0
         while len(out) < want and pos < csize:  # a deflated file can only be read from its start
-            chunk = self.remote.read(start + pos, start + min(pos + (256 << 10), csize) - 1)
+            # small steps first, for a caller that wants only the head; then large ones
+            step = (256 << 10) if pos < (1 << 20) else (8 << 20)
+            chunk = self.remote.read(start + pos, start + min(pos + step, csize) - 1)
             pos += len(chunk)
             out += inflate.decompress(chunk)
         return out

@@ -11,7 +11,7 @@
 1. **token**：語言包網址的 token 在 Android 版裡，而且和 Steam 版相同（三次更新都對過）。位置是資源包裡的 `TextAssetPatchConfig`，也就是 [10-assets.md](../2026-11-15-game-text-logic/10-assets.md) 第 1 節那個物件。
 2. **程式的字串常值**：Android 版的 `global-metadata.dat` 是標準格式，**沒有加密**，37,572 個字串常值抓不到 1 MB 就能全部讀出來。Windows 版的要先用 `md_decrypt.py` 解密，而且要有遊戲檔案。
 3. **取代不了 Windows 版的地方**：
-   - 程式本體是 ARM64 的 `libil2cpp.so`，現有的反組譯腳本只讀 x64 的 `GameAssembly.dll`。
+   - 程式本體是 ARM64 的 `libil2cpp.so`，而且程式碼區段在檔案裡不是明文的機器碼（app 有加殼保護），不能反組譯。這份研究不處理這層保護。
    - 靜態資料包不在安裝檔裡。
    - 介面資源（Windows 版的 `resources.assets`）在 Android 版拆成兩千多個以雜湊命名的檔，現有的 `unityres.py` 沒有試過能不能讀。
 4. **來源是第三方的鏡像站**。APKPure 不是官方，也曾經散布被改過的 app。這裡只讀位元組，不安裝也不執行；拿來當依據的 token 另外對官方 CDN 驗證過。其他讀到的內容沒有官方來源可以對照，引用時要註明出處是 APKPure 的 Android 版。
@@ -130,6 +130,14 @@ XAPK 的五個項目：`com.ProjectMoon.LimbusCompany.apk`（33.9 MB）、`confi
 - **只確認了檔頭與字串常值這一段**（檔案前 127 萬位元組）。後面的型別、方法名稱等表格沒有讀，不知道是不是同樣沒有加密。
 - Android 與 Windows 的程式是同一份原始碼編出來的（推定），但平台專用的部分會不同：這裡找不到 `Lang/`（自訂語言包的資料夾，可能在 Android 版是另一種組法，也可能沒有這個功能）。拿 Android 的常值推論 Windows 版的行為時要留意。
 
+### `libil2cpp.so` 的程式碼不是明文
+
+架構 APK 的 `lib/arm64-v8a/libil2cpp.so`（195,302,144 位元組，ELF、AArch64）。在 `.text` 與 `il2cpp` 兩個程式碼區段各取四個 4 KiB 的區塊檢查：不是高亂度的資料（解不出任何一道 ARM64 指令），就是整塊填零。也就是說，程式碼在檔案裡是被保護起來的，要到執行時才還原；主程式 APK 裡有加殼保護的檔（`assets/AppSealing/*`）。
+
+- 所以沒有、也不打算做 ARM64 版的反組譯腳本：那需要先解開這層保護，不在這份研究的範圍內。
+- `global-metadata.dat` 的字串常值是明文（上一節），不受影響。
+- 檢查完就刪掉了下載的檔，沒有保留。
+
 ### 不需要 token 的版本資訊
 
 資源包的另一個檔裡有 `https://downloadcommon.limbuscompanycdn.org/serverinfos_nRtXsw5JLHS4z5PsiNio.json`（確認可以直接下載）。內容是各平台目前上線的版本：2026-12-01 時 `android`、`ios`、`windows` 的正式服都是 `1.120.0`，審核服是 `1.120.1`。裡面沒有 token，但可以用來判斷有沒有新版本。檔名裡那一段會不會換，沒有確認。
@@ -141,7 +149,7 @@ XAPK 的五個項目：`com.ProjectMoon.LimbusCompany.apk`（33.9 MB）、`confi
 | 語言包的 token | 第三方的狀態 API（`LIMBUS_STATUS_URL`） | **可以**。已做成 `limbus-token`，輸出同格式的 JSON |
 | 程式的字串常值（`lit.py`） | Windows 版的 `global-metadata.dat`，要解密 | **可以**，而且能放進 CI：`apkfiles.py literals`。例如遊戲更新後檢查 `/localize_{0}.zip` 這類常值還在不在 |
 | 下載設定（`TextAssetPatchConfig`） | Windows 版的 `resources.assets`（`unityres.py`） | **可以**：`apkfiles.py config`，但只有字串值 |
-| 反編譯、反組譯（`lift.sh`、`who.py`、`disasm.py`、`fingerprint.py`） | Windows 版的 `GameAssembly.dll` | **不行**。Android 是 ARM64 的 `libil2cpp.so`；腳本用的是 x64 的反組譯器，位址也都是 Windows 版的 |
+| 反編譯、反組譯（`lift.sh`、`who.py`、`disasm.py`、`fingerprint.py`） | Windows 版的 `GameAssembly.dll` | **不行**。Android 是 ARM64 的 `libil2cpp.so`，它的程式碼區段不是明文（見第 3 節）；這類分析繼續用 Windows 版 |
 | 樣式表、換行規則、靜態標籤（`unityres.py`） | Windows 版的 `resources.assets`、場景檔 | **沒有試**。資料應該在那兩千多個雜湊檔名的檔與 `level*`、`sharedassets*` 裡，但不知道哪個檔是哪個資源，`unityres.py` 也沒有對這種配置跑過 |
 | 靜態資料包（`staticdata.py`、劇情檔順序） | 本機遊戲的快取 | **不行**。安裝檔裡沒有；遠端的位置在沒解析的 `catalog.bin` 裡，主機也沒有試 |
 | 官方檔案清單、語音表、清冊 | 官方 CDN（`lct fetch`） | 不需要，原本就不用遊戲檔案 |
@@ -152,6 +160,7 @@ XAPK 的五個項目：`com.ProjectMoon.LimbusCompany.apk`（33.9 MB）、`confi
 
 - APKPure 上的檔是不是和 Google Play 的完全相同。沒有官方來源可以對照；唯一有獨立佐證的是 token（官方 CDN 認得，而且和 Steam 版相同）。
 - `global-metadata.dat` 字串常值以外的部分。
+- `libil2cpp.so` 只取樣檢查了程式碼區段的八個區塊，沒有看其他區段。
 - Android 版程式和 Windows 版在文字處理上有沒有差別。這份報告沒有讀任何程式邏輯。
 - 那兩千多個雜湊檔名的檔各是什麼資源。只認出 `TextAssetPatchConfig` 一個，以及含 `serverinfos` 網址的一個。
 - `catalog.bin` 的內容，以及 `downloadaos.limbuscompanycdn.org` 能不能從遊戲以外下載。
