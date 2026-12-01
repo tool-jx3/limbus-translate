@@ -26,6 +26,8 @@
 
 前六個與 `fingerprint.py` 的 `watch`、`make` 需要遊戲檔案與 `pip install iced-x86 numpy`；`kwsim.py`、`packcheck.py` 只需要 `raw`、`tw` 分支的資料；`filelist.py`、`catalog.py`、`staticdata.py` 各需要一份遊戲下載的資料，`unityres.py` 需要遊戲安裝資料夾 `LimbusCompany_Data` 裡的 `globalgamemanagers.assets`，加上要讀的 `resources.assets`、`level*` 或 `sharedassets*.assets`（腳本開頭寫了用法），都不需要額外的套件。腳本一律用 `python3 -I` 執行。遊戲的檔案與下載的資料都不放進版控。
 
+沒有 Windows 版的遊戲檔案時，字串常值與下載設定可以改從 APKPure 上的 Android 安裝檔讀（不用安裝、不用帳號，每次抓不到 1 MB），見 [從 APKPure 的 Android 安裝檔取得遊戲檔案](../../2026-12-01-apkpure-game-files/README.md)。反編譯、資源檔、靜態資料包仍然需要 Windows 版。
+
 ## 步驟
 
 ```bash
