@@ -1,24 +1,27 @@
 {
-  "raw_tag": "raw-20261126",
-  "raw_token": "l20261126_CyAvkL3PNEtM8xcoews6",
-  "rules_commit": "2822c1950408da713e47901a900dbd38b7cd71e0",
-  "built_at": "2026-11-30T12:09:12Z",
+  "raw_tag": "raw-20261203",
+  "raw_token": "l20261203_NPrvKyldowgVG8tmT-Eh",
+  "rules_commit": "bba38053315876ea78ad24b81f668e9a9978796d",
+  "built_at": "2026-12-01T12:56:53Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
     "paratranz": "user-unknown-0711/ParatranzUploader@1793285016"
   },
-  "notes_seen": 1149,
+  "model": "claude-opus-5-5",
+  "cost_usd": 2.1560218,
+  "stopped": "done",
+  "notes_seen": 1167,
   "zips": {
-    "zh-TW_complete_raw-20261126.zip": "ea3813c871c6ac65cf528c8d7a23303b054534bf00c54824128b305539613b9c",
-    "zh-TW_text_raw-20261126.zip": "addd5c322bc45cef4a078c9c06af475d45877f99ea09d85cb43fd8d8f272bab2"
+    "zh-TW_complete_raw-20261203.zip": "256388fac0bbc82163b4fc87e4a1264e60590673c4689f2bda6ff2dc3f1e9afa",
+    "zh-TW_text_raw-20261203.zip": "d6fc38fd2818806924b0119d43a2942032e2a6368a45743ec11fdab93c3f27f8"
   },
   "report": {
     "origins": {
-      "claude": 21757,
-      "copy": 93572,
+      "claude": 21928,
+      "copy": 93722,
       "human": 513,
-      "paratranz": 163719
+      "paratranz": 163733
     },
     "pending": 0,
     "needs_review": 0,
@@ -41,7 +44,7 @@
       "newline-space": 9,
       "page-count": 5,
       "shared-line": 10,
-      "term-missing": 799
+      "term-missing": 801
     },
     "missing_glyphs": [],
     "copied": [
@@ -187,7 +190,7 @@
       ]
     },
     "new_warnings": {
-      "cross-group": 1
+      "term-missing": 2
     },
     "inconsistent": [
       {
@@ -203,10 +206,10 @@
           "Skills_Abnormality_Mirror7.json|/dataList/1/levelList/0/coinlist/0/coindescs/0/desc"
         ],
         "counts": [
-          161,
+          166,
           2
         ],
-        "units": 163
+        "units": 168
       },
       {
         "family": "enemy",
@@ -566,13 +569,140 @@
         "units": 9
       }
     ],
-    "notes": [],
-    "new_translated": 1920,
+    "notes": [
+      {
+        "key": "BattleKeywords-schema.json|/dataList/7/name",
+        "batch": "20261203T031907-62469e4c",
+        "kr_sha": "ea4ca6a2b50f2e362c5e0a6d16592a87d841fb72e6031dae9bccaeae4c23a815",
+        "model": "claude-opus-5-5",
+        "note": "新名稱：소맷자락 → 袖擺"
+      },
+      {
+        "key": "BattleKeywords-schema.json|/dataList/8/name",
+        "batch": "20261203T031907-62469e4c",
+        "kr_sha": "2930c79311ce21121d6d242245e09a428d6bec519430d66ac87b91b91579cc63",
+        "model": "claude-opus-5-5",
+        "note": "新名稱：붉은 신 맞이 → 迎接丹紅之神"
+      },
+      {
+        "key": "Enemies-schema.json|/dataList/3/name",
+        "batch": "20261203T031934-01634a4c",
+        "kr_sha": "f4f333307b149ccfb97c9b8f01a0971309e2ac61c7fc297c51db4192bc0007b1",
+        "model": "claude-opus-5-5",
+        "note": "新名稱：르루주 시그니처 소맷자락 → 丹紅派 招牌袖擺（派系與名稱間空格，比照「丹紅派 上級工作人員」）"
+      },
+      {
+        "key": "Passives_Abnormality_Refraction6.json|/dataList/54/desc",
+        "batch": "20261203T031934-01634a4c",
+        "kr_sha": "d27afa7930f29679961596b05db4595af6332680e28b21e6a7b68be0f61b1124",
+        "model": "claude-opus-5-5",
+        "note": "KR 刪去第一段，其餘沿用 prev_zh；prev_zh 空行中多一個半形空格（\"\\n \\n\"），依 KR 改為空行"
+      },
+      {
+        "key": "Passives_Enemy-schema.json|/dataList/12/desc",
+        "batch": "20261203T031934-01634a4c",
+        "kr_sha": "5d2e059290865feec848a3e51771aaa210e6a2a9b4caf5aec1c903a0c14e11a0",
+        "model": "claude-opus-5-5",
+        "note": "技能名 디렉팅 → 指導（新名稱）"
+      },
+      {
+        "key": "Passives_Enemy-schema.json|/dataList/13/name",
+        "batch": "20261203T031934-01634a4c",
+        "kr_sha": "31e2e0edcb7021af9349bd13dbd43fc3426a2396969bf285179c9dbcac9f7f68",
+        "model": "claude-opus-5-5",
+        "note": "시즌：百貨公司的時尚季，非遊戲賽季，依詞彙表 notes 寫「季」"
+      },
+      {
+        "key": "Passives_Enemy-schema.json|/dataList/13/flavor",
+        "batch": "20261203T031934-01634a4c",
+        "kr_sha": "606d35ebd733db1b279a042c984cd766d483cb90c6dc344a28e60ec7859886ac",
+        "model": "claude-opus-5-5",
+        "note": "시즌：百貨公司的時尚季，非遊戲賽季，寫「季」；러프아웃（rough-out，翻面皮革）譯「反絨」"
+      },
+      {
+        "key": "Skills_Enemy-schema.json|/dataList/16/levelList/0/name",
+        "batch": "20261203T031934-01634a4c",
+        "kr_sha": "2611b5a544da6a86420a3c6bc204f306b9e224ba31e8e1c7e4aeaafb815ffba3",
+        "model": "claude-opus-5-5",
+        "note": "新名稱：디렉팅 → 指導"
+      },
+      {
+        "key": "SchemaCraftChoice.json|/dataList/66/content",
+        "batch": "20261203T032104-5388df4f",
+        "kr_sha": "0c42792bcf033d2b55d00f0acf8ec23b755645bb2183373bc76c14c19ea36360",
+        "model": "claude-opus-5-5",
+        "note": "KR 的單引號 ‘’ 寫成『』"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/142/content",
+        "batch": "20261203T032135-e587ad14",
+        "kr_sha": "b9006d07ff19ad0933bbe0c047db9cc5a696889363e78edb5271319972d58bfc",
+        "model": "claude-opus-5-5",
+        "note": "KR 句中的「·」依 base.md 寫「、」"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1051/content",
+        "batch": "20261203T032135-e587ad14",
+        "kr_sha": "4bb03e4d6bf7dea420b8c1bc3543ea85fe6e671f9565c770b5f68a1486affe00",
+        "model": "claude-opus-5-5",
+        "note": "쥰：依 guides/npcs.yaml 的「시계쥰」（俊）寫「俊」"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1052/content",
+        "batch": "20261203T032135-e587ad14",
+        "kr_sha": "2fbe79b9031f010a7f56687cfe201c9de8a936c41dab7644b15212bf4738b2fe",
+        "model": "claude-opus-5-5",
+        "note": "引用的選項文字（SchemaCraftChoice）尚無既有譯文可對照，選項譯好後請確認一致"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1053/content",
+        "batch": "20261203T032135-e587ad14",
+        "kr_sha": "6806d13e53502ccf2cbc2870afc8b5059fa970e6aa098c60bbca370007f455a0",
+        "model": "claude-opus-5-5",
+        "note": "引用的選項文字（SchemaCraftChoice）尚無既有譯文可對照，選項譯好後請確認一致"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1054/content",
+        "batch": "20261203T032135-e587ad14",
+        "kr_sha": "e7ab6e5573939d6e94cca6d55eae5a6df21775967f74d2df533e6e3a76c035b6",
+        "model": "claude-opus-5-5",
+        "note": "引用的選項文字（SchemaCraftChoice）尚無既有譯文可對照，選項譯好後請確認一致"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1055/content",
+        "batch": "20261203T032135-e587ad14",
+        "kr_sha": "edd0eebe388b0e3034087868ad82b887c387a34b394bb7f4ac68b8f99e9f1055",
+        "model": "claude-opus-5-5",
+        "note": "引用的選項文字（SchemaCraftChoice）尚無既有譯文可對照，選項譯好後請確認一致"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1056/content",
+        "batch": "20261203T032135-e587ad14",
+        "kr_sha": "d46a77f57570bba528394af034b6a5f39bd06eb0b49c0bdc6b05c07883a18c73",
+        "model": "claude-opus-5-5",
+        "note": "引用的選項與 SchemaCraftChoice.json /dataList/63 本次譯文一致"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1079/content",
+        "batch": "20261203T032223-fc3574a1",
+        "kr_sha": "cf07fa19d2835a3b0450779cb5b137da6769b9f2c3488b398dd16190eaeb9de3",
+        "model": "claude-opus-5-5",
+        "note": "직접 편성：比照「自動編隊」寫「手動編隊」"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1119/content",
+        "batch": "20261203T032301-0e3603c9",
+        "kr_sha": "9a11e31843073353022ebab7be94a83ca868a7a292d2f07c6066e987067f1abf",
+        "model": "claude-opus-5-5",
+        "note": "KR 句中的「·」依 base.md 寫「、」"
+      }
+    ],
+    "new_translated": 178,
     "shown": {
-      "claude": 21757,
-      "copy": 93572,
+      "claude": 21928,
+      "copy": 93722,
       "human": 513,
-      "paratranz": 163719
+      "paratranz": 163733
     },
     "misaligned": [
       {
@@ -621,29 +751,14 @@
         "jp": 0
       },
       {
-        "file": "SchemaCraftChoice.json",
-        "en": 0,
-        "jp": 8
-      },
-      {
         "file": "StoryData/E406B.json",
         "en": 5,
         "jp": 2
       },
       {
-        "file": "BattleSpeechBubbleDlg.json",
-        "en": 3,
-        "jp": 3
-      },
-      {
         "file": "StoryData/E041X.json",
         "en": 5,
         "jp": 0
-      },
-      {
-        "file": "LimtochessUI.json",
-        "en": 2,
-        "jp": 2
       },
       {
         "file": "StoryData/P10106.json",
@@ -674,33 +789,135 @@
         "file": "StoryData/S502B.json",
         "en": 3,
         "jp": 0
+      },
+      {
+        "file": "EGOVoiceDig/Voice_EGO_Enemy_999.json",
+        "en": 2,
+        "jp": 0
+      },
+      {
+        "file": "StoryData/S445B.json",
+        "en": 0,
+        "jp": 2
       }
     ],
-    "misaligned_files": 22,
-    "name_diffs": [],
-    "term_diffs": [],
-    "provisional_terms": [],
-    "kept_rewrites": [],
-    "retranslated": [
+    "misaligned_files": 19,
+    "name_diffs": [
       {
-        "key": "BattleKeywords.json|/dataList/608/desc",
-        "hunks": [
+        "kr": "공격 레벨 증가",
+        "existing": [
           {
-            "old_kr": "",
-            "new_kr": "\n오트쿠튀르::르루주 B2F 타래둥지 그레고르\n- 맥동 횟수 최대치 +5\n‘라 보라시테’, ‘라 카스트라시옹’ 스킬 사용 전 맥동 횟수 5 얻음",
-            "old_zh": "",
-            "new_zh": "\n高級訂製服::丹紅派 B2F 線團之巢 格里高爾\n- 脈動回數上限+5\n使用技能「La Voracité」、「La Castration」前，獲得5回脈動"
+            "zh": "攻擊等級提升",
+            "units": 2
+          }
+        ],
+        "units": [
+          {
+            "key": "Passives_Enemy-schema.json|/dataList/15/desc",
+            "zh": "優先選擇速度值低於自身的目標\n使用技能時，若速度值高於目標，則依目標與自身的速度值差距提升攻擊等級\n回合開始時，若自身的 [ChargeRouge] 強度不低於2級、[ChargeRouge] 回數不低於10回，則使用強力技能",
+            "kind": "mention"
           }
         ]
       },
       {
-        "key": "EGOgift_walpu10.json|/dataList/4/desc",
+        "kr": "위력 증가",
+        "existing": [
+          {
+            "zh": "威力提升",
+            "units": 2
+          }
+        ],
+        "units": [
+          {
+            "key": "Passives_Enemy-schema.json|/dataList/11/summary",
+            "zh": "依脈動強度提升硬幣威力",
+            "kind": "mention"
+          }
+        ]
+      }
+    ],
+    "term_diffs": [],
+    "provisional_terms": [
+      {
+        "kr": "디렉팅",
+        "zh": "指導",
+        "key": "Passives_Enemy-schema.json|/dataList/12/desc",
+        "raw_tag": "raw-20261203",
+        "units": 3,
+        "with": 3,
+        "without": []
+      },
+      {
+        "kr": "붉은 신 맞이",
+        "zh": "迎接丹紅之神",
+        "key": "BattleKeywords-schema.json|/dataList/8/name",
+        "raw_tag": "raw-20261203",
+        "units": 2,
+        "with": 2,
+        "without": []
+      },
+      {
+        "kr": "소맷자락",
+        "zh": "袖擺",
+        "key": "BattleKeywords-schema.json|/dataList/7/name",
+        "raw_tag": "raw-20261203",
+        "units": 13,
+        "with": 13,
+        "without": []
+      },
+      {
+        "kr": "시그니처 소맷자락",
+        "zh": "招牌袖擺",
+        "key": "Enemies-schema.json|/dataList/3/name",
+        "raw_tag": "raw-20261203",
+        "units": 11,
+        "with": 11,
+        "without": []
+      }
+    ],
+    "kept_rewrites": [],
+    "retranslated": [
+      {
+        "key": "LimtochessUI.json|/dataList/490/content",
         "hunks": [
           {
-            "old_kr": "공격 가중치가 1인 [Charge]을 소모하는 기본 스킬로 적에게 마지막 코인 적중 시 최종 피해량의 (소모한 [Charge] 위력)%만큼 모든 적에게 오만 피해 (특수 [Charge] 포함)",
-            "new_kr": "공격 가중치가 1인 [BlackTearsAlly]을 소모하는 기본 스킬로 적에게 마지막 코인 적중 시 최종 피해량의 (소모한 [BlackTearsAlly])%만큼 모든 적에게 오만 피해",
-            "old_zh": "以攻擊容量為1、消耗 [Charge] 的基礎技能對敵人以最後一枚硬幣命中時，對所有敵人造成相當於最終傷害(消耗的 [Charge] 強度)%的傲慢傷害 (包含特殊 [Charge] )",
-            "new_zh": "以攻擊容量為1、消耗 [BlackTearsAlly] 的基礎技能對敵人以最後一枚硬幣命中時，對所有敵人造成相當於最終傷害(消耗的 [BlackTearsAlly])%的傲慢傷害"
+            "old_kr": "제 {0}도상 전투가 {1}의 적으로 바뀜",
+            "new_kr": "제 {0}도상 추가",
+            "old_zh": "第{0}圖式的戰鬥變為{1}的敵人",
+            "new_zh": "新增第{0}圖式"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Abnormality_Refraction6.json|/dataList/54/desc",
+        "hunks": [
+          {
+            "old_kr": "스테이지 시작 시, 모든 적에게 [ObservedPerson] 1을 부여하고\n[ObservedPerson]가 적용된 인원 수만큼 [Breath] 위력을 얻고 [Breath] 횟수 증가\n",
+            "new_kr": "",
+            "old_zh": "關卡開始時，對全體敵方單位施加1層 [ObservedPerson]，\n根據被施加 [ObservedPerson] 的單位數，使自身獲得相應的 [Breath] 強度與 [Breath] 回數\n",
+            "new_zh": ""
+          }
+        ]
+      },
+      {
+        "key": "Passives_Enemy-schema.json|/dataList/0/desc",
+        "hunks": [
+          {
+            "old_kr": "정신력이 0 미만으로 내려가지 않음",
+            "new_kr": "정신력이 -15 미만으로 내려가지 않음\n정신력이 -15에서는 [Sinking]으로 정신력 감소 대신 우울 속성 피해를 받음",
+            "old_zh": "理智值不會降至低於0",
+            "new_zh": "理智值不會降至低於-15\n理智值為-15時，[Sinking] 不再減少理智值，改為受到憂鬱屬性傷害"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Enemy-schema.json|/dataList/5/desc",
+        "hunks": [
+          {
+            "old_kr": "- 정신력이 0 미만으로 내려가지 않음",
+            "new_kr": "- 정신력이 -15 미만으로 내려가지 않음\n- 정신력이 -15에서는 [Sinking]으로 정신력 감소 대신 우울 속성 피해를 받음",
+            "old_zh": "- 理智值不會降至低於0",
+            "new_zh": "- 理智值不會降至低於-15\n- 理智值為-15時，[Sinking] 不再減少理智值，改為受到憂鬱屬性傷害"
           }
         ]
       }
@@ -720,10 +937,10 @@
         "Skills_Abnormality_Mirror7.json|/dataList/1/levelList/0/coinlist/0/coindescs/0/desc"
       ],
       "counts": [
-        161,
+        166,
         2
       ],
-      "units": 163
+      "units": 168
     },
     {
       "family": "enemy",

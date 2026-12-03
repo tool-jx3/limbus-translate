@@ -229,6 +229,14 @@
       "content": "東部十劍。劍鬼。修羅。正因為打開地獄之門、慘烈地親身經歷過，我銘記著那些曾擁有這些名號的人。這裡有……"
     },
     {
+      "id": "schemacraft_choice_202_option_b",
+      "content": "驅散雲朵。"
+    },
+    {
+      "id": "schemacraft_choice_202_option_b_desc",
+      "content": "如果不喜歡想像出來的東西，只要開始新的想像就行了。"
+    },
+    {
       "id": "schemacraft_choice_202_option_c",
       "content": "避開雲逃走。"
     },
@@ -242,15 +250,51 @@
     },
     {
       "id": "schemacraft_choice_203_text",
-      "content": ""
+      "content": "來到巷子的盡頭了。也就是說，這次的訓練也快要結束了。想一想，在這條巷子的盡頭等著你的會是什麼。……聽見了嗎？是哼著搖籃曲的聲音呢。像是有什麼好事即將到來似的哼歌聲。而且，你聽過這段旋律。來，你想怎麼做？"
     },
     {
       "id": "schemacraft_choice_203_option_a",
-      "content": ""
+      "content": "循著搖籃曲傳來的方向走去。"
     },
     {
       "id": "schemacraft_choice_203_option_a_desc",
-      "content": ""
+      "content": "「啊啊，您來了啊。請小心腳下，我們正要開始施工。畢竟不久之後，我們就得做好準備，迎接我們失去的聲音了。」傳來一個雀躍的聲音在低聲細語。不久之後，這一帶或許就會有他們一直以來殷切盼望的精品館的模樣。"
+    },
+    {
+      "id": "schemacraft_choice_203_option_b",
+      "content": "不跟過去。"
+    },
+    {
+      "id": "schemacraft_choice_203_option_b_desc",
+      "content": "『如果你不想面對，就還不必走到盡頭。』反正這也不是呼喚我的歌聲，應該沒必要跟過去。"
+    },
+    {
+      "id": "schemacraft_ending_leruse_1",
+      "content": "「異鄉人們，就算折斷我的腿、讓我倒地不起……也無法斬斷我們對丹紅之神的等待喔。」\n「只要這個搖籃完成……終於……」"
+    },
+    {
+      "id": "schemacraft_ending_leruse_2",
+      "content": "即使氣息逐漸停止，那人淡淡的微笑依然絲毫不亂。"
+    },
+    {
+      "id": "schemacraft_ending_leruse_3",
+      "content": "「好了，這次的訓練，就到這裡為止吧？」"
+    },
+    {
+      "id": "schemacraft_ending_leruse_4",
+      "content": "後巷隨即晃動起來，眼前的景色開始變得模糊。疲憊感很快湧了上來。\n要把連我自己都不完全了解的腦內圖像化，並不是件容易的事。\n或許是從滴答聲中聽出了我的疲憊，她對我說了些帶著安慰的話。"
+    },
+    {
+      "id": "schemacraft_ending_leruse_5",
+      "content": "「一開始我也不太順利。有一次啊，我一時想別的事想得出神，結果竟然弄出了一條登山步道呢。就在百貨公司裡喔，呵呵。雖然馬上就把它蓋到別的樓層底下了……」"
+    },
+    {
+      "id": "schemacraft_ending_leruse_6",
+      "content": "「你現在也知道了吧，這……不是單靠想像力就能辦到的。是對世界的不安、失落感與疏離感在引領著我們。不過，能做到這種程度已經是不錯的成果了。先休息吧。」"
+    },
+    {
+      "id": "schemacraft_ending_leruse_7",
+      "content": "腦袋被翻攪的經驗並不怎麼愉快。但這應該是為了往後，也為了將來某一天的訓練。\n或許還會再有的圖式構築訓練，就這樣告一段落了。"
     }
   ]
 }

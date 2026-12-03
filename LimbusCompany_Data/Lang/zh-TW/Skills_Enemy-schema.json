@@ -478,6 +478,202 @@
           ]
         }
       ]
+    },
+    {
+      "id": 600101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "觸碰",
+          "desc": "[WhenUse] 使自身增加5回 [ChargeRouge]\n[WhenUse] 若目標的 [Laceration] 不低於5，基礎威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身增加5回 [ChargeRouge]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "不是這樣",
+          "desc": "[WhenUse] 使自身增加3回 [ChargeRouge]\n[WhenUse] 若目標的 [Laceration] 不低於5，硬幣威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2回 [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "回饋",
+          "desc": "[WhenUse] 目標每帶有3回 [Laceration]，硬幣威力+1(最多2)\n[WhenUse] 若自身的 [ChargeRouge] 回數不低於10，則消耗10回 [ChargeRouge]，使硬幣威力+1，並將本技能的所有硬幣變更為 [SuperCoin]\n[WhenUse] 使自身增加5回 [ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合對目標施加2層 [AttackDown]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "指導",
+          "desc": "[WhenUse] <color=#ff6000><mark=#ff000040><b><u>每有1個未被破壞的丹紅派 招牌袖擺部位</u></b></mark></color>，最終威力+2(最多10)，造成的傷害+10%(最多50%)\n[WinDuel] 消耗自身所有 [ChargeRouge] 回數，每消耗1回，使本技能造成的傷害+5%(最多100%)\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2回 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 觸發目標帶有的 [Laceration] 1次並使其減少1回 [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "強力回饋",
+          "desc": "[WhenUse] 目標每帶有3回 [Laceration]，硬幣威力+1(最多2)\n[WhenUse] 若自身的 [ChargeRouge] 回數不低於10，則消耗10回 [ChargeRouge]，使硬幣威力+1，並將本技能的所有硬幣變更為 [SuperCoin]\n[WhenUse] 使自身增加5回 [ChargeRouge]\n[WinDuel] 使自身增加5回 [ChargeRouge]",
+          "flavor": "到底是誰把事情做成這樣的？",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合對目標施加2層 [Binding]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的 [ChargeRouge] 回數不低於10，則消耗10回 [ChargeRouge]，再次使用本硬幣(每個技能最多1次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "啊啊，丹紅派的各位！在此公告品牌方向。",
+          "desc": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] 使自身以外的所有友方單位增加10回 [ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "品牌重塑",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] 本回合結束時，擊殺所有存活的丹紅派 上級工作人員，每擊殺1名，使自身獲得1層 [RougeManagerInterior]\n- 該工作人員每剩餘25%當前體力，額外獲得1層(最多4)\n[EndBattle] 下回合召喚3名丹紅派 上級工作人員",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }

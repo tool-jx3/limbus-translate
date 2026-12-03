@@ -282,7 +282,7 @@
     {
       "id": 955301,
       "name": "觀察",
-      "desc": "關卡開始時，對全體敵方單位施加1層 [ObservedPerson]，\n根據被施加 [ObservedPerson] 的單位數，使自身獲得相應的 [Breath] 強度與 [Breath] 回數\n\n回合開始時，對未帶有 [ObservedPerson] 的目標施加1層 [ObservedPerson]\n \n目標每帶有10層 [ObservedPerson]，令自身技能所施加的 [Vibration] 強度與 [Vibration] 回數皆額外+1(最多+3)"
+      "desc": "回合開始時，對未帶有 [ObservedPerson] 的目標施加1層 [ObservedPerson]\n\n目標每帶有10層 [ObservedPerson]，令自身技能所施加的 [Vibration] 強度與 [Vibration] 回數皆額外+1(最多+3)"
     },
     {
       "id": 955302,

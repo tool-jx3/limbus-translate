@@ -501,6 +501,14 @@
       "content": "碎片"
     },
     {
+      "id": "limtochess_packselect_toggle_fragment_count",
+      "content": "碎片 +{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_generic_count",
+      "content": "通用碎片 +{0}"
+    },
+    {
       "id": "limtochess_packselect_toggle_syncup",
       "content": "同步"
     },
@@ -547,6 +555,26 @@
     {
       "id": "limtochess_packselect_summary_fragment_generic",
       "content": "{0} 通用碎片+{1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_gain",
+      "content": "{0}的碎片 +{1}（{2}/{3}）"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_syncup",
+      "content": "{0}的碎片 +{1} → 同步{2}階段（{3}/{4}）"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap",
+      "content": "{0}的碎片 +{1} → 同步{2}階段"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap_generic",
+      "content": "{0}的碎片 +{1} → 同步{2}階段、通用碎片 +{3}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_keep_gain",
+      "content": "{0}的碎片 +{1}（存放{2}個）"
     },
     {
       "id": "limtochess_packselect_summary_none",
@@ -903,10 +931,6 @@
     {
       "id": "limtochess_map_extra_roll_warning",
       "content": "超額擲骰時，圖式扭曲"
-    },
-    {
-      "id": "limtochess_map_elite_conversion_warning",
-      "content": "（※ 從第3次超額擲骰起，本圖式剩餘的常規遭遇戰將全部變為菁英遭遇戰。）"
     },
     {
       "id": "limtochess_map_unreachable_room",
@@ -1938,7 +1962,7 @@
     },
     {
       "id": "limtochess_event_effect_segment_pool",
-      "content": "第{0}圖式的戰鬥變為{1}的敵人"
+      "content": "新增第{0}圖式"
     },
     {
       "id": "limtochess_event_effect_stage_unlock",
@@ -2007,6 +2031,10 @@
     {
       "id": "limtochess_event_boss_name_blackcloud",
       "content": "黑雲會"
+    },
+    {
+      "id": "limtochess_event_boss_name_leruse",
+      "content": "丹紅派 品牌總監"
     },
     {
       "id": "limtochess_event_skip_text",
@@ -2433,6 +2461,10 @@
       "content": " ． 所屬 {0}"
     },
     {
+      "id": "limtochess_affiliation_name_L_CORP",
+      "content": "L公司"
+    },
+    {
       "id": "limtochess_start_topcost_block_hint",
       "content": " ． 經費{0}的人格最多{1}名"
     },
@@ -2771,6 +2803,14 @@
     {
       "id": "limtochess_confirm_ego_swap_desc",
       "content": "要替換{0}的E.G.O嗎？"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_title",
+      "content": "替換人格"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_desc",
+      "content": "要替換{0}的人格嗎？"
     },
     {
       "id": "limtochess_notice_reroll_charged",
@@ -4093,12 +4133,384 @@
       "content": "[建議屬性：斬擊、傲慢]"
     },
     {
+      "id": "limtochess_event_boss_weakness_leruse",
+      "content": "[推薦屬性：斬擊、暴食]"
+    },
+    {
+      "id": "limtochess_egoaim_part_hold",
+      "content": "停留即可選擇部位"
+    },
+    {
+      "id": "limtochess_egoaim_part_picking",
+      "content": "正在選擇部位"
+    },
+    {
+      "id": "limtochess_egoaim_part_closing",
+      "content": "正在關閉部位選擇"
+    },
+    {
+      "id": "limtochess_egoaim_part_cancel",
+      "content": "關閉"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_CLEAR",
+      "content": "通關"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BOSS",
+      "content": "BOSS"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK",
+      "content": "編隊"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_COMPLETION",
+      "content": "完成"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK_BUILDING",
+      "content": "構築"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP",
+      "content": "苦難"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001001",
+      "content": "通關第1圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001002",
+      "content": "通關第2圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001003",
+      "content": "通關第3圖式BOSS戰鬥{0}次"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001005",
+      "content": "通關第4圖式BOSS戰鬥{0}次"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001008",
+      "content": "通關第5圖式BOSS戰鬥{0}次"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001012",
+      "content": "菁英遭遇戰累計勝利{0}次"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001013",
+      "content": "圖式BOSS戰鬥累計勝利{0}次"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002001",
+      "content": "通關最終BOSS 俊"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002002",
+      "content": "通關在選項中選擇「是從某處傳來的音樂聲。節奏很歡快。」而登場的最終BOSS"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002003",
+      "content": "通關在選項中選擇「周遭變暗了。拿出終端機看看時間吧。」而登場的最終BOSS"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002004",
+      "content": "通關在選項中選擇「是某種東西在吠叫的聲音。」而登場的最終BOSS"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002005",
+      "content": "通關在選項中選擇「斬開雲朵。」而登場的最終BOSS"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002006",
+      "content": "通關在選項中選擇「循著搖籃曲傳來的方向走去。」而登場的最終BOSS"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003001",
+      "content": "編成至少8名燒傷關鍵字人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003002",
+      "content": "編成至少8名流血關鍵字人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003003",
+      "content": "編成至少8名震顫關鍵字人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003004",
+      "content": "編成至少8名破裂關鍵字人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003005",
+      "content": "編成至少8名沉淪關鍵字人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003006",
+      "content": "編成至少8名呼吸法關鍵字人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003007",
+      "content": "編成至少8名充能關鍵字人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003008",
+      "content": "編成8名擁有至少2個斬擊技能的人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003009",
+      "content": "編成8名擁有至少2個突刺技能的人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003010",
+      "content": "編成8名擁有至少2個打擊技能的人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003011",
+      "content": "編成至少6名H公司所屬人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003012",
+      "content": "編成至少6名蜘蛛巢所屬人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003013",
+      "content": "編成至少6名劍契組所屬人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003014",
+      "content": "編成至少6名薛西弗斯所屬人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003015",
+      "content": "編成至少4名拉．曼查領所屬人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003016",
+      "content": "編成至少4名拇指所屬人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003017",
+      "content": "編成至少3名食指所屬人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003018",
+      "content": "編成至少6名中指所屬人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003019",
+      "content": "編成至少4名環指所屬人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003020",
+      "content": "編成至少3名黎明事務所所屬人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003021",
+      "content": "編成至少3名楔事務所所屬人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003022",
+      "content": "在以自動編隊開始的對局中，通關第5圖式BOSS戰鬥{0}次"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003025",
+      "content": "以手動編隊僅編成經費不高於3的人格開始，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003026",
+      "content": "以低於推薦構築力的構築力通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003027",
+      "content": "以不低於800的構築力通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003028",
+      "content": "以不低於1,200的構築力通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003029",
+      "content": "以不低於1,500的構築力通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004001",
+      "content": "編成至少4名同步4階段的人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004002",
+      "content": "編成至少6名同步4階段的人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004003",
+      "content": "編成至少7名同步4階段的人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004004",
+      "content": "編成至少8名同步4階段的人格，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005001",
+      "content": "將李箱的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005002",
+      "content": "將浮士德的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005003",
+      "content": "將唐吉訶德的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005004",
+      "content": "將良秀的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005005",
+      "content": "將莫梭的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005006",
+      "content": "將鴻璐的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005007",
+      "content": "將希斯克利夫的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005008",
+      "content": "將以實瑪利的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005009",
+      "content": "將羅佳的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005010",
+      "content": "將辛克萊的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005011",
+      "content": "將奧提斯的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005012",
+      "content": "將格里高爾的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006001",
+      "content": "在獲得苦難的狀態下通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006002",
+      "content": "在獲得第5圖式的圖式扭曲的狀態下通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006003",
+      "content": "在獲得苦難與第5圖式的圖式扭曲的狀態下通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006004",
+      "content": "不重新挑戰，一路通關至第5圖式BOSS戰鬥"
+    },
+    {
       "id": "limtochess_pass_level_up_popup_title",
       "content": "通行證等級提升"
     },
     {
       "id": "limtochess_pass_level_up_popup_name",
       "content": "圖式構築通行證"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel",
+      "content": "拚點"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_rate",
+      "content": "拚點 {0}%"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_predicted",
+      "content": "預計拚點"
+    },
+    {
+      "id": "limtochess_egobar_hint_onesided",
+      "content": "單方面"
+    },
+    {
+      "id": "limtochess_egobar_hint_auto_target",
+      "content": "自動"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_mission",
+      "content": "成就"
+    },
+    {
+      "id": "limtochess_egobar_notice_lack_item",
+      "content": "{0} {1}"
+    },
+    {
+      "id": "limtochess_roominfo_retry_label",
+      "content": "重新挑戰機會"
+    },
+    {
+      "id": "limtochess_roominfo_retry_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_grade_badge",
+      "content": "{0}-{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_joined",
+      "content": "目前編隊中"
+    },
+    {
+      "id": "limtochess_ending_skip",
+      "content": "SKIP"
+    },
+    {
+      "id": "limtochess_rerollrate_title",
+      "content": "刷新機率"
+    },
+    {
+      "id": "limtochess_rerollrate_desc",
+      "content": "刷新卡牌時，人格、E.G.O將以下列機率出現。\n出現機率為捨去小數點第3位後的數值，實際總機率會以合計100%套用。"
+    },
+    {
+      "id": "limtochess_rerollrate_head_rate",
+      "content": "機率"
+    },
+    {
+      "id": "limtochess_map_hardship_run_notice",
+      "content": "※ 苦難將套用於本次圖式構築的所有戰鬥。"
+    },
+    {
+      "id": "limtochess_map_levelup_title",
+      "content": "LEVEL UP"
+    },
+    {
+      "id": "limtochess_map_levelup_card_gain",
+      "content": "Lv +{0}"
+    },
+    {
+      "id": "limtochess_rerollrate_head_ego",
+      "content": "E.G.O等級"
+    },
+    {
+      "id": "limtochess_rerollrate_head_cost",
+      "content": "人格經費"
+    },
+    {
+      "id": "limtochess_report_attempt_no",
+      "content": "#{0}"
+    },
+    {
+      "id": "limtochess_report_attempt_title",
+      "content": "重試"
     }
   ]
 }

@@ -1,0 +1,5271 @@
+{
+  "tag": "zh-TW-20261203.1",
+  "prev_tag": "zh-TW-20261126.6",
+  "released_at": "2026-12-03T03:23:56Z",
+  "prev_released_at": "2026-11-30T12:10:23Z",
+  "raw_tag": "raw-20261203",
+  "prev_raw_tag": "raw-20261126",
+  "rules_commit": "bba38053315876ea78ad24b81f668e9a9978796d",
+  "prev_rules_commit": "2822c1950408da713e47901a900dbd38b7cd71e0",
+  "counts": {
+    "new": 186,
+    "kr_changed": 7,
+    "deleted": 2,
+    "zh_changed": 0
+  },
+  "copy_counts": {
+    "new": 154,
+    "kr_changed": 0,
+    "deleted": 3,
+    "zh_changed": 0
+  },
+  "other_files": [],
+  "entries": [
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "id",
+      "ptr": "/dataList/7/id",
+      "kind": "new",
+      "new_kr": "RougeManagerTentacle",
+      "new_zh": "RougeManagerTentacle",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "name",
+      "ptr": "/dataList/7/name",
+      "kind": "new",
+      "new_kr": "소맷자락",
+      "new_zh": "袖擺",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/7/desc",
+      "kind": "new",
+      "new_kr": "받는 피해 -50%\n가중치 2 이상 E.G.O 스킬에 받는 피해 +100%",
+      "new_zh": "承受的傷害-50%\n受到攻擊權重不低於2的E.G.O技能攻擊時，承受的傷害+100%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "summary",
+      "ptr": "/dataList/7/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "flavor",
+      "ptr": "/dataList/7/flavor",
+      "kind": "new",
+      "new_kr": "상냥하게 요람을 보듬다가도, 방향성에 어긋난 것을 매섭게 쳐내는 늘어진 자락",
+      "new_zh": "溫柔地環抱搖籃，卻又將偏離方向的事物狠狠揮開的垂落袖擺",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "undefined",
+      "ptr": "/dataList/7/undefined",
+      "kind": "new",
+      "new_kr": "-",
+      "new_zh": "-",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "id",
+      "ptr": "/dataList/8/id",
+      "kind": "new",
+      "new_kr": "RougeManagerInterior",
+      "new_zh": "RougeManagerInterior",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "name",
+      "ptr": "/dataList/8/name",
+      "kind": "new",
+      "new_kr": "붉은 신 맞이",
+      "new_zh": "迎接丹紅之神",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/8/desc",
+      "kind": "new",
+      "new_kr": "- 최댓값: 40\n- 수치 1당 르루주 소속이 가하는 피해량 +5% (최대 +200%)\n- 수치 10당 르루주 소속의 합 위력 +1 (최대 +3)",
+      "new_zh": "- 最大值：40\n- 每有1層，丹紅派所屬單位造成的傷害+5%(最多+200%)\n- 每有10層，丹紅派所屬單位的拚點威力+1(最多+3)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "summary",
+      "ptr": "/dataList/8/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "flavor",
+      "ptr": "/dataList/8/flavor",
+      "kind": "new",
+      "new_kr": "이 낡고 냄새나는 골목은 이제부터 르루주의 플래그십 스토어가 될 것이랍니다. 저희의 신께서 찾아오실 수 있도록 준비해야죠.",
+      "new_zh": "這條破舊又發臭的巷子，從今以後將成為丹紅派的旗艦店喔。得做好準備，好讓我們的神能夠蒞臨才行呢。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-schema.json",
+      "field": "undefined",
+      "ptr": "/dataList/8/undefined",
+      "kind": "new",
+      "new_kr": "-",
+      "new_zh": "-",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleSpeechBubbleDlg.json",
+      "field": "id",
+      "ptr": "/dataList/213/id",
+      "kind": "new",
+      "new_kr": "battle_s3_10910_1_1-02",
+      "new_zh": "battle_s3_10910_1_1-02",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleSpeechBubbleDlg.json",
+      "field": "desc",
+      "ptr": "/dataList/213/desc",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleSpeechBubbleDlg.json",
+      "field": "dlg",
+      "ptr": "/dataList/213/dlg",
+      "kind": "new",
+      "new_kr": "플루! 힘 좀 써줘!\n[출력 상승 요청 확인.]",
+      "new_zh": "波魯！再加把勁！\n[已確認輸出功率提升請求。]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:BattleSpeechBubbleDlg.json|/dataList/213/dlg"
+        }
+      ]
+    },
+    {
+      "file": "BattleSpeechBubbleDlg.json",
+      "field": "id",
+      "ptr": "/dataList/213/id",
+      "kind": "deleted",
+      "old_kr": "battle_s3_10910_1_1-01",
+      "old_zh": "battle_s3_10910_1_1-01",
+      "old_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "BattleSpeechBubbleDlg.json",
+      "field": "desc",
+      "ptr": "/dataList/213/desc",
+      "kind": "deleted",
+      "old_kr": "",
+      "old_zh": "",
+      "old_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "BattleSpeechBubbleDlg.json",
+      "field": "dlg",
+      "ptr": "/dataList/213/dlg",
+      "kind": "deleted",
+      "old_kr": "플루! 힘 좀 써줘!\n[출력 상승 요청 확인.]",
+      "old_zh": "波魯！再加把勁！\n[已確認輸出功率提升請求。]",
+      "old_origin": "claude",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "id",
+      "ptr": "/dataList/7/id",
+      "kind": "new",
+      "new_kr": "RougeManagerTentacle",
+      "new_zh": "RougeManagerTentacle",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "name",
+      "ptr": "/dataList/7/name",
+      "kind": "new",
+      "new_kr": "소맷자락",
+      "new_zh": "袖擺",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/7/desc",
+      "kind": "new",
+      "new_kr": "받는 피해 -50%\n가중치 2 이상 E.G.O 스킬에 받는 피해 +100%",
+      "new_zh": "承受的傷害-50%\n受到攻擊權重不低於2的E.G.O技能攻擊時，承受的傷害+100%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "summary",
+      "ptr": "/dataList/7/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "flavor",
+      "ptr": "/dataList/7/flavor",
+      "kind": "new",
+      "new_kr": "상냥하게 요람을 보듬다가도, 방향성에 어긋난 것을 매섭게 쳐내는 늘어진 자락",
+      "new_zh": "溫柔地環抱搖籃，卻又將偏離方向的事物狠狠揮開的垂落袖擺",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "undefined",
+      "ptr": "/dataList/7/undefined",
+      "kind": "new",
+      "new_kr": "-",
+      "new_zh": "-",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "id",
+      "ptr": "/dataList/8/id",
+      "kind": "new",
+      "new_kr": "RougeManagerInterior",
+      "new_zh": "RougeManagerInterior",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "name",
+      "ptr": "/dataList/8/name",
+      "kind": "new",
+      "new_kr": "붉은 신 맞이",
+      "new_zh": "迎接丹紅之神",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/8/desc",
+      "kind": "new",
+      "new_kr": "- 최댓값: 40\n- 수치 1당 르루주 소속이 가하는 피해량 +5% (최대 +200%)\n- 수치 10당 르루주 소속의 합 위력 +1 (최대 +3)",
+      "new_zh": "- 最大值：40\n- 每有1層，丹紅派所屬單位造成的傷害+5%(最多+200%)\n- 每有10層，丹紅派所屬單位的拚點威力+1(最多+3)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "summary",
+      "ptr": "/dataList/8/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "flavor",
+      "ptr": "/dataList/8/flavor",
+      "kind": "new",
+      "new_kr": "이 낡고 냄새나는 골목은 이제부터 르루주의 플래그십 스토어가 될 것이랍니다. 저희의 신께서 찾아오실 수 있도록 준비해야죠.",
+      "new_zh": "這條破舊又發臭的巷子，從今以後將成為丹紅派的旗艦店喔。得做好準備，好讓我們的神能夠蒞臨才行呢。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-schema.json",
+      "field": "undefined",
+      "ptr": "/dataList/8/undefined",
+      "kind": "new",
+      "new_kr": "-",
+      "new_zh": "-",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "name",
+      "ptr": "/dataList/1/name",
+      "kind": "new",
+      "new_kr": "르루주 브랜드 디렉터",
+      "new_zh": "丹紅派 品牌總監",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/1/desc",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "name",
+      "ptr": "/dataList/2/name",
+      "kind": "new",
+      "new_kr": "몸통",
+      "new_zh": "軀幹",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/2/desc",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "name",
+      "ptr": "/dataList/3/name",
+      "kind": "new",
+      "new_kr": "르루주 시그니처 소맷자락",
+      "new_zh": "丹紅派 招牌袖擺",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/3/desc",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "name",
+      "ptr": "/dataList/4/name",
+      "kind": "new",
+      "new_kr": "르루주 시그니처 소맷자락",
+      "new_zh": "丹紅派 招牌袖擺",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/4/desc",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "name",
+      "ptr": "/dataList/5/name",
+      "kind": "new",
+      "new_kr": "르루주 시그니처 소맷자락",
+      "new_zh": "丹紅派 招牌袖擺",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/5/desc",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "name",
+      "ptr": "/dataList/6/name",
+      "kind": "new",
+      "new_kr": "르루주 시그니처 소맷자락",
+      "new_zh": "丹紅派 招牌袖擺",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/6/desc",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "name",
+      "ptr": "/dataList/7/name",
+      "kind": "new",
+      "new_kr": "르루주 시그니처 소맷자락",
+      "new_zh": "丹紅派 招牌袖擺",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/7/desc",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "name",
+      "ptr": "/dataList/8/name",
+      "kind": "new",
+      "new_kr": "르루주 시그니처 소맷자락",
+      "new_zh": "丹紅派 招牌袖擺",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/8/desc",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "name",
+      "ptr": "/dataList/9/name",
+      "kind": "new",
+      "new_kr": "몸통",
+      "new_zh": "軀幹",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/9/desc",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "name",
+      "ptr": "/dataList/10/name",
+      "kind": "new",
+      "new_kr": "르루주 점원",
+      "new_zh": "丹紅派 專櫃人員",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Enemies-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/10/desc",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/125/id",
+      "kind": "new",
+      "new_kr": "limtochess_packselect_toggle_fragment_count",
+      "new_zh": "limtochess_packselect_toggle_fragment_count",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/125/content",
+      "kind": "new",
+      "new_kr": "조각 +{0}",
+      "new_zh": "碎片 +{0}",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/126/id",
+      "kind": "new",
+      "new_kr": "limtochess_packselect_toggle_fragment_generic_count",
+      "new_zh": "limtochess_packselect_toggle_fragment_generic_count",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/126/content",
+      "kind": "new",
+      "new_kr": "범용 조각 +{0}",
+      "new_zh": "通用碎片 +{0}",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:LimtochessUI.json|/dataList/369/content"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/139/id",
+      "kind": "new",
+      "new_kr": "limtochess_packselect_summary_fragment_gain",
+      "new_zh": "limtochess_packselect_summary_fragment_gain",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/139/content",
+      "kind": "new",
+      "new_kr": "{0} 조각 +{1} ({2}/{3})",
+      "new_zh": "{0}的碎片 +{1}（{2}/{3}）",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/140/id",
+      "kind": "new",
+      "new_kr": "limtochess_packselect_summary_fragment_syncup",
+      "new_zh": "limtochess_packselect_summary_fragment_syncup",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/140/content",
+      "kind": "new",
+      "new_kr": "{0} 조각 +{1} → 동기화 {2}단계 ({3}/{4})",
+      "new_zh": "{0}的碎片 +{1} → 同步{2}階段（{3}/{4}）",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/141/id",
+      "kind": "new",
+      "new_kr": "limtochess_packselect_summary_fragment_synccap",
+      "new_zh": "limtochess_packselect_summary_fragment_synccap",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/141/content",
+      "kind": "new",
+      "new_kr": "{0} 조각 +{1} → 동기화 {2}단계",
+      "new_zh": "{0}的碎片 +{1} → 同步{2}階段",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/142/id",
+      "kind": "new",
+      "new_kr": "limtochess_packselect_summary_fragment_synccap_generic",
+      "new_zh": "limtochess_packselect_summary_fragment_synccap_generic",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/142/content",
+      "kind": "new",
+      "new_kr": "{0} 조각 +{1} → 동기화 {2}단계 · 범용 조각 +{3}",
+      "new_zh": "{0}的碎片 +{1} → 同步{2}階段、通用碎片 +{3}",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/143/id",
+      "kind": "new",
+      "new_kr": "limtochess_packselect_summary_fragment_keep_gain",
+      "new_zh": "limtochess_packselect_summary_fragment_keep_gain",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/143/content",
+      "kind": "new",
+      "new_kr": "{0} 조각 +{1} (보관 {2}개)",
+      "new_zh": "{0}的碎片 +{1}（存放{2}個）",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/490/content",
+      "old_ptr": "/dataList/484/content",
+      "kind": "kr-changed",
+      "old_kr": "제 {0}도상 전투가 {1}의 적으로 바뀜",
+      "new_kr": "제 {0}도상 추가",
+      "old_zh": "第{0}圖式的戰鬥變為{1}的敵人",
+      "new_zh": "新增第{0}圖式",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261203T032135-e587ad14"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/508/id",
+      "kind": "new",
+      "new_kr": "limtochess_event_boss_name_leruse",
+      "new_zh": "limtochess_event_boss_name_leruse",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/508/content",
+      "kind": "new",
+      "new_kr": "르루주 브랜드 디렉터",
+      "new_zh": "丹紅派 品牌總監",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/615/id",
+      "kind": "new",
+      "new_kr": "limtochess_affiliation_name_L_CORP",
+      "new_zh": "limtochess_affiliation_name_L_CORP",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/615/content",
+      "kind": "new",
+      "new_kr": "L사",
+      "new_zh": "L公司",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/701/id",
+      "kind": "new",
+      "new_kr": "limtochess_confirm_personality_replace_title",
+      "new_zh": "limtochess_confirm_personality_replace_title",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/701/content",
+      "kind": "new",
+      "new_kr": "인격 교체",
+      "new_zh": "替換人格",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:LimtochessUI.json|/dataList/192/content"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/702/id",
+      "kind": "new",
+      "new_kr": "limtochess_confirm_personality_replace_desc",
+      "new_zh": "limtochess_confirm_personality_replace_desc",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/702/content",
+      "kind": "new",
+      "new_kr": "{0}의 인격을 교체하시겠습니까?",
+      "new_zh": "要替換{0}的人格嗎？",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1033/id",
+      "kind": "new",
+      "new_kr": "limtochess_event_boss_weakness_leruse",
+      "new_zh": "limtochess_event_boss_weakness_leruse",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1033/content",
+      "kind": "new",
+      "new_kr": "[권장 속성 : 참격·탐식]",
+      "new_zh": "[推薦屬性：斬擊、暴食]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1034/id",
+      "kind": "new",
+      "new_kr": "limtochess_egoaim_part_hold",
+      "new_zh": "limtochess_egoaim_part_hold",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1034/content",
+      "kind": "new",
+      "new_kr": "머무르면 부위 선택",
+      "new_zh": "停留即可選擇部位",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1035/id",
+      "kind": "new",
+      "new_kr": "limtochess_egoaim_part_picking",
+      "new_zh": "limtochess_egoaim_part_picking",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1035/content",
+      "kind": "new",
+      "new_kr": "부위 선택 중",
+      "new_zh": "正在選擇部位",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1036/id",
+      "kind": "new",
+      "new_kr": "limtochess_egoaim_part_closing",
+      "new_zh": "limtochess_egoaim_part_closing",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1036/content",
+      "kind": "new",
+      "new_kr": "부위 선택 닫는 중",
+      "new_zh": "正在關閉部位選擇",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1037/id",
+      "kind": "new",
+      "new_kr": "limtochess_egoaim_part_cancel",
+      "new_zh": "limtochess_egoaim_part_cancel",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1037/content",
+      "kind": "new",
+      "new_kr": "닫기",
+      "new_zh": "關閉",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:LimtochessUI.json|/dataList/260/content"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1038/id",
+      "kind": "new",
+      "new_kr": "limtochess_mission_category_title_SCHEMA_CRAFT_CLEAR",
+      "new_zh": "limtochess_mission_category_title_SCHEMA_CRAFT_CLEAR",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1038/content",
+      "kind": "new",
+      "new_kr": "클리어",
+      "new_zh": "通關",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1039/id",
+      "kind": "new",
+      "new_kr": "limtochess_mission_category_title_SCHEMA_CRAFT_BOSS",
+      "new_zh": "limtochess_mission_category_title_SCHEMA_CRAFT_BOSS",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1039/content",
+      "kind": "new",
+      "new_kr": "보스",
+      "new_zh": "BOSS",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:LimtochessUI.json|/dataList/17/content"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1040/id",
+      "kind": "new",
+      "new_kr": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK",
+      "new_zh": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1040/content",
+      "kind": "new",
+      "new_kr": "편성",
+      "new_zh": "編隊",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:LimtochessUI.json|/dataList/38/content"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1041/id",
+      "kind": "new",
+      "new_kr": "limtochess_mission_category_title_SCHEMA_CRAFT_COMPLETION",
+      "new_zh": "limtochess_mission_category_title_SCHEMA_CRAFT_COMPLETION",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1041/content",
+      "kind": "new",
+      "new_kr": "완성",
+      "new_zh": "完成",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:LimtochessUI.json|/dataList/289/content"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1042/id",
+      "kind": "new",
+      "new_kr": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK_BUILDING",
+      "new_zh": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK_BUILDING",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1042/content",
+      "kind": "new",
+      "new_kr": "구축",
+      "new_zh": "構築",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1043/id",
+      "kind": "new",
+      "new_kr": "limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP",
+      "new_zh": "limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1043/content",
+      "kind": "new",
+      "new_kr": "고난",
+      "new_zh": "苦難",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:LimtochessUI.json|/dataList/752/content"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1044/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401001001",
+      "new_zh": "mission_ui_condition_tags_401001001",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1044/content",
+      "kind": "new",
+      "new_kr": "제 1도상 보스 전투 클리어",
+      "new_zh": "通關第1圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1045/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401001002",
+      "new_zh": "mission_ui_condition_tags_401001002",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1045/content",
+      "kind": "new",
+      "new_kr": "제 2도상 보스 전투 클리어",
+      "new_zh": "通關第2圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1046/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401001003",
+      "new_zh": "mission_ui_condition_tags_401001003",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1046/content",
+      "kind": "new",
+      "new_kr": "제 3도상 보스 전투 {0}회 클리어",
+      "new_zh": "通關第3圖式BOSS戰鬥{0}次",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1047/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401001005",
+      "new_zh": "mission_ui_condition_tags_401001005",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1047/content",
+      "kind": "new",
+      "new_kr": "제 4도상 보스 전투 {0}회 클리어",
+      "new_zh": "通關第4圖式BOSS戰鬥{0}次",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1048/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401001008",
+      "new_zh": "mission_ui_condition_tags_401001008",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1048/content",
+      "kind": "new",
+      "new_kr": "제 5도상 보스 전투 {0}회 클리어",
+      "new_zh": "通關第5圖式BOSS戰鬥{0}次",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1049/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401001012",
+      "new_zh": "mission_ui_condition_tags_401001012",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1049/content",
+      "kind": "new",
+      "new_kr": "정예 전투 누적 {0}회 승리",
+      "new_zh": "菁英遭遇戰累計勝利{0}次",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1050/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401001013",
+      "new_zh": "mission_ui_condition_tags_401001013",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1050/content",
+      "kind": "new",
+      "new_kr": "도상 보스 전투 누적 {0}회 승리",
+      "new_zh": "圖式BOSS戰鬥累計勝利{0}次",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1051/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401002001",
+      "new_zh": "mission_ui_condition_tags_401002001",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1051/content",
+      "kind": "new",
+      "new_kr": "최종 보스 쥰 클리어",
+      "new_zh": "通關最終BOSS 俊",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1052/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401002002",
+      "new_zh": "mission_ui_condition_tags_401002002",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1052/content",
+      "kind": "new",
+      "new_kr": "선택지에서 \"어딘가에서 나는 음악소리였다. 흥겨운 박자다.\" 선택으로 등장한 최종 보스 클리어",
+      "new_zh": "通關在選項中選擇「是從某處傳來的音樂聲。節奏很歡快。」而登場的最終BOSS",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1053/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401002003",
+      "new_zh": "mission_ui_condition_tags_401002003",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1053/content",
+      "kind": "new",
+      "new_kr": "선택지에서 \"어두워진 주변이다. 단말기를 꺼내 시간을 살펴보자.\" 선택으로 등장한 최종 보스 클리어",
+      "new_zh": "通關在選項中選擇「周遭變暗了。拿出終端機看看時間吧。」而登場的最終BOSS",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1054/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401002004",
+      "new_zh": "mission_ui_condition_tags_401002004",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1054/content",
+      "kind": "new",
+      "new_kr": "선택지에서 \"무언가가 짖고 있는 소리였다.\" 선택으로 등장한 최종 보스 클리어",
+      "new_zh": "通關在選項中選擇「是某種東西在吠叫的聲音。」而登場的最終BOSS",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1055/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401002005",
+      "new_zh": "mission_ui_condition_tags_401002005",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1055/content",
+      "kind": "new",
+      "new_kr": "선택지에서 \"구름을 벤다.\" 선택으로 등장한 최종 보스 클리어",
+      "new_zh": "通關在選項中選擇「斬開雲朵。」而登場的最終BOSS",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1056/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401002006",
+      "new_zh": "mission_ui_condition_tags_401002006",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1056/content",
+      "kind": "new",
+      "new_kr": "선택지에서 \"자장가가 들리는 쪽으로 따라간다.\" 선택으로 등장한 최종 보스 클리어",
+      "new_zh": "通關在選項中選擇「循著搖籃曲傳來的方向走去。」而登場的最終BOSS",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1057/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003001",
+      "new_zh": "mission_ui_condition_tags_401003001",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1057/content",
+      "kind": "new",
+      "new_kr": "화상 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少8名燒傷關鍵字人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1058/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003002",
+      "new_zh": "mission_ui_condition_tags_401003002",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1058/content",
+      "kind": "new",
+      "new_kr": "출혈 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少8名流血關鍵字人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1059/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003003",
+      "new_zh": "mission_ui_condition_tags_401003003",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1059/content",
+      "kind": "new",
+      "new_kr": "진동 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少8名震顫關鍵字人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1060/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003004",
+      "new_zh": "mission_ui_condition_tags_401003004",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1060/content",
+      "kind": "new",
+      "new_kr": "파열 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少8名破裂關鍵字人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1061/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003005",
+      "new_zh": "mission_ui_condition_tags_401003005",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1061/content",
+      "kind": "new",
+      "new_kr": "침잠 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少8名沉淪關鍵字人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1062/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003006",
+      "new_zh": "mission_ui_condition_tags_401003006",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1062/content",
+      "kind": "new",
+      "new_kr": "호흡 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少8名呼吸法關鍵字人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1063/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003007",
+      "new_zh": "mission_ui_condition_tags_401003007",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1063/content",
+      "kind": "new",
+      "new_kr": "충전 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少8名充能關鍵字人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1064/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003008",
+      "new_zh": "mission_ui_condition_tags_401003008",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1064/content",
+      "kind": "new",
+      "new_kr": "참격 스킬을 둘 이상 보유한 인격 8명을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成8名擁有至少2個斬擊技能的人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1065/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003009",
+      "new_zh": "mission_ui_condition_tags_401003009",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1065/content",
+      "kind": "new",
+      "new_kr": "관통 스킬을 둘 이상 보유한 인격 8명을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成8名擁有至少2個突刺技能的人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1066/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003010",
+      "new_zh": "mission_ui_condition_tags_401003010",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1066/content",
+      "kind": "new",
+      "new_kr": "타격 스킬을 둘 이상 보유한 인격 8명을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成8名擁有至少2個打擊技能的人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1067/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003011",
+      "new_zh": "mission_ui_condition_tags_401003011",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1067/content",
+      "kind": "new",
+      "new_kr": "H사 소속 인격 6명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少6名H公司所屬人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1068/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003012",
+      "new_zh": "mission_ui_condition_tags_401003012",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1068/content",
+      "kind": "new",
+      "new_kr": "거미집 소속 인격 6명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少6名蜘蛛巢所屬人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1069/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003013",
+      "new_zh": "mission_ui_condition_tags_401003013",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1069/content",
+      "kind": "new",
+      "new_kr": "검계 소속 인격 6명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少6名劍契組所屬人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1070/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003014",
+      "new_zh": "mission_ui_condition_tags_401003014",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1070/content",
+      "kind": "new",
+      "new_kr": "시지프 소속 인격 6명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少6名薛西弗斯所屬人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1071/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003015",
+      "new_zh": "mission_ui_condition_tags_401003015",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1071/content",
+      "kind": "new",
+      "new_kr": "라만차랜드 소속 인격 4명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少4名拉．曼查領所屬人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1072/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003016",
+      "new_zh": "mission_ui_condition_tags_401003016",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1072/content",
+      "kind": "new",
+      "new_kr": "엄지 소속 인격 4명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少4名拇指所屬人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1073/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003017",
+      "new_zh": "mission_ui_condition_tags_401003017",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1073/content",
+      "kind": "new",
+      "new_kr": "검지 소속 인격 3명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少3名食指所屬人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1074/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003018",
+      "new_zh": "mission_ui_condition_tags_401003018",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1074/content",
+      "kind": "new",
+      "new_kr": "중지 소속 인격 6명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少6名中指所屬人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1075/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003019",
+      "new_zh": "mission_ui_condition_tags_401003019",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1075/content",
+      "kind": "new",
+      "new_kr": "약지 소속 인격 4명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少4名環指所屬人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1076/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003020",
+      "new_zh": "mission_ui_condition_tags_401003020",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1076/content",
+      "kind": "new",
+      "new_kr": "새벽 사무소 소속 인격 3명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少3名黎明事務所所屬人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1077/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003021",
+      "new_zh": "mission_ui_condition_tags_401003021",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1077/content",
+      "kind": "new",
+      "new_kr": "쐐기 사무소 소속 인격 3명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少3名楔事務所所屬人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1078/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003022",
+      "new_zh": "mission_ui_condition_tags_401003022",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1078/content",
+      "kind": "new",
+      "new_kr": "자동 편성으로 시작한 판으로 제 5도상 보스 전투 클리어 {0}회",
+      "new_zh": "在以自動編隊開始的對局中，通關第5圖式BOSS戰鬥{0}次",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1079/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003025",
+      "new_zh": "mission_ui_condition_tags_401003025",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1079/content",
+      "kind": "new",
+      "new_kr": "직접 편성에서 3코스트 이하 인격만 편성하고 시작하여 제 5도상 보스 전투 클리어",
+      "new_zh": "以手動編隊僅編成經費不高於3的人格開始，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1080/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003026",
+      "new_zh": "mission_ui_condition_tags_401003026",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1080/content",
+      "kind": "new",
+      "new_kr": "권장 구축력보다 낮은 구축력으로 제 5도상 보스 전투 클리어",
+      "new_zh": "以低於推薦構築力的構築力通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1081/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003027",
+      "new_zh": "mission_ui_condition_tags_401003027",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1081/content",
+      "kind": "new",
+      "new_kr": "구축력 800 이상으로 제 5도상 보스 전투 클리어",
+      "new_zh": "以不低於800的構築力通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1082/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003028",
+      "new_zh": "mission_ui_condition_tags_401003028",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1082/content",
+      "kind": "new",
+      "new_kr": "구축력 1,200 이상으로 제 5도상 보스 전투 클리어",
+      "new_zh": "以不低於1,200的構築力通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1083/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401003029",
+      "new_zh": "mission_ui_condition_tags_401003029",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1083/content",
+      "kind": "new",
+      "new_kr": "구축력 1,500 이상으로 제 5도상 보스 전투 클리어",
+      "new_zh": "以不低於1,500的構築力通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1084/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401004001",
+      "new_zh": "mission_ui_condition_tags_401004001",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1084/content",
+      "kind": "new",
+      "new_kr": "동기화 4단계 인격 4명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少4名同步4階段的人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1085/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401004002",
+      "new_zh": "mission_ui_condition_tags_401004002",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1085/content",
+      "kind": "new",
+      "new_kr": "동기화 4단계 인격 6명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少6名同步4階段的人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1086/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401004003",
+      "new_zh": "mission_ui_condition_tags_401004003",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1086/content",
+      "kind": "new",
+      "new_kr": "동기화 4단계 인격 7명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少7名同步4階段的人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1087/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401004004",
+      "new_zh": "mission_ui_condition_tags_401004004",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1087/content",
+      "kind": "new",
+      "new_kr": "동기화 4단계 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어",
+      "new_zh": "編成至少8名同步4階段的人格，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1088/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401005001",
+      "new_zh": "mission_ui_condition_tags_401005001",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1088/content",
+      "kind": "new",
+      "new_kr": "이상의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "將李箱的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1089/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401005002",
+      "new_zh": "mission_ui_condition_tags_401005002",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1089/content",
+      "kind": "new",
+      "new_kr": "파우스트의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "將浮士德的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1090/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401005003",
+      "new_zh": "mission_ui_condition_tags_401005003",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1090/content",
+      "kind": "new",
+      "new_kr": "돈키호테의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "將唐吉訶德的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1091/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401005004",
+      "new_zh": "mission_ui_condition_tags_401005004",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1091/content",
+      "kind": "new",
+      "new_kr": "료슈의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "將良秀的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1092/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401005005",
+      "new_zh": "mission_ui_condition_tags_401005005",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1092/content",
+      "kind": "new",
+      "new_kr": "뫼르소의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "將莫梭的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1093/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401005006",
+      "new_zh": "mission_ui_condition_tags_401005006",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1093/content",
+      "kind": "new",
+      "new_kr": "홍루의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "將鴻璐的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1094/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401005007",
+      "new_zh": "mission_ui_condition_tags_401005007",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1094/content",
+      "kind": "new",
+      "new_kr": "히스클리프의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "將希斯克利夫的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1095/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401005008",
+      "new_zh": "mission_ui_condition_tags_401005008",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1095/content",
+      "kind": "new",
+      "new_kr": "이스마엘의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "將以實瑪利的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1096/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401005009",
+      "new_zh": "mission_ui_condition_tags_401005009",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1096/content",
+      "kind": "new",
+      "new_kr": "로쟈의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "將羅佳的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1097/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401005010",
+      "new_zh": "mission_ui_condition_tags_401005010",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1097/content",
+      "kind": "new",
+      "new_kr": "싱클레어의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "將辛克萊的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1098/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401005011",
+      "new_zh": "mission_ui_condition_tags_401005011",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1098/content",
+      "kind": "new",
+      "new_kr": "오티스의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "將奧提斯的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1099/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401005012",
+      "new_zh": "mission_ui_condition_tags_401005012",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1099/content",
+      "kind": "new",
+      "new_kr": "그레고르의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "將格里高爾的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1100/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401006001",
+      "new_zh": "mission_ui_condition_tags_401006001",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1100/content",
+      "kind": "new",
+      "new_kr": "고난을 얻은 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "在獲得苦難的狀態下通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1101/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401006002",
+      "new_zh": "mission_ui_condition_tags_401006002",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1101/content",
+      "kind": "new",
+      "new_kr": "제 5도상의 도상 왜곡을 얻은 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "在獲得第5圖式的圖式扭曲的狀態下通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1102/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401006003",
+      "new_zh": "mission_ui_condition_tags_401006003",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1102/content",
+      "kind": "new",
+      "new_kr": "고난과 제 5도상의 도상 왜곡을 얻은 상태로 제 5도상 보스 전투 클리어",
+      "new_zh": "在獲得苦難與第5圖式的圖式扭曲的狀態下通關第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1103/id",
+      "kind": "new",
+      "new_kr": "mission_ui_condition_tags_401006004",
+      "new_zh": "mission_ui_condition_tags_401006004",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1103/content",
+      "kind": "new",
+      "new_kr": "재도전 없이 제 5도상 보스 전투까지 클리어",
+      "new_zh": "不重新挑戰，一路通關至第5圖式BOSS戰鬥",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1106/id",
+      "kind": "new",
+      "new_kr": "limtochess_egobar_hint_duel",
+      "new_zh": "limtochess_egobar_hint_duel",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1106/content",
+      "kind": "new",
+      "new_kr": "합",
+      "new_zh": "拚點",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:LimtochessUI.json|/dataList/864/content"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1107/id",
+      "kind": "new",
+      "new_kr": "limtochess_egobar_hint_duel_rate",
+      "new_zh": "limtochess_egobar_hint_duel_rate",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1107/content",
+      "kind": "new",
+      "new_kr": "합 {0}%",
+      "new_zh": "拚點 {0}%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1108/id",
+      "kind": "new",
+      "new_kr": "limtochess_egobar_hint_duel_predicted",
+      "new_zh": "limtochess_egobar_hint_duel_predicted",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1108/content",
+      "kind": "new",
+      "new_kr": "합 예상",
+      "new_zh": "預計拚點",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1109/id",
+      "kind": "new",
+      "new_kr": "limtochess_egobar_hint_onesided",
+      "new_zh": "limtochess_egobar_hint_onesided",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1109/content",
+      "kind": "new",
+      "new_kr": "일방",
+      "new_zh": "單方面",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:LimtochessUI.json|/dataList/865/content"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1110/id",
+      "kind": "new",
+      "new_kr": "limtochess_egobar_hint_auto_target",
+      "new_zh": "limtochess_egobar_hint_auto_target",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1110/content",
+      "kind": "new",
+      "new_kr": "자동",
+      "new_zh": "自動",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1111/id",
+      "kind": "new",
+      "new_kr": "limtochess_ink_pass_tab_mission",
+      "new_zh": "limtochess_ink_pass_tab_mission",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1111/content",
+      "kind": "new",
+      "new_kr": "업적",
+      "new_zh": "成就",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1112/id",
+      "kind": "new",
+      "new_kr": "limtochess_egobar_notice_lack_item",
+      "new_zh": "limtochess_egobar_notice_lack_item",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1112/content",
+      "kind": "new",
+      "new_kr": "{0} {1}",
+      "new_zh": "{0} {1}",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1113/id",
+      "kind": "new",
+      "new_kr": "limtochess_roominfo_retry_label",
+      "new_zh": "limtochess_roominfo_retry_label",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1113/content",
+      "kind": "new",
+      "new_kr": "재도전 기회",
+      "new_zh": "重新挑戰機會",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1114/id",
+      "kind": "new",
+      "new_kr": "limtochess_roominfo_retry_count",
+      "new_zh": "limtochess_roominfo_retry_count",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1114/content",
+      "kind": "new",
+      "new_kr": "{0}/{1}",
+      "new_zh": "{0}/{1}",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1115/id",
+      "kind": "new",
+      "new_kr": "limtochess_bossreward_pack_grade_badge",
+      "new_zh": "limtochess_bossreward_pack_grade_badge",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1115/content",
+      "kind": "new",
+      "new_kr": "{0}-{1}",
+      "new_zh": "{0}-{1}",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1116/id",
+      "kind": "new",
+      "new_kr": "limtochess_bossreward_pack_sinner_joined",
+      "new_zh": "limtochess_bossreward_pack_sinner_joined",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1116/content",
+      "kind": "new",
+      "new_kr": "현재 편성 중",
+      "new_zh": "目前編隊中",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1117/id",
+      "kind": "new",
+      "new_kr": "limtochess_ending_skip",
+      "new_zh": "limtochess_ending_skip",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1117/content",
+      "kind": "new",
+      "new_kr": "SKIP",
+      "new_zh": "SKIP",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1118/id",
+      "kind": "new",
+      "new_kr": "limtochess_rerollrate_title",
+      "new_zh": "limtochess_rerollrate_title",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1118/content",
+      "kind": "new",
+      "new_kr": "새로고침 확률",
+      "new_zh": "刷新機率",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1119/id",
+      "kind": "new",
+      "new_kr": "limtochess_rerollrate_desc",
+      "new_zh": "limtochess_rerollrate_desc",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1119/content",
+      "kind": "new",
+      "new_kr": "카드를 새로고침하면 아래 확률로 인격 · E.G.O가 등장합니다.\n등장 확률은 소수점 3번째 자리에서 버림한 수치이며, 실제 합산 확률은 100%에 맞추어 적용됩니다.",
+      "new_zh": "刷新卡牌時，人格、E.G.O將以下列機率出現。\n出現機率為捨去小數點第3位後的數值，實際總機率會以合計100%套用。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1120/id",
+      "kind": "new",
+      "new_kr": "limtochess_rerollrate_head_rate",
+      "new_zh": "limtochess_rerollrate_head_rate",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1120/content",
+      "kind": "new",
+      "new_kr": "확률",
+      "new_zh": "機率",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:LimtochessUI.json|/dataList/798/content"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1121/id",
+      "kind": "new",
+      "new_kr": "limtochess_map_hardship_run_notice",
+      "new_zh": "limtochess_map_hardship_run_notice",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1121/content",
+      "kind": "new",
+      "new_kr": "※ 고난은 이번 도상구축의 모든 전투에 적용됩니다.",
+      "new_zh": "※ 苦難將套用於本次圖式構築的所有戰鬥。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1122/id",
+      "kind": "new",
+      "new_kr": "limtochess_map_levelup_title",
+      "new_zh": "limtochess_map_levelup_title",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1122/content",
+      "kind": "new",
+      "new_kr": "LEVEL UP",
+      "new_zh": "LEVEL UP",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1123/id",
+      "kind": "new",
+      "new_kr": "limtochess_map_levelup_card_gain",
+      "new_zh": "limtochess_map_levelup_card_gain",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1123/content",
+      "kind": "new",
+      "new_kr": "Lv +{0}",
+      "new_zh": "Lv +{0}",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1124/id",
+      "kind": "new",
+      "new_kr": "limtochess_rerollrate_head_ego",
+      "new_zh": "limtochess_rerollrate_head_ego",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1124/content",
+      "kind": "new",
+      "new_kr": "E.G.O 등급",
+      "new_zh": "E.G.O等級",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:LimtochessUI.json|/dataList/113/content"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1125/id",
+      "kind": "new",
+      "new_kr": "limtochess_rerollrate_head_cost",
+      "new_zh": "limtochess_rerollrate_head_cost",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1125/content",
+      "kind": "new",
+      "new_kr": "인격 코스트",
+      "new_zh": "人格經費",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:LimtochessUI.json|/dataList/112/content"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1126/id",
+      "kind": "new",
+      "new_kr": "limtochess_report_attempt_no",
+      "new_zh": "limtochess_report_attempt_no",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1126/content",
+      "kind": "new",
+      "new_kr": "#{0}",
+      "new_zh": "#{0}",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1127/id",
+      "kind": "new",
+      "new_kr": "limtochess_report_attempt_title",
+      "new_zh": "limtochess_report_attempt_title",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1127/content",
+      "kind": "new",
+      "new_kr": "재시도",
+      "new_zh": "重試",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/226/id",
+      "kind": "deleted",
+      "old_kr": "limtochess_map_elite_conversion_warning",
+      "old_zh": "limtochess_map_elite_conversion_warning",
+      "old_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/226/content",
+      "kind": "deleted",
+      "old_kr": "(※ 초과 굴림 3번째부터 이번 도상의 남은 일반 전투가 모두 정예 전투로 바뀝니다.)",
+      "old_zh": "（※ 從第3次超額擲骰起，本圖式剩餘的常規遭遇戰將全部變為菁英遭遇戰。）",
+      "old_origin": "claude",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "MainUIText.json",
+      "field": "id",
+      "ptr": "/dataList/526/id",
+      "kind": "new",
+      "new_kr": "unitinfo_synergy_member_ego_required_level",
+      "new_zh": "unitinfo_synergy_member_ego_required_level",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "MainUIText.json",
+      "field": "content",
+      "ptr": "/dataList/526/content",
+      "kind": "new",
+      "new_kr": "{0} - 환상 해석 {1}단계",
+      "new_zh": "{0} - 異想解析{1}階段",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "MirrorDungeonRentalName.json",
+      "field": "content",
+      "ptr": "/dataList/39/content",
+      "kind": "new",
+      "new_kr": "충전",
+      "new_zh": "充能",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:MirrorDungeonRentalName.json|/dataList/11/content"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Abnormality_Refraction6.json",
+      "field": "desc",
+      "ptr": "/dataList/54/desc",
+      "kind": "kr-changed",
+      "old_kr": "스테이지 시작 시, 모든 적에게 [ObservedPerson] 1을 부여하고\n[ObservedPerson]가 적용된 인원 수만큼 [Breath] 위력을 얻고 [Breath] 횟수 증가\n\n턴 시작 시, [ObservedPerson]를 보유하지 않은 대상에게 [ObservedPerson] 1 부여\n\n대상의 [ObservedPerson] 10당 스킬로 부여하는 [Vibration] 위력, [Vibration] 횟수 부여량 +1 (최대 3)",
+      "new_kr": "턴 시작 시, [ObservedPerson]를 보유하지 않은 대상에게 [ObservedPerson] 1 부여\n\n대상의 [ObservedPerson] 10당 스킬로 부여하는 [Vibration] 위력, [Vibration] 횟수 부여량 +1 (최대 3)",
+      "old_zh": "關卡開始時，對全體敵方單位施加1層 [ObservedPerson]，\n根據被施加 [ObservedPerson] 的單位數，使自身獲得相應的 [Breath] 強度與 [Breath] 回數\n\n回合開始時，對未帶有 [ObservedPerson] 的目標施加1層 [ObservedPerson]\n \n目標每帶有10層 [ObservedPerson]，令自身技能所施加的 [Vibration] 強度與 [Vibration] 回數皆額外+1(最多+3)",
+      "new_zh": "回合開始時，對未帶有 [ObservedPerson] 的目標施加1層 [ObservedPerson]\n\n目標每帶有10層 [ObservedPerson]，令自身技能所施加的 [Vibration] 強度與 [Vibration] 回數皆額外+1(最多+3)",
+      "old_origin": "paratranz",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261203T031934-01634a4c"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/0/desc",
+      "kind": "kr-changed",
+      "old_kr": "[PanicChangeLock] 효과가 적용되며,\n정신력이 0 미만으로 내려가지 않음\n\n이번 전투에서 흑운회 제3조장 미네에게 다음 효과 적용\n- <color=#ff6000><mark=#ff000040><b><u>참격 속성 E.G.O 스킬과 합 진행 시, 합 위력 -5</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>참격 속성 E.G.O 스킬로 받는 피해량 +(150/코인 수)%</u></b></mark></color>",
+      "new_kr": "[PanicChangeLock] 효과가 적용되며,\n정신력이 -15 미만으로 내려가지 않음\n정신력이 -15에서는 [Sinking]으로 정신력 감소 대신 우울 속성 피해를 받음\n\n이번 전투에서 흑운회 제3조장 미네에게 다음 효과 적용\n- <color=#ff6000><mark=#ff000040><b><u>참격 속성 E.G.O 스킬과 합 진행 시, 합 위력 -5</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>참격 속성 E.G.O 스킬로 받는 피해량 +(150/코인 수)%</u></b></mark></color>",
+      "old_zh": "適用 [PanicChangeLock] 效果，\n理智值不會降至低於0\n\n本場戰鬥中，對黑雲會 第3組長 美音適用以下效果\n- <color=#ff6000><mark=#ff000040><b><u>與斬擊屬性E.G.O技能拚點時，拚點威力-5</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>受到斬擊屬性E.G.O技能造成的傷害+(150/硬幣數量)%</u></b></mark></color>",
+      "new_zh": "適用 [PanicChangeLock] 效果，\n理智值不會降至低於-15\n理智值為-15時，[Sinking] 不再減少理智值，改為受到憂鬱屬性傷害\n\n本場戰鬥中，對黑雲會 第3組長 美音適用以下效果\n- <color=#ff6000><mark=#ff000040><b><u>與斬擊屬性E.G.O技能拚點時，拚點威力-5</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>受到斬擊屬性E.G.O技能造成的傷害+(150/硬幣數量)%</u></b></mark></color>",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261203T031934-01634a4c"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/5/desc",
+      "kind": "kr-changed",
+      "old_kr": "이번 전투에서 리카르도에게 다음 효과 적용\n- 최대 체력 +25%, 흐트러짐 선 하나 제거(25%)\n- <color=#ff6000><mark=#ff000040><b><u>타격 속성 스킬로 받는 피해량 +50% (E.G.O 스킬일 경우, 대신 100%)</u></b></mark></color>\n- 정신력이 0 미만으로 내려가지 않음\n- 자신과 동일한 진영의 중지 소속이 사망할 때마다 리카르도의 속도 최솟값, 최댓값 +1 (각각 최대 3)\n- ‘다들 집합’ 사용 시, 아군 2명을 추가로 소환",
+      "new_kr": "이번 전투에서 리카르도에게 다음 효과 적용\n- 최대 체력 +25%, 흐트러짐 선 하나 제거(25%)\n- <color=#ff6000><mark=#ff000040><b><u>타격 속성 스킬로 받는 피해량 +50% (E.G.O 스킬일 경우, 대신 100%)</u></b></mark></color>\n- 정신력이 -15 미만으로 내려가지 않음\n- 정신력이 -15에서는 [Sinking]으로 정신력 감소 대신 우울 속성 피해를 받음\n- 자신과 동일한 진영의 중지 소속이 사망할 때마다 리카르도의 속도 최솟값, 최댓값 +1 (각각 최대 3)\n- ‘다들 집합’ 사용 시, 아군 2명을 추가로 소환",
+      "old_zh": "本場戰鬥中，對里卡多適用以下效果\n- 體力上限+25%，移除一條混亂閾值(25%)\n- <color=#ff6000><mark=#ff000040><b><u>受到打擊屬性技能造成的傷害+50%(若為E.G.O技能，則改為100%)</u></b></mark></color>\n- 理智值不會降至低於0\n- 每當與自身同陣營的中指成員死亡時，里卡多的速度值最小值、最大值+1(各自最多3)\n- 使用「全員集合」時，額外召喚2名友方單位",
+      "new_zh": "本場戰鬥中，對里卡多適用以下效果\n- 體力上限+25%，移除一條混亂閾值(25%)\n- <color=#ff6000><mark=#ff000040><b><u>受到打擊屬性技能造成的傷害+50%(若為E.G.O技能，則改為100%)</u></b></mark></color>\n- 理智值不會降至低於-15\n- 理智值為-15時，[Sinking] 不再減少理智值，改為受到憂鬱屬性傷害\n- 每當與自身同陣營的中指成員死亡時，里卡多的速度值最小值、最大值+1(各自最多3)\n- 使用「全員集合」時，額外召喚2名友方單位",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261203T031934-01634a4c"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "name",
+      "ptr": "/dataList/11/name",
+      "kind": "new",
+      "new_kr": "더욱 비울수록, 더욱 채워질 것이랍니다.",
+      "new_zh": "越是清空，就越會被填滿喔。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/11/desc",
+      "kind": "new",
+      "new_kr": "전투 중 누적으로 자신의 [ChargeRouge] 횟수를 20 소모할 때마다 [ChargeRouge] 위력 1 얻음\n\n자신의 [ChargeRouge] 위력이 3/5 이상이면, 모든 스킬의 코인 위력 +1/+2",
+      "new_zh": "戰鬥中，自身每累計消耗20回 [ChargeRouge]，使自身獲得1級 [ChargeRouge] 強度\n\n若自身的 [ChargeRouge] 強度不低於3/5級，所有技能的硬幣威力+1/+2",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "summary",
+      "ptr": "/dataList/11/summary",
+      "kind": "new",
+      "new_kr": "맥동 위력에 따라 코인 위력 증가",
+      "new_zh": "依脈動強度提升硬幣威力",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "name",
+      "ptr": "/dataList/12/name",
+      "kind": "new",
+      "new_kr": "요람을 떠받치는 손",
+      "new_zh": "托起搖籃的手",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/12/desc",
+      "kind": "new",
+      "new_kr": "2페이즈에서 특정 턴마다 르루주 시그니처 소맷자락[TabExplain] 부위 6개 생성하고 정신력 15 회복\n- 생성된 소맷자락[TabExplain] 부위는 [RougeManagerTentacle] 얻음\n- 소맷자락[TabExplain] 부위가 있으면, 흐트러짐 상태가 되지 않음\n- 소맷자락[TabExplain] 부위가 파괴될 때마다 가장 적은 무작위 E.G.O 자원 +2, 부위를 파괴한 대상의 정신력 10 회복\n\n소맷자락[TabExplain] 부위를 생성한 턴 종료 시 <color=#ff6000><mark=#ff000040><b><u>소맷자락[TabExplain] 부위가 하나라도 남아 있으면</u></b></mark></color>, 다음 턴에 ‘디렉팅’ 사용\n- 남은 소맷자락[TabExplain] 부위는 ‘디렉팅’을 사용한 턴 종료 시 모두 사라짐\n\n<color=#ff6000><mark=#ff000040><b><u>소맷자락[TabExplain] 부위를 모두 파괴했거나 ‘디렉팅’이 합에서 패배</u></b></mark></color>하면, 다음 턴에 공격 슬롯이 줄어듦\n- 소맷자락[TabExplain] 부위를 모두 파괴한 경우, 다음 턴 동안 [Vulnerable] 3, [Binding] 2 얻음",
+      "new_zh": "第2階段中，每到特定回合時，生成6個丹紅派 招牌袖擺[TabExplain] 部位，並恢復15點理智值\n- 生成的袖擺[TabExplain] 部位獲得 [RougeManagerTentacle]\n- 存在袖擺[TabExplain] 部位時，不會陷入混亂\n- 每當袖擺[TabExplain] 部位被破壞時，持有量最少的隨機罪孽碎片+2，並使破壞該部位的目標恢復10點理智值\n\n生成袖擺[TabExplain] 部位的回合結束時，<color=#ff6000><mark=#ff000040><b><u>若仍有任一袖擺[TabExplain] 部位留存</u></b></mark></color>，則於下回合使用「指導」\n- 剩餘的袖擺[TabExplain] 部位會在使用「指導」的回合結束時全部消失\n\n<color=#ff6000><mark=#ff000040><b><u>若袖擺[TabExplain] 部位全數被破壞，或「指導」拚點失敗</u></b></mark></color>，則下回合攻擊行動槽減少\n- 若袖擺[TabExplain] 部位全數被破壞，下回合內使自身獲得3層 [Vulnerable]、2層 [Binding]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "summary",
+      "ptr": "/dataList/12/summary",
+      "kind": "new",
+      "new_kr": "르루주 시그니처 소맷자락[TabExplain] 부위가 남으면 다음 턴에 ‘디렉팅’ 사용\n소맷자락[TabExplain] 부위를 모두 파괴하면 다음 턴에 공격 슬롯 감소",
+      "new_zh": "若丹紅派 招牌袖擺[TabExplain] 部位留存，則於下回合使用「指導」\n若袖擺[TabExplain] 部位全數被破壞，則下回合攻擊行動槽減少",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "flavor",
+      "ptr": "/dataList/12/flavor",
+      "kind": "new",
+      "new_kr": "브랜드는 생명과 같죠… 계속 돌봐주고 보살펴줘야 한답니다. 특히 이번처럼 새로운 방향성이 태어나려 할 때는요.",
+      "new_zh": "品牌就像生命一樣……必須持續地照料、呵護才行喔。尤其是像這次這樣，新的方向即將誕生的時候。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "name",
+      "ptr": "/dataList/13/name",
+      "kind": "new",
+      "new_kr": "시즌 교체 공지",
+      "new_zh": "換季公告",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/13/desc",
+      "kind": "new",
+      "new_kr": "1페이즈 동안, 턴 시작 시 <color=#ff6000><mark=#ff000040><b><u>르루주 고위 스태프가 모두 사망한 상태</u></b></mark></color>이면, 이번 턴 동안 공격 슬롯이 줄어들고 턴 종료 시 르루주 고위 스태프 3명을 불러옴 (새롭게 등장한 적들은 정신력이 30인 상태로 등장)\n\n이번 전투에서 처음으로 체력이 70% 미만이 되었을 때 턴이 즉시 종료되고, 2페이즈로 전환\n- 전장의 르루주 고위 스태프가 모두 퇴장함\n\n2페이즈에서 처음으로 체력이 35% 미만이 되었을 때 턴이 즉시 종료되고, 다음 턴에 르루주 시그니처 소맷자락[TabExplain] 부위 6개 생성\n- 소맷자락[TabExplain] 부위를 생성한 턴에는 발동하지 않음",
+      "new_zh": "第1階段中，回合開始時，若<color=#ff6000><mark=#ff000040><b><u>丹紅派 上級工作人員已全數死亡</u></b></mark></color>，則本回合內攻擊行動槽減少，並於回合結束時召來3名丹紅派 上級工作人員(新登場的敵人以30點理智值的狀態登場)\n\n本場戰鬥中首次體力低於70%時，立即結束回合並進入第2階段\n- 戰場上的丹紅派 上級工作人員全數退場\n\n第2階段中首次體力低於35%時，立即結束回合，並於下回合生成6個丹紅派 招牌袖擺[TabExplain] 部位\n- 生成袖擺[TabExplain] 部位的回合不會發動",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "summary",
+      "ptr": "/dataList/13/summary",
+      "kind": "new",
+      "new_kr": "르루주 고위 스태프가 모두 사망하면 공격 슬롯 감소\n체력 70% 미만 시 2페이즈로 전환",
+      "new_zh": "丹紅派 上級工作人員全數死亡時，攻擊行動槽減少\n體力低於70%時進入第2階段",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "flavor",
+      "ptr": "/dataList/13/flavor",
+      "kind": "new",
+      "new_kr": "이번 시즌은 끝났습니다. 이제부터 러프아웃 시즌입니다.",
+      "new_zh": "本季已經結束了。從現在起是反絨季。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "name",
+      "ptr": "/dataList/14/name",
+      "kind": "new",
+      "new_kr": "도상구축",
+      "new_zh": "圖式構築",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Passives_Enemy-schema.json|/dataList/0/name"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/14/desc",
+      "kind": "new",
+      "new_kr": "[PanicChangeLock] 효과가 적용되며,\n정신력이 -15 미만으로 내려가지 않음\n정신력이 -15에서는 [Sinking]으로 정신력 감소 대신 우울 속성 피해를 받음\n\n르루주 시그니처 소맷자락[TabExplain] 부위가 공격 스킬 사용 시 정신력 5 회복",
+      "new_zh": "適用 [PanicChangeLock] 效果，\n理智值不會降至低於-15\n理智值為-15時，[Sinking] 不再減少理智值，改為受到憂鬱屬性傷害\n\n丹紅派 招牌袖擺[TabExplain] 部位使用攻擊技能時，恢復5點理智值",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "flavor",
+      "ptr": "/dataList/14/flavor",
+      "kind": "new",
+      "new_kr": "“도상적으로 구축된 표상. 이 훈련을 통해 많은 걸 체험해볼 수 있을 거야. 특히 관리자, 당신은 유독 이 훈련에 잘 맞거든.”\n“시지프 탑이 건재했다면, 당신의 시스템은 어떤 모습이었을까?”",
+      "new_zh": "「以圖式構築而成的表象。透過這場訓練，應該能體驗到很多事。尤其是經理，你特別適合這場訓練。」\n「如果薛西弗斯塔依然健在，你的系統會是什麼模樣呢？」",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Passives_Enemy-schema.json|/dataList/0/flavor"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "name",
+      "ptr": "/dataList/15/name",
+      "kind": "new",
+      "new_kr": "느린 목을 노리는 낫",
+      "new_zh": "瞄準遲緩頸項的鐮刀",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Passives_Abnormality-a1c10p3.json|/dataList/42/name"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/15/desc",
+      "kind": "new",
+      "new_kr": "자신보다 속도가 느린 대상을 우선으로 지정\n스킬 사용 시 대상보다 속도가 빠르면, 대상과 자신의 속도 차이만큼 공격 레벨 증가\n턴 시작 시 자신의 [ChargeRouge] 위력이 2 이상, [ChargeRouge] 횟수가 10 이상이면, 강력한 스킬을 사용",
+      "new_zh": "優先選擇速度值低於自身的目標\n使用技能時，若速度值高於目標，則依目標與自身的速度值差距提升攻擊等級\n回合開始時，若自身的 [ChargeRouge] 強度不低於2級、[ChargeRouge] 回數不低於10回，則使用強力技能",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-schema.json",
+      "field": "flavor",
+      "ptr": "/dataList/15/flavor",
+      "kind": "new",
+      "new_kr": "맥동하는 포식자는 느린 목을 노리고, 그 차이만큼 치명적인 피해를 가한다.",
+      "new_zh": "脈動的掠食者瞄準遲緩的頸項，依其差距造成致命的傷害。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Passives_Abnormality-a1c10p3.json|/dataList/42/flavor"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "id",
+      "ptr": "/dataList/57/id",
+      "kind": "new",
+      "new_kr": "schemacraft_choice_202_option_b",
+      "new_zh": "schemacraft_choice_202_option_b",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/57/content",
+      "kind": "new",
+      "new_kr": "구름을 흩어낸다.",
+      "new_zh": "驅散雲朵。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "id",
+      "ptr": "/dataList/58/id",
+      "kind": "new",
+      "new_kr": "schemacraft_choice_202_option_b_desc",
+      "new_zh": "schemacraft_choice_202_option_b_desc",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/58/content",
+      "kind": "new",
+      "new_kr": "상상한 것이 마음에 들지 않는다면, 새로운 상상을 시작하면 될 뿐이다.",
+      "new_zh": "如果不喜歡想像出來的東西，只要開始新的想像就行了。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/62/content",
+      "old_ptr": "/dataList/60/content",
+      "kind": "kr-changed",
+      "old_kr": "",
+      "new_kr": "골목의 막다른 곳으로 왔네. 즉, 이번 훈련도 거의 끝나간다는 소리지. 이 골목의 끝에서 당신을 기다리고 있는 것이 무엇인지에 대해 떠올려봐. …들려? 자장가를 흥얼거리는 소리네. 기분 좋은 일을 앞두고 있는 듯한 콧노래야. 그리고 당신은 이 멜로디를 들어본 적이 있어. 자, 어떻게 하고 싶어?",
+      "old_zh": "",
+      "new_zh": "來到巷子的盡頭了。也就是說，這次的訓練也快要結束了。想一想，在這條巷子的盡頭等著你的會是什麼。……聽見了嗎？是哼著搖籃曲的聲音呢。像是有什麼好事即將到來似的哼歌聲。而且，你聽過這段旋律。來，你想怎麼做？",
+      "old_origin": "copy",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261203T032104-5388df4f"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/63/content",
+      "old_ptr": "/dataList/61/content",
+      "kind": "kr-changed",
+      "old_kr": "",
+      "new_kr": "자장가가 들리는 쪽으로 따라간다.",
+      "old_zh": "",
+      "new_zh": "循著搖籃曲傳來的方向走去。",
+      "old_origin": "copy",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261203T032104-5388df4f"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/64/content",
+      "old_ptr": "/dataList/62/content",
+      "kind": "kr-changed",
+      "old_kr": "",
+      "new_kr": "“아아, 오셨군요. 발밑 조심하세요. 공사를 시작하고 있거든요. 머지않아 저희들의 잃어버린 목소리를 만날 준비를 해야 하니까요.” 들뜬 목소리가 속삭이는 소리가 들린다. 머지않아 이 일대는 이들이 그토록 바라오던 명품관의 모습을 갖출지도 모른다.",
+      "old_zh": "",
+      "new_zh": "「啊啊，您來了啊。請小心腳下，我們正要開始施工。畢竟不久之後，我們就得做好準備，迎接我們失去的聲音了。」傳來一個雀躍的聲音在低聲細語。不久之後，這一帶或許就會有他們一直以來殷切盼望的精品館的模樣。",
+      "old_origin": "copy",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261203T032104-5388df4f"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "id",
+      "ptr": "/dataList/65/id",
+      "kind": "new",
+      "new_kr": "schemacraft_choice_203_option_b",
+      "new_zh": "schemacraft_choice_203_option_b",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/65/content",
+      "kind": "new",
+      "new_kr": "따라가지 않는다.",
+      "new_zh": "不跟過去。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "id",
+      "ptr": "/dataList/66/id",
+      "kind": "new",
+      "new_kr": "schemacraft_choice_203_option_b_desc",
+      "new_zh": "schemacraft_choice_203_option_b_desc",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/66/content",
+      "kind": "new",
+      "new_kr": "‘당신이 마주하길 원하지 않는다면, 아직 끝에 다다를 필요는 없지.’ 이건 어차피 나를 부르는 노랫소리가 아니므로, 따라갈 필요는 없을 것이다.",
+      "new_zh": "『如果你不想面對，就還不必走到盡頭。』反正這也不是呼喚我的歌聲，應該沒必要跟過去。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "id",
+      "ptr": "/dataList/67/id",
+      "kind": "new",
+      "new_kr": "schemacraft_ending_leruse_1",
+      "new_zh": "schemacraft_ending_leruse_1",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/67/content",
+      "kind": "new",
+      "new_kr": "“이방인들, 제 다리들을 꺾어 주저앉힌다고 하여… 붉은 신을 향한 우리의 기다림까지 잘라갈 수는 없답니다.”\n“이 요람이 완성된다면… 비로소…”",
+      "new_zh": "「異鄉人們，就算折斷我的腿、讓我倒地不起……也無法斬斷我們對丹紅之神的等待喔。」\n「只要這個搖籃完成……終於……」",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "id",
+      "ptr": "/dataList/68/id",
+      "kind": "new",
+      "new_kr": "schemacraft_ending_leruse_2",
+      "new_zh": "schemacraft_ending_leruse_2",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/68/content",
+      "kind": "new",
+      "new_kr": "숨소리가 멎어가면서도 그 자의 은은한 미소엔 흐트러짐이 없다.",
+      "new_zh": "即使氣息逐漸停止，那人淡淡的微笑依然絲毫不亂。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "id",
+      "ptr": "/dataList/69/id",
+      "kind": "new",
+      "new_kr": "schemacraft_ending_leruse_3",
+      "new_zh": "schemacraft_ending_leruse_3",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/69/content",
+      "kind": "new",
+      "new_kr": "“자, 이번 훈련은, 여기까지 하는 걸로 할까?”",
+      "new_zh": "「好了，這次的訓練，就到這裡為止吧？」",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "id",
+      "ptr": "/dataList/70/id",
+      "kind": "new",
+      "new_kr": "schemacraft_ending_leruse_4",
+      "new_zh": "schemacraft_ending_leruse_4",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/70/content",
+      "kind": "new",
+      "new_kr": "곧 뒷골목이 일렁이더니 눈 앞의 풍경은 흐려지기 시작했다. 이내 피로감이 몰려온다.\n나조차도 완벽히 몰랐던 내 머릿속을 도식화한다는 것은 쉬운 일은 아니었다.\n째깍임 소리에서 내 피로를 읽었는지 그자는 위로가 섞여 있는 말을 건넨다.",
+      "new_zh": "後巷隨即晃動起來，眼前的景色開始變得模糊。疲憊感很快湧了上來。\n要把連我自己都不完全了解的腦內圖像化，並不是件容易的事。\n或許是從滴答聲中聽出了我的疲憊，她對我說了些帶著安慰的話。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "id",
+      "ptr": "/dataList/71/id",
+      "kind": "new",
+      "new_kr": "schemacraft_ending_leruse_5",
+      "new_zh": "schemacraft_ending_leruse_5",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/71/content",
+      "kind": "new",
+      "new_kr": "“처음에는 나도 쉽지 않았어, 한 번은 말이야, 잠깐 다른 딴 생각에 빠지느라고 등산로를 만들어 버렸지 뭐야? 백화점 안에 말이야, 후훗. 곧바로 다른 층 아래에 덮어놓았지만…”",
+      "new_zh": "「一開始我也不太順利。有一次啊，我一時想別的事想得出神，結果竟然弄出了一條登山步道呢。就在百貨公司裡喔，呵呵。雖然馬上就把它蓋到別的樓層底下了……」",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "id",
+      "ptr": "/dataList/72/id",
+      "kind": "new",
+      "new_kr": "schemacraft_ending_leruse_6",
+      "new_zh": "schemacraft_ending_leruse_6",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/72/content",
+      "kind": "new",
+      "new_kr": "“당신도 이젠 알잖아, 이건… 단순히 상상력만으로 이뤄지는 게 아니야. 세계에 대한 불안감, 상실감, 소외감이 우리를 이끌어가지. 그래도 이 정도면 준수한 성과였어. 이만 쉬도록 해.”",
+      "new_zh": "「你現在也知道了吧，這……不是單靠想像力就能辦到的。是對世界的不安、失落感與疏離感在引領著我們。不過，能做到這種程度已經是不錯的成果了。先休息吧。」",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "id",
+      "ptr": "/dataList/73/id",
+      "kind": "new",
+      "new_kr": "schemacraft_ending_leruse_7",
+      "new_zh": "schemacraft_ending_leruse_7",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SchemaCraftChoice.json",
+      "field": "content",
+      "ptr": "/dataList/73/content",
+      "kind": "new",
+      "new_kr": "내 머릿속이 헤집어지는 경험은 썩 유쾌하진 않았다. 하지만 이것은 앞으로를, 그리고 언젠가를 위한 훈련일 것이다.\n또 있을지도 모르는 도상구축 훈련은 이렇게 마무리가 되었다.",
+      "new_zh": "腦袋被翻攪的經驗並不怎麼愉快。但這應該是為了往後，也為了將來某一天的訓練。\n或許還會再有的圖式構築訓練，就這樣告一段落了。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SelectDUI.json",
+      "field": "id",
+      "ptr": "/dataList/7/id",
+      "kind": "new",
+      "new_kr": "ui_skin_mode_name_0",
+      "new_zh": "ui_skin_mode_name_0",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SelectDUI.json",
+      "field": "content",
+      "ptr": "/dataList/7/content",
+      "kind": "new",
+      "new_kr": "기본",
+      "new_zh": "預設",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:SelectDUI.json|/dataList/3/content"
+        }
+      ]
+    },
+    {
+      "file": "SelectDUI.json",
+      "field": "id",
+      "ptr": "/dataList/8/id",
+      "kind": "new",
+      "new_kr": "ui_skin_mode_name_1",
+      "new_zh": "ui_skin_mode_name_1",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SelectDUI.json",
+      "field": "content",
+      "ptr": "/dataList/8/content",
+      "kind": "new",
+      "new_kr": "다크",
+      "new_zh": "深色",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:SelectDUI.json|/dataList/4/content"
+        }
+      ]
+    },
+    {
+      "file": "SelectDUI.json",
+      "field": "id",
+      "ptr": "/dataList/9/id",
+      "kind": "new",
+      "new_kr": "dui_skin_name_10001",
+      "new_zh": "dui_skin_name_10001",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SelectDUI.json",
+      "field": "content",
+      "ptr": "/dataList/9/content",
+      "kind": "new",
+      "new_kr": "도상구축 Beta - UI 스킨",
+      "new_zh": "圖式構築 Beta - UI造型",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SelectDUI.json",
+      "field": "id",
+      "ptr": "/dataList/10/id",
+      "kind": "new",
+      "new_kr": "localize_dui_select_popup_not_possessed",
+      "new_zh": "localize_dui_select_popup_not_possessed",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "SelectDUI.json",
+      "field": "content",
+      "ptr": "/dataList/10/content",
+      "kind": "new",
+      "new_kr": "미보유",
+      "new_zh": "未持有",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "name",
+      "ptr": "/dataList/13/levelList/0/name",
+      "kind": "new",
+      "new_kr": "터치",
+      "new_zh": "觸碰",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/13/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 자신의 [ChargeRouge] 횟수 5 증가\n[WhenUse] 대상의 [Laceration]이 5 이상이면, 기본 위력 +1",
+      "new_zh": "[WhenUse] 使自身增加5回 [ChargeRouge]\n[WhenUse] 若目標的 [Laceration] 不低於5，基礎威力+1",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/13/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] 자신의 [ChargeRouge] 횟수 5 증가",
+      "new_zh": "[OnSucceedAttack] 使自身增加5回 [ChargeRouge]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/13/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "name",
+      "ptr": "/dataList/14/levelList/0/name",
+      "kind": "new",
+      "new_kr": "이게 아닙니다",
+      "new_zh": "不是這樣",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/14/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 자신의 [ChargeRouge] 횟수 3 증가\n[WhenUse] 대상의 [Laceration]이 5 이상이면, 코인 위력 +1",
+      "new_zh": "[WhenUse] 使自身增加3回 [ChargeRouge]\n[WhenUse] 若目標的 [Laceration] 不低於5，硬幣威力+1",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/14/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/14/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 횟수 2 증가",
+      "new_zh": "[OnSucceedAttack] 使目標增加2回 [Laceration]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Enemy-schema.json|/dataList/0/levelList/0/coinlist/0/coindescs/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "name",
+      "ptr": "/dataList/15/levelList/0/name",
+      "kind": "new",
+      "new_kr": "피드백",
+      "new_zh": "回饋",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/15/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 대상의 [Laceration] 횟수 3당 코인 위력 +1 (최대 2)\n[WhenUse] 자신의 [ChargeRouge] 횟수가 10 이상이면, [ChargeRouge] 횟수를 10 소모하여 코인 위력 +1, 이 스킬의 모든 코인이 [SuperCoin]으로 변경됨\n[WhenUse] 자신의 [ChargeRouge] 횟수 5 증가",
+      "new_zh": "[WhenUse] 目標每帶有3回 [Laceration]，硬幣威力+1(最多2)\n[WhenUse] 若自身的 [ChargeRouge] 回數不低於10，則消耗10回 [ChargeRouge]，使硬幣威力+1，並將本技能的所有硬幣變更為 [SuperCoin]\n[WhenUse] 使自身增加5回 [ChargeRouge]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/15/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 3 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Enemy-schema.json|/dataList/1/levelList/0/coinlist/0/coindescs/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/15/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 3 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Enemy-schema.json|/dataList/1/levelList/0/coinlist/0/coindescs/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/15/levelList/0/coinlist/2/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] 다음 턴에 [AttackDown] 2 부여",
+      "new_zh": "[OnSucceedAttack] 下回合對目標施加2層 [AttackDown]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c6p2.json|/dataList/1/levelList/0/coinlist/1/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "name",
+      "ptr": "/dataList/16/levelList/0/name",
+      "kind": "new",
+      "new_kr": "디렉팅",
+      "new_zh": "指導",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/16/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] <color=#ff6000><mark=#ff000040><b><u>파괴되지 않은 르루주 시그니처 소맷자락 부위 1개당</u></b></mark></color>, 최종 위력 +2 (최대 10), 가하는 피해량 +10% (최대 50%)\n[WinDuel] 자신의 [ChargeRouge] 횟수를 모두 소모하여, 소모한 횟수 1당 피해량 +5% (최대 100%)\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+      "new_zh": "[WhenUse] <color=#ff6000><mark=#ff000040><b><u>每有1個未被破壞的丹紅派 招牌袖擺部位</u></b></mark></color>，最終威力+2(最多10)，造成的傷害+10%(最多50%)\n[WinDuel] 消耗自身所有 [ChargeRouge] 回數，每消耗1回，使本技能造成的傷害+5%(最多100%)\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/16/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/16/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 횟수 2 증가",
+      "new_zh": "[OnSucceedAttack] 使目標增加2回 [Laceration]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Enemy-schema.json|/dataList/0/levelList/0/coinlist/0/coindescs/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/16/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/16/levelList/0/coinlist/1/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/16/levelList/0/coinlist/2/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/16/levelList/0/coinlist/2/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/16/levelList/0/coinlist/3/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/16/levelList/0/coinlist/3/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] 대상의 [Laceration] 1회 발동. 대상의 [Laceration] 횟수 1 감소",
+      "new_zh": "[OnSucceedAttack] 觸發目標帶有的 [Laceration] 1次並使其減少1回 [Laceration]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c10p3.json|/dataList/56/levelList/0/coinlist/2/coindescs/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "name",
+      "ptr": "/dataList/17/levelList/0/name",
+      "kind": "new",
+      "new_kr": "강력 피드백",
+      "new_zh": "強力回饋",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/17/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 대상의 [Laceration] 횟수 3당 코인 위력 +1 (최대 2)\n[WhenUse] 자신의 [ChargeRouge] 횟수가 10 이상이면, [ChargeRouge] 횟수를 10 소모하여 코인 위력 +1, 이 스킬의 모든 코인이 [SuperCoin]으로 변경됨\n[WhenUse] 자신의 [ChargeRouge] 횟수 5 증가\n[WinDuel] 자신의 [ChargeRouge] 횟수 5 증가",
+      "new_zh": "[WhenUse] 目標每帶有3回 [Laceration]，硬幣威力+1(最多2)\n[WhenUse] 若自身的 [ChargeRouge] 回數不低於10，則消耗10回 [ChargeRouge]，使硬幣威力+1，並將本技能的所有硬幣變更為 [SuperCoin]\n[WhenUse] 使自身增加5回 [ChargeRouge]\n[WinDuel] 使自身增加5回 [ChargeRouge]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "flavor",
+      "ptr": "/dataList/17/levelList/0/flavor",
+      "kind": "new",
+      "new_kr": "일 처리를 누가 이렇게 한 거죠?",
+      "new_zh": "到底是誰把事情做成這樣的？",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/17/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/17/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] 다음 턴에 [Binding] 2 부여",
+      "new_zh": "[OnSucceedAttack] 下回合對目標施加2層 [Binding]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/19/levelList/0/coinlist/2/coindescs/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/17/levelList/0/coinlist/1/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] 자신의 [ChargeRouge] 횟수가 10 이상이면, [ChargeRouge] 횟수를 10 소모하여 이 코인 재사용 (스킬당 1회)",
+      "new_zh": "[OnSucceedAttack] 若自身的 [ChargeRouge] 回數不低於10，則消耗10回 [ChargeRouge]，再次使用本硬幣(每個技能最多1次)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "name",
+      "ptr": "/dataList/18/levelList/0/name",
+      "kind": "new",
+      "new_kr": "아아, 르루주 여러분! 브랜딩 방향 공지합니다.",
+      "new_zh": "啊啊，丹紅派的各位！在此公告品牌方向。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/18/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] 자신을 제외한 모든 아군의 [ChargeRouge] 횟수 10 증가",
+      "new_zh": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] 使自身以外的所有友方單位增加10回 [ChargeRouge]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "name",
+      "ptr": "/dataList/19/levelList/0/name",
+      "kind": "new",
+      "new_kr": "리브랜딩",
+      "new_zh": "品牌重塑",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-schema.json",
+      "field": "desc",
+      "ptr": "/dataList/19/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] 이번 턴 종료 시 살아 있는 르루주 고위 스태프를 모두 처치하고, 처치한 스태프 1명당 [RougeManagerInterior] 1 얻음\n- 해당 스태프의 남은 현재 체력 25%당 1 (최대 4) 추가로 얻음\n[EndBattle] 다음 턴에 르루주 고위 스태프 3명 소환",
+      "new_zh": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] 本回合結束時，擊殺所有存活的丹紅派 上級工作人員，每擊殺1名，使自身獲得1層 [RougeManagerInterior]\n- 該工作人員每剩餘25%當前體力，額外獲得1層(最多4)\n[EndBattle] 下回合召喚3名丹紅派 上級工作人員",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "UiSkin.json",
+      "field": "name",
+      "ptr": "/dataList/0/name",
+      "kind": "new",
+      "new_kr": "도상구축 Beta - UI 스킨",
+      "new_zh": "圖式構築 Beta - UI造型",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "UiSkin.json",
+      "field": "desc",
+      "ptr": "/dataList/0/desc",
+      "kind": "new",
+      "new_kr": "도상구축 Beta 패스 보상 40레벨에 획득",
+      "new_zh": "於圖式構築 Beta 通行證獎勵40級獲得",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    }
+  ],
+  "causes_version": 1
+}
