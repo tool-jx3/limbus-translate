@@ -54,3 +54,7 @@
 {"kr":"표상","zh":"表象","key":"LimtochessUI.json|/dataList/227/content","batch":"20261126T062819-6e96ba10","raw_tag":"raw-20261126","time":"2026-11-26T06:28:50Z"}
 {"kr":"고난","zh":"苦難","key":"LimtochessUI.json|/dataList/490/content","batch":"20261126T063104-2063f211","raw_tag":"raw-20261126","time":"2026-11-26T06:31:26Z"}
 {"kr":"구축력","zh":"構築力","key":"LimtochessUI.json|/dataList/708/content","batch":"20261126T063309-27de907a","raw_tag":"raw-20261126","time":"2026-11-26T06:33:25Z"}
+{"kr":"소맷자락","zh":"袖擺","key":"BattleKeywords-schema.json|/dataList/7/name","batch":"20261203T031907-62469e4c","raw_tag":"raw-20261203","time":"2026-12-03T03:19:28Z"}
+{"kr":"붉은 신 맞이","zh":"迎接丹紅之神","key":"BattleKeywords-schema.json|/dataList/8/name","batch":"20261203T031907-62469e4c","raw_tag":"raw-20261203","time":"2026-12-03T03:19:28Z"}
+{"kr":"시그니처 소맷자락","zh":"招牌袖擺","key":"Enemies-schema.json|/dataList/3/name","batch":"20261203T031934-01634a4c","raw_tag":"raw-20261203","time":"2026-12-03T03:20:58Z"}
+{"kr":"디렉팅","zh":"指導","key":"Passives_Enemy-schema.json|/dataList/12/desc","batch":"20261203T031934-01634a4c","raw_tag":"raw-20261203","time":"2026-12-03T03:20:58Z"}

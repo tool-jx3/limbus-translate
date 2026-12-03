@@ -1,5 +1,5 @@
 {
-  "raw_tag": "raw-20261126",
+  "raw_tag": "raw-20261203",
   "fields": [
     "name",
     "abName",
@@ -41426,12 +41426,13 @@
           "renderings": [
             {
               "zh": "瞄準遲緩頸項的鐮刀",
-              "units": 1,
+              "units": 2,
               "own": true
             }
           ],
           "examples": [
-            "Passives_Abnormality-a1c10p3.json|/dataList/42/name"
+            "Passives_Abnormality-a1c10p3.json|/dataList/42/name",
+            "Passives_Enemy-schema.json|/dataList/15/name"
           ]
         }
       ]
@@ -46040,14 +46041,14 @@
           "renderings": [
             {
               "zh": "圖式構築",
-              "units": 5,
+              "units": 6,
               "own": true
             }
           ],
           "examples": [
             "Passives_Enemy-schema.json|/dataList/0/name",
-            "Passives_Enemy-schema.json|/dataList/3/name",
-            "Passives_Enemy-schema.json|/dataList/4/name"
+            "Passives_Enemy-schema.json|/dataList/14/name",
+            "Passives_Enemy-schema.json|/dataList/3/name"
           ]
         }
       ]

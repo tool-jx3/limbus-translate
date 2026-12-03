@@ -1,72 +1,104 @@
 {
-  "raw_tag": "raw-20261126",
-  "prev_raw_tag": "raw-20261119",
-  "rules_commit": "2822c1950408da713e47901a900dbd38b7cd71e0",
+  "raw_tag": "raw-20261203",
+  "prev_raw_tag": "raw-20261126",
+  "rules_commit": "bba38053315876ea78ad24b81f668e9a9978796d",
   "changes": {
-    "unchanged": 275860,
-    "moved": 496,
-    "changed": 8,
-    "new": 3693,
-    "deleted": 0,
+    "unchanged": 279549,
+    "moved": 1806,
+    "changed": 7,
+    "new": 340,
+    "deleted": 5,
     "files_added": [
-      "BattleAnnouncerDlg/Announcer_Overseer_60.json",
-      "BattleKeywords-schema.json",
-      "BattleKeywords_Synergy.json",
-      "Bufs-schema.json",
-      "Bufs_Synergy.json",
-      "Enemies-schema.json",
-      "LimtochessUI.json",
-      "PanicInfo-schema.json",
-      "Passives_Enemy-schema.json",
-      "PersonalityVoiceDlg/Voice_Gregor_Contem_11217.json",
-      "PersonalityVoiceDlg/Voice_Yisang_Contem_10117.json",
-      "SchemaCraftChoice.json",
-      "Skills_Enemy-schema.json",
-      "StoryData/P10117.json",
-      "StoryData/P11217.json"
+      "UiSkin.json"
     ],
     "files_changed": [
-      "ActionEvents-walpu10.json",
-      "Announcer.json",
-      "BattleKeywords.json",
+      "BattleKeywords-schema.json",
       "BattleSpeechBubbleDlg.json",
-      "BuffAbilities.json",
-      "Bufs.json",
-      "EGOgift_walpu10.json",
-      "GachaTitle.json",
-      "IAPProduct-a1c10.json",
-      "IntroductionPreset.json",
-      "Items.json",
-      "Passive_Ego.json",
-      "Passives.json",
-      "Personalities.json",
-      "Personality_Get_Condition.json",
-      "SkillTag.json",
-      "Skills_personality-01.json",
-      "Skills_personality-12.json",
-      "StageChapterText.json",
-      "StoryTheaterMirrorWorldStoryTitle.json",
-      "SynergyKeyword.json",
-      "TutorialMainUIText.json",
-      "UserBanner.json",
-      "UserTicket-EGOBg.json",
-      "UserTicket-L.json",
-      "UserTicket-R.json",
-      "kr_settings-ui-donttranslate.json"
+      "Bufs-schema.json",
+      "Enemies-schema.json",
+      "LimtochessUI.json",
+      "MainUIText.json",
+      "MirrorDungeonRentalName.json",
+      "Passives_Abnormality_Refraction6.json",
+      "Passives_Enemy-schema.json",
+      "SchemaCraftChoice.json",
+      "SelectDUI.json",
+      "Skills_Enemy-schema.json"
     ],
     "files_shifted": [
-      "BattleSpeechBubbleDlg.json",
-      "Items.json",
-      "kr_settings-ui-donttranslate.json"
+      "LimtochessUI.json",
+      "SchemaCraftChoice.json"
     ]
   },
-  "copy": 0,
-  "reused": 0,
+  "copy": 156,
+  "reused": 32,
   "number_patched": 0,
   "adjustments": {
-    "applied": 513,
-    "moved": [],
-    "expired": []
+    "applied": 498,
+    "moved": [
+      {
+        "from": "LimtochessUI.json|/dataList/1003/content",
+        "to": "LimtochessUI.json|/dataList/1013/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/257/content",
+        "to": "LimtochessUI.json|/dataList/263/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/500/content",
+        "to": "LimtochessUI.json|/dataList/506/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/545/content",
+        "to": "LimtochessUI.json|/dataList/552/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/555/content",
+        "to": "LimtochessUI.json|/dataList/562/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/557/content",
+        "to": "LimtochessUI.json|/dataList/564/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/588/content",
+        "to": "LimtochessUI.json|/dataList/595/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/689/content",
+        "to": "LimtochessUI.json|/dataList/697/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/938/content",
+        "to": "LimtochessUI.json|/dataList/940/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/947/content",
+        "to": "LimtochessUI.json|/dataList/957/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/948/content",
+        "to": "LimtochessUI.json|/dataList/958/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/957/content",
+        "to": "LimtochessUI.json|/dataList/967/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/958/content",
+        "to": "LimtochessUI.json|/dataList/968/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/968/content",
+        "to": "LimtochessUI.json|/dataList/978/content"
+      }
+    ],
+    "expired": [
+      "LimtochessUI.json|/dataList/930/content"
+    ],
+    "expired_units": {
+      "LimtochessUI.json|/dataList/930/content": "LimtochessUI.json|/dataList/940/content"
+    }
   },
   "requeue_applied": [],
   "rewrite_applied": [],
@@ -74,13 +106,13 @@
   "new_speakers": [],
   "field_changes": [],
   "new_files_default_family": [
-    "SchemaCraftChoice.json"
+    "UiSkin.json"
   ],
-  "pending": 0,
+  "pending": 161,
   "name_table": {
-    "raw_tag": "raw-20261126",
-    "built": false,
+    "raw_tag": "raw-20261203",
+    "built": true,
     "names": 8974,
-    "same_texts": 1250
+    "same_texts": 1252
   }
 }

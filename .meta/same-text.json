@@ -1,5 +1,5 @@
 {
-  "raw_tag": "raw-20261126",
+  "raw_tag": "raw-20261203",
   "texts": {
     "(800101, FAILURE), (800102, FAILURE), (800104, FAILURE), (800105, FAILURE)": [
       {
@@ -9020,7 +9020,8 @@
         "group": "enemy|desc|",
         "keys": [
           "Skills_Abnormality-a1c10p3.json|/dataList/56/levelList/0/coinlist/2/coindescs/0/desc",
-          "Skills_Abnormality-a1c10p3.json|/dataList/64/levelList/0/coinlist/0/coindescs/1/desc"
+          "Skills_Abnormality-a1c10p3.json|/dataList/64/levelList/0/coinlist/0/coindescs/1/desc",
+          "Skills_Enemy-schema.json|/dataList/16/levelList/0/coinlist/3/coindescs/1/desc"
         ]
       }
     ],
@@ -15736,6 +15737,20 @@
         ]
       }
     ],
+    "도상구축 Beta - UI 스킨": [
+      {
+        "group": "ui|content|",
+        "keys": [
+          "SelectDUI.json|/dataList/9/content"
+        ]
+      },
+      {
+        "group": "unsorted|name|",
+        "keys": [
+          "UiSkin.json|/dataList/0/name"
+        ]
+      }
+    ],
     "도서관 - 책 속의 공간": [
       {
         "group": "story-interlude|place|dante",
@@ -17413,6 +17428,20 @@
           "RPGSystem/rpg-loc-dialogue-floor-4-b.json|/dataList/92/texts/1/speaker",
           "RPGSystem/rpg-loc-dialogue-floor-4-b.json|/dataList/93/texts/0/speaker",
           "RPGSystem/rpg-loc-dialogue-floor-4-b.json|/dataList/94/texts/0/speaker"
+        ]
+      }
+    ],
+    "르루주 브랜드 디렉터": [
+      {
+        "group": "enemy|name|",
+        "keys": [
+          "Enemies-schema.json|/dataList/1/name"
+        ]
+      },
+      {
+        "group": "ui|content|",
+        "keys": [
+          "LimtochessUI.json|/dataList/508/content"
         ]
       }
     ],
@@ -19242,7 +19271,7 @@
       {
         "group": "ui|content|",
         "keys": [
-          "LimtochessUI.json|/dataList/574/content"
+          "LimtochessUI.json|/dataList/581/content"
         ]
       }
     ],
@@ -25563,7 +25592,7 @@
       {
         "group": "ui|content|",
         "keys": [
-          "LimtochessUI.json|/dataList/241/content"
+          "LimtochessUI.json|/dataList/247/content"
         ]
       }
     ],
