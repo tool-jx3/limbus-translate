@@ -116,7 +116,7 @@
     - 回合開始時，獲得2層傷害強化、2層易損
   reason: 14-short-names：狀態「취약」（Fragile）的譯名是「易損」（詞彙表、Bufs 名稱）；這裡是狀態，不是抗性等級。使用者同意依據明確者照改 2026-11-29
   rule: glossary/terms.yaml
-- key: LimtochessUI.json|/dataList/948/content
+- key: LimtochessUI.json|/dataList/958/content
   raw: raw-20261126
   kr_sha: 757ba436aa15214fbc50dacfb3b4cf62bb092f7ff0603364ef0f26ade6fd99b1
   zh: 受到攻擊時，若體力不低於80%、花瓣低於10且沒有易損，則使用防守

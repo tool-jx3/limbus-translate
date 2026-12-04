@@ -108,7 +108,7 @@ families:
     guide: guides/families/stage.md
     include: [guides/shared/korean-brackets.md]
   - id: ui
-    nodes: ["*UI", "*UIText", "*Ui", "UI", "UI_*", "Tutorial*", "LoginUIText", "FAQ", "ErrorCodeMsg", "Filter", "FormationName*", "FileDownloadDesc", "ShotcutKeyManual", "SkinUI", "UnlockCode", "UserAgreements", "ReturnPolicy", "UserInfo", "UserBanner", "IntroductionPreset", "TooltipUIText", "kr", "LobbyBGM*", "SelectLoadingCgUi", "ShopItemCount", "Items", "UserTicket", "AnnouncerTicketUIPopup", "AnnouncerVoiceType", "Announcer", "IAP*", "GachaTitle", "GachaNotice", "BattlePass*", "ChapterBannerConfig", "SeasonTitle", "DanteAbility*"]
+    nodes: ["*UI", "*UIText", "*Ui", "UI", "UI_*", "Tutorial*", "LoginUIText", "FAQ", "ErrorCodeMsg", "Filter", "FormationName*", "FileDownloadDesc", "ShotcutKeyManual", "SkinUI", "UiSkin", "UnlockCode", "UserAgreements", "ReturnPolicy", "UserInfo", "UserBanner", "IntroductionPreset", "TooltipUIText", "kr", "LobbyBGM*", "SelectLoadingCgUi", "ShopItemCount", "Items", "UserTicket", "AnnouncerTicketUIPopup", "AnnouncerVoiceType", "Announcer", "IAP*", "GachaTitle", "GachaNotice", "BattlePass*", "ChapterBannerConfig", "SeasonTitle", "DanteAbility*"]
     guide: guides/families/ui.md
     include: [guides/shared/korean-brackets.md]
   - id: events

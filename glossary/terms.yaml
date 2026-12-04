@@ -6982,3 +6982,35 @@
   status: approved
   category: [combat]
   notes: 2 個字的既有名稱（研究報告 14-short-names.md）：名稱表的譯名；內文 6 處當名稱用（EN 在句中寫出名稱），其中 6 處已用此譯名。2026-11-29
+
+- kr: 소맷자락
+  jp: 袖先
+  en: [Trailing Sleeve, Sleeve Hem]
+  zh: 袖擺
+  status: approved
+  category: [combat]
+  notes: 2026-12-04 暫定詞定案（審核 #38）：圖式構築丹紅派 BOSS 的部位與狀態，13/13 個單位寫「袖擺」（2026-12-03 新譯）。見 시그니처 소맷자락
+
+- kr: 시그니처 소맷자락
+  jp: シグネチャーの袖先
+  en: Signature Sleeve Hem
+  zh: 招牌袖擺
+  status: approved
+  category: [combat]
+  notes: 2026-12-04 暫定詞定案（審核 #38）：敵人名「르루주 시그니처 소맷자락」寫「丹紅派 招牌袖擺」，11/11 個單位一致（2026-12-03 新譯）
+
+- kr: 붉은 신 맞이
+  jp: 赤き神の奉迎
+  en: Welcoming the Crimson God
+  zh: 迎接丹紅之神
+  status: approved
+  category: [buff]
+  notes: 2026-12-04 暫定詞定案（審核 #38）：狀態名，2/2 個單位一致；「붉은 신」在第 10 章既有譯文寫「丹紅之神」
+
+- kr: 디렉팅
+  jp: ディレクション
+  en: Directing
+  zh: 指導
+  status: approved
+  category: [combat]
+  notes: 2026-12-04 暫定詞定案（審核 #38）：丹紅派時裝屋經理的技能名，3/3 個單位一致。指時尚業的 directing（臺灣把 art direction 叫「藝術指導」）；另考慮過「指揮」，使用者選「指導」

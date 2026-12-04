@@ -989,3 +989,9 @@
 - id: "inconsistent/ui/content/e9d43a5a"
   reason: '審核 #30：KR、JP、EN 雖與舊譯相同，但新單位是以 E.G.O「凶彈」命名的組合（其他 30 多個單位都寫凶彈）；舊譯「彈丸」在自我介紹句「讓這凶惡的{0}貫穿他們」裡，為避免重複才這樣寫'
   date: 2026-11-26
+- id: "name/공격 레벨 증가"
+  reason: '審核 #38：Passives_Enemy-schema 的說明「依速度值差距提升攻擊等級」（EN gain Offense Level）是效果的敘述，不是狀態名「攻擊等級提升」（Offense Level Up）；鏡牢飾品的同類說明也寫「增加攻擊等級」'
+  date: 2026-12-04
+- id: "name/위력 증가"
+  reason: '審核 #38：摘要「맥동 위력에 따라 코인 위력 증가」是提升硬幣威力（EN Gain Coin Power），不是狀態名「威力提升」（Power Up）'
+  date: 2026-12-04

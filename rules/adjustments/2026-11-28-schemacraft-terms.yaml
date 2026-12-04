@@ -1,40 +1,40 @@
-- key: LimtochessUI.json|/dataList/500/content
+- key: LimtochessUI.json|/dataList/506/content
   raw: raw-20261126
   kr_sha: 29b40ca69a64ec117aa7d2d0247cdce3e730cc9399afc78cefffaf6d35af53b4
   zh: 巷弄惡犬．四腳
   reason: 13-schemacraft：戰前簡報顯示的敵人名稱是「巷弄惡犬」「四腳」（Enemies 8032、1482），詞彙表 골목파수견 → 巷弄惡犬。使用者同意依據明確者照改 2026-11-28
   rule: glossary/terms.yaml
-- key: LimtochessUI.json|/dataList/555/content
+- key: LimtochessUI.json|/dataList/562/content
   raw: raw-20261126
   kr_sha: dcd1b6cd763e29b9d1b8eab328e9b64f4055d319aff2c252434ee090d3110344
   zh: 蜘蛛巢 環指
   reason: 13-schemacraft：協同組合名稱是成員人格稱號的共同部分，成員稱號是「蜘蛛巢 環指 父輩」。使用者同意依據明確者照改 2026-11-28
   rule: one-off
-- key: LimtochessUI.json|/dataList/557/content
+- key: LimtochessUI.json|/dataList/564/content
   raw: raw-20261126
   kr_sha: 4fc65f40b0e6650cb4f2856e0dd8e74e95a080f01c9da705361c6fbc8e95cdfd
   zh: 環指 野獸派
   reason: 13-schemacraft：協同組合名稱是成員人格稱號的共同部分，成員稱號是「環指 野獸派 導覽員」。使用者同意依據明確者照改 2026-11-28
   rule: one-off
-- key: LimtochessUI.json|/dataList/588/content
+- key: LimtochessUI.json|/dataList/595/content
   raw: raw-20261126
   kr_sha: a3fcc89ebcf3b67f58942c06c666b34df547f354b036824a7a8407ea1ddcb25d
   zh: 良．派
   reason: 13-schemacraft：協同組合名稱是成員人格稱號的共同部分，成員稱號是「良．派 幫廚／廚師長」，所屬名稱（UnitKeyword）也是「良．派」。使用者同意依據明確者照改 2026-11-28
   rule: one-off
-- key: LimtochessUI.json|/dataList/545/content
+- key: LimtochessUI.json|/dataList/552/content
   raw: raw-20261126
   kr_sha: 2f1ba141d77ffb102d39a71e6df9364b403ec7c50da6914e7cf2c5eb76d2ba2c
   zh: 黑獸 - 午 筆頭 李箱 + 家主候選人 以實瑪利
   reason: 13-schemacraft：協同組合名稱要和成員人格稱號「黑獸 - 午 筆頭」一致。使用者同意依據明確者照改 2026-11-28
   rule: one-off
-- key: LimtochessUI.json|/dataList/1003/content
+- key: LimtochessUI.json|/dataList/1013/content
   raw: raw-20261126
   kr_sha: 3028296c1748b51f0b6eaa6e2aaa14d0d2ddb6faa549483181378b057369142a
   zh: 赤色閃電即將發動
   reason: 13-schemacraft：부위 카드的「적뢰」是同一頭目的技能，技能名稱是「赤色閃電」（Skills_Enemy-schema）。使用者同意依據明確者照改 2026-11-28
   rule: one-off
-- key: LimtochessUI.json|/dataList/257/content
+- key: LimtochessUI.json|/dataList/263/content
   raw: raw-20261126
   kr_sha: 0fc6f43ea39f51d7a499887262bff28c485ad15c267e1ae5de2f6c6cc0563ce9
   zh: |-
@@ -42,43 +42,37 @@
     可以從入場畫面的「繼續遊戲」回來。
   reason: 13-schemacraft：指的是入場畫面的「이어하기」按鈕，按鈕文字是「繼續遊戲」（limtochess_entrance_continue）。使用者同意依據明確者照改 2026-11-28
   rule: one-off
-- key: LimtochessUI.json|/dataList/689/content
+- key: LimtochessUI.json|/dataList/697/content
   raw: raw-20261126
   kr_sha: 843586c6a316ce4007ab299d18bb06649765b558729e827acd74f5d4ba2edc79
   zh: 偵測到進行中的資料。請從「繼續遊戲」進行。
   reason: 13-schemacraft：指的是入場畫面的「이어하기」按鈕，按鈕文字是「繼續遊戲」（limtochess_entrance_continue）。使用者同意依據明確者照改 2026-11-28
   rule: one-off
-- key: LimtochessUI.json|/dataList/930/content
+- key: LimtochessUI.json|/dataList/940/content
   raw: raw-20261126
   kr_sha: 81a5e520dd3b4bcea4b9b4d404a0a52434639ced8a1bf8362c3241e8d2648501
   zh: 沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用防守
   reason: 13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：사완 = SnakeStance「巳臂」。使用者同意依據明確者照改 2026-11-28
   rule: one-off
-- key: LimtochessUI.json|/dataList/938/content
-  raw: raw-20261126
-  kr_sha: 81a5e520dd3b4bcea4b9b4d404a0a52434639ced8a1bf8362c3241e8d2648501
-  zh: 沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用防守
-  reason: 13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：사완 = SnakeStance「巳臂」。使用者同意依據明確者照改 2026-11-28
-  rule: one-off
-- key: LimtochessUI.json|/dataList/947/content
+- key: LimtochessUI.json|/dataList/957/content
   raw: raw-20261126
   kr_sha: 18ca318501d2f0e0a3652200dedcadb748a50ae80ef66e3291ed398765d2761a
   zh: 血宴不低於10、硬血低於10，且體力不低於60%時，在輪到使用技能1時使用防守
   reason: 13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：혈찬 = BloodDinner「血宴」。使用者同意依據明確者照改 2026-11-28
   rule: one-off
-- key: LimtochessUI.json|/dataList/957/content
+- key: LimtochessUI.json|/dataList/967/content
   raw: raw-20261126
   kr_sha: 8ad528c867a72eec2d0fad1fd782906c6e061d637fd1b21ef18a456402d81c75
   zh: 體力低於40%且有血宴時，使用防守。除此之外，若磨滅的心低於3，且支付流血代價後體力不低於60%，則在輪到使用技能1時使用防守
   reason: 13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：혈찬 = BloodDinner「血宴」。使用者同意依據明確者照改 2026-11-28
   rule: one-off
-- key: LimtochessUI.json|/dataList/958/content
+- key: LimtochessUI.json|/dataList/968/content
   raw: raw-20261126
   kr_sha: 28ade185071a3cb24ae4676b5bb1f98169ef4cce1584f95cc6ebb7ba5b8b5bae
   zh: 目燈低於8，且支付體力代價後體力不低於60%時，在輪到使用技能1時使用防守
   reason: 13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：램프 = LanternHohenheimBigBird「目燈」。使用者同意依據明確者照改 2026-11-28
   rule: one-off
-- key: LimtochessUI.json|/dataList/968/content
+- key: LimtochessUI.json|/dataList/978/content
   raw: raw-20261126
   kr_sha: c666045040a43b3e24e86f330023ba3c686b37a0ecc9d3719f7199713527d167
   zh: 受到攻擊時，若透過反擊可獲得的赤瞳或懺悔低於7，則使用防守
