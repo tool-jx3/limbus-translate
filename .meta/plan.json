@@ -1,7 +1,7 @@
 {
   "raw_tag": "raw-20261203",
   "prev_raw_tag": "raw-20261126",
-  "rules_commit": "bba38053315876ea78ad24b81f668e9a9978796d",
+  "rules_commit": "1ec4a0795bf550d18cc1b57e6d78ebbabdd04c9b",
   "changes": {
     "unchanged": 279549,
     "moved": 1806,
@@ -30,75 +30,13 @@
       "SchemaCraftChoice.json"
     ]
   },
-  "copy": 156,
-  "reused": 32,
+  "copy": 0,
+  "reused": 0,
   "number_patched": 0,
   "adjustments": {
-    "applied": 498,
-    "moved": [
-      {
-        "from": "LimtochessUI.json|/dataList/1003/content",
-        "to": "LimtochessUI.json|/dataList/1013/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/257/content",
-        "to": "LimtochessUI.json|/dataList/263/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/500/content",
-        "to": "LimtochessUI.json|/dataList/506/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/545/content",
-        "to": "LimtochessUI.json|/dataList/552/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/555/content",
-        "to": "LimtochessUI.json|/dataList/562/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/557/content",
-        "to": "LimtochessUI.json|/dataList/564/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/588/content",
-        "to": "LimtochessUI.json|/dataList/595/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/689/content",
-        "to": "LimtochessUI.json|/dataList/697/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/938/content",
-        "to": "LimtochessUI.json|/dataList/940/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/947/content",
-        "to": "LimtochessUI.json|/dataList/957/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/948/content",
-        "to": "LimtochessUI.json|/dataList/958/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/957/content",
-        "to": "LimtochessUI.json|/dataList/967/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/958/content",
-        "to": "LimtochessUI.json|/dataList/968/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/968/content",
-        "to": "LimtochessUI.json|/dataList/978/content"
-      }
-    ],
-    "expired": [
-      "LimtochessUI.json|/dataList/930/content"
-    ],
-    "expired_units": {
-      "LimtochessUI.json|/dataList/930/content": "LimtochessUI.json|/dataList/940/content"
-    }
+    "applied": 512,
+    "moved": [],
+    "expired": []
   },
   "requeue_applied": [],
   "rewrite_applied": [],
@@ -108,10 +46,10 @@
   "new_files_default_family": [
     "UiSkin.json"
   ],
-  "pending": 161,
+  "pending": 0,
   "name_table": {
     "raw_tag": "raw-20261203",
-    "built": true,
+    "built": false,
     "names": 8974,
     "same_texts": 1252
   }

@@ -1,20 +1,17 @@
 {
   "raw_tag": "raw-20261203",
   "raw_token": "l20261203_NPrvKyldowgVG8tmT-Eh",
-  "rules_commit": "bba38053315876ea78ad24b81f668e9a9978796d",
-  "built_at": "2026-12-01T12:56:53Z",
+  "rules_commit": "1ec4a0795bf550d18cc1b57e6d78ebbabdd04c9b",
+  "built_at": "2026-12-04T10:59:33Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
     "paratranz": "user-unknown-0711/ParatranzUploader@1793285016"
   },
-  "model": "claude-opus-5-5",
-  "cost_usd": 2.1560218,
-  "stopped": "done",
   "notes_seen": 1167,
   "zips": {
-    "zh-TW_complete_raw-20261203.zip": "256388fac0bbc82163b4fc87e4a1264e60590673c4689f2bda6ff2dc3f1e9afa",
-    "zh-TW_text_raw-20261203.zip": "d6fc38fd2818806924b0119d43a2942032e2a6368a45743ec11fdab93c3f27f8"
+    "zh-TW_complete_raw-20261203.zip": "5c4f3998a80b26320ebd909b5858ae3d971808b74a4d7b3c267472a1f6003759",
+    "zh-TW_text_raw-20261203.zip": "ba49a22802d470b686a8f762dade4595f5eda39101697169fd99e3b8fcd5f77c"
   },
   "report": {
     "origins": {
@@ -569,134 +566,7 @@
         "units": 9
       }
     ],
-    "notes": [
-      {
-        "key": "BattleKeywords-schema.json|/dataList/7/name",
-        "batch": "20261203T031907-62469e4c",
-        "kr_sha": "ea4ca6a2b50f2e362c5e0a6d16592a87d841fb72e6031dae9bccaeae4c23a815",
-        "model": "claude-opus-5-5",
-        "note": "新名稱：소맷자락 → 袖擺"
-      },
-      {
-        "key": "BattleKeywords-schema.json|/dataList/8/name",
-        "batch": "20261203T031907-62469e4c",
-        "kr_sha": "2930c79311ce21121d6d242245e09a428d6bec519430d66ac87b91b91579cc63",
-        "model": "claude-opus-5-5",
-        "note": "新名稱：붉은 신 맞이 → 迎接丹紅之神"
-      },
-      {
-        "key": "Enemies-schema.json|/dataList/3/name",
-        "batch": "20261203T031934-01634a4c",
-        "kr_sha": "f4f333307b149ccfb97c9b8f01a0971309e2ac61c7fc297c51db4192bc0007b1",
-        "model": "claude-opus-5-5",
-        "note": "新名稱：르루주 시그니처 소맷자락 → 丹紅派 招牌袖擺（派系與名稱間空格，比照「丹紅派 上級工作人員」）"
-      },
-      {
-        "key": "Passives_Abnormality_Refraction6.json|/dataList/54/desc",
-        "batch": "20261203T031934-01634a4c",
-        "kr_sha": "d27afa7930f29679961596b05db4595af6332680e28b21e6a7b68be0f61b1124",
-        "model": "claude-opus-5-5",
-        "note": "KR 刪去第一段，其餘沿用 prev_zh；prev_zh 空行中多一個半形空格（\"\\n \\n\"），依 KR 改為空行"
-      },
-      {
-        "key": "Passives_Enemy-schema.json|/dataList/12/desc",
-        "batch": "20261203T031934-01634a4c",
-        "kr_sha": "5d2e059290865feec848a3e51771aaa210e6a2a9b4caf5aec1c903a0c14e11a0",
-        "model": "claude-opus-5-5",
-        "note": "技能名 디렉팅 → 指導（新名稱）"
-      },
-      {
-        "key": "Passives_Enemy-schema.json|/dataList/13/name",
-        "batch": "20261203T031934-01634a4c",
-        "kr_sha": "31e2e0edcb7021af9349bd13dbd43fc3426a2396969bf285179c9dbcac9f7f68",
-        "model": "claude-opus-5-5",
-        "note": "시즌：百貨公司的時尚季，非遊戲賽季，依詞彙表 notes 寫「季」"
-      },
-      {
-        "key": "Passives_Enemy-schema.json|/dataList/13/flavor",
-        "batch": "20261203T031934-01634a4c",
-        "kr_sha": "606d35ebd733db1b279a042c984cd766d483cb90c6dc344a28e60ec7859886ac",
-        "model": "claude-opus-5-5",
-        "note": "시즌：百貨公司的時尚季，非遊戲賽季，寫「季」；러프아웃（rough-out，翻面皮革）譯「反絨」"
-      },
-      {
-        "key": "Skills_Enemy-schema.json|/dataList/16/levelList/0/name",
-        "batch": "20261203T031934-01634a4c",
-        "kr_sha": "2611b5a544da6a86420a3c6bc204f306b9e224ba31e8e1c7e4aeaafb815ffba3",
-        "model": "claude-opus-5-5",
-        "note": "新名稱：디렉팅 → 指導"
-      },
-      {
-        "key": "SchemaCraftChoice.json|/dataList/66/content",
-        "batch": "20261203T032104-5388df4f",
-        "kr_sha": "0c42792bcf033d2b55d00f0acf8ec23b755645bb2183373bc76c14c19ea36360",
-        "model": "claude-opus-5-5",
-        "note": "KR 的單引號 ‘’ 寫成『』"
-      },
-      {
-        "key": "LimtochessUI.json|/dataList/142/content",
-        "batch": "20261203T032135-e587ad14",
-        "kr_sha": "b9006d07ff19ad0933bbe0c047db9cc5a696889363e78edb5271319972d58bfc",
-        "model": "claude-opus-5-5",
-        "note": "KR 句中的「·」依 base.md 寫「、」"
-      },
-      {
-        "key": "LimtochessUI.json|/dataList/1051/content",
-        "batch": "20261203T032135-e587ad14",
-        "kr_sha": "4bb03e4d6bf7dea420b8c1bc3543ea85fe6e671f9565c770b5f68a1486affe00",
-        "model": "claude-opus-5-5",
-        "note": "쥰：依 guides/npcs.yaml 的「시계쥰」（俊）寫「俊」"
-      },
-      {
-        "key": "LimtochessUI.json|/dataList/1052/content",
-        "batch": "20261203T032135-e587ad14",
-        "kr_sha": "2fbe79b9031f010a7f56687cfe201c9de8a936c41dab7644b15212bf4738b2fe",
-        "model": "claude-opus-5-5",
-        "note": "引用的選項文字（SchemaCraftChoice）尚無既有譯文可對照，選項譯好後請確認一致"
-      },
-      {
-        "key": "LimtochessUI.json|/dataList/1053/content",
-        "batch": "20261203T032135-e587ad14",
-        "kr_sha": "6806d13e53502ccf2cbc2870afc8b5059fa970e6aa098c60bbca370007f455a0",
-        "model": "claude-opus-5-5",
-        "note": "引用的選項文字（SchemaCraftChoice）尚無既有譯文可對照，選項譯好後請確認一致"
-      },
-      {
-        "key": "LimtochessUI.json|/dataList/1054/content",
-        "batch": "20261203T032135-e587ad14",
-        "kr_sha": "e7ab6e5573939d6e94cca6d55eae5a6df21775967f74d2df533e6e3a76c035b6",
-        "model": "claude-opus-5-5",
-        "note": "引用的選項文字（SchemaCraftChoice）尚無既有譯文可對照，選項譯好後請確認一致"
-      },
-      {
-        "key": "LimtochessUI.json|/dataList/1055/content",
-        "batch": "20261203T032135-e587ad14",
-        "kr_sha": "edd0eebe388b0e3034087868ad82b887c387a34b394bb7f4ac68b8f99e9f1055",
-        "model": "claude-opus-5-5",
-        "note": "引用的選項文字（SchemaCraftChoice）尚無既有譯文可對照，選項譯好後請確認一致"
-      },
-      {
-        "key": "LimtochessUI.json|/dataList/1056/content",
-        "batch": "20261203T032135-e587ad14",
-        "kr_sha": "d46a77f57570bba528394af034b6a5f39bd06eb0b49c0bdc6b05c07883a18c73",
-        "model": "claude-opus-5-5",
-        "note": "引用的選項與 SchemaCraftChoice.json /dataList/63 本次譯文一致"
-      },
-      {
-        "key": "LimtochessUI.json|/dataList/1079/content",
-        "batch": "20261203T032223-fc3574a1",
-        "kr_sha": "cf07fa19d2835a3b0450779cb5b137da6769b9f2c3488b398dd16190eaeb9de3",
-        "model": "claude-opus-5-5",
-        "note": "직접 편성：比照「自動編隊」寫「手動編隊」"
-      },
-      {
-        "key": "LimtochessUI.json|/dataList/1119/content",
-        "batch": "20261203T032301-0e3603c9",
-        "kr_sha": "9a11e31843073353022ebab7be94a83ca868a7a292d2f07c6066e987067f1abf",
-        "model": "claude-opus-5-5",
-        "note": "KR 句中的「·」依 base.md 寫「、」"
-      }
-    ],
+    "notes": [],
     "new_translated": 178,
     "shown": {
       "claude": 21928,
@@ -802,79 +672,9 @@
       }
     ],
     "misaligned_files": 19,
-    "name_diffs": [
-      {
-        "kr": "공격 레벨 증가",
-        "existing": [
-          {
-            "zh": "攻擊等級提升",
-            "units": 2
-          }
-        ],
-        "units": [
-          {
-            "key": "Passives_Enemy-schema.json|/dataList/15/desc",
-            "zh": "優先選擇速度值低於自身的目標\n使用技能時，若速度值高於目標，則依目標與自身的速度值差距提升攻擊等級\n回合開始時，若自身的 [ChargeRouge] 強度不低於2級、[ChargeRouge] 回數不低於10回，則使用強力技能",
-            "kind": "mention"
-          }
-        ]
-      },
-      {
-        "kr": "위력 증가",
-        "existing": [
-          {
-            "zh": "威力提升",
-            "units": 2
-          }
-        ],
-        "units": [
-          {
-            "key": "Passives_Enemy-schema.json|/dataList/11/summary",
-            "zh": "依脈動強度提升硬幣威力",
-            "kind": "mention"
-          }
-        ]
-      }
-    ],
+    "name_diffs": [],
     "term_diffs": [],
-    "provisional_terms": [
-      {
-        "kr": "디렉팅",
-        "zh": "指導",
-        "key": "Passives_Enemy-schema.json|/dataList/12/desc",
-        "raw_tag": "raw-20261203",
-        "units": 3,
-        "with": 3,
-        "without": []
-      },
-      {
-        "kr": "붉은 신 맞이",
-        "zh": "迎接丹紅之神",
-        "key": "BattleKeywords-schema.json|/dataList/8/name",
-        "raw_tag": "raw-20261203",
-        "units": 2,
-        "with": 2,
-        "without": []
-      },
-      {
-        "kr": "소맷자락",
-        "zh": "袖擺",
-        "key": "BattleKeywords-schema.json|/dataList/7/name",
-        "raw_tag": "raw-20261203",
-        "units": 13,
-        "with": 13,
-        "without": []
-      },
-      {
-        "kr": "시그니처 소맷자락",
-        "zh": "招牌袖擺",
-        "key": "Enemies-schema.json|/dataList/3/name",
-        "raw_tag": "raw-20261203",
-        "units": 11,
-        "with": 11,
-        "without": []
-      }
-    ],
+    "provisional_terms": [],
     "kept_rewrites": [],
     "retranslated": [
       {
