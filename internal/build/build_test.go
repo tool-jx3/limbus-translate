@@ -2644,6 +2644,25 @@ func TestBuildListsMentions(t *testing.T) {
 	}
 }
 
+// A mention whose note writes the KR name is the translator saying why the
+// text does not use it, and is not listed; a note on an older KR text of the
+// unit does not count.
+func TestBuildSkipsMentionsTheNoteExplains(t *testing.T) {
+	recs := mentionsRecords()
+	e := nameEnv(t, mentionsKR, nil, recs...)
+	if _, err := store.Open(e.opt.TWRoot).AppendNotes([]store.Note{
+		{Key: recs[0].Key, Batch: "b1", KRSha: units.KRSha("노을빛 검 발동"), Model: "m", Note: "노을빛 검：此處是一般敘述，不是技能名"},
+		{Key: recs[3].Key, Batch: "b0", KRSha: units.KRSha("옛 이름"), Model: "m", Note: "노을빛 검：舊原文的備註"},
+	}); err != nil {
+		t.Fatal(err)
+	}
+	rep := e.run()
+	want := []NameDiff{{KR: "노을빛 검", Existing: wantNameExisting, Units: []NameDiffUnit{{Key: recs[3].Key, ZH: "晚霞之劍", Kind: NameDiffField}}}}
+	if !reflect.DeepEqual(rep.NameDiffs, want) {
+		t.Errorf("NameDiffs = %+v, want only the name field %+v", rep.NameDiffs, want)
+	}
+}
+
 // A declined name neither warns nor is listed.
 func TestBuildSkipsDeclinedNames(t *testing.T) {
 	rep := nameEnv(t, mentionsKR, map[string]bool{existing.SuggestionID("노을빛 검"): true}, mentionsRecords()...).run()
