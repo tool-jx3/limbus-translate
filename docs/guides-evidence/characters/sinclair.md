@@ -26,3 +26,9 @@
 ## 例句
 
 - **出處**（依表格順序）：`StoryData/5D101B.json#4`、`StoryData/4D104B.json#9`、`StoryData/1D203B.json#1`
+
+## 人格版本
+
+### 醉掌之夜客（人格 11018）
+
+- **出處**：2026-12-10 更新的新譯（`StoryData/P11018.json`、`PersonalityVoiceDlg/Voice_Sinclair_Nightdrift_11018.json`、`BattleSpeechBubbleDlg.json` 的 844、907、909 等）。譯者在 6 則 note 說明這個人格全程用老者的하게체／하오체（JP「のう」），所以不照本篇的敬語、自稱「老夫」；審核 #40 之後使用者同意寫進指引（2026-12-10）
