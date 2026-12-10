@@ -1,7 +1,7 @@
 {
   "raw_tag": "raw-20261210",
   "prev_raw_tag": "raw-20261203",
-  "rules_commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa",
+  "rules_commit": "2c21c3b2c1c327598d620adaf6b94f2949866890",
   "changes": {
     "unchanged": 279754,
     "moved": 1651,
@@ -109,40 +109,7 @@
     "expired": []
   },
   "requeue_applied": [],
-  "rewrite_applied": [
-    {
-      "id": "2026-12-10-review40-back-to-earth",
-      "units": 1
-    },
-    {
-      "id": "2026-12-10-review40-exalted-command",
-      "units": 1
-    },
-    {
-      "id": "2026-12-10-review40-heishou-dash",
-      "units": 1
-    },
-    {
-      "id": "2026-12-10-review40-heishou-mao-ougi",
-      "units": 2
-    },
-    {
-      "id": "2026-12-10-review40-hierarch-title",
-      "units": 4
-    },
-    {
-      "id": "2026-12-10-review40-level-down",
-      "units": 2
-    },
-    {
-      "id": "2026-12-10-review40-sisyphe",
-      "units": 9
-    },
-    {
-      "id": "2026-12-10-review40-spring-genesis",
-      "units": 1
-    }
-  ],
+  "rewrite_applied": [],
   "frozen_changed": [],
   "new_speakers": [],
   "field_changes": [],

@@ -1,8 +1,8 @@
 {
   "raw_tag": "raw-20261210",
   "raw_token": "l20261210_Y64cNx-iCjvgyCk8QNBp",
-  "rules_commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa",
-  "built_at": "2026-12-10T05:51:57Z",
+  "rules_commit": "2c21c3b2c1c327598d620adaf6b94f2949866890",
+  "built_at": "2026-12-10T14:22:43Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
@@ -10,8 +10,8 @@
   },
   "notes_seen": 1331,
   "zips": {
-    "zh-TW_complete_raw-20261210.zip": "4cdd433b72f62e447fb499df34dbea7329b848b8e1f5235ce603d93e565fd7d9",
-    "zh-TW_text_raw-20261210.zip": "dba021131785b70154422e5c93efa6402a0da987b13411c3213369b11e5a01d1"
+    "zh-TW_complete_raw-20261210.zip": "bbc55b5826cf1df346645603d20d4eaaa260d61a5dd3535a1d6aa5e8b4dc9b95",
+    "zh-TW_text_raw-20261210.zip": "5c56db41acf487c78728ef99680fafca66998d3240e44037e265bdfff1947e26"
   },
   "report": {
     "origins": {
