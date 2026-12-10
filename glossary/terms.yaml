@@ -7014,3 +7014,264 @@
   status: approved
   category: [combat]
   notes: 2026-12-04 暫定詞定案（審核 #38）：丹紅派時裝屋經理的技能名，3/3 個單位一致。指時尚業的 directing（臺灣把 art direction 叫「藝術指導」）；另考慮過「指揮」，使用者選「指導」
+
+- kr: 가람대
+  jp: 賈藍隊
+  en: Jialan Guards
+  zh: 賈藍隊
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：27/27 個單位寫「賈藍隊」。鴻園賈家的護衛隊
+
+- kr: 난향오
+  jp: 暖香塢
+  en: Nuanxiangwu
+  zh: 暖香塢
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：11/11 個單位寫「暖香塢」。大觀園內的地點
+
+- kr: 낭랑검법
+  jp: 浪浪剣法
+  en: Blade Art of Unrestrained Ripples
+  zh: 浪浪劍法
+  status: approved
+  category: [combat]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：2/2 個單位寫「浪浪劍法」。狀態名
+
+- kr: 늙은 집사
+  jp: 老執事
+  en: Old Steward
+  zh: 老管家
+  status: approved
+  category: [general]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：20/20 個單位寫「老管家」。說話者名稱
+
+- kr: 동파식잔
+  jp: 東坡食桟
+  en: Dongpo Eatery
+  zh: 東坡食棧
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：1/1 個單位寫「東坡食棧」。鴻園的餐館
+
+- kr: 보필하는 자
+  jp: 輔弼する者
+  en: Those Who Attend
+  zh: 輔佐者
+  status: approved
+  category: [combat]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：6/6 個單位寫「輔佐者」。人格特性（<輔佐者>）
+
+- kr: 사대정
+  jp: シー・ダージォン
+  en: Shi Dazhen
+  zh: 史大政
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：8/8 個單位寫「史大政」。鴻園史家的人名。EN 的 Dazhen 讀成「貞／真」也說得通，照現行譯文寫「政」
+
+- kr: 사환
+  jp: 巳丸
+  en: Si Bolus
+  zh: 巳丸
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：5/5 個單位寫「巳丸」。黑獸 - 巳 服用的藥丸
+
+- kr: 샘터
+  jp: 泉
+  en: The Fount
+  zh: 泉
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：43/43 個單位寫「泉」。薛西弗斯百貨公司裡被稱為「泉」的廁所
+
+- kr: 신구인회
+  jp: 新九人会
+  en: New League of Nine Littérateurs
+  zh: 新九人會
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：156/156 個單位寫「新九人會」。都市的組織
+
+- kr: 엉킴
+  jp: 絡まり
+  en: Tangling
+  zh: 纏繞
+  status: approved
+  category: [buff]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：8/8 個單位寫「纏繞」。狀態名
+
+- kr: 오혈루
+  jp: 汚血涙
+  en: Tarnished Bloodtears
+  zh: 汙血淚
+  status: approved
+  category: [ego]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：4/4 個單位寫「汙血淚」。狀態名；見 오혈읍루
+
+- kr: 오혈읍루
+  jp: 汚血泣涙
+  en: Tears of the Tarnished Blood
+  zh: 汙血泣淚
+  status: approved
+  category: [ego]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：36/36 個單位寫「汙血泣淚」。E.G.O 名
+
+- kr: 용취
+  jp: 龍取
+  en: 'Dragon''s Claim'
+  zh: 龍取
+  status: approved
+  category: [combat]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：2/2 個單位寫「龍取」。狀態名（KR 附「[龍取]」）
+
+- kr: 충부류
+  jp: 充斧流
+  en: Charge Axe Style
+  zh: 充斧流
+  status: approved
+  category: [combat]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：13/13 個單位寫「充斧流」。流派名
+
+- kr: 침하운림
+  jp: 沈下雲林
+  en: Shenxiayun
+  zh: 沉下雲林
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：3/3 個單位寫「沉下雲林」。地名
+
+- kr: 파주
+  jp: 把酒
+  en: Ruinpour
+  zh: 把酒
+  status: approved
+  category: [combat]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：2/2 個單位寫「把酒」。狀態名
+
+- kr: 패사암야
+  jp: 伯巳暗夜
+  en: 'Headserpent''s Shadowskulk'
+  zh: 伯巳暗夜
+  status: approved
+  category: [combat]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：2/2 個單位寫「伯巳暗夜」。狀態名（KR 附「[伯巳暗夜]」）
+
+- kr: 허초
+  jp: 虚招
+  en: Feint
+  zh: 虛招
+  status: approved
+  category: [combat]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：2/2 個單位寫「虛招」。台詞中的武術用語
+
+- kr: 혈혈단신
+  jp: 孑孑単身
+  en: Lonesome Stand
+  zh: 孑孑單身
+  status: approved
+  category: [combat]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：6/6 個單位寫「孑孑單身」。狀態名（KR 附「[孑孑單身]」）
+
+- kr: 흑수 선인
+  jp: 黒獣仙人
+  en: Heishou-Xianren
+  zh: 黑獸仙人
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：10/10 個單位寫「黑獸仙人」。黑獸的仙人
+
+- kr: 4대 가문
+  jp: 四大家門
+  en: four great houses
+  zh: 四大家族
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：18/20 個單位寫「四大家族」。鴻園的四大家族（賈、史、王、薛）。審核 #40 把 2 個寫「四大名門」的舊譯以人工調整改成「四大家族」
+
+- kr: 가모
+  jp: ジア・ムー
+  en: Jia Mu
+  zh: 賈母
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：130/131 個單位寫「賈母」。賈家的賈母。E801B 的「가모(家母)」KR 附了不同的漢字，那句維持「家母」（會有一條警告，可確認掉）
+
+- kr: 경험 통조림
+  jp: 経験缶詰
+  en: Canned Experience
+  zh: 經驗罐頭
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：52/53 個單位寫「經驗罐頭」。N公司的經驗罐頭。審核 #40 把 1 個寫「罐裝經驗」的舊譯改成「經驗罐頭」
+
+- kr: 자살 자판기
+  jp: 自殺自販機
+  en: Suicide Vending Machine
+  zh: 自殺販賣機
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：26/28 個單位寫「自殺販賣機」。審核 #40 改正 UserTicket 2 個誤譯成「自動販賣機」的舊譯
+
+- kr: 주살
+  jp: 呪殺
+  en: Deathrite
+  zh: 咒殺
+  status: approved
+  category: [combat]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：56/61 個單位寫「咒殺」。狀態與機制名。審核 #40 以人工調整改正舊譯的「咒毒殺」「詛咒人偶」與漏譯的「持有的咒殺種類」
+
+- kr: 불허
+  jp: 不許
+  en: Denial
+  zh: 不許
+  not_files: ["AbEvents*"]
+  status: approved
+  category: [combat]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：5/6 個單位寫「不許」。狀態名（KR 附「[不許]」）。異想體事件（AbEvents）的台詞「불허한다」是一般用法（不允許），不適用
+
+- kr: 사독
+  jp: 巳毒
+  en: Snake Venom
+  zh: 巳毒
+  not_files: ["Passives_Enemy-cultivation.json"]
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：5/6 個單位寫「巳毒」。黑獸 - 巳 的毒。Passives_Enemy-cultivation 的「사독(蛇毒)」KR 附了不同的漢字，寫「蛇毒」，不適用
+
+- kr: 통치하는 자
+  jp: 統治する者
+  en: Those Who Govern
+  zh: 統治者
+  not_files: ["EGOVoiceDig/**", "IntroductionPreset.json"]
+  status: approved
+  category: [combat]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：6/8 個單位寫「統治者」。人格特性（<統治者>）。希斯克利夫 E.G.O 台詞「홀로 통치하는 자일지니」是動詞用法（獨自統治），不適用
+
+- kr: 설씨
+  jp: シュエ家
+  en: Xue
+  zh: 薛氏
+  also: [薛家]
+  status: approved
+  category: [city]
+  notes: 2026-12-10 暫定詞定案（審核 #40）：21/30 個單位寫「薛氏」。鴻園的薛家。「설씨 가」「설씨 가문」依語境寫「薛家」
+
+- kr: 시지프형
+  jp: シーシュポス刑
+  en: Sisyphe Penalty
+  zh: 薛西弗斯之刑
+  status: approved
+  category: [city]
+  notes: 2026-12-10 審核 #40：N公司的最高刑罰。既有 17 處（Paratranz 10）寫「薛西弗斯之刑」，審核 #40 把新譯 9 處的「薛西弗斯刑」改寫成「薛西弗斯之刑」（rules/rewrite/2026-12-10-review40-sisyphe.yaml）
+
+- kr: 편성 순서
+  jp: 編成順
+  en: Deployment Order
+  zh: 編隊順序
+  check: 'off'
+  status: approved
+  category: [system]
+  notes: 2026-12-10 審核 #40：與「편성 → 編隊」一致。舊譯常依語境改寫成「第1順位」「最先編入」，所以只當參考、不警告

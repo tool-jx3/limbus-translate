@@ -1,0 +1,7 @@
+# 審核 #40（2026-12-10 更新）：「시지프형」寫「薛西弗斯之刑」：既有 17 處（Paratranz 10）如此，新譯有 9 處寫「薛西弗斯刑」。使用者同意 2026-12-10。
+reason: '審核 #40：「시지프형」寫「薛西弗斯之刑」'
+files: ['StoryData/S1004B.json', 'StoryData/S1005B.json', 'StoryTheaterDanteNoteDetail_14.json']
+origins: [claude]
+pattern: '薛西弗斯刑'
+replace: '薛西弗斯之刑'
+kr_pattern: '시지프형'
