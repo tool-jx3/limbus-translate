@@ -4,6 +4,7 @@ import (
 	"slices"
 
 	"github.com/tool-jx3/limbus-translate/internal/rules"
+	"github.com/tool-jx3/limbus-translate/internal/units"
 	"github.com/tool-jx3/limbus-translate/internal/validate"
 )
 
@@ -35,9 +36,16 @@ type Verdict struct {
 // check: off has no term-missing to begin with (rules.Term.ToValidate), so
 // nothing of it is escalated; its forbidden renderings are hard as any.
 //
+// A name field whose translation differs from the existing name its JP or EN
+// text points at (existing.Index.DiffersAt: the note does not write the KR
+// name) is hard too: the same name must not get a second spelling unless the
+// translator says why. jp and en are the texts aligned to the unit ("" when
+// none). The build and the site keep name-differs a warning, as they judge
+// translations that are already there.
+//
 // Foreign names are warned about only when the translation is accepted, so a
 // rejected verdict never carries them.
-func Judge(env Env, prov []rules.Term, file, pointer, kr, zh, note string) Verdict {
+func Judge(env Env, prov []rules.Term, file, pointer, kr, zh, note, jp, en string) Verdict {
 	zh = validate.Normalize(kr, zh)
 	if validate.KeywordField(file, pointer) {
 		zh = validate.NormalizeKeywordSpace(zh, env.KeywordNames)
@@ -55,6 +63,12 @@ func Judge(env Env, prov []rules.Term, file, pointer, kr, zh, note string) Verdi
 	for j := range issues {
 		if issues[j].Code == validate.CodeTermMissing && !warnOnly && hardEntry(entries, issues[j]) && !noteNames(entries, issues[j], note) {
 			issues[j].Severity = validate.SeverityHard
+		}
+	}
+	if env.Names != nil {
+		if is := env.Names.DiffersAt(file, units.FieldName(pointer), kr, zh, note, jp, en); is != nil {
+			is.Severity = validate.SeverityHard
+			issues = append(issues, *is)
 		}
 	}
 	if validate.HasHard(issues) {

@@ -5193,10 +5193,13 @@ func TestBatchNamesExactAndMentionedCountsAsExact(t *testing.T) {
 // A name-field unit whose JP matches a known variant but whose translation is
 // none of the existing renderings gets a name-differs warning, unless the
 // note writes the KR name.
-func TestSubmitWarnsNameDiffers(t *testing.T) {
+// A name field rendered otherwise than the existing name its JP points at is
+// rejected unless the note writes the KR name; the existing rendering, or a
+// note that says why, is accepted.
+func TestSubmitRejectsNameDiffers(t *testing.T) {
 	for _, tc := range []struct {
 		name, zh, note string
-		warn           bool
+		reject         bool
 	}{
 		{"another rendering", "晚霞之劍", "", true},
 		{"the existing rendering", "霞光劍刃", "", false},
@@ -5216,12 +5219,20 @@ func TestSubmitWarnsNameDiffers(t *testing.T) {
 			b := mustNext(t, env, NextOptions{})
 
 			res, err := Submit(env, b, []OutUnit{{Key: k, ZH: tc.zh, Note: tc.note}}, "test-model", 3)
-			if err != nil || len(res.Accepted) != 1 || len(res.Rejected) != 0 {
-				t.Fatalf("Submit = %+v, %v, want accepted", res, err)
+			if err != nil {
+				t.Fatal(err)
 			}
-			got := len(res.Warnings) == 1 && hasCode(res.Warnings[0].Issues, "name-differs")
-			if got != tc.warn {
-				t.Errorf("warnings = %+v, want name-differs: %v", res.Warnings, tc.warn)
+			if tc.reject {
+				if len(res.Accepted) != 0 || len(res.Rejected) != 1 || !hasCode(res.Rejected[0].Issues, "name-differs") {
+					t.Fatalf("Submit = %+v, want rejected for name-differs", res)
+				}
+				if ps := pendingOf(t, env); len(ps) != 1 || ps[0].Attempts != 1 || ps[0].Lease == nil {
+					t.Errorf("pending = %+v, want one attempt and the lease kept for the fix", ps)
+				}
+				return
+			}
+			if len(res.Accepted) != 1 || len(res.Rejected) != 0 || len(res.Warnings) != 0 {
+				t.Errorf("Submit = %+v, want accepted without warnings", res)
 			}
 		})
 	}

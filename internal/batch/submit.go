@@ -497,7 +497,18 @@ func (s *submission) unit(o OutUnit) error {
 		return nil
 	}
 
-	v := Judge(s.env, s.provisional(), file, pointer, kr, o.ZH, o.Note)
+	var jp, en string
+	if a, err := fd.aligned(langJP, pointer); err != nil {
+		return err
+	} else if a != nil {
+		jp = a.Value
+	}
+	if a, err := fd.aligned(langEN, pointer); err != nil {
+		return err
+	} else if a != nil {
+		en = a.Value
+	}
+	v := Judge(s.env, s.provisional(), file, pointer, kr, o.ZH, o.Note, jp, en)
 	zh, issues := v.ZH, v.Issues
 	existing, hasRecord := s.records[o.Key]
 	since := s.since(o.Key)
@@ -533,23 +544,6 @@ func (s *submission) unit(o OutUnit) error {
 			Flags:  withFlag(existing.Flags, store.FlagNeedsReview),
 		}
 		return nil
-	}
-
-	if s.env.Names != nil {
-		var jp, en string
-		if a, err := fd.aligned(langJP, pointer); err != nil {
-			return err
-		} else if a != nil {
-			jp = a.Value
-		}
-		if a, err := fd.aligned(langEN, pointer); err != nil {
-			return err
-		} else if a != nil {
-			en = a.Value
-		}
-		if is := s.env.Names.DiffersAt(fd.file, fd.units[pos].Field, kr, zh, o.Note, jp, en); is != nil {
-			issues = append(issues, *is)
-		}
 	}
 
 	s.records[o.Key] = s.claudeRecord(o.Key, kr, zh)

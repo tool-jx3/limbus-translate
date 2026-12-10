@@ -306,7 +306,18 @@ func (p *Previewer) unit(fd *fileData, pos int) (*UnitPreview, error) {
 		return pv, nil
 	}
 	pv.Record = &rec
-	v := Judge(p.env, provisionalOf(b.Glossary, p.env.Provisional), fd.file, u.Pointer, u.KR, rec.ZH, strings.Join(noteTexts, "\n"))
+	var jp, en string
+	if a, err := fd.aligned(langJP, u.Pointer); err != nil {
+		return nil, err
+	} else if a != nil {
+		jp = a.Value
+	}
+	if a, err := fd.aligned(langEN, u.Pointer); err != nil {
+		return nil, err
+	} else if a != nil {
+		en = a.Value
+	}
+	v := Judge(p.env, provisionalOf(b.Glossary, p.env.Provisional), fd.file, u.Pointer, u.KR, rec.ZH, strings.Join(noteTexts, "\n"), jp, en)
 	c := &Check{Verdict: "accept", ZH: v.ZH, Origin: rec.Origin, StaleKR: rec.KRSha != krSha, Issues: v.Issues}
 	if c.Issues == nil {
 		c.Issues = []validate.Issue{}
