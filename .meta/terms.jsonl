@@ -87,3 +87,9 @@
 {"kr":"4대 가문","zh":"四大家族","key":"StoryData/P11018.json|/dataList/3/content","batch":"20261210T032518-68401208","raw_tag":"raw-20261210","time":"2026-12-10T03:26:15Z"}
 {"kr":"스승","zh":"師父","key":"UnitKeyword.json|/dataList/87/content","batch":"20261210T033427-b89c5b90","raw_tag":"raw-20261210","time":"2026-12-10T03:34:53Z"}
 {"kr":"난향오","zh":"暖香塢","key":"AbEvents-cultivation-re.json|/dataList/1/failureDesc/0","batch":"20261210T033458-4c2f34df","raw_tag":"raw-20261210","time":"2026-12-10T03:35:40Z"}
+{"kr":"시지프형","zh":"薛西弗斯刑","key":"StoryTheaterDanteNoteDetail_14.json|/dataList/0/desc","batch":"20261210T033603-254cede8","raw_tag":"raw-20261210","time":"2026-12-10T03:37:16Z","old":{"units":24,"with":7}}
+{"kr":"자살 자판기","zh":"自殺販賣機","key":"StoryTheaterDanteNoteDetail_14.json|/dataList/0/desc","batch":"20261210T033603-254cede8","raw_tag":"raw-20261210","time":"2026-12-10T03:37:16Z"}
+{"kr":"경험 통조림","zh":"經驗罐頭","key":"StoryTheaterDanteNoteDetail_14.json|/dataList/1/desc","batch":"20261210T033603-254cede8","raw_tag":"raw-20261210","time":"2026-12-10T03:37:16Z"}
+{"kr":"신구인회","zh":"新九人會","key":"StoryTheaterDanteNoteDetail_14.json|/dataList/3/desc","batch":"20261210T033603-254cede8","raw_tag":"raw-20261210","time":"2026-12-10T03:37:16Z"}
+{"kr":"샘터","zh":"泉","key":"StoryTheaterDanteNoteDetail_14.json|/dataList/6/desc","batch":"20261210T033603-254cede8","raw_tag":"raw-20261210","time":"2026-12-10T03:37:16Z"}
+{"kr":"주살","zh":"咒殺","key":"ActionEvents-cultivation-re.json|/dataList/2/desc","batch":"20261210T033722-ac21113a","raw_tag":"raw-20261210","time":"2026-12-10T03:39:14Z"}
