@@ -105,6 +105,7 @@
         "MirrorDungeonRentalUI",
         "MirrorDungeonUI_6_Achievement",
         "ProjectGS",
+        "ProjectGSSpeech",
         "CultivationEvent",
         "UI_Mission_CultivationEvent",
         "PilgrimageUIText",
@@ -323,6 +324,7 @@
         "Skills_Enemy-tkt-re",
         "Skills_Abnormality-tkt-re",
         "Skills_Abnormality-cultivation",
+        "Skills_Abnormality-cultivation-re",
         "Skills_Assist-Cultivation",
         "Skills_Enemy-cultivation",
         "Skills_Enemy-pilgrimage",
@@ -350,6 +352,7 @@
         "Skills_Assist-twth",
         "Skills_Enemy_Mirror7-extreme",
         "Skills_Abnormality_Mirror7-extreme",
+        "Skills_Abnormality_Mirror8-extreme",
         "Skills_Abnormality-night-clean-up-re",
         "Skills_Abnormality-BossRaid",
         "Skills_Abnormality-exme",
@@ -423,6 +426,7 @@
         "Passives_Enemy-tkt-re",
         "Passives_Abnormality-tkt-re",
         "Passives_Abnormality-cultivation",
+        "Passives_Abnormality-cultivation-re",
         "Passives_Assist-Cultivation",
         "Passives_Enemy-cultivation",
         "Passives_Enemy-pilgrimage",
@@ -501,6 +505,7 @@
         "Bufs-walpu6",
         "Bufs-tkt-re",
         "Bufs-cultivation",
+        "Bufs-cultivation-re",
         "Bufs_Mirror6",
         "Bufs-pilgrimage",
         "Bufs-Refraction1BokGak",
@@ -572,6 +577,7 @@
         "BattleKeywords-walpu6",
         "BattleKeywords-tkt-re",
         "BattleKeywords-cultivation",
+        "BattleKeywords-cultivation-re",
         "BattleKeywords_Mirror6",
         "BattleKeywords-pilgrimage",
         "BattleKeywords-Refraction1BokGak",
@@ -624,6 +630,7 @@
         "AbEvents-walpu6",
         "AbEvents-tktRe",
         "AbEvents-cultivation",
+        "AbEvents-cultivation-re",
         "AbEvents-pilgrimage",
         "AbEvents_mowe-re",
         "AbEvents-a1c9p1",
@@ -713,6 +720,7 @@
         "ActionEvents-walpu6",
         "ActionEvents-tktRe",
         "ActionEvents-cultivation",
+        "ActionEvents-cultivation-re",
         "ActionEvents-pilgrimage",
         "ActionEvents_mowe-re",
         "ActionEvents-a1c9p1",
@@ -758,7 +766,8 @@
         "EGOgift_MirrorDungeon-x1p1c1",
         "EGOgift_TwiningThreads",
         "EGOgift_night-clean-up-re",
-        "EGOgift_walpu10"
+        "EGOgift_walpu10",
+        "EGOgift_cultivation-BokGak"
     ],
     "stageChapter": [
         "StageChapterText",
@@ -1096,7 +1105,9 @@
         "Voice_DonQuixote_Wedge_10316",
         "Voice_Sinclair_Wedge_11017",
         "Voice_Yisang_Contem_10117",
-        "Voice_Gregor_Contem_11217"
+        "Voice_Gregor_Contem_11217",
+        "Voice_Meursault_Heishou_10516",
+        "Voice_Sinclair_Nightdrift_11018"
     ],
     "announcerVoice": [
         "Announcer_Dante_1",
@@ -1166,7 +1177,8 @@
         "Announcer_Pwei_58",
         "Announcer_Walpu10_90008",
         "Announcer_Hokma_59",
-        "Announcer_Overseer_60"
+        "Announcer_Overseer_60",
+        "Announcer_Nightdrift_61"
     ],
     "egoVoice": [
         "Voice_EGO_YiSang_1",
@@ -1318,7 +1330,8 @@
         "StoryTheaterDanteNoteDetail_10",
         "StoryTheaterDanteNoteDetail_11",
         "StoryTheaterDanteNoteDetail_12",
-        "StoryTheaterDanteNoteDetail_13"
+        "StoryTheaterDanteNoteDetail_13",
+        "StoryTheaterDanteNoteDetail_14"
     ],
     "danteNoteCategoryKeyword": [
         "StoryTheaterDanteNote",
@@ -1333,7 +1346,8 @@
         "StoryTheaterDanteNote_10",
         "StoryTheaterDanteNote_11",
         "StoryTheaterDanteNote_12",
-        "StoryTheaterDanteNote_13"
+        "StoryTheaterDanteNote_13",
+        "StoryTheaterDanteNote_14"
     ],
     "panicInfo": [
         "PanicInfo",
@@ -1365,7 +1379,8 @@
         "PanicInfo-a1c10p2",
         "PanicInfo-a1c10p3",
         "PanicInfo-walpu10",
-        "PanicInfo-schema"
+        "PanicInfo-schema",
+        "PanicInfo-Mirror8"
     ],
     "dungeonStartBuffs": [
         "DungeonStartBuffs_MD7"
