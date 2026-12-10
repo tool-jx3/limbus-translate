@@ -1,5 +1,5 @@
 {
-  "raw_tag": "raw-20261203",
+  "raw_tag": "raw-20261210",
   "texts": {
     "(800101, FAILURE), (800102, FAILURE), (800104, FAILURE), (800105, FAILURE)": [
       {
@@ -2400,6 +2400,7 @@
           "PersonalityVoiceDlg/Voice_Meursault_Cinq_10511.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Meursault_DeadRabbit_10509.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Meursault_Dieci_10510.json|/dataList/22/desc",
+          "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Meursault_Kcorp_10505.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Meursault_LCB_10501.json|/dataList/19/desc",
           "PersonalityVoiceDlg/Voice_Meursault_LiuAsso6_10502.json|/dataList/22/desc",
@@ -2493,6 +2494,7 @@
           "PersonalityVoiceDlg/Voice_Sinclair_Mariachi_11004.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_MiddleFinger_11012.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Ncorp_11005.json|/dataList/22/desc",
+          "PersonalityVoiceDlg/Voice_Sinclair_Nightdrift_11018.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Philip_11009.json|/dataList/23/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_SwordGroup_11002.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Thumb_11013.json|/dataList/22/desc",
@@ -3970,6 +3972,20 @@
         ]
       }
     ],
+    "[Breath] 얻음": [
+      {
+        "group": "ally|summary|",
+        "keys": [
+          "Passive_Ego.json|/dataList/128/summary"
+        ]
+      },
+      {
+        "group": "mirror|simpleDesc|",
+        "keys": [
+          "EGOgift_MirrorDungeon-EventTheme_2.json|/dataList/29/simpleDesc/1/simpleDesc"
+        ]
+      }
+    ],
     "[Burst] 효과가 적이 보유한 보호막에 입히는 피해량 +100%": [
       {
         "group": "mirror|desc|",
@@ -5367,6 +5383,26 @@
         ]
       }
     ],
+    "[OnSucceedAttack] [BurstPoison] 부여": [
+      {
+        "group": "ally|desc|",
+        "keys": [
+          "Skills_personality-05.json|/dataList/40/levelList/0/coinlist/2/coindescs/1/desc",
+          "Skills_personality-05.json|/dataList/41/levelList/0/coinlist/3/coindescs/2/desc",
+          "Skills_personality-05.json|/dataList/43/levelList/0/coinlist/2/coindescs/2/desc",
+          "Skills_personality-09.json|/dataList/23/levelList/0/coinlist/2/coindescs/0/desc",
+          "Skills_personality-12.json|/dataList/25/levelList/0/coinlist/2/coindescs/1/desc",
+          "Skills_personality-12.json|/dataList/26/levelList/0/coinlist/0/coindescs/4/desc"
+        ]
+      },
+      {
+        "group": "enemy|desc|",
+        "keys": [
+          "Skills_Enemy-cultivation.json|/dataList/10/levelList/0/coinlist/0/coindescs/3/desc",
+          "Skills_Enemy-cultivation.json|/dataList/2/levelList/0/coinlist/0/coindescs/3/desc"
+        ]
+      }
+    ],
     "[OnSucceedAttack] [BurstZilu] 부여": [
       {
         "group": "ally|desc|",
@@ -5394,6 +5430,8 @@
           "Skills_Ego_Personality-02.json|/dataList/8/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Ego_Personality-02.json|/dataList/9/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Ego_Personality-06.json|/dataList/6/levelList/0/coinlist/3/coindescs/1/desc",
+          "Skills_Ego_Personality-08.json|/dataList/13/levelList/0/coinlist/0/coindescs/1/desc",
+          "Skills_Ego_Personality-08.json|/dataList/13/levelList/0/coinlist/1/coindescs/1/desc",
           "Skills_Ego_Personality-08.json|/dataList/8/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Ego_Personality-08.json|/dataList/8/levelList/1/coinlist/1/coindescs/0/desc",
           "Skills_personality-01.json|/dataList/24/levelList/0/coinlist/0/coindescs/1/desc",
@@ -5404,9 +5442,7 @@
           "Skills_personality-01.json|/dataList/24/levelList/2/coinlist/1/coindescs/1/desc",
           "Skills_personality-01.json|/dataList/26/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_personality-01.json|/dataList/26/levelList/0/coinlist/2/coindescs/0/desc",
-          "Skills_personality-01.json|/dataList/26/levelList/1/coinlist/1/coindescs/0/desc",
-          "Skills_personality-01.json|/dataList/26/levelList/1/coinlist/2/coindescs/0/desc",
-          "Skills_personality-01.json|/dataList/36/levelList/0/coinlist/0/coindescs/0/desc"
+          "Skills_personality-01.json|/dataList/26/levelList/1/coinlist/1/coindescs/0/desc"
         ]
       },
       {
@@ -5416,8 +5452,12 @@
           "Skills_Abnormality-a1c8p2.json|/dataList/15/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality-a1c8p2.json|/dataList/43/levelList/0/coinlist/0/coindescs/2/desc",
           "Skills_Abnormality-a1c8p2.json|/dataList/6/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/0/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality-cultivation.json|/dataList/0/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality-cultivation.json|/dataList/24/levelList/0/coinlist/0/coindescs/1/desc",
+          "Skills_Abnormality_Refraction6.json|/dataList/37/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality_Refraction6.json|/dataList/37/levelList/0/coinlist/2/coindescs/0/desc",
+          "Skills_Abnormality_Refraction6.json|/dataList/37/levelList/0/coinlist/3/coindescs/0/desc",
           "Skills_Enemy-a1c7p1.json|/dataList/19/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Enemy-a1c7p1.json|/dataList/29/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Enemy-a1c7p2.json|/dataList/1/levelList/0/coinlist/0/coindescs/0/desc",
@@ -5443,6 +5483,7 @@
           "Skills_Ego_Personality-06.json|/dataList/9/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Ego_Personality-06.json|/dataList/9/levelList/0/coinlist/2/coindescs/0/desc",
           "Skills_Ego_Personality-06.json|/dataList/9/levelList/0/coinlist/3/coindescs/0/desc",
+          "Skills_Ego_Personality-08.json|/dataList/12/levelList/0/coinlist/1/coindescs/3/desc",
           "Skills_Ego_Personality-08.json|/dataList/9/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Ego_Personality-08.json|/dataList/9/levelList/1/coinlist/1/coindescs/0/desc",
           "Skills_Ego_Personality-08.json|/dataList/9/levelList/2/coinlist/1/coindescs/0/desc",
@@ -5451,8 +5492,7 @@
           "Skills_personality-01.json|/dataList/36/levelList/2/coinlist/0/coindescs/0/desc",
           "Skills_personality-01.json|/dataList/38/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_personality-01.json|/dataList/38/levelList/1/coinlist/0/coindescs/0/desc",
-          "Skills_personality-01.json|/dataList/47/levelList/0/coinlist/1/coindescs/0/desc",
-          "Skills_personality-01.json|/dataList/50/levelList/0/coinlist/3/coindescs/1/desc"
+          "Skills_personality-01.json|/dataList/47/levelList/0/coinlist/1/coindescs/0/desc"
         ]
       },
       {
@@ -5554,7 +5594,8 @@
           "Skills_personality-05.json|/dataList/11/levelList/0/coinlist/3/coindescs/0/desc",
           "Skills_personality-05.json|/dataList/11/levelList/1/coinlist/3/coindescs/0/desc",
           "Skills_personality-05.json|/dataList/18/levelList/0/coinlist/2/coindescs/0/desc",
-          "Skills_personality-05.json|/dataList/18/levelList/1/coinlist/2/coindescs/0/desc"
+          "Skills_personality-05.json|/dataList/18/levelList/1/coinlist/2/coindescs/0/desc",
+          "Skills_personality-05.json|/dataList/43/levelList/0/coinlist/1/coindescs/1/desc"
         ]
       },
       {
@@ -5585,7 +5626,9 @@
         "group": "ally|desc|",
         "keys": [
           "Skills_Assist-a1c9p3.json|/dataList/44/levelList/0/coinlist/1/coindescs/0/desc",
-          "Skills_personality-08.json|/dataList/22/levelList/0/coinlist/0/coindescs/4/desc"
+          "Skills_personality-08.json|/dataList/22/levelList/0/coinlist/0/coindescs/4/desc",
+          "Skills_personality-10.json|/dataList/63/levelList/0/coinlist/1/coindescs/1/desc",
+          "Skills_personality-10.json|/dataList/63/levelList/1/coinlist/1/coindescs/1/desc"
         ]
       },
       {
@@ -5599,6 +5642,7 @@
           "Skills_Abnormality-a1c9116.json|/dataList/7/levelList/0/coinlist/2/coindescs/2/desc",
           "Skills_Abnormality-a1c9p1.json|/dataList/35/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality-a1c9p1.json|/dataList/42/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/7/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality-cultivation.json|/dataList/7/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality_Mirror7-extreme.json|/dataList/87/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality_Refraction1_bokgak.json|/dataList/0/levelList/0/coinlist/1/coindescs/0/desc",
@@ -5609,8 +5653,23 @@
           "Skills_Abnormality_Refraction2_bokgak.json|/dataList/82/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Enemy_Mirror7-extreme.json|/dataList/12/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Enemy_Mirror7-extreme.json|/dataList/17/levelList/0/coinlist/0/coindescs/0/desc",
-          "Skills_Enemy_Mirror7-extreme.json|/dataList/17/levelList/0/coinlist/1/coindescs/0/desc",
-          "Skills_Enemy_Mirror7-extreme.json|/dataList/7/levelList/0/coinlist/0/coindescs/0/desc"
+          "Skills_Enemy_Mirror7-extreme.json|/dataList/17/levelList/0/coinlist/1/coindescs/0/desc"
+        ]
+      }
+    ],
+    "[OnSucceedAttack] [Burst] 5 부여, [Burst] 횟수 3 증가": [
+      {
+        "group": "ally|desc|",
+        "keys": [
+          "Skills_personality-10.json|/dataList/62/levelList/0/coinlist/0/coindescs/2/desc",
+          "Skills_personality-10.json|/dataList/62/levelList/1/coinlist/0/coindescs/2/desc"
+        ]
+      },
+      {
+        "group": "enemy|desc|",
+        "keys": [
+          "Skills_Abnormality_Refraction6.json|/dataList/27/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Abnormality_Refraction6.json|/dataList/35/levelList/0/coinlist/0/coindescs/0/desc"
         ]
       }
     ],
@@ -5685,6 +5744,7 @@
           "Skills_Abnormality-a1c8p2.json|/dataList/35/levelList/0/coinlist/0/coindescs/2/desc",
           "Skills_Abnormality-a1c9116.json|/dataList/8/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality-a1c9116.json|/dataList/8/levelList/0/coinlist/2/coindescs/0/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/0/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality-cultivation.json|/dataList/0/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality-cultivation.json|/dataList/24/levelList/0/coinlist/1/coindescs/1/desc",
           "Skills_Abnormality-cultivation.json|/dataList/28/levelList/0/coinlist/0/coindescs/1/desc",
@@ -5696,8 +5756,7 @@
           "Skills_Enemy-a1c8p1.json|/dataList/28/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Enemy-a1c8p1.json|/dataList/28/levelList/0/coinlist/2/coindescs/0/desc",
           "Skills_Enemy-a1c8p2.json|/dataList/17/levelList/0/coinlist/1/coindescs/0/desc",
-          "Skills_Enemy-a1c8p2.json|/dataList/5/levelList/0/coinlist/0/coindescs/1/desc",
-          "Skills_Enemy-a1c8p2.json|/dataList/5/levelList/0/coinlist/1/coindescs/1/desc"
+          "Skills_Enemy-a1c8p2.json|/dataList/5/levelList/0/coinlist/0/coindescs/1/desc"
         ]
       }
     ],
@@ -5758,11 +5817,14 @@
         "group": "ally|desc|",
         "keys": [
           "Skills_Ego_Personality-06.json|/dataList/9/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Ego_Personality-08.json|/dataList/12/levelList/0/coinlist/0/coindescs/1/desc",
+          "Skills_Ego_Personality-08.json|/dataList/13/levelList/0/coinlist/2/coindescs/3/desc",
           "Skills_personality-01.json|/dataList/26/levelList/1/coinlist/0/coindescs/0/desc",
           "Skills_personality-03.json|/dataList/7/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_personality-03.json|/dataList/7/levelList/1/coinlist/0/coindescs/0/desc",
           "Skills_personality-07.json|/dataList/35/levelList/0/coinlist/3/coindescs/0/desc",
-          "Skills_personality-07.json|/dataList/35/levelList/1/coinlist/3/coindescs/0/desc"
+          "Skills_personality-07.json|/dataList/35/levelList/1/coinlist/3/coindescs/0/desc",
+          "Skills_personality-10.json|/dataList/63/levelList/0/coinlist/0/coindescs/1/desc"
         ]
       },
       {
@@ -5784,10 +5846,10 @@
           "Skills_Abnormality-a1c9p1.json|/dataList/11/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality-a1c9p1.json|/dataList/34/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality-a1c9p1.json|/dataList/9/levelList/0/coinlist/0/coindescs/1/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/1/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality-cultivation.json|/dataList/1/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality_Mirror7-extreme.json|/dataList/86/levelList/0/coinlist/0/coindescs/0/desc",
-          "Skills_Abnormality_Refraction1_bokgak.json|/dataList/104/levelList/0/coinlist/1/coindescs/0/desc",
-          "Skills_Abnormality_Refraction1_bokgak.json|/dataList/107/levelList/0/coinlist/1/coindescs/0/desc"
+          "Skills_Abnormality_Refraction1_bokgak.json|/dataList/104/levelList/0/coinlist/1/coindescs/0/desc"
         ]
       }
     ],
@@ -7145,6 +7207,7 @@
           "Skills_Abnormality-a1c5p3.json|/dataList/17/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality-a1c9p3.json|/dataList/101/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality-pilgrimage.json|/dataList/29/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/9/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality_Refraction5.json|/dataList/0/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality_Refraction5.json|/dataList/2/levelList/0/coinlist/1/coindescs/2/desc",
           "Skills_Abnormality_Refraction5.json|/dataList/4/levelList/0/coinlist/0/coindescs/0/desc",
@@ -7337,6 +7400,7 @@
           "Skills_Abnormality-a1c10p3.json|/dataList/1/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality-a1c6p3.json|/dataList/25/levelList/0/coinlist/2/coindescs/0/desc",
           "Skills_Abnormality-twth.json|/dataList/6/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/0/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality_Refraction2_bokgak.json|/dataList/86/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality_Refraction2_bokgak.json|/dataList/86/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality_Refraction4.json|/dataList/0/levelList/0/coinlist/0/coindescs/0/desc",
@@ -7567,6 +7631,15 @@
       {
         "group": "enemy|desc|",
         "keys": [
+          "Skills_Abnormality-cultivation-re.json|/dataList/3/levelList/0/coinlist/2/coindescs/0/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/4/levelList/0/coinlist/3/coindescs/1/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/5/levelList/0/coinlist/1/coindescs/1/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/6/levelList/0/coinlist/0/coindescs/1/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/6/levelList/0/coinlist/1/coindescs/1/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/6/levelList/0/coinlist/2/coindescs/1/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/6/levelList/0/coinlist/3/coindescs/1/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/7/levelList/0/coinlist/2/coindescs/1/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/7/levelList/0/coinlist/3/coindescs/1/desc",
           "Skills_Abnormality-cultivation.json|/dataList/3/levelList/0/coinlist/2/coindescs/0/desc",
           "Skills_Abnormality-cultivation.json|/dataList/4/levelList/0/coinlist/3/coindescs/1/desc",
           "Skills_Abnormality-cultivation.json|/dataList/5/levelList/0/coinlist/1/coindescs/1/desc",
@@ -7650,6 +7723,7 @@
           "Skills_Abnormality-walpu10.json|/dataList/11/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality-walpu10.json|/dataList/22/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality-walpu10.json|/dataList/22/levelList/0/coinlist/1/coindescs/1/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/3/levelList/0/coinlist/2/coindescs/2/desc",
           "Skills_Enemy-a1c10p1.json|/dataList/8/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Enemy-a1c10p1.json|/dataList/8/levelList/0/coinlist/1/coindescs/0/desc"
         ]
@@ -7862,6 +7936,7 @@
           "Skills_Abnormality-a1c10p1.json|/dataList/1/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality-a1c10p2.json|/dataList/17/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality-a1c9p3.json|/dataList/5/levelList/0/coinlist/0/coindescs/3/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/9/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Enemy-a1c8p3.json|/dataList/10/levelList/0/coinlist/0/coindescs/2/desc"
         ]
       }
@@ -7917,6 +7992,7 @@
           "Skills_Abnormality-a1c10p2.json|/dataList/38/levelList/0/coinlist/1/coindescs/5/desc",
           "Skills_Abnormality-a1c9p3.json|/dataList/57/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality-a1c9p3.json|/dataList/57/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/7/levelList/0/coinlist/1/coindescs/1/desc",
           "Skills_Abnormality-cultivation.json|/dataList/7/levelList/0/coinlist/1/coindescs/1/desc",
           "Skills_Abnormality-walpu10.json|/dataList/4/levelList/0/coinlist/0/coindescs/2/desc",
           "Skills_Abnormality_Mirror7-extreme.json|/dataList/18/levelList/0/coinlist/1/coindescs/0/desc",
@@ -7928,8 +8004,7 @@
           "Skills_Abnormality_Refraction2_bokgak.json|/dataList/45/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Enemy-tkt-re.json|/dataList/2/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Enemy-tkt-re.json|/dataList/3/levelList/0/coinlist/0/coindescs/0/desc",
-          "Skills_Enemy-tkt-re.json|/dataList/3/levelList/0/coinlist/1/coindescs/0/desc",
-          "Skills_Enemy-tkt.json|/dataList/10/levelList/0/coinlist/0/coindescs/0/desc"
+          "Skills_Enemy-tkt-re.json|/dataList/3/levelList/0/coinlist/1/coindescs/0/desc"
         ]
       }
     ],
@@ -7982,6 +8057,7 @@
         "group": "enemy|desc|",
         "keys": [
           "Skills_Abnormality-a1c10p1.json|/dataList/30/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/3/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality-cultivation.json|/dataList/3/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality-walpu10.json|/dataList/11/levelList/0/coinlist/1/coindescs/1/desc",
           "Skills_Abnormality-walpu10.json|/dataList/12/levelList/0/coinlist/0/coindescs/0/desc",
@@ -8033,6 +8109,7 @@
           "Skills_Abnormality-a1c10p3.json|/dataList/16/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality-a1c8p3.json|/dataList/1/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality-a1c8p3.json|/dataList/3/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/1/levelList/0/coinlist/3/coindescs/0/desc",
           "Skills_Abnormality-cultivation.json|/dataList/1/levelList/0/coinlist/3/coindescs/0/desc",
           "Skills_Abnormality-exme.json|/dataList/15/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality-exme.json|/dataList/15/levelList/0/coinlist/1/coindescs/1/desc",
@@ -8042,8 +8119,7 @@
           "Skills_Abnormality-walpu10.json|/dataList/24/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality-walpu10.json|/dataList/29/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality-walpu10.json|/dataList/8/levelList/0/coinlist/2/coindescs/2/desc",
-          "Skills_Abnormality_Refraction1_bokgak.json|/dataList/99/levelList/0/coinlist/0/coindescs/0/desc",
-          "Skills_Enemy-a1c10p1.json|/dataList/6/levelList/0/coinlist/0/coindescs/1/desc"
+          "Skills_Abnormality_Refraction1_bokgak.json|/dataList/99/levelList/0/coinlist/0/coindescs/0/desc"
         ]
       }
     ],
@@ -8270,6 +8346,7 @@
         "group": "ally|desc|",
         "keys": [
           "Skills_Assist.json|/dataList/0/levelList/3/coinlist/1/coindescs/2/desc",
+          "Skills_Assist.json|/dataList/0/levelList/4/coinlist/1/coindescs/2/desc",
           "Skills_Ego_Personality-07.json|/dataList/3/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Ego_Personality-07.json|/dataList/3/levelList/1/coinlist/0/coindescs/0/desc",
           "Skills_Ego_Personality-07.json|/dataList/3/levelList/2/coinlist/0/coindescs/0/desc"
@@ -8484,6 +8561,7 @@
       {
         "group": "enemy|desc|",
         "keys": [
+          "Skills_Abnormality-cultivation-re.json|/dataList/14/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality-cultivation.json|/dataList/14/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality-ycgd.json|/dataList/10/levelList/0/coinlist/1/coindescs/1/desc",
           "Skills_Enemy-a1c6p1.json|/dataList/32/levelList/0/coinlist/2/coindescs/1/desc"
@@ -8505,6 +8583,40 @@
           "Skills_Abnormality-a1c9p3.json|/dataList/82/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Enemy-ycgd.json|/dataList/17/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Enemy-ycgd.json|/dataList/17/levelList/0/coinlist/1/coindescs/0/desc"
+        ]
+      }
+    ],
+    "[OnSucceedAttack] 다음 턴에 [Vulnerable] 1 부여": [
+      {
+        "group": "ally|desc|",
+        "keys": [
+          "Skills_personality-10.json|/dataList/63/levelList/0/coinlist/2/coindescs/3/desc",
+          "Skills_personality-10.json|/dataList/63/levelList/1/coinlist/2/coindescs/3/desc"
+        ]
+      },
+      {
+        "group": "enemy|desc|",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/17/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality-a1c7p1.json|/dataList/4/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Abnormality-a1c7p3.json|/dataList/68/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Abnormality-a1c8p2.json|/dataList/32/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality-a1c9p1.json|/dataList/17/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality-a1c9p3.json|/dataList/10/levelList/0/coinlist/1/coindescs/1/desc",
+          "Skills_Abnormality-a1c9p3.json|/dataList/15/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Abnormality-a1c9p3.json|/dataList/17/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality-a1c9p3.json|/dataList/23/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Abnormality-a1c9p3.json|/dataList/62/levelList/0/coinlist/1/coindescs/1/desc",
+          "Skills_Abnormality-cultivation.json|/dataList/26/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality_Mirror7-extreme.json|/dataList/104/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Abnormality_Mirror7-extreme.json|/dataList/110/levelList/0/coinlist/0/coindescs/1/desc",
+          "Skills_Abnormality_Mirror7-extreme.json|/dataList/116/levelList/0/coinlist/0/coindescs/1/desc",
+          "Skills_Abnormality_Mirror7-extreme.json|/dataList/39/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Abnormality_Mirror7.json|/dataList/25/levelList/0/coinlist/1/coindescs/1/desc",
+          "Skills_Abnormality_Mirror7.json|/dataList/30/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/9/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality_Refraction1_bokgak.json|/dataList/150/levelList/0/coinlist/3/coindescs/0/desc",
+          "Skills_Abnormality_Refraction1_bokgak.json|/dataList/84/levelList/0/coinlist/0/coindescs/0/desc"
         ]
       }
     ],
@@ -10880,6 +10992,8 @@
           "Skills_Abnormality-a1c8p2.json|/dataList/48/levelList/0/coinlist/0/coindescs/2/desc",
           "Skills_Abnormality-a1c8p3.json|/dataList/26/levelList/0/coinlist/1/coindescs/1/desc",
           "Skills_Abnormality-a1c8p3.json|/dataList/26/levelList/0/coinlist/2/coindescs/1/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/4/levelList/0/coinlist/0/coindescs/1/desc",
+          "Skills_Abnormality-cultivation-re.json|/dataList/4/levelList/0/coinlist/2/coindescs/1/desc",
           "Skills_Abnormality-cultivation.json|/dataList/4/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality-cultivation.json|/dataList/4/levelList/0/coinlist/2/coindescs/1/desc",
           "Skills_Abnormality_Mirror6.json|/dataList/24/levelList/0/coinlist/0/coindescs/1/desc",
@@ -10887,8 +11001,7 @@
           "Skills_Abnormality_Mirror6.json|/dataList/24/levelList/0/coinlist/2/coindescs/1/desc",
           "Skills_Abnormality_Mirror6.json|/dataList/24/levelList/0/coinlist/3/coindescs/1/desc",
           "Skills_Abnormality_Mirror6.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc",
-          "Skills_Abnormality_Mirror6.json|/dataList/25/levelList/0/coinlist/1/coindescs/1/desc",
-          "Skills_Abnormality_Mirror6.json|/dataList/25/levelList/0/coinlist/2/coindescs/1/desc"
+          "Skills_Abnormality_Mirror6.json|/dataList/25/levelList/0/coinlist/1/coindescs/1/desc"
         ]
       }
     ],
@@ -13884,7 +13997,7 @@
         "group": "identity|dlg|outis",
         "speaker": "outis",
         "keys": [
-          "BattleSpeechBubbleDlg.json|/dataList/858/dlg"
+          "BattleSpeechBubbleDlg.json|/dataList/859/dlg"
         ]
       }
     ],
@@ -15745,9 +15858,23 @@
         ]
       },
       {
-        "group": "unsorted|name|",
+        "group": "ui|name|",
         "keys": [
           "UiSkin.json|/dataList/0/name"
+        ]
+      }
+    ],
+    "도상구축 Beta 패스 보상 80레벨에 획득": [
+      {
+        "group": "ally|desc|",
+        "keys": [
+          "Personalities.json|/dataList/201/desc"
+        ]
+      },
+      {
+        "group": "ally|skinItemDesc|",
+        "keys": [
+          "Personalities.json|/dataList/201/skinItemDesc"
         ]
       }
     ],
@@ -15972,6 +16099,7 @@
           "PersonalityVoiceDlg/Voice_Meursault_Cinq_10511.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Meursault_DeadRabbit_10509.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Meursault_Dieci_10510.json|/dataList/7/desc",
+          "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Meursault_Kcorp_10505.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Meursault_LiuAsso6_10502.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Meursault_MiddleFinger_10507.json|/dataList/7/desc",
@@ -16060,6 +16188,7 @@
           "PersonalityVoiceDlg/Voice_Sinclair_Mariachi_11004.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_MiddleFinger_11012.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Ncorp_11005.json|/dataList/7/desc",
+          "PersonalityVoiceDlg/Voice_Sinclair_Nightdrift_11018.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Philip_11009.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_SwordGroup_11002.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Thumb_11013.json|/dataList/7/desc",
@@ -16238,6 +16367,7 @@
           "PersonalityVoiceDlg/Voice_Meursault_Cinq_10511.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Meursault_DeadRabbit_10509.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Meursault_Dieci_10510.json|/dataList/8/desc",
+          "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Meursault_Kcorp_10505.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Meursault_LiuAsso6_10502.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Meursault_MiddleFinger_10507.json|/dataList/8/desc",
@@ -16326,6 +16456,7 @@
           "PersonalityVoiceDlg/Voice_Sinclair_Mariachi_11004.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_MiddleFinger_11012.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Ncorp_11005.json|/dataList/8/desc",
+          "PersonalityVoiceDlg/Voice_Sinclair_Nightdrift_11018.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Philip_11009.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_SwordGroup_11002.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Thumb_11013.json|/dataList/8/desc",
@@ -17441,7 +17572,7 @@
       {
         "group": "ui|content|",
         "keys": [
-          "LimtochessUI.json|/dataList/508/content"
+          "LimtochessUI.json|/dataList/506/content"
         ]
       }
     ],
@@ -19092,6 +19223,20 @@
         ]
       }
     ],
+    "분홍 꽃잎을 휘날리던 환상체의 알": [
+      {
+        "group": "mirror|name|",
+        "keys": [
+          "EGOgift_MirrorDungeon_8.json|/dataList/16/name"
+        ]
+      },
+      {
+        "group": "rpg|displayName|",
+        "keys": [
+          "RPGSystem/rpg-loc-item-common-a1c10p2.json|/dataList/1/displayName"
+        ]
+      }
+    ],
     "불안정한 자아의 껍질": [
       {
         "group": "ally|name|",
@@ -19110,6 +19255,7 @@
       {
         "group": "ui|content|",
         "keys": [
+          "TutorialMainUIText.json|/dataList/1492/content",
           "TutorialMainUIText.json|/dataList/969/content"
         ]
       },
@@ -19271,7 +19417,7 @@
       {
         "group": "ui|content|",
         "keys": [
-          "LimtochessUI.json|/dataList/581/content"
+          "LimtochessUI.json|/dataList/579/content"
         ]
       }
     ],
@@ -21869,6 +22015,21 @@
         ]
       }
     ],
+    "용루성도[龍淚成濤]": [
+      {
+        "group": "ally|name|",
+        "keys": [
+          "Passive_Ego.json|/dataList/129/name",
+          "Passive_Ego.json|/dataList/130/name"
+        ]
+      },
+      {
+        "group": "enemy|name|",
+        "keys": [
+          "Skills_Abnormality_Refraction6.json|/dataList/36/levelList/0/name"
+        ]
+      }
+    ],
     "용진 빌딩 6층 사무실": [
       {
         "group": "story-interlude|place|",
@@ -22573,7 +22734,8 @@
       {
         "group": "enemy|desc|",
         "keys": [
-          "Skills_Abnormality-a1c10p2.json|/dataList/11/levelList/0/coinlist/2/coindescs/1/desc"
+          "Skills_Abnormality-a1c10p2.json|/dataList/11/levelList/0/coinlist/2/coindescs/1/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/3/levelList/0/coinlist/2/coindescs/1/desc"
         ]
       }
     ],
@@ -23499,6 +23661,7 @@
           "PersonalityVoiceDlg/Voice_Meursault_Cinq_10511.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Meursault_DeadRabbit_10509.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Meursault_Dieci_10510.json|/dataList/15/desc",
+          "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Meursault_Kcorp_10505.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Meursault_LCB_10501.json|/dataList/12/desc",
           "PersonalityVoiceDlg/Voice_Meursault_LiuAsso6_10502.json|/dataList/15/desc",
@@ -23591,6 +23754,7 @@
           "PersonalityVoiceDlg/Voice_Sinclair_Mariachi_11004.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_MiddleFinger_11012.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Ncorp_11005.json|/dataList/15/desc",
+          "PersonalityVoiceDlg/Voice_Sinclair_Nightdrift_11018.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Philip_11009.json|/dataList/16/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_SwordGroup_11002.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Thumb_11013.json|/dataList/15/desc",
@@ -23847,6 +24011,7 @@
           "PersonalityVoiceDlg/Voice_Meursault_Cinq_10511.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Meursault_DeadRabbit_10509.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Meursault_Dieci_10510.json|/dataList/13/desc",
+          "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Meursault_Kcorp_10505.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Meursault_LCB_10501.json|/dataList/10/desc",
           "PersonalityVoiceDlg/Voice_Meursault_LiuAsso6_10502.json|/dataList/13/desc",
@@ -23939,6 +24104,7 @@
           "PersonalityVoiceDlg/Voice_Sinclair_Mariachi_11004.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_MiddleFinger_11012.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Ncorp_11005.json|/dataList/13/desc",
+          "PersonalityVoiceDlg/Voice_Sinclair_Nightdrift_11018.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Philip_11009.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_SwordGroup_11002.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Sinclair_Thumb_11013.json|/dataList/13/desc",
@@ -24059,6 +24225,20 @@
         "group": "ui|content|",
         "keys": [
           "TutorialDesc0-4.json|/dataList/8/content"
+        ]
+      }
+    ],
+    "절차탁춘 BokGak": [
+      {
+        "group": "mirror|name|",
+        "keys": [
+          "MirrorDungeonTheme-1.json|/dataList/122/name"
+        ]
+      },
+      {
+        "group": "ui|content|",
+        "keys": [
+          "TutorialMainUIText.json|/dataList/1474/content"
         ]
       }
     ],
@@ -27189,21 +27369,6 @@
         "speaker": "sinclair",
         "keys": [
           "PersonalityVoiceDlg/Voice_Sinclair_Contem_11016.json|/dataList/20/desc"
-        ]
-      }
-    ],
-    "흑수 묘 오의 - 운해현현": [
-      {
-        "group": "ally|name|",
-        "keys": [
-          "Skills_personality-02.json|/dataList/29/levelList/0/name",
-          "Skills_personality-02.json|/dataList/29/levelList/1/name"
-        ]
-      },
-      {
-        "group": "enemy|name|",
-        "keys": [
-          "Skills_Abnormality-a1c8p2.json|/dataList/55/levelList/0/name"
         ]
       }
     ],

@@ -58,3 +58,32 @@
 {"kr":"붉은 신 맞이","zh":"迎接丹紅之神","key":"BattleKeywords-schema.json|/dataList/8/name","batch":"20261203T031907-62469e4c","raw_tag":"raw-20261203","time":"2026-12-03T03:19:28Z"}
 {"kr":"시그니처 소맷자락","zh":"招牌袖擺","key":"Enemies-schema.json|/dataList/3/name","batch":"20261203T031934-01634a4c","raw_tag":"raw-20261203","time":"2026-12-03T03:20:58Z"}
 {"kr":"디렉팅","zh":"指導","key":"Passives_Enemy-schema.json|/dataList/12/desc","batch":"20261203T031934-01634a4c","raw_tag":"raw-20261203","time":"2026-12-03T03:20:58Z"}
+{"kr":"존명","zh":"尊命","key":"BattleKeywords.json|/dataList/390/desc","batch":"20261210T031626-9b215194","raw_tag":"raw-20261210","time":"2026-12-10T03:18:07Z","old":{"existing":"尊之命","units":7,"with":0}}
+{"kr":"패사암야","zh":"伯巳暗夜","key":"BattleKeywords.json|/dataList/646/name","batch":"20261210T031626-9b215194","raw_tag":"raw-20261210","time":"2026-12-10T03:18:07Z"}
+{"kr":"오혈루","zh":"汙血淚","key":"BattleKeywords.json|/dataList/648/name","batch":"20261210T031626-9b215194","raw_tag":"raw-20261210","time":"2026-12-10T03:18:07Z"}
+{"kr":"오혈읍루","zh":"汙血泣淚","key":"BattleKeywords.json|/dataList/649/desc","batch":"20261210T031626-9b215194","raw_tag":"raw-20261210","time":"2026-12-10T03:18:07Z"}
+{"kr":"용취","zh":"龍取","key":"BattleKeywords.json|/dataList/650/name","batch":"20261210T031626-9b215194","raw_tag":"raw-20261210","time":"2026-12-10T03:18:07Z"}
+{"kr":"보필하는 자","zh":"輔佐者","key":"BattleKeywords.json|/dataList/650/desc","batch":"20261210T031626-9b215194","raw_tag":"raw-20261210","time":"2026-12-10T03:18:07Z"}
+{"kr":"통치하는 자","zh":"統治者","key":"BattleKeywords.json|/dataList/650/desc","batch":"20261210T031626-9b215194","raw_tag":"raw-20261210","time":"2026-12-10T03:18:07Z"}
+{"kr":"혈혈단신","zh":"孑孑單身","key":"BattleKeywords.json|/dataList/651/name","batch":"20261210T031626-9b215194","raw_tag":"raw-20261210","time":"2026-12-10T03:18:07Z"}
+{"kr":"불허","zh":"不許","key":"BattleKeywords.json|/dataList/651/desc","batch":"20261210T031626-9b215194","raw_tag":"raw-20261210","time":"2026-12-10T03:18:07Z"}
+{"kr":"낭랑검법","zh":"浪浪劍法","key":"BattleKeywords.json|/dataList/654/name","batch":"20261210T031626-9b215194","raw_tag":"raw-20261210","time":"2026-12-10T03:18:07Z"}
+{"kr":"파주","zh":"把酒","key":"BattleKeywords.json|/dataList/656/name","batch":"20261210T031626-9b215194","raw_tag":"raw-20261210","time":"2026-12-10T03:18:07Z"}
+{"kr":"엉킴","zh":"纏繞","key":"BattleKeywords_Mirror8.json|/dataList/7/desc","batch":"20261210T031813-f810962b","raw_tag":"raw-20261210","time":"2026-12-10T03:18:51Z"}
+{"kr":"편성 순서","zh":"編隊順序","key":"BattleKeywords_Mirror8.json|/dataList/7/desc","batch":"20261210T031813-f810962b","raw_tag":"raw-20261210","time":"2026-12-10T03:18:51Z","old":{"units":129,"with":42}}
+{"kr":"허초","zh":"虛招","key":"BattleAnnouncerDlg/Announcer_Nightdrift_61.json|/dataList/5/dlg","batch":"20261210T031925-4f748986","raw_tag":"raw-20261210","time":"2026-12-10T03:20:20Z"}
+{"kr":"사독","zh":"巳毒","key":"PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/0/dlg","batch":"20261210T032107-86a9b211","raw_tag":"raw-20261210","time":"2026-12-10T03:21:56Z"}
+{"kr":"흑수 선인","zh":"黑獸仙人","key":"PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/0/dlg","batch":"20261210T032107-86a9b211","raw_tag":"raw-20261210","time":"2026-12-10T03:21:56Z"}
+{"kr":"사환","zh":"巳丸","key":"PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/2/dlg","batch":"20261210T032107-86a9b211","raw_tag":"raw-20261210","time":"2026-12-10T03:21:56Z"}
+{"kr":"동파식잔","zh":"東坡食棧","key":"PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/2/dlg","batch":"20261210T032107-86a9b211","raw_tag":"raw-20261210","time":"2026-12-10T03:21:56Z"}
+{"kr":"사모","zh":"巳矛","key":"PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/4/dlg","batch":"20261210T032107-86a9b211","raw_tag":"raw-20261210","time":"2026-12-10T03:21:56Z"}
+{"kr":"늙은 집사","zh":"老管家","key":"StoryData/P10516.json|/dataList/18/teller","batch":"20261210T032312-e5086f6c","raw_tag":"raw-20261210","time":"2026-12-10T03:25:12Z"}
+{"kr":"가람대","zh":"賈藍隊","key":"StoryData/P10516.json|/dataList/34/content","batch":"20261210T032312-e5086f6c","raw_tag":"raw-20261210","time":"2026-12-10T03:25:12Z"}
+{"kr":"충부류","zh":"充斧流","key":"StoryData/P10516.json|/dataList/35/content","batch":"20261210T032312-e5086f6c","raw_tag":"raw-20261210","time":"2026-12-10T03:25:12Z"}
+{"kr":"침하운림","zh":"沉下雲林","key":"StoryData/P10516.json|/dataList/56/content","batch":"20261210T032312-e5086f6c","raw_tag":"raw-20261210","time":"2026-12-10T03:25:12Z"}
+{"kr":"가모","zh":"賈母","key":"StoryData/P10516.json|/dataList/63/content","batch":"20261210T032312-e5086f6c","raw_tag":"raw-20261210","time":"2026-12-10T03:25:12Z"}
+{"kr":"사대정","zh":"史大政","key":"StoryData/P10516.json|/dataList/72/content","batch":"20261210T032312-e5086f6c","raw_tag":"raw-20261210","time":"2026-12-10T03:25:12Z"}
+{"kr":"설씨","zh":"薛氏","key":"StoryData/P11018.json|/dataList/0/content","batch":"20261210T032518-68401208","raw_tag":"raw-20261210","time":"2026-12-10T03:26:15Z"}
+{"kr":"4대 가문","zh":"四大家族","key":"StoryData/P11018.json|/dataList/3/content","batch":"20261210T032518-68401208","raw_tag":"raw-20261210","time":"2026-12-10T03:26:15Z"}
+{"kr":"스승","zh":"師父","key":"UnitKeyword.json|/dataList/87/content","batch":"20261210T033427-b89c5b90","raw_tag":"raw-20261210","time":"2026-12-10T03:34:53Z"}
+{"kr":"난향오","zh":"暖香塢","key":"AbEvents-cultivation-re.json|/dataList/1/failureDesc/0","batch":"20261210T033458-4c2f34df","raw_tag":"raw-20261210","time":"2026-12-10T03:35:40Z"}

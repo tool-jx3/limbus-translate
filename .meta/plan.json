@@ -1,56 +1,201 @@
 {
-  "raw_tag": "raw-20261203",
-  "prev_raw_tag": "raw-20261126",
+  "raw_tag": "raw-20261210",
+  "prev_raw_tag": "raw-20261203",
   "rules_commit": "1ec4a0795bf550d18cc1b57e6d78ebbabdd04c9b",
   "changes": {
-    "unchanged": 279549,
-    "moved": 1806,
-    "changed": 7,
-    "new": 340,
-    "deleted": 5,
+    "unchanged": 279754,
+    "moved": 1651,
+    "changed": 138,
+    "new": 2392,
+    "deleted": 4,
     "files_added": [
-      "UiSkin.json"
+      "AbEvents-cultivation-re.json",
+      "ActionEvents-cultivation-re.json",
+      "BattleAnnouncerDlg/Announcer_Nightdrift_61.json",
+      "BattleKeywords-cultivation-re.json",
+      "Bufs-cultivation-re.json",
+      "EGOgift_cultivation-BokGak.json",
+      "PanicInfo-Mirror8.json",
+      "Passives_Abnormality-cultivation-re.json",
+      "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json",
+      "PersonalityVoiceDlg/Voice_Sinclair_Nightdrift_11018.json",
+      "ProjectGSSpeech.json",
+      "Skills_Abnormality-cultivation-re.json",
+      "Skills_Abnormality_Mirror8-extreme.json",
+      "StoryData/P10516.json",
+      "StoryData/P11018.json",
+      "StoryTheaterDanteNoteDetail_14.json",
+      "StoryTheaterDanteNote_14.json"
     ],
     "files_changed": [
-      "BattleKeywords-schema.json",
+      "Announcer.json",
+      "BattleKeywords-cultivation.json",
+      "BattleKeywords.json",
+      "BattleKeywords_Mirror8.json",
       "BattleSpeechBubbleDlg.json",
-      "Bufs-schema.json",
-      "Enemies-schema.json",
+      "BuffAbilities.json",
+      "Bufs-cultivation.json",
+      "Bufs.json",
+      "Bufs_Mirror8.json",
+      "CultivationEvent.json",
+      "EGOVoiceDig/Voice_EGO_Ishmael_8.json",
+      "EGOgift_MirrorDungeon_8.json",
+      "EGOgift_cultivation.json",
+      "Egos.json",
+      "GachaTitle.json",
+      "IAPProduct-a1c10.json",
+      "IntroductionPreset.json",
+      "Items.json",
       "LimtochessUI.json",
-      "MainUIText.json",
-      "MirrorDungeonRentalName.json",
+      "MirrorDungeonTheme-1.json",
+      "Passive_Ego.json",
+      "Passives-BossRaid.json",
+      "Passives.json",
+      "Passives_Abnormality-a1c9p1.json",
+      "Passives_Abnormality-a1c9p3.json",
+      "Passives_Abnormality-cultivation.json",
+      "Passives_Abnormality-mr8.json",
+      "Passives_Abnormality-twth.json",
+      "Passives_Abnormality.json",
+      "Passives_Abnormality_Refraction2.json",
+      "Passives_Abnormality_Refraction2BokGak.json",
       "Passives_Abnormality_Refraction6.json",
+      "Passives_Assist-Cultivation.json",
+      "Passives_Assist.json",
+      "Passives_Enemy-cultivation.json",
       "Passives_Enemy-schema.json",
+      "Personalities.json",
+      "Personality_Get_Condition.json",
       "SchemaCraftChoice.json",
-      "SelectDUI.json",
-      "Skills_Enemy-schema.json"
+      "SkillTag.json",
+      "Skills_Abnormality-cultivation.json",
+      "Skills_Abnormality_Refraction6.json",
+      "Skills_Assist-Cultivation.json",
+      "Skills_Assist.json",
+      "Skills_Ego_Personality-06.json",
+      "Skills_Ego_Personality-08.json",
+      "Skills_Ego_Personality-10.json",
+      "Skills_Enemy-cultivation.json",
+      "Skills_Enemy-schema.json",
+      "Skills_personality-01.json",
+      "Skills_personality-02.json",
+      "Skills_personality-03.json",
+      "Skills_personality-04.json",
+      "Skills_personality-05.json",
+      "Skills_personality-09.json",
+      "Skills_personality-10.json",
+      "Skills_personality-11.json",
+      "Skills_personality-12.json",
+      "StoryData/E812B.json",
+      "StoryTheaterMirrorWorldStoryTitle.json",
+      "SynergyKeyword.json",
+      "TutorialMainUIText.json",
+      "UnitKeyword-a1c9p3.json",
+      "UnitKeyword.json"
     ],
     "files_shifted": [
+      "BattleSpeechBubbleDlg.json",
       "LimtochessUI.json",
-      "SchemaCraftChoice.json"
+      "SchemaCraftChoice.json",
+      "SkillTag.json"
     ]
   },
-  "copy": 0,
-  "reused": 0,
-  "number_patched": 0,
+  "copy": 810,
+  "reused": 328,
+  "number_patched": 5,
   "adjustments": {
-    "applied": 512,
-    "moved": [],
-    "expired": []
+    "applied": 491,
+    "moved": [
+      {
+        "from": "LimtochessUI.json|/dataList/1013/content",
+        "to": "LimtochessUI.json|/dataList/1012/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/506/content",
+        "to": "LimtochessUI.json|/dataList/504/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/552/content",
+        "to": "LimtochessUI.json|/dataList/550/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/562/content",
+        "to": "LimtochessUI.json|/dataList/560/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/564/content",
+        "to": "LimtochessUI.json|/dataList/562/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/595/content",
+        "to": "LimtochessUI.json|/dataList/593/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/697/content",
+        "to": "LimtochessUI.json|/dataList/695/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/940/content",
+        "to": "LimtochessUI.json|/dataList/938/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/957/content",
+        "to": "LimtochessUI.json|/dataList/955/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/958/content",
+        "to": "LimtochessUI.json|/dataList/956/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/967/content",
+        "to": "LimtochessUI.json|/dataList/965/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/968/content",
+        "to": "LimtochessUI.json|/dataList/966/content"
+      },
+      {
+        "from": "LimtochessUI.json|/dataList/978/content",
+        "to": "LimtochessUI.json|/dataList/976/content"
+      },
+      {
+        "from": "SchemaCraftChoice.json|/dataList/36/content",
+        "to": "SchemaCraftChoice.json|/dataList/37/content"
+      },
+      {
+        "from": "SchemaCraftChoice.json|/dataList/38/content",
+        "to": "SchemaCraftChoice.json|/dataList/39/content"
+      },
+      {
+        "from": "SchemaCraftChoice.json|/dataList/43/content",
+        "to": "SchemaCraftChoice.json|/dataList/44/content"
+      },
+      {
+        "from": "SchemaCraftChoice.json|/dataList/44/content",
+        "to": "SchemaCraftChoice.json|/dataList/45/content"
+      },
+      {
+        "from": "SchemaCraftChoice.json|/dataList/54/content",
+        "to": "SchemaCraftChoice.json|/dataList/55/content"
+      }
+    ],
+    "expired": [
+      "Passives-BossRaid.json|/dataList/22/desc",
+      "Passives_Abnormality-a1c9p1.json|/dataList/29/desc",
+      "Passives_Abnormality_Refraction2BokGak.json|/dataList/44/desc"
+    ]
   },
   "requeue_applied": [],
   "rewrite_applied": [],
   "frozen_changed": [],
   "new_speakers": [],
   "field_changes": [],
-  "new_files_default_family": [
-    "UiSkin.json"
-  ],
-  "pending": 0,
+  "new_files_default_family": [],
+  "pending": 1389,
   "name_table": {
-    "raw_tag": "raw-20261203",
-    "built": false,
-    "names": 8974,
-    "same_texts": 1252
+    "raw_tag": "raw-20261210",
+    "built": true,
+    "names": 8967,
+    "same_texts": 1259
   }
 }
