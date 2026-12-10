@@ -24,6 +24,10 @@
         "value": "Leased",
         "method": "pointer"
       },
+      "jp": {
+        "value": "貸出中",
+        "method": "pointer"
+      },
       "keep": {
         "ids": [],
         "placeholders": [],

@@ -24,6 +24,10 @@
         "value": "Awaiting review",
         "method": "pointer"
       },
+      "jp": {
+        "value": "確認待ち",
+        "method": "pointer"
+      },
       "keep": {
         "ids": [],
         "placeholders": [],

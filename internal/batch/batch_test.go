@@ -4989,7 +4989,7 @@ func sameTextOf(t *testing.T, env Env, kr string) *existing.SameText {
 }
 
 func TestBatchSameTextRef(t *testing.T) {
-	const kr = "같은 문장입니다"
+	const kr = "이것은 같은 문장입니다"
 	env := newEnv(t, map[string]string{"A.json": oneLine(t, kr)}, nil, nil)
 	seed(t, env, items("A.json", 0, 1)...)
 	env.SameText = sameTextOf(t, env, kr)
@@ -5001,7 +5001,7 @@ func TestBatchSameTextRef(t *testing.T) {
 }
 
 func TestBatchSameTextRefKeepsOtherRefs(t *testing.T) {
-	const kr = "같은 문장입니다"
+	const kr = "이것은 같은 문장입니다"
 	env := newEnv(t, map[string]string{"A.json": oneLine(t, kr)}, nil, nil)
 	seed(t, env, store.PendingItem{Key: key("A.json", 0), Reason: "new", Refs: map[string]string{"llc": "舊"}})
 	env.SameText = sameTextOf(t, env, kr)
@@ -5014,7 +5014,7 @@ func TestBatchSameTextRefKeepsOtherRefs(t *testing.T) {
 // A translation submitted in this update is a reference for the batches cut
 // after it: the index names the units, and the batch reads their records.
 func TestBatchSameTextSeesTranslationsOfThisUpdate(t *testing.T) {
-	const kr = "같은 문장입니다"
+	const kr = "이것은 같은 문장입니다"
 	env := newEnv(t, map[string]string{
 		"A.json": oneLine(t, kr),
 		"B.json": dataList(t, 1, "파우스트", func(int) string { return kr }),
@@ -5059,12 +5059,12 @@ func TestBatchSameTextSeesTranslationsOfThisUpdate(t *testing.T) {
 // is in the index: a batch that needs them fails on a broken record file,
 // one that does not is cut all the same.
 func TestBatchReadsRecordsForSameTextOnlyWhenIndexed(t *testing.T) {
-	const kr = "같은 문장입니다"
+	const kr = "이것은 같은 문장입니다"
 	for _, indexed := range []bool{false, true} {
 		twRoot := filepath.Join(t.TempDir(), "tw")
 		env := newEnvIn(t, twRoot, map[string]string{"A.json": oneLine(t, kr)}, nil, nil)
 		seed(t, env, items("A.json", 0, 1)...)
-		other := "다른 문장입니다"
+		other := "이것은 다른 문장입니다"
 		if indexed {
 			other = kr
 		}
@@ -5541,7 +5541,7 @@ func TestBatchMarksRubyCustomizeUnits(t *testing.T) {
 // renderings are told apart by what the unit is shown, so a reading does not
 // make a second line of the same body.
 func TestBatchRefsOfUnmarkedUnitsHaveNoRubyCustomize(t *testing.T) {
-	const kr = "요시히데가 말했다"
+	const kr = "요시히데가 그렇게 말했다"
 	const tagged = "<rubycustomize=ヨシヒデ>良秀</rubycustomize>說"
 	const body = "良秀說"
 	for _, marked := range []bool{false, true} {
@@ -5713,5 +5713,54 @@ func TestSubmitKeywordSpaceOnlyInKeywordFields(t *testing.T) {
 		if got := records(t, env)[key].ZH; got != want {
 			t.Errorf("%s: record ZH = %q, want %q", key, got, want)
 		}
+	}
+}
+
+// The same-text key of a text long enough is the text itself in its group; a
+// short text is keyed by its KR, JP and EN, in a group of its own file, and is
+// not indexed without both JP and EN.
+func TestSameTextAt(t *testing.T) {
+	long := TextGroup{Family: "skill", Field: "desc", KR: "열 글자가 넘는 같은 문장입니다"}
+	if key, group, ok := SameTextAt(long, "A.json", "", ""); !ok || key != long.KR || group != "skill|desc|" {
+		t.Errorf("long text: %q, %q, %v", key, group, ok)
+	}
+	short := TextGroup{Family: "enemy", Field: "name", Speaker: "", KR: "봄의 탄생"}
+	key, group, ok := SameTextAt(short, "A.json", "春の誕生", "Spring's Genesis")
+	if !ok || key != "봄의 탄생\x00春の誕生\x00Spring's Genesis" || group != "enemy|name||A.json" {
+		t.Errorf("short text: %q, %q, %v", key, group, ok)
+	}
+	for _, langs := range [][2]string{{"", "Spring's Genesis"}, {"春の誕生", ""}} {
+		if _, _, ok := SameTextAt(short, "A.json", langs[0], langs[1]); ok {
+			t.Errorf("short text without JP or EN (%q) is indexed", langs)
+		}
+	}
+}
+
+// A short text in another file is a reference when its KR, JP and EN are the
+// same as the unit's; one whose EN differs is not.
+func TestBatchSameTextRefOfShortText(t *testing.T) {
+	const kr = "봄의 탄생"
+	langs := func(text string) map[string]string {
+		return map[string]string{"A.json": oneLine(t, text), "B.json": oneLine(t, text), "C.json": oneLine(t, text)}
+	}
+	en := langs("Spring's Genesis")
+	en["C.json"] = oneLine(t, "Birth of Spring")
+	env := newEnv(t, langs(kr), en, langs("春の誕生"))
+	seed(t, env, items("A.json", 0, 1)...)
+	if err := env.Store.SaveRecords(map[string]store.Record{
+		key("B.json", 0): translated(key("B.json", 0), kr, "春之誕生"),
+		key("C.json", 0): translated(key("C.json", 0), kr, "春天的誕生"),
+	}); err != nil {
+		t.Fatal(err)
+	}
+	same := "봄의 탄생\x00春の誕生\x00Spring's Genesis"
+	env.SameText = existing.CollectSameText(testTag, []existing.TextUnit{
+		{Key: key("A.json", 0), Group: "other|content||A.json", KR: same},
+		{Key: key("B.json", 0), Group: "other|content||B.json", KR: same},
+		{Key: key("C.json", 0), Group: "other|content||C.json", KR: "봄의 탄생\x00春の誕生\x00Birth of Spring"},
+	})
+	b := mustNext(t, env, NextOptions{})
+	if got, want := b.Units[0].Refs[RefSameText], "B.json：春之誕生"; got != want {
+		t.Errorf("Refs[same_text] = %q, want %q", got, want)
 	}
 }

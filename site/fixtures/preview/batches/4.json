@@ -37,6 +37,10 @@
         "value": "<b>Bold</b> & Potency",
         "method": "pointer"
       },
+      "jp": {
+        "value": "<b>太字</b> & 威力",
+        "method": "pointer"
+      },
       "keep": {
         "ids": [],
         "placeholders": [],

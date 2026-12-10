@@ -501,8 +501,15 @@ func assemble(
 			if err != nil {
 				return nil, err
 			}
-			if g := SameTextGroup(TextGroupOf(env.Rules, fd.doc, u)); inOtherGroup(env.SameText, u.KR, g) {
-				same = append(same, sameAsk{len(b.Units), g})
+			var jpText, enText string
+			if jp != nil {
+				jpText = jp.Value
+			}
+			if en != nil {
+				enText = en.Value
+			}
+			if key, g, ok := SameTextAt(TextGroupOf(env.Rules, fd.doc, u), fd.file, jpText, enText); ok && inOtherGroup(env.SameText, key, g) {
+				same = append(same, sameAsk{len(b.Units), key, g})
 			}
 			if env.Names.IsNameAt(fd.file, u.Field, u.KR) {
 				use := nameUse{name: env.Names.Lookup(u.KR), exact: true, key: item.Key}
@@ -566,7 +573,7 @@ func assemble(
 		return nil, err
 	}
 	for _, a := range same {
-		sameTextRef(env.SameText, &b.Units[a.unit], a.group, recs)
+		sameTextRef(env.SameText, &b.Units[a.unit], a.key, a.group, recs)
 	}
 	if krs := distinctKRs(texts); len(keywordIDs(krs)) > 0 {
 		table, err := keywords(recs)
@@ -607,10 +614,11 @@ func npcsOf(r *rules.Rules, b *Batch) []rules.NPC {
 }
 
 // sameAsk is a unit of a batch whose KR the same-text index has in another
-// group than the unit's: the index of the unit in Batch.Units, and its group.
+// group than the unit's: the index of the unit in Batch.Units, and its key and
+// group in the index (SameTextAt).
 type sameAsk struct {
-	unit  int
-	group string
+	unit       int
+	key, group string
 }
 
 // inOtherGroup reports whether s has kr in a group other than group, so that
@@ -622,14 +630,14 @@ func inOtherGroup(s *existing.SameText, kr, group string) bool {
 	return slices.ContainsFunc(s.Texts[kr], func(g existing.SameGroup) bool { return g.Group != group })
 }
 
-// sameTextRef puts into the refs of u, a unit of group, the renderings of its
-// KR in other groups: the translations their units have now in recs, when
+// sameTextRef puts into the refs of u, a unit of group whose key in the index
+// is key (SameTextAt), the renderings of its KR in other groups: the translations their units have now in recs, when
 // those are usable (existing.UsableSHA), as u may be shown them (shown). So a
 // translation submitted earlier in this update counts. It adds nothing when no
 // other group has one.
-func sameTextRef(s *existing.SameText, u *BatchUnit, group string, recs map[string]store.Record) {
+func sameTextRef(s *existing.SameText, u *BatchUnit, key, group string, recs map[string]store.Record) {
 	sha := units.KRSha(u.KR)
-	rs := s.For(u.KR, group, func(key string) (string, bool) {
+	rs := s.For(key, group, func(key string) (string, bool) {
 		rec, ok := recs[key]
 		return u.shown(rec.ZH), ok && existing.UsableSHA(rec, sha)
 	})
