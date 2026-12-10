@@ -35,26 +35,6 @@
   zh: 關卡開始時，以90%的體力與45點理智值開<noparse>始</noparse>戰鬥
   reason: 還原草稿（Paratranz）在「始」上的 <noparse>：修正時依 KR 被刪掉了，但中文的關鍵字名稱與 KR 不同（使用者確認還原）
   rule: guides/base.md
-- key: Passives_Abnormality_Refraction2BokGak.json|/dataList/44/desc
-  raw: raw-20261029
-  kr_sha: f2e00b49d325eceac6b8b32e510d823d59a27c082f3bc6d1bc5077e7f8a2c3bc
-  zh: |-
-    若本體的體力不高於60%，則結束該回合並改變行動模式
-    - 使被動「次元<noparse>逃遁</noparse>[TabExplain]」失效
-    - 使被動「被困的次元逃遁」失效
-    - 若雙臂都沒有遭到破壞，則每經過一定回合數，令自身使用強力技能
-  reason: 還原草稿（Paratranz）在「逃遁」上的 <noparse>：修正時依 KR 被刪掉了，但中文的關鍵字名稱與 KR 不同（使用者確認還原）
-  rule: guides/base.md
-- key: Passives_Abnormality-a1c9p1.json|/dataList/29/desc
-  raw: raw-20261029
-  kr_sha: 49a064b30771b84acefbca1417b6436a694e3d70bff6156a374d07fe24bde23b
-  zh: |-
-    當自身的本體體力值降低至60%以下時，強制結束回合並且改變行動型態
-    - 使被動技能「次元<noparse>逃遁</noparse>」失效
-    - 使被動技能「被困的次元逃遁」失效
-    - 若雙臂都沒有遭到破壞，則每過一定回合數，使自身發動強力技能
-  reason: 還原草稿（Paratranz）在「逃遁」上的 <noparse>：修正時依 KR 被刪掉了，但中文的關鍵字名稱與 KR 不同（使用者確認還原）
-  rule: guides/base.md
 - key: EGOgift_MirrorDungeon-EventTheme_2.json|/dataList/25/desc
   raw: raw-20261029
   kr_sha: c934fdd2300f4ebb0a19970520fde32bcb3f5d988fac44ff51e0872c65980cf8
@@ -76,33 +56,6 @@
 
     回合開始時，對全體敵方單位施加1層某2種隨機效果，該效果可能為「暴怒<noparse>～</noparse>嫉妒易損」
   reason: 還原草稿（Paratranz）在「～」上的 <noparse>：修正時依 KR 被刪掉了，但中文的關鍵字名稱與 KR 不同（使用者確認還原）
-  rule: guides/base.md
-- key: Passives-BossRaid.json|/dataList/22/desc
-  raw: raw-20261029
-  kr_sha: cd469826b785fcd0116fe56182a3fa35570a9f784e0d17c5cd96c0ebd864ee92
-  zh: |-
-    若與同一目標進行拚點不低於10次，
-    則隨機使自身的拚點威力增加或減少(拚點次數/10)(最多10)
-
-    [Combustion]、[Laceration]、[Vibration]、[Burst] 與 [Sinking] 強度最多累積到30級，
-    回數最多累積到10回
-
-    第1編隊入場且關卡開始時，
-    - 使自身與戰場上所有罪人的理智值變為30點
-    (若是減算硬幣人格，則改為-30點)
-    - 獲得所有屬性的罪孽碎片各3個
-
-    被動技能天退星的效果觸發時，
-    結束本回合並在下回合變為第2階段
-    - 自身帶有的狀態效果不會因改變階段而重置
-
-    第2與第3編隊入場且關卡開始時，
-    根據現存體力比例，相應使以下被動技能依順序視作已觸發
-    - 高於85%：裝填<noparse>虎標彈</noparse>
-    - 不高於85%：裝填<noparse>虎標彈</noparse>、雷橫
-    - 不高於66%：裝填<noparse>虎標彈</noparse>、雷橫、<noparse>天退星</noparse>
-    - 不高於50%：裝填<noparse>虎標彈</noparse>、雷橫、<noparse>天退星</noparse>、小指 <noparse>天退星</noparse> 雷橫
-  reason: 還原草稿（Paratranz）在「天退星」上的 <noparse>：修正時依 KR 被刪掉了，但中文的關鍵字名稱與 KR 不同（使用者確認還原）
   rule: guides/base.md
 - key: Passives.json|/dataList/259/desc
   raw: raw-20261029

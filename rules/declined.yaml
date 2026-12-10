@@ -995,3 +995,39 @@
 - id: "name/위력 증가"
   reason: '審核 #38：摘要「맥동 위력에 따라 코인 위력 증가」是提升硬幣威力（EN Gain Coin Power），不是狀態名「威力提升」（Power Up）'
   date: 2026-12-04
+- id: "name/먼저 간다"
+  reason: '審核 #40：台詞「나 먼저 간다?」是「我先走囉」，不是技能名「先行一步」（Goin'' First）'
+  date: 2026-12-10
+- id: "name/비 오는 날"
+  reason: '審核 #40：劇情「비 오는 날엔」是「下雨天」，不是造型名「雨日」（Rainy Day）'
+  date: 2026-12-10
+- id: "name/잠깐!"
+  reason: '審核 #40：台詞「자... 잠깐!」是「等一下」，不是技能名「慢著！」（Wait Up!）'
+  date: 2026-12-10
+- id: "name/한 모금"
+  reason: '審核 #40：台詞的「한 모금」是「一口（酒）」，不是狀態名「豪飲」（Swig）'
+  date: 2026-12-10
+- id: "name/참격 피해량 증가"
+  reason: '審核 #40：飾品簡述「아군 참격 피해량 증가」是效果敘述（EN Allies deal more Slash damage），不是狀態名「斬擊傷害強化」'
+  date: 2026-12-10
+- id: "name/피해량 감소"
+  reason: '審核 #40：飾品簡述「받는 피해량 감소」是效果敘述（EN Take less damage），不是狀態名「傷害弱化」'
+  date: 2026-12-10
+- id: "inconsistent/ui/content/e5df6281"
+  reason: '審核 #40：MainUIText 的「코스트」指 E.G.O 的罪孽碎片消耗，與鏡牢等模式的貨幣「經費」語境不同'
+  date: 2026-12-10
+- id: "inconsistent/mirror/message/0384f07c"
+  reason: '審核 #40：JP 不同（助けない／手伝わない），兩句譯法都合各自語境'
+  date: 2026-12-10
+- id: "inconsistent/ui/content/e327e268"
+  reason: '審核 #40：EN 不同（Damage Tally／Dealt），新譯是戰報的數值標籤「造成的傷害」'
+  date: 2026-12-10
+- id: "term-new/존명"
+  reason: '審核 #40：狀態名「존명」既有寫「尊之命」，台詞「존명.」寫「遵命」，一詞兩用，不設暫定詞；這次的新譯以改寫檔改成「尊之命」'
+  date: 2026-12-10
+- id: "term-new/사모"
+  reason: '審核 #40：「사모」另有技能名「사모[巳募]」與「사모님」（夫人），一詞多義，不設詞條'
+  date: 2026-12-10
+- id: "term-new/스승"
+  reason: '審核 #40：「스승」是一般用詞，依語境寫老師、導師、良師、夫子等（87 個單位有 18 個不寫師父），不設詞條'
+  date: 2026-12-10

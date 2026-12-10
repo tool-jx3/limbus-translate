@@ -1,0 +1,78 @@
+- key: Passives_Abnormality_Refraction6.json|/dataList/25/name
+  raw: raw-20261210
+  kr_sha: b68834a0b4f169d97c8d52810fd9a49131da76112a1368c53a476cf5045f2267
+  zh: 汙穢之軀
+  reason: '審核 #40：「더럽혀진 몸」舊譯「汙穢之驅」是錯字（軀），與新譯一致寫「汙穢之軀」。使用者同意 2026-12-10'
+  rule: one-off
+- key: Skills_Abnormality-a1c5p2.json|/dataList/6/levelList/0/name
+  raw: raw-20261210
+  kr_sha: 7bcf832aeaf41d3cc77a404f686983b0165f72eeb18034865ad2a5c0c5fae740
+  zh: 全員集合
+  reason: '審核 #40：「다들 집합」其他 3 處寫「全員集合」（JP 全員集合）。使用者同意 2026-12-10'
+  rule: one-off
+- key: Passives_Enemy-a1c8p1.json|/dataList/18/name
+  raw: raw-20261210
+  kr_sha: 1c93b8808d50e4c50770df89e45941b31c021f9e38e8d4511b2a56b4edbb6aa2
+  zh: 泥醉修行
+  reason: '審核 #40：「만취 수행」其他 2 處寫「泥醉修行」（JP 泥酔修行）。使用者同意 2026-12-10'
+  rule: one-off
+- key: StoryData/P10512.json|/dataList/54/content
+  raw: raw-20261210
+  kr_sha: d86868f01bb1915ba5164437c88b0ce96523e09f79e2c4a8a351306950ad191a
+  zh: 沒想到被稱為四大家族之一的史家會被擔心資金方面的問題。
+  reason: '審核 #40：「4대 가문」寫「四大家族」（詞彙表，18/20 個單位如此）。使用者同意 2026-12-10'
+  rule: one-off
+- key: StoryData/S812A.json|/dataList/53/content
+  raw: raw-20261210
+  kr_sha: 55d2d2ae22d7e9bea0ae0b89cfcbb771dd7f9800dee65640fcb9ea23be27ea09
+  zh: 喂！你誰啊，膽敢擋在我們南宮仙鶴少爺的座位面前……這座位未來將會成為我們四大家族，南宮家的……
+  reason: '審核 #40：「4대 가문」寫「四大家族」（詞彙表，18/20 個單位如此）。使用者同意 2026-12-10'
+  rule: one-off
+- key: StoryData/P10304.json|/dataList/24/content
+  raw: raw-20261210
+  kr_sha: c410d54899c32ca08739baae99597f1dd5fc6fa4f0f3983d9639c495cc29c676
+  zh: 他們第一次見到這樣未曾受過教育，也沒有吃過經驗罐頭，卻如此沉迷於教義的新人。大概是都被震撼到了。
+  reason: '審核 #40：「경험 통조림」寫「經驗罐頭」（詞彙表，52/53 個單位如此）。使用者同意 2026-12-10'
+  rule: one-off
+- key: UserTicket-L-a1c10p3.json|/dataList/1/name
+  raw: raw-20261210
+  kr_sha: 0ccf72f929db4e72ae3dc0cf49d93e662953eeda274bf880d10911faeec117e0
+  zh: 自殺販賣機
+  reason: '審核 #40：「자살 자판기」誤譯成「自動販賣機」，KR、JP（自殺自販機）、EN（Suicide Vending Machine）都是自殺販賣機。使用者同意 2026-12-10'
+  rule: one-off
+- key: UserTicket-R-a1c10p3.json|/dataList/1/name
+  raw: raw-20261210
+  kr_sha: 0ccf72f929db4e72ae3dc0cf49d93e662953eeda274bf880d10911faeec117e0
+  zh: 自殺販賣機
+  reason: '審核 #40：「자살 자판기」誤譯成「自動販賣機」，KR、JP（自殺自販機）、EN（Suicide Vending Machine）都是自殺販賣機。使用者同意 2026-12-10'
+  rule: one-off
+- key: PersonalityVoiceDlg/Voice_Gregor_Blackwater_11212.json|/dataList/21/dlg
+  raw: raw-20261210
+  kr_sha: eb7c8f2d4115b08abec5d129ef884eebbc64ee4d0467b7dc9f26e71783ec0bc4
+  zh: 讓一些人逃掉了……不過他們中了咒殺之毒，應該也活不久了。這樣一來主公也對此滿意的，回去吧。
+  reason: '審核 #40：「주살 독」是咒殺（Deathrite）的毒，不是「咒毒殺」。使用者同意 2026-12-10'
+  rule: one-off
+- key: Skills_Abnormality-a1c8p2.json|/dataList/38/levelList/0/name
+  raw: raw-20261210
+  kr_sha: 1b848bd8991f9789fecd59be3dca95f70e57055629175510fd027506776275bf
+  zh: 符靈術 - 咒殺人偶
+  reason: '審核 #40：「주살 인형」寫「咒殺人偶」（JP 呪殺人形、EN Deathrite Doll）。使用者同意 2026-12-10'
+  rule: one-off
+- key: Skills_Enemy-a1c8p2.json|/dataList/26/levelList/0/name
+  raw: raw-20261210
+  kr_sha: 1b848bd8991f9789fecd59be3dca95f70e57055629175510fd027506776275bf
+  zh: 符靈術 - 咒殺人偶
+  reason: '審核 #40：「주살 인형」寫「咒殺人偶」（JP 呪殺人形、EN Deathrite Doll）。使用者同意 2026-12-10'
+  rule: one-off
+- key: Skills_Abnormality-a1c8p2.json|/dataList/30/levelList/0/coinlist/3/coindescs/1/desc
+  raw: raw-20261210
+  kr_sha: e3ea8782354fe2898b35ba61bb7d0a8080f4a43c6a1f392b969ffd3ee63bf7f4
+  zh: '[UnBrokenCoinOnSucceedAttack] 目標的 [Burst] 強度、[Burst] 回數與持有的咒殺種類數之和每有1點，則使本硬幣造成的傷害+5%(最多+100%)'
+  reason: '審核 #40：漏譯「+ 보유한 주살 종류」（持有的咒殺種類數）。使用者同意 2026-12-10'
+  rule: one-off
+- key: Skills_Abnormality_Mirror6.json|/dataList/25/levelList/0/coinlist/3/coindescs/1/desc
+  raw: raw-20261210
+  kr_sha: e3ea8782354fe2898b35ba61bb7d0a8080f4a43c6a1f392b969ffd3ee63bf7f4
+  zh: '[UnBrokenCoinOnSucceedAttack] 目標的 [Burst] 強度、[Burst] 回數與持有的咒殺種類數之和每有1點，則使本硬幣造成的傷害+5%(最多+100%)'
+  reason: '審核 #40：漏譯「+ 보유한 주살 종류」（持有的咒殺種類數）。使用者同意 2026-12-10'
+  rule: one-off

@@ -1,0 +1,7 @@
+# 審核 #40（2026-12-10 更新）：「다시 흙으로」：KR、JP、EN 與舊譯相同，寫舊譯「再歸於土」。使用者同意 2026-12-10。
+reason: '審核 #40：「다시 흙으로」'
+files: ['Passives_Abnormality-mr8.json']
+origins: [claude]
+pattern: '^再次歸於塵土$'
+replace: '再歸於土'
+kr_pattern: '^다시 흙으로$'

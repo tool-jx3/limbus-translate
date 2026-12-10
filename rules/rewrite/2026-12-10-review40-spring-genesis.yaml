@@ -1,0 +1,7 @@
+# 審核 #40（2026-12-10 更新）：「봄의 탄생」：KR、JP、EN 與舊譯相同，寫舊譯「春之誕生」。使用者同意 2026-12-10。
+reason: '審核 #40：「봄의 탄생」'
+files: ['Skills_Abnormality_Mirror8-extreme.json']
+origins: [claude]
+pattern: '^春之誕$'
+replace: '春之誕生'
+kr_pattern: '^봄의 탄생$'
