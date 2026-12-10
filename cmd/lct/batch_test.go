@@ -1133,11 +1133,14 @@ func TestBaseEnvLoadsNames(t *testing.T) {
 		t.Fatal(err)
 	}
 	// Two groups, neither the unit's own, so the unit gets both lines: the
-	// translations are those of the records of their units.
+	// translations are those of the records of their units. The sentence is
+	// short, so the index holds it with its JP and EN, a group a file
+	// (batch.SameTextAt).
 	const sentence = "뫼르소가 말했다"
+	const indexed = sentence + "\x00ムルソーは言った\x00Meursault said"
 	if err := existing.SaveSameText(st, existing.CollectSameText("raw-20261029", []existing.TextUnit{
-		{Key: "Other.json|/dataList/0/content", Group: "x|content|", KR: sentence},
-		{Key: "More.json|/dataList/0/content", Group: "y|content|", KR: sentence},
+		{Key: "Other.json|/dataList/0/content", Group: "x|content||Other.json", KR: indexed},
+		{Key: "More.json|/dataList/0/content", Group: "y|content||More.json", KR: indexed},
 	})); err != nil {
 		t.Fatal(err)
 	}

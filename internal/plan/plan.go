@@ -9,7 +9,6 @@ import (
 	"sort"
 	"strings"
 	"time"
-	"unicode/utf8"
 
 	"github.com/tool-jx3/limbus-translate/internal/adjust"
 	"github.com/tool-jx3/limbus-translate/internal/align"
@@ -531,8 +530,9 @@ func (p *planner) usableRecord(key string) (store.Record, bool) {
 
 // collectSources reads the units the table (names) and the index (texts) are
 // made of; it reads only for those asked for. The table takes the units with
-// a usable record and their translations, the index every unit long enough,
-// translated or not, and no translation: a batch reads those when it is cut.
+// a usable record and their translations, the index every unit, translated or
+// not, under batch.SameTextAt (a short text with its JP and EN, by file), and no
+// translation: a batch reads those when it is cut.
 func (p *planner) collectSources(names, texts bool) ([]existing.Source, []existing.TextUnit, error) {
 	var srcs []existing.Source
 	var tus []existing.TextUnit
@@ -558,9 +558,32 @@ func (p *planner) collectSources(names, texts bool) ([]existing.Source, []existi
 				}
 				srcs = append(srcs, s)
 			}
-			if texts && utf8.RuneCountInString(u.KR) >= batch.ShortTextRunes {
+			if texts && u.KR != "" {
 				g := batch.TextGroupOf(p.in.Rules, f.doc, u)
-				tus = append(tus, existing.TextUnit{Key: key, KR: u.KR, Speaker: g.Speaker, Group: batch.SameTextGroup(g)})
+				var jp, en string
+				if g.FileBound() {
+					if al == nil {
+						al = align.NewFileAligner(f.name, f.doc, p.in.Src.EN, p.in.Src.JP)
+					}
+					enA, jpA, err := al.Get(u.Pointer)
+					if err != nil {
+						return nil, nil, fmt.Errorf("plan: %w", err)
+					}
+					// A short text that the field rules do not translate (a
+					// model, an id) is no reference for anything.
+					if !p.in.Fields.Classify(u, enA, jpA).Translate {
+						continue
+					}
+					if jpA != nil {
+						jp = jpA.Value
+					}
+					if enA != nil {
+						en = enA.Value
+					}
+				}
+				if kr, group, ok := batch.SameTextAt(g, f.name, jp, en); ok {
+					tus = append(tus, existing.TextUnit{Key: key, KR: kr, Speaker: g.Speaker, Group: group})
+				}
 			}
 		}
 	}

@@ -878,7 +878,8 @@ func alignedText(a *align.LangAligned) string {
 // Report.TermDiffs. A record of this raw tag adds u to the NameDiff of each
 // name its KR mentions, other than the name a name field is, that is not
 // declined and whose renderings its text all lacks (unless the translation it
-// had before, of a KR text that mentioned the name, lacked them too), and to
+// had before, of a KR text that mentioned the name, lacked them too, or the
+// translator's note on it writes the KR name), and to
 // the TermDiff of each term its KR holds and whose rendering its text uses;
 // its rewritten lines whose KR did not change make it a KeptRewrite.
 func (b *builder) compareWithExisting(u units.Unit, key string, rec store.Record) {
@@ -919,12 +920,16 @@ func (b *builder) compareWithExisting(u units.Unit, key string, rec store.Record
 			}
 		}
 	}
+	note := b.noteOn(u, key)
 	for _, n := range ix.Mentions(u.KR, nil) {
-		// By Lookup, so that a table listing the name twice is one name.
-		if (exact != nil && ix.Lookup(n.KR) == exact) || ix.Declined(n.KR) || n.Has(rec.ZH) || asBefore[ix.Lookup(n.KR)] {
+		// By Lookup, so that a table listing the name twice is one name. A
+		// note that writes the KR name is the translator saying why the text
+		// does not use it (most often: the words are the everyday ones, not
+		// the name), as a name field's note is for name-differs.
+		if (exact != nil && ix.Lookup(n.KR) == exact) || ix.Declined(n.KR) || n.Has(rec.ZH) || asBefore[ix.Lookup(n.KR)] || strings.Contains(note, n.KR) {
 			continue
 		}
-		b.addNameDiff(n, NameDiffUnit{Key: key, ZH: rec.ZH, Note: b.noteOn(u, key), Kind: NameDiffMention})
+		b.addNameDiff(n, NameDiffUnit{Key: key, ZH: rec.ZH, Note: note, Kind: NameDiffMention})
 	}
 	if len(b.termDiffs) > 0 {
 		plain, text := validate.MatchText(u.KR), validate.MatchText(rec.ZH)

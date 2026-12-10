@@ -41,6 +41,10 @@
         "value": "New sentence",
         "method": "pointer"
       },
+      "jp": {
+        "value": "新しい文",
+        "method": "pointer"
+      },
       "refs": {
         "same_text": "StoryData/S001A.json（faust）：新的一句"
       },

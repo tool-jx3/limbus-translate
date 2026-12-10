@@ -1926,6 +1926,48 @@ func TestPlanWritesSameTextIndex(t *testing.T) {
 	}
 }
 
+// A short text is in the index under its KR, JP and EN, one group a file:
+// two files whose three languages agree are two groups of one entry, and a
+// file whose EN differs is an entry of its own, which one group does not make.
+func TestPlanIndexesShortTextsByTheirThreeLanguages(t *testing.T) {
+	e := newPlanEnv(t)
+	const nine = "아홉글자짜리문장이" // 9 runes
+	kr := map[string]string{
+		"Skills_A.json": dataList(obj{"id": 1, "desc": nine}),
+		"Skills_B.json": dataList(obj{"id": 1, "desc": nine}),
+		"Skills_C.json": dataList(obj{"id": 1, "desc": nine}),
+	}
+	en := map[string]string{
+		"Skills_A.json": dataList(obj{"id": 1, "desc": "Nine"}),
+		"Skills_B.json": dataList(obj{"id": 1, "desc": "Nine"}),
+		"Skills_C.json": dataList(obj{"id": 1, "desc": "Other"}),
+	}
+	jp := map[string]string{
+		"Skills_A.json": dataList(obj{"id": 1, "desc": "九"}),
+		"Skills_B.json": dataList(obj{"id": 1, "desc": "九"}),
+		"Skills_C.json": dataList(obj{"id": 1, "desc": "九"}),
+	}
+	e.snapshotLangs(kr, en, jp)
+	e.runNames("")
+	idx, err := existing.LoadSameText(e.store())
+	if err != nil || idx == nil {
+		t.Fatalf("LoadSameText = %v, %v", idx, err)
+	}
+	want := []existing.SameGroup{
+		{Group: "skill|desc||Skills_A.json", Keys: []string{descKey("Skills_A.json", 0)}},
+		{Group: "skill|desc||Skills_B.json", Keys: []string{descKey("Skills_B.json", 0)}},
+	}
+	if gs := idx.Texts[nine+"\x00九\x00Nine"]; !reflect.DeepEqual(gs, want) {
+		t.Errorf("the short text: %+v, want %+v", gs, want)
+	}
+	if gs, ok := idx.Texts[nine+"\x00九\x00Other"]; ok {
+		t.Errorf("the file whose EN differs is in the index: %+v", gs)
+	}
+	if gs, ok := idx.Texts[nine]; ok {
+		t.Errorf("the short text is in the index by its KR alone: %+v", gs)
+	}
+}
+
 // Each of the two files is kept or made on its own.
 func TestPlanKeepsOneOfTheTwoFilesAndRebuildsTheOther(t *testing.T) {
 	for _, tc := range []struct{ gone, kept string }{{"same-text.json", "names.json"}, {"names.json", "same-text.json"}} {

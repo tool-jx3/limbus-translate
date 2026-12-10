@@ -160,6 +160,12 @@ var pvJP = map[string]string{
  {"id":6,"model":"파우스트","content":"1234"}
 ]}`,
 	"Rules.json": `{"dataList":[{"id":"x","content":"一つ目"},{"id":"y","content":"二つ目"},{"id":"z","content":"三つ目"}]}`,
+	"Other.json": `{"dataList":[
+ {"id":0,"content":"<b>太字</b> & 威力"},
+ {"id":1,"content":"新しい文"},
+ {"id":2,"content":"確認待ち"},
+ {"id":3,"content":"貸出中"}
+]}`,
 }
 
 // pvZH is the built pack: the translation of a unit that has one (line 1 of the
@@ -357,10 +363,13 @@ func newPvWorld(t *testing.T, frozen ...string) pvWorld {
 	}}
 	// A second spelling of 출혈 that no pack has: no jp, en or others.
 	table.Names[1].Variants = append(table.Names[1].Variants, existing.Variant{Renderings: []existing.Rendering{{ZH: "出血", Units: 1}}})
+	// 새 문장 is short, so the index holds it with its JP and EN, a group a
+	// file (batch.SameTextAt).
+	const shortKey = "새 문장\x00新しい文\x00New sentence"
 	sameText := existing.CollectSameText("raw-20261029", []existing.TextUnit{
-		{Key: units.Key(other, at(other, 1)), Group: "other|content|", KR: "새 문장"},
-		{Key: units.Key(other, at(other, 9)), Group: "other|content|", KR: "새 문장"},
-		{Key: units.Key(story, at(story, 9)), Group: "story-main|content|faust", Speaker: "faust", KR: "새 문장"},
+		{Key: units.Key(other, at(other, 1)), Group: "other|content||" + other, KR: shortKey},
+		{Key: units.Key(other, at(other, 9)), Group: "other|content||" + other, KR: shortKey},
+		{Key: units.Key(story, at(story, 9)), Group: "story-main|content|faust|" + story, Speaker: "faust", KR: shortKey},
 	})
 	env := batch.Env{
 		Store: st, Src: src, Rules: r, RawTag: "raw-20261029", RulesCommit: pvRulesCommit,

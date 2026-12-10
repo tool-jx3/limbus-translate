@@ -7,9 +7,11 @@ import (
 	"github.com/tool-jx3/limbus-translate/internal/validate"
 )
 
-// CodeNameDiffers is a warning: the translation of a name differs from every
+// CodeNameDiffers is an issue: the translation of a name differs from every
 // existing rendering of that name in the variants the JP or EN text points
-// at.
+// at. DiffersAt makes it a warning; the submit check (batch.Judge) makes it
+// hard, while the build and the site, which judge what is there, keep it a
+// warning.
 const CodeNameDiffers = "name-differs"
 
 // Differs returns the name-differs warning for a unit of field with KR text

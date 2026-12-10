@@ -26,6 +26,7 @@
         "prev_zh": "<b>粗體</b> & 威力"
       },
       "em": "pointer",
+      "jm": "pointer",
       "keep": {
         "ids": [],
         "placeholders": [],
@@ -84,6 +85,7 @@
         }
       },
       "em": "pointer",
+      "jm": "pointer",
       "keep": {
         "ids": [],
         "placeholders": [],
@@ -110,6 +112,7 @@
         "reason": "structural-fail"
       },
       "em": "pointer",
+      "jm": "pointer",
       "keep": {
         "ids": [],
         "placeholders": [],
@@ -138,6 +141,7 @@
         "reason": "new"
       },
       "em": "pointer",
+      "jm": "pointer",
       "keep": {
         "ids": [],
         "placeholders": [],

@@ -832,6 +832,24 @@ func SameTextGroup(g TextGroup) string {
 	return g.Family + "|" + g.Field + "|" + g.Speaker
 }
 
+// SameTextAt returns the key and the group under which the same-text index
+// (existing.SameText) holds unit u of file, whose aligned JP and EN texts are
+// jp and en: its KR text and SameTextGroup(g) for a text long enough; for a
+// text that is FileBound, its KR, JP and EN joined by NUL, and the group with
+// the file appended. A short text means different things in different places,
+// so it is a reference only where all three languages agree, and, as it is
+// shared only within its file, another file holding it is another group. ok is
+// false for a short text without both JP and EN: it is not indexed.
+func SameTextAt(g TextGroup, file, jp, en string) (key, group string, ok bool) {
+	if !g.FileBound() {
+		return g.KR, SameTextGroup(g), true
+	}
+	if jp == "" || en == "" {
+		return "", "", false
+	}
+	return g.KR + "\x00" + jp + "\x00" + en, SameTextGroup(g) + "|" + file, true
+}
+
 // FileBound reports whether the text of g is shorter than ShortTextRunes
 // runes, so that only units of one file share a translation.
 func (g TextGroup) FileBound() bool {
