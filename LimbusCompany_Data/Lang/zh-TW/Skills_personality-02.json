@@ -1627,7 +1627,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "黑獸 - 卯 奧義 雲解顯現",
+          "name": "黑獸 卯 奧義 - 雲解顯現",
           "desc": "若自身的速度值高於目標，則使本技能造成的傷害+(速度值之差×目標的 [Burst] 強度)%(最多+50%)\n若自身的速度值高於目標至少2點，則使本技能的硬幣威力+1\n[WhenUse] 若目標的 [Burst] 強度不低於15級，則使本技能的硬幣威力+1\n[WhenUse] 若自身速度不低於10，則使自身獲得20級 [Breath] 強度，若自身 [Breath] 回數低於4回，則使 [Breath] 回數增加至4回\n[WhenUse] 使自身獲得3層 [LegStrength]\n[WinDuel] 使目標增加2回 [Burst]\n[EndSkill] 消耗10層 [EnhanceZilu]",
           "coinlist": [
             {
@@ -1670,7 +1670,7 @@
         },
         {
           "level": 4,
-          "name": "黑獸 - 卯 奧義 雲解顯現",
+          "name": "黑獸 卯 奧義 - 雲解顯現",
           "desc": "若自身的速度值高於目標，則使本技能造成的傷害+(速度值之差×目標的 [Burst] 強度)%(最多+50%)\n<style=\"highlight\">自身的速度值比目標越高，本技能的硬幣威力越高(每相差2點速度值，硬幣威力+1。最多+2)</style>\n<style=\"highlight\">[WhenUse] 目標每帶有10級 [Burst] 強度，使本技能的硬幣威力+1(最多+2)</style>\n[WhenUse] 若自身速度不低於10，則使自身獲得20級 [Breath] 強度，若自身 [Breath] 回數低於4回，則使 [Breath] 回數增加至4回\n[WhenUse] 使自身獲得3層 [LegStrength]\n[WinDuel] 使目標增加2回 [Burst]\n[EndSkill] 消耗10層 [EnhanceZilu]",
           "coinlist": [
             {

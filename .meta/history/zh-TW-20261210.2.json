@@ -1,0 +1,702 @@
+{
+  "tag": "zh-TW-20261210.2",
+  "prev_tag": "zh-TW-20261210.1",
+  "released_at": "2026-12-10T05:52:42Z",
+  "prev_released_at": "2026-12-10T03:48:18Z",
+  "raw_tag": "raw-20261210",
+  "prev_raw_tag": "raw-20261210",
+  "rules_commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa",
+  "prev_rules_commit": "1ec4a0795bf550d18cc1b57e6d78ebbabdd04c9b",
+  "counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 33
+  },
+  "copy_counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 0
+  },
+  "other_files": [],
+  "entries": [
+    {
+      "file": "BattleKeywords.json",
+      "field": "desc",
+      "ptr": "/dataList/354/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 기본값 : 5\n- 주살\n- 대상에게 크리티컬 피해를 받아 파열이 발동될 때, 1 감소\n- 버프 효과에 의해 감소할 때, 공격 레벨 감소 1 또는 방어 레벨 감소 1 얻음 (턴당 최대 3회)\n- 버프 효과에 의해 감소할 때, 수치가 0이면, (파열 위력)만큼 탐식 피해를 받음\n※ 이 효과는 갱신되지 않음.",
+      "old_zh": "- 基礎值：5\n- 咒殺\n- 在受到因暴擊傷害而觸發破裂 的攻擊時，減少1層\n- 因前述效果減少層數時，自身獲得1級攻擊等級 下降或1級防禦等級 下降(每回合最多3次)\n- 若本效果層數為0層，則受到等同於自身破裂 強度的暴食傷害\n※ 帶有本效果時，本效果層數不會額外獲得",
+      "new_zh": "- 基礎值：5\n- 咒殺\n- 在受到因暴擊傷害而觸發破裂 的攻擊時，減少1層\n- 因前述效果減少層數時，自身獲得1層攻擊等級降低或1層防禦等級降低(每回合最多3次)\n- 若本效果層數為0層，則受到等同於自身破裂 強度的暴食傷害\n※ 帶有本效果時，本效果層數不會額外獲得",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-level-down"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords.json",
+      "field": "desc",
+      "ptr": "/dataList/390/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 최댓값 : 11\n- 연계를 진행한 흑수에 따라 홍원 군주 홍루가 강화됨\n- 강화 효과는 중첩됨\n\n· 흑수 - 오 필두 이상 : 기본 스킬의 마지막 코인 적중 시, 진동 폭발 1회 (턴 당 1회)\n· 흑수 - 묘 필두 파우스트 : 받는 스킬 피해 -5%\n· 흑수 - 미 돈키호테 : 스킬로 파열 위력 또는 횟수 부여 시, 침잠 1 부여 (턴당 3회)\n· 흑수 - 묘 료슈 : 자신의 속도가 대상보다 빠르면, 피해량 +5%\n· 흑수 - 사 필두 뫼르소 : 기본 스킬 최종 위력 +2, H사 소속 아군 인격에게 존명을 명령했으면, 피해량 증가 2 부여, H사 소속 아군 인격이 대기 해제 또는 복귀했으면, 피해량 증가 2 부여\n· 흑수 - 유 필두 히스클리프 : 자신의 기본 스킬로 공격 적중 시 해당 적에게 가한 탐식 피해의 5%만큼 분노 피해를 줌\n· 흑수 - 사 로쟈 : 크리티컬 적중 시, 파열 1 부여 (턴 당 3회)\n· 흑수 - 유 싱클레어 : 스킬로 파열 위력 또는 횟수 부여 시, 화상 1 부여 (턴 당 3회)\n· 흑수 - 묘 오티스 : 일방 공격 적중 시, 파열 횟수 1 증가 (턴 당 1회)\n· 흑수 - 사 그레고르 : 파열 피해를 가하면, 호흡 횟수 1 얻음 (턴 당 1회)",
+      "old_zh": "- 最大值：11\n- 根據進行連攜的黑獸，使鴻園君主 鴻璐獲得強化\n- 強化效果可疊加\n\n．黑獸 午 筆頭 李箱：基礎技能的最後一枚硬幣命中時，觸發1次震顫引爆(每回合最多1次)\n．黑獸 卯 筆頭 浮士德：使自身受到來自技能的傷害-5%\n．黑獸 未 唐吉訶德：透過技能使目標增加破裂強度或回數時，使目標增加1級沉淪強度(每回合最多3次)\n．黑獸 卯 良秀：若自身的速度值高於目標，則使自身造成的傷害+5%\n．黑獸 巳 筆頭 莫梭：基礎技能的最終威力+2；向H公司所屬的友方人格下達尊命時，使該人格獲得2層傷害強化；H公司所屬的友方人格解除待機或歸隊時，使該人格獲得2層傷害強化\n．黑獸 酉 筆頭 希斯克利夫：使用自身的基礎技能攻擊命中時，造成等同於已對該敵人造成的暴食傷害5%的暴怒傷害\n．黑獸 巳 羅佳：暴擊命中時，使目標增加1級破裂強度(每回合最多3次)\n．黑獸 酉 辛克萊：透過技能使目標增加破裂強度或回數時，使目標增加1級燒傷強度(每回合最多3次)\n．黑獸 卯 奧提斯：單方面攻擊命中時，使目標增加1回破裂(每回合最多1次)\n．黑獸 巳 格里高爾：造成破裂傷害時，使自身獲得1回呼吸法(每回合最多1次)",
+      "new_zh": "- 最大值：11\n- 根據進行連攜的黑獸，使鴻園君主 鴻璐獲得強化\n- 強化效果可疊加\n\n．黑獸 - 午 筆頭 李箱：基礎技能的最後一枚硬幣命中時，觸發1次震顫引爆(每回合最多1次)\n．黑獸 - 卯 筆頭 浮士德：使自身受到來自技能的傷害-5%\n．黑獸 - 未 唐吉訶德：透過技能使目標增加破裂強度或回數時，使目標增加1級沉淪強度(每回合最多3次)\n．黑獸 - 卯 良秀：若自身的速度值高於目標，則使自身造成的傷害+5%\n．黑獸 - 巳 筆頭 莫梭：基礎技能的最終威力+2；向H公司所屬的友方人格下達尊之命時，使該人格獲得2層傷害強化；H公司所屬的友方人格解除待機或歸隊時，使該人格獲得2層傷害強化\n．黑獸 - 酉 筆頭 希斯克利夫：使用自身的基礎技能攻擊命中時，造成等同於已對該敵人造成的暴食傷害5%的暴怒傷害\n．黑獸 - 巳 羅佳：暴擊命中時，使目標增加1級破裂強度(每回合最多3次)\n．黑獸 - 酉 辛克萊：透過技能使目標增加破裂強度或回數時，使目標增加1級燒傷強度(每回合最多3次)\n．黑獸 - 卯 奧提斯：單方面攻擊命中時，使目標增加1回破裂(每回合最多1次)\n．黑獸 - 巳 格里高爾：造成破裂傷害時，使自身獲得1回呼吸法(每回合最多1次)",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-exalted-command"
+        },
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-heishou-dash"
+        }
+      ]
+    },
+    {
+      "file": "Bufs.json",
+      "field": "desc",
+      "ptr": "/dataList/430/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 기본값 : 5\n- 주살\n- 대상에게 크리티컬 피해를 받아 파열이 발동될 때, 1 감소\n- 버프 효과에 의해 감소할 때, 공격 레벨 감소 1 또는 방어 레벨 감소 1 얻음 (턴당 최대 3회)\n- 버프 효과에 의해 감소할 때, 수치가 0이면, (파열 위력)만큼 탐식 피해를 받음\n※ 이 효과는 갱신되지 않음.",
+      "old_zh": "- 基礎值：5\n- 咒殺\n- 在受到因暴擊傷害而觸發破裂 的攻擊時，減少1層\n- 因前述效果減少層數時，自身獲得1級攻擊等級 下降或1級防禦等級 下降(每回合最多3次)\n- 若本效果層數為0層，則受到等同於自身破裂 強度的暴食傷害\n※ 帶有本效果時，本效果層數不會額外獲得",
+      "new_zh": "- 基礎值：5\n- 咒殺\n- 在受到因暴擊傷害而觸發破裂 的攻擊時，減少1層\n- 因前述效果減少層數時，自身獲得1層攻擊等級降低或1層防禦等級降低(每回合最多3次)\n- 若本效果層數為0層，則受到等同於自身破裂 強度的暴食傷害\n※ 帶有本效果時，本效果層數不會額外獲得",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-level-down"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Abnormality-mr8.json",
+      "field": "flavor",
+      "ptr": "/dataList/41/flavor",
+      "kind": "zh-changed",
+      "new_kr": "다시 흙으로",
+      "old_zh": "再次歸於塵土",
+      "new_zh": "再歸於土",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-back-to-earth"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Abnormality_Refraction6.json",
+      "field": "name",
+      "ptr": "/dataList/25/name",
+      "kind": "zh-changed",
+      "new_kr": "더럽혀진 몸",
+      "old_zh": "汙穢之驅",
+      "new_zh": "汙穢之軀",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-10-review40.yaml",
+          "reason": "審核 #40：「더럽혀진 몸」舊譯「汙穢之驅」是錯字（軀），與新譯一致寫「汙穢之軀」。使用者同意 2026-12-10"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-a1c8p1.json",
+      "field": "name",
+      "ptr": "/dataList/18/name",
+      "kind": "zh-changed",
+      "new_kr": "만취 수행",
+      "old_zh": "爛醉修行",
+      "new_zh": "泥醉修行",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-10-review40.yaml",
+          "reason": "審核 #40：「만취 수행」其他 2 處寫「泥醉修行」（JP 泥酔修行）。使用者同意 2026-12-10"
+        }
+      ]
+    },
+    {
+      "file": "PersonalityVoiceDlg/Voice_Gregor_Blackwater_11212.json",
+      "field": "dlg",
+      "ptr": "/dataList/21/dlg",
+      "kind": "zh-changed",
+      "new_kr": "몇 명 놓치긴 했지만… 주살 독을 맞은 이상, 오래 살긴 글렀을 거야. 이 정도면 주군도 만족하실 테니, 돌아가자고.",
+      "old_zh": "讓一些人逃掉了……不過他們中了咒毒殺，應該也活不久了。這樣一來主公也對此滿意的，回去吧。",
+      "new_zh": "讓一些人逃掉了……不過他們中了咒殺之毒，應該也活不久了。這樣一來主公也對此滿意的，回去吧。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-10-review40.yaml",
+          "reason": "審核 #40：「주살 독」是咒殺（Deathrite）的毒，不是「咒毒殺」。使用者同意 2026-12-10"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-a1c5p2.json",
+      "field": "name",
+      "ptr": "/dataList/6/levelList/0/name",
+      "kind": "zh-changed",
+      "new_kr": "다들 집합",
+      "old_zh": "全體集合",
+      "new_zh": "全員集合",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-10-review40.yaml",
+          "reason": "審核 #40：「다들 집합」其他 3 處寫「全員集合」（JP 全員集合）。使用者同意 2026-12-10"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-a1c8p2.json",
+      "field": "desc",
+      "ptr": "/dataList/30/levelList/0/coinlist/3/coindescs/1/desc",
+      "kind": "zh-changed",
+      "new_kr": "[UnBrokenCoinOnSucceedAttack] 대상의 ([Burst] 위력 + [Burst] 횟수 + 보유한 주살 종류)당 피해량 +5% (최대 100%)",
+      "old_zh": "[UnBrokenCoinOnSucceedAttack] 目標的 [Burst] 強度與 [Burst] 回數之和每有1點，則使本硬幣造成的傷害+5%(最多+100%)",
+      "new_zh": "[UnBrokenCoinOnSucceedAttack] 目標的 [Burst] 強度、[Burst] 回數與持有的咒殺種類數之和每有1點，則使本硬幣造成的傷害+5%(最多+100%)",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-10-review40.yaml",
+          "reason": "審核 #40：漏譯「+ 보유한 주살 종류」（持有的咒殺種類數）。使用者同意 2026-12-10"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-a1c8p2.json",
+      "field": "name",
+      "ptr": "/dataList/38/levelList/0/name",
+      "kind": "zh-changed",
+      "new_kr": "부령술(符靈術) - 주살 인형",
+      "old_zh": "符靈術 - 詛咒人偶",
+      "new_zh": "符靈術 - 咒殺人偶",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-10-review40.yaml",
+          "reason": "審核 #40：「주살 인형」寫「咒殺人偶」（JP 呪殺人形、EN Deathrite Doll）。使用者同意 2026-12-10"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality_Mirror6.json",
+      "field": "desc",
+      "ptr": "/dataList/25/levelList/0/coinlist/3/coindescs/1/desc",
+      "kind": "zh-changed",
+      "new_kr": "[UnBrokenCoinOnSucceedAttack] 대상의 ([Burst] 위력 + [Burst] 횟수 + 보유한 주살 종류)당 피해량 +5% (최대 100%)",
+      "old_zh": "[UnBrokenCoinOnSucceedAttack] 目標的 [Burst] 強度與 [Burst] 回數之和每有1點，則使本硬幣造成的傷害+5%(最多+100%)",
+      "new_zh": "[UnBrokenCoinOnSucceedAttack] 目標的 [Burst] 強度、[Burst] 回數與持有的咒殺種類數之和每有1點，則使本硬幣造成的傷害+5%(最多+100%)",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-10-review40.yaml",
+          "reason": "審核 #40：漏譯「+ 보유한 주살 종류」（持有的咒殺種類數）。使用者同意 2026-12-10"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality_Mirror8-extreme.json",
+      "field": "name",
+      "ptr": "/dataList/0/levelList/0/name",
+      "kind": "zh-changed",
+      "new_kr": "봄의 탄생",
+      "old_zh": "春之誕",
+      "new_zh": "春之誕生",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-spring-genesis"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Enemy-a1c8p2.json",
+      "field": "name",
+      "ptr": "/dataList/26/levelList/0/name",
+      "kind": "zh-changed",
+      "new_kr": "부령술(符靈術) - 주살 인형",
+      "old_zh": "符靈術 - 詛咒人偶",
+      "new_zh": "符靈術 - 咒殺人偶",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-10-review40.yaml",
+          "reason": "審核 #40：「주살 인형」寫「咒殺人偶」（JP 呪殺人形、EN Deathrite Doll）。使用者同意 2026-12-10"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-02.json",
+      "field": "name",
+      "ptr": "/dataList/29/levelList/0/name",
+      "kind": "zh-changed",
+      "new_kr": "흑수 묘 오의 - 운해현현[雲解顯現]",
+      "old_zh": "黑獸 - 卯 奧義 雲解顯現",
+      "new_zh": "黑獸 卯 奧義 - 雲解顯現",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-heishou-mao-ougi"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-02.json",
+      "field": "name",
+      "ptr": "/dataList/29/levelList/1/name",
+      "kind": "zh-changed",
+      "new_kr": "흑수 묘 오의 - 운해현현[雲解顯現]",
+      "old_zh": "黑獸 - 卯 奧義 雲解顯現",
+      "new_zh": "黑獸 卯 奧義 - 雲解顯現",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-heishou-mao-ougi"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10304.json",
+      "field": "content",
+      "ptr": "/dataList/24/content",
+      "kind": "zh-changed",
+      "new_kr": "자신들의 교육도, 경험 통조림을 먹는 나날도 없이 교리에 바로 심취하는 신입은 한 번도 겪어 보지 못했으니까. 기가 질린 것이겠지.",
+      "old_zh": "他們第一次見到這樣未曾受過教育，也沒有吃過罐裝經驗，卻如此沉迷於教義的新人。大概是都被震撼到了。",
+      "new_zh": "他們第一次見到這樣未曾受過教育，也沒有吃過經驗罐頭，卻如此沉迷於教義的新人。大概是都被震撼到了。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-10-review40.yaml",
+          "reason": "審核 #40：「경험 통조림」寫「經驗罐頭」（詞彙表，52/53 個單位如此）。使用者同意 2026-12-10"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10512.json",
+      "field": "content",
+      "ptr": "/dataList/54/content",
+      "kind": "zh-changed",
+      "new_kr": "4대 가문이라고 불리는 사씨 가가, 설마 재화를 걱정할 것이라 여기시다니.",
+      "old_zh": "沒想到被稱為四大名門之一的史家會被擔心資金方面的問題。",
+      "new_zh": "沒想到被稱為四大家族之一的史家會被擔心資金方面的問題。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-10-review40.yaml",
+          "reason": "審核 #40：「4대 가문」寫「四大家族」（詞彙表，18/20 個單位如此）。使用者同意 2026-12-10"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P11018.json",
+      "field": "title",
+      "ptr": "/dataList/41/title",
+      "kind": "zh-changed",
+      "new_kr": "홍원 가주",
+      "old_zh": "鴻園 家主",
+      "new_zh": "鴻園家主",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-hierarch-title"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P11018.json",
+      "field": "title",
+      "ptr": "/dataList/47/title",
+      "kind": "zh-changed",
+      "new_kr": "홍원 가주",
+      "old_zh": "鴻園 家主",
+      "new_zh": "鴻園家主",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-hierarch-title"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P11018.json",
+      "field": "title",
+      "ptr": "/dataList/50/title",
+      "kind": "zh-changed",
+      "new_kr": "홍원 가주",
+      "old_zh": "鴻園 家主",
+      "new_zh": "鴻園家主",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-hierarch-title"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P11018.json",
+      "field": "title",
+      "ptr": "/dataList/52/title",
+      "kind": "zh-changed",
+      "new_kr": "홍원 가주",
+      "old_zh": "鴻園 家主",
+      "new_zh": "鴻園家主",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-hierarch-title"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S1004B.json",
+      "field": "content",
+      "ptr": "/dataList/285/content",
+      "kind": "zh-changed",
+      "new_kr": "피고인을 N사의 최고형, 시지프형에 처하는 바이다.",
+      "old_zh": "對被告人處以N公司的最高刑罰，薛西弗斯刑。",
+      "new_zh": "對被告人處以N公司的最高刑罰，薛西弗斯之刑。",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-sisyphe"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S1004B.json",
+      "field": "content",
+      "ptr": "/dataList/292/content",
+      "kind": "zh-changed",
+      "new_kr": "…시지프형은 즉시 집행하며 이 이후로는 어떠한 번복도 불가하다.",
+      "old_zh": "……薛西弗斯刑立即執行，此後不得有任何翻案。",
+      "new_zh": "……薛西弗斯之刑立即執行，此後不得有任何翻案。",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-sisyphe"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S1004B.json",
+      "field": "content",
+      "ptr": "/dataList/296/content",
+      "kind": "zh-changed",
+      "new_kr": "시지프형이… 뭔데요?",
+      "old_zh": "薛西弗斯刑……是什麼？",
+      "new_zh": "薛西弗斯之刑……是什麼？",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-sisyphe"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S1004B.json",
+      "field": "content",
+      "ptr": "/dataList/320/content",
+      "kind": "zh-changed",
+      "new_kr": "시지프형을 선고받고, 뫼르소 씨가 교수대에 보내지는 것까지.",
+      "old_zh": "被宣判薛西弗斯刑，到莫梭先生被送上絞刑台為止。",
+      "new_zh": "被宣判薛西弗斯之刑，到莫梭先生被送上絞刑台為止。",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-sisyphe"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S1005B.json",
+      "field": "content",
+      "ptr": "/dataList/68/content",
+      "kind": "zh-changed",
+      "new_kr": "아무튼 계획을 설명하자면… 사실 별다른 건 없어. 자네의 동료가 보내진 곳은 시지프 백화점이라 불리는 곳이야. 그리고 시지프 백화점은 본래 시지프 교수대에서 시지프형을 받는 게 아니고서야 들어갈 방법은 마땅찮지.",
+      "old_zh": "總之，說明一下計畫……其實也沒什麼特別的。你的同伴被送去的地方，叫做薛西弗斯百貨公司。而除非在薛西弗斯絞刑台受薛西弗斯刑，否則本來就沒什麼辦法進入薛西弗斯百貨公司。",
+      "new_zh": "總之，說明一下計畫……其實也沒什麼特別的。你的同伴被送去的地方，叫做薛西弗斯百貨公司。而除非在薛西弗斯絞刑台受薛西弗斯之刑，否則本來就沒什麼辦法進入薛西弗斯百貨公司。",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-sisyphe"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S1005B.json",
+      "field": "content",
+      "ptr": "/dataList/146/content",
+      "kind": "zh-changed",
+      "new_kr": "시지프 백화점은 본질적으로 다른 차원이므로, 뒷문이나 복도, 포탈로는… 진입할 수 없는 장소입니다. 시지프형을 받거나, 저들의 협력을 받는 수밖에 없죠.",
+      "old_zh": "薛西弗斯百貨公司本質上屬於不同的次元，所以無法透過後門、走廊或傳送門……進入。只能接受薛西弗斯刑，或是接受他們的協助了。",
+      "new_zh": "薛西弗斯百貨公司本質上屬於不同的次元，所以無法透過後門、走廊或傳送門……進入。只能接受薛西弗斯之刑，或是接受他們的協助了。",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-sisyphe"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S1005B.json",
+      "field": "content",
+      "ptr": "/dataList/147/content",
+      "kind": "zh-changed",
+      "new_kr": "그럼 그냥 다 같이 시지프형을 받으면 안 되는 거냐? 옛날처럼 둥지 경계에서 깽판이라도 치면…",
+      "old_zh": "那大家乾脆一起受薛西弗斯刑不就得了？像以前那樣在巢的邊界大鬧一場的話……",
+      "new_zh": "那大家乾脆一起受薛西弗斯之刑不就得了？像以前那樣在巢的邊界大鬧一場的話……",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-sisyphe"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S812A.json",
+      "field": "content",
+      "ptr": "/dataList/53/content",
+      "kind": "zh-changed",
+      "new_kr": "이봐! 너 지금 어느 안전이라고 남궁현하 도련님의 자리까지 와서 시야를 막는 거냐… 이 자리는 장차 4대 가문이 될 우리 남궁…",
+      "old_zh": "喂！你誰啊，膽敢擋在我們南宮仙鶴少爺的座位面前……這座位未來將會成為我們四大名門，南宮家的……",
+      "new_zh": "喂！你誰啊，膽敢擋在我們南宮仙鶴少爺的座位面前……這座位未來將會成為我們四大家族，南宮家的……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-10-review40.yaml",
+          "reason": "審核 #40：「4대 가문」寫「四大家族」（詞彙表，18/20 個單位如此）。使用者同意 2026-12-10"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_14.json",
+      "field": "desc",
+      "ptr": "/dataList/0/desc",
+      "kind": "zh-changed",
+      "new_kr": "- N사의 법정 최고형은 시지프형인 것 같다. 방식은… 교수형과 비슷해 보였지만 밧줄처럼 생긴 무언가에 매달리는 모습만 닮아있는 모양이다.\n- 뫼르소는 분명 그때 죽음을 경험하긴 한 것 같지만… 죽어있는 상태로 옮겨지진 않았던 것 같다.\n- 시지프 백화점에서 탈출했을 때, 뫼르소는 내가 시계를 돌리지 않았는데도 스스로 깨어났었다. 황금가지의 기적… 같은 건 아닐 테고.\n- 어쩌면 N사에는 죽음을 체험시키는 어떠한 수단이 있는 걸지도 모른다. 혹시 죽음 경험 통조림 같은 것도 있는 걸까? 만약에 있다면, 그건 자살 자판기와 무엇이 다른 걸까?",
+      "old_zh": "- N公司的法定最高刑罰似乎是薛西弗斯刑。執行方式……看起來和絞刑很像，但似乎只有被吊在某種像繩子的東西上這點相似而已。\n- 莫梭那時確實經歷了死亡……但他被移送時，似乎並不是處於死亡狀態。\n- 從薛西弗斯百貨公司逃出來時，莫梭在我沒有轉動時鐘的情況下自己醒了過來。應該不會是金枝的奇蹟……之類的吧。\n- 說不定N公司有某種讓人體驗死亡的手段。難道也有死亡經驗罐頭之類的東西嗎？如果有的話，那和自殺販賣機又有什麼不同呢？",
+      "new_zh": "- N公司的法定最高刑罰似乎是薛西弗斯之刑。執行方式……看起來和絞刑很像，但似乎只有被吊在某種像繩子的東西上這點相似而已。\n- 莫梭那時確實經歷了死亡……但他被移送時，似乎並不是處於死亡狀態。\n- 從薛西弗斯百貨公司逃出來時，莫梭在我沒有轉動時鐘的情況下自己醒了過來。應該不會是金枝的奇蹟……之類的吧。\n- 說不定N公司有某種讓人體驗死亡的手段。難道也有死亡經驗罐頭之類的東西嗎？如果有的話，那和自殺販賣機又有什麼不同呢？",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-sisyphe"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_14.json",
+      "field": "desc",
+      "ptr": "/dataList/6/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 시지프 형을 받은 죄수들이 갇히게 되는 정신적인 감옥. 당시에는 백화점의 모습을 하고 있었다.\n- 수감자들의 반응으로 보아, 겉으로 보기에는 실제 백화점과 별반 차이가 없는 것 같다.\n- 안에 있는 죄수… 아니, 고객들은 대부분 뒤틀림이다.\n- 우리는 샘터라 불리는 화장실로 들어왔지만, 뫼르소를 비롯한 시지프형을 받은 죄수들은 1층 어딘가의 입구로 들어오는 것 같다.\n- 샘터에는 데미안과 닮은 여인이 있었다.\n- 그 여인은 백화점 안에 있는 동안 계속 우리를 도와줬다.\n- 대체 어떻게 그 안에 들어왔던 거지…\n- 자살 자판기를 통해 우회해서 들어오더라도 고객으로 등록되는지, 시지프 백화점 내의 규칙은 똑같이 적용되었다.\n- 백화점 안에서 바깥의 상식은 거의 적용되지 않는 것 같다.\n- 돈은 눈알, 죄수는 고객처럼 단어의 뜻이 바깥과 달랐다.\n- 그 탓인지 이스마엘이 꽤 피곤해했다. 수감자들의 성격에 따라 피로를 느끼는 정도가 달랐던 것 같다.\n- 백화점 안에서 우리는 이방인이라고 불렸는데, 왜 그렇게 불렸는지 느낌은 어렴풋이 알 것 같다.\n- 3개월 동안 상식이 바뀌어서 그런가, 단어가 헛갈리고 표현하기가 어렵다…",
+      "old_zh": "- 被判處薛西弗斯刑的囚犯們會被關進的精神監獄。當時是百貨公司的模樣。\n- 從罪人們的反應來看，外觀似乎和真正的百貨公司沒什麼兩樣。\n- 裡面的囚犯……不，顧客大多是扭曲。\n- 我們是從被稱為「泉」的廁所進來的，但包括莫梭在內，被判處薛西弗斯刑的囚犯們似乎是從1樓某處的入口進來的。\n- 泉有一名長得像德米安的女人。\n- 我們待在百貨公司的期間，那個女人一直幫助我們。\n- 她到底是怎麼進到裡面的……\n- 不知是不是即使透過自殺販賣機繞道進入，也會被登記成顧客，薛西弗斯百貨公司內的規則同樣適用於我們。\n- 在百貨公司裡，外面的常識似乎幾乎不適用。\n- 就像錢是眼球、囚犯是顧客，詞語的意思和外面不同。\n- 也許是因為這樣，以實瑪利顯得相當疲憊。罪人們感到疲憊的程度，似乎也依各自的性格而不同。\n- 在百貨公司裡，我們被稱為異鄉人，為什麼會被這麼稱呼，我好像隱約能體會。\n- 大概是三個月來常識都變了吧，詞語都搞混了，很難表達……",
+      "new_zh": "- 被判處薛西弗斯之刑的囚犯們會被關進的精神監獄。當時是百貨公司的模樣。\n- 從罪人們的反應來看，外觀似乎和真正的百貨公司沒什麼兩樣。\n- 裡面的囚犯……不，顧客大多是扭曲。\n- 我們是從被稱為「泉」的廁所進來的，但包括莫梭在內，被判處薛西弗斯之刑的囚犯們似乎是從1樓某處的入口進來的。\n- 泉有一名長得像德米安的女人。\n- 我們待在百貨公司的期間，那個女人一直幫助我們。\n- 她到底是怎麼進到裡面的……\n- 不知是不是即使透過自殺販賣機繞道進入，也會被登記成顧客，薛西弗斯百貨公司內的規則同樣適用於我們。\n- 在百貨公司裡，外面的常識似乎幾乎不適用。\n- 就像錢是眼球、囚犯是顧客，詞語的意思和外面不同。\n- 也許是因為這樣，以實瑪利顯得相當疲憊。罪人們感到疲憊的程度，似乎也依各自的性格而不同。\n- 在百貨公司裡，我們被稱為異鄉人，為什麼會被這麼稱呼，我好像隱約能體會。\n- 大概是三個月來常識都變了吧，詞語都搞混了，很難表達……",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-10-review40-sisyphe"
+        }
+      ]
+    },
+    {
+      "file": "UserTicket-L-a1c10p3.json",
+      "field": "name",
+      "ptr": "/dataList/1/name",
+      "kind": "zh-changed",
+      "new_kr": "자살 자판기",
+      "old_zh": "自動販賣機",
+      "new_zh": "自殺販賣機",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-10-review40.yaml",
+          "reason": "審核 #40：「자살 자판기」誤譯成「自動販賣機」，KR、JP（自殺自販機）、EN（Suicide Vending Machine）都是自殺販賣機。使用者同意 2026-12-10"
+        }
+      ]
+    },
+    {
+      "file": "UserTicket-R-a1c10p3.json",
+      "field": "name",
+      "ptr": "/dataList/1/name",
+      "kind": "zh-changed",
+      "new_kr": "자살 자판기",
+      "old_zh": "自動販賣機",
+      "new_zh": "自殺販賣機",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-10-review40.yaml",
+          "reason": "審核 #40：「자살 자판기」誤譯成「自動販賣機」，KR、JP（自殺自販機）、EN（Suicide Vending Machine）都是自殺販賣機。使用者同意 2026-12-10"
+        }
+      ]
+    }
+  ],
+  "causes_version": 1,
+  "rules": {
+    "adjustment:2026-12-10-review40.yaml": {
+      "kind": "adjustment",
+      "id": "2026-12-10-review40.yaml",
+      "path": "rules/adjustments/2026-12-10-review40.yaml",
+      "title": "2026-12-10-review40.yaml",
+      "commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa"
+    },
+    "rewrite:2026-12-10-review40-back-to-earth": {
+      "kind": "rewrite",
+      "id": "2026-12-10-review40-back-to-earth",
+      "path": "rules/rewrite/2026-12-10-review40-back-to-earth.yaml",
+      "title": "審核 #40：「다시 흙으로」",
+      "commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa"
+    },
+    "rewrite:2026-12-10-review40-exalted-command": {
+      "kind": "rewrite",
+      "id": "2026-12-10-review40-exalted-command",
+      "path": "rules/rewrite/2026-12-10-review40-exalted-command.yaml",
+      "title": "審核 #40：狀態名「존명」寫既有譯名「尊之命」（BattleKeywords、Bufs 的名稱；台詞「존명.」是「遵命」，不適用）",
+      "commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa"
+    },
+    "rewrite:2026-12-10-review40-heishou-dash": {
+      "kind": "rewrite",
+      "id": "2026-12-10-review40-heishou-dash",
+      "path": "rules/rewrite/2026-12-10-review40-heishou-dash.yaml",
+      "title": "審核 #40：「흑수 - X」寫既有譯名「黑獸 - X」",
+      "commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa"
+    },
+    "rewrite:2026-12-10-review40-heishou-mao-ougi": {
+      "kind": "rewrite",
+      "id": "2026-12-10-review40-heishou-mao-ougi",
+      "path": "rules/rewrite/2026-12-10-review40-heishou-mao-ougi.yaml",
+      "title": "審核 #40：技能名「흑수 묘 오의 - 운해현현」寫既有譯名「黑獸 卯 奧義 - 雲解顯現」（「 - 」的位置）",
+      "commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa"
+    },
+    "rewrite:2026-12-10-review40-hierarch-title": {
+      "kind": "rewrite",
+      "id": "2026-12-10-review40-hierarch-title",
+      "path": "rules/rewrite/2026-12-10-review40-hierarch-title.yaml",
+      "title": "審核 #40：人格故事的標題「홍원 가주」",
+      "commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa"
+    },
+    "rewrite:2026-12-10-review40-level-down": {
+      "kind": "rewrite",
+      "id": "2026-12-10-review40-level-down",
+      "path": "rules/rewrite/2026-12-10-review40-level-down.yaml",
+      "title": "審核 #40：「공격 레벨 감소」「방어 레벨 감소」是狀態名，寫既有的「攻擊等級降低」「防禦等級降低」，計數照其他說明寫「1層」",
+      "commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa"
+    },
+    "rewrite:2026-12-10-review40-sisyphe": {
+      "kind": "rewrite",
+      "id": "2026-12-10-review40-sisyphe",
+      "path": "rules/rewrite/2026-12-10-review40-sisyphe.yaml",
+      "title": "審核 #40：「시지프형」寫「薛西弗斯之刑」",
+      "commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa"
+    },
+    "rewrite:2026-12-10-review40-spring-genesis": {
+      "kind": "rewrite",
+      "id": "2026-12-10-review40-spring-genesis",
+      "path": "rules/rewrite/2026-12-10-review40-spring-genesis.yaml",
+      "title": "審核 #40：「봄의 탄생」",
+      "commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa"
+    }
+  }
+}

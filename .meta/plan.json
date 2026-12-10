@@ -1,7 +1,7 @@
 {
   "raw_tag": "raw-20261210",
   "prev_raw_tag": "raw-20261203",
-  "rules_commit": "1ec4a0795bf550d18cc1b57e6d78ebbabdd04c9b",
+  "rules_commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa",
   "changes": {
     "unchanged": 279754,
     "moved": 1651,
@@ -100,101 +100,57 @@
       "SkillTag.json"
     ]
   },
-  "copy": 810,
-  "reused": 328,
+  "copy": 0,
+  "reused": 0,
   "number_patched": 5,
   "adjustments": {
-    "applied": 491,
-    "moved": [
-      {
-        "from": "LimtochessUI.json|/dataList/1013/content",
-        "to": "LimtochessUI.json|/dataList/1012/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/506/content",
-        "to": "LimtochessUI.json|/dataList/504/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/552/content",
-        "to": "LimtochessUI.json|/dataList/550/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/562/content",
-        "to": "LimtochessUI.json|/dataList/560/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/564/content",
-        "to": "LimtochessUI.json|/dataList/562/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/595/content",
-        "to": "LimtochessUI.json|/dataList/593/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/697/content",
-        "to": "LimtochessUI.json|/dataList/695/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/940/content",
-        "to": "LimtochessUI.json|/dataList/938/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/957/content",
-        "to": "LimtochessUI.json|/dataList/955/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/958/content",
-        "to": "LimtochessUI.json|/dataList/956/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/967/content",
-        "to": "LimtochessUI.json|/dataList/965/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/968/content",
-        "to": "LimtochessUI.json|/dataList/966/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/978/content",
-        "to": "LimtochessUI.json|/dataList/976/content"
-      },
-      {
-        "from": "SchemaCraftChoice.json|/dataList/36/content",
-        "to": "SchemaCraftChoice.json|/dataList/37/content"
-      },
-      {
-        "from": "SchemaCraftChoice.json|/dataList/38/content",
-        "to": "SchemaCraftChoice.json|/dataList/39/content"
-      },
-      {
-        "from": "SchemaCraftChoice.json|/dataList/43/content",
-        "to": "SchemaCraftChoice.json|/dataList/44/content"
-      },
-      {
-        "from": "SchemaCraftChoice.json|/dataList/44/content",
-        "to": "SchemaCraftChoice.json|/dataList/45/content"
-      },
-      {
-        "from": "SchemaCraftChoice.json|/dataList/54/content",
-        "to": "SchemaCraftChoice.json|/dataList/55/content"
-      }
-    ],
-    "expired": [
-      "Passives-BossRaid.json|/dataList/22/desc",
-      "Passives_Abnormality-a1c9p1.json|/dataList/29/desc",
-      "Passives_Abnormality_Refraction2BokGak.json|/dataList/44/desc"
-    ]
+    "applied": 522,
+    "moved": [],
+    "expired": []
   },
   "requeue_applied": [],
-  "rewrite_applied": [],
+  "rewrite_applied": [
+    {
+      "id": "2026-12-10-review40-back-to-earth",
+      "units": 1
+    },
+    {
+      "id": "2026-12-10-review40-exalted-command",
+      "units": 1
+    },
+    {
+      "id": "2026-12-10-review40-heishou-dash",
+      "units": 1
+    },
+    {
+      "id": "2026-12-10-review40-heishou-mao-ougi",
+      "units": 2
+    },
+    {
+      "id": "2026-12-10-review40-hierarch-title",
+      "units": 4
+    },
+    {
+      "id": "2026-12-10-review40-level-down",
+      "units": 2
+    },
+    {
+      "id": "2026-12-10-review40-sisyphe",
+      "units": 9
+    },
+    {
+      "id": "2026-12-10-review40-spring-genesis",
+      "units": 1
+    }
+  ],
   "frozen_changed": [],
   "new_speakers": [],
   "field_changes": [],
   "new_files_default_family": [],
-  "pending": 1389,
+  "pending": 0,
   "name_table": {
     "raw_tag": "raw-20261210",
-    "built": true,
+    "built": false,
     "names": 8967,
     "same_texts": 1259
   }

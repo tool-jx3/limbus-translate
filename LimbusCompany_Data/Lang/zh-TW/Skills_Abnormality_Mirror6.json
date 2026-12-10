@@ -806,7 +806,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] 目標的 [Burst] 強度與 [Burst] 回數之和每有1點，則使本硬幣造成的傷害+5%(最多+100%)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 目標的 [Burst] 強度、[Burst] 回數與持有的咒殺種類數之和每有1點，則使本硬幣造成的傷害+5%(最多+100%)"
                 }
               ]
             }

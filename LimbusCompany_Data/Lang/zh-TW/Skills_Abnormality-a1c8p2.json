@@ -971,7 +971,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] 目標的 [Burst] 強度與 [Burst] 回數之和每有1點，則使本硬幣造成的傷害+5%(最多+100%)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 目標的 [Burst] 強度、[Burst] 回數與持有的咒殺種類數之和每有1點，則使本硬幣造成的傷害+5%(最多+100%)"
                 }
               ]
             }
@@ -1175,7 +1175,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "符靈術 - 詛咒人偶",
+          "name": "符靈術 - 咒殺人偶",
           "desc": "[WhenUse] 若目標的 [Burst] 強度不低於4級，則使本技能的最終威力+1(最多+4)",
           "coinlist": [
             {
