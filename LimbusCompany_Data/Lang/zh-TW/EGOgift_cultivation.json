@@ -33,7 +33,7 @@
     {
       "id": 9821,
       "name": "封心紅布",
-      "desc": "[第1順位友方單位專屬]\n\n其他友方單位單方面攻擊命中敵方單位時，下回合使自身獲得1層 [AttackUp] (每回合每名友方單位最多1次，每回合最多6次)\n\n其他友方單位進行 [RetreatForCommon] 時，下回合使自身獲得1層 [SlashResultUp] 與1層 [SlashDamageUp] (每回合最多1次)\n\n符合所有條件時，下回合使自身獲得1層 [ResultEnhancement] (每回合最多1次)",
+      "desc": "[第1順位友方單位專屬]\n\n其他友方單位單方面攻擊命中敵方單位時，下回合使自身獲得1層 [AttackUp] (每回合每名友方單位最多1次，每回合最多6次)\n\n其他友方單位進行 [RetreatForCommon] 時，下回合使自身獲得1層 [SlashResultUp] 與1層 [SlashDamageUp] (每回合最多1次)\n\n符合所有條件時，下回合使自身獲得1層 [ResultEnhancement] (每回合最多1次)\n\n[鴻園君主 鴻璐專用效果]\n基礎技能的硬幣威力+1、基礎威力+2\n\n[HeishouSynergy] 數值每有3點，使基礎技能的最終威力+1 (最多3)\n\n下回合開始時，依本回合內黑獸所屬人格使用的技能數量，獲得<noparse>攻擊等級提升</noparse> (最多7)",
       "simpleDesc": [
         {
           "abilityID": 9821,
@@ -85,11 +85,19 @@
     {
       "id": 9825,
       "name": "切磋琢磨",
-      "desc": "[第6順位友方單位專屬]\n\n使用增加 [Burst] 強度或 [Burst] 回數的攻擊技能(包括E.G.O技能)拚點勝利時，使自身恢復20點體力並在下回合獲得3層 [AttackUp] 與3層 [DefenseUp] (每回合最多1次)\n- 若自身屬於家主候選人，則下回合額外使包括自身在內的全體友方單位獲得1層 [Agility]、1層 [Protection] 與3層 [AttackUp]",
+      "desc": "[第6順位友方單位專屬]\n\n使用增加 [Burst] 強度或 [Burst] 回數的攻擊技能(包括E.G.O技能)拚點勝利時，使自身恢復20點體力並在下回合獲得3層 [AttackUp] 與3層 [DefenseUp] (每回合最多1次)\n- 若自身屬於家主候選人，則下回合額外使包括自身在內的全體友方單位獲得1層 [Agility]、1層 [Protection] 與3層 [AttackUp]\n\n[家主候選人 以實瑪利人格專用效果]\n基礎技能的硬幣命中時，使目標隨機增加2回 [Combustion]、[Laceration]、[Vibration]、[Sinking] 中的1種 (每回合最多對2次技能生效)\n\n對敵方單位使用「赤擊 - 始」時，施加1層 [HitResistDown] 與2層 [SlashResistDown]",
       "simpleDesc": [
         {
           "abilityID": 9825,
           "simpleDesc": "獲得攻擊等級提升與防禦等級提升並恢復體力，若自身屬於家主候選人，則下回合額外使包括自身在內的全體友方單位獲得迅捷、守護與攻擊等級提升"
+        },
+        {
+          "abilityID": 98251,
+          "simpleDesc": "隨機增加 [Combustion]、[Laceration]、[Vibration]、[Sinking] 中1種的回數"
+        },
+        {
+          "abilityID": 98252,
+          "simpleDesc": "施加 [HitResistDown]、[SlashResistDown]"
         }
       ]
     },

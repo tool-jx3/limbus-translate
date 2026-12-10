@@ -1,0 +1,307 @@
+{
+  "dataList": [
+    {
+      "id": 163501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "春之誕",
+          "desc": "[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>使目標的理智值-5</color></mark></b></u>\n- 帶有 [FlowerLaurelWreathMirror] 的目標除外",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3回 [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3回 [Vibration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163502,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "秋之暮落",
+          "desc": "[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>使目標的理智值-5</color></mark></b></u>\n- 帶有 [FlowerLaurelWreathMirror] 的目標除外",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Sinking] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163503,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "曾渴望成為人類的人偶",
+          "desc": "[WhenUse] 目標的 [Vibration] 強度與 [Sinking] 強度之和每有3，最終威力+1(最多2)\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>使目標的理智值-10</color></mark></b></u>\n- 帶有 [FlowerLaurelWreathMirror] 的目標除外",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 對目標造成等同於其 [Sinking] 強度的理智傷害"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163504,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "曾渴望成為人偶的人類",
+          "desc": "[WideAreaRampage]\n[WhenUse] 主要目標的 [Vibration] 強度與 [Sinking] 強度之和每有3，最終威力+1(最多2)\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>使所有目標的理智值-10</color></mark></b></u>\n- 帶有 [FlowerLaurelWreathMirror] 的目標除外",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標獲得5層 [AlriuneSillageMirror]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標獲得5層 [AlriuneSillageMirror]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "本硬幣會命中全體攻擊目標"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Vibration] 強度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163505,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "散發芬香的月桂冠",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>可無視速度值與本技能拚點</color></mark></b></u>\n本技能不造成傷害，也不會觸發目標的 [Sinking]\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>使目標獲得 [FlowerLaurelWreathMirror] (每回合最多1次)</color></mark></b></u>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標恢復20點理智值"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163506,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "懷抱歸於塵土之願",
+          "desc": "[WhenUse] 主要目標的 [Vibration] 強度與 [Sinking] 強度之和每有3，最終威力+1(最多8)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>若主要目標未帶有 [FlowerLaurelWreathMirror]，則最終威力+5</color></mark></b></u>\n[DefeatDuel]\n- 造成的傷害-80%\n- 本技能造成的傷害不會使目標陷入混亂\n- 不會觸發目標的 [Sinking]\n\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>使所有目標的理智值-10</color></mark></b></u>\n- 帶有 [FlowerLaurelWreathMirror] 的目標除外\n[EndSkillAll] 將自身的 [AlriunePetal] 重置為0",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標增加等同於其 [AlriuneSillageMirror] 層數的 [Vibration] 強度(各自計算)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標增加等同於其 [AlriuneSillageMirror] 層數的 [Sinking] 強度(各自計算)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163507,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "與一切求生之物同歸於墳墓",
+          "desc": "[CantDuel] [CantChangeTarget]\n本技能不會觸發目標的守備技能\n若目標未陷入恐慌或未處於侵蝕狀態，則取消本攻擊",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 對目標造成其體力上限120%的固定傷害"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163508,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "若眾人心中的慾望置換為花朵之時……",
+          "desc": "可無視速度值與本技能拚點\n本技能不造成傷害\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>使目標的理智值-25</color></mark></b></u>\n- 帶有 [FlowerLaurelWreathMirror] 的目標除外",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標增加10級沉淪強度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "花堆",
+          "desc": "本技能造成的傷害固定為0點",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標獲得1層 [AlriuneSillageMirror]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標獲得1層 [AlriuneSillageMirror]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "心之裂痕",
+          "desc": "本技能造成的傷害固定為0點\n[WhenUse] 目標帶有的負面效果數與其層數之和每有3點，則使本技能的最終威力+1(最多+2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加4級 [Sinking] 強度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加4級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合對目標施加1層 [Vulnerable]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163603,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "席捲而來的絕望",
+          "desc": "本技能造成的傷害固定為0點\n[WhenUse] 目標每帶有3種負面效果，則使本技能的最終威力+1(最多+3)\n[DefeatDuel]\n- 不會觸發目標的 [Sinking]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>使目標受到等同於 [Sinking] 強度的理智傷害</color></mark></b></u>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

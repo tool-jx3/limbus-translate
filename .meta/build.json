@@ -1,6 +1,6 @@
 {
-  "raw_tag": "raw-20261203",
-  "raw_token": "l20261203_NPrvKyldowgVG8tmT-Eh",
+  "raw_tag": "raw-20261210",
+  "raw_token": "l20261210_Y64cNx-iCjvgyCk8QNBp",
   "rules_commit": "1ec4a0795bf550d18cc1b57e6d78ebbabdd04c9b",
   "built_at": "2026-12-04T10:59:33Z",
   "upstream": {
@@ -8,17 +8,20 @@
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
     "paratranz": "user-unknown-0711/ParatranzUploader@1793285016"
   },
-  "notes_seen": 1167,
+  "model": "claude-opus-5-5",
+  "cost_usd": 17.7886132,
+  "stopped": "done",
+  "notes_seen": 1331,
   "zips": {
-    "zh-TW_complete_raw-20261203.zip": "5c4f3998a80b26320ebd909b5858ae3d971808b74a4d7b3c267472a1f6003759",
-    "zh-TW_text_raw-20261203.zip": "ba49a22802d470b686a8f762dade4595f5eda39101697169fd99e3b8fcd5f77c"
+    "zh-TW_complete_raw-20261210.zip": "7db32ec70bb65b2693a59b29a60135e964a518711a0029f09ca0d60d11af7910",
+    "zh-TW_text_raw-20261210.zip": "fb15cfbfb9b441c4ac07044053fe2adac4ee59c90938e762b457dbdbc18af4b6"
   },
   "report": {
     "origins": {
-      "claude": 21928,
-      "copy": 93722,
-      "human": 513,
-      "paratranz": 163733
+      "claude": 23338,
+      "copy": 94528,
+      "human": 511,
+      "paratranz": 163907
     },
     "pending": 0,
     "needs_review": 0,
@@ -30,18 +33,18 @@
       "ascii-ellipsis": 13,
       "bracket-text": 4,
       "bullet-count": 2,
-      "cross-group": 236,
+      "cross-group": 260,
       "curly-quotes": 4,
       "forbidden-term": 3,
       "halfwidth-punct": 9,
       "kana": 7,
-      "keyword-link": 62,
+      "keyword-link": 63,
       "length-ratio": 2,
       "level-diff": 61,
       "newline-space": 9,
       "page-count": 5,
       "shared-line": 10,
-      "term-missing": 801
+      "term-missing": 804
     },
     "missing_glyphs": [],
     "copied": [
@@ -125,7 +128,7 @@
         "EGOgift_StoryDungeon.json|/dataList/3/simpleDesc/0/simpleDesc",
         "EGOgift_a1c8p2.json|/dataList/15/desc",
         "EGOgift_a1c8p2.json|/dataList/15/simpleDesc/1/simpleDesc",
-        "EGOgift_walpu10.json|/dataList/6/simpleDesc/0/simpleDesc"
+        "EGOgift_cultivation-BokGak.json|/dataList/5/desc"
       ],
       "length-ratio": [
         "BattleKeywords.json|/dataList/98/name",
@@ -187,7 +190,9 @@
       ]
     },
     "new_warnings": {
-      "term-missing": 2
+      "cross-group": 2,
+      "keyword-link": 1,
+      "term-missing": 1
     },
     "inconsistent": [
       {
@@ -221,10 +226,10 @@
           "Skills_Abnormality_Refraction1_bokgak.json|/dataList/96/levelList/0/coinlist/0/coindescs/0/desc"
         ],
         "counts": [
-          51,
+          53,
           3
         ],
-        "units": 54
+        "units": 56
       },
       {
         "family": "ally",
@@ -257,10 +262,10 @@
           "Skills_Abnormality_Refraction1_bokgak.json|/dataList/0/levelList/0/coinlist/1/coindescs/0/desc"
         ],
         "counts": [
-          19,
+          20,
           1
         ],
-        "units": 20
+        "units": 21
       },
       {
         "family": "enemy",
@@ -428,6 +433,24 @@
         "units": 11
       },
       {
+        "family": "ally",
+        "field": "desc",
+        "kr": "[OnSucceedAttack] [Breath] <style=\"highlight\">2</style> 얻음",
+        "zh": [
+          "[OnSucceedAttack] 使自身獲得<style=\"highlight\">2</style>級 [Breath] 強度",
+          "[OnSucceedAttack] 使自身增加<style=\"highlight\">2</style>級 [Breath] 強度"
+        ],
+        "keys": [
+          "Skills_personality-02.json|/dataList/32/levelList/1/coinlist/1/coindescs/0/desc",
+          "Skills_personality-06.json|/dataList/20/levelList/1/coinlist/1/coindescs/1/desc"
+        ],
+        "counts": [
+          8,
+          2
+        ],
+        "units": 10
+      },
+      {
         "family": "enemy",
         "field": "desc",
         "kr": "[OnSucceedAttack] 개화 1 부여",
@@ -546,33 +569,1164 @@
           1
         ],
         "units": 9
-      },
-      {
-        "family": "abnormality",
-        "field": "story",
-        "kr": "어떻게 싸워야 할지 알 것 같네요.\n쓰러진 깡통들에게 가까이 갔더니, 안에서 기계가 이것저것 고치는 소리가 났었어요.\n아마도… 자동으로 몸을 수복 하는 장치가 안에 달려있는 것 같아요.\n그런데, 그 장치에 한계가 있는 건지 다섯 번 이상은 수리 되지 않았어요.\n문제는 되살아 날 때 마다 점점 강해진다는 건데…\n아무래도 자동으로 수복 하지 못하게 처리하는 방법을 찾아야 할 것 같아요. 그때까진 다섯 번이나 버티는 수 밖엔 없겠지만…\n아, 그런데.\n대체 안에 들어있는 ‘인간’은 어떻게 수복 되고 있는 걸까요?\n→ 환상체에게 물리적 의심을 가지지 마세요.",
-        "zh": [
-          "我想我知道該如何戰鬥了。\n當我靠近那些暈過去的罐頭人時，裡面響起了機器運作修復東西的聲音。\n也許……它們體內裝有自動修復身體的裝置。\n但是，那裝置似乎有限制，無法修復五次以上。\n問題是它們每次復活之後都會變得比之前更強……\n我們最好找到讓它們停止自動修復的方法。在那之前，我們就不得不堅持五回了……\n啊，不過。\n那裡面人類的部分是如何被修復的呢？\n→ 不要對異想體產生物理上的懷疑。",
-          "我想我明白了什麼。\n當我靠近那些暈過去的罐頭人時，我聽到了機器運作的聲音。聽上去就好像內部構造正在被修復。\n如果非要我猜的話……它們體內應該是裝有什麼自動修復設備。\n但是，那設備似乎最多只能修復五處受損點。\n問題是，每次它們被修好之後，都會變得比之前更強……\n我們應該找個方法完全解決它們，並讓那修復機器停下來。在那之前，我們不得不承受住他們的五次自我修復。\n噢，對了，\n你覺得那裡面人類的部分要怎麼修復？\n→不要懷疑異想體的身體構造。"
-        ],
-        "keys": [
-          "AbnormalityGuides.json|/dataList/12/storyList/2/story",
-          "AbnormalityGuides.json|/dataList/60/storyList/2/story"
-        ],
-        "counts": [
-          8,
-          1
-        ],
-        "units": 9
       }
     ],
-    "notes": [],
-    "new_translated": 178,
+    "notes": [
+      {
+        "key": "BattleKeywords-cultivation.json|/dataList/6/desc",
+        "batch": "20261210T031626-9b215194",
+        "kr_sha": "71969ec8ac3a9d2b9c19483d671bcc0795bc53ddc5b583694d8cf7bd24a520b5",
+        "model": "claude-opus-5-5",
+        "note": "KR 變動：第 2 行加「공격 스킬의」、新增「턴 종료시 소멸」；其餘行沿用 prev_zh"
+      },
+      {
+        "key": "BattleKeywords-cultivation.json|/dataList/21/desc",
+        "batch": "20261210T031626-9b215194",
+        "kr_sha": "83ba9bddaba107666387ce0300bc5c52e7c1d442d48a74a280da585f1f980c2a",
+        "model": "claude-opus-5-5",
+        "note": "KR 只把「버프」改成「효과」，prev_zh 未譯出該詞，沿用 prev_zh"
+      },
+      {
+        "key": "BattleKeywords-cultivation.json|/dataList/23/desc",
+        "batch": "20261210T031626-9b215194",
+        "kr_sha": "243d41184f96b58058d21f5e492c02bd29a6b2215df65fcd63d59ca17d713b10",
+        "model": "claude-opus-5-5",
+        "note": "KR 第 3 行加上「- 」，譯文照加"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/354/desc",
+        "batch": "20261210T031626-9b215194",
+        "kr_sha": "4a7be19ef2a5db798768f86213eb152307167c6bc5ffd74a10afa2a55480588b",
+        "model": "claude-opus-5-5",
+        "note": "KR 變動：第 1、5 行加「- 」、第 6 行拿掉「- 」、「(턴 당 3회 발동)」改「(턴당 최대 3회)」；其餘沿用 prev_zh。공격 레벨 감소／방어 레벨 감소：names 為「攻擊等級降低／防禦等級降低」，prev_zh 寫「攻擊等級 下降／防禦等級 下降」，照 prev_zh"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/390/desc",
+        "batch": "20261210T031626-9b215194",
+        "kr_sha": "85122ee85ef96f773b32465d50056197bc4389c99b36ee5f4d1fd00b6d7b2ab6",
+        "model": "claude-opus-5-5",
+        "note": "KR 新增 5 行並調整順序，舊行沿用 prev_zh 並依新順序排列。흑수 - 묘 필두 等：names 為「黑獸 - 卯 筆頭」，prev_zh 寫「黑獸 卯 筆頭」（無「-」），同一單位新行也照 prev_zh 寫法。연계：照 prev_zh 寫「連攜」（詞彙表注明鴻璐與黑獸的連動不用「聯手」）。이상：罪人李箱。존명：暫譯「尊命」（JP 尊命）"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/646/name",
+        "batch": "20261210T031626-9b215194",
+        "kr_sha": "111fdaa93b8f20cb9ed344ebcf26aa1f760b99ee85294f31996a31d10e64e625",
+        "model": "claude-opus-5-5",
+        "note": "패사암야[伯巳暗夜]：照「적우[積雨]→積雨」的寫法只寫漢字名"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/648/name",
+        "batch": "20261210T031626-9b215194",
+        "kr_sha": "0cb3025c39c8a3956a23b98c88ae16bd1ea00413f594c929ddb2c184eee52fd0",
+        "model": "claude-opus-5-5",
+        "note": "오혈루：依 JP 汚血涙 譯「汙血淚」，與 E.G.O「오혈읍루→汙血泣淚」一致"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/649/name",
+        "batch": "20261210T031626-9b215194",
+        "kr_sha": "c9d88df5c2e5c87c4c1296785bf274332231760b658aac3c08367dbde7615b5d",
+        "model": "claude-opus-5-5",
+        "note": "매화첨-춘[埋花櫼-春]：依 names「매화첨→葬花楔」，只寫漢字名"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/649/desc",
+        "batch": "20261210T031626-9b215194",
+        "kr_sha": "1df7f350fb280644df0e006be4d7ac83ebc97d4b4b8b2728de640adc6adf3758",
+        "model": "claude-opus-5-5",
+        "note": "오혈읍루：E.G.O 名，依 JP 汚血泣涙 暫譯「汙血泣淚」"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/650/desc",
+        "batch": "20261210T031626-9b215194",
+        "kr_sha": "12d7e087be5a2d61730a067ceb868b21cc1c21e72f2e70b07f550c15f1205ad3",
+        "model": "claude-opus-5-5",
+        "note": "<보필하는 자>、<통치하는 자>：人格特性關鍵字，暫譯「輔佐者」「統治者」，若已有官方譯名請統一"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/651/desc",
+        "batch": "20261210T031626-9b215194",
+        "kr_sha": "2d0416dba7fb167279bc6655e5789c6fd9dd0f033beb0e8662a5cde714a8c15c",
+        "model": "claude-opus-5-5",
+        "note": "불허：辛克萊的狀態（EN Denial、JP 不許），暫譯「不許」"
+      },
+      {
+        "key": "BattleKeywords_Mirror8.json|/dataList/0/desc",
+        "batch": "20261210T031626-9b215194",
+        "kr_sha": "961b21da875b6466acd8c37c40307107fb04d4e2fa00514b4e316378c03dc51e",
+        "model": "claude-opus-5-5",
+        "note": "KR 第 1 行加上「- 」，譯文照加"
+      },
+      {
+        "key": "BattleKeywords_Mirror8.json|/dataList/4/name",
+        "batch": "20261210T031813-f810962b",
+        "kr_sha": "e779621edc145b8e780ff8ba64402af47845577fb053c3a9e1f760998f0c1281",
+        "model": "claude-opus-5-5",
+        "note": "잔향：依 names 中 EN Faint Aroma 對應的「餘香」"
+      },
+      {
+        "key": "BattleKeywords_Mirror8.json|/dataList/7/desc",
+        "batch": "20261210T031813-f810962b",
+        "kr_sha": "d9e469f420dfbea45e4b01833e7ac7eb0c1812ebddc339bbc604448df13d731b",
+        "model": "claude-opus-5-5",
+        "note": "엉킴（EN Tangling、JP 絡まり）：暫譯「纏繞」；편성 순서：編隊順序"
+      },
+      {
+        "key": "Bufs.json|/dataList/466/desc",
+        "batch": "20261210T031813-f810962b",
+        "kr_sha": "a0c2128806ca910aea7f0b6de270a6c9d953ccc9b0f443e76c27abdee7f3a310",
+        "model": "claude-opus-5-5",
+        "note": "KR 把第 2、3 行併成一行，並刪除各黑獸的條列；沿用 prev_zh 措辭。연계：照 prev_zh 寫「連攜」（詞彙表注明鴻璐與黑獸的連動不用「聯手」）"
+      },
+      {
+        "key": "StoryData/E812B.json|/dataList/104/content",
+        "batch": "20261210T031856-7343d883",
+        "kr_sha": "1c55e3093a6c88fbcf2921c648936cf893d02941c85f8b38fc52e9ba6601b271",
+        "model": "claude-opus-5-5",
+        "note": "KR 只把「로쟈 님이야 말로」改成「로쟈 씨야말로」；依鴻璐指引「~씨」仍寫「小姐」，沿用 prev_zh"
+      },
+      {
+        "key": "BattleAnnouncerDlg/Announcer_Nightdrift_61.json|/dataList/6/dlg",
+        "batch": "20261210T031925-4f748986",
+        "kr_sha": "b7b9d6971764be59148f0ffe04cf082d0b8c19dba4b824ed3b4069bce40264d6",
+        "model": "claude-opus-5-5",
+        "note": "한 모금：此處是一般的「喝一口」，不是 names 的效果名稱「豪飲」"
+      },
+      {
+        "key": "BattleAnnouncerDlg/Announcer_Nightdrift_61.json|/dataList/7/dlg",
+        "batch": "20261210T031925-4f748986",
+        "kr_sha": "96e00838bf3821dc5a40a7402e26a0a1a504df3d342a21201077cac407769c18",
+        "model": "claude-opus-5-5",
+        "note": "청산 구경：「去青山遊玩」，死亡的委婉說法，照字面保留"
+      },
+      {
+        "key": "BattleAnnouncerDlg/Announcer_Nightdrift_61.json|/dataList/15/dlg",
+        "batch": "20261210T031925-4f748986",
+        "kr_sha": "49594fbf25d349bee84bc184027e0a3b9219beb23f4ece4648b809acd6b81086",
+        "model": "claude-opus-5-5",
+        "note": "나려타곤(懶驢打滾)：KR 已附漢字，中文直接寫「懶驢打滾」，不加括號與注音"
+      },
+      {
+        "key": "BattleAnnouncerDlg/Announcer_Nightdrift_61.json|/dataList/17/dlg",
+        "batch": "20261210T031925-4f748986",
+        "kr_sha": "c8485cb2d6fb04bc8adc15f89a559bce128849f07745cf39b4601fb31c936a41",
+        "model": "claude-opus-5-5",
+        "note": "실초／실소 的諧音雙關，以「實招／失笑」重現"
+      },
+      {
+        "key": "BattleAnnouncerDlg/Announcer_Nightdrift_61.json|/dataList/30/dlg",
+        "batch": "20261210T031925-4f748986",
+        "kr_sha": "c3bf4b81d7f0e7ea424ad67a39fc39a7e2e12fb1312e48381ec0bb7ccebf9f5c",
+        "model": "claude-opus-5-5",
+        "note": "KR 第 2 行開頭有半形空格，照樣保留"
+      },
+      {
+        "key": "BattleSpeechBubbleDlg.json|/dataList/844/dlg",
+        "batch": "20261210T032025-d77b9639",
+        "kr_sha": "bed79d048defba7668f641269710341912de905a926031fb93c982a159b00d3d",
+        "model": "claude-opus-5-5",
+        "note": "人格 11018 的辛克萊用老者的하게체／半語說話（JP 用「のう」），不照角色指引的敬語，依 KR 語體譯"
+      },
+      {
+        "key": "BattleSpeechBubbleDlg.json|/dataList/907/dlg",
+        "batch": "20261210T032025-d77b9639",
+        "kr_sha": "a09168a386d0cb088c007e249a6e84a88527ae241d0f53c510b46be5a467f208",
+        "model": "claude-opus-5-5",
+        "note": "人格 11018 的辛克萊用老者的하게체（취하시게），依 KR 語體譯，不用「您」"
+      },
+      {
+        "key": "BattleSpeechBubbleDlg.json|/dataList/909/dlg",
+        "batch": "20261210T032107-86a9b211",
+        "kr_sha": "6d0ec0998d2012830a3547ae00774965cd5633e07ecb3ce46739e397fc1d0f89",
+        "model": "claude-opus-5-5",
+        "note": "人格 11018 的辛克萊用老者的하게체，依 KR 語體譯，不用「您」"
+      },
+      {
+        "key": "BattleSpeechBubbleDlg.json|/dataList/912/dlg",
+        "batch": "20261210T032107-86a9b211",
+        "kr_sha": "f09939f6b7c777678c723ac620be0e51c130a405f10e1ac60bb0597f453c7c85",
+        "model": "claude-opus-5-5",
+        "note": "무상：JP 作「無常」，EN 作 emptiness of mind；依後面「무념무상」的系列譯「無想」"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/0/dlg",
+        "batch": "20261210T032107-86a9b211",
+        "kr_sha": "414fa49feeab5803d8f4273604d6bf237e10dec0ca1896675ba7a65ef032f0cd",
+        "model": "claude-opus-5-5",
+        "note": "사독：依 JP 巳毒 譯「巳毒」（names 的效果名「뱀 독」為「蛇毒」，此處 KR 用漢字詞 사독）"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/1/dlg",
+        "batch": "20261210T032107-86a9b211",
+        "kr_sha": "516fb7a3f070eaa74ebd49ea4831675f9bb03a35e18e9d26cf6d830b27c783df",
+        "model": "claude-opus-5-5",
+        "note": "KR 句尾多一個半形空格，譯文未保留"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/2/dlg",
+        "batch": "20261210T032107-86a9b211",
+        "kr_sha": "56d4b2c623c39714556d64fb5a348b917e353a182294b69e057926680427b6cd",
+        "model": "claude-opus-5-5",
+        "note": "사환：依 JP 巳丸 譯「巳丸」"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/4/dlg",
+        "batch": "20261210T032107-86a9b211",
+        "kr_sha": "a9a30f65b961202e3927af5b2ec29430987e730e1eb00a326bb0db64779e5cba",
+        "model": "claude-opus-5-5",
+        "note": "사모：依 JP 巳矛 譯「巳矛」"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/6/dlg",
+        "batch": "20261210T032107-86a9b211",
+        "kr_sha": "25ea9ca78bdc246ced5e1e09226e0918ab1b398786eb33af03fbb63c859371fc",
+        "model": "claude-opus-5-5",
+        "note": "사사물(巳四勿)：KR 已附漢字，直接寫「巳四勿」"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Sinclair_Nightdrift_11018.json|/dataList/0/dlg",
+        "batch": "20261210T032201-f990f262",
+        "kr_sha": "1b3dcb25c806fb8e7836145003bc99e608b49edbf558f08fa3e0840206923ecd",
+        "model": "claude-opus-5-5",
+        "note": "人格 11018（醉掌之夜客）的辛克萊全程用老者的하오체／하게체，依 KR 語體與 JP 的老人語氣譯，自稱多用「老夫」，不照角色指引的敬語與「您」"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Sinclair_Nightdrift_11018.json|/dataList/1/dlg",
+        "batch": "20261210T032201-f990f262",
+        "kr_sha": "cb1a1804296986b61660c9ed969aa8697b65891d1f41f32139007f6cb39dd9fa",
+        "model": "claude-opus-5-5",
+        "note": "KR 句尾多一個半形空格，譯文未保留"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Sinclair_Nightdrift_11018.json|/dataList/4/dlg",
+        "batch": "20261210T032201-f990f262",
+        "kr_sha": "25957151c45ba7344fc6d0447b12d7bd1f722d8b039aa635c3790ab340b1283c",
+        "model": "claude-opus-5-5",
+        "note": "KR 句尾多一個半形空格，譯文未保留"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Sinclair_Nightdrift_11018.json|/dataList/7/dlg",
+        "batch": "20261210T032201-f990f262",
+        "kr_sha": "b4c71c78ca6b75ef2cd7d62dfcb5478d23d999e6718ece14d5249a7851094819",
+        "model": "claude-opus-5-5",
+        "note": "한 모금：此處是一般的「一口酒」，不是 names 的效果名稱「豪飲」"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Sinclair_Nightdrift_11018.json|/dataList/14/dlg",
+        "batch": "20261210T032253-8043143c",
+        "kr_sha": "d422d0d2b0686f79e70baa7f1f5b29c796e46505b37bb587ac42983032c12149",
+        "model": "claude-opus-5-5",
+        "note": "人格 11018（醉掌之夜客）的辛克萊用老者語體，依 KR 語體譯，不用「您」"
+      },
+      {
+        "key": "StoryData/P10516.json|/dataList/3/content",
+        "batch": "20261210T032312-e5086f6c",
+        "kr_sha": "48c39dd2b0e9ce6f7797e86517d4fdcb499f1a82c264fda556ea23f02af85856",
+        "model": "claude-opus-5-5",
+        "note": "이도(耳道)：KR 已附漢字，直接寫「耳道」"
+      },
+      {
+        "key": "StoryData/P10516.json|/dataList/8/content",
+        "batch": "20261210T032312-e5086f6c",
+        "kr_sha": "fd6e6f535ba1ba2f6c597faf76e21cdb7578cba5c007965c6237d556ef1615bf",
+        "model": "claude-opus-5-5",
+        "note": "충（EN Anamnaworm、JP 蟲）：譯「蟲」；單字詞無法登記 terms"
+      },
+      {
+        "key": "StoryData/P10516.json|/dataList/33/content",
+        "batch": "20261210T032312-e5086f6c",
+        "kr_sha": "fb60ce7b3da18b8bbf5f7d29e8f595016a84fad270b8110acdc6fb854edb6ad6",
+        "model": "claude-opus-5-5",
+        "note": "환：依前批 사환→巳丸，單用時譯「丸」"
+      },
+      {
+        "key": "StoryData/P10516.json|/dataList/35/content",
+        "batch": "20261210T032312-e5086f6c",
+        "kr_sha": "0f680bc094cde28156ff2f01e21cf4cd32aa70de5c864fb8a40c762ac9b3dad7",
+        "model": "claude-opus-5-5",
+        "note": "도련님 譯「少爺」，공자님 譯「公子」，以區分兩種稱呼"
+      },
+      {
+        "key": "StoryData/P10516.json|/dataList/56/content",
+        "batch": "20261210T032312-e5086f6c",
+        "kr_sha": "7cb6ad7931a7feff44ad5df62dda5bd9fd56284dcbae23970c2738f1cac09ef8",
+        "model": "claude-opus-5-5",
+        "note": "침하운림：依 JP 沈下雲林，臺灣用字寫「沉下雲林」"
+      },
+      {
+        "key": "StoryData/P10516.json|/dataList/73/content",
+        "batch": "20261210T032312-e5086f6c",
+        "kr_sha": "231fa1ca663985532097c25c9a88196cc5e8e68e37daf9767b1910670c02c896",
+        "model": "claude-opus-5-5",
+        "note": "KR 刻意用破碎的語序寫蟲裡的密令，譯文保留其語序"
+      },
+      {
+        "key": "StoryData/P10516.json|/dataList/102/content",
+        "batch": "20261210T032312-e5086f6c",
+        "kr_sha": "288b5c66c8d7a8d99e81f0c44e8a188dda6b78759f146cac59a25d38c4ce8896",
+        "model": "claude-opus-5-5",
+        "note": "우선(右旋)：KR 已附漢字，寫「向右旋轉」"
+      },
+      {
+        "key": "StoryData/P10516.json|/dataList/115/content",
+        "batch": "20261210T032312-e5086f6c",
+        "kr_sha": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
+        "model": "claude-opus-5-5",
+        "note": "與開頭「아니다→否。」對應，譯「然。」"
+      },
+      {
+        "key": "StoryData/P11018.json|/dataList/0/content",
+        "batch": "20261210T032518-68401208",
+        "kr_sha": "1ea2eecd1492df07277136abc6b57342362001af9f92da7fa8a29794fde1eee7",
+        "model": "claude-opus-5-5",
+        "note": "人格 11018（醉掌之夜客）的辛克萊全程用老者語體，依 KR 語體譯：台詞自稱「老夫」、旁白用「我」，不照角色指引的敬語"
+      },
+      {
+        "key": "StoryData/P11018.json|/dataList/7/content",
+        "batch": "20261210T032518-68401208",
+        "kr_sha": "215a68b4eb1d50410eadd44520166c8ee5e2bee8b45540c8bf74aaa411d76d43",
+        "model": "claude-opus-5-5",
+        "note": "비 오는 날：此處是一般的「下雨天」，不是 names 的名稱「雨日」"
+      },
+      {
+        "key": "StoryData/P11018.json|/dataList/41/title",
+        "batch": "20261210T032518-68401208",
+        "kr_sha": "6da90a2147810c44e59108566c7bdc0fd98f87729c870612e9a922380d8da186",
+        "model": "claude-opus-5-5",
+        "note": "홍원 가주：稱號欄位，依 story-labels 在組織與職稱間空格"
+      },
+      {
+        "key": "Passive_Ego.json|/dataList/97/name",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "5b3679937cacc8215b5f5d00b2ccff9267d9a4e5661650c6181374993c150773",
+        "model": "claude-opus-5-5",
+        "note": "KR 只在名稱後加上漢字 [泣淚]，照既有寫法只寫漢字名，沿用 prev_zh"
+      },
+      {
+        "key": "Passive_Ego.json|/dataList/128/summary",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "5a39e2bb447ba2701207f6703599fba43d6f8f571d57b01019abb3144d10869e",
+        "model": "claude-opus-5-5",
+        "note": "依 same_text 的既有寫法"
+      },
+      {
+        "key": "Passive_Ego.json|/dataList/130/desc",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "3a8edf45b84e064acff3404e3517474711866d5a78c3dc8053bbe54db37822da",
+        "model": "claude-opus-5-5",
+        "note": "시너지：暫譯「協同效果」，若既有 E.G.O 協同被動有固定譯法請統一"
+      },
+      {
+        "key": "Passives-BossRaid.json|/dataList/16/desc",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "9443c64f5fce6e5b884bf526f04ac2afb1d48cbe2454ac3e5c5617258e263a05",
+        "model": "claude-opus-5-5",
+        "note": "KR 把「10 이상이 되면」改成「10을 초과하면」；prev_zh 已寫「超過10次」，沿用 prev_zh"
+      },
+      {
+        "key": "Passives-BossRaid.json|/dataList/22/desc",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "545a8ad96f7b1a60d239589486b31138fb39ccfc287db3b96b4a7461abc1fc1b",
+        "model": "claude-opus-5-5",
+        "note": "KR 只把「10 이상이 되면」改成「10을 초과하면」：第 1 行「不低於10次」改為「超過10次」，其餘沿用調整譯文（含既有的 <noparse>）"
+      },
+      {
+        "key": "Passives.json|/dataList/404/name",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "012a902128f65ede41e8e5f1cdd4b56904f2cfbcd7582233c85b4a51a261411d",
+        "model": "claude-opus-5-5",
+        "note": "KR 只在名稱後加上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Passives.json|/dataList/405/name",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "daae749b90c12e31b8621c4b6eda5b27a63beae4a4427f1654f2ba52fd8acc70",
+        "model": "claude-opus-5-5",
+        "note": "KR 只在名稱後加上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Passives.json|/dataList/437/name",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "5634c0e562fecb24938336cf6b077788d05f801f17fbac10207e369f345798cb",
+        "model": "claude-opus-5-5",
+        "note": "KR 只在名稱後加上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Passives.json|/dataList/443/name",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "b6143a0f3e6252fe7cad840b04c56eea62d574935171a87926b1000648c144dd",
+        "model": "claude-opus-5-5",
+        "note": "KR 只在名稱後加上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Passives.json|/dataList/473/name",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "6c4fcbfd31c00acedb4238d6c08212763725bba0d282792e4501e2196aa9301f",
+        "model": "claude-opus-5-5",
+        "note": "KR 只在名稱後加上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Passives.json|/dataList/664/name",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "99eae8fa4a7346acd28bd2c086c33c2436d5be3cff950516d8992d1de8ac88b5",
+        "model": "claude-opus-5-5",
+        "note": "취수：與「취수야객→醉掌之夜客」一致譯「醉掌」"
+      },
+      {
+        "key": "Passives_Assist.json|/dataList/0/desc",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "c25a2358eb44f195adea7ba4c553a74a24fcb7f134de0d95bb46b787c3bf442f",
+        "model": "claude-opus-5-5",
+        "note": "KR 新增「(턴당 2회)」，其餘沿用 prev_zh"
+      },
+      {
+        "key": "Passives_Assist.json|/dataList/1/desc",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "a4341348b4b685eda52b54f53e3692c93601e8492f5670a25f186cbc25e2fdc3",
+        "model": "claude-opus-5-5",
+        "note": "KR 把「혹은」改成「과」；prev_zh 已寫「與」，沿用 prev_zh"
+      },
+      {
+        "key": "Personalities.json|/dataList/199/desc",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "72b0825f47f698a33049c38afe1f033233972959bf7fab54b4aa32badf8cb2ed",
+        "model": "claude-opus-5-5",
+        "note": "人格序數寫法若既有譯文不同（如「第16個」），請統一"
+      },
+      {
+        "key": "Personalities.json|/dataList/201/skinItemTitle",
+        "batch": "20261210T032620-74714ab7",
+        "kr_sha": "bfe90cbbd44f4094433266253da44fd3bb41988a4f09eb3cffdf249e7615d692",
+        "model": "claude-opus-5-5",
+        "note": "외형 투영：暫譯「外觀投影」，若既有造型道具名稱有固定譯法請統一"
+      },
+      {
+        "key": "Skills_Assist-Cultivation.json|/dataList/1/levelList/0/desc",
+        "batch": "20261210T032759-8f2018a4",
+        "kr_sha": "0f0b859c36da7975cc3907f9e72da64be8f7191157764a3e44577177f9de773c",
+        "model": "claude-opus-5-5",
+        "note": "KR 第 2 行「기본 위력」改為「코인 위력」，只改該處為「硬幣威力」，其餘沿用 prev_zh"
+      },
+      {
+        "key": "Skills_Ego_Personality-06.json|/dataList/8/levelList/0/name",
+        "batch": "20261210T032759-8f2018a4",
+        "kr_sha": "5d2b98ed2879c0e62eb6e7a4fb62f335b82cde8e9eed883282a27b8de2f2ec02",
+        "model": "claude-opus-5-5",
+        "note": "KR 只補上完整漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Skills_Ego_Personality-06.json|/dataList/9/levelList/0/name",
+        "batch": "20261210T032759-8f2018a4",
+        "kr_sha": "3cb019d60960ce253aa22549c33d933282ebb1dec77d15aceb0a210e599f9e92",
+        "model": "claude-opus-5-5",
+        "note": "KR 只補上完整漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Skills_personality-01.json|/dataList/38/levelList/0/name",
+        "batch": "20261210T032759-8f2018a4",
+        "kr_sha": "44e5ebef88cb8d32c0d3e285015fb564a944001a0c39d69e51fae0c721d8c02e",
+        "model": "claude-opus-5-5",
+        "note": "선봉주파：KR 只補上漢字 [先鋒走破]，依規則沿用 prev_zh「衝鋒陷陣」；若要改成照漢字的「先鋒走破」請人決定"
+      },
+      {
+        "key": "Skills_personality-02.json|/dataList/25/levelList/0/name",
+        "batch": "20261210T032759-8f2018a4",
+        "kr_sha": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
+        "model": "claude-opus-5-5",
+        "note": "KR 只補上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Skills_personality-02.json|/dataList/29/levelList/0/name",
+        "batch": "20261210T032759-8f2018a4",
+        "kr_sha": "c936f81894f04907163a648fbdd136e1a6e14bb3db1046a37d95834d177ef2d5",
+        "model": "claude-opus-5-5",
+        "note": "흑수 묘 오의 - 운해현현：KR 只補上漢字，沿用 prev_zh「黑獸 - 卯 奧義 雲解顯現」；names 寫「黑獸 卯 奧義 - 雲解顯現」（與 KR、JP 的「-」位置一致），由人決定是否統一"
+      },
+      {
+        "key": "Skills_personality-02.json|/dataList/30/levelList/0/name",
+        "batch": "20261210T032759-8f2018a4",
+        "kr_sha": "b92e82dad6803c72a587b4783c670310d6c113a9bfaf29ec13904892ff766851",
+        "model": "claude-opus-5-5",
+        "note": "KR 只補上漢字 [超速護衛]，沿用 prev_zh"
+      },
+      {
+        "key": "Skills_personality-03.json|/dataList/36/levelList/0/name",
+        "batch": "20261210T032759-8f2018a4",
+        "kr_sha": "226632ef99ff006f0dbc6f1a6c8a2f0dad3387c92393ba4dbc9c4ec22476e31a",
+        "model": "claude-opus-5-5",
+        "note": "KR 只補上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Skills_personality-03.json|/dataList/37/levelList/0/name",
+        "batch": "20261210T032759-8f2018a4",
+        "kr_sha": "86f6a8bce676bb2124f266316a65ec1780576b48d694610c7ec4489f7716b304",
+        "model": "claude-opus-5-5",
+        "note": "KR 只補上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Skills_personality-04.json|/dataList/25/levelList/0/name",
+        "batch": "20261210T032759-8f2018a4",
+        "kr_sha": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
+        "model": "claude-opus-5-5",
+        "note": "KR 只補上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Skills_personality-05.json|/dataList/39/levelList/0/name",
+        "batch": "20261210T032759-8f2018a4",
+        "kr_sha": "14e1afcd6298023428bcb4d53d61c40a9e0120bb7956fb5d08f7e5e7e63e03d6",
+        "model": "claude-opus-5-5",
+        "note": "사모：此處是技能名「巳募」（KR 附漢字），不是武器「巳矛」"
+      },
+      {
+        "key": "Skills_personality-05.json|/dataList/42/levelList/0/name",
+        "batch": "20261210T032912-de081187",
+        "kr_sha": "2cb4274ccf9d1121ac86f7775f3557b3e2bbb89078a7a38d6f9ebcd5e43fa944",
+        "model": "claude-opus-5-5",
+        "note": "반축[反蹴]：既有技能名（Skills_personality-09 #25）寫「返蹴」，照既有寫法統一；KR、JP 漢字為「反蹴」"
+      },
+      {
+        "key": "Skills_personality-09.json|/dataList/22/levelList/0/name",
+        "batch": "20261210T032912-de081187",
+        "kr_sha": "24b74f676b7f9bc8bb08c95ebac17c6263332f4b74683d86739fd24fb2874280",
+        "model": "claude-opus-5-5",
+        "note": "KR 只補上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Skills_personality-09.json|/dataList/24/levelList/0/name",
+        "batch": "20261210T032912-de081187",
+        "kr_sha": "6dfddbe91391b7b08413bd62e71c69701f580693c212278e5dd5e58ce9560d1c",
+        "model": "claude-opus-5-5",
+        "note": "KR 只補上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Skills_personality-09.json|/dataList/25/levelList/0/name",
+        "batch": "20261210T032912-de081187",
+        "kr_sha": "2cb4274ccf9d1121ac86f7775f3557b3e2bbb89078a7a38d6f9ebcd5e43fa944",
+        "model": "claude-opus-5-5",
+        "note": "반축：KR 只補上漢字 [反蹴]，沿用 prev_zh「返蹴」"
+      },
+      {
+        "key": "Skills_personality-10.json|/dataList/59/levelList/0/name",
+        "batch": "20261210T032912-de081187",
+        "kr_sha": "b57303d825fce8f13ef0ac513f215bb3ea3d112bb68443d900f4d3bddfe5a567",
+        "model": "claude-opus-5-5",
+        "note": "취[取]：KR 的「취」兼有「醉」的諧音（EN Drunklaim），技能名欄位依 KR 附的漢字只寫「取」"
+      },
+      {
+        "key": "Skills_personality-10.json|/dataList/63/levelList/0/coinlist/2/coindescs/3/desc",
+        "batch": "20261210T033023-6c401b2a",
+        "kr_sha": "1258a58dc8c295e7fc06534a58c882d686cf8889bc4872a72c52f6f7cf25606f",
+        "model": "claude-opus-5-5",
+        "note": "same_text 寫「對目標施加」，依 skill-text 指引改寫為「使目標獲得」"
+      },
+      {
+        "key": "Skills_personality-11.json|/dataList/28/levelList/0/name",
+        "batch": "20261210T033023-6c401b2a",
+        "kr_sha": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
+        "model": "claude-opus-5-5",
+        "note": "KR 只補上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Skills_personality-11.json|/dataList/29/levelList/0/name",
+        "batch": "20261210T033023-6c401b2a",
+        "kr_sha": "94c362e30342f2ac274f44ea134b7aadf6cbce6ae387ffb392af322af5d8bcab",
+        "model": "claude-opus-5-5",
+        "note": "KR 只補上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Skills_personality-11.json|/dataList/30/levelList/0/name",
+        "batch": "20261210T033023-6c401b2a",
+        "kr_sha": "149cb2d2cedff80759ed74d773a31e171a545e8e8fc78daa6ddc2a51392a2569",
+        "model": "claude-opus-5-5",
+        "note": "KR 只補上漢字，沿用 prev_zh"
+      },
+      {
+        "key": "Skills_personality-12.json|/dataList/26/levelList/0/name",
+        "batch": "20261210T033023-6c401b2a",
+        "kr_sha": "d9582c4f17b7191fc4b30f154dca6fc85653659268f99f41a1017af9588243c7",
+        "model": "claude-opus-5-5",
+        "note": "절사완철：KR 只補上漢字 [絶巳捥徹]，沿用 prev_zh「絕巳臂穿」"
+      },
+      {
+        "key": "Skills_personality-12.json|/dataList/27/levelList/0/name",
+        "batch": "20261210T033023-6c401b2a",
+        "kr_sha": "2cb4274ccf9d1121ac86f7775f3557b3e2bbb89078a7a38d6f9ebcd5e43fa944",
+        "model": "claude-opus-5-5",
+        "note": "반축：KR 只補上漢字 [反蹴]，沿用 prev_zh「返蹴」"
+      },
+      {
+        "key": "Passives_Abnormality-a1c9p1.json|/dataList/29/desc",
+        "batch": "20261210T033127-bf103916",
+        "kr_sha": "d403dd995ece59710423ff51b607a3e234a95a9489db9e2e5b17447137471fca",
+        "model": "claude-opus-5-5",
+        "note": "KR 把「턴이 종료되고 패턴이 변경됨」改成「다음 턴에 패턴이 변경됨」：只把調整譯文的「強制結束回合並且改變行動型態」改為「下回合改變行動型態」，其餘沿用"
+      },
+      {
+        "key": "Passives_Abnormality-a1c9p3.json|/dataList/2/desc",
+        "batch": "20261210T033127-bf103916",
+        "kr_sha": "583f3df4f1b0437d06e659ab76febcceaa45f325f33d0e04b799001e9805eed6",
+        "model": "claude-opus-5-5",
+        "note": "KR 變動：「공격 종료 시」→「코인 종료 시」、(턴당 1회)→(턴당 2회)，只改這兩處"
+      },
+      {
+        "key": "Passives_Abnormality-a1c9p3.json|/dataList/3/desc",
+        "batch": "20261210T033127-bf103916",
+        "kr_sha": "6bbee78bfdfa52e871eeda49d937e97b4f997384fb56138c9c8fb7f76ea52d03",
+        "model": "claude-opus-5-5",
+        "note": "KR 新增第 2 行，第 1 行沿用 prev_zh"
+      },
+      {
+        "key": "Passives_Abnormality-a1c9p3.json|/dataList/11/desc",
+        "batch": "20261210T033127-bf103916",
+        "kr_sha": "91345ff9aa69dbcdffa9245b2ed3ff4ee3697baa43db9c4a4d16b6ac647ab29b",
+        "model": "claude-opus-5-5",
+        "note": "KR 刪除「약지 아비와 약지 제자의 정신력 10 감소」一行，其餘沿用 prev_zh"
+      },
+      {
+        "key": "Passives_Abnormality-a1c9p3.json|/dataList/12/desc",
+        "batch": "20261210T033127-bf103916",
+        "kr_sha": "da1742447a1ac5481384d09185a765c014c8e3fb340fed39bdb51a8090ba81a8",
+        "model": "claude-opus-5-5",
+        "note": "KR 由 2배 改為 3배，「加倍」改為「變為3倍」"
+      },
+      {
+        "key": "Passives_Abnormality-a1c9p3.json|/dataList/14/desc",
+        "batch": "20261210T033127-bf103916",
+        "kr_sha": "180c3ffbd1eb2ca98f24f2cb47251204cf763cbf052ce54d12a16b1c5b31504e",
+        "model": "claude-opus-5-5",
+        "note": "KR 新增「코인 종료 시」，補上「硬幣結束時」，其餘沿用 prev_zh"
+      },
+      {
+        "key": "Passives_Abnormality-a1c9p3.json|/dataList/44/desc",
+        "batch": "20261210T033127-bf103916",
+        "kr_sha": "b91787400afd453b4a4c7e14f811a1ea1d3be781e9d07aed5a38d9bd89ebe2f2",
+        "model": "claude-opus-5-5",
+        "note": "KR 變動：「공격 종료 시」→「코인 종료 시」、(턴당 1회)→(턴당 2회)，只改這兩處"
+      },
+      {
+        "key": "Passives_Abnormality-cultivation.json|/dataList/2/desc",
+        "batch": "20261210T033127-bf103916",
+        "kr_sha": "f0588a8d8fdf61a41a39f6af54c99334fe5f16c4878de99b2ea7c43afa89ee3a",
+        "model": "claude-opus-5-5",
+        "note": "KR 刪除「다음 턴에」，相應刪去「在下回合」，其餘沿用 prev_zh"
+      },
+      {
+        "key": "Passives_Abnormality-mr8.json|/dataList/17/desc",
+        "batch": "20261210T033127-bf103916",
+        "kr_sha": "cdd7443b34d698575c1ca2de19f89f94279f3e900910d93db7655beeee580453",
+        "model": "claude-opus-5-5",
+        "note": "清單符號「•」比照 `·` 寫「．」"
+      },
+      {
+        "key": "Passives_Abnormality-mr8.json|/dataList/26/name",
+        "batch": "20261210T033127-bf103916",
+        "kr_sha": "b68834a0b4f169d97c8d52810fd9a49131da76112a1368c53a476cf5045f2267",
+        "model": "claude-opus-5-5",
+        "note": "더럽혀진 몸：names 寫「汙穢之驅」，「驅」應是「軀」的錯字，改寫「汙穢之軀」；請人確認並修正既有單位"
+      },
+      {
+        "key": "Passives_Abnormality-twth.json|/dataList/9/desc",
+        "batch": "20261210T033244-001fe20a",
+        "kr_sha": "3e2ab70547a065bb410b6aefcd26e2c9df8ff11de7a5d6e2993e0a831d41b8a9",
+        "model": "claude-opus-5-5",
+        "note": "KR「10 이상이 되면」改為「10을 초과하면」，只把「不低於10次」改為「超過10次」"
+      },
+      {
+        "key": "Passives_Abnormality.json|/dataList/72/desc",
+        "batch": "20261210T033244-001fe20a",
+        "kr_sha": "0121f45fa96e9e574c8ee0570ab61c19e269eb95a7871e2763f99c5d22a4742e",
+        "model": "claude-opus-5-5",
+        "note": "KR 第 2 行加上「다음 턴에」，補上「下回合」，其餘沿用 prev_zh（含名稱後的空格）"
+      },
+      {
+        "key": "Passives_Abnormality_Refraction2.json|/dataList/6/desc",
+        "batch": "20261210T033244-001fe20a",
+        "kr_sha": "11346646a17e2789eb26a8a323f24a76d7d2790dedd82ac305ca241ae1f1b0da",
+        "model": "claude-opus-5-5",
+        "note": "KR 把後兩行合為一行並加上「다음 턴에」，依新 KR 合併，措辭沿用 prev_zh"
+      },
+      {
+        "key": "Passives_Abnormality_Refraction2BokGak.json|/dataList/16/desc",
+        "batch": "20261210T033244-001fe20a",
+        "kr_sha": "c0d647362e62f875da1f57ddf0e321a329001b6477be6c005b7592e2fcc68b18",
+        "model": "claude-opus-5-5",
+        "note": "KR 加上「다음 턴에」，補上「下回合」，其餘沿用 prev_zh"
+      },
+      {
+        "key": "Passives_Abnormality_Refraction2BokGak.json|/dataList/44/desc",
+        "batch": "20261210T033244-001fe20a",
+        "kr_sha": "5ac744d596c0e46ccedb1e7b7f10609c7c5d7fbee55a274fe8648a353dce3ff1",
+        "model": "claude-opus-5-5",
+        "note": "KR「턴이 종료되고」改為「다음 턴에」：只把「結束該回合並改變」改為「於下回合改變」，其餘沿用調整譯文"
+      },
+      {
+        "key": "Passives_Abnormality_Refraction6.json|/dataList/49/desc",
+        "batch": "20261210T033244-001fe20a",
+        "kr_sha": "4d38831a80a50affe2470b43f6d9faec0b1d4f0d23dd3fa2ef4265b02f5d990c",
+        "model": "claude-opus-5-5",
+        "note": "KR 新增「스킬당 1회」，其餘沿用 prev_zh"
+      },
+      {
+        "key": "Passives_Enemy-cultivation.json|/dataList/6/desc",
+        "batch": "20261210T033244-001fe20a",
+        "kr_sha": "e3456dc723a537c6db0429535e62c99a75d091aeb78a613ff24dc79e5a1a3412",
+        "model": "claude-opus-5-5",
+        "note": "KR 新增第 2 段，第 1 段沿用 prev_zh"
+      },
+      {
+        "key": "Passives_Enemy-cultivation.json|/dataList/7/desc",
+        "batch": "20261210T033244-001fe20a",
+        "kr_sha": "36b754468601a2bbec3e092efc664a1d445d7f8e03a6d58892f74f92999f16b0",
+        "model": "claude-opus-5-5",
+        "note": "KR 新增第 1 段，第 2 段沿用 prev_zh（含結尾空格）"
+      },
+      {
+        "key": "Passives_Enemy-schema.json|/dataList/5/desc",
+        "batch": "20261210T033244-001fe20a",
+        "kr_sha": "f51a37a80979a36b40b3eee022dfe3521207353776e6a0b70e960fe28c13f992",
+        "model": "claude-opus-5-5",
+        "note": "KR 新增「(턴당 1회)」，其餘沿用 prev_zh"
+      },
+      {
+        "key": "Skills_Abnormality-cultivation.json|/dataList/6/levelList/0/desc",
+        "batch": "20261210T033244-001fe20a",
+        "kr_sha": "fcc5ef0545bc11b3a8d89ff3fbe0c47205e6f3c07b420420f1bcee040dbe9e44",
+        "model": "claude-opus-5-5",
+        "note": "KR 新增第 3 行，其餘沿用 prev_zh"
+      },
+      {
+        "key": "Skills_Enemy-cultivation.json|/dataList/2/levelList/0/coinlist/0/coindescs/3/desc",
+        "batch": "20261210T033349-fcccd29b",
+        "kr_sha": "81570a429a9f0a5b932cd6a94cb705523ce3c4f6f7853b2ed48b1fd8e5b8b4de",
+        "model": "claude-opus-5-5",
+        "note": "KR 刪除「다음 턴에」，相應刪去「下回合」；與 same_text 一致"
+      },
+      {
+        "key": "Skills_Enemy-cultivation.json|/dataList/6/levelList/0/coinlist/0/coindescs/1/desc",
+        "batch": "20261210T033349-fcccd29b",
+        "kr_sha": "91719c9ec61ee00db04c8183dbfb5a1914cbafc34c009d6f91cbfef14680b5a0",
+        "model": "claude-opus-5-5",
+        "note": "KR 刪除「다음 턴에」，相應刪去「下回合」"
+      },
+      {
+        "key": "Skills_Enemy-cultivation.json|/dataList/9/levelList/0/desc",
+        "batch": "20261210T033349-fcccd29b",
+        "kr_sha": "c55f52f0355b36bb535a78e9ea6e5fd5656ec32700d6c18662cffd80ad40e90e",
+        "model": "claude-opus-5-5",
+        "note": "KR「2 이하」改為「1 이하」，只改該數字，其餘沿用 prev_zh"
+      },
+      {
+        "key": "Skills_Enemy-cultivation.json|/dataList/10/levelList/0/coinlist/0/coindescs/1/desc",
+        "batch": "20261210T033349-fcccd29b",
+        "kr_sha": "b4fd1b001be24eb7e2b22f5fc32b8e33b7982edabe289ce6ea3cea3a9a87e967",
+        "model": "claude-opus-5-5",
+        "note": "KR 由「[SnakeStance]당」改為「[SnakeStance]이 있으면」並刪除「(턴 당 1회)」，依新 KR 改寫"
+      },
+      {
+        "key": "UnitKeyword-a1c9p3.json|/dataList/11/content",
+        "batch": "20261210T033427-b89c5b90",
+        "kr_sha": "0c8600381081cd0aa5b015beeac3f20a9e2cc47a2340512da5ed7375706d7289",
+        "model": "claude-opus-5-5",
+        "note": "KR 只改顏色代碼，沿用 prev_zh 文字"
+      },
+      {
+        "key": "UnitKeyword-a1c9p3.json|/dataList/12/content",
+        "batch": "20261210T033427-b89c5b90",
+        "kr_sha": "1bed77bcfbb5489c3b49e6381764260d31d698c86db44f6741a152db15ef50c2",
+        "model": "claude-opus-5-5",
+        "note": "KR 只改顏色代碼，沿用 prev_zh 文字"
+      },
+      {
+        "key": "UnitKeyword-a1c9p3.json|/dataList/15/content",
+        "batch": "20261210T033427-b89c5b90",
+        "kr_sha": "dcb8a574c0c601dc423509b678eabb1b91d1551d779ffd1533825fe9b8ff06c7",
+        "model": "claude-opus-5-5",
+        "note": "KR 改顏色代碼並把第二個 <s> 修正為 </s>，照改；文字沿用 prev_zh"
+      },
+      {
+        "key": "UnitKeyword-a1c9p3.json|/dataList/16/content",
+        "batch": "20261210T033427-b89c5b90",
+        "kr_sha": "1cbe9234928adca6ada8b32ee6cadba8986d4aac01d63ef4a25c895712b963e3",
+        "model": "claude-opus-5-5",
+        "note": "KR 改顏色代碼並把第二個 <s> 修正為 </s>，照改；文字沿用 prev_zh"
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/58/content",
+        "batch": "20261210T033427-b89c5b90",
+        "kr_sha": "76ba8c28d4aa2d0b2dbe85a5f6ea27bf4ddef954da9791113fcb14e1f52f8050",
+        "model": "claude-opus-5-5",
+        "note": "KR 只改顏色代碼，沿用 prev_zh 文字"
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/62/content",
+        "batch": "20261210T033427-b89c5b90",
+        "kr_sha": "b09f0f2a284c7567269e792b3133986870ac4b1a72ee225cde69e803cbbe8ff0",
+        "model": "claude-opus-5-5",
+        "note": "KR 只改顏色代碼，沿用 prev_zh 文字"
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/75/content",
+        "batch": "20261210T033427-b89c5b90",
+        "kr_sha": "0a4c5742087ba07a6888649a77c424e3613c0d5fe158758ff28ba589aa9ea361",
+        "model": "claude-opus-5-5",
+        "note": "KR 加上顏色標籤，文字沿用 prev_zh"
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/76/content",
+        "batch": "20261210T033427-b89c5b90",
+        "kr_sha": "6aa2c8707da2d094170f8b284b065ce4e6d9c4059de1b221d7a2c8bdbfe05d1d",
+        "model": "claude-opus-5-5",
+        "note": "KR 加上顏色標籤，文字沿用 prev_zh"
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/77/content",
+        "batch": "20261210T033427-b89c5b90",
+        "kr_sha": "dbfd94fa35c4bfca075df30de4f8e1bf93d30cffc4d8017d5bb14a5307146dc3",
+        "model": "claude-opus-5-5",
+        "note": "KR 加上顏色標籤，文字沿用 prev_zh"
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/80/content",
+        "batch": "20261210T033427-b89c5b90",
+        "kr_sha": "b8d35920d75bd0fc1fe2316c3f5c83518087e67961ef1a770335c2b07d6d949d",
+        "model": "claude-opus-5-5",
+        "note": "KR 只改顏色代碼，沿用 prev_zh 文字"
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/81/content",
+        "batch": "20261210T033427-b89c5b90",
+        "kr_sha": "9c64ef040f8f318ba728cecbec748e53546a41123034c7422ce21ee8c1e5fd8c",
+        "model": "claude-opus-5-5",
+        "note": "KR 只改顏色代碼，沿用 prev_zh 文字"
+      },
+      {
+        "key": "AbEvents-cultivation-re.json|/dataList/1/failureDesc/0",
+        "batch": "20261210T033458-4c2f34df",
+        "kr_sha": "1797499f5a9684ca690f1c73683af0c798fa8dff5722d1531b093f6b6c0a1b87",
+        "model": "claude-opus-5-5",
+        "note": "난향오：依 JP 暖香塢 譯「暖香塢」"
+      },
+      {
+        "key": "AbEvents-cultivation-re.json|/dataList/2/title",
+        "batch": "20261210T033458-4c2f34df",
+        "kr_sha": "a65af0fbf09d9bad2570922b86926ba91ec2c88b418833bfbfb37f7701dcc9f9",
+        "model": "claude-opus-5-5",
+        "note": "흑수 오：KR 沒有「-」，照 KR 寫「黑獸 午」（names 的「흑수 - 오」為「黑獸 - 午」）"
+      },
+      {
+        "key": "StoryTheaterDanteNoteDetail_14.json|/dataList/0/desc",
+        "batch": "20261210T033603-254cede8",
+        "kr_sha": "6b13270bd4020a1bce8be28dec4975a6b1878e11315cc21984df0dac9bc72aa3",
+        "model": "claude-opus-5-5",
+        "note": "자살 자판기：names 的 zh 為「自動販賣機」（2 單位），但那會丟掉「自殺」，改用 others 的「自殺販賣機」（JP 自殺自販機、EN Suicide Vending Machine）；시지프형 寫「薛西弗斯刑」，依 guides/characters/n-corp-court.md 範例"
+      },
+      {
+        "key": "StoryTheaterDanteNoteDetail_14.json|/dataList/1/desc",
+        "batch": "20261210T033603-254cede8",
+        "kr_sha": "ee979d25d753684e96d2829a8ed55565e93441b177079b5934f3f69f2368db3d",
+        "model": "claude-opus-5-5",
+        "note": "경험 통조림：寫「經驗罐頭」，依 guides/characters/n-corp-fixing-team.md 範例"
+      },
+      {
+        "key": "StoryTheaterDanteNoteDetail_14.json|/dataList/4/desc",
+        "batch": "20261210T033603-254cede8",
+        "kr_sha": "57ce72a023d1cdd56a1d802b9457ecc0be5969e520c445399e2c1d2402f98b97",
+        "model": "claude-opus-5-5",
+        "note": "자살 자판기：寫「自殺販賣機」，理由同 /dataList/0/desc"
+      },
+      {
+        "key": "StoryTheaterDanteNoteDetail_14.json|/dataList/6/desc",
+        "batch": "20261210T033603-254cede8",
+        "kr_sha": "3795a7195e8471974fea6b669c81b13c762972ae5c2cd3e3bb256eff3c8748b7",
+        "model": "claude-opus-5-5",
+        "note": "샘터：寫「泉」，依 guides/npcs.yaml 的說明；KR 沒有引號，第一次出現加「」標出名稱。3개월 寫「三個月」"
+      },
+      {
+        "key": "StoryTheaterDanteNoteDetail_14.json|/dataList/7/desc",
+        "batch": "20261210T033603-254cede8",
+        "kr_sha": "b14c415474e87478083bb6cfa97e516bedf6746f0099be7cbca880bd0c2b83c5",
+        "model": "claude-opus-5-5",
+        "note": "미아보호소：依詞彙表「미아 보호소」寫「走失兒童保護中心」"
+      },
+      {
+        "key": "StoryTheaterDanteNote_14.json|/dataList/1/content",
+        "batch": "20261210T033603-254cede8",
+        "kr_sha": "5755c985ae2f16ea334036baf7854c3f2398041eb901469b626904883416c9aa",
+        "model": "claude-opus-5-5",
+        "note": "자살자판기：寫「自殺販賣機」，理由同 StoryTheaterDanteNoteDetail_14 /dataList/0/desc 的 자살 자판기"
+      },
+      {
+        "key": "ActionEvents-cultivation-re.json|/dataList/0/desc",
+        "batch": "20261210T033722-ac21113a",
+        "kr_sha": "6767e7113a45229de82b05c9898d4981f12dbdf9ba0e051e5aace05cdfc56996",
+        "model": "claude-opus-5-5",
+        "note": "전.연.：良秀式縮略語（전연령＝全年齡），依 guides/characters/ryoshu.md 寫「全．年」"
+      },
+      {
+        "key": "ActionEvents-cultivation-re.json|/dataList/0/options/0/messageDesc",
+        "batch": "20261210T033722-ac21113a",
+        "kr_sha": "1104864108173d63daa7f50aeb9cf3f6bf31f9c2b82c3b583c776476d258a74e",
+        "model": "claude-opus-5-5",
+        "note": "유리 판정：依 rules/adjustments 既有寫法「優勢判定」"
+      },
+      {
+        "key": "ActionEvents-cultivation-re.json|/dataList/2/name",
+        "batch": "20261210T033722-ac21113a",
+        "kr_sha": "a65af0fbf09d9bad2570922b86926ba91ec2c88b418833bfbfb37f7701dcc9f9",
+        "model": "claude-opus-5-5",
+        "note": "흑수 오：KR 這裡沒有「-」，照 KR 寫「黑獸 午」（names 的「흑수 - 오」寫「黑獸 - 午」；JP 也寫「黒獣 午」）"
+      },
+      {
+        "key": "ActionEvents-cultivation-re.json|/dataList/2/desc",
+        "batch": "20261210T033722-ac21113a",
+        "kr_sha": "66f810989e7692bb384c4f954be9e9eae9e0609adbb0c6fda5b13f196b9bf7e7",
+        "model": "claude-opus-5-5",
+        "note": "주살 독：寫「咒殺毒」（JP 呪殺毒）"
+      },
+      {
+        "key": "ActionEvents-cultivation-re.json|/dataList/3/name",
+        "batch": "20261210T033722-ac21113a",
+        "kr_sha": "474ea3fa2bdbd6dab14c5be4b1c36b138c168af2eaef19624c53cbbf6a9679be",
+        "model": "claude-opus-5-5",
+        "note": "흑수 사：KR 這裡沒有「-」，照 KR 寫「黑獸 巳」（JP 也寫「黒獣 巳」）"
+      },
+      {
+        "key": "ActionEvents-cultivation-re.json|/dataList/3/desc",
+        "batch": "20261210T033722-ac21113a",
+        "kr_sha": "b43809e1450c66602867e7a659ae333a30f806f8937ff97565735290d4e4cfc2",
+        "model": "claude-opus-5-5",
+        "note": "환：寫「丸」（JP 丸、EN Bolus）"
+      },
+      {
+        "key": "EGOgift_MirrorDungeon_8.json|/dataList/12/desc",
+        "batch": "20261210T033722-ac21113a",
+        "kr_sha": "5ff7fa86b4d6ca1619e47a1b20b51c5e3e757b40109b9b0cefc520db76506b00",
+        "model": "claude-opus-5-5",
+        "note": "<noparse>：KR 包住關鍵字「피해량 증가」，中文寫成一般敘述「造成的傷害增加」，仍照 KR 包住以保留標籤數量；[편성 순서 1번 인격 전용 효과] 的方括號照 korean-brackets.md 保留；흐트러짐 寫「混亂」"
+      },
+      {
+        "key": "EGOgift_MirrorDungeon_8.json|/dataList/13/desc",
+        "batch": "20261210T033919-472d6e7a",
+        "kr_sha": "3c40865a22dcfa4ffba8554cecd90c85624853b3a8be2cae2d44da29a8621f16",
+        "model": "claude-opus-5-5",
+        "note": "파괴된 파괴 불가 코인：照詞彙表「無法被破壞的硬幣」，寫「被破壞的無法被破壞的硬幣」（EN Cracked Unbreakable Coin），字面重複但保留詞彙表譯名"
+      },
+      {
+        "key": "EGOgift_cultivation-BokGak.json|/dataList/1/desc",
+        "batch": "20261210T033919-472d6e7a",
+        "kr_sha": "534ae111c01c18959abadb26bf53a88335c57ddeb2db3ad45842c5152e9ed61d",
+        "model": "claude-opus-5-5",
+        "note": "적격 - 시[始]：names 的「赤擊 - 始」（EN 也附 [始]，但 names 的 zh 沒有），照 names 寫；KR 的 <noparse>버림</noparse> 照樣包住「捨去」以保留標籤數量"
+      },
+      {
+        "key": "EGOgift_cultivation-BokGak.json|/dataList/2/desc",
+        "batch": "20261210T033919-472d6e7a",
+        "kr_sha": "8e1ab71b469ff980e2b8fc59376e06e5752bce62d5cc9fd0b74803cd7ef7bfec",
+        "model": "claude-opus-5-5",
+        "note": "선봉주파：依既有技能名稱譯文「衝鋒陷陣」（Skills_personality-01 /dataList/38）；흑풍마각월참 依既有「黑風馬腳月斬」"
+      },
+      {
+        "key": "EGOgift_cultivation-BokGak.json|/dataList/3/desc",
+        "batch": "20261210T034115-d593558c",
+        "kr_sha": "bc536d72fda6b2f8ac6a4417ab5c4dc5142a71e50d4e342d0f605fa372594349",
+        "model": "claude-opus-5-5",
+        "note": "技能名稱依既有譯文：절명사난 絕命巳亂、절사완철 絕巳臂穿、절사교살 絕巳絞殺、패사절명사난 伯巳絕命巳亂；KR 的 <noparse>버림</noparse> 照樣包住「捨去」"
+      },
+      {
+        "key": "EGOgift_cultivation-BokGak.json|/dataList/5/desc",
+        "batch": "20261210T034115-d593558c",
+        "kr_sha": "9a898dfef7732955108943d4be4977a9b31d2609dbf34f22aa2cab88c5e7eb6b",
+        "model": "claude-opus-5-5",
+        "note": "죄악 내성：依 names 寫「罪孽抵抗」"
+      },
+      {
+        "key": "EGOgift_cultivation.json|/dataList/2/desc",
+        "batch": "20261210T034115-d593558c",
+        "kr_sha": "bf2ec8c3aec2a981917b9d47a9a648f1a77b4b4e36596f68ac7426c8feadc881",
+        "model": "claude-opus-5-5",
+        "note": "KR 沒變的部分沿用 prev_zh；只翻新增的 [홍원 군주 홍루 전용 효과] 段落"
+      },
+      {
+        "key": "EGOgift_cultivation.json|/dataList/6/desc",
+        "batch": "20261210T034115-d593558c",
+        "kr_sha": "a02a8e070571ae1a3a530a01a3e0cf5f23af6fda594f350e6b43fcfc58699343",
+        "model": "claude-opus-5-5",
+        "note": "KR 沒變的部分沿用 prev_zh；只翻新增的 [가주 후보 이스마엘 인격 전용 효과] 段落"
+      },
+      {
+        "key": "MirrorDungeonTheme-1.json|/dataList/127/name",
+        "batch": "20261210T034115-d593558c",
+        "kr_sha": "6810d6c6fac5df7ce3b4164237577064ba646103bd1a511479313734973cd3dd",
+        "model": "claude-opus-5-5",
+        "note": "블랙 컨슈머：寫臺灣用語「奧客」（EN Difficult Customers、JP カスハラ客）"
+      },
+      {
+        "key": "ProjectGSSpeech.json|/dataList/14/content",
+        "batch": "20261210T034244-0ba4fb06",
+        "kr_sha": "cff196180d287c94d3d530aaa87cccba2f84971af3abcd000f619144a9ad8ea2",
+        "model": "claude-opus-5-5",
+        "note": "14–16 改寫自《論語》「知者不惑，仁者不憂，勇者不懼」（JP 也用原文），照中文原句寫"
+      },
+      {
+        "key": "ProjectGSSpeech.json|/dataList/27/content",
+        "batch": "20261210T034244-0ba4fb06",
+        "kr_sha": "0bb07bc243d05f442c249f67b9e863f67e3337a8612e2983f22a93de33d58459",
+        "model": "claude-opus-5-5",
+        "note": "웨이 씨：依既有劇情譯文寫「衛先生」；자공 씨 依既有寫「子貢小姐」"
+      },
+      {
+        "key": "ProjectGSSpeech.json|/dataList/47/content",
+        "batch": "20261210T034333-a8a3be71",
+        "kr_sha": "1dff452872dc238420dfccfd2373232a2f6fc07a23e014c0dc429e41979381c2",
+        "model": "claude-opus-5-5",
+        "note": "판타지아：用韓文拼寫的外語感嘆，依 base.md 寫原文（JP ファンタジア、EN FANTASIA）"
+      },
+      {
+        "key": "ProjectGSSpeech.json|/dataList/82/content",
+        "batch": "20261210T034401-f9a086a7",
+        "kr_sha": "02ec37c20d2662f3e599c09d42b4f87bd1980d1513b1e79a22edeb5475a4aa6c",
+        "model": "claude-opus-5-5",
+        "note": "후：麻將的「胡」（EN Hu(胡)）"
+      },
+      {
+        "key": "ProjectGSSpeech.json|/dataList/85/content",
+        "batch": "20261210T034401-f9a086a7",
+        "kr_sha": "f2d6e01a6c1bab636a5a3b64caf6bca50ef5aff9808112ae7a21a2d81bef60f9",
+        "model": "claude-opus-5-5",
+        "note": "펑：麻將的「碰」（EN Peng(碰)）"
+      },
+      {
+        "key": "ProjectGSSpeech.json|/dataList/93/content",
+        "batch": "20261210T034401-f9a086a7",
+        "kr_sha": "b23f8ffeed93f7a1524b81b2e4719c9750d33bf41fc7ec6eec55ab784092251c",
+        "model": "claude-opus-5-5",
+        "note": "무형：與 ActionEvents-cultivation-re 的「醉掌之夜客 - 無形」一致"
+      },
+      {
+        "key": "ProjectGSSpeech.json|/dataList/96/content",
+        "batch": "20261210T034401-f9a086a7",
+        "kr_sha": "1bdb8d2c383dbc4deaffada597da7091aaf43dc1eae5d711c63ba920ef45cf58",
+        "model": "claude-opus-5-5",
+        "note": "안주업서：醉後口齒不清的「안주 없어」，用「咩」表現"
+      },
+      {
+        "key": "ProjectGSSpeech.json|/dataList/107/content",
+        "batch": "20261210T034401-f9a086a7",
+        "kr_sha": "f1927327cac981d72ce0996391ce03925db787fc209de2e8b517f50595150993",
+        "model": "claude-opus-5-5",
+        "note": "서머, 나이트：用韓文拼寫的英語，依 base.md 寫原文"
+      },
+      {
+        "key": "ProjectGSSpeech.json|/dataList/142/content",
+        "batch": "20261210T034427-04871082",
+        "kr_sha": "854b984575836a49e7e09b88e2dcfd758a01b80cd2d5f355176e85e4d61d797a",
+        "model": "claude-opus-5-5",
+        "note": "후／쓰안커：麻將的「胡」「四暗刻」（EN Hu(胡)、Four Concealed Triplets；JP 四暗刻）"
+      },
+      {
+        "key": "ProjectGSSpeech.json|/dataList/156/content",
+        "batch": "20261210T034427-04871082",
+        "kr_sha": "6f47c2832a4bf71265ee5111af6c485e6c919cf015a6e6cc7f9f30683c7bf653",
+        "model": "claude-opus-5-5",
+        "note": "치한다：醉後口齒不清的「취한다」，用「惹」表現"
+      },
+      {
+        "key": "Items.json|/dataList/94/desc",
+        "batch": "20261210T034507-120fbf32",
+        "kr_sha": "55edbaa3bdc4496a71b5495f02aa14c3962a271af0f5d60f7868f0ad8f4712ca",
+        "model": "claude-opus-5-5",
+        "note": "KR 只把「기초 입문」改成「기초 입문서」，prev_zh 已寫「基礎教學書」，整段沿用 prev_zh。prev_zh 的「某位師傅」與詞彙表 스승→師父 不同，未改，由人決定"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/825/content",
+        "batch": "20261210T034507-120fbf32",
+        "kr_sha": "cd55a9d95751fb9bb9e4a0988dd7ae3b08c7b49d0a28ba51cd94d9bafe6a27d0",
+        "model": "claude-opus-5-5",
+        "note": "KR 的分隔符「·」依 base.md「句中的 ·」寫「、」"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1108/content",
+        "batch": "20261210T034507-120fbf32",
+        "kr_sha": "ad48fdc8bf22233b8661c68947b1ab80fc549418e3a32912f88690be1edf1379",
+        "model": "claude-opus-5-5",
+        "note": "事件名稱與選項依 SchemaCraftChoice 既有譯文"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1175/content",
+        "batch": "20261210T034617-16481eba",
+        "kr_sha": "25b2692456b0289e4f4f42cbcc0d9ca871369a01d25e931940aea52fd68b3ca6",
+        "model": "claude-opus-5-5",
+        "note": "清單符號「·」寫「．」，後面空一格，與同檔既有譯文（/dataList/221）一致"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1184/content",
+        "batch": "20261210T034617-16481eba",
+        "kr_sha": "a25702ed0eb3ab595f205e765b95094c76ecfca97a02d7b3787f827c185e9b2b",
+        "model": "claude-opus-5-5",
+        "note": "KR 的分隔符「·」寫「、」，與同檔 /dataList/825 一致"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1212/content",
+        "batch": "20261210T034658-b470d414",
+        "kr_sha": "526c132837b9698050c41a7af5a3615e3f9da9e4b0b5c44eac00faad5e8c6cd1",
+        "model": "claude-opus-5-5",
+        "note": "清單符號「·」寫「． 」；名稱之間的「·」寫「、」"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1213/content",
+        "batch": "20261210T034658-b470d414",
+        "kr_sha": "6dbcc5c504396ac2e8d861de87bb9a70d812ac77ba178b1fda00c53a72607a38",
+        "model": "claude-opus-5-5",
+        "note": "KR 這裡用英文「COST」，照 KR 保留英文；若要統一成詞彙表的「經費」請人決定"
+      },
+      {
+        "key": "TutorialMainUIText.json|/dataList/954/content",
+        "batch": "20261210T034658-b470d414",
+        "kr_sha": "3d56004e244d19f7ad268fa7217b7274511eb482e951bfed3d0d5b0d064a6345",
+        "model": "claude-opus-5-5",
+        "note": "KR 只把「기초 입문」改成「기초 입문서」，prev_zh 已寫「基礎教學書」，整段沿用 prev_zh（含「主線關卡」，未改成詞彙表的「主線劇情」）"
+      },
+      {
+        "key": "TutorialMainUIText.json|/dataList/956/content",
+        "batch": "20261210T034658-b470d414",
+        "kr_sha": "c2e9b4c282dafd9f105ffdcee9f5fe8b9123fe5ea52ebd9509e808d4e9b4d5f8",
+        "model": "claude-opus-5-5",
+        "note": "KR 只把「기초 입문」改成「기초 입문서」，整段沿用 prev_zh"
+      },
+      {
+        "key": "TutorialMainUIText.json|/dataList/958/content",
+        "batch": "20261210T034658-b470d414",
+        "kr_sha": "4929946b9e7a8033e56b2f3bee76bcf8a8f4c3346eb91f4fb9247086887c0c04",
+        "model": "claude-opus-5-5",
+        "note": "KR 只把「기초 입문」改成「기초 입문서」，其餘沿用 prev_zh；但 prev_zh 寫「活動加成角色與E.G.O」，KR（新舊皆是）只有인격、沒有 E.G.O，屬錯譯，刪去「與E.G.O」"
+      },
+      {
+        "key": "TutorialMainUIText.json|/dataList/962/content",
+        "batch": "20261210T034658-b470d414",
+        "kr_sha": "1d736ed7a782ec52c14d2d7c4882a2ef4271ca5554748ad6b2852dda725529f7",
+        "model": "claude-opus-5-5",
+        "note": "KR 只把「기초 입문」改成「기초 입문서」，整段沿用 prev_zh"
+      },
+      {
+        "key": "TutorialMainUIText.json|/dataList/964/content",
+        "batch": "20261210T034658-b470d414",
+        "kr_sha": "b7caaa83664fc6665b52cc0fb063ff811429f39d7d2e657d638f41325bad1e0d",
+        "model": "claude-opus-5-5",
+        "note": "KR 只把「기초 입문」改成「기초 입문서」，整段沿用 prev_zh"
+      },
+      {
+        "key": "TutorialMainUIText.json|/dataList/970/content",
+        "batch": "20261210T034658-b470d414",
+        "kr_sha": "4b1a95e8debf3399f0a4d2ae157d8a3e84aa4146a974ed36c799c854a1a72e80",
+        "model": "claude-opus-5-5",
+        "note": "KR 只把「기초 입문」改成「기초 입문서」，整段沿用 prev_zh"
+      }
+    ],
+    "new_translated": 1421,
     "shown": {
-      "claude": 21928,
-      "copy": 93722,
-      "human": 513,
-      "paratranz": 163733
+      "claude": 23338,
+      "copy": 94528,
+      "human": 511,
+      "paratranz": 163907
     },
     "misaligned": [
       {
@@ -626,6 +1780,11 @@
         "jp": 2
       },
       {
+        "file": "Personalities.json",
+        "en": 6,
+        "jp": 0
+      },
+      {
         "file": "StoryData/E041X.json",
         "en": 5,
         "jp": 0
@@ -671,42 +1830,1108 @@
         "jp": 2
       }
     ],
-    "misaligned_files": 19,
-    "name_diffs": [],
-    "term_diffs": [],
-    "provisional_terms": [],
-    "kept_rewrites": [],
-    "retranslated": [
+    "misaligned_files": 20,
+    "name_diffs": [
       {
-        "key": "LimtochessUI.json|/dataList/490/content",
-        "hunks": [
+        "kr": "공격 레벨 감소",
+        "existing": [
           {
-            "old_kr": "제 {0}도상 전투가 {1}의 적으로 바뀜",
-            "new_kr": "제 {0}도상 추가",
-            "old_zh": "第{0}圖式的戰鬥變為{1}的敵人",
-            "new_zh": "新增第{0}圖式"
+            "zh": "攻擊等級降低",
+            "units": 2
+          }
+        ],
+        "units": [
+          {
+            "key": "Bufs.json|/dataList/430/desc",
+            "zh": "- 基礎值：5\n- 咒殺\n- 在受到因暴擊傷害而觸發破裂 的攻擊時，減少1層\n- 因前述效果減少層數時，自身獲得1級攻擊等級 下降或1級防禦等級 下降(每回合最多3次)\n- 若本效果層數為0層，則受到等同於自身破裂 強度的暴食傷害\n※ 帶有本效果時，本效果層數不會額外獲得",
+            "kind": "mention"
           }
         ]
       },
       {
-        "key": "Passives_Abnormality_Refraction6.json|/dataList/54/desc",
+        "kr": "먼저 간다",
+        "existing": [
+          {
+            "zh": "先行一步",
+            "units": 3
+          }
+        ],
+        "units": [
+          {
+            "key": "ProjectGSSpeech.json|/dataList/1/content",
+            "zh": "在幹嘛？我先走囉？",
+            "kind": "mention"
+          }
+        ]
+      },
+      {
+        "kr": "방어 레벨 감소",
+        "existing": [
+          {
+            "zh": "防禦等級降低",
+            "units": 2
+          }
+        ],
+        "units": [
+          {
+            "key": "Bufs.json|/dataList/430/desc",
+            "zh": "- 基礎值：5\n- 咒殺\n- 在受到因暴擊傷害而觸發破裂 的攻擊時，減少1層\n- 因前述效果減少層數時，自身獲得1級攻擊等級 下降或1級防禦等級 下降(每回合最多3次)\n- 若本效果層數為0層，則受到等同於自身破裂 強度的暴食傷害\n※ 帶有本效果時，本效果層數不會額外獲得",
+            "kind": "mention"
+          }
+        ]
+      },
+      {
+        "kr": "비 오는 날",
+        "existing": [
+          {
+            "zh": "雨日",
+            "units": 3
+          }
+        ],
+        "units": [
+          {
+            "key": "StoryData/P11018.json|/dataList/7/content",
+            "zh": "大概是下雨天渾身骨頭痠痛的關係，什麼事都提不起勁啊？",
+            "note": "비 오는 날：此處是一般的「下雨天」，不是 names 的名稱「雨日」",
+            "kind": "mention"
+          }
+        ]
+      },
+      {
+        "kr": "잠깐!",
+        "existing": [
+          {
+            "zh": "慢著！",
+            "units": 3
+          }
+        ],
+        "units": [
+          {
+            "key": "ProjectGSSpeech.json|/dataList/108/content",
+            "zh": "等……等一下！結局呢！",
+            "kind": "mention"
+          }
+        ]
+      },
+      {
+        "kr": "참격 피해량 증가",
+        "existing": [
+          {
+            "zh": "斬擊傷害強化",
+            "units": 2
+          }
+        ],
+        "units": [
+          {
+            "key": "EGOgift_MirrorDungeon_8.json|/dataList/14/simpleDesc/0/simpleDesc",
+            "zh": "友方單位<noparse>造成的斬擊傷害增加</noparse>",
+            "kind": "mention"
+          }
+        ]
+      },
+      {
+        "kr": "피해량 감소",
+        "existing": [
+          {
+            "zh": "傷害弱化",
+            "units": 2
+          }
+        ],
+        "units": [
+          {
+            "key": "EGOgift_cultivation-BokGak.json|/dataList/4/simpleDesc/2/simpleDesc",
+            "zh": "受到的<noparse>傷害減少</noparse>",
+            "kind": "mention"
+          }
+        ]
+      },
+      {
+        "kr": "한 모금",
+        "existing": [
+          {
+            "zh": "豪飲",
+            "units": 2
+          }
+        ],
+        "units": [
+          {
+            "key": "BattleAnnouncerDlg/Announcer_Nightdrift_61.json|/dataList/6/dlg",
+            "zh": "空了一個啊？嗯……呼……老夫也來乾一口。",
+            "note": "한 모금：此處是一般的「喝一口」，不是 names 的效果名稱「豪飲」",
+            "kind": "mention"
+          },
+          {
+            "key": "PersonalityVoiceDlg/Voice_Sinclair_Nightdrift_11018.json|/dataList/7/dlg",
+            "zh": "破殼而出又能如何。在這鴻園，抬起頭也沒有能當作屋頂的天空，只有一片被當成天空的屋頂孤零零地在那兒……\n咳呀……躺在地上喝的一口酒，便是全部了。",
+            "note": "한 모금：此處是一般的「一口酒」，不是 names 的效果名稱「豪飲」",
+            "kind": "mention"
+          }
+        ]
+      },
+      {
+        "kr": "흑수 - 미",
+        "existing": [
+          {
+            "zh": "黑獸 - 未",
+            "units": 2
+          }
+        ],
+        "units": [
+          {
+            "key": "BattleKeywords.json|/dataList/390/desc",
+            "zh": "- 最大值：11\n- 根據進行連攜的黑獸，使鴻園君主 鴻璐獲得強化\n- 強化效果可疊加\n\n．黑獸 午 筆頭 李箱：基礎技能的最後一枚硬幣命中時，觸發1次震顫引爆(每回合最多1次)\n．黑獸 卯 筆頭 浮士德：使自身受到來自技能的傷害-5%\n．黑獸 未 唐吉訶德：透過技能使目標增加破裂強度或回數時，使目標增加1級沉淪強度(每回合最多3次)\n．黑獸 卯 良秀：若自身的速度值高於目標，則使自身造成的傷害+5%\n．黑獸 巳 筆頭 莫梭：基礎技能的最終威力+2；向H公司所屬的友方人格下達尊命時，使該人格獲得2層傷害強化；H公司所屬的友方人格解除待機或歸隊時，使該人格獲得2層傷害強化\n．黑獸 酉 筆頭 希斯克利夫：使用自身的基礎技能攻擊命中時，造成等同於已對該敵人造成的暴食傷害5%的暴怒傷害\n．黑獸 巳 羅佳：暴擊命中時，使目標增加1級破裂強度(每回合最多3次)\n．黑獸 酉 辛克萊：透過技能使目標增加破裂強度或回數時，使目標增加1級燒傷強度(每回合最多3次)\n．黑獸 卯 奧提斯：單方面攻擊命中時，使目標增加1回破裂(每回合最多1次)\n．黑獸 巳 格里高爾：造成破裂傷害時，使自身獲得1回呼吸法(每回合最多1次)",
+            "note": "KR 新增 5 行並調整順序，舊行沿用 prev_zh 並依新順序排列。흑수 - 묘 필두 等：names 為「黑獸 - 卯 筆頭」，prev_zh 寫「黑獸 卯 筆頭」（無「-」），同一單位新行也照 prev_zh 寫法。연계：照 prev_zh 寫「連攜」（詞彙表注明鴻璐與黑獸的連動不用「聯手」）。이상：罪人李箱。존명：暫譯「尊命」（JP 尊命）",
+            "kind": "mention"
+          }
+        ]
+      },
+      {
+        "kr": "흑수 - 오 필두",
+        "existing": [
+          {
+            "zh": "黑獸 - 午 筆頭",
+            "units": 1
+          }
+        ],
+        "units": [
+          {
+            "key": "BattleKeywords.json|/dataList/390/desc",
+            "zh": "- 最大值：11\n- 根據進行連攜的黑獸，使鴻園君主 鴻璐獲得強化\n- 強化效果可疊加\n\n．黑獸 午 筆頭 李箱：基礎技能的最後一枚硬幣命中時，觸發1次震顫引爆(每回合最多1次)\n．黑獸 卯 筆頭 浮士德：使自身受到來自技能的傷害-5%\n．黑獸 未 唐吉訶德：透過技能使目標增加破裂強度或回數時，使目標增加1級沉淪強度(每回合最多3次)\n．黑獸 卯 良秀：若自身的速度值高於目標，則使自身造成的傷害+5%\n．黑獸 巳 筆頭 莫梭：基礎技能的最終威力+2；向H公司所屬的友方人格下達尊命時，使該人格獲得2層傷害強化；H公司所屬的友方人格解除待機或歸隊時，使該人格獲得2層傷害強化\n．黑獸 酉 筆頭 希斯克利夫：使用自身的基礎技能攻擊命中時，造成等同於已對該敵人造成的暴食傷害5%的暴怒傷害\n．黑獸 巳 羅佳：暴擊命中時，使目標增加1級破裂強度(每回合最多3次)\n．黑獸 酉 辛克萊：透過技能使目標增加破裂強度或回數時，使目標增加1級燒傷強度(每回合最多3次)\n．黑獸 卯 奧提斯：單方面攻擊命中時，使目標增加1回破裂(每回合最多1次)\n．黑獸 巳 格里高爾：造成破裂傷害時，使自身獲得1回呼吸法(每回合最多1次)",
+            "note": "KR 新增 5 行並調整順序，舊行沿用 prev_zh 並依新順序排列。흑수 - 묘 필두 等：names 為「黑獸 - 卯 筆頭」，prev_zh 寫「黑獸 卯 筆頭」（無「-」），同一單位新行也照 prev_zh 寫法。연계：照 prev_zh 寫「連攜」（詞彙表注明鴻璐與黑獸的連動不用「聯手」）。이상：罪人李箱。존명：暫譯「尊命」（JP 尊命）",
+            "kind": "mention"
+          }
+        ]
+      },
+      {
+        "kr": "흑수 - 유",
+        "existing": [
+          {
+            "zh": "黑獸 - 酉",
+            "units": 2
+          }
+        ],
+        "units": [
+          {
+            "key": "BattleKeywords.json|/dataList/390/desc",
+            "zh": "- 最大值：11\n- 根據進行連攜的黑獸，使鴻園君主 鴻璐獲得強化\n- 強化效果可疊加\n\n．黑獸 午 筆頭 李箱：基礎技能的最後一枚硬幣命中時，觸發1次震顫引爆(每回合最多1次)\n．黑獸 卯 筆頭 浮士德：使自身受到來自技能的傷害-5%\n．黑獸 未 唐吉訶德：透過技能使目標增加破裂強度或回數時，使目標增加1級沉淪強度(每回合最多3次)\n．黑獸 卯 良秀：若自身的速度值高於目標，則使自身造成的傷害+5%\n．黑獸 巳 筆頭 莫梭：基礎技能的最終威力+2；向H公司所屬的友方人格下達尊命時，使該人格獲得2層傷害強化；H公司所屬的友方人格解除待機或歸隊時，使該人格獲得2層傷害強化\n．黑獸 酉 筆頭 希斯克利夫：使用自身的基礎技能攻擊命中時，造成等同於已對該敵人造成的暴食傷害5%的暴怒傷害\n．黑獸 巳 羅佳：暴擊命中時，使目標增加1級破裂強度(每回合最多3次)\n．黑獸 酉 辛克萊：透過技能使目標增加破裂強度或回數時，使目標增加1級燒傷強度(每回合最多3次)\n．黑獸 卯 奧提斯：單方面攻擊命中時，使目標增加1回破裂(每回合最多1次)\n．黑獸 巳 格里高爾：造成破裂傷害時，使自身獲得1回呼吸法(每回合最多1次)",
+            "note": "KR 新增 5 行並調整順序，舊行沿用 prev_zh 並依新順序排列。흑수 - 묘 필두 等：names 為「黑獸 - 卯 筆頭」，prev_zh 寫「黑獸 卯 筆頭」（無「-」），同一單位新行也照 prev_zh 寫法。연계：照 prev_zh 寫「連攜」（詞彙表注明鴻璐與黑獸的連動不用「聯手」）。이상：罪人李箱。존명：暫譯「尊命」（JP 尊命）",
+            "kind": "mention"
+          }
+        ]
+      },
+      {
+        "kr": "흑수 - 유 필두",
+        "existing": [
+          {
+            "zh": "黑獸 - 酉 筆頭",
+            "units": 1
+          }
+        ],
+        "units": [
+          {
+            "key": "BattleKeywords.json|/dataList/390/desc",
+            "zh": "- 最大值：11\n- 根據進行連攜的黑獸，使鴻園君主 鴻璐獲得強化\n- 強化效果可疊加\n\n．黑獸 午 筆頭 李箱：基礎技能的最後一枚硬幣命中時，觸發1次震顫引爆(每回合最多1次)\n．黑獸 卯 筆頭 浮士德：使自身受到來自技能的傷害-5%\n．黑獸 未 唐吉訶德：透過技能使目標增加破裂強度或回數時，使目標增加1級沉淪強度(每回合最多3次)\n．黑獸 卯 良秀：若自身的速度值高於目標，則使自身造成的傷害+5%\n．黑獸 巳 筆頭 莫梭：基礎技能的最終威力+2；向H公司所屬的友方人格下達尊命時，使該人格獲得2層傷害強化；H公司所屬的友方人格解除待機或歸隊時，使該人格獲得2層傷害強化\n．黑獸 酉 筆頭 希斯克利夫：使用自身的基礎技能攻擊命中時，造成等同於已對該敵人造成的暴食傷害5%的暴怒傷害\n．黑獸 巳 羅佳：暴擊命中時，使目標增加1級破裂強度(每回合最多3次)\n．黑獸 酉 辛克萊：透過技能使目標增加破裂強度或回數時，使目標增加1級燒傷強度(每回合最多3次)\n．黑獸 卯 奧提斯：單方面攻擊命中時，使目標增加1回破裂(每回合最多1次)\n．黑獸 巳 格里高爾：造成破裂傷害時，使自身獲得1回呼吸法(每回合最多1次)",
+            "note": "KR 新增 5 行並調整順序，舊行沿用 prev_zh 並依新順序排列。흑수 - 묘 필두 等：names 為「黑獸 - 卯 筆頭」，prev_zh 寫「黑獸 卯 筆頭」（無「-」），同一單位新行也照 prev_zh 寫法。연계：照 prev_zh 寫「連攜」（詞彙表注明鴻璐與黑獸的連動不用「聯手」）。이상：罪人李箱。존명：暫譯「尊命」（JP 尊命）",
+            "kind": "mention"
+          }
+        ]
+      },
+      {
+        "kr": "흑수 묘 오의 - 운해현현",
+        "existing": [
+          {
+            "zh": "黑獸 卯 奧義 - 雲解顯現",
+            "units": 1
+          }
+        ],
+        "units": [
+          {
+            "key": "Skills_personality-02.json|/dataList/29/levelList/1/name",
+            "zh": "黑獸 - 卯 奧義 雲解顯現",
+            "kind": "mention"
+          }
+        ]
+      }
+    ],
+    "term_diffs": [
+      {
+        "kr": "시지프형",
+        "zh": "薛西弗斯刑",
+        "old_units": 24,
+        "old_with": 7,
+        "examples": [
+          {
+            "key": "RPGSystem/rpg-loc-dialogue-floor-1-b.json|/dataList/32/texts/0/text",
+            "kr": "천만다행이다, 저도 시지프형을 받고 이곳으로 왔는데 제대로 설명을 해주는 사람들이 없었어요. 여기나 바깥에서나 다들 이해 안 되는 말만 하고… 여기 사람들은 심지어 저한테 말이 너무 안 통한다고 화를 내더라니까요?",
+            "zh": "真是太好了。我也是被判處薛西弗斯之刑來到這裡的人，卻沒有人能好好向我說明。無論這裡還是外面，大家都只會說些難以理解的話……這裡的人甚至動怒說我無法溝通喔？"
+          },
+          {
+            "key": "RPGSystem/rpg-loc-dialogue-floor-1-b.json|/dataList/32/texts/6/text",
+            "kr": "와, 당신들은 유니폼을 입고 있는 건가요? 다 같이 시지프형을 받은 거라면 꽤 거물 조직이었나 봐요. 무슨 짓을 한 거예요?",
+            "zh": "哇，你們是都穿著制服嗎？大家一起被判處薛西弗斯之刑，看來是相當龐大的幫派吧。你們做了什麼事啊？"
+          },
+          {
+            "key": "RPGSystem/rpg-loc-dialogue-floor-1.json|/dataList/12/texts/5/text",
+            "kr": "시지프형을 받아서 온 것이 아니라면 다른 우회적인 방법을 통해 왔겠군.",
+            "zh": "若非被判處薛西弗斯之刑而來，就是透過迂迴的手段來到此處。"
+          }
+        ],
+        "keys": [
+          "StoryTheaterDanteNoteDetail_14.json|/dataList/0/desc",
+          "StoryTheaterDanteNoteDetail_14.json|/dataList/6/desc"
+        ]
+      },
+      {
+        "kr": "존명",
+        "zh": "尊命",
+        "existing": "尊之命",
+        "old_units": 7,
+        "old_with": 0,
+        "examples": [
+          {
+            "key": "BattleKeywords.json|/dataList/385/name",
+            "kr": "존명",
+            "zh": "尊之命"
+          },
+          {
+            "key": "Bufs.json|/dataList/461/name",
+            "kr": "존명",
+            "zh": "尊之命"
+          },
+          {
+            "key": "PersonalityVoiceDlg/Voice_Ryoshu_Blackwater_10411.json|/dataList/11/dlg",
+            "kr": "이제야 부르나. 존명.",
+            "zh": "終於呼喚我了嗎。遵命。"
+          }
+        ],
+        "keys": [
+          "BattleKeywords.json|/dataList/390/desc"
+        ]
+      },
+      {
+        "kr": "편성 순서",
+        "zh": "編隊順序",
+        "old_units": 129,
+        "old_with": 42,
+        "examples": [
+          {
+            "key": "BattleKeywords.json|/dataList/380/desc",
+            "kr": "- 최대값 : 100\n- 자신이 충전 횟수를 소모할 때, 소모값만큼 이 버프 수치 증가\n- 충전 횟수 최대치 +10\n- 아군이 충전 위력이나 횟수를 얻을 때, 자신의 충전 횟수 1 증가\n- 자신의 스킬로 충전 횟수를 소모할 때, 소모량만큼 추가 1회 소모 (횟수가 부족하면, 부족한 만큼 최대로 소모)\n- 수치 10 당 자신의 스킬 피해량 +10%\n- 수치 20 당, 자신의 공격에 한해 적의 모든 내성 +0.1 . (최대 +0.5. 흐트러짐 상태 제외)\n- 이 버프를 보유한 인격 사망 시, 현재 출전 인원 중 편성 순서가 다음으로 빠른 아군에게 이 버프가 계승되며, 버프 수치가 유지됨\n- 이 버프의 효과는 특수 충전에도 적용됨",
+            "zh": "- 最大值：100\n- 自身消耗充能 回數時，獲得回數等同於消耗量的本效果\n- 最大充能 回數+10\n- 友方單位增加充能 強度或獲得充能 回數時，使自身獲得1回充能 \n- 自身透過技能消耗充能 回數時，額外消耗1次相同回數的充能 (若充能 回數不足，則盡可能消耗所有充能 回數)\n- 每帶有10層本效果，則使自身造成的傷害+10%\n- 自身攻擊時，自身每帶有20層本效果，則使敵方單位的抗性+0.1(最多+0.5，不對陷入混亂的敵方單位生效)\n- 帶有本效果的人格陣亡時，將本效果轉移給當前參戰人員中第二優先編入的友方單位，保留本效果層數\n- 本效果同樣適用於特殊充能"
+          },
+          {
+            "key": "BattleKeywords.json|/dataList/584/desc",
+            "kr": "아군 인격을 스킬 대상으로 지정할 수 있음\n스킬 자동 지정 시 또는 일반 전투인 경우, 편성 순서가 가장 빠른 아군을 우선 지정\n- 대상이 아군이면, 공격이 적중하지 않고 수비 스킬을 발동시키지 않음 (합가능 수비 포함)\n아군을 지정했으면, 전투 시작시 스킬 발동",
+            "zh": "技能可指定友方人格為目標\n技能自動指定時或在常規遭遇戰中，優先指定最早編入的友方單位\n- 若目標為友方單位，則攻擊不會命中，且不會觸發守備技能(包含可拚點的守備技能)\n若目標為友方單位，則戰鬥開始時使用該技能"
+          },
+          {
+            "key": "BattleKeywords_Refraction5.json|/dataList/11/desc",
+            "kr": "편성 순서 1번인 아군의 속도 최솟값, 최댓값 +1. 해당 아군의 1스킬 1개 감소. 3스킬 1개 증가",
+            "zh": "第1順位友方單位的最小與最大速度值+1。該友方單位減少1個1技能，增加1個3技能"
+          }
+        ],
+        "keys": [
+          "BattleKeywords_Mirror8.json|/dataList/7/desc",
+          "BattleKeywords_Mirror8.json|/dataList/8/desc",
+          "Bufs_Mirror8.json|/dataList/7/desc",
+          "Bufs_Mirror8.json|/dataList/8/desc",
+          "EGOgift_MirrorDungeon_8.json|/dataList/12/desc",
+          "EGOgift_MirrorDungeon_8.json|/dataList/13/desc",
+          "EGOgift_MirrorDungeon_8.json|/dataList/16/desc",
+          "PanicInfo-Mirror8.json|/dataList/0/lowMoraleDescription",
+          "PanicInfo-Mirror8.json|/dataList/0/panicDescription",
+          "Passives.json|/dataList/663/desc",
+          "Passives.json|/dataList/664/desc",
+          "Passives.json|/dataList/666/desc",
+          "Passives.json|/dataList/667/desc",
+          "Skills_personality-05.json|/dataList/39/levelList/0/desc",
+          "Skills_personality-05.json|/dataList/39/levelList/1/desc",
+          "Skills_personality-05.json|/dataList/39/levelList/2/desc"
+        ]
+      }
+    ],
+    "provisional_terms": [
+      {
+        "kr": "4대 가문",
+        "zh": "四大家族",
+        "key": "StoryData/P11018.json|/dataList/3/content",
+        "raw_tag": "raw-20261210",
+        "units": 20,
+        "with": 18,
+        "without": [
+          "StoryData/P10512.json|/dataList/54/content",
+          "StoryData/S812A.json|/dataList/53/content"
+        ]
+      },
+      {
+        "kr": "가람대",
+        "zh": "賈藍隊",
+        "key": "StoryData/P10516.json|/dataList/34/content",
+        "raw_tag": "raw-20261210",
+        "units": 27,
+        "with": 27,
+        "without": []
+      },
+      {
+        "kr": "가모",
+        "zh": "賈母",
+        "key": "StoryData/P10516.json|/dataList/63/content",
+        "raw_tag": "raw-20261210",
+        "units": 131,
+        "with": 130,
+        "without": [
+          "StoryData/E801B.json|/dataList/65/content"
+        ]
+      },
+      {
+        "kr": "경험 통조림",
+        "zh": "經驗罐頭",
+        "key": "StoryTheaterDanteNoteDetail_14.json|/dataList/1/desc",
+        "raw_tag": "raw-20261210",
+        "units": 53,
+        "with": 52,
+        "without": [
+          "StoryData/P10304.json|/dataList/24/content"
+        ]
+      },
+      {
+        "kr": "난향오",
+        "zh": "暖香塢",
+        "key": "AbEvents-cultivation-re.json|/dataList/1/failureDesc/0",
+        "raw_tag": "raw-20261210",
+        "units": 11,
+        "with": 11,
+        "without": []
+      },
+      {
+        "kr": "낭랑검법",
+        "zh": "浪浪劍法",
+        "key": "BattleKeywords.json|/dataList/654/name",
+        "raw_tag": "raw-20261210",
+        "units": 2,
+        "with": 2,
+        "without": []
+      },
+      {
+        "kr": "늙은 집사",
+        "zh": "老管家",
+        "key": "StoryData/P10516.json|/dataList/18/teller",
+        "raw_tag": "raw-20261210",
+        "units": 20,
+        "with": 20,
+        "without": []
+      },
+      {
+        "kr": "동파식잔",
+        "zh": "東坡食棧",
+        "key": "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/2/dlg",
+        "raw_tag": "raw-20261210",
+        "units": 1,
+        "with": 1,
+        "without": []
+      },
+      {
+        "kr": "보필하는 자",
+        "zh": "輔佐者",
+        "key": "BattleKeywords.json|/dataList/650/desc",
+        "raw_tag": "raw-20261210",
+        "units": 6,
+        "with": 6,
+        "without": []
+      },
+      {
+        "kr": "불허",
+        "zh": "不許",
+        "key": "BattleKeywords.json|/dataList/651/desc",
+        "raw_tag": "raw-20261210",
+        "units": 6,
+        "with": 5,
+        "without": [
+          "AbEvents.json|/dataList/28/failureDesc/0"
+        ]
+      },
+      {
+        "kr": "사대정",
+        "zh": "史大政",
+        "key": "StoryData/P10516.json|/dataList/72/content",
+        "raw_tag": "raw-20261210",
+        "units": 8,
+        "with": 8,
+        "without": []
+      },
+      {
+        "kr": "사독",
+        "zh": "巳毒",
+        "key": "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/0/dlg",
+        "raw_tag": "raw-20261210",
+        "units": 6,
+        "with": 5,
+        "without": [
+          "Passives_Enemy-cultivation.json|/dataList/1/name"
+        ]
+      },
+      {
+        "kr": "사모",
+        "zh": "巳矛",
+        "key": "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/4/dlg",
+        "raw_tag": "raw-20261210",
+        "units": 16,
+        "with": 12,
+        "without": [
+          "Skills_personality-05.json|/dataList/39/levelList/0/name",
+          "Skills_personality-05.json|/dataList/39/levelList/1/name",
+          "Skills_personality-05.json|/dataList/39/levelList/2/name",
+          "StoryData/P10516.json|/dataList/71/content"
+        ]
+      },
+      {
+        "kr": "사환",
+        "zh": "巳丸",
+        "key": "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/2/dlg",
+        "raw_tag": "raw-20261210",
+        "units": 5,
+        "with": 5,
+        "without": []
+      },
+      {
+        "kr": "샘터",
+        "zh": "泉",
+        "key": "StoryTheaterDanteNoteDetail_14.json|/dataList/6/desc",
+        "raw_tag": "raw-20261210",
+        "units": 43,
+        "with": 43,
+        "without": []
+      },
+      {
+        "kr": "설씨",
+        "zh": "薛氏",
+        "key": "StoryData/P11018.json|/dataList/0/content",
+        "raw_tag": "raw-20261210",
+        "units": 29,
+        "with": 21,
+        "without": [
+          "ScenarioModelCodes-AutoCreated.json|/dataList/487/name",
+          "ScenarioModelCodes-AutoCreated.json|/dataList/488/name",
+          "StoryData/8D105B.json|/dataList/24/content",
+          "StoryData/8D203B.json|/dataList/58/content",
+          "StoryData/8D204A.json|/dataList/11/content",
+          "StoryData/8D207A.json|/dataList/52/content",
+          "StoryData/ES300A.json|/dataList/3/content",
+          "StoryData/P10613.json|/dataList/49/content"
+        ]
+      },
+      {
+        "kr": "스승",
+        "zh": "師父",
+        "key": "UnitKeyword.json|/dataList/87/content",
+        "raw_tag": "raw-20261210",
+        "units": 86,
+        "with": 68,
+        "without": [
+          "BattleAnnouncerDlg/Announcer_XichunWei_36.json|/dataList/18/dlg",
+          "Items.json|/dataList/94/desc",
+          "StoryData/E728B.json|/dataList/5/content",
+          "StoryData/E801B.json|/dataList/167/content",
+          "StoryData/E802B.json|/dataList/72/content",
+          "StoryData/E802B.json|/dataList/74/content",
+          "StoryData/E802B.json|/dataList/79/content",
+          "StoryData/E803B.json|/dataList/151/content",
+          "StoryData/E916B.json|/dataList/62/content",
+          "StoryData/ES013B.json|/dataList/34/content",
+          "StoryData/ES013B.json|/dataList/36/content",
+          "StoryData/ES013B.json|/dataList/38/content",
+          "StoryData/ES210B.json|/dataList/21/content",
+          "StoryData/ES210B.json|/dataList/23/content",
+          "StoryData/ES210B.json|/dataList/32/content",
+          "StoryData/ES300A.json|/dataList/33/content",
+          "StoryData/P10212.json|/dataList/13/content",
+          "StoryData/P11204.json|/dataList/47/content"
+        ]
+      },
+      {
+        "kr": "신구인회",
+        "zh": "新九人會",
+        "key": "StoryTheaterDanteNoteDetail_14.json|/dataList/3/desc",
+        "raw_tag": "raw-20261210",
+        "units": 156,
+        "with": 156,
+        "without": []
+      },
+      {
+        "kr": "엉킴",
+        "zh": "纏繞",
+        "key": "BattleKeywords_Mirror8.json|/dataList/7/desc",
+        "raw_tag": "raw-20261210",
+        "units": 8,
+        "with": 8,
+        "without": []
+      },
+      {
+        "kr": "오혈루",
+        "zh": "汙血淚",
+        "key": "BattleKeywords.json|/dataList/648/name",
+        "raw_tag": "raw-20261210",
+        "units": 4,
+        "with": 4,
+        "without": []
+      },
+      {
+        "kr": "오혈읍루",
+        "zh": "汙血泣淚",
+        "key": "BattleKeywords.json|/dataList/649/desc",
+        "raw_tag": "raw-20261210",
+        "units": 36,
+        "with": 36,
+        "without": []
+      },
+      {
+        "kr": "용취",
+        "zh": "龍取",
+        "key": "BattleKeywords.json|/dataList/650/name",
+        "raw_tag": "raw-20261210",
+        "units": 2,
+        "with": 2,
+        "without": []
+      },
+      {
+        "kr": "자살 자판기",
+        "zh": "自殺販賣機",
+        "key": "StoryTheaterDanteNoteDetail_14.json|/dataList/0/desc",
+        "raw_tag": "raw-20261210",
+        "units": 28,
+        "with": 26,
+        "without": [
+          "UserTicket-L-a1c10p3.json|/dataList/1/name",
+          "UserTicket-R-a1c10p3.json|/dataList/1/name"
+        ]
+      },
+      {
+        "kr": "주살",
+        "zh": "咒殺",
+        "key": "ActionEvents-cultivation-re.json|/dataList/2/desc",
+        "raw_tag": "raw-20261210",
+        "units": 57,
+        "with": 52,
+        "without": [
+          "PersonalityVoiceDlg/Voice_Gregor_Blackwater_11212.json|/dataList/21/dlg",
+          "Skills_Abnormality-a1c8p2.json|/dataList/30/levelList/0/coinlist/3/coindescs/1/desc",
+          "Skills_Abnormality-a1c8p2.json|/dataList/38/levelList/0/name",
+          "Skills_Abnormality_Mirror6.json|/dataList/25/levelList/0/coinlist/3/coindescs/1/desc",
+          "Skills_Enemy-a1c8p2.json|/dataList/26/levelList/0/name"
+        ]
+      },
+      {
+        "kr": "충부류",
+        "zh": "充斧流",
+        "key": "StoryData/P10516.json|/dataList/35/content",
+        "raw_tag": "raw-20261210",
+        "units": 13,
+        "with": 13,
+        "without": []
+      },
+      {
+        "kr": "침하운림",
+        "zh": "沉下雲林",
+        "key": "StoryData/P10516.json|/dataList/56/content",
+        "raw_tag": "raw-20261210",
+        "units": 3,
+        "with": 3,
+        "without": []
+      },
+      {
+        "kr": "통치하는 자",
+        "zh": "統治者",
+        "key": "BattleKeywords.json|/dataList/650/desc",
+        "raw_tag": "raw-20261210",
+        "units": 8,
+        "with": 6,
+        "without": [
+          "EGOVoiceDig/Voice_EGO_Heathcliff_7.json|/dataList/12/dlg",
+          "IntroductionPreset.json|/dataList/254/content"
+        ]
+      },
+      {
+        "kr": "파주",
+        "zh": "把酒",
+        "key": "BattleKeywords.json|/dataList/656/name",
+        "raw_tag": "raw-20261210",
+        "units": 2,
+        "with": 2,
+        "without": []
+      },
+      {
+        "kr": "패사암야",
+        "zh": "伯巳暗夜",
+        "key": "BattleKeywords.json|/dataList/646/name",
+        "raw_tag": "raw-20261210",
+        "units": 2,
+        "with": 2,
+        "without": []
+      },
+      {
+        "kr": "허초",
+        "zh": "虛招",
+        "key": "BattleAnnouncerDlg/Announcer_Nightdrift_61.json|/dataList/5/dlg",
+        "raw_tag": "raw-20261210",
+        "units": 2,
+        "with": 2,
+        "without": []
+      },
+      {
+        "kr": "혈혈단신",
+        "zh": "孑孑單身",
+        "key": "BattleKeywords.json|/dataList/651/name",
+        "raw_tag": "raw-20261210",
+        "units": 6,
+        "with": 6,
+        "without": []
+      },
+      {
+        "kr": "흑수 선인",
+        "zh": "黑獸仙人",
+        "key": "PersonalityVoiceDlg/Voice_Meursault_Heishou_10516.json|/dataList/0/dlg",
+        "raw_tag": "raw-20261210",
+        "units": 10,
+        "with": 10,
+        "without": []
+      }
+    ],
+    "kept_rewrites": [],
+    "retranslated": [
+      {
+        "key": "BattleKeywords-cultivation.json|/dataList/21/desc",
         "hunks": [
           {
-            "old_kr": "스테이지 시작 시, 모든 적에게 [ObservedPerson] 1을 부여하고\n[ObservedPerson]가 적용된 인원 수만큼 [Breath] 위력을 얻고 [Breath] 횟수 증가\n",
+            "old_kr": "- 턴 종료 시 각력【오】 버프로 방어 레벨을 얻지 않고, 공격 레벨 증가를 각력【오】 수치 만큼 얻음",
+            "new_kr": "- 턴 종료 시 각력【오】 효과로 방어 레벨을 얻지 않고, 공격 레벨 증가를 각력【오】 수치 만큼 얻음",
+            "old_zh": "- 回合結束時，腳力【午】不會增加防禦等級，而改為獲得層數等同於腳力【午】層數的攻擊等級提升 ",
+            "new_zh": "- 回合結束時，腳力【午】不會增加防禦等級，而改為獲得層數等同於腳力【午】層數的攻擊等級提升 "
+          }
+        ]
+      },
+      {
+        "key": "BattleKeywords-cultivation.json|/dataList/23/desc",
+        "hunks": [
+          {
+            "old_kr": "합 진행 시 최대 체력의 1%만큼 피해를 받음",
+            "new_kr": "- 합 진행 시 최대 체력의 1%만큼 피해를 받음",
+            "old_zh": "每次進行拚點時，受到等同於自身體力最大值1%的傷害",
+            "new_zh": "- 每次進行拚點時，受到等同於自身體力最大值1%的傷害"
+          }
+        ]
+      },
+      {
+        "key": "BattleKeywords-cultivation.json|/dataList/6/desc",
+        "hunks": [
+          {
+            "old_kr": "- 이 효과를 지니는 동안 최종 위력 4 증가, 받는 피해량 30% 증가",
+            "new_kr": "- 이 효과를 지니는 동안 공격 스킬의 최종 위력 4 증가, 받는 피해량 30% 증가",
+            "old_zh": "- 自身帶有本效果時，使自身的最終威力+4、受到的傷害+30%",
+            "new_zh": "- 自身帶有本效果時，使自身攻擊技能的最終威力+4、受到的傷害+30%"
+          },
+          {
+            "old_kr": "",
+            "new_kr": "- 턴 종료시 소멸",
+            "old_zh": "",
+            "new_zh": "- 回合結束時消失"
+          }
+        ]
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/354/desc",
+        "hunks": [
+          {
+            "old_kr": "기본값: 5",
+            "new_kr": "- 기본값 : 5",
+            "old_zh": "基礎值：5",
+            "new_zh": "- 基礎值：5"
+          },
+          {
+            "old_kr": "- 버프 효과에 의해 감소할 때, 공격 레벨 감소 1 또는 방어 레벨 감소 1 얻음 (턴 당 3회 발동)\n버프 효과에 의해 감소할 때, 수치가 0이면, (파열 위력)만큼 탐식 피해를 받음\n- ※ 이 효과는 갱신되지 않음.",
+            "new_kr": "- 버프 효과에 의해 감소할 때, 공격 레벨 감소 1 또는 방어 레벨 감소 1 얻음 (턴당 최대 3회)\n- 버프 효과에 의해 감소할 때, 수치가 0이면, (파열 위력)만큼 탐식 피해를 받음\n※ 이 효과는 갱신되지 않음.",
+            "old_zh": "- 因前述效果減少層數時，自身獲得1級攻擊等級 下降或1級防禦等級 下降(每回合最多發動3次)\n- 若本效果層數為0層，則受到等同於自身破裂 強度的暴食傷害\n- ※ 帶有本效果時，本效果層數不會額外獲得",
+            "new_zh": "- 因前述效果減少層數時，自身獲得1級攻擊等級 下降或1級防禦等級 下降(每回合最多3次)\n- 若本效果層數為0層，則受到等同於自身破裂 強度的暴食傷害\n※ 帶有本效果時，本效果層數不會額外獲得"
+          }
+        ]
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/390/desc",
+        "hunks": [
+          {
+            "old_kr": "",
+            "new_kr": "· 흑수 - 오 필두 이상 : 기본 스킬의 마지막 코인 적중 시, 진동 폭발 1회 (턴 당 1회)",
+            "old_zh": "",
+            "new_zh": "．黑獸 午 筆頭 李箱：基礎技能的最後一枚硬幣命中時，觸發1次震顫引爆(每回合最多1次)"
+          },
+          {
+            "old_kr": "",
+            "new_kr": "· 흑수 - 미 돈키호테 : 스킬로 파열 위력 또는 횟수 부여 시, 침잠 1 부여 (턴당 3회)",
+            "old_zh": "",
+            "new_zh": "．黑獸 未 唐吉訶德：透過技能使目標增加破裂強度或回數時，使目標增加1級沉淪強度(每回合最多3次)"
+          },
+          {
+            "old_kr": "· 흑수 - 묘 오티스 : 일방 공격 적중 시, 파열 횟수 1 증가 (턴 당 1회)",
+            "new_kr": "· 흑수 - 사 필두 뫼르소 : 기본 스킬 최종 위력 +2, H사 소속 아군 인격에게 존명을 명령했으면, 피해량 증가 2 부여, H사 소속 아군 인격이 대기 해제 또는 복귀했으면, 피해량 증가 2 부여\n· 흑수 - 유 필두 히스클리프 : 자신의 기본 스킬로 공격 적중 시 해당 적에게 가한 탐식 피해의 5%만큼 분노 피해를 줌",
+            "old_zh": "．黑獸 卯 奧提斯：單方面攻擊命中時，使目標增加1回破裂(每回合最多1次)",
+            "new_zh": "．黑獸 巳 筆頭 莫梭：基礎技能的最終威力+2；向H公司所屬的友方人格下達尊命時，使該人格獲得2層傷害強化；H公司所屬的友方人格解除待機或歸隊時，使該人格獲得2層傷害強化\n．黑獸 酉 筆頭 希斯克利夫：使用自身的基礎技能攻擊命中時，造成等同於已對該敵人造成的暴食傷害5%的暴怒傷害"
+          },
+          {
+            "old_kr": "",
+            "new_kr": "· 흑수 - 유 싱클레어 : 스킬로 파열 위력 또는 횟수 부여 시, 화상 1 부여 (턴 당 3회)\n· 흑수 - 묘 오티스 : 일방 공격 적중 시, 파열 횟수 1 증가 (턴 당 1회)",
+            "old_zh": "",
+            "new_zh": "．黑獸 酉 辛克萊：透過技能使目標增加破裂強度或回數時，使目標增加1級燒傷強度(每回合最多3次)\n．黑獸 卯 奧提斯：單方面攻擊命中時，使目標增加1回破裂(每回合最多1次)"
+          }
+        ]
+      },
+      {
+        "key": "BattleKeywords_Mirror8.json|/dataList/0/desc",
+        "hunks": [
+          {
+            "old_kr": "최댓값: 3",
+            "new_kr": "- 최댓값: 3",
+            "old_zh": "最大值：3",
+            "new_zh": "- 最大值：3"
+          }
+        ]
+      },
+      {
+        "key": "Bufs.json|/dataList/466/desc",
+        "hunks": [
+          {
+            "old_kr": "- 연계를 진행한 흑수에 따라 홍원 군주 홍루가 강화됨\n- 강화 효과는 중첩됨\n\n· 흑수 - 묘 필두 파우스트 : 받는 스킬 피해 -5%\n· 흑수 - 묘 료슈 : 자신의 속도가 대상보다 빠르면, 피해량 +5%\n· 흑수 - 묘 오티스 : 일방 공격 적중 시, 파열 횟수 1 증가 (턴 당 1회)\n· 흑수 - 사 로쟈 : 크리티컬 적중 시, 파열 1 부여 (턴 당 3회)\n· 흑수 - 사 그레고르 : 파열 피해를 가하면, 호흡 횟수 1 얻음 (턴 당 1회)",
+            "new_kr": "- 연계를 진행한 흑수에 따라 홍원 군주 홍루가 강화되며, 강화 효과는 중첩됨",
+            "old_zh": "- 根據進行連攜的黑獸，使鴻園君主 鴻璐獲得強化\n- 強化效果可疊加\n\n．黑獸 卯 筆頭 浮士德：使自身受到來自技能的傷害-5%\n．黑獸 卯 良秀：若自身的速度值高於目標，則使自身造成的傷害+5%\n．黑獸 卯 奧提斯：單方面攻擊命中時，使目標增加1回破裂(每回合最多1次)\n．黑獸 巳 羅佳：暴擊命中時，使目標增加1級破裂強度(每回合最多3次)\n．黑獸 巳 格里高爾：造成破裂傷害時，使自身獲得1回呼吸法(每回合最多1次)",
+            "new_zh": "- 根據進行連攜的黑獸，使鴻園君主 鴻璐獲得強化，強化效果可疊加"
+          }
+        ]
+      },
+      {
+        "key": "EGOgift_cultivation.json|/dataList/2/desc",
+        "hunks": [
+          {
+            "old_kr": "",
+            "new_kr": "\n[홍원 군주 홍루 전용 효과]\n기본 스킬의 코인 위력 +1, 기본 위력 +2\n\n[HeishouSynergy] 수치 3당 기본 스킬의 최종 위력 +1 (최대 3)\n\n이번 턴 동안 흑수 소속 인격이 사용한 스킬 갯수 만큼 다음 턴 시작 시 <noparse>공격 레벨 증가</noparse> (최대 7)",
+            "old_zh": "",
+            "new_zh": "\n[鴻園君主 鴻璐專用效果]\n基礎技能的硬幣威力+1、基礎威力+2\n\n[HeishouSynergy] 數值每有3點，使基礎技能的最終威力+1 (最多3)\n\n下回合開始時，依本回合內黑獸所屬人格使用的技能數量，獲得<noparse>攻擊等級提升</noparse> (最多7)"
+          }
+        ]
+      },
+      {
+        "key": "EGOgift_cultivation.json|/dataList/6/desc",
+        "hunks": [
+          {
+            "old_kr": "",
+            "new_kr": "\n[가주 후보 이스마엘 인격 전용 효과]\n기본 스킬 코인 적중 시 [Combustion], [Laceration], [Vibration], [Sinking] 중 랜덤 1종의 횟수 2 증가 (턴당 스킬 2회 적용)\n\n적에게 ‘적격 - 시[始]’ 사용시, [HitResistDown] 1, [SlashResistDown] 2 부여",
+            "old_zh": "",
+            "new_zh": "\n[家主候選人 以實瑪利人格專用效果]\n基礎技能的硬幣命中時，使目標隨機增加2回 [Combustion]、[Laceration]、[Vibration]、[Sinking] 中的1種 (每回合最多對2次技能生效)\n\n對敵方單位使用「赤擊 - 始」時，施加1層 [HitResistDown] 與2層 [SlashResistDown]"
+          }
+        ]
+      },
+      {
+        "key": "Items.json|/dataList/94/desc",
+        "hunks": [
+          {
+            "old_kr": "낮은 확률로 얻을 수 있으며, 획득 즉시 지·용·인 기초 입문 20개로 전환된다.",
+            "new_kr": "낮은 확률로 얻을 수 있으며, 획득 즉시 지·용·인 기초 입문서 20개로 전환된다.",
+            "old_zh": "獲取機率較低，獲得時將立即轉變為20智、勇、仁 基礎教學書。",
+            "new_zh": "獲取機率較低，獲得時將立即轉變為20智、勇、仁 基礎教學書。"
+          }
+        ]
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/108/content",
+        "hunks": [
+          {
+            "old_kr": "팩 교체 시 아래 팩 중 하나로 바뀝니다",
+            "new_kr": "팩 새로고침 시 아래 팩 중 하나로 바뀝니다",
+            "old_zh": "更換卡包時，會變為以下卡包之一",
+            "new_zh": "刷新卡包時，會變為以下卡包之一"
+          }
+        ]
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/186/content",
+        "hunks": [
+          {
+            "old_kr": "범용 조각 {0}개를 이 휴식에서 아직 쓸 수 있습니다(최대 {1}번).\n휴식 보상을 받으면 휴식이 끝나 이번에는 더 쓸 수 없습니다.",
+            "new_kr": "사용할 수 있는 범용 조각이 남았습니다.\n휴식 보상을 받으면 휴식이 끝나 더 사용할 수 없습니다.",
+            "old_zh": "這次休息還可以使用{0}個通用碎片（最多{1}次）。\n領取休息獎勵後休息就會結束，這次將無法再使用。",
+            "new_zh": "還有可以使用的通用碎片。\n領取休息獎勵後休息就會結束，將無法再使用。"
+          }
+        ]
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/711/content",
+        "hunks": [
+          {
+            "old_kr": "제외된 인격은 장착한 E.G.O를 잃고, 동기화 단계에 따라 그 인격의 조각 일부가 보관됩니다. 다시 영입하면 보관된 조각이 적용됩니다.",
+            "new_kr": "제외된 인격은 동기화 단계에 따라 조각 일부가 보관됩니다. 다시 영입하면 보관된 조각이 적용됩니다.",
+            "old_zh": "被移除的人格會失去裝備的E.G.O，並依同步階段保留該人格的部分碎片。再次招募時，將套用保留的碎片。",
+            "new_zh": "被移除的人格會依同步階段保留部分碎片。再次招募時，將套用保留的碎片。"
+          }
+        ]
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/774/content",
+        "hunks": [
+          {
+            "old_kr": "등장 팩 목록",
+            "new_kr": "승리 보상 : 등장 팩 목록",
+            "old_zh": "出現卡包清單",
+            "new_zh": "勝利獎勵：出現卡包清單"
+          }
+        ]
+      },
+      {
+        "key": "Passive_Ego.json|/dataList/97/name",
+        "hunks": [
+          {
+            "old_kr": "읍루",
+            "new_kr": "읍루[泣淚]",
+            "old_zh": "泣淚",
+            "new_zh": "泣淚"
+          }
+        ]
+      },
+      {
+        "key": "Passives-BossRaid.json|/dataList/16/desc",
+        "hunks": [
+          {
+            "old_kr": "동일한 대상과의 합 횟수가 10 이상이 되면, 합 위력이 현재 (합 횟수/10)만큼 무작위로 증가 또는 감소 (소수점 버림)",
+            "new_kr": "동일한 대상과의 합 횟수가 10을 초과하면, 합 위력이 현재 (합 횟수/10)만큼 무작위로 증가 또는 감소 (소수점 버림)",
+            "old_zh": "與同一目標拚點時，若拚點次數超過10次，則使自身該次拚點時的拚點威力隨機增加或減少(拚點次數 ÷ 10) (無條件捨去)",
+            "new_zh": "與同一目標拚點時，若拚點次數超過10次，則使自身該次拚點時的拚點威力隨機增加或減少(拚點次數 ÷ 10) (無條件捨去)"
+          }
+        ]
+      },
+      {
+        "key": "Passives.json|/dataList/404/name",
+        "hunks": [
+          {
+            "old_kr": "쾌도",
+            "new_kr": "쾌도[快刀]",
+            "old_zh": "快刀",
+            "new_zh": "快刀"
+          }
+        ]
+      },
+      {
+        "key": "Passives.json|/dataList/405/name",
+        "hunks": [
+          {
+            "old_kr": "천구성",
+            "new_kr": "천구성[天究星]",
+            "old_zh": "天究星",
+            "new_zh": "天究星"
+          }
+        ]
+      },
+      {
+        "key": "Passives.json|/dataList/437/name",
+        "hunks": [
+          {
+            "old_kr": "투계",
+            "new_kr": "투계[鬪鷄]",
+            "old_zh": "鬥雞",
+            "new_zh": "鬥雞"
+          }
+        ]
+      },
+      {
+        "key": "Passives.json|/dataList/443/name",
+        "hunks": [
+          {
+            "old_kr": "필두선봉",
+            "new_kr": "필두선봉[筆頭先鋒]",
+            "old_zh": "筆頭先鋒",
+            "new_zh": "筆頭先鋒"
+          }
+        ]
+      },
+      {
+        "key": "Passives.json|/dataList/473/name",
+        "hunks": [
+          {
+            "old_kr": "발파각쇄",
+            "new_kr": "발파각쇄[發破角碎]",
+            "old_zh": "發破角碎",
+            "new_zh": "發破角碎"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Abnormality-a1c9p3.json|/dataList/11/desc",
+        "hunks": [
+          {
+            "old_kr": "- 약지 아비와 약지 제자의 정신력 10 감소",
             "new_kr": "",
-            "old_zh": "關卡開始時，對全體敵方單位施加1層 [ObservedPerson]，\n根據被施加 [ObservedPerson] 的單位數，使自身獲得相應的 [Breath] 強度與 [Breath] 回數\n",
+            "old_zh": "- 使環指父輩以及環指弟子失去10點理智值",
             "new_zh": ""
           }
         ]
       },
       {
-        "key": "Passives_Enemy-schema.json|/dataList/0/desc",
+        "key": "Passives_Abnormality-a1c9p3.json|/dataList/12/desc",
         "hunks": [
           {
-            "old_kr": "정신력이 0 미만으로 내려가지 않음",
-            "new_kr": "정신력이 -15 미만으로 내려가지 않음\n정신력이 -15에서는 [Sinking]으로 정신력 감소 대신 우울 속성 피해를 받음",
-            "old_zh": "理智值不會降至低於0",
-            "new_zh": "理智值不會降至低於-15\n理智值為-15時，[Sinking] 不再減少理智值，改為受到憂鬱屬性傷害"
+            "old_kr": "[Combustion]으로 받는 피해가 2배가 됨",
+            "new_kr": "[Combustion]으로 받는 피해가 3배가 됨",
+            "old_zh": "自身受到的 [Combustion] 傷害加倍",
+            "new_zh": "自身受到的 [Combustion] 傷害變為3倍"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Abnormality-a1c9p3.json|/dataList/14/desc",
+        "hunks": [
+          {
+            "old_kr": "공격 스킬 적중 시 부정적인 효과를 부여하고 동시에 긍정적인 효과를 얻으면, 정신력 4 회복",
+            "new_kr": "공격 스킬 적중 시 부정적인 효과를 부여하고 동시에 긍정적인 효과를 얻으면, 코인 종료 시 정신력 4 회복",
+            "old_zh": "若攻擊技能命中時，對目標施加了負面效果且使自身獲得了正面效果，則使自身恢復4點理智值",
+            "new_zh": "若攻擊技能命中時，對目標施加了負面效果且使自身獲得了正面效果，則硬幣結束時，使自身恢復4點理智值"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Abnormality-a1c9p3.json|/dataList/2/desc",
+        "hunks": [
+          {
+            "old_kr": "공격 스킬 적중 시 부정적인 효과를 부여하고 동시에 긍정적인 효과를 얻으면, 공격 종료 시 정신력 4 회복\n- 이 효과로 정신력 회복 시 자신의 정신력이 최대면 다음 턴에 [ResultEnhancement] 1 얻음 (턴당 1회)",
+            "new_kr": "공격 스킬 적중 시 부정적인 효과를 부여하고 동시에 긍정적인 효과를 얻으면, 코인 종료 시 정신력 4 회복\n- 이 효과로 정신력 회복 시 자신의 정신력이 최대면 다음 턴에 [ResultEnhancement] 1 얻음 (턴당 2회)",
+            "old_zh": "若攻擊技能命中時，對目標施加了負面效果且使自身獲得了正面效果，則攻擊結束時，使自身恢復4點理智值\n- 若透過該效果恢復理智值且自身理智值為最大值，則下回合使自身獲得1層 [ResultEnhancement] (每回合最多1次)",
+            "new_zh": "若攻擊技能命中時，對目標施加了負面效果且使自身獲得了正面效果，則硬幣結束時，使自身恢復4點理智值\n- 若透過該效果恢復理智值且自身理智值為最大值，則下回合使自身獲得1層 [ResultEnhancement] (每回合最多2次)"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Abnormality-a1c9p3.json|/dataList/3/desc",
+        "hunks": [
+          {
+            "old_kr": "",
+            "new_kr": "- 공격 대상이 사망한 경우, 대상 수에 관계 없이 [HumanBoneTheRings] 30, [HumanBloodTheRings] 1만 얻음",
+            "old_zh": "",
+            "new_zh": "- 若攻擊目標死亡，則無論目標數量多少，只獲得30層 [HumanBoneTheRings] 和1層 [HumanBloodTheRings]"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Abnormality-a1c9p3.json|/dataList/44/desc",
+        "hunks": [
+          {
+            "old_kr": "공격 스킬 적중 시 부정적인 효과를 부여하고 동시에 긍정적인 효과를 얻으면, 공격 종료 시 정신력 4 회복\n- 이 효과로 정신력 회복 시 자신의 정신력이 최대면 다음 턴에 [ResultEnhancement] 1 얻음 (턴당 1회)",
+            "new_kr": "공격 스킬 적중 시 부정적인 효과를 부여하고 동시에 긍정적인 효과를 얻으면, 코인 종료 시 정신력 4 회복\n- 이 효과로 정신력 회복 시 자신의 정신력이 최대면 다음 턴에 [ResultEnhancement] 1 얻음 (턴당 2회)",
+            "old_zh": "若攻擊技能命中時，對目標施加了負面效果且使自身獲得了正面效果，則攻擊結束時，使自身恢復4點理智值\n- 若透過該效果恢復理智值且自身理智值為最大值，則下回合使自身獲得1層 [ResultEnhancement] (每回合最多1次)",
+            "new_zh": "若攻擊技能命中時，對目標施加了負面效果且使自身獲得了正面效果，則硬幣結束時，使自身恢復4點理智值\n- 若透過該效果恢復理智值且自身理智值為最大值，則下回合使自身獲得1層 [ResultEnhancement] (每回合最多2次)"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Abnormality-cultivation.json|/dataList/2/desc",
+        "hunks": [
+          {
+            "old_kr": "턴 종료 시 자신의 [ReboundWei]이 최댓값이라면 전부 소모하고 다음 턴에 [LegStrengthHorse]1 감소",
+            "new_kr": "턴 종료 시 자신의 [ReboundWei]이 최댓값이라면 전부 소모하고 [LegStrengthHorse]1 감소",
+            "old_zh": "回合結束時，若自身的 [ReboundWei] 層數為最大值，則消耗所有層數並在下回合失去1層 [LegStrengthHorse]",
+            "new_zh": "回合結束時，若自身的 [ReboundWei] 層數為最大值，則消耗所有層數並失去1層 [LegStrengthHorse]"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Abnormality-twth.json|/dataList/9/desc",
+        "hunks": [
+          {
+            "old_kr": "동일한 대상과의 합 횟수가 10 이상이 되면, 합 위력이 현재 (합 횟수/10)만큼 무작위로 증가 또는 감소 (소수점 버림)",
+            "new_kr": "동일한 대상과의 합 횟수가 10을 초과하면, 합 위력이 현재 (합 횟수/10)만큼 무작위로 증가 또는 감소 (소수점 버림)",
+            "old_zh": "若與同一目標拚點不低於10次，則隨機使自身的拚點威力增加或減少(拚點次數÷10)(無條件捨去)",
+            "new_zh": "若與同一目標拚點超過10次，則隨機使自身的拚點威力增加或減少(拚點次數÷10)(無條件捨去)"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Abnormality.json|/dataList/72/desc",
+        "hunks": [
+          {
+            "old_kr": "떠돌이 여우의 모든 부위에 속박 2 부여. 우산 파편 1 부여.",
+            "new_kr": "떠돌이 여우의 모든 부위에 다음 턴에 속박 2, 우산 파편 1 부여.",
+            "old_zh": "對流浪狐狸的所有部位施加2層束縛 與1層雨傘碎片 。",
+            "new_zh": "下回合對流浪狐狸的所有部位施加2層束縛 與1層雨傘碎片 。"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Abnormality_Refraction2.json|/dataList/6/desc",
+        "hunks": [
+          {
+            "old_kr": "떠돌이 여우 모든 부위에 속박 2 부여.\n떠돌이 여우에게 우산 파편 1 부여.",
+            "new_kr": "떠돌이 여우 모든 부위에 다음 턴에 속박 2, 우산 파편 1 부여.",
+            "old_zh": "並對流浪狐狸的所有部位施加2層束縛 ，\n且對流浪狐狸施加1層雨傘碎片 。",
+            "new_zh": "並於下回合對流浪狐狸的所有部位施加2層束縛 與1層雨傘碎片 。"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Abnormality_Refraction2BokGak.json|/dataList/16/desc",
+        "hunks": [
+          {
+            "old_kr": "이 유닛 사망 시, 떠돌이 여우에게 모든 부위에 [ShardOfUmbrella] 1과 [Binding] 2 부여",
+            "new_kr": "이 유닛 사망 시, 떠돌이 여우에게 모든 부위에 다음 턴에 [ShardOfUmbrella] 1과 [Binding] 2 부여",
+            "old_zh": "該單位死亡時，對流浪狐狸的所有部位施加1層 [ShardOfUmbrella] 與2層 [Binding]",
+            "new_zh": "該單位死亡時，下回合對流浪狐狸的所有部位施加1層 [ShardOfUmbrella] 與2層 [Binding]"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Abnormality_Refraction6.json|/dataList/49/desc",
+        "hunks": [
+          {
+            "old_kr": "[TagGameBuff]가 수감자에 의해 사망했으면, 처치한 수감자는 이번 전투 동안 [ResultEnhancement] 1 얻음 (이 효과는 누적됨)",
+            "new_kr": "[TagGameBuff]가 수감자에 의해 사망했으면, 처치한 수감자는 이번 전투 동안 [ResultEnhancement] 1 얻음 (스킬당 1회, 이 효과는 누적됨)",
+            "old_zh": "若罪人擊殺了 [TagGameBuff]，則使該罪人在本場戰鬥期間獲得1層 [ResultEnhancement] (該效果可疊加)",
+            "new_zh": "若罪人擊殺了 [TagGameBuff]，則使該罪人在本場戰鬥期間獲得1層 [ResultEnhancement] (每個技能最多1次，該效果可疊加)"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Assist.json|/dataList/0/desc",
+        "hunks": [
+          {
+            "old_kr": "자신의 공격 스킬로 대상 처치 시 대상이 가지고 있던, [Burst]만큼 [Breath]을 얻음 (최대 5)",
+            "new_kr": "자신의 공격 스킬로 대상 처치 시 대상이 가지고 있던, [Burst]만큼 [Breath]을 얻음 (최대 5) (턴당 2회)",
+            "old_zh": "自身的攻擊技能擊殺目標時，使自身增加強度等同於目標的 [Burst] 強度的 [Breath] 強度(最多5級)",
+            "new_zh": "自身的攻擊技能擊殺目標時，使自身增加強度等同於目標的 [Burst] 強度的 [Breath] 強度(最多5級)(每回合最多2次)"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Assist.json|/dataList/1/desc",
+        "hunks": [
+          {
+            "old_kr": "부여하는 [Burst] 위력 혹은 [Burst] 횟수 +1 (턴 당 2 회)",
+            "new_kr": "부여하는 [Burst] 위력과 [Burst] 횟수 +1 (턴 당 2 회)",
+            "old_zh": "使目標增加的 [Burst] 強度與 [Burst] 回數額外+1(每回合最多2次)",
+            "new_zh": "使目標增加的 [Burst] 強度與 [Burst] 回數額外+1(每回合最多2次)"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Enemy-cultivation.json|/dataList/6/desc",
+        "hunks": [
+          {
+            "old_kr": "",
+            "new_kr": "\n가시춘에게 받는 피해량 -(자신의 잃은 체력 비율)% (최소 -80%)",
+            "old_zh": "",
+            "new_zh": "\n受到來自賈惜春的傷害-(自身已損失體力比例)%(最少-80%)"
+          }
+        ]
+      },
+      {
+        "key": "Passives_Enemy-cultivation.json|/dataList/7/desc",
+        "hunks": [
+          {
+            "old_kr": "",
+            "new_kr": "흐트러짐 상태가 되면, 아래 효과 발동\n- 이번 턴에 체력 피해를 받지 않음\n- 자신의 해제 가능한 부정적인 효과 전부 제거\n- 해당 턴을 종료함\n",
+            "old_zh": "",
+            "new_zh": "陷入混亂時，發動以下效果\n- 本回合不會受到體力傷害\n- 移除自身所有可解除的負面效果\n- 結束該回合\n"
           }
         ]
       },
@@ -714,10 +2939,461 @@
         "key": "Passives_Enemy-schema.json|/dataList/5/desc",
         "hunks": [
           {
-            "old_kr": "- 정신력이 0 미만으로 내려가지 않음",
-            "new_kr": "- 정신력이 -15 미만으로 내려가지 않음\n- 정신력이 -15에서는 [Sinking]으로 정신력 감소 대신 우울 속성 피해를 받음",
-            "old_zh": "- 理智值不會降至低於0",
-            "new_zh": "- 理智值不會降至低於-15\n- 理智值為-15時，[Sinking] 不再減少理智值，改為受到憂鬱屬性傷害"
+            "old_kr": "- ‘다들 집합’ 사용 시, 아군 2명을 추가로 소환",
+            "new_kr": "- ‘다들 집합’ 사용 시, 아군 2명을 추가로 소환 (턴당 1회)",
+            "old_zh": "- 使用「全員集合」時，額外召喚2名友方單位",
+            "new_zh": "- 使用「全員集合」時，額外召喚2名友方單位(每回合最多1次)"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Abnormality-cultivation.json|/dataList/6/levelList/0/desc",
+        "hunks": [
+          {
+            "old_kr": "",
+            "new_kr": "[WhenUse] 대상의 [Vibration] 2당 기본 위력 +1 (최대 5)",
+            "old_zh": "",
+            "new_zh": "[WhenUse] 目標每帶有2級 [Vibration] 強度，則使本技能的基礎威力+1(最多5)"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Assist-Cultivation.json|/dataList/1/levelList/0/desc",
+        "hunks": [
+          {
+            "old_kr": "[WhenUse] [Breath] 3당, 기본 위력 +1 (최대 3)",
+            "new_kr": "[WhenUse] [Breath] 3당, 코인 위력 +1 (최대 3)",
+            "old_zh": "[WhenUse] 自身每帶有3級 [Breath] 強度，則使本技能的基礎威力+1(最多+3)",
+            "new_zh": "[WhenUse] 自身每帶有3級 [Breath] 強度，則使本技能的硬幣威力+1(最多+3)"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Ego_Personality-06.json|/dataList/8/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "오혈읍루 - 시[始]",
+            "new_kr": "오혈읍루 - 시[汚血泣淚 - 始]",
+            "old_zh": "汙血泣淚 - 始",
+            "new_zh": "汙血泣淚 - 始"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Ego_Personality-06.json|/dataList/9/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "오혈읍루 - 종[終]",
+            "new_kr": "오혈읍루 - 종[汚血泣淚 - 終]",
+            "old_zh": "汙血泣淚 - 終",
+            "new_zh": "汙血泣淚 - 終"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Enemy-cultivation.json|/dataList/10/levelList/0/coinlist/0/coindescs/1/desc",
+        "hunks": [
+          {
+            "old_kr": "[OnSucceedAttack] 자신의 [SnakeStance]당 [BurstPoison] 5 소모 (턴 당 1회)",
+            "new_kr": "[OnSucceedAttack] 자신에게 [SnakeStance]이 있으면, [BurstPoison] 5 소모",
+            "old_zh": "[OnSucceedAttack] 自身每帶有1層 [SnakeStance]，則消耗目標5層 [BurstPoison] (每回合最多1次)",
+            "new_zh": "[OnSucceedAttack] 若自身帶有 [SnakeStance]，則消耗目標5層 [BurstPoison]"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Enemy-cultivation.json|/dataList/2/levelList/0/coinlist/0/coindescs/3/desc",
+        "hunks": [
+          {
+            "old_kr": "[OnSucceedAttack] 다음 턴에 [BurstPoison] 부여",
+            "new_kr": "[OnSucceedAttack] [BurstPoison] 부여",
+            "old_zh": "[OnSucceedAttack] 下回合對目標施加 [BurstPoison]",
+            "new_zh": "[OnSucceedAttack] 對目標施加 [BurstPoison]"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Enemy-cultivation.json|/dataList/6/levelList/0/coinlist/0/coindescs/1/desc",
+        "hunks": [
+          {
+            "old_kr": "[OnSucceedAttack] 다음 턴에 [BurstPoison] 부여 (스킬당 1회)",
+            "new_kr": "[OnSucceedAttack] [BurstPoison] 부여 (스킬당 1회)",
+            "old_zh": "[OnSucceedAttack] 下回合對目標施加 [BurstPoison] (每個技能最多1次)",
+            "new_zh": "[OnSucceedAttack] 對目標施加 [BurstPoison] (每個技能最多1次)"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Enemy-cultivation.json|/dataList/9/levelList/0/desc",
+        "hunks": [
+          {
+            "old_kr": "- 같은 대상을 공격했을 경우, 대상의 [Burst] 횟수가 2 이하면, [Burst] 횟수 1 증가, [BurstPoison] 1 소모",
+            "new_kr": "- 같은 대상을 공격했을 경우, 대상의 [Burst] 횟수가 1 이하면, [Burst] 횟수 1 증가, [BurstPoison] 1 소모",
+            "old_zh": "- 攻擊相同目標時，若目標的 [Burst] 回數不高於2回，則對其施加1回 [Burst] 並消耗其1層 [BurstPoison]",
+            "new_zh": "- 攻擊相同目標時，若目標的 [Burst] 回數不高於1回，則對其施加1回 [Burst] 並消耗其1層 [BurstPoison]"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-01.json|/dataList/38/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "선봉주파",
+            "new_kr": "선봉주파[先鋒走破]",
+            "old_zh": "衝鋒陷陣",
+            "new_zh": "衝鋒陷陣"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-02.json|/dataList/25/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "순보",
+            "new_kr": "순보[瞬步]",
+            "old_zh": "瞬步",
+            "new_zh": "瞬步"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-02.json|/dataList/29/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "흑수 묘 오의 - 운해현현",
+            "new_kr": "흑수 묘 오의 - 운해현현[雲解顯現]",
+            "old_zh": "黑獸 - 卯 奧義 雲解顯現",
+            "new_zh": "黑獸 - 卯 奧義 雲解顯現"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-02.json|/dataList/30/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "초속호위",
+            "new_kr": "초속호위[超速護衛]",
+            "old_zh": "超速護駕",
+            "new_zh": "超速護駕"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-03.json|/dataList/36/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "돌파",
+            "new_kr": "돌파[突破]",
+            "old_zh": "突破",
+            "new_zh": "突破"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-03.json|/dataList/37/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "파죽지세",
+            "new_kr": "파죽지세[破竹之勢]",
+            "old_zh": "破竹之勢",
+            "new_zh": "破竹之勢"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-04.json|/dataList/25/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "순보",
+            "new_kr": "순보[瞬步]",
+            "old_zh": "瞬步",
+            "new_zh": "瞬步"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-09.json|/dataList/22/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "사섬",
+            "new_kr": "사섬[巳閃]",
+            "old_zh": "巳閃",
+            "new_zh": "巳閃"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-09.json|/dataList/24/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "절명사난",
+            "new_kr": "절명사난[絶命巳亂]",
+            "old_zh": "絕命巳亂",
+            "new_zh": "絕命巳亂"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-09.json|/dataList/25/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "반축",
+            "new_kr": "반축[反蹴]",
+            "old_zh": "返蹴",
+            "new_zh": "返蹴"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-11.json|/dataList/28/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "순보",
+            "new_kr": "순보[瞬步]",
+            "old_zh": "瞬步",
+            "new_zh": "瞬步"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-11.json|/dataList/29/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "척살",
+            "new_kr": "척살[刺殺]",
+            "old_zh": "刺殺",
+            "new_zh": "刺殺"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-11.json|/dataList/30/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "각주살검",
+            "new_kr": "각주살검[刻呪殺劍]",
+            "old_zh": "刻咒殺劍",
+            "new_zh": "刻咒殺劍"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-12.json|/dataList/26/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "절사완철",
+            "new_kr": "절사완철[絶巳捥徹]",
+            "old_zh": "絕巳臂穿",
+            "new_zh": "絕巳臂穿"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-12.json|/dataList/27/levelList/0/name",
+        "hunks": [
+          {
+            "old_kr": "반축",
+            "new_kr": "반축[反蹴]",
+            "old_zh": "返蹴",
+            "new_zh": "返蹴"
+          }
+        ]
+      },
+      {
+        "key": "StoryData/E812B.json|/dataList/104/content",
+        "hunks": [
+          {
+            "old_kr": "하하, 로쟈 님이야 말로 자신 있던 분야에서 된통 반격당하신 건 아니었겠죠?",
+            "new_kr": "하하, 로쟈 씨야말로 자신 있던 분야에서 된통 반격당하신 건 아니었겠죠?",
+            "old_zh": "哈哈，羅佳小姐不也在自己擅長的領域被狠狠地反咬了一口嗎？",
+            "new_zh": "哈哈，羅佳小姐不也在自己擅長的領域被狠狠地反咬了一口嗎？"
+          }
+        ]
+      },
+      {
+        "key": "TutorialMainUIText.json|/dataList/954/content",
+        "hunks": [
+          {
+            "old_kr": "절차탁춘 이벤트 기간이 표시됩니다. 이벤트 기간 동안 절차탁춘 스테이지, 거울 던전을 클리어하거나 주요 이야기 스테이지를 이벤트 시작 후 처음으로 클리어할 경우, [지·용·인 기초 입문]을 획득할 수 있습니다.\n※ 단, 채광과 거울굴절철도에서는 [지·용·인 기초 입문]을 획득할 수 없습니다.",
+            "new_kr": "절차탁춘 이벤트 기간이 표시됩니다. 이벤트 기간 동안 절차탁춘 스테이지, 거울 던전을 클리어하거나 주요 이야기 스테이지를 이벤트 시작 후 처음으로 클리어할 경우, [지·용·인 기초 입문서]를 획득할 수 있습니다.\n※ 단, 채광과 거울굴절철도에서는 [지·용·인 기초 입문서]를 획득할 수 없습니다.",
+            "old_zh": "此處展示了切磋琢春活動的持續時間。通關活動關卡可獲取[智、勇、仁 基礎教學書]。除此之外，首次通關主線關卡、鏡像迷宮也可獲取[智、勇、仁 基礎教學書]。\n\n※ 採光關卡與折射軌道中無法獲取[智、勇、仁 基礎教學書]。",
+            "new_zh": "此處展示了切磋琢春活動的持續時間。通關活動關卡可獲取[智、勇、仁 基礎教學書]。除此之外，首次通關主線關卡、鏡像迷宮也可獲取[智、勇、仁 基礎教學書]。\n\n※ 採光關卡與折射軌道中無法獲取[智、勇、仁 基礎教學書]。"
+          }
+        ]
+      },
+      {
+        "key": "TutorialMainUIText.json|/dataList/956/content",
+        "hunks": [
+          {
+            "old_kr": "절차탁춘 이벤트는 스토리 스테이지를 포함하여 총 12개의 스테이지로 구성됩니다. 이벤트 전투에서는 클리어 보상과 별개로 초회 보상으로 [지·용·인 기초 입문]을 획득할 수 있습니다 (전투당 최초 1회 한정).",
+            "new_kr": "절차탁춘 이벤트는 스토리 스테이지를 포함하여 총 12개의 스테이지로 구성됩니다. 이벤트 전투에서는 클리어 보상과 별개로 초회 보상으로 [지·용·인 기초 입문서]를 획득할 수 있습니다 (전투당 최초 1회 한정).",
+            "old_zh": "切磋琢春包括劇情關卡在內共有12關。\n\n這些關卡均有[智、勇、仁 基礎教學書]作為首次通關獎勵（每個關卡僅首次通關時可獲得）。",
+            "new_zh": "切磋琢春包括劇情關卡在內共有12關。\n\n這些關卡均有[智、勇、仁 基礎教學書]作為首次通關獎勵（每個關卡僅首次通關時可獲得）。"
+          }
+        ]
+      },
+      {
+        "key": "TutorialMainUIText.json|/dataList/958/content",
+        "hunks": [
+          {
+            "old_kr": "이벤트 기간 동안 이벤트 특화 대상 인격을 편성하여 스테이지와 거울 던전을 클리어하면 [지·용·인 기초 입문]의 획득량이 상승합니다.",
+            "new_kr": "이벤트 기간 동안 이벤트 특화 대상 인격을 편성하여 스테이지와 거울 던전을 클리어하면 [지·용·인 기초 입문서]의 획득량이 상승합니다.",
+            "old_zh": "在隊伍中編入活動加成角色與E.G.O後通關活動關卡及鏡像迷宮，能夠提升[智、勇、仁 基礎教學書]的獲取量。",
+            "new_zh": "在隊伍中編入活動加成角色後通關活動關卡及鏡像迷宮，能夠提升[智、勇、仁 基礎教學書]的獲取量。"
+          }
+        ]
+      },
+      {
+        "key": "TutorialMainUIText.json|/dataList/962/content",
+        "hunks": [
+          {
+            "old_kr": "미션을 완료하면 [업적]에서 [지·용·인 기초 입문]을 얻을 수 있습니다.",
+            "new_kr": "미션을 완료하면 [업적]에서 [지·용·인 기초 입문서]를 얻을 수 있습니다.",
+            "old_zh": "完成任務可在[成就]中領取[智、勇、仁 基礎教學書]作為獎勵。",
+            "new_zh": "完成任務可在[成就]中領取[智、勇、仁 基礎教學書]作為獎勵。"
+          }
+        ]
+      },
+      {
+        "key": "TutorialMainUIText.json|/dataList/964/content",
+        "hunks": [
+          {
+            "old_kr": "획득한 [지·용·인 기초 입문]을 소모하여 [보상 교환]에서 다양한 보상을 얻을 수 있습니다.",
+            "new_kr": "획득한 [지·용·인 기초 입문서]를 소모하여 [보상 교환]에서 다양한 보상을 얻을 수 있습니다.",
+            "old_zh": "在[獎勵兌換]處中花費持有的[智、勇、仁 基礎教學書]可獲得各種獎勵。",
+            "new_zh": "在[獎勵兌換]處中花費持有的[智、勇、仁 基礎教學書]可獲得各種獎勵。"
+          }
+        ]
+      },
+      {
+        "key": "TutorialMainUIText.json|/dataList/970/content",
+        "hunks": [
+          {
+            "old_kr": "전투에서 승리할 경우, 낮은 확률로 [비급이 아닌 척하는 비전서]를 획득할 수 있습니다. 획득한 [비급이 아닌 척하는 비전서]는 [지·용·인 기초 입문] 20개로 자동 전환됩니다.",
+            "new_kr": "전투에서 승리할 경우, 낮은 확률로 [비급이 아닌 척하는 비전서]를 획득할 수 있습니다. 획득한 [비급이 아닌 척하는 비전서]는 [지·용·인 기초 입문서] 20개로 자동 전환됩니다.",
+            "old_zh": "戰鬥勝利後，有低機率獲得[假裝不是秘笈的秘笈]。[假裝不是秘笈的秘笈]將會自動轉換為20個[智、勇、仁 基礎教學書]。",
+            "new_zh": "戰鬥勝利後，有低機率獲得[假裝不是秘笈的秘笈]。[假裝不是秘笈的秘笈]將會自動轉換為20個[智、勇、仁 基礎教學書]。"
+          }
+        ]
+      },
+      {
+        "key": "UnitKeyword-a1c9p3.json|/dataList/11/content",
+        "hunks": [
+          {
+            "old_kr": "<color=#d40000><s>큰 형님</s></color>",
+            "new_kr": "<color=#7d7d7d><s>큰 형님</s></color>",
+            "old_zh": "<color=#d40000><s>長兄</s></color>",
+            "new_zh": "<color=#7d7d7d><s>長兄</s></color>"
+          }
+        ]
+      },
+      {
+        "key": "UnitKeyword-a1c9p3.json|/dataList/12/content",
+        "hunks": [
+          {
+            "old_kr": "<color=#d40000><s>언더보스</s></color>",
+            "new_kr": "<color=#7d7d7d><s>언더보스</s></color>",
+            "old_zh": "<color=#d40000><s>二老闆</s></color>",
+            "new_zh": "<color=#7d7d7d><s>二老闆</s></color>"
+          }
+        ]
+      },
+      {
+        "key": "UnitKeyword-a1c9p3.json|/dataList/15/content",
+        "hunks": [
+          {
+            "old_kr": "<color=#d40000><s>7대 패밀리<s></color>",
+            "new_kr": "<color=#7d7d7d><s>7대 패밀리</s></color>",
+            "old_zh": "<color=#d40000><s>七大家族<s></color>",
+            "new_zh": "<color=#7d7d7d><s>七大家族</s></color>"
+          }
+        ]
+      },
+      {
+        "key": "UnitKeyword-a1c9p3.json|/dataList/16/content",
+        "hunks": [
+          {
+            "old_kr": "<color=#d40000><s>마에스트로<s></color>",
+            "new_kr": "<color=#7d7d7d><s>마에스트로</s></color>",
+            "old_zh": "<color=#d40000><s>大師<s></color>",
+            "new_zh": "<color=#7d7d7d><s>大師</s></color>"
+          }
+        ]
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/58/content",
+        "hunks": [
+          {
+            "old_kr": "<color=#d40000><s>가씨 가문</s></color>",
+            "new_kr": "<color=#7d7d7d><s>가씨 가문</s></color>",
+            "old_zh": "<color=#d40000><s>賈氏家族</s></color>",
+            "new_zh": "<color=#7d7d7d><s>賈氏家族</s></color>"
+          }
+        ]
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/62/content",
+        "hunks": [
+          {
+            "old_kr": "<color=#d40000><s>흑수 필두</s></color>",
+            "new_kr": "<color=#7d7d7d><s>흑수 필두</s></color>",
+            "old_zh": "<color=#d40000><s>黑獸 筆頭</s></color>",
+            "new_zh": "<color=#7d7d7d><s>黑獸 筆頭</s></color>"
+          }
+        ]
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/75/content",
+        "hunks": [
+          {
+            "old_kr": "<s>손가락</s>",
+            "new_kr": "<color=#7d7d7d><s>손가락</s></color>",
+            "old_zh": "<s>手指</s>",
+            "new_zh": "<color=#7d7d7d><s>手指</s></color>"
+          }
+        ]
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/76/content",
+        "hunks": [
+          {
+            "old_kr": "<s>중지</s>",
+            "new_kr": "<color=#7d7d7d><s>중지</s></color>",
+            "old_zh": "<s>中指</s>",
+            "new_zh": "<color=#7d7d7d><s>中指</s></color>"
+          }
+        ]
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/77/content",
+        "hunks": [
+          {
+            "old_kr": "<s>거미집</s>",
+            "new_kr": "<color=#7d7d7d><s>거미집</s></color>",
+            "old_zh": "<s>蜘蛛巢</s>",
+            "new_zh": "<color=#7d7d7d><s>蜘蛛巢</s></color>"
+          }
+        ]
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/80/content",
+        "hunks": [
+          {
+            "old_kr": "<color=#d40000><s>지혜성</s></color>",
+            "new_kr": "<color=#7d7d7d><s>지혜성</s></color>",
+            "old_zh": "<color=#d40000><s>地慧星</s></color>",
+            "new_zh": "<color=#7d7d7d><s>地慧星</s></color>"
+          }
+        ]
+      },
+      {
+        "key": "UnitKeyword.json|/dataList/81/content",
+        "hunks": [
+          {
+            "old_kr": "<color=#d40000><s>큰 누님</s></color>",
+            "new_kr": "<color=#7d7d7d><s>큰 누님</s></color>",
+            "old_zh": "<color=#d40000><s>長姐</s></color>",
+            "new_zh": "<color=#7d7d7d><s>長姐</s></color>"
           }
         ]
       }
@@ -755,10 +3431,10 @@
         "Skills_Abnormality_Refraction1_bokgak.json|/dataList/96/levelList/0/coinlist/0/coindescs/0/desc"
       ],
       "counts": [
-        51,
+        53,
         3
       ],
-      "units": 54
+      "units": 56
     },
     {
       "family": "ally",
@@ -791,10 +3467,10 @@
         "Skills_Abnormality_Refraction1_bokgak.json|/dataList/0/levelList/0/coinlist/1/coindescs/0/desc"
       ],
       "counts": [
-        19,
+        20,
         1
       ],
-      "units": 20
+      "units": 21
     },
     {
       "family": "enemy",
@@ -962,6 +3638,24 @@
       "units": 11
     },
     {
+      "family": "ally",
+      "field": "desc",
+      "kr": "[OnSucceedAttack] [Breath] <style=\"highlight\">2</style> 얻음",
+      "zh": [
+        "[OnSucceedAttack] 使自身獲得<style=\"highlight\">2</style>級 [Breath] 強度",
+        "[OnSucceedAttack] 使自身增加<style=\"highlight\">2</style>級 [Breath] 強度"
+      ],
+      "keys": [
+        "Skills_personality-02.json|/dataList/32/levelList/1/coinlist/1/coindescs/0/desc",
+        "Skills_personality-06.json|/dataList/20/levelList/1/coinlist/1/coindescs/1/desc"
+      ],
+      "counts": [
+        8,
+        2
+      ],
+      "units": 10
+    },
+    {
       "family": "enemy",
       "field": "desc",
       "kr": "[OnSucceedAttack] 개화 1 부여",
@@ -1096,24 +3790,6 @@
       "counts": [
         8,
         1
-      ],
-      "units": 9
-    },
-    {
-      "family": "ally",
-      "field": "desc",
-      "kr": "[OnSucceedAttack] [Breath] <style=\"highlight\">2</style> 얻음",
-      "zh": [
-        "[OnSucceedAttack] 使自身獲得<style=\"highlight\">2</style>級 [Breath] 強度",
-        "[OnSucceedAttack] 使自身增加<style=\"highlight\">2</style>級 [Breath] 強度"
-      ],
-      "keys": [
-        "Skills_personality-02.json|/dataList/32/levelList/1/coinlist/1/coindescs/0/desc",
-        "Skills_personality-06.json|/dataList/20/levelList/1/coinlist/1/coindescs/1/desc"
-      ],
-      "counts": [
-        7,
-        2
       ],
       "units": 9
     },
@@ -1361,6 +4037,31 @@
       "units": 8
     },
     {
+      "family": "identity",
+      "field": "title",
+      "kr": "홍원 가주",
+      "zh": [
+        "鴻園家主",
+        "鴻園 家主"
+      ],
+      "keys": [
+        "StoryData/P10613.json|/dataList/23/title",
+        "StoryData/P11018.json|/dataList/41/title"
+      ],
+      "counts": [
+        4,
+        4
+      ],
+      "units": 8,
+      "new": 4,
+      "new_keys": [
+        "StoryData/P11018.json|/dataList/41/title",
+        "StoryData/P11018.json|/dataList/47/title",
+        "StoryData/P11018.json|/dataList/50/title",
+        "StoryData/P11018.json|/dataList/52/title"
+      ]
+    },
+    {
       "family": "story-main",
       "field": "desc",
       "kr": "컨테이너들이 있는 층을 지나 내려오니, 서늘한 공기가 우리를 맞이한다. 곳곳에 보이는 얼음들은 끝이 머지않았음을 암시한다.",
@@ -1375,6 +4076,24 @@
       "counts": [
         2,
         6
+      ],
+      "units": 8
+    },
+    {
+      "family": "ui",
+      "field": "content",
+      "kr": "특정 추출 파우스트",
+      "zh": [
+        "特定提取：浮士德",
+        "定向提取：浮士德"
+      ],
+      "keys": [
+        "GachaTitle.json|/dataList/14/content",
+        "GachaTitle.json|/dataList/78/content"
+      ],
+      "counts": [
+        3,
+        5
       ],
       "units": 8
     },
@@ -1925,24 +4644,6 @@
       "units": 7
     },
     {
-      "family": "ui",
-      "field": "content",
-      "kr": "특정 추출 파우스트",
-      "zh": [
-        "特定提取：浮士德",
-        "定向提取：浮士德"
-      ],
-      "keys": [
-        "GachaTitle.json|/dataList/14/content",
-        "GachaTitle.json|/dataList/78/content"
-      ],
-      "counts": [
-        2,
-        5
-      ],
-      "units": 7
-    },
-    {
       "family": "abnormality",
       "field": "story",
       "kr": "그것과 조우하고 얻은 정보를 기록합니다.\n<취업 규정> 11조 2항에 의거하여, 그것을 환상체로 분류하겠습니다.\n<취업 규정> 11조 2항 부칙 3에 의거하여, 그것을 석판 환상체의 하위 환상체로 분류하겠습니다.\n그것은 마치 투박한 잠수부의 헬멧이 연상 되는 듯한 가면을 쓰고 있었습니다. 재질은 경도가 높은 석재로 되어있는 것 같았고, 잘 다듬고 가공된 듯 겉 표면에 모난 흔적이 없었습니다.\n정정합니다. 다듬고 가공된 것이 아니라, 그것은 ‘원래부터 그런 형태로’ 만들어진 듯 합니다. 어떠한 인공적인 가공의 흔적이 없었습니다.\n신체는 마치 근육 다발과 같은 형태였습니다. 피부나 껍질 따위가 덮고 있지 않아, 굉장히 유약해 보이지만 다수가 존재할 때는 대처하기 어려울 것 같습니다.\n이상으로 보고를 마칩니다.\n다음에는 직접 전투를 하여 결과를 보고하도록 하겠습니다.",
@@ -2007,24 +4708,6 @@
       "keys": [
         "Skills_Ego.json|/dataList/62/levelList/0/coinlist/0/coindescs/1/desc",
         "Skills_Ego.json|/dataList/63/levelList/0/coinlist/0/coindescs/1/desc"
-      ],
-      "counts": [
-        3,
-        3
-      ],
-      "units": 6
-    },
-    {
-      "family": "ally",
-      "field": "name",
-      "kr": "돌파",
-      "zh": [
-        "正拳突破",
-        "突破"
-      ],
-      "keys": [
-        "Skills.json|/dataList/55/levelList/0/name",
-        "Skills_personality-03.json|/dataList/36/levelList/0/name"
       ],
       "counts": [
         3,
@@ -2161,6 +4844,42 @@
         2,
         1,
         3
+      ],
+      "units": 6
+    },
+    {
+      "family": "enemy",
+      "field": "desc",
+      "kr": "대상의 ([Laceration] + [Laceration] 횟수)당 피해량 +1% (최대 100%)",
+      "zh": [
+        "若目標帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+100%)",
+        "若目標帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，則使本硬幣造成傷害+1%(最多+100%)"
+      ],
+      "keys": [
+        "Skills_Abnormality-cultivation-re.json|/dataList/12/levelList/0/coinlist/0/coindescs/0/desc",
+        "Skills_Abnormality-cultivation.json|/dataList/15/levelList/0/coinlist/0/coindescs/1/desc"
+      ],
+      "counts": [
+        3,
+        3
+      ],
+      "units": 6
+    },
+    {
+      "family": "enemy",
+      "field": "desc",
+      "kr": "대상의 ([Laceration] + [Laceration] 횟수)당 피해량 +1% (최대 20%)",
+      "zh": [
+        "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+20%)",
+        "若目標自身帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+20%)"
+      ],
+      "keys": [
+        "Skills_Abnormality-cultivation-re.json|/dataList/11/levelList/0/coinlist/2/coindescs/0/desc",
+        "Skills_Enemy-a1c8p1.json|/dataList/38/levelList/0/coinlist/2/coindescs/0/desc"
+      ],
+      "counts": [
+        2,
+        4
       ],
       "units": 6
     },
@@ -2647,24 +5366,6 @@
       "counts": [
         4,
         1
-      ],
-      "units": 5
-    },
-    {
-      "family": "enemy",
-      "field": "desc",
-      "kr": "대상의 ([Laceration] + [Laceration] 횟수)당 피해량 +1% (최대 20%)",
-      "zh": [
-        "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+20%)",
-        "若目標自身帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+20%)"
-      ],
-      "keys": [
-        "Skills_Abnormality-cultivation.json|/dataList/11/levelList/0/coinlist/2/coindescs/0/desc",
-        "Skills_Enemy-a1c8p1.json|/dataList/38/levelList/0/coinlist/2/coindescs/0/desc"
-      ],
-      "counts": [
-        1,
-        4
       ],
       "units": 5
     },
@@ -3184,24 +5885,6 @@
     {
       "family": "enemy",
       "field": "desc",
-      "kr": "대상의 ([Laceration] + [Laceration] 횟수)당 피해량 +1% (최대 100%)",
-      "zh": [
-        "若目標帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+100%)",
-        "若目標帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，則使本硬幣造成傷害+1%(最多+100%)"
-      ],
-      "keys": [
-        "Skills_Abnormality-cultivation.json|/dataList/12/levelList/0/coinlist/0/coindescs/0/desc",
-        "Skills_Abnormality-cultivation.json|/dataList/15/levelList/0/coinlist/0/coindescs/1/desc"
-      ],
-      "counts": [
-        1,
-        3
-      ],
-      "units": 4
-    },
-    {
-      "family": "enemy",
-      "field": "desc",
       "kr": "대상의 [Combustion]과 [Vibration]의 합 4당 최종 위력 +1 (최대 2)",
       "zh": [
         "目標的 [Combustion] 與 [Vibration] 強度之和每有4級，則使本技能的最終威力+1(最多+2)",
@@ -3288,6 +5971,28 @@
         2
       ],
       "units": 4
+    },
+    {
+      "family": "enemy",
+      "field": "name",
+      "kr": "다들 집합",
+      "zh": [
+        "全員集合",
+        "全體集合"
+      ],
+      "keys": [
+        "Skills_Abnormality-BossRaid.json|/dataList/4/levelList/0/name",
+        "Skills_Abnormality-a1c5p2.json|/dataList/6/levelList/0/name"
+      ],
+      "counts": [
+        3,
+        1
+      ],
+      "units": 4,
+      "new": 1,
+      "new_keys": [
+        "Skills_Enemy-schema.json|/dataList/20/levelList/0/name"
+      ]
     },
     {
       "family": "enemy",
@@ -3852,6 +6557,28 @@
         2
       ],
       "units": 4
+    },
+    {
+      "family": "ui",
+      "field": "content",
+      "kr": "코스트",
+      "zh": [
+        "經費",
+        "罪孽碎片消耗"
+      ],
+      "keys": [
+        "LimtochessUI.json|/dataList/1215/content",
+        "MainUIText.json|/dataList/92/content"
+      ],
+      "counts": [
+        3,
+        1
+      ],
+      "units": 4,
+      "new": 1,
+      "new_keys": [
+        "LimtochessUI.json|/dataList/1215/content"
+      ]
     },
     {
       "family": "ui",
@@ -4485,6 +7212,24 @@
     },
     {
       "family": "enemy",
+      "field": "desc",
+      "kr": "자신의 잃은 체력 1%당 가하는 피해량 +2% (최대 100%)",
+      "zh": [
+        "自身每失去1%的體力，使自身造成的傷害+2%(最多+100%)",
+        "自身每失去1%體力，則使自身造成的傷害+2%(最多100%)"
+      ],
+      "keys": [
+        "Passives_Abnormality-cultivation-re.json|/dataList/7/desc",
+        "Passives_Enemy-a1c8p1.json|/dataList/18/desc"
+      ],
+      "counts": [
+        2,
+        1
+      ],
+      "units": 3
+    },
+    {
+      "family": "enemy",
       "field": "name",
       "kr": "고통 새기기",
       "zh": [
@@ -4543,20 +7288,24 @@
     {
       "family": "enemy",
       "field": "name",
-      "kr": "다들 집합",
+      "kr": "만취 수행",
       "zh": [
-        "全員集合",
-        "全體集合"
+        "泥醉修行",
+        "爛醉修行"
       ],
       "keys": [
-        "Skills_Abnormality-BossRaid.json|/dataList/4/levelList/0/name",
-        "Skills_Abnormality-a1c5p2.json|/dataList/6/levelList/0/name"
+        "Passives_Abnormality-cultivation-re.json|/dataList/7/name",
+        "Passives_Enemy-a1c8p1.json|/dataList/18/name"
       ],
       "counts": [
         2,
         1
       ],
-      "units": 3
+      "units": 3,
+      "new": 1,
+      "new_keys": [
+        "Passives_Abnormality-cultivation-re.json|/dataList/7/name"
+      ]
     },
     {
       "family": "enemy",
@@ -5263,24 +8012,6 @@
       "counts": [
         2,
         1
-      ],
-      "units": 3
-    },
-    {
-      "family": "ui",
-      "field": "content",
-      "kr": "코스트",
-      "zh": [
-        "罪孽碎片消耗",
-        "經費"
-      ],
-      "keys": [
-        "MainUIText.json|/dataList/92/content",
-        "TutorialMainUIText.json|/dataList/342/content"
-      ],
-      "counts": [
-        1,
-        2
       ],
       "units": 3
     },
@@ -7123,24 +9854,6 @@
     {
       "family": "enemy",
       "field": "desc",
-      "kr": "자신의 잃은 체력 1%당 가하는 피해량 +2% (최대 100%)",
-      "zh": [
-        "自身每失去1%的體力，使自身造成的傷害+2%(最多+100%)",
-        "自身每失去1%體力，則使自身造成的傷害+2%(最多100%)"
-      ],
-      "keys": [
-        "Passives_Abnormality-cultivation.json|/dataList/6/desc",
-        "Passives_Enemy-a1c8p1.json|/dataList/18/desc"
-      ],
-      "counts": [
-        1,
-        1
-      ],
-      "units": 2
-    },
-    {
-      "family": "enemy",
-      "field": "desc",
       "kr": "적 처치 시, 본체 및 부위 체력을 200 회복.\n다음 턴에 [Agility] 1, [DefenseUp] 3, [AttackUp] 2 얻음.",
       "zh": [
         "擊殺敵方單位時，使自身本體與部位恢復200點體力。\n下回合使自身獲得1層 [Agility]、3層 [DefenseUp] 與2層 [AttackUp]。",
@@ -7302,6 +10015,28 @@
     },
     {
       "family": "enemy",
+      "field": "flavor",
+      "kr": "다시 흙으로",
+      "zh": [
+        "再歸於土",
+        "再次歸於塵土"
+      ],
+      "keys": [
+        "Passives_Abnormality-a1c10p2.json|/dataList/7/flavor",
+        "Passives_Abnormality-mr8.json|/dataList/41/flavor"
+      ],
+      "counts": [
+        1,
+        1
+      ],
+      "units": 2,
+      "new": 1,
+      "new_keys": [
+        "Passives_Abnormality-mr8.json|/dataList/41/flavor"
+      ]
+    },
+    {
+      "family": "enemy",
       "field": "name",
       "kr": "근접 전투",
       "zh": [
@@ -7339,20 +10074,24 @@
     {
       "family": "enemy",
       "field": "name",
-      "kr": "만취 수행",
+      "kr": "더럽혀진 몸",
       "zh": [
-        "泥醉修行",
-        "爛醉修行"
+        "汙穢之軀",
+        "汙穢之驅"
       ],
       "keys": [
-        "Passives_Abnormality-cultivation.json|/dataList/6/name",
-        "Passives_Enemy-a1c8p1.json|/dataList/18/name"
+        "Passives_Abnormality-mr8.json|/dataList/26/name",
+        "Passives_Abnormality_Refraction6.json|/dataList/25/name"
       ],
       "counts": [
         1,
         1
       ],
-      "units": 2
+      "units": 2,
+      "new": 1,
+      "new_keys": [
+        "Passives_Abnormality-mr8.json|/dataList/26/name"
+      ]
     },
     {
       "family": "enemy",
@@ -7371,6 +10110,28 @@
         1
       ],
       "units": 2
+    },
+    {
+      "family": "enemy",
+      "field": "name",
+      "kr": "봄의 탄생",
+      "zh": [
+        "春之誕生",
+        "春之誕"
+      ],
+      "keys": [
+        "Skills_Abnormality-a1c10p2.json|/dataList/8/levelList/0/name",
+        "Skills_Abnormality_Mirror8-extreme.json|/dataList/0/levelList/0/name"
+      ],
+      "counts": [
+        1,
+        1
+      ],
+      "units": 2,
+      "new": 1,
+      "new_keys": [
+        "Skills_Abnormality_Mirror8-extreme.json|/dataList/0/levelList/0/name"
+      ]
     },
     {
       "family": "enemy",
@@ -8127,6 +10888,28 @@
         1
       ],
       "units": 2
+    },
+    {
+      "family": "mirror",
+      "field": "message",
+      "kr": "도와주지 않는다.",
+      "zh": [
+        "不幫忙。",
+        "決定不幫忙。"
+      ],
+      "keys": [
+        "ActionEvents-cultivation-re.json|/dataList/2/options/1/message",
+        "ActionEvents-walpu8.json|/dataList/7/options/2/message"
+      ],
+      "counts": [
+        1,
+        1
+      ],
+      "units": 2,
+      "new": 1,
+      "new_keys": [
+        "ActionEvents-cultivation-re.json|/dataList/2/options/1/message"
+      ]
     },
     {
       "family": "mirror",
@@ -10755,6 +13538,28 @@
         1
       ],
       "units": 2
+    },
+    {
+      "family": "ui",
+      "field": "content",
+      "kr": "가한 피해량",
+      "zh": [
+        "造成的傷害",
+        "造成傷害"
+      ],
+      "keys": [
+        "LimtochessUI.json|/dataList/1142/content",
+        "MainUIText.json|/dataList/187/content"
+      ],
+      "counts": [
+        1,
+        1
+      ],
+      "units": 2,
+      "new": 1,
+      "new_keys": [
+        "LimtochessUI.json|/dataList/1142/content"
+      ]
     },
     {
       "family": "ui",

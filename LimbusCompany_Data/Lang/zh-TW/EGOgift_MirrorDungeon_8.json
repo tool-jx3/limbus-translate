@@ -183,6 +183,109 @@
           "simpleDesc": "消耗罪孽碎片，使技能3、E.G.O技能<noparse>造成的傷害</noparse>增加"
         }
       ]
+    },
+    {
+      "id": 9303,
+      "name": "逆鱗：葬花楔",
+      "desc": "[編隊順序第1位人格專用效果]\n關卡首次開始時，獲得1層 [YesDragonGift] \n\n依該人格損失的體力比例，<noparse>造成的傷害增加</noparse>\n(每損失1%體力，造成的傷害+1%)\n\n該人格在本回合受到使體力降至0的傷害時，該回合內體力不會降至低於1，解除因傷害陷入的混亂狀態，並獲得等同最大體力50%的護盾 (每場戰鬥最多1次，強制混亂除外)\n- 透過此效果獲得的護盾在回合結束時也不會消失\n- 此效果發動時，[YesDragonGift] 消失\n\n若目標為鴻園君主 鴻璐，回合開始時對該目標施加1層 [YesDragonHostility] (每回合最多1次)\n\n擁有 [YesDragonHostility] 的人格被敵人擊中時，[YesDragonHostility] 消失，之後該回合內所有友方單位的技能最終威力+2、造成的傷害+20%",
+      "simpleDesc": [
+        {
+          "abilityID": 9303,
+          "simpleDesc": "獲得 [YesDragonGift]"
+        },
+        {
+          "abilityID": 93031,
+          "simpleDesc": "依損失的體力比例，<noparse>造成的傷害增加</noparse>"
+        },
+        {
+          "abilityID": 93032,
+          "simpleDesc": "體力不會降至低於1，並獲得護盾"
+        },
+        {
+          "abilityID": 93033,
+          "simpleDesc": "對鴻園君主 鴻璐施加 [YesDragonHostility]"
+        },
+        {
+          "abilityID": 93034,
+          "simpleDesc": "所有友方單位的技能最終威力、<noparse>造成的傷害增加</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9304,
+      "name": "兒童用剪刀",
+      "desc": "回合開始時編隊順序最前的友方單位在拚點中硬幣被破壞時，每有1枚被破壞的硬幣，使該技能的拚點威力+2 (最多+10)\n\n回合開始時編隊順序最前的友方單位，其被破壞的無法被破壞的硬幣開始攻擊時，最終威力+2、造成的傷害+50%",
+      "simpleDesc": [
+        {
+          "abilityID": 9304,
+          "simpleDesc": "依被破壞的硬幣數，<noparse>拚點威力提升</noparse>"
+        },
+        {
+          "abilityID": 93041,
+          "simpleDesc": "被破壞的無法被破壞的硬幣最終威力、<noparse>造成的傷害增加</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9305,
+      "name": "空著的刀架",
+      "desc": "回合開始時，若蜘蛛巢所屬人格不低於5名，則發動 (以編隊人數為準)。\n\n友方單位造成的斬擊傷害+20%\n\n若為蜘蛛巢所屬\n- 技能1的拚點威力+1\n- 技能2的基礎威力+1\n- 技能3的硬幣威力+(3/硬幣數) (最少1，無條件捨去)\n\n[蜘蛛巢 弟子專用效果]\n若與自身同一手指的父輩在編隊中，則技能3的最終威力+2、造成的傷害+20% (包括已陣亡的人員，不包括E.G.O技能)\n\n[蜘蛛巢 父輩專用效果]\n若與自身同一手指的弟子在編隊中，則技能3造成的傷害+40% (包括已陣亡的人員，不包括E.G.O技能)\n\n[蜘蛛巢之刀 良秀專用效果]\n若沒有存活的友方單位，則技能造成的傷害+40%\n「空間斬 - 殘」的最後一枚硬幣命中時，造成等同最終傷害40%的斬擊傷害",
+      "simpleDesc": [
+        {
+          "abilityID": 9305,
+          "simpleDesc": "友方單位<noparse>造成的斬擊傷害增加</noparse>"
+        },
+        {
+          "abilityID": 93051,
+          "simpleDesc": "技能1、2、3的<noparse>威力提升</noparse>"
+        },
+        {
+          "abilityID": 93055,
+          "simpleDesc": "技能3最終威力、<noparse>造成的傷害增加</noparse>"
+        },
+        {
+          "abilityID": 93052,
+          "simpleDesc": "技能3<noparse>造成的傷害增加</noparse>"
+        },
+        {
+          "abilityID": 93053,
+          "simpleDesc": "技能<noparse>造成的傷害增加</noparse>"
+        },
+        {
+          "abilityID": 93054,
+          "simpleDesc": "依最終傷害造成斬擊傷害"
+        }
+      ]
+    },
+    {
+      "id": 9306,
+      "name": "循環式隨機獎勵裝置",
+      "desc": "回合開始時，獲得(當前回合數+當前樓層數)層 [RailWayTwoGift]，並為 [RailWayTwoGift] 的效果隨機套用以下效果中的1種 (最多15次)\n- 造成的暴怒傷害+10%\n- 造成的色慾傷害+10%\n- 造成的怠惰傷害+10%\n- 造成的暴食傷害+10%\n- 造成的憂鬱傷害+10%\n- 造成的傲慢傷害+10%\n- 造成的嫉妒傷害+10%",
+      "simpleDesc": [
+        {
+          "abilityID": 9306,
+          "simpleDesc": "獲得 [RailWayTwoGift]"
+        }
+      ]
+    },
+    {
+      "id": 9307,
+      "name": "曾飄揚著粉色花瓣的異想體之卵",
+      "desc": "編隊順序最前的友方單位攻擊命中時，若沒有帶有 [AlriuneGift] 的目標，則對該目標施加 [AlriuneGift] (每回合最多1次；若為集中遭遇戰，則以部位判定)\n- 該友方單位對被施加 [AlriuneGift] 的目標使用的基礎攻擊技能最終威力+1、造成的傷害+10%\n- 被施加 [AlriuneGift] 的目標死亡時，移除 [AlriuneGift] 後，對隨機1名敵方單位造成3次1～500點暴食傷害 (每回合最多1次；若為集中遭遇戰，部位被破壞及摘除時也會發動)",
+      "simpleDesc": [
+        {
+          "abilityID": 9307,
+          "simpleDesc": "施加 [AlriuneGift]"
+        },
+        {
+          "abilityID": 93071,
+          "simpleDesc": "最終威力、<noparse>造成的傷害增加</noparse>"
+        },
+        {
+          "abilityID": 93072,
+          "simpleDesc": "對隨機敵方單位造成暴食傷害"
+        }
+      ]
     }
   ]
 }

@@ -13,7 +13,7 @@
     {
       "id": 124703,
       "name": "魂飛中天",
-      "desc": "若自身帶有 [LegStrengthHorse]，則以帶有 [VibrationExplosion] 效果的硬幣命中未帶有 [Vibration] 的目標時，使自身獲得1層 [ReboundWei] (若自身的 [ReboundWei] 層數已達最大值，則不會獲得)\n\n回合結束時，若自身的 [ReboundWei] 層數為最大值，則消耗所有層數並在下回合失去1層 [LegStrengthHorse]"
+      "desc": "若自身帶有 [LegStrengthHorse]，則以帶有 [VibrationExplosion] 效果的硬幣命中未帶有 [Vibration] 的目標時，使自身獲得1層 [ReboundWei] (若自身的 [ReboundWei] 層數已達最大值，則不會獲得)\n\n回合結束時，若自身的 [ReboundWei] 層數為最大值，則消耗所有層數並失去1層 [LegStrengthHorse]"
     },
     {
       "id": 124704,

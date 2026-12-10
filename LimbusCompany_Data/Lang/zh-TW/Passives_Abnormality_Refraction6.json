@@ -138,7 +138,7 @@
     {
       "id": 956903,
       "name": "損壞之鱗",
-      "desc": "若逆鱗部位遭到破壞，則不會觸發被動「震怒」\n若逆鱗部位處於被破壞的狀態，使所有部位獲得3層 [AttackUp] 並對所有部位施加6層 [DefenseDown]"
+      "desc": "逆鱗部位被破壞時，不會發動「震怒」被動，所有部位獲得6層 [DefenseDown]\n逆鱗部位處於被破壞狀態期間，回合開始時，所有部位獲得3層 [AttackUp]、6層 [DefenseDown]"
     },
     {
       "id": 956904,
@@ -148,7 +148,7 @@
     {
       "id": 956907,
       "name": "梅花滿開",
-      "desc": "關卡開始時，使自身獲得3層 [YesdragonSelfRefraction]\n回合結束時，下回合使自身獲得1層 [YesdragonSelfRefraction]\n觸發被動效果「震怒」時，使自身透過該被動獲得的 [YesdragonSelfRefraction] 額外+1層\n- 逆鱗部位遭到破壞時，重置額外獲得的層數"
+      "desc": "關卡開始時，獲得3層 [YesdragonSelfRefraction]\n回合結束時，下回合獲得1層 [YesdragonSelfRefraction]\n「震怒」被動每發動1次，獲得的 [YesdragonSelfRefraction] 便增加1層\n- 逆鱗部位再生時，重置額外增加的數值"
     },
     {
       "id": 956908,
@@ -257,7 +257,7 @@
     {
       "id": 955601,
       "name": "開始鬼抓人囉",
-      "desc": "回合開始時，若沒有 [TagGameBuff]，則使除自身以外等級最低的1/2/3名友方單位在3回合內成為 [TagGameBuff] (人數隨本效果的觸發次數增加)\n\n<color=#ff9000><mark=#ff000040><b><u>若在 [TagGameBuff] 存活的狀態下 [TagGameBuff] 結束了</u></b></mark></color>，則觸發以下效果\n- 所有罪人各自受到等同於體力上限40%的固定體力傷害\n- 隨機強制使1名可侵蝕/恐慌的罪人理智值變為-45點\n\n若罪人擊殺了 [TagGameBuff]，則使該罪人在本場戰鬥期間獲得1層 [ResultEnhancement] (該效果可疊加)"
+      "desc": "回合開始時，若沒有 [TagGameBuff]，則使除自身以外等級最低的1/2/3名友方單位在3回合內成為 [TagGameBuff] (人數隨本效果的觸發次數增加)\n\n<color=#ff9000><mark=#ff000040><b><u>若在 [TagGameBuff] 存活的狀態下 [TagGameBuff] 結束了</u></b></mark></color>，則觸發以下效果\n- 所有罪人各自受到等同於體力上限40%的固定體力傷害\n- 隨機強制使1名可侵蝕/恐慌的罪人理智值變為-45點\n\n若罪人擊殺了 [TagGameBuff]，則使該罪人在本場戰鬥期間獲得1層 [ResultEnhancement] (每個技能最多1次，該效果可疊加)"
     },
     {
       "id": 955602,

@@ -1085,6 +1085,286 @@
           ]
         }
       ]
+    },
+    {
+      "id": 2081111,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "汙血泣淚",
+          "abName": "應龍",
+          "desc": "戰鬥中首次使用時，理智值消耗量減少10，所需的罪孽碎片減少暴食2、憂鬱2、嫉妒2\n[BeforeAttack] 使自身獲得5級 [Breath] 強度\n[BeforeAttack] 使自身增加3回 [Breath]\n[BeforeAttack] 若自身帶有 [YesdragonHarpoon]，則最終威力+2\n[EndSkill] 獲得1層 [YesdragonHarpoon]\n[EndSkill] 3回合內，回合結束時理智值減少10點",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3回 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin] 若自身帶有 [YesdragonHarpoon]，則本硬幣最終威力+3"
+                },
+                {
+                  "desc": "[OnStartCoin] 消耗自身最大體力的10%，使造成的傷害+30%(包含護盾傷害。不會因本效果陷入混亂或死亡)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Burst] 強度"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "汙血泣淚",
+          "abName": "應龍",
+          "desc": "戰鬥中首次使用時，理智值消耗量減少10，所需的罪孽碎片減少暴食2、憂鬱2、嫉妒2\n[BeforeAttack] 使自身獲得5級 [Breath] 強度\n[BeforeAttack] 使自身增加3回 [Breath]\n[BeforeAttack] 若自身帶有 [YesdragonHarpoon]，則最終威力+2\n<style=\"highlight\">[BeforeAttack] 攻擊目標數每比本技能的攻擊容量少1個，造成的傷害+10%(集中遭遇戰中以部位判定)</style>\n[EndSkill] 獲得1層 [YesdragonHarpoon]\n[EndSkill] 3回合內，回合結束時理智值減少10點",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3回 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 下回合使目標獲得1層 [ShamrockTakeDamageUp]、1層 [AttackDmgDown]</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 若自身帶有 [YesdragonHarpoon]，則本硬幣最終威力+3<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 消耗自身最大體力的10%，使造成的傷害+30%(包含護盾傷害。不會因本效果陷入混亂或死亡)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Burst] 強度<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標獲得5層 [YesdragonBlood]</style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "汙血泣淚",
+          "abName": "應龍",
+          "desc": "戰鬥中首次使用時，理智值消耗量減少10，所需的罪孽碎片減少暴食2、憂鬱2、嫉妒2\n[BeforeAttack] 使自身獲得5級 [Breath] 強度\n[BeforeAttack] 使自身增加3回 [Breath]\n[BeforeAttack] 若自身帶有 [YesdragonHarpoon]，則最終威力+2\n[BeforeAttack] 攻擊目標數每比本技能的攻擊容量少1個，造成的傷害+<style=\"highlight\">15</style>%(集中遭遇戰中以部位判定)\n[EndSkill] 獲得1層 [YesdragonHarpoon]\n[EndSkill] 3回合內，回合結束時理智值減少10點",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3回 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 下回合使目標獲得1層 [ShamrockTakeDamageUp]、1層 [AttackDmgDown]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">使本硬幣暴擊時造成的傷害+50%</style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 若自身帶有 [YesdragonHarpoon]，則本硬幣最終威力+3<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 消耗自身最大體力的10%，使造成的傷害+<style=\"highlight\">50</style>%(包含護盾傷害。不會因本效果陷入混亂或死亡)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Burst] 強度<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標獲得5層 [YesdragonBlood]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2081121,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "汙血泣淚",
+          "abName": "應龍",
+          "desc": "[CantIdentify]\n隨機指定目標\n[WinDuel] 使所有目標增加1回 [Burst]\n[BeforeAttack] 使自身獲得5級 [Breath] 強度\n[BeforeAttack] 使自身增加3回 [Breath]\n[BeforeAttack] 若自身帶有 [YesdragonHarpoon]，則本技能攻擊容量+3、最終威力+2\n[BeforeAttack] 每有1枚被破壞的硬幣，基礎威力-3(最多-9)\n[EndSkill] 獲得1層 [YesdragonHarpoon]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Burst] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Burst] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "本硬幣最終威力+5"
+                },
+                {
+                  "desc": "[OnStartCoin] 消耗自身當前體力的51%(包含護盾傷害。不會因本效果陷入混亂或死亡)\n- [OnSucceedAttack] 造成等同於本硬幣最終傷害(消耗的體力/10)%的暴食傷害(最多20%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3回 [Burst]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "汙血泣淚",
+          "abName": "應龍",
+          "desc": "[CantIdentify]\n隨機指定目標\n[WinDuel] 使所有目標增加1回 [Burst]\n[BeforeAttack] 使自身獲得5級 [Breath] 強度\n[BeforeAttack] 使自身增加3回 [Breath]\n[BeforeAttack] 若自身帶有 [YesdragonHarpoon]，則本技能攻擊容量+3、最終威力+2\n[BeforeAttack] 每有1枚被破壞的硬幣，基礎威力-3(最多-9)\n<style=\"highlight\">[BeforeAttack] 攻擊目標數每比本技能的攻擊容量少1個，造成的傷害+10%(集中遭遇戰中以部位判定)</style>\n[EndSkill] 獲得1層 [YesdragonHarpoon]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 下回合使目標獲得1層 [ShamrockTakeDamageUp]、1層 [AttackDmgDown]</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Burst] 強度<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Burst] 強度<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "本硬幣最終威力+5<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 消耗自身當前體力的51%(包含護盾傷害。不會因本效果陷入混亂或死亡)\n- [OnSucceedAttack] 造成等同於本硬幣最終傷害(消耗的體力/10)%的暴食傷害(最多20%)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3回 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 下回合獲得1層 [AttackUp] (每回合最多1次)</style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標獲得5層 [YesdragonBlood]</style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "汙血泣淚",
+          "abName": "應龍",
+          "desc": "[CantIdentify]\n隨機指定目標\n[WinDuel] 使所有目標增加1回 [Burst]\n[BeforeAttack] 使自身獲得5級 [Breath] 強度\n[BeforeAttack] 使自身增加3回 [Breath]\n[BeforeAttack] 若自身帶有 [YesdragonHarpoon]，則本技能攻擊容量+3、最終威力+2\n[BeforeAttack] 每有1枚被破壞的硬幣，基礎威力-3(最多-9)\n[BeforeAttack] 攻擊目標數每比本技能的攻擊容量少1個，造成的傷害+<style=\"highlight\">15</style>%(集中遭遇戰中以部位判定)\n[EndSkill] 獲得1層 [YesdragonHarpoon]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 下回合使目標獲得1層 [ShamrockTakeDamageUp]、1層 [AttackDmgDown]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Burst] 強度<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Burst] 強度<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "本硬幣最終威力+5<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">使本硬幣暴擊時造成的傷害+50%</style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 消耗自身當前體力的51%(包含護盾傷害。不會因本效果陷入混亂或死亡)\n- [OnSucceedAttack] 造成等同於本硬幣最終傷害(消耗的體力/10)%的暴食傷害(最多20%)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3回 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 下回合獲得1層 [AttackUp] (每回合最多1次)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標獲得5層 [YesdragonBlood]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

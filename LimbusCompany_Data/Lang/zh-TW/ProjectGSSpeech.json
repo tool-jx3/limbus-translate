@@ -1,0 +1,632 @@
+{
+  "dataList": [
+    {
+      "id": "project_gs_speech_lesson_start_1",
+      "content": "開始吧。"
+    },
+    {
+      "id": "project_gs_speech_lesson_start_2",
+      "content": "在幹嘛？我先走囉？"
+    },
+    {
+      "id": "project_gs_speech_lesson_start_3",
+      "content": "……準備好了。"
+    },
+    {
+      "id": "project_gs_speech_middle_test_start",
+      "content": "……現在是該證明自己的時候了。"
+    },
+    {
+      "id": "project_gs_speech_condition_highest",
+      "content": "頭腦好清醒……！感覺能好好集中精神。"
+    },
+    {
+      "id": "project_gs_speech_condition_medium",
+      "content": "今天上什麼課？"
+    },
+    {
+      "id": "project_gs_speech_condition_low",
+      "content": "有點累……快點快點弄完吧。"
+    },
+    {
+      "id": "project_gs_speech_condition_lowest",
+      "content": "……一定要上嗎？"
+    },
+    {
+      "id": "project_gs_speech_condition_forced_lowest",
+      "content": "……沒心情上課。"
+    },
+    {
+      "id": "project_gs_speech_chat_1",
+      "content": "小時候，我的師父裡有一位留著長長白鬍子的老人家。偶爾題目全答對，他就會給我一顆肉桂糖，可是那時候我不想吃，就藏在枕頭底下。因為那糖真的又潮又難吃。可是最近……偶爾會想起那個味道呢。"
+    },
+    {
+      "id": "project_gs_speech_chat_2",
+      "content": "真正的學校會是什麼感覺呢？……啊，我不是說現在不好喔。"
+    },
+    {
+      "id": "project_gs_speech_chat_3",
+      "content": "課程結束以後，你們就要前往下一個目的地了吧？啊……誰捨不得啊！我只是想問問你們這群臭蟲什麼時候才要走而已！沒別的意思！"
+    },
+    {
+      "id": "project_gs_speech_neglect",
+      "content": "……等等再說。我正在喝茶。"
+    },
+    {
+      "id": "project_gs_speech_continuous_click",
+      "content": "喂！別再煩我了！當師父的不是應該要有師父的樣子嗎？？"
+    },
+    {
+      "id": "project_gs_speech_stats_wisdom_800",
+      "content": "知者不惑。"
+    },
+    {
+      "id": "project_gs_speech_stats_courage_800",
+      "content": "勇者不懼。"
+    },
+    {
+      "id": "project_gs_speech_stats_benevolence_800",
+      "content": "仁者不憂。"
+    },
+    {
+      "id": "project_gs_speech_stats_all_800",
+      "content": "……你們這些師父還不賴嘛。"
+    },
+    {
+      "id": "project_gs_speech_stats_all_850",
+      "content": "本來沒抱什麼期待，多虧你們，我學到了很多。……謝謝。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_start_1",
+      "content": "準、準備好了！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_start_2",
+      "content": "等……等一下！我們一起走吧！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_start_3",
+      "content": "呼。我會試試看……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_middle_test_start",
+      "content": "雖然沒辦法一起……但我會為大家加油的。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_highest",
+      "content": "今天身體感覺特別輕盈呢？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_medium",
+      "content": "今天要上什麼樣的課呢？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_low",
+      "content": "好像累積了不少疲勞……哈哈……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_lowest",
+      "content": "今天……要不要休息一下呢……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_chat_1",
+      "content": "我偶爾會在走廊上碰到衛先生和子貢小姐，那……根本不是活人的臉……到底是發生了什麼事，才會露出那種表情啊……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_chat_2",
+      "content": "以前上學的時候，我從來沒覺得讀書有趣過……但這次好像還滿有趣的。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_chat_3",
+      "content": "這麼說來，上課的順序是依什麼標準決定的呢？……經理，您知道嗎？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_neglect",
+      "content": "……！我、我沒有在打瞌睡！只是有點事情……在想而已。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_continuous_click",
+      "content": "這、這也算是校園霸凌……！呃……仔細想想，嚴格來說這裡是公司……所以應該算是職場霸凌嗎……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_wisdom_800",
+      "content": "只要明白了，就不會動搖。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_courage_800",
+      "content": "現在就算害怕……我也能向前邁出一步了。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_benevolence_800",
+      "content": "因為知與仁是不同的……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_all_800",
+      "content": "確實……我好像和以前不一樣了。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_all_850",
+      "content": "能走到這裡……果然是多虧了各位吧……謝謝大家。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_critical_success",
+      "content": "我不會再視而不見了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_success",
+      "content": "對，該說的話就要說。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_normal",
+      "content": "那時候是那樣的啊……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_failure",
+      "content": "……我長這個樣子？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_critical_failure",
+      "content": "這是……誰呢……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_critical_success",
+      "content": "這真的行得通耶？！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_success",
+      "content": "原來是這種方式啊。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_normal",
+      "content": "嗯，我好像懂了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_failure",
+      "content": "得再看一次才行。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_critical_failure",
+      "content": "這是在說什麼……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_critical_success",
+      "content": "Fantasia！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_success",
+      "content": "哪有人斷在這裡的啦！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_normal",
+      "content": "原來是因為這樣啊……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_failure",
+      "content": "嘛，也不可能每個都有趣。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_critical_failure",
+      "content": "又不是說給小孩聽的童話故事。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_critical_success",
+      "content": "嗯，這是一場難忘的冒險。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_success",
+      "content": "……！成功了！判定通過！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_normal",
+      "content": "咳……還不錯嘛。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_failure",
+      "content": "什麼啊！這個怎麼會在這裡出現！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_critical_failure",
+      "content": "早知道還不如去散個步。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_critical_success",
+      "content": "現在總算懂了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_success",
+      "content": "得好好判斷才行。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_normal",
+      "content": "當時該怎麼做才好呢……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_failure",
+      "content": "什麼？那種東西要怎麼吃？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_critical_failure",
+      "content": "……我才不會哭。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_critical_success",
+      "content": "這種程度很明顯嘛。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_success",
+      "content": "還滿難的。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_normal",
+      "content": "兩種……不對，是混了三種嗎？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_failure",
+      "content": "好像懂又好像不懂……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_critical_failure",
+      "content": "這要怎麼猜中啊……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_critical_success",
+      "content": "……嗯。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_success",
+      "content": "……呼，做到了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_normal",
+      "content": "現在總算比較應付得來了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_failure",
+      "content": "什麼？真的嗎？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_critical_failure",
+      "content": "喂！！！那種事為什麼要記得啦！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_critical_success",
+      "content": "呵呵。你們看到剛才的表情了嗎？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_success",
+      "content": "這樣應該就可以了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_normal",
+      "content": "不過該拿的還是拿到了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_failure",
+      "content": "……有必要做到這種地步嗎？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_critical_failure",
+      "content": "……我真傻。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_critical_success",
+      "content": "嗯，課程完成！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_success",
+      "content": "我也有過這樣的時候呢。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_normal",
+      "content": "那就交給本家主……不對，交給姊姊……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_failure",
+      "content": "你……都不會累嗎……？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_critical_failure",
+      "content": "蚯……蚯蚓又怎樣啦！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_critical_success",
+      "content": "那個……胡、胡了啦！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_success",
+      "content": "……好，躲過了！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_normal",
+      "content": "3巡之後再打出去的話……！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_failure",
+      "content": "呵呵……咦？！這個可以碰？！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_critical_failure",
+      "content": "被拆穿了啊……唉。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_critical_success",
+      "content": "哼，來試試看吧？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_success",
+      "content": "哈！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_normal",
+      "content": "還不錯嘛。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_failure",
+      "content": "手、手臂好像要斷了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_critical_failure",
+      "content": "咦？！對、對不起……！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_critical_success",
+      "content": "……呼。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_success",
+      "content": "……無形。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_normal",
+      "content": "好像有點懂了……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_failure",
+      "content": "呃……咳咳！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_critical_failure",
+      "content": "沒有下酒菜咩～？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_critical_success",
+      "content": "對了，我想要的是……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_success",
+      "content": "輕鬆……多了。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_normal",
+      "content": "有點……難為情呢。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_failure",
+      "content": "很難正視呢。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_critical_failure",
+      "content": "我、我是……我是……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_critical_success",
+      "content": "……啊！動了！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_success",
+      "content": "原來是這樣的原理啊。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_normal",
+      "content": "原來如此……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_failure",
+      "content": "果然……好難呢。哈哈……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_critical_failure",
+      "content": "呃……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_critical_success",
+      "content": "Summer、Night～"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_success",
+      "content": "等……等一下！結局呢！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_normal",
+      "content": "原來有這樣的隱情……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_failure",
+      "content": "有點無聊呢……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_critical_failure",
+      "content": "呃……沒有別的故事了嗎？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_critical_success",
+      "content": "……真是感人的結局。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_success",
+      "content": "啊！這裡要……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_normal",
+      "content": "還算滿有趣的。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_failure",
+      "content": "呃……有一顆骰子跑去哪了？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_critical_failure",
+      "content": "……什麼都還沒做就結束了呢。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_critical_success",
+      "content": "一定很辛苦吧……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_success",
+      "content": "啊！我好像懂了。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_normal",
+      "content": "沒想到竟然是這種理由……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_failure",
+      "content": "啊……原來是從那時候開始抽菸的……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_critical_failure",
+      "content": "那個……我去一下廁所……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_critical_success",
+      "content": "全部找到了！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_success",
+      "content": "呼……真是好險呢。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_normal",
+      "content": "有兩個確定是對的……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_failure",
+      "content": "這……這個？還是……這個……呢？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_critical_failure",
+      "content": "嗚……嘔……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_critical_success",
+      "content": "……嗯。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_success",
+      "content": "……噗哈，成功了！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_normal",
+      "content": "比之前撐得更久了呢。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_failure",
+      "content": "那是真的嗎？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_critical_failure",
+      "content": "莫……莫梭先生！那是多久以前的事了！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_critical_success",
+      "content": "現在稍微比較上手了吧？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_success",
+      "content": "啊……！我、我會試試看。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_normal",
+      "content": "反而沒那麼簡單呢……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_failure",
+      "content": "說……說服他們應該也可以吧……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_critical_failure",
+      "content": "……對不起。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_critical_success",
+      "content": "完美的一堂課……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_success",
+      "content": "讓我想起以前的事了。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_normal",
+      "content": "看到了吧？哥哥我啊……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_failure",
+      "content": "又、又要到處跑……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_critical_failure",
+      "content": "呃……啊啊……！別哭！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_critical_success",
+      "content": "……胡！四暗刻……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_success",
+      "content": "呼……我就在等那張！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_normal",
+      "content": "沒被發現吧……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_failure",
+      "content": "哼……咦，那是？！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_critical_failure",
+      "content": "竟然……是最後一名……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_critical_success",
+      "content": "……放馬過來！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_success",
+      "content": "哈！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_normal",
+      "content": "呼……結束了嗎？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_failure",
+      "content": "嗚……肌肉好痠……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_critical_failure",
+      "content": "對、對不起……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_critical_success",
+      "content": "……嗯！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_success",
+      "content": "……無形。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_normal",
+      "content": "啊……哈？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_failure",
+      "content": "嗚嗚……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_critical_failure",
+      "content": "嗚……要醉惹……"
+    }
+  ]
+}

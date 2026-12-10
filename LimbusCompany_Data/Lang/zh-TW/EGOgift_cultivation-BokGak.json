@@ -1,0 +1,138 @@
+{
+  "dataList": [
+    {
+      "id": 9308,
+      "name": "龍紋遊戲牌",
+      "desc": "若自身的速度值高於技能的主要目標，則速度值每相差1點，使該技能造成的傷害+10% (最多30%)\n\n[H公司所屬人格專用效果]\n若H公司所屬人格不低於5名，則於本場戰鬥中發動 (不包括待命人員)\n\n技能3造成的傷害+(50/硬幣數)% (包括強化技能)\n- 若為傲慢屬性，則額外使造成的傷害+20%\n\n[黑獸所屬人格專用效果]\n筆頭所屬人格的基礎技能硬幣威力+1\n\n依自身的 [HeishouComboCount] 層數，使基礎技能的<noparse>基礎威力提升</noparse>\n- 若為暴食屬性或技能3，則改為每層 [HeishouComboCount] 使基礎威力+2",
+      "simpleDesc": [
+        {
+          "abilityID": 9308,
+          "simpleDesc": "依速度值差距，<noparse>造成的傷害增加</noparse>"
+        },
+        {
+          "abilityID": 93081,
+          "simpleDesc": "技能3造成的傷害增加、基礎技能<noparse>威力提升</noparse>"
+        },
+        {
+          "abilityID": 93082,
+          "simpleDesc": "依 [HeishouComboCount] 層數，<noparse>基礎威力提升</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9309,
+      "name": "紅扇",
+      "desc": "對帶有不低於6種負面效果的敵方單位使用的技能造成的傷害+20% (若為集中遭遇戰，則以部位判定)\n\n[家主候選人 以實瑪利專用效果]\n對帶有不低於6種負面效果的敵方單位使用的基礎技能最終威力+(8/硬幣數) (最少1，無條件<noparse>捨去</noparse>；若為集中遭遇戰，則以部位判定)\n\n技能「赤春」開始攻擊前，若主要目標的 [Burst] 強度不低於20，則最後一枚硬幣命中時，對主要目標造成等同最終傷害100%的嫉妒傷害\n\n透過 [StartXichun] 效果獲得的 [StartXichun] 改為獲得2倍\n\n其他友方人格的技能以單方面攻擊命中敵方單位時，獲得1層 [WaitingXichun] (每個技能最多1次)\n\n戰鬥開始時，若 [WaitingXichun] 為3層，則依技能順序最先對隨機目標使用「赤擊 - 始」 (自身解除待命或歸隊的回合不會發動)\n\n回合結束時，若自身陷入混亂，則解除混亂，並於下回合開始時使所有友方單位獲得1層 [AttackUp] (每場戰鬥最多1次，不包括強制混亂)",
+      "simpleDesc": [
+        {
+          "abilityID": 9309,
+          "simpleDesc": "對帶有大量負面效果的敵方單位<noparse>造成的傷害增加</noparse>"
+        },
+        {
+          "abilityID": 93091,
+          "simpleDesc": "基礎技能最終<noparse>威力提升</noparse>"
+        },
+        {
+          "abilityID": 93092,
+          "simpleDesc": "「赤春」命中時造成嫉妒傷害"
+        },
+        {
+          "abilityID": 93093,
+          "simpleDesc": "獲得2倍的 [StartXichun]"
+        },
+        {
+          "abilityID": 93094,
+          "simpleDesc": "獲得 [WaitingXichun]"
+        },
+        {
+          "abilityID": 93095,
+          "simpleDesc": "解除混亂，使所有友方單位獲得 [AttackUp]"
+        }
+      ]
+    },
+    {
+      "id": 9310,
+      "name": "黑色面甲",
+      "desc": "罪人陷入混亂時，在混亂狀態期間物理抗性以0.5計算 (每場戰鬥最多1次，不包括強制混亂)\n- 若為H公司人格，則恢復等同最大體力50%的體力\n- 若立即解除混亂狀態，則不扣除本效果的發動次數\n\n[黑獸 - 午 筆頭 李箱專用效果]\n回合開始時，獲得3層 [BreakthroughHorse]\n\n若自身的速度值高於技能指定的目標，則「衝鋒陷陣」與「黑風馬腳月斬」的硬幣威力+2",
+      "simpleDesc": [
+        {
+          "abilityID": 9310,
+          "simpleDesc": "混亂狀態期間物理抗性以0.5計算"
+        },
+        {
+          "abilityID": 93101,
+          "simpleDesc": "獲得 [BreakthroughHorse]，硬幣<noparse>威力提升</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9311,
+      "name": "蛇鱗圍巾",
+      "desc": "攻擊結束時，若敵方單位帶有咒殺類效果，則觸發以下效果 (每回合最多2次)\n- 使目標增加3回 [Burst]\n- 使自身獲得5級 [Breath] 強度並增加2回 [Breath]\n\n因 [BurstPoison] 對敵方單位觸發 [Burst] 傷害時，額外造成等同該傷害的嫉妒傷害\n\n[黑獸 - 巳所屬專用效果]\n回合開始時，自身每有1層 [SnakeStance]，使自身獲得1層 [CriticalDamageUp]\n\n黑獸 - 巳 羅佳使用「絕命巳亂」、黑獸 - 巳 格里高爾使用「絕巳臂穿」、黑獸 - 巳 筆頭 莫梭使用「絕巳絞殺」或「伯巳絕命巳亂」時，對主要目標施加 [BurstPoison]\n\n對帶有 [BurstPoison] 的目標使用技能3時，最終威力+(5/硬幣數) (最少1，無條件<noparse>捨去</noparse>，包括強化技能)",
+      "simpleDesc": [
+        {
+          "abilityID": 9311,
+          "simpleDesc": "使目標增加 [Burst] 回數，獲得 [Breath]"
+        },
+        {
+          "abilityID": 93111,
+          "simpleDesc": "造成等同 [BurstPoison] 傷害的嫉妒傷害"
+        },
+        {
+          "abilityID": 93112,
+          "simpleDesc": "獲得 [CriticalDamageUp]"
+        },
+        {
+          "abilityID": 93113,
+          "simpleDesc": "施加 [BurstPoison]"
+        },
+        {
+          "abilityID": 93114,
+          "simpleDesc": "技能3最終<noparse>威力提升</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9312,
+      "name": "清澈的酒瓶",
+      "desc": "擁有增加或獲得 [Breath] 強度或 [Breath] 回數之攻擊技能的人格暴擊命中時，下回合獲得1層 [CriticalDamageUp] (每回合每名人格最多1次)\n- 若為增加 [Burst] 強度或 [Burst] 回數的技能，則改為獲得2層\n\n[<noparse>醉掌之夜客</noparse> 辛克萊專用效果]\n首次登場於關卡時，獲得1層 [DrunkAwakeningAlly] (每場戰鬥最多1次)\n\n若 [SipOfAlcoholAlly] 不低於4層，則受到的傷害-20%\n\n對 [Burst] 強度不低於15的敵方單位使用的基礎攻擊技能最終威力+(8/硬幣數) (最少1，無條件捨去)",
+      "simpleDesc": [
+        {
+          "abilityID": 9312,
+          "simpleDesc": "下回合獲得 [CriticalDamageUp]"
+        },
+        {
+          "abilityID": 93121,
+          "simpleDesc": "獲得 [DrunkAwakeningAlly]"
+        },
+        {
+          "abilityID": 93122,
+          "simpleDesc": "受到的<noparse>傷害減少</noparse>"
+        },
+        {
+          "abilityID": 93123,
+          "simpleDesc": "基礎技能最終<noparse>威力提升</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9313,
+      "name": "Seven協會徽章",
+      "desc": "拚點開始時，若敵方單位的 [Burst] 強度不低於40/60/80，則使該敵方單位的拚點威力降低1/2/3 (若為集中遭遇戰，則以部位判定)\n\n[Seven協會所屬人格專用效果]\n改為套用以下效果，取代上述效果\n- 拚點開始時，若敵方單位的 [Burst] 強度不低於20/30/40，則使該敵方單位的拚點威力降低3/4/5 (若為集中遭遇戰，則以部位判定)\n\n若編隊中Seven協會所屬人格不低於2/3/4名，則本場戰鬥中Seven協會所屬人格的基礎攻擊技能觸發以下效果 (不包括待命人員)\n- 不低於2名：對物理抗性或罪孽抵抗為易損的敵方單位造成的傷害+70%\n- 不低於3名：開始攻擊前，若主要目標的 [Burst] 強度不低於7，則該技能的最終威力+2\n- 不低於4名：開始攻擊前，若主要目標的 [Burst] 回數不低於7，則該技能的硬幣威力+2",
+      "simpleDesc": [
+        {
+          "abilityID": 9313,
+          "simpleDesc": "敵方單位<noparse>拚點威力降低</noparse>"
+        },
+        {
+          "abilityID": 93131,
+          "simpleDesc": "對抗性為易損的敵方單位<noparse>造成的傷害增加</noparse>"
+        },
+        {
+          "abilityID": 93132,
+          "simpleDesc": "最終威力、硬幣<noparse>威力提升</noparse>"
+        }
+      ]
+    }
+  ]
+}

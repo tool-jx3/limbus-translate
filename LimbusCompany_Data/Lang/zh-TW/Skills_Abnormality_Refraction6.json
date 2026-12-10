@@ -1122,7 +1122,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標增加2級 [CondensedBloodRefraction] 強度"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標增加2回 [CondensedBloodRefraction]"
                 }
               ]
             },
@@ -1161,28 +1161,28 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加5回 [Burst]"
+                  "desc": "[OnSucceedAttack] 使目標增加2回 [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加3級 [Burst] 強度"
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Burst] 強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加3級 [Burst] 強度"
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Burst] 強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加3級 [Burst] 強度"
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Burst] 強度"
                 }
               ]
             }

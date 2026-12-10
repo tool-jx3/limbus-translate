@@ -44,7 +44,7 @@
         {
           "level": 1,
           "name": "醉睡浪浪",
-          "desc": "可無視速度值將攻擊目標改為自身\n[WhenUse] 自身每帶有3級 [Breath] 強度，則使本技能的基礎威力+1(最多+3)\n[WhenUse] 目標每帶有1種負面狀態，則使本技能的基礎威力+3(最多+9)\n[WhenUse] 下回合使自身獲得5層 [Agility] (每回合最多1次)\n[WhenUse] 使自身獲得10級 [Breath] 強度並使自身增加2回 [Breath]",
+          "desc": "可無視速度值將攻擊目標改為自身\n[WhenUse] 自身每帶有3級 [Breath] 強度，則使本技能的硬幣威力+1(最多+3)\n[WhenUse] 目標每帶有1種負面狀態，則使本技能的基礎威力+3(最多+9)\n[WhenUse] 下回合使自身獲得5層 [Agility] (每回合最多1次)\n[WhenUse] 使自身獲得10級 [Breath] 強度並使自身增加2回 [Breath]",
           "coinlist": [
             {
               "coindescs": [

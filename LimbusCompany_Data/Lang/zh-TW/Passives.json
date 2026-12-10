@@ -3599,6 +3599,41 @@
       "id": 1121721,
       "name": "疊縫",
       "desc": "戰鬥開始時，對當前體力比例最低的1名友方單位施加1層 [RougeGregAutoHeal]"
+    },
+    {
+      "id": 1051601,
+      "name": "黑獸化[巳] / 巳 筆頭",
+      "desc": "包含自身在內的友方單位使目標的 [BurstPoison] 減少時，自身獲得等量的 [SnakeHeatMeursault]\n戰鬥結束時，獲得等同於自身 [Breath] 回數的 [SnakeHeatMeursault] (最多3)\n\n自身每有1層 [SnakeStance]，造成的傷害+5% (最多15%)\n若目標帶有 [BurstPoison]，則造成的傷害+5%"
+    },
+    {
+      "id": 1051602,
+      "name": "暗林出牙",
+      "desc": "與鴻園君主 鴻璐發動 [HeishouCombo] 時，鴻園君主 鴻璐透過 [HeishouComboCountHonglu] 獲得以下效果\n- 基礎技能最終威力+2\n- 若已對<H公司>所屬的友方人格下達 [HeishouCombo] 命令，則使該人格獲得2層 [AttackDmgUp]\n- 若<H公司>所屬的友方人格解除待機或歸隊，則使該人格獲得2層 [AttackDmgUp]\n\n透過解除待機或歸隊登場的回合，獲得3層 [SnakeStance]、3回 [Breath]"
+    },
+    {
+      "id": 1051621,
+      "name": "擒賊擒王",
+      "desc": "戰鬥開始時，使編隊順序最靠前的1名友方人格增加2回 [Breath]"
+    },
+    {
+      "id": 1101801,
+      "name": "醉掌之教誨",
+      "desc": "戰鬥開始時，使自身與除自身以外編隊順序最靠前的(最大共鳴數)名<H公司>所屬友方人格獲得 [SamjaeGeombeop] (最多8名)\n\n戰鬥開始時，使所有敵人獲得 [Paju] (集中遭遇戰中以部位判定)"
+    },
+    {
+      "id": 1101802,
+      "name": "陳年烈濁酒中……將浮現清澈的精髓。",
+      "desc": "回合開始時，若自身未帶有 [DrunkAwakeningAlly]，且自身的 [SipOfAlcoholAlly] 不低於8層，則消耗8層 [SipOfAlcoholAlly]，獲得 [DrunkAwakeningAlly]\n\n透過解除待機或歸隊登場的回合，獲得4層 [SipOfAlcoholAlly]\n\n因鴻園君主 鴻璐的「黑獸君主」被動接受單方面攻擊命令時，視為<黑獸>或<賈氏家族>所屬"
+    },
+    {
+      "id": 1101811,
+      "name": "醉掌之教誨",
+      "desc": "戰鬥開始時，使自身與除自身以外編隊順序最靠前的(1+最大共鳴數)名<H公司>所屬友方人格獲得 [SamjaeGeombeop] (最多8名)\n\n戰鬥開始時，使所有敵人獲得 [Paju] (集中遭遇戰中以部位判定)"
+    },
+    {
+      "id": 1101821,
+      "name": "泥醉修行",
+      "desc": "編隊順序最靠前的1名友方人格，使用施加 [Burst] 強度或 [Burst] 回數的基礎攻擊技能造成的傷害+(該友方單位已損失體力比例/2)% (最多20%，小數點以下捨去)"
     }
   ]
 }

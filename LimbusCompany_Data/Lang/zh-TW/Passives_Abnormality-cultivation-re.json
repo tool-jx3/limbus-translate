@@ -1,0 +1,59 @@
+{
+  "dataList": [
+    {
+      "id": 163801,
+      "name": "原黑獸 - 午 筆頭",
+      "desc": "關卡開始時，理智值降至-15，並獲得3層 [LegStrengthHorse]、1層 [CrazyWeiBokGak]\n受到來自 [Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking] 的傷害-50%(小數點以下捨去)\n\n自身的 [SuperCoin] 在被破壞的狀態下命中時，不會觸發目標的 [Burst] 效果(不扣除回數)\n\n對陷入混亂的敵人造成的傷害+50%"
+    },
+    {
+      "id": 163802,
+      "name": "踏平一切……擊潰萬物",
+      "desc": "自身帶有 [LegStrengthHorse] 且自身命中並造成 [VibrationExplosion] 時，若目標為主要目標，則對目標施加1層 [ConcussionWei]"
+    },
+    {
+      "id": 163803,
+      "name": "魂飛中天",
+      "desc": "若自身帶有 [LegStrengthHorse]，則<color=#ff6000><mark color=#ff000040><b><u>以帶有 [VibrationExplosion] 效果的硬幣命中未帶有 [Vibration] 的目標時，使自身獲得1層 [ReboundWei]</color></mark></b></u> (若自身的 [ReboundWei] 層數已達最大值，則不會獲得)\n\n回合結束時，若自身的 [ReboundWei] 層數為最大值，則消耗所有層數並失去1層 [LegStrengthHorse]"
+    },
+    {
+      "id": 163804,
+      "name": "讓這骯髒的蛇鱗片甲不留……",
+      "desc": "回合開始時，自身每有2點速度值，則使自身獲得1層 [AttackUp] (最多2層)\n若自身的速度值不低於5，則額外使自身獲得1層 [SlashDamageUp] 與1層 [HitDamageUp]"
+    },
+    {
+      "id": 163805,
+      "name": "不知分寸，知道這裡是何處嗎……！",
+      "desc": "拚點失敗時，若與自身進行拚點的目標之硬幣為加算硬幣，則使目標恢復5點理智值；若目標的硬幣為減算硬幣，則使目標失去5點理智值(若目標的理智值不高於-40點，則不會觸發)。獲得目標使用之技能對應屬性的2個罪孽碎片。(每回合最多3次)\n- 若該技能為暴怒或暴食技能，則額外獲得持有量最少的2個罪孽碎片。"
+    },
+    {
+      "id": 163806,
+      "name": "模糊的判斷力",
+      "desc": "獲得 [ReboundWei] 時，恢復5點理智值\n\n[LegStrengthHorse] 減少時，理智值減少15點\n\n<color=#ff6000><mark color=#ff000040><b><u>回合結束時，若理智值為45，則理智值變為0</color></mark></b></u>\n\n回合開始時，若自身體力不高於50%，則拚點威力+1\n- 若自身理智值不低於0，則改為拚點威力+2"
+    },
+    {
+      "id": 163901,
+      "name": "受擊之時",
+      "desc": "戰鬥中自身受到傷害時，使本回合自身造成的傷害+20%\n戰鬥中自身拚點失敗時，使自身受到該技能的傷害+15%"
+    },
+    {
+      "id": 163902,
+      "name": "泥醉修行",
+      "desc": "自身每失去1%的體力，使自身造成的傷害+2%(最多+100%)"
+    },
+    {
+      "id": 163903,
+      "name": "只要有酒就沒什麼好怕的",
+      "desc": "回合開始時，若自身的 [SipOfAlcoholJin] 層數為最大值，則消耗2層並使自身獲得 [DrunkAwakening]"
+    },
+    {
+      "id": 163904,
+      "name": "醉掌之夜客",
+      "desc": "關卡開始時，理智值增加至15\n受到來自 [Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking] 的傷害-50%(小數點以下捨去)\n\n受到來自罪人的傷害-30%\n\n若上回合獲得了不低於2層 [SipOfAlcoholJin]，則回合開始時，自身每損失10%體力，恢復5點理智值(最多40)\n\n切換階段時，若自身處於混亂狀態，則解除混亂"
+    },
+    {
+      "id": 163905,
+      "name": "血滴成河",
+      "desc": "回合結束時，若有任一敵人的 [Laceration] 不低於10，則發動\n對帶有 [Laceration] 的敵人，其 [Laceration] 每有5，便使其獲得1層 [DrunkBlood] (每名罪人最多3次)"
+    }
+  ]
+}

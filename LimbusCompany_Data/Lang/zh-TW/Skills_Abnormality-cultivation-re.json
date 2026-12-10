@@ -1,0 +1,609 @@
+{
+  "dataList": [
+    {
+      "id": 163801,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "鐵馬碎",
+          "desc": "[WhenUse] 若目標的 [Burst] 強度與 [Vibration] 強度之和不低於6級，則使本技能的基礎威力+3\n[DefeatDuel] 使目標的 [Vibration] 強度減少2級",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Burst] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1回 [Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163802,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "破踏碎",
+          "desc": "[WhenUse] 目標的 [Burst] 強度與 [Vibration] 強度之和每有4級，則使本技能的基礎威力+2(最多+4)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3回 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Burst] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2回 [Vibration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163803,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "馬陣粉碎",
+          "desc": "[WhenUse] 若目標的 [Burst] 強度與 [Vibration] 強度之和不低於6級，則使本技能的基礎威力+2\n[WhenUse] 若自身的理智值不高於-30點，則使自身所有硬幣必定朝向反面\n[DefeatDuel] 使目標的 [Vibration] 強度減少2級",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加8級 [Burst] 強度與5回 [Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163804,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "擊碎斬",
+          "desc": "[WhenUse] 目標的 [Burst] 強度與 [Vibration] 強度之和每有4級，使本技能的基礎威力+2(最多+4)\n- 若目標的 [Burst] 強度與 [Vibration] 強度之和不低於15級，則使本技能的減算硬幣威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Burst] 強度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2回 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163805,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "擊潰……汙穢之蛇……",
+          "desc": "[WhenUse] 主要目標的 [Burst] 與 [Vibration] 之和每有4，基礎威力+2(最多4)\n- 若主要目標的 [Burst] 與 [Vibration] 之和不低於10，則減算硬幣威力+1\n[DefeatDuel] 基礎威力-8\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標增加2級 [Burst] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標增加2級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標增加2級 [Burst] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 下回合對次要目標施加1層 [SweptAwayWei]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163806,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "奔馬穿陣",
+          "desc": "[WhenUse] 主要目標的 [Burst] 強度與 [Vibration] 強度之和每有4級，使本技能的基礎威力+2(最多+6)\n[DefeatDuel] 使本技能的基礎威力-5\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若目標為主要目標，則使其增加5級 [Vibration] 強度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使1名次要目標增加3級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 下回合對次要目標施加1層 [SweptAwayWei]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163807,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "不會讓你們通過此處……！",
+          "desc": "指定 [Vibration] 強度最低的敵方單位\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>若目標未帶有 [Vibration]，</color></mark></b></u>則使本技能的基礎威力-5\n[WhenUse] 目標每帶有2級 [Vibration] 強度，則使本技能的基礎威力+1(最多5)\n[BeforeAttack] <color=#ff6000><mark color=#ff000040><b><u>若目標未帶有 [Vibration]，</color></mark></b></u>則使本技能造成的傷害-90%\n[DefeatDuel] 使本技能的基礎威力-4\n[DefeatDuel] 本技能造成的傷害不會使目標陷入混亂",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163808,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "狂馬裂空衝",
+          "desc": "自身每失去1%的體力，使自身造成的傷害+1%(最多+80%)\n[BeforeAttack] 若現存體力不高於50%，則使本技能的攻擊容量+2\n[BeforeAttack] 若自身未帶有 [LegStrengthHorse]，則使本技能造成的傷害+120%，並在下回合對自身施加2層 [Vulnerable]\n[DefeatDuel] 使本技能的基礎威力-12\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加5級 [Burst] 強度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標增加5級 [Burst] 強度與5回 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加5級 [Vibration] 強度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標增加5級 [Vibration] 強度與5回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163901,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "前旋斬",
+          "desc": "[WhenUse] 使目標增加5級 [Laceration] 強度，並使本技能的硬幣威力+1(最多+2)\n[WhenUse] 使自身獲得1層 [SipOfAlcoholJin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2回 [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163902,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "咽道酒",
+          "desc": "[WhenUse] 使目標增加5級 [Laceration] 強度，並使本技能的硬幣威力+1(最多+2)\n[WhenUse] 使自身獲得1層 [SipOfAlcoholJin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2回 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加4級 [Laceration] 強度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若目標的 [Laceration] 強度不低於5級，則使其增加2回 [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163903,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "落酒",
+          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能的硬幣威力+1\n[WhenUse] 目標每帶有1層 [DrunkBlood]，使本技能的基礎威力+1(最多+2)\n[WinDuel] 使自身獲得1層 [SipOfAlcoholJin]\n[DefeatDuel] 使自身失去2層 [SipOfAlcoholJin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標增加3回 [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163904,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "取",
+          "desc": "[WhenUse] 目標每帶有5級 [Laceration] 強度，則使本技能的硬幣威力+1(最多+2)\n[WhenUse] 目標每帶有1層 [DrunkBlood]，則使本技能的基礎威力+1(最多+2)\n[WhenUse] 若自身的 [SipOfAlcoholJin] 層數不低於3層，則使本技能的所有硬幣變更為 [SuperCoin]\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2回 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加4級 [Laceration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+20%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的 [SipOfAlcoholJin] 層數不低於3層，則重複使用本硬幣1次(每個技能最多1次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163905,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "真鎮終斬",
+          "desc": "[WhenUse] 目標每帶有6級 [Laceration] 強度，則使本技能的硬幣威力+5(最多+10)\n[WhenUse] 若目標帶有 [DrunkBlood]，則使本技能的所有硬幣變更為 [SuperCoin]\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "若目標帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+100%)"
+                },
+                {
+                  "desc": "目標每帶有1層 [DrunkBlood]，則使本硬幣造成的傷害+10%(最多+50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得2層 [SipOfAlcoholJin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 造成等同於本硬幣最終傷害(目標的 [DrunkBlood] 層數 x 5)%的色慾傷害"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163906,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "醉靠",
+          "desc": "[WhenUse] 自身每帶有1層 [SipOfAlcoholJin]，獲得100點護盾(最多500)\n[WhenUse] 若目標帶有 [DrunkBlood]，則使目標增加5級 [Laceration] 強度",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163907,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "醉回攻",
+          "desc": "[DuelCounter]\n[WhenUse] 自身每帶有1層 [SipOfAlcoholJin]，則使本技能造成的傷害+20%(最多+100%)\n[WhenUse] 若目標帶有 [DrunkBlood]，則使本技能造成的傷害+50%",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合對目標施加2層 [SlashResistDown]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 造成等同於本硬幣最終傷害(目標的 [DrunkBlood] 層數 x 5)%的色慾傷害"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163908,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "真 - 真鎮終斬",
+          "desc": "指定賈惜春\n[CantChangeTarget]\n[WhenUse] 若自身的速度值高於目標，則使本技能的硬幣威力+1\n[WhenUse] 自身每帶有1層 [SipOfAlcoholJin]，下回合使自身獲得1層 [AttackUp] 與1層 [Agility] (最多3層)\n[WinDuel] 使本技能的攻擊容量+7",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "若目標帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+100%)"
+                },
+                {
+                  "desc": "目標每帶有1層 [DrunkBlood]，則使本硬幣造成的傷害+10%(最多+50%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標增加10級 [Laceration] 強度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 造成等同於本硬幣最終傷害(目標的 [DrunkBlood] 層數 x 10)%的色慾傷害"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163909,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "落醉斬",
+          "desc": "[WhenUse] 自身每帶有5級 [Breath] 強度，則使本技能的基礎威力+1(最多+2)\n[WhenUse] 若自身的速度值高於目標，則使本技能的硬幣威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "使真 - 真鎮終斬造成的傷害+20%"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 重複使用本硬幣(最多5次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163910,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "醉影步",
+          "desc": "[WhenUse] 每有2名友方單位存活，則使本技能的基礎威力+6(最多+12)\n[OnSucceedEvade] 使自身增加3級 [Breath] 強度\n[EndBattle] 使自身獲得2回 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

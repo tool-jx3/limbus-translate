@@ -223,7 +223,7 @@
         {
           "level": 1,
           "name": "不會讓你們通過此處……！",
-          "desc": "指定 [Vibration] 強度最低的敵方單位\n[WhenUse] 若目標未帶有 [Vibration]，則使本技能的基礎威力-5\n[BeforeAttack] 若目標未帶有 [Vibration]，則使本技能造成的傷害-90%\n[DefeatDuel] 使本技能的基礎威力-4\n[DefeatDuel] 使本技能造成的傷害不會使目標陷入混亂",
+          "desc": "指定 [Vibration] 強度最低的敵方單位\n[WhenUse] 若目標未帶有 [Vibration]，則使本技能的基礎威力-5\n[WhenUse] 目標每帶有2級 [Vibration] 強度，則使本技能的基礎威力+1(最多5)\n[BeforeAttack] 若目標未帶有 [Vibration]，則使本技能造成的傷害-90%\n[DefeatDuel] 使本技能的基礎威力-4\n[DefeatDuel] 使本技能造成的傷害不會使目標陷入混亂",
           "coinlist": [
             {
               "coindescs": [

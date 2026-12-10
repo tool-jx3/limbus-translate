@@ -434,7 +434,7 @@
     },
     {
       "id": "limtochess_packselect_rest_desc",
-      "content": "更換卡包時，會變為以下卡包之一"
+      "content": "刷新卡包時，會變為以下卡包之一"
     },
     {
       "id": "limtochess_packselect_open_pack",
@@ -746,7 +746,7 @@
     },
     {
       "id": "limtochess_confirm_reward_rest_generic",
-      "content": "這次休息還可以使用{0}個通用碎片（最多{1}次）。\n領取休息獎勵後休息就會結束，這次將無法再使用。"
+      "content": "還有可以使用的通用碎片。\n領取休息獎勵後休息就會結束，將無法再使用。"
     },
     {
       "id": "limtochess_confirm_ego_replace_title",
@@ -1327,14 +1327,6 @@
     {
       "id": "limtochess_tempt_skip_desc",
       "content": "維持目前的戰鬥編隊。"
-    },
-    {
-      "id": "limtochess_tempt_roll_cost",
-      "content": "扣除{1}次骰子擲骰"
-    },
-    {
-      "id": "limtochess_tempt_roll_free",
-      "content": "不扣除骰子擲骰次數"
     },
     {
       "id": "limtochess_tempt_roll_penalty",
@@ -2854,7 +2846,7 @@
     },
     {
       "id": "limtochess_roster_replace_desc",
-      "content": "本圖式的編隊上限為{0}名，招募後編隊人格合計將為{1}名。\n被移除的人格會失去裝備的E.G.O，並依同步階段保留該人格的部分碎片。再次招募時，將套用保留的碎片。"
+      "content": "本圖式的編隊上限為{0}名，招募後編隊人格合計將為{1}名。\n被移除的人格會依同步階段保留部分碎片。再次招募時，將套用保留的碎片。"
     },
     {
       "id": "limtochess_roster_replace_confirm",
@@ -3106,7 +3098,7 @@
     },
     {
       "id": "limtochess_roominfo_section_packs",
-      "content": "出現卡包清單"
+      "content": "勝利獎勵：出現卡包清單"
     },
     {
       "id": "limtochess_roominfo_effect_name_reroll_segment",
@@ -3310,7 +3302,7 @@
     },
     {
       "id": "limtochess_roominfo_choice_option",
-      "content": "{0} · {1}"
+      "content": "{0}、{1}"
     },
     {
       "id": "limtochess_briefing_skill",
@@ -3945,6 +3937,10 @@
       "content": "沒有持有相連之線的友方時，使用防守"
     },
     {
+      "id": "limtochess_defense_identity_condition_10516",
+      "content": "沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用防守"
+    },
+    {
       "id": "limtochess_defense_identity_retreat_support",
       "content": "可以透過以實瑪利的支援效果撤退時"
     },
@@ -4177,6 +4173,10 @@
       "content": "苦難"
     },
     {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BATTLE",
+      "content": "戰鬥"
+    },
+    {
       "id": "mission_ui_condition_tags_401001001",
       "content": "通關第1圖式BOSS戰鬥"
     },
@@ -4401,6 +4401,42 @@
       "content": "將格里高爾的人格同步至4階段，並裝備ZAYIN～WAW的所有E.G.O，通關第5圖式BOSS戰鬥"
     },
     {
+      "id": "mission_ui_condition_tags_401005013",
+      "content": "在1次圖式構築遊玩中刷新卡包不低於5次，並通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005014",
+      "content": "在1次圖式構築遊玩中刷新卡包不低於10次，並通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005015",
+      "content": "在1次圖式構築遊玩中刷新卡包不低於15次，並通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005017",
+      "content": "在1次圖式構築遊玩中刷新人格不低於5次，並通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005018",
+      "content": "在1次圖式構築遊玩中刷新人格不低於10次，並通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005019",
+      "content": "在1次圖式構築遊玩中刷新人格不低於15次，並通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005020",
+      "content": "在1次圖式構築遊玩中一次也不刷新人格，並通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005025",
+      "content": "不更換以自動編隊開始的人格，將其全部編為出戰人員，並通關第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005026",
+      "content": "在[空無一人的公車站]事件中選擇[搭上巴士。]選項，並通關第5圖式BOSS戰鬥"
+    },
+    {
       "id": "mission_ui_condition_tags_401006001",
       "content": "在獲得苦難的狀態下通關第5圖式BOSS戰鬥"
     },
@@ -4415,6 +4451,22 @@
     {
       "id": "mission_ui_condition_tags_401006004",
       "content": "不重新挑戰，一路通關至第5圖式BOSS戰鬥"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007002",
+      "content": "在1次圖式構築遊玩中，由1名人格擊殺不低於30名敵人"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007003",
+      "content": "在第5圖式BOSS戰鬥中，於1名人格造成的傷害佔全體友方單位不低於50%的狀態下通關"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007004",
+      "content": "使用1次E.G.O擊殺不低於3名敵人"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007005",
+      "content": "在第5圖式BOSS戰鬥中使用E.G.O不低於5次，並通關"
     },
     {
       "id": "limtochess_pass_level_up_popup_title",
@@ -4511,6 +4563,378 @@
     {
       "id": "limtochess_report_attempt_title",
       "content": "重試"
+    },
+    {
+      "id": "limtochess_card_season",
+      "content": "SEASON {0}"
+    },
+    {
+      "id": "limtochess_battle_dealmeter_title",
+      "content": "造成的傷害"
+    },
+    {
+      "id": "limtochess_battleprep_exit",
+      "content": "離開"
+    },
+    {
+      "id": "limtochess_confirm_replace_accept",
+      "content": "更換"
+    },
+    {
+      "id": "limtochess_confirm_replace_decline",
+      "content": "取消"
+    },
+    {
+      "id": "limtochess_tempt_roll_count",
+      "content": "擲骰次數"
+    },
+    {
+      "id": "limtochess_option_retry_left_label",
+      "content": "剩餘次數"
+    },
+    {
+      "id": "limtochess_packselect_toggle_ego_fragment",
+      "content": "以碎片領取"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_replace_gain",
+      "content": "更換{0}的E.G.O、E.G.O通用碎片 +{1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_fragment",
+      "content": "保留{0}的E.G.O、E.G.O通用碎片 +{1}"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_replace",
+      "content": "更換"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_fragment",
+      "content": "以碎片領取"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_fragment_desc",
+      "content": "要更換{0}的E.G.O嗎？\n無論選擇哪一邊，都會獲得{1}個E.G.O通用碎片。"
+    },
+    {
+      "id": "limtochess_ego_choice_warning_fragment",
+      "content": "未選擇的E.G.O將以E.G.O通用碎片的形式領取。"
+    },
+    {
+      "id": "limtochess_notice_ego_fragment_gain",
+      "content": "獲得了{0}個E.G.O通用碎片。（持有{1}個）"
+    },
+    {
+      "id": "limtochess_rest_egofragment_use",
+      "content": "E.G.O異想解析"
+    },
+    {
+      "id": "limtochess_rest_egofragment_count",
+      "content": "E.G.O通用碎片{0}個"
+    },
+    {
+      "id": "limtochess_egogrowth_title",
+      "content": "E.G.O異想解析"
+    },
+    {
+      "id": "limtochess_egogrowth_desc",
+      "content": "選擇已裝備的E.G.O，使用E.G.O通用碎片提升異想解析階段。提升的階段僅在本次構築中保留。"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_change",
+      "content": "異想解析{0}階段 ▶ {1}階段"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_max",
+      "content": "異想解析{0}階段（最高階段）"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_cost",
+      "content": "需要{0}個E.G.O通用碎片"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_cost_short",
+      "content": "需要{0}個E.G.O通用碎片（不足）"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_max",
+      "content": "已經是最高階段。"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_short",
+      "content": "E.G.O通用碎片不足。"
+    },
+    {
+      "id": "limtochess_egogrowth_confirm",
+      "content": "異想解析"
+    },
+    {
+      "id": "limtochess_egogrowth_close",
+      "content": "關閉"
+    },
+    {
+      "id": "limtochess_notice_ego_rolls_used_up",
+      "content": "E.G.O編隊刷新次數已全部消耗完畢。"
+    },
+    {
+      "id": "limtochess_ink_start_ego_title",
+      "content": "E.G.O自動編隊"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost",
+      "content": "經費 {0}/{1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_sub",
+      "content": "{0}、{1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_kept",
+      "content": "招募時裝備"
+    },
+    {
+      "id": "limtochess_ink_start_ego_reroll",
+      "content": "E.G.O刷新"
+    },
+    {
+      "id": "limtochess_ink_start_ego_resource_demand",
+      "content": "資源產生/需求"
+    },
+    {
+      "id": "limtochess_ink_start_ego_info",
+      "content": "． E.G.O自動編隊會在{0}經費內隨機選擇E.G.O。\n． E.G.O刷新包含首次編隊在內，最多可進行{1}次。\n． 未編隊罪人的E.G.O，會在招募該罪人時裝備。"
+    },
+    {
+      "id": "limtochess_reward_fragment_syncup",
+      "content": "可同步"
+    },
+    {
+      "id": "limtochess_ink_start_cost_bonus_info",
+      "content": "． 作為第{0}圖式獎勵，下次自動編隊刷新時，會在{1}經費內選擇人格。"
+    },
+    {
+      "id": "limtochess_packselect_ego_fragments_label",
+      "content": "持有的E.G.O通用碎片"
+    },
+    {
+      "id": "limtochess_event_effect_ego_sinner_pick",
+      "content": "選擇1名已編隊的人格，從最多{0}個適合該人格的E.G.O中選擇1個裝備"
+    },
+    {
+      "id": "limtochess_event_effect_ego_any_sinner_pick",
+      "content": "選擇1名罪人，從該罪人最多{0}個隨機E.G.O中選擇1個裝備"
+    },
+    {
+      "id": "limtochess_event_pick_ego_sinner",
+      "content": "請選擇要裝備E.G.O的人格。"
+    },
+    {
+      "id": "limtochess_event_pick_ego_any_sinner",
+      "content": "請選擇要接收E.G.O的罪人。未招募罪人的E.G.O會先保管，招募後再裝備。"
+    },
+    {
+      "id": "limtochess_event_pick_ego_store",
+      "content": "請選擇要保管的E.G.O。招募此罪人時將會裝備。"
+    },
+    {
+      "id": "limtochess_event_unrecruited_sinner",
+      "content": "{0}、未招募"
+    },
+    {
+      "id": "limtochess_event_unrecruited",
+      "content": "未招募"
+    },
+    {
+      "id": "limtochess_event_ego_sinner_desc",
+      "content": "優先提供符合此人格關鍵字的E.G.O。"
+    },
+    {
+      "id": "limtochess_event_ego_equip_now_desc",
+      "content": "立即裝備選擇的E.G.O。"
+    },
+    {
+      "id": "limtochess_event_ego_store_desc",
+      "content": "{0}、未招募\n招募時裝備。"
+    },
+    {
+      "id": "limtochess_event_ego_store_equip_desc",
+      "content": "選擇後會先保管，招募此罪人時將裝備於{0}欄位。"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_sinner_pick",
+      "content": "裝備適合人格的E.G.O"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_any_sinner_pick",
+      "content": "裝備指定罪人的E.G.O"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_use",
+      "content": "兌換人格通用碎片"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_rate",
+      "content": "E.G.O碎片{0}個 → 人格1個"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_title",
+      "content": "兌換人格通用碎片"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_confirm",
+      "content": "將{0}個E.G.O通用碎片兌換為{1}個人格通用碎片。\nE.G.O通用碎片 {2} → {3}\n人格通用碎片 {4} → {5}\n兌換後的碎片無法復原。"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_short",
+      "content": "E.G.O通用碎片不低於{0}個時才能兌換。"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_unavailable",
+      "content": "目前無法兌換。"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_count",
+      "content": "{0} / {1}"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_minus",
+      "content": "−"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_plus",
+      "content": "+"
+    },
+    {
+      "id": "limtochess_egogrowth_desc_stored",
+      "content": "選擇已裝備或保管中的E.G.O，使用E.G.O通用碎片提升異想解析階段。保管中的E.G.O會在招募該罪人時，以提升後的階段裝備。提升的階段僅在本次構築中保留。"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_stored",
+      "content": "{0}、保管中"
+    },
+    {
+      "id": "limtochess_report_retry_button_label",
+      "content": "重新挑戰"
+    },
+    {
+      "id": "limtochess_report_retry_button_count",
+      "content": "（剩餘次數 <color=#6F87FF>{0}</color>）"
+    },
+    {
+      "id": "limtochess_event_ego_full_slot_desc",
+      "content": "{0}欄位已滿。\n將獲得{1}個E.G.O通用碎片。"
+    },
+    {
+      "id": "limtochess_event_ego_full_store_desc",
+      "content": "{0}保管欄位已滿。\n將獲得{1}個E.G.O通用碎片。"
+    },
+    {
+      "id": "limtochess_event_ego_held_tier_up_desc",
+      "content": "已擁有此E.G.O。\n異想解析階段將提升1階。"
+    },
+    {
+      "id": "limtochess_event_ego_held_max_desc",
+      "content": "已擁有此E.G.O，且已是最高階段。\n將獲得{0}個E.G.O通用碎片。"
+    },
+    {
+      "id": "limtochess_event_ego_held_max_none_desc",
+      "content": "已擁有此E.G.O，且已是最高階段。\n不會獲得任何東西。"
+    },
+    {
+      "id": "limtochess_confirm_ego_kept_equip",
+      "content": "裝備"
+    },
+    {
+      "id": "limtochess_confirm_ego_kept_store",
+      "content": "保管"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_choice_desc",
+      "content": "要更換{0}的E.G.O嗎？\n． 更換：{1}「{2}」、「{3}」→ E.G.O通用碎片{4}個\n． 以碎片領取：{1}「{3}」、「{2}」→ E.G.O通用碎片{4}個"
+    },
+    {
+      "id": "limtochess_ink_start_reroll_cost",
+      "content": "獎勵COST +{0}"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_extra_fragment",
+      "content": "以碎片領取{0}的E.G.O、E.G.O通用碎片 +{1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost_label",
+      "content": "經費"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost_value",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_rest_egofragment_label",
+      "content": "E.G.O通用碎片"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_keep",
+      "content": "取消"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_pack_desc",
+      "content": "要更換{0}的E.G.O嗎？\n． 更換：{1}「{2}」、「{3}」→ E.G.O通用碎片{4}個"
+    },
+    {
+      "id": "limtochess_elite_fragments_label_generic",
+      "content": "持有的通用碎片"
+    },
+    {
+      "id": "limtochess_notice_generic_fragment_gain",
+      "content": "獲得了{0}個通用碎片。（持有{1}個）"
+    },
+    {
+      "id": "limtochess_packselect_ego_fragments_gain",
+      "content": "+{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_ego_fragment_count",
+      "content": "E.G.O碎片 +{0}"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_generic_label",
+      "content": "人格通用碎片"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_notice",
+      "content": "※ 兌換後的碎片無法復原。"
+    },
+    {
+      "id": "limtochess_ink_pass_claim_all",
+      "content": "全部領取"
+    },
+    {
+      "id": "limtochess_egogrowth_desc_sinner",
+      "content": "請選擇要進行E.G.O異想解析的罪人。"
+    },
+    {
+      "id": "limtochess_egogrowth_back",
+      "content": "前往選擇罪人"
+    },
+    {
+      "id": "limtochess_egogrowth_sinner_head",
+      "content": "進行{0}的E.G.O異想解析。"
+    },
+    {
+      "id": "limtochess_egogrowth_cancel",
+      "content": "取消"
+    },
+    {
+      "id": "limtochess_egogrowth_ok",
+      "content": "確認"
+    },
+    {
+      "id": "limtochess_egogrowth_current_deck",
+      "content": "確認目前編隊"
+    },
+    {
+      "id": "limtochess_sideview_focus_badge",
+      "content": "焦點：{0}"
     }
   ]
 }

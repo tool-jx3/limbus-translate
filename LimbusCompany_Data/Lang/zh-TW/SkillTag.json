@@ -301,6 +301,10 @@
       "name": "[戰鬥結束時]"
     },
     {
+      "id": "AlwaysUseEGOPassive2081131",
+      "name": "[家主候選人以實瑪利專用常駐效果]"
+    },
+    {
       "id": "SynergyActivationConditions",
       "name": "[觸發條件]"
     },

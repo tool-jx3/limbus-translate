@@ -97,6 +97,10 @@
       "content": "帶走一張不知是什麼東西的皮。在這裡四處走動，有時候可能會碰上不能看起來像個人類的時刻。"
     },
     {
+      "id": "schemacraft_choice_5_option_c",
+      "content": "仔細找找的話，說不定會有某人穿起來剛剛好的衣服。翻挖著小山，挑選衣服看看。"
+    },
+    {
       "id": "schemacraft_choice_5_skip",
       "content": "什麼都不帶走。現在穿的就夠了。"
     },
@@ -295,6 +299,10 @@
     {
       "id": "schemacraft_ending_leruse_7",
       "content": "腦袋被翻攪的經驗並不怎麼愉快。但這應該是為了往後，也為了將來某一天的訓練。\n或許還會再有的圖式構築訓練，就這樣告一段落了。"
+    },
+    {
+      "id": "schemacraft_choice_7_option_c",
+      "content": "望著光芒彼端某人的影子。"
     }
   ]
 }

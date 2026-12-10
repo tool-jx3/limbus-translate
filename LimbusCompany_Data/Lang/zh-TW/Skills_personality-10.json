@@ -3574,6 +3574,418 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1101801,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "前旋斬",
+          "desc": "本技能從最左側的行動槽被丟棄時，獲得2級 [Breath] 強度、3層 [SipOfAlcoholAlly] (每回合最多1次)\n\n[WhenUse] [Discard] 本技能所在行動槽中未裝備的技能\n[WhenUse] 使自身增加1回 [Breath]",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得2級 [Breath] 強度"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "前旋斬",
+          "desc": "本技能從最左側的行動槽被丟棄時，獲得2級 [Breath] 強度、3層 [SipOfAlcoholAlly] (每回合最多1次)\n<style=\"highlight\">若自身的速度值比目標高出至少2點，則硬幣威力+1</style>\n\n[WhenUse] [Discard] 本技能所在行動槽中未裝備的技能\n[WhenUse] 使自身增加1回 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加1回 [Burst]</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnStartCoin] 造成的傷害+(自身的 [Breath] 強度 x 自身的 [Breath] 回數)% (最多10%)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得2級 [Breath] 強度<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "前旋斬",
+          "desc": "本技能從最左側的行動槽被丟棄時，獲得2級 [Breath] 強度、3層 [SipOfAlcoholAlly] (每回合最多1次)\n若自身的速度值比目標高出至少2點，則硬幣威力+1\n\n[WhenUse] [Discard] 本技能所在行動槽中未裝備的技能\n<style=\"highlight\">[WhenUse] 自身的 [Breath] 強度與目標的 [Burst] 強度之和每有4，最終威力+1(最多3)</style>\n[WhenUse] 使自身增加1回 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>回 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnStartCoin] 造成的傷害+(自身的 [Breath] 強度 x 自身的 [Breath] 回數)% (最多<style=\"highlight\">20%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得2級 [Breath] 強度<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101802,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "取",
+          "desc": "本技能從最左側的行動槽被丟棄時，獲得4層 [SipOfAlcoholAlly]，並於下回合獲得1層 [Agility] (每回合最多1次)\n\n[WhenUse] [Discard] 本技能所在行動槽中未裝備的技能\n[WhenUse] 獲得2級 [Breath] 強度",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1回 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得1級 [Breath] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Burst] 強度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的 [SipOfAlcoholAlly] 不低於4層，則重複使用本硬幣(每個技能最多1次)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "取",
+          "desc": "本技能從最左側的行動槽被丟棄時，獲得4層 [SipOfAlcoholAlly]，並於下回合獲得1層 [Agility] (每回合最多1次)\n<style=\"highlight\">若自身的速度值高於目標，則拚點威力+(速度值差距)(最多4)</style>\n\n[WhenUse] [Discard] 本技能所在行動槽中未裝備的技能\n[WhenUse] 獲得2級 [Breath] 強度",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1回 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得<style=\"highlight\">2</style>級 [Breath] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Burst] 強度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的 [SipOfAlcoholAlly] 不低於4層，則重複使用本硬幣(每個技能最多1次)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "取",
+          "desc": "本技能從最左側的行動槽被丟棄時，獲得4層 [SipOfAlcoholAlly]，並於下回合獲得1層 [Agility] (每回合最多1次)\n若自身的速度值高於目標，則拚點威力+(速度值差距)(最多4)\n\n[WhenUse] [Discard] 本技能所在行動槽中未裝備的技能\n<style=\"highlight\">[WhenUse] 若自身的 [Breath] 強度與目標的 [Burst] 強度之和不低於6，則硬幣威力+1</style>\n[WhenUse] 獲得2級 [Breath] 強度",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>回 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得2級 [Breath] 強度<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Burst] 強度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的 [SipOfAlcoholAlly] 不低於4層，則重複使用本硬幣(每個技能最多1次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101803,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "真鎮終斬",
+          "desc": "本技能從最左側的行動槽被丟棄時，獲得2層 [ResultEnhancement]、6層 [SipOfAlcoholAlly] (每回合最多1次)\n若自身的速度值比目標高出至少2點，則硬幣威力+1\n\n[TurnStartBattle] 若所有行動槽中都沒有「醉睡浪浪」，且自身帶有 [Hoegwangbanjo] 與 [DrunkAwakeningAlly]，則變為「醉睡浪浪」(每回合最多1次，優先變更最左側行動槽的下方技能)\n[BeforeUse] 若自身帶有 [DrunkAwakeningAlly]，則改為發動「真 - 真鎮終斬」(每回合最多1次)\n\n[WhenUse] [Discard] 本技能所在行動槽中未裝備的技能\n[WhenUse] 若自身的 [Breath] 強度與目標的 [Burst] 強度之和不低於6，則硬幣威力+1\n[WhenUse] 若自身帶有 [SamjaeGeombeop]，則最終威力+1，所有硬幣變為 [SuperCoin]\n[WhenUse] 獲得3級 [Breath] 強度",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1回 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1回 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "造成的傷害+30%"
+                },
+                {
+                  "desc": "[OnStartCoin] 造成的傷害+(自身的 [Breath] 強度 x 自身的 [Breath] 回數)% (最多60%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得2級 [Breath] 強度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 造成等同於本硬幣最終傷害10%的傲慢傷害"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "真鎮終斬",
+          "desc": "本技能從最左側的行動槽被丟棄時，獲得2層 [ResultEnhancement]、6層 [SipOfAlcoholAlly] (每回合最多1次)\n若自身的速度值比目標高出至少2點，則硬幣威力+1\n\n[TurnStartBattle] 若所有行動槽中都沒有「醉睡浪浪」，且自身帶有 [Hoegwangbanjo] 與 [DrunkAwakeningAlly]，則變為「醉睡浪浪」(每回合最多1次，優先變更最左側行動槽的下方技能)\n[BeforeUse] 若自身帶有 [DrunkAwakeningAlly]，則改為發動「真 - 真鎮終斬」(每回合最多1次)\n\n[WhenUse] [Discard] 本技能所在行動槽中未裝備的技能\n[WhenUse] 自身的 [Breath] 強度與目標的 [Burst] 強度之和<style=\"highlight\">每有6</style>，硬幣威力+1 <style=\"highlight\">(最多2)</style>\n[WhenUse] 若自身帶有 [SamjaeGeombeop]，則最終威力+1，所有硬幣變為 [SuperCoin]\n[WhenUse] 獲得3級 [Breath] 強度",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>回 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1回 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "造成的傷害+<style=\"highlight\">40%</style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 造成的傷害+(自身的 [Breath] 強度 x 自身的 [Breath] 回數)% (最多<style=\"highlight\">100%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得2級 [Breath] 強度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 造成等同於本硬幣最終傷害<style=\"highlight\">20%</style>的傲慢傷害"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101804,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "醉影步",
+          "desc": "[StartBattle] [Discard] 本技能所在行動槽中未裝備的技能\n\n[OnSucceedEvade] 下回合獲得1層 [Agility] (每回合最多1次)\n\n[OnBattleEnd] 消耗自身的 [SamjaeGeombeop]，恢復8點理智值(每回合最多1次)\n- 透過本效果恢復理智值時，若自身理智值已達最大值，則下回合獲得1層 [SlashResultUp]",
+          "coinlist": [
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "醉影步",
+          "desc": "<style=\"highlight\">若自身的速度值比攻擊者高出至少2點，則硬幣威力+1</style>\n[StartBattle] [Discard] 本技能所在行動槽中未裝備的技能\n\n[OnSucceedEvade] 下回合獲得1層 [Agility] (每回合最多1次)\n\n[OnBattleEnd] 消耗自身的 [SamjaeGeombeop]，恢復8點理智值(每回合最多1次)\n- 透過本效果恢復理智值時，若自身理智值已達最大值，則下回合獲得1層 [SlashResultUp]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101805,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "真 - 真鎮終斬",
+          "desc": "本技能不會因外部效果而重複使用\n\n[WhenUse] 自身的 [Breath] 強度與所有攻擊目標的 [Burst] 強度之和每有6，最終威力+1(最多2)\n[WhenUse] 攻擊目標數每比本技能的攻擊容量少1個，對主要目標造成的傷害+50%(集中遭遇戰中以部位判定)\n[WhenUse] 獲得4級 [Breath] 強度\n\n[EndSkill] 消耗全部 [Agility]、[SamjaeGeombeop]、[DrunkAwakeningAlly]\n[EndSkill] 獲得 [Hoegwangbanjo] (每場戰鬥最多1次)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin] 若自身帶有\n- [Agility]，則對主要目標造成的傷害+(自身的 [Agility] x 20)% (最多60%)\n- [SamjaeGeombeop]，則本硬幣最終威力+3\n- [DrunkAwakeningAlly]，則直到攻擊結束為止，主要目標的斬擊抗性+0.3",
+                  "summary": "[OnStartCoin] 若帶有 [Agility]、[SamjaeGeombeop]、[DrunkAwakeningAlly]，則分別提升造成的傷害、最終威力、主要目標的斬擊抗性"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加5級 [Burst] 強度與3回 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 造成等同於本硬幣最終傷害10%的傲慢傷害"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "真 - 真鎮終斬",
+          "desc": "本技能不會因外部效果而重複使用\n\n[WhenUse] 自身的 [Breath] 強度與所有攻擊目標的 [Burst] 強度之和每有6，最終威力+1(最多<style=\"highlight\">4</style>)\n[WhenUse] 攻擊目標數每比本技能的攻擊容量少1個，對主要目標造成的傷害+50%(集中遭遇戰中以部位判定)\n[WhenUse] 獲得4級 [Breath] 強度\n\n[EndSkill] 消耗全部 [Agility]、[SamjaeGeombeop]、[DrunkAwakeningAlly]\n[EndSkill] 獲得 [Hoegwangbanjo] (每場戰鬥最多1次)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin] 若自身帶有\n- [Agility]，則對主要目標造成的傷害+(自身的 [Agility] x <style=\"highlight\">30</style>)% (最多60%)\n- [SamjaeGeombeop]，則本硬幣最終威力+<style=\"highlight\">4</style>\n- [DrunkAwakeningAlly]，則直到攻擊結束為止，主要目標的斬擊抗性+<style=\"highlight\">0.5</style>",
+                  "summary": "[OnStartCoin] 若帶有 [Agility]、[SamjaeGeombeop]、[DrunkAwakeningAlly]，則分別提升造成的傷害、最終威力、主要目標的斬擊抗性"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加5級 [Burst] 強度與3回 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 造成等同於本硬幣最終傷害<style=\"highlight\">20%</style>的傲慢傷害"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101806,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "醉睡浪浪",
+          "desc": "本技能不會成為 [Discard] 效果的對象\n\n[BeforeUse] 若自身未帶有 [DrunkAwakeningAlly]，則改為變更成「真鎮終斬」\n\n[WhenUse] 拚點威力+(主要目標的負面效果數量/2)(最多2)\n[WhenUse] 自身的 [Breath] 強度與所有攻擊目標的 [Burst] 強度之和每有6，硬幣威力+1(最多3)\n[WhenUse] 攻擊目標數每比本技能的攻擊容量少1個，對主要目標造成的傷害+20%(集中遭遇戰中以部位判定)\n[WhenUse] 獲得6級 [Breath] 強度\n[WhenUse] 下回合獲得1層 [Agility]\n\n[EndSkill] 消耗全部 [Hoegwangbanjo]、[DrunkAwakeningAlly]",
+          "flavor": "醉掌的祕技，亦是絕技。據說都市中繼承此技者僅有2人。",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加3回 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加5級 [Burst] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin]\n- 對主要目標造成的傷害+40%\n- 本硬幣最終威力+3\n- 直到攻擊結束為止，主要目標的斬擊抗性+0.3"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 造成等同於本硬幣最終傷害10%的傲慢傷害"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 下回合使目標獲得1層 [Vulnerable]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "醉睡浪浪",
+          "desc": "本技能不會成為 [Discard] 效果的對象\n\n[BeforeUse] 若自身未帶有 [DrunkAwakeningAlly]，則改為變更成「真鎮終斬」\n\n[WhenUse] 拚點威力+(<style=\"highlight\">主要目標的負面效果數量</style>)(最多2)\n[WhenUse] 自身的 [Breath] 強度與所有攻擊目標的 [Burst] 強度之和每有6，硬幣威力+1(最多<style=\"highlight\">4</style>)\n[WhenUse] 攻擊目標數每比本技能的攻擊容量少1個，對主要目標造成的傷害+<style=\"highlight\">40%</style>(集中遭遇戰中以部位判定)\n[WhenUse] 獲得6級 [Breath] 強度\n[WhenUse] 下回合獲得<style=\"highlight\">2</style>層 [Agility]\n\n[EndSkill] 消耗全部 [Hoegwangbanjo]、[DrunkAwakeningAlly]",
+          "flavor": "醉掌的祕技，亦是絕技。據說都市中繼承此技者僅有2人。",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">4</style>回 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加5級 [Burst] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin]\n- 對主要目標造成的傷害+<style=\"highlight\">60%</style>\n- 本硬幣最終威力+<style=\"highlight\">4</style>\n- 直到攻擊結束為止，主要目標的斬擊抗性+<style=\"highlight\">0.5</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 造成等同於本硬幣最終傷害<style=\"highlight\">20%</style>的傲慢傷害"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 下回合使目標獲得1層 [Vulnerable]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

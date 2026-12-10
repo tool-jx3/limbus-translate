@@ -66,7 +66,7 @@
     {
       "id": 500601,
       "name": "映射戰鬥",
-      "desc": "若與同一目標拚點不低於10次，則隨機使自身的拚點威力增加或減少(拚點次數÷10)(無條件捨去)\n\n[Combustion]、[Laceration]、[Vibration]、[Burst] 與 [Sinking] 強度最多累計到30級，回數最多累計到10回",
+      "desc": "若與同一目標拚點超過10次，則隨機使自身的拚點威力增加或減少(拚點次數÷10)(無條件捨去)\n\n[Combustion]、[Laceration]、[Vibration]、[Burst] 與 [Sinking] 強度最多累計到30級，回數最多累計到10回",
       "flavor": ""
     },
     {
@@ -100,7 +100,7 @@
     {
       "id": 500701,
       "name": "映射戰鬥",
-      "desc": "若與同一目標拚點不低於10次，則隨機使自身的拚點威力增加或減少(拚點次數÷10)(無條件捨去)\n\n[Combustion]、[Laceration]、[Vibration]、[Burst] 與 [Sinking] 強度最多累計到30級，回數最多累計到10回",
+      "desc": "若與同一目標拚點超過10次，則隨機使自身的拚點威力增加或減少(拚點次數÷10)(無條件捨去)\n\n[Combustion]、[Laceration]、[Vibration]、[Burst] 與 [Sinking] 強度最多累計到30級，回數最多累計到10回",
       "flavor": ""
     },
     {
