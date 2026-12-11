@@ -27,6 +27,7 @@ import (
 	"github.com/tool-jx3/limbus-translate/internal/gametext"
 	"github.com/tool-jx3/limbus-translate/internal/jsonx"
 	"github.com/tool-jx3/limbus-translate/internal/pack"
+	"github.com/tool-jx3/limbus-translate/internal/rewrite"
 	"github.com/tool-jx3/limbus-translate/internal/rubyx"
 	"github.com/tool-jx3/limbus-translate/internal/rules"
 	"github.com/tool-jx3/limbus-translate/internal/store"
@@ -106,6 +107,13 @@ type Options struct {
 	// the provisional terms of this raw tag that differ from the old
 	// translations (Report.TermDiffs). With nil nothing is compared with them.
 	Names *existing.Index
+	// Rewrites are the rewrite files of rules/rewrite, compiled. A rewrite
+	// changes a record's text after the translator wrote it, so the lines it
+	// changed are not the translator's: before the lines of a translation are
+	// compared with the translation the unit had before (KeptRewrites), the
+	// previous one goes through every rewrite that touches the record, as if
+	// the rules had changed it too. nil compares the texts as they are.
+	Rewrites []*rewrite.Compiled
 	// Copies are files the pack gets besides those of KR: each name (a path
 	// in the language directory, such as "ErrorCodeMsgLocal.json") is a copy,
 	// byte for byte, of the built file it maps to. The game reads some files
@@ -900,7 +908,7 @@ func (b *builder) compareWithExisting(u units.Unit, key string, rec store.Record
 	if ix.IsNameAt(keyFile(key), u.Field, u.KR) {
 		exact = ix.Lookup(u.KR)
 	}
-	lines := keptLines(rec.PrevKR, rec.PrevZH, u.KR, rec.ZH)
+	lines := keptLines(rec.PrevKR, b.rewrittenPrev(u, rec), u.KR, rec.ZH)
 	if len(lines) > 0 {
 		b.keptRewrites = append(b.keptRewrites, KeptRewrite{Key: key, Lines: lines, Note: b.noteOn(u, key)})
 	}
@@ -963,6 +971,25 @@ func (b *builder) tallyProvisional(key, kr string, rec store.Record) {
 			d.without = append(d.without, key)
 		}
 	}
+}
+
+// rewrittenPrev is the translation rec had before (its PrevZH) as the rewrite
+// files would have it: each rewrite of Options.Rewrites that touches a record
+// of rec's origin in u's file, and whose kr_pattern the KR text of u passes,
+// is applied in turn, as plan applies them to the records. A line those
+// rewrites changed then reads the same in the old and the new translation,
+// and is not counted as rewritten by the translator.
+func (b *builder) rewrittenPrev(u units.Unit, rec store.Record) string {
+	prev := rec.PrevZH
+	if prev == "" {
+		return prev
+	}
+	for _, c := range b.opt.Rewrites {
+		if zh, ok := c.Rewrite(u.File, rec.Origin, prev); ok && c.KROK(u.KR) {
+			prev = zh
+		}
+	}
+	return prev
 }
 
 // addNameDiff lists unit under the existing name n. A unit is listed once

@@ -19,6 +19,7 @@ import (
 	"github.com/tool-jx3/limbus-translate/internal/pack"
 	"github.com/tool-jx3/limbus-translate/internal/plan"
 	"github.com/tool-jx3/limbus-translate/internal/raw"
+	"github.com/tool-jx3/limbus-translate/internal/rewrite"
 	"github.com/tool-jx3/limbus-translate/internal/rules"
 	"github.com/tool-jx3/limbus-translate/internal/store"
 	"github.com/tool-jx3/limbus-translate/internal/suggest"
@@ -156,6 +157,18 @@ func runBuild(ctx *cli.Context, args []string) error {
 		return err
 	}
 	declinedSet := idSet(declined)
+	// The rewrite files, so that the lines a rewrite changed are not counted
+	// as rewritten by the translator (build.Options.Rewrites).
+	rewriteFiles, err := rewrite.LoadFiles(ctx.Root)
+	if err != nil {
+		return err
+	}
+	rewrites := make([]*rewrite.Compiled, len(rewriteFiles))
+	for i, f := range rewriteFiles {
+		if rewrites[i], err = rewrite.Compile(f); err != nil {
+			return err
+		}
+	}
 	// The table of existing names that lct plan made for the snapshot; none
 	// is an empty table.
 	table, err := existing.LoadTable(store.Open(twRoot))
@@ -183,6 +196,7 @@ func runBuild(ctx *cli.Context, args []string) error {
 		Declined:        declinedSet,
 		Accepted:        idSet(accepted),
 		Names:           existing.NewIndex(table, r, declinedSet),
+		Rewrites:        rewrites,
 	}
 	rep, err := build.Run(opt, set, fr)
 	if errors.Is(err, build.ErrFontChecksum) {

@@ -5,6 +5,7 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/tool-jx3/limbus-translate/internal/rewrite"
 	"github.com/tool-jx3/limbus-translate/internal/store"
 	"github.com/tool-jx3/limbus-translate/internal/units"
 )
@@ -77,6 +78,43 @@ func TestBuildListsKeptRewrites(t *testing.T) {
 	}}
 	if !reflect.DeepEqual(rep.KeptRewrites, want) {
 		t.Errorf("KeptRewrites = %+v, want %+v", rep.KeptRewrites, want)
+	}
+}
+
+// A line that a rewrite file changed is not the translator's: the old
+// translation goes through the rewrites that touch the record before the
+// lines are compared, so it is not listed. A rewrite of another file, or one
+// whose kr_pattern the KR text does not pass, changes nothing.
+func TestBuildSkipsLinesARewriteChanged(t *testing.T) {
+	compile := func(f rewrite.File) *rewrite.Compiled {
+		c, err := rewrite.Compile(f)
+		if err != nil {
+			t.Fatal(err)
+		}
+		return c
+	}
+	toNew := rewrite.File{ID: "to-new", Files: []string{"Skills.json"}, Origins: []string{store.OriginClaude}, Pattern: `(?m)^丙$`, Replace: "新丙", KRPattern: "다"}
+	other := toNew
+	other.ID, other.Files = "other-file", []string{"Passives.json"}
+	unmatched := toNew
+	unmatched.ID, unmatched.KRPattern = "kr-unmatched", "라"
+	listed := []KeptRewrite{{Key: keptRecords()[0].Key, Lines: []KeptLine{{KR: "다", Old: "丙", New: "新丙"}}}}
+	for _, tc := range []struct {
+		name     string
+		rewrites []*rewrite.Compiled
+		want     []KeptRewrite
+	}{
+		{"the rewrite of the line", []*rewrite.Compiled{compile(toNew)}, []KeptRewrite{}},
+		{"a rewrite of another file", []*rewrite.Compiled{compile(other)}, listed},
+		{"a rewrite whose kr_pattern does not match", []*rewrite.Compiled{compile(unmatched)}, listed},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			e := nameEnv(t, keptKR, nil, keptRecords()...)
+			e.opt.Rewrites = tc.rewrites
+			if rep := e.run(); !reflect.DeepEqual(rep.KeptRewrites, tc.want) {
+				t.Errorf("KeptRewrites = %+v, want %+v", rep.KeptRewrites, tc.want)
+			}
+		})
 	}
 }
 
