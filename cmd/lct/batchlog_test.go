@@ -64,7 +64,7 @@ func TestBatchWatchCountsWhatTheRunsAndTheSettlingDid(t *testing.T) {
 	if got, want := w.summary(), "translate: 2 rounds, 3 batches, 46 units; 2 submitted: 39 accepted, 0 reused, 1 rejected (1 need review), 1 not submitted; 5 released after the run"; got != want {
 		t.Errorf("summary = %q, want %q", got, want)
 	}
-	w.close()
+	w.close("")
 	if _, err := os.Stat(path); !errors.Is(err, os.ErrNotExist) {
 		t.Errorf("the log is still there after close: %v", err)
 	}

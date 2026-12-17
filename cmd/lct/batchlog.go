@@ -140,8 +140,14 @@ func newBatchWatch(path string, log io.Writer) (*batchWatch, error) {
 }
 
 // close removes the log, so that the batch commands log nothing once lct
-// translate is over.
-func (w *batchWatch) close() {
+// translate is over. When keepAs is not empty the log is copied there first;
+// that it cannot be is only warned about.
+func (w *batchWatch) close(keepAs string) {
+	if keepAs != "" {
+		if err := keepBatchLogCopy(w.path, keepAs); err != nil {
+			fmt.Fprintf(w.log, "keeping the batch log as %s: %v\n", keepAs, err)
+		}
+	}
 	if err := os.Remove(w.path); err != nil && !errors.Is(err, fs.ErrNotExist) {
 		fmt.Fprintf(w.log, "removing %s: %v\n", w.path, err)
 	}
@@ -239,4 +245,16 @@ func (w *batchWatch) summary() string {
 	w.mu.Lock()
 	defer w.mu.Unlock()
 	return fmt.Sprintf("translate: %s, %s", counted(w.rounds, "round", "rounds"), w.total)
+}
+
+// keepBatchLogCopy copies the file src to dst, making the directory of dst.
+func keepBatchLogCopy(src, dst string) error {
+	data, err := os.ReadFile(src)
+	if err != nil {
+		return err
+	}
+	if err := os.MkdirAll(filepath.Dir(dst), 0o755); err != nil {
+		return err
+	}
+	return os.WriteFile(dst, data, 0o644)
 }

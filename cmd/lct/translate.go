@@ -1,6 +1,8 @@
 package main
 
 import (
+	"bytes"
+	"encoding/json"
 	"flag"
 	"fmt"
 	"io"
@@ -24,9 +26,10 @@ func init() {
 	cli.Register(cli.Command{
 		Name: "translate",
 		Usage: "run the translate-pending skill with the claude CLI until nothing is pending, the money or the time is out, " +
-			"or a run fails: --max-usd F --deadline D --max-turns N --run-timeout D [--soft-turns N] [--claude PATH] [--model M] [--push-each-run] " +
+			"or a run fails: --max-usd F --deadline D --max-turns N --run-timeout D [--soft-turns N] [--claude PATH] [--model M] [--push-each-run] [--log-dir DIR] " +
 			"(--soft-turns: after this many turns a run gets no new batch and ends once its batch is submitted; the batches a run leaves unsubmitted are submitted when their out file is there and released otherwise) " +
-			"(--push-each-run: after every run, commit the tw worktree as \"" + progressSubject + " <raw tag>\" and push it to the tw of origin); " +
+			"(--push-each-run: after every run, commit the tw worktree as \"" + progressSubject + " <raw tag>\" and push it to the tw of origin) " +
+			"(--log-dir: keep the stream of every run, the batch log and the result in DIR); " +
 			"or, with --not-run REASON, run nothing and record in .meta/translate.json that the translation was not run",
 		Run: runTranslate,
 	})
@@ -47,6 +50,7 @@ func runTranslate(ctx *cli.Context, args []string) error {
 	claude := flags.String("claude", "", "the claude command (default: claude, from PATH)")
 	model := flags.String("model", "", "the model of the runs (default: $LCT_MODEL)")
 	pushEachRun := flags.Bool("push-each-run", false, "after every run, commit the tw worktree and push it to the tw of origin, so that a runner that is lost loses one run at most")
+	logDir := flags.String("log-dir", "", "keep the process in this directory: round-NN.jsonl and round-NN.stderr of every run, batches.jsonl and result.json")
 	notRun := flags.String("not-run", "", "run nothing: record in .meta/translate.json that the translation was not run, for this reason "+
 		"(a pipeline with units to translate and no API key or no model); the other flags are not needed")
 	if err := flags.Parse(args); err != nil {
@@ -89,6 +93,14 @@ func runTranslate(ctx *cli.Context, args []string) error {
 		}
 		*claude = abs
 	}
+	// So is the log directory: the runs work in the repo root.
+	if *logDir != "" {
+		abs, err := filepath.Abs(*logDir)
+		if err != nil {
+			return err
+		}
+		*logDir = abs
+	}
 
 	// Everything that is cheap to check comes first, so that a refusal costs
 	// nothing.
@@ -114,7 +126,11 @@ func runTranslate(ctx *cli.Context, args []string) error {
 	if err != nil {
 		return err
 	}
-	defer watch.close()
+	keepBatchLog := ""
+	if *logDir != "" {
+		keepBatchLog = filepath.Join(*logDir, "batches.jsonl")
+	}
+	defer watch.close(keepBatchLog)
 	settle := settleBatches(ctx, env, *model, watch)
 	settleRound := func(round int) error {
 		watch.read(round)
@@ -142,6 +158,7 @@ func runTranslate(ctx *cli.Context, args []string) error {
 		Settle:    settleRound,
 		AfterRun:  afterRun,
 		Progress:  watch.read,
+		LogDir:    *logDir,
 	})
 	if err != nil {
 		return err
@@ -150,6 +167,11 @@ func runTranslate(ctx *cli.Context, args []string) error {
 	res.RawTag, res.RulesCommit = env.RawTag, commit
 	if err := storeTranslation(ctx, env, res); err != nil {
 		return err
+	}
+	if *logDir != "" {
+		if err := writeResultLog(filepath.Join(*logDir, "result.json"), res); err != nil {
+			fmt.Fprintf(os.Stderr, "lct: warning: keeping the result as %s: %v\n", filepath.Join(*logDir, "result.json"), err)
+		}
 	}
 	if res.Stopped == translate.StopError {
 		return fmt.Errorf("translate: %s", res.Error)
@@ -275,4 +297,19 @@ func storeTranslation(ctx *cli.Context, env batch.Env, res *translate.Result) er
 		return err
 	}
 	return saveErr
+}
+
+// writeResultLog writes res to path in the format of store.WriteMetaJSON.
+func writeResultLog(path string, res *translate.Result) error {
+	var buf bytes.Buffer
+	enc := json.NewEncoder(&buf)
+	enc.SetEscapeHTML(false)
+	enc.SetIndent("", "  ")
+	if err := enc.Encode(res); err != nil {
+		return err
+	}
+	if err := os.MkdirAll(filepath.Dir(path), 0o755); err != nil {
+		return err
+	}
+	return os.WriteFile(path, buf.Bytes(), 0o644)
 }
