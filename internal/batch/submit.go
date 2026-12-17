@@ -4,6 +4,7 @@ import (
 	"errors"
 	"fmt"
 	"slices"
+	"strconv"
 	"strings"
 	"time"
 	"unicode/utf8"
@@ -34,6 +35,11 @@ const (
 	CodeKRChanged = "kr-changed"
 	// CodeNeedsReview: the unit ran out of attempts and waits for a person.
 	CodeNeedsReview = "needs-review"
+	// CodeTermDiffers: the translation uses the rendering of a term that a
+	// unit of this submission registers, and that rendering differs from the
+	// existing name or from most of the old translations of the KR word
+	// (existing.OldTally). It is hard unless the note writes the KR word.
+	CodeTermDiffers = "term-differs"
 )
 
 // ErrBadKey is returned by Submit when the batch or its out file holds a key
@@ -204,6 +210,9 @@ func Submit(env Env, b *Batch, out []OutUnit, model string, maxAttempts int) (*S
 		for _, u := range b.Units {
 			s.batchKR[u.Key] = u.KR
 		}
+		if err := s.findDifferingTerms(out); err != nil {
+			return err
+		}
 		for _, o := range out {
 			if err := s.unit(o); err != nil {
 				return err
@@ -277,6 +286,22 @@ type submission struct {
 
 	accepted []acceptedUnit // the units accepted, in out order
 	terms    []termCandidate
+
+	// stored are the renderings of the provisional terms stored before this
+	// submission, by KR; tally counts the old units of the terms the out file
+	// registers for the first time (nil when there is none); differing are
+	// those of them that differ from the old translations.
+	stored    map[string][]string
+	tally     *existing.OldTally
+	differing []differingTerm
+}
+
+// differingTerm is a term the out file registers for the first time whose
+// rendering differs from the existing name or from the old translations.
+type differingTerm struct {
+	term     rules.Term // KR and ZH, matched as a word
+	use      store.OldUse
+	examples []existing.OldExample
 }
 
 // termCandidate is a term of an accepted unit that passed the checks.
@@ -320,21 +345,11 @@ func (s *submission) keepTerms() (int, error) {
 	if len(s.terms) == 0 {
 		return 0, nil
 	}
-	stored, err := s.env.Store.LoadTerms()
-	if err != nil {
-		return 0, err
-	}
 	renderings := map[string][]string{}
-	for _, t := range stored {
-		renderings[t.KR] = append(renderings[t.KR], t.ZH)
+	for kr, zh := range s.stored {
+		renderings[kr] = slices.Clone(zh)
 	}
-	// Only a KR without any record is compared, and the old translations are
-	// scanned once for all of them, and not at all when there is none.
-	// A KR the glossary has an entry for (in any status) is not compared.
-	inGlossary := map[string]bool{}
-	for _, g := range s.env.Rules.Glossary {
-		inGlossary[g.KR] = true
-	}
+	inGlossary := s.glossaryKRs()
 	var fresh []termCandidate
 	seenNew := map[[2]string]bool{}
 	for _, c := range s.terms {
@@ -344,8 +359,11 @@ func (s *submission) keepTerms() (int, error) {
 			fresh = append(fresh, c)
 		}
 	}
-	var tally *existing.OldTally
-	if len(fresh) > 0 {
+	// The fresh terms of the accepted units are among those the out file
+	// registers, which findDifferingTerms tallied already.
+	tally := s.tally
+	if tally == nil && len(fresh) > 0 {
+		var err error
 		if tally, err = s.tallyOld(fresh); err != nil {
 			return 0, err
 		}
@@ -374,6 +392,120 @@ func (s *submission) keepTerms() (int, error) {
 		add = append(add, p)
 	}
 	return s.env.Store.AppendTerms(add)
+}
+
+// glossaryKRs are the KR words of the glossary entries, in any status: a term
+// with one of them is not compared with the old translations.
+func (s *submission) glossaryKRs() map[string]bool {
+	in := map[string]bool{}
+	for _, g := range s.env.Rules.Glossary {
+		in[g.KR] = true
+	}
+	return in
+}
+
+// findDifferingTerms loads the provisional terms stored so far and finds the
+// terms the out file registers for the first time (no rendering of their KR is
+// stored, and the glossary has no entry for it) that differ from the existing
+// name or from the old translations (existing.OldTally.Use). A unit that uses
+// one of them is rejected (see differIssues), so that the translator writes
+// the old rendering before anything is stored. The old units are scanned once,
+// and not at all when the out file registers no such term.
+func (s *submission) findDifferingTerms(out []OutUnit) error {
+	stored, err := s.env.Store.LoadTerms()
+	if err != nil {
+		return err
+	}
+	s.stored = map[string][]string{}
+	for _, t := range stored {
+		s.stored[t.KR] = append(s.stored[t.KR], t.ZH)
+	}
+	inGlossary := s.glossaryKRs()
+	var cands []termCandidate
+	seen := map[[2]string]bool{}
+	for _, o := range out {
+		kr, ok := s.batchKR[o.Key]
+		if !ok {
+			continue
+		}
+		for _, t := range o.Terms {
+			id := [2]string{t.KR, t.ZH}
+			if strings.TrimSpace(t.KR) == "" || utf8.RuneCountInString(t.KR) < 2 || t.ZH == "" || !strings.Contains(kr, t.KR) ||
+				len(s.stored[t.KR]) > 0 || inGlossary[t.KR] || seen[id] {
+				continue
+			}
+			seen[id] = true
+			cands = append(cands, termCandidate{key: o.Key, NewTerm: t})
+		}
+	}
+	if len(cands) == 0 {
+		return nil
+	}
+	if s.tally, err = s.tallyOld(cands); err != nil {
+		return err
+	}
+	for _, c := range cands {
+		if use, examples, differs := s.tally.Use(s.env.Names, c.KR, c.ZH); differs {
+			s.differing = append(s.differing, differingTerm{
+				term: rules.Term{KR: c.KR, ZH: c.ZH, Match: rules.MatchWord}, use: use, examples: examples,
+			})
+		}
+	}
+	return nil
+}
+
+// maxExampleRunes is how much of an old translation a term-differs message
+// quotes.
+const maxExampleRunes = 60
+
+// differIssues returns a hard term-differs issue for each differing term the
+// unit uses: its KR text holds the KR word and its translation the rendering,
+// and its note does not write the KR word (as the term matches a KR text).
+func (s *submission) differIssues(kr, zh, note string) []validate.Issue {
+	if len(s.differing) == 0 {
+		return nil
+	}
+	plainKR, plainZH := validate.MatchText(kr), validate.MatchText(zh)
+	var issues []validate.Issue
+	for _, d := range s.differing {
+		if !d.term.OccursIn(plainKR) || !strings.Contains(plainZH, d.term.ZH) || d.term.OccursIn(note) {
+			continue
+		}
+		var old strings.Builder
+		if d.use.Existing != "" {
+			fmt.Fprintf(&old, "the existing name is %q", d.use.Existing)
+		} else {
+			fmt.Fprintf(&old, "%d of the %d old units that hold it write %q", d.use.With, d.use.Units, d.term.ZH)
+		}
+		var quoted []string
+		for _, ex := range d.examples {
+			if q := strconv.Quote(clip(ex.ZH, maxExampleRunes)); !slices.Contains(quoted, q) {
+				quoted = append(quoted, q)
+			}
+		}
+		if len(quoted) > 0 {
+			old.WriteString("; old translations: " + strings.Join(quoted, " / "))
+		}
+		issues = append(issues, validate.Issue{
+			Code:     CodeTermDiffers,
+			Severity: validate.SeverityHard,
+			Class:    validate.ClassContent,
+			Message: fmt.Sprintf("%q is rendered %q here, but the translations made before this update do not say so (%s): use their rendering when it is the same thing, or write the KR word and the reason in the note",
+				d.term.KR, d.term.ZH, old.String()),
+			Term:   d.term.KR,
+			TermZH: d.term.ZH,
+		})
+	}
+	return issues
+}
+
+// clip returns s cut to at most n runes, with "…" when it was cut.
+func clip(s string, n int) string {
+	r := []rune(s)
+	if len(r) <= n {
+		return s
+	}
+	return string(r[:n]) + "…"
 }
 
 // tallyOld counts the old units of the KR source that hold the KR of the
@@ -509,6 +641,11 @@ func (s *submission) unit(o OutUnit) error {
 		en = a.Value
 	}
 	v := Judge(s.env, s.provisional(), file, pointer, kr, o.ZH, o.Note, jp, en)
+	if !v.Rejected {
+		if is := s.differIssues(kr, v.ZH, o.Note); len(is) > 0 {
+			v = Verdict{ZH: v.ZH, Issues: append(v.Issues, is...), Rejected: true}
+		}
+	}
 	zh, issues := v.ZH, v.Issues
 	existing, hasRecord := s.records[o.Key]
 	since := s.since(o.Key)
