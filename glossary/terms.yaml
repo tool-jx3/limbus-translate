@@ -7275,3 +7275,126 @@
   status: approved
   category: [system]
   notes: 2026-12-10 審核 #40：與「편성 → 編隊」一致。舊譯常依語境改寫成「第1順位」「最先編入」，所以只當參考、不警告
+
+- kr: 사영
+  jp: 射影
+  en: Shade of Reflection
+  zh: 映射
+  status: approved
+  category: [combat]
+  notes: 2026-12-17 審核 #44：活動「사영전투」（映射戰鬥）的狀態名「사영 [X]」。既有 52 個單位（Paratranz）寫「映射」（映射 [赤紅]、映射效果），這次新譯 8 處照 JP 寫「射影」，以 rules/rewrite/2026-12-17-review44-reflection.yaml 改回「映射」。整詞比對，不命中「사영전투」（那是名稱表的 映射戰鬥）
+
+- kr: 가르침대로
+  jp: 教えの通りに
+  en: True to the Teachings
+  zh: 謹遵教誨
+  status: approved
+  category: [buff]
+  notes: 2026-12-17 暫定詞定案（審核 #44）：5/5 個單位寫「謹遵教誨」（含 Paratranz 劇情 E811I1 的台詞）。狀態名
+
+- kr: 기회포착
+  jp: 機会捕捉
+  en: Coiling in Wait
+  zh: 捕捉時機
+  status: approved
+  category: [combat]
+  notes: 2026-12-17 暫定詞定案（審核 #44）：1/1 個單位寫「捕捉時機」。醉掌之夜客的被動名
+
+- kr: 낙주
+  jp: 落酒
+  en: Waterfall
+  zh: 落酒
+  status: approved
+  category: [combat]
+  notes: 2026-12-17 暫定詞定案（審核 #44）：5/5 個單位寫「落酒」（含 Paratranz 2）。技能名；KR 附的漢字「(落酒)」不重寫
+
+- kr: 무념
+  jp: 無念
+  en: Emptiness of Mind
+  zh: 無念
+  status: approved
+  not_forms: ['무념하']
+  category: [combat]
+  notes: 2026-12-17 暫定詞定案（審核 #44）：醉掌之夜客「無音、無形、無念」的教誨與狀態名，12/13 個單位寫「無念」。「무념하게」（StoryData/E725B，什麼都不想地）是一般用法，以 not_forms 排除
+
+- kr: 뱀 잡을 준비
+  jp: 蛇を捕らえる支度
+  en: Make Ready for the Snake Hunt
+  zh: 準備捉蛇
+  status: approved
+  category: [combat]
+  notes: 2026-12-17 暫定詞定案（審核 #44）：3/3 個單位寫「準備捉蛇」。技能名全文「뱀 잡을 준비 하시게」寫「準備捉蛇吧」
+
+- kr: 뱀 휩쓸기
+  jp: 巳の薙ぎ払い
+  en: Serpentine Sweep
+  zh: 蛇之橫掃
+  status: approved
+  category: [combat]
+  notes: 2026-12-17 暫定詞定案（審核 #44）：3/3 個單位寫「蛇之橫掃」。技能名
+
+- kr: 시지프 탑
+  jp: シーシュポス塔
+  en: Sisyphe Tower
+  zh: 薛西弗斯塔
+  status: approved
+  category: [city]
+  notes: 2026-12-17 暫定詞定案（審核 #44）：25/25 個單位寫「薛西弗斯塔」（含 Paratranz 2）。薛西弗斯百貨公司在現實中的樣子
+
+- kr: 재고정리
+  jp: 在庫整理
+  en: Liquidation
+  zh: 庫存整理
+  also: [整理庫存]
+  status: approved
+  category: [city]
+  notes: 2026-12-17 審核 #44：薛西弗斯百貨公司的定期重置。既有譯文「재고 정리」多寫「庫存整理」（RPG 與 P11016 的 Paratranz、新譯共 16 處），介面按鈕（RPGSuicideBoxUI）與第十章劇情寫「整理庫存」（9 處），所以 also 收「整理庫存」。這次新譯的「庫存清理」以 rules/rewrite/2026-12-17-review44-liquidation.yaml 改成「庫存整理」。只比對不空格的「재고정리」
+
+- kr: 취운
+  jp: 酔雲
+  en: Drunken Nimbus
+  zh: 醉雲
+  status: approved
+  category: [buff]
+  notes: 2026-12-17 暫定詞定案（審核 #44）：2/2 個單位寫「醉雲」。狀態名；KR 附的漢字「[醉雲]」不重寫
+
+- kr: 페이즈
+  jp: フェーズ
+  en: Phase
+  zh: 階段
+  check: 'off'
+  status: approved
+  category: [system]
+  notes: 2026-12-17 審核 #44：93/116 個單位寫「階段」。Paratranz 的舊譯依語境改寫：「페이즈 변경」寫「改變自身模式」，「명령 페이즈」寫「連接技能時」，「턴 시작 페이즈」寫「回合開始時」，所以只當參考、不警告
+
+- kr: 호운
+  jp: 護雲
+  en: Warding Nimbus
+  zh: 護雲
+  status: approved
+  category: [buff]
+  notes: 2026-12-17 暫定詞定案（審核 #44）：4/4 個單位寫「護雲」（含「護雲-春」）。狀態名；KR 附的漢字「[護雲]」不重寫
+
+- kr: 황금송진
+  jp: 黄金の松脂
+  en: Golden Resin
+  zh: 黃金松脂
+  status: approved
+  category: [city]
+  notes: 2026-12-17 暫定詞定案（審核 #44）：62/62 個單位寫「黃金松脂」（含 Paratranz 29）。填補薛西弗斯百貨公司裂縫的物質
+
+- kr: 칼프 마을
+  jp: カルフ町
+  zh: 卡爾夫鎮
+  status: approved
+  category: [city]
+  notes: 2026-12-17 審核 #44：第一章的地名。既有 50 處寫「卡爾夫鎮」（Paratranz 49），這次新譯 StoryTheaterDanteNoteDetail_15 寫成「卡爾夫村」（譯者 note 已請人確認），以 rules/rewrite/2026-12-17-review44-kalf-town.yaml 改回
+
+- kr: 빼기 코인
+  jp: 減算コイン
+  en: Minus Coin
+  zh: 減算硬幣
+  check: 'off'
+  status: approved
+  category: [combat]
+  notes: 2026-12-17 審核 #44：既有 154 處寫「減算硬幣」（Paratranz 135），這次新譯 BossRaidUI-5 寫成「負硬幣」（譯者 note 已請人確認），以 rules/rewrite/2026-12-17-review44-minus-coin.yaml 改回。「빼기 코인 스킬」等依語境寫「減算技能硬幣」「變動值為減算的技能硬幣」，所以只當參考、不警告；見 빼기 코인 인격
