@@ -259,11 +259,15 @@ jobs:
       # events (batches.jsonl), result.json, and the batch in and out files of
       # work/batches/. It is not committed to tw, as it would make tw grow
       # every week. It is kept for 90 days, the most a public repo allows. A
-      # failed upload stops nothing, and nothing is uploaded when there is
-      # nothing to upload.
+      # failed or stalled upload stops nothing (10 minutes at most), and no
+      # file to upload only warns. When the job is cancelled, lct is killed
+      # before it copies the batch events and writes result.json, so
+      # batches.jsonl and result.json may be missing: work/batches/.log.jsonl
+      # holds the batch events then, which is why hidden files are included.
       - name: Upload the translation log
         if: always() && steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'
         continue-on-error: true
+        timeout-minutes: 10
         uses: actions/upload-artifact@v7
         with:
           name: translate-log-${{ steps.decide.outputs.raw_tag }}-${{ github.run_id }}-${{ github.run_attempt }}
@@ -271,7 +275,8 @@ jobs:
             out/translate-log/
             work/batches/
           retention-days: 90
-          if-no-files-found: ignore
+          include-hidden-files: true
+          if-no-files-found: warn
 
       # Units are pending and the API key or the model is missing, or the
       # claude CLI did not install. Nothing is translated and nothing is

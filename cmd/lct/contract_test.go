@@ -2208,6 +2208,13 @@ func checkPipelineWorkflow(file, content string) []string {
 				add("the step that keeps the translations on tw pushes only when the worktree changed: push after the fi, so that commits a run made and could not push are pushed with a clean worktree too")
 			}
 		}
+		// The log of a translation that fails or is cancelled is the one
+		// that is wanted: the upload runs like the keep step.
+		for _, up := range job.Steps {
+			if strings.HasPrefix(up.Uses, "actions/upload-artifact@") && !strings.HasPrefix(up.If, "always() && ") {
+				add("the translation log does not start its if with always(): a translate step that fails or is cancelled would lose its log")
+			}
+		}
 		if s.Env["ANTHROPIC_API_KEY"] != "${{ secrets.ANTHROPIC_API_KEY }}" {
 			add("the translate step has no ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }} in its env")
 		}
@@ -3813,6 +3820,7 @@ func TestWorkflowContract(t *testing.T) {
 		{"translations kept without always()", "- name: Keep the translations on tw\n        if: always() && steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'", "- name: Keep the translations on tw\n        if: steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'", "always()"},
 		{"translations kept when the translate step did not run", "- name: Keep the translations on tw\n        if: always() && steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'", "- name: Keep the translations on tw\n        if: always()", "exactly when the translate step does"},
 		{"translations kept whatever decide says", "- name: Keep the translations on tw\n        if: always() && steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'", "- name: Keep the translations on tw\n        if: always() && steps.cli.outputs.installed == 'true'", "exactly when the translate step does"},
+		{"translation log uploaded without always()", "- name: Upload the translation log\n        if: always() && ", "- name: Upload the translation log\n        if: ", "the translation log does not start its if with always()"},
 		{"translations not looked for", "git -C .work/tw status --porcelain", "git -C .work/tw status --short", `"git -C .work/tw status --porcelain"`},
 		{"translations not committed", "git -C .work/tw commit", "git -C .work/tw stash", `"git -C .work/tw commit"`},
 		{"translations committed with a message of no meaning", `-m "translate: keep the progress of $RAW_TAG"`, `-m "wip $RAW_TAG"`, `"translate: keep the progress of"`},

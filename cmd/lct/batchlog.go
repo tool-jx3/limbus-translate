@@ -145,7 +145,7 @@ func newBatchWatch(path string, log io.Writer) (*batchWatch, error) {
 func (w *batchWatch) close(keepAs string) {
 	if keepAs != "" {
 		if err := keepBatchLogCopy(w.path, keepAs); err != nil {
-			fmt.Fprintf(w.log, "keeping the batch log as %s: %v\n", keepAs, err)
+			fmt.Fprintf(w.log, "lct: warning: keeping the batch log as %s: %v\n", keepAs, err)
 		}
 	}
 	if err := os.Remove(w.path); err != nil && !errors.Is(err, fs.ErrNotExist) {

@@ -165,13 +165,15 @@ func runTranslate(ctx *cli.Context, args []string) error {
 	}
 	fmt.Fprintln(os.Stderr, watch.summary())
 	res.RawTag, res.RulesCommit = env.RawTag, commit
+	// result.json first, so that it exists when storing the result fails.
+	if *logDir != "" {
+		resultLog := filepath.Join(*logDir, "result.json")
+		if err := writeResultLog(resultLog, res); err != nil {
+			fmt.Fprintf(os.Stderr, "lct: warning: keeping the result as %s: %v\n", resultLog, err)
+		}
+	}
 	if err := storeTranslation(ctx, env, res); err != nil {
 		return err
-	}
-	if *logDir != "" {
-		if err := writeResultLog(filepath.Join(*logDir, "result.json"), res); err != nil {
-			fmt.Fprintf(os.Stderr, "lct: warning: keeping the result as %s: %v\n", filepath.Join(*logDir, "result.json"), err)
-		}
 	}
 	if res.Stopped == translate.StopError {
 		return fmt.Errorf("translate: %s", res.Error)

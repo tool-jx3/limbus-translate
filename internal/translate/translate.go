@@ -464,7 +464,7 @@ func runOnce(opt Options, round int, log io.Writer) (cost float64, turns int, st
 	}
 	stdout := &streamWatch{soft: opt.SoftTurns, stopFile: opt.StopFile, round: round, log: log, progress: opt.Progress}
 	stderr := &tail{max: stderrKept}
-	cmd.Stdout, cmd.Stderr = io.Writer(stdout), io.Writer(stderr)
+	cmd.Stdout, cmd.Stderr = stdout, stderr
 	var outLog, errLog *runLog
 	if opt.LogDir != "" {
 		var lerr error
