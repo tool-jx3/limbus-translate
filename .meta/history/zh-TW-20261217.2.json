@@ -1,0 +1,254 @@
+{
+  "tag": "zh-TW-20261217.2",
+  "prev_tag": "zh-TW-20261217.1",
+  "released_at": "2026-12-17T08:48:31Z",
+  "prev_released_at": "2026-12-17T03:24:38Z",
+  "raw_tag": "raw-20261217",
+  "prev_raw_tag": "raw-20261217",
+  "rules_commit": "6bc7537bcc8a8ab4ab4abd258dfb55d4c15d171c",
+  "prev_rules_commit": "08caedf88948839ef0718a2e8a468008789d079c",
+  "counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 11
+  },
+  "copy_counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 0
+  },
+  "other_files": [],
+  "entries": [
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/38/name",
+      "kind": "zh-changed",
+      "new_kr": "사영 [무음]",
+      "old_zh": "射影 [無音]",
+      "new_zh": "映射 [無音]",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-17-review44-reflection"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/39/name",
+      "kind": "zh-changed",
+      "new_kr": "사영 [무형]",
+      "old_zh": "射影 [無形]",
+      "new_zh": "映射 [無形]",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-17-review44-reflection"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/42/name",
+      "kind": "zh-changed",
+      "new_kr": "사영 [무음]",
+      "old_zh": "射影 [無音]",
+      "new_zh": "映射 [無音]",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-17-review44-reflection"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/43/name",
+      "kind": "zh-changed",
+      "new_kr": "사영 [무형]",
+      "old_zh": "射影 [無形]",
+      "new_zh": "映射 [無形]",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-17-review44-reflection"
+        }
+      ]
+    },
+    {
+      "file": "BossRaidUI-5.json",
+      "field": "content",
+      "ptr": "/dataList/3/content",
+      "kind": "zh-changed",
+      "new_kr": "- ‘사영전투][투전영사’는 <color=#ff0000>고난이도 콘텐츠</color>로,\n인격과 E.G.O를 권장 사양에 맞추어 <color=#ff0000>충분히 성장시킨 후 도전</color>하는 것을 권장드립니다.\n(※ 지원 인격은 사용할 수 없습니다.)\n\n- 보스 전투마다 특별한 효과가 반영됩니다.\n사영 효과는 모든 난이도, <color=#f8c200>고난은 Hard 난이도</color>에서만 적용됩니다.\n\n- 전투에서는 최대 <color=#f8c200>3개의 편성</color>을 순차적으로 사용할 수 있습니다.\n단, 이전 편성에 포함된 인격은 이후 편성에서 다시 사용할 수 없습니다.\n\n- 편성 하나당 최대 <color=#f8c200>99턴</color> 동안 전투를 진행할 수 있습니다.\n전투 진행 중 99턴이 넘거나 전투 종료를 선택하면\n보스의 페이즈와 체력, 정신력, 남은 E.G.O 자원이 저장되고\n다음 편성으로 이어서 진행할 수 있습니다.\n(※ 보스의 패턴, 보스 이외 적들의 체력과 정신력, 적들이 보유한 일부 효과는 저장되지 않습니다.)\n\n- 두 번째 편성부터는 입장할 때 누적 턴수에 비례하여\n<color=#f8c200>시작 정신력이 증가</color>합니다 (※ 턴당 5).\n\n빼기 코인을 사용하는 인격의 경우에는 시작 정신력이 음수 값으로 적용됩니다 (※ 턴당 -5, 최소 -25).",
+      "old_zh": "- 「映射戰鬥][鬥戰射映」為<color=#ff0000>高難度內容</color>，\n建議將人格與E.G.O依推薦配置<color=#ff0000>充分培養後再挑戰</color>。\n（※無法使用支援人格。）\n\n- 每場BOSS戰鬥都會套用特殊效果。\n映射效果適用於所有難度，<color=#f8c200>苦難僅適用於Hard難度</color>。\n\n- 戰鬥中最多可依序使用<color=#f8c200>3組編隊</color>。\n但先前編隊中的人格，無法在之後的編隊中再次使用。\n\n- 每組編隊最多可進行<color=#f8c200>99回合</color>的戰鬥。\n戰鬥進行中超過99回合或選擇戰鬥結束時，\nBOSS的階段與體力、理智值、剩餘的罪孽碎片將被保存，\n並可由下一組編隊接續進行。\n（※BOSS的模式、BOSS以外敵人的體力與理智值，以及敵人持有的部分效果不會被保存。）\n\n- 從第二組編隊起，進場時會依累計回合數\n<color=#f8c200>提高起始理智值</color>（※每回合5）。\n\n使用負硬幣的人格，起始理智值則以負值套用（※每回合-5，最低-25）。",
+      "new_zh": "- 「映射戰鬥][鬥戰射映」為<color=#ff0000>高難度內容</color>，\n建議將人格與E.G.O依推薦配置<color=#ff0000>充分培養後再挑戰</color>。\n（※無法使用支援人格。）\n\n- 每場BOSS戰鬥都會套用特殊效果。\n映射效果適用於所有難度，<color=#f8c200>苦難僅適用於Hard難度</color>。\n\n- 戰鬥中最多可依序使用<color=#f8c200>3組編隊</color>。\n但先前編隊中的人格，無法在之後的編隊中再次使用。\n\n- 每組編隊最多可進行<color=#f8c200>99回合</color>的戰鬥。\n戰鬥進行中超過99回合或選擇戰鬥結束時，\nBOSS的階段與體力、理智值、剩餘的罪孽碎片將被保存，\n並可由下一組編隊接續進行。\n（※BOSS的模式、BOSS以外敵人的體力與理智值，以及敵人持有的部分效果不會被保存。）\n\n- 從第二組編隊起，進場時會依累計回合數\n<color=#f8c200>提高起始理智值</color>（※每回合5）。\n\n使用減算硬幣的人格，起始理智值則以負值套用（※每回合-5，最低-25）。",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-17-review44-minus-coin"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/38/name",
+      "kind": "zh-changed",
+      "new_kr": "사영 [무음]",
+      "old_zh": "射影 [無音]",
+      "new_zh": "映射 [無音]",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-17-review44-reflection"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/39/name",
+      "kind": "zh-changed",
+      "new_kr": "사영 [무형]",
+      "old_zh": "射影 [無形]",
+      "new_zh": "映射 [無形]",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-17-review44-reflection"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/42/name",
+      "kind": "zh-changed",
+      "new_kr": "사영 [무음]",
+      "old_zh": "射影 [無音]",
+      "new_zh": "映射 [無音]",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-17-review44-reflection"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/43/name",
+      "kind": "zh-changed",
+      "new_kr": "사영 [무형]",
+      "old_zh": "射影 [無形]",
+      "new_zh": "映射 [無形]",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-17-review44-reflection"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "desc",
+      "ptr": "/dataList/3/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 소속을 숨긴 채 백화점을 붕괴시키려는 세력.\n- 황금가죽, 황금송진에서 새어 나오는 목소리를 따른다.\n- 르네앙의 거인은 크로머… 였다. 칼프 마을에서 만난 크로머의 언니.\n- 다른 르네앙과는 달리, 크로머는 딱히 햇빛을 따르는 건 아닌 것 같기도 하고…\n- 신부와 전투를 치르고 나온 뒤 이들이 백화점을 점거했다.\n- 아, 5층은 성장한 뿌이와 르루주가 차지했으니 전부는 아닐지도…",
+      "old_zh": "- 隱藏所屬，試圖讓百貨公司崩塌的勢力。\n- 遵從從黃金皮革、黃金松脂中流洩而出的聲音。\n- 虛無派的巨人是……克羅默。是我們在卡爾夫村遇見的那個克羅默的姊姊。\n- 和其他虛無派不同，克羅默似乎也不是特別在追隨陽光……\n- 我們與牧師交戰後出來時，他們佔領了百貨公司。\n- 啊，5樓被長大的普依和丹紅派佔據了，所以也許不是全部……",
+      "new_zh": "- 隱藏所屬，試圖讓百貨公司崩塌的勢力。\n- 遵從從黃金皮革、黃金松脂中流洩而出的聲音。\n- 虛無派的巨人是……克羅默。是我們在卡爾夫鎮遇見的那個克羅默的姊姊。\n- 和其他虛無派不同，克羅默似乎也不是特別在追隨陽光……\n- 我們與牧師交戰後出來時，他們佔領了百貨公司。\n- 啊，5樓被長大的普依和丹紅派佔據了，所以也許不是全部……",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-17-review44-kalf-town"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "desc",
+      "ptr": "/dataList/4/desc",
+      "kind": "zh-changed",
+      "new_kr": "- 재고정리’ 라고 불리는 초기화로 정기적으로 백화점을 정리한다. 경험 통조림 원료의 생산량과 관련이 있다는 것 같다.\n- 시간을 되돌리는 것처럼 보이지만 기억소거에 가깝다는 것 같다. 그러는 편이 에너지 소모도 적고 경제적이라고 잔느가 덧붙이기도 했다.\n- 대부분의 문제는 에너지 탓인 것 같네…\n- 뫼르소의 어머니가 사망한 뒤로 완전 초기화는 불가능하고, 특정 시점까지만 가능하다고 한다.\n- 시지프 백화점 내부의 시간과 바깥의 시간은 다르게 흐르는 것 같다. 밖으로 나와보니 겨우… 아니, 어느새 3개월이 흘러있었다. \n- 현실에서는 수많은 캡슐로 가득한 거대한 탑의 모습이다. 실제로 시지프 탑이라고 불리기도 하고.\n- 시지프 탑의 내부에는 수많은, 아니 3억 명의 사람들이 캡슐에 담겨져 있었다. 뫼르소도 아마 저 캡슐 중 하나에 들어있었겠지.",
+      "old_zh": "- 以名為「庫存清理」的初始化，定期整理百貨公司。似乎與經驗罐頭原料的產量有關。\n- 看起來像是讓時間倒流，但似乎更接近記憶消除。簡還補充說，這樣能源消耗較少，也比較經濟。\n- 大部分的問題似乎都出在能源上呢……\n- 據說自從莫梭的母親過世後，就無法完全初始化，只能回到特定的時間點。\n- 薛西弗斯百貨公司內部和外面的時間流動似乎不同。出來一看，才……不，不知不覺間已經過了3個月。\n- 現實中是一座塞滿無數膠囊的巨大高塔。實際上也被稱為薛西弗斯塔。\n- 薛西弗斯塔的內部有無數的人，不，是3億人被裝在膠囊裡。莫梭大概也曾待在那些膠囊之一吧。",
+      "new_zh": "- 以名為「庫存整理」的初始化，定期整理百貨公司。似乎與經驗罐頭原料的產量有關。\n- 看起來像是讓時間倒流，但似乎更接近記憶消除。簡還補充說，這樣能源消耗較少，也比較經濟。\n- 大部分的問題似乎都出在能源上呢……\n- 據說自從莫梭的母親過世後，就無法完全初始化，只能回到特定的時間點。\n- 薛西弗斯百貨公司內部和外面的時間流動似乎不同。出來一看，才……不，不知不覺間已經過了3個月。\n- 現實中是一座塞滿無數膠囊的巨大高塔。實際上也被稱為薛西弗斯塔。\n- 薛西弗斯塔的內部有無數的人，不，是3億人被裝在膠囊裡。莫梭大概也曾待在那些膠囊之一吧。",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-17-review44-liquidation"
+        }
+      ]
+    }
+  ],
+  "causes_version": 1,
+  "rules": {
+    "rewrite:2026-12-17-review44-kalf-town": {
+      "kind": "rewrite",
+      "id": "2026-12-17-review44-kalf-town",
+      "path": "rules/rewrite/2026-12-17-review44-kalf-town.yaml",
+      "title": "審核 #44：「칼프 마을」寫既有譯名「卡爾夫鎮」",
+      "commit": "6bc7537bcc8a8ab4ab4abd258dfb55d4c15d171c"
+    },
+    "rewrite:2026-12-17-review44-liquidation": {
+      "kind": "rewrite",
+      "id": "2026-12-17-review44-liquidation",
+      "path": "rules/rewrite/2026-12-17-review44-liquidation.yaml",
+      "title": "審核 #44：「재고정리」寫既有譯法「庫存整理」",
+      "commit": "6bc7537bcc8a8ab4ab4abd258dfb55d4c15d171c"
+    },
+    "rewrite:2026-12-17-review44-minus-coin": {
+      "kind": "rewrite",
+      "id": "2026-12-17-review44-minus-coin",
+      "path": "rules/rewrite/2026-12-17-review44-minus-coin.yaml",
+      "title": "審核 #44：「빼기 코인」寫既有譯法「減算硬幣」",
+      "commit": "6bc7537bcc8a8ab4ab4abd258dfb55d4c15d171c"
+    },
+    "rewrite:2026-12-17-review44-reflection": {
+      "kind": "rewrite",
+      "id": "2026-12-17-review44-reflection",
+      "path": "rules/rewrite/2026-12-17-review44-reflection.yaml",
+      "title": "審核 #44：「사영」寫既有譯名「映射」",
+      "commit": "6bc7537bcc8a8ab4ab4abd258dfb55d4c15d171c"
+    }
+  }
+}

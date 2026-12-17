@@ -1,7 +1,7 @@
 {
   "raw_tag": "raw-20261217",
   "prev_raw_tag": "raw-20261210",
-  "rules_commit": "08caedf88948839ef0718a2e8a468008789d079c",
+  "rules_commit": "6bc7537bcc8a8ab4ab4abd258dfb55d4c15d171c",
   "changes": {
     "unchanged": 282260,
     "moved": 135,
@@ -32,8 +32,8 @@
       "LimtochessUI.json"
     ]
   },
-  "copy": 107,
-  "reused": 46,
+  "copy": 0,
+  "reused": 0,
   "number_patched": 0,
   "adjustments": {
     "applied": 522,
@@ -41,15 +41,32 @@
     "expired": []
   },
   "requeue_applied": [],
-  "rewrite_applied": [],
+  "rewrite_applied": [
+    {
+      "id": "2026-12-17-review44-kalf-town",
+      "units": 1
+    },
+    {
+      "id": "2026-12-17-review44-liquidation",
+      "units": 1
+    },
+    {
+      "id": "2026-12-17-review44-minus-coin",
+      "units": 1
+    },
+    {
+      "id": "2026-12-17-review44-reflection",
+      "units": 8
+    }
+  ],
   "frozen_changed": [],
   "new_speakers": [],
   "field_changes": [],
   "new_files_default_family": [],
-  "pending": 183,
+  "pending": 0,
   "name_table": {
     "raw_tag": "raw-20261217",
-    "built": true,
+    "built": false,
     "names": 9050,
     "same_texts": 5562
   }

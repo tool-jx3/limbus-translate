@@ -1,20 +1,17 @@
 {
   "raw_tag": "raw-20261217",
   "raw_token": "l20261217_n_n6Jw7Fvq5uev1Xq0bI",
-  "rules_commit": "08caedf88948839ef0718a2e8a468008789d079c",
-  "built_at": "2026-12-11T00:36:35Z",
+  "rules_commit": "6bc7537bcc8a8ab4ab4abd258dfb55d4c15d171c",
+  "built_at": "2026-12-17T08:47:33Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
     "paratranz": "user-unknown-0711/ParatranzUploader@1793285016"
   },
-  "model": "claude-opus-5-5",
-  "cost_usd": 2.877482,
-  "stopped": "done",
   "notes_seen": 1354,
   "zips": {
-    "zh-TW_complete_raw-20261217.zip": "0d99d2c408af708a3ee1d225d2b5e8532fdde7a251d46e55c918e08a0c266340",
-    "zh-TW_text_raw-20261217.zip": "5db2fb59215cfcee584efd39d4d81fd740e1f61c2421abea019f88ca3f97cf73"
+    "zh-TW_complete_raw-20261217.zip": "d0e98e48acc4ef07cc0528cfe7161f28d8ad56f1b12d772b1662d0818b48df48",
+    "zh-TW_text_raw-20261217.zip": "98e7d533e376978094b2b120e3f6172d2993ac4ad847e1c4f388d4488bea212a"
   },
   "report": {
     "origins": {
@@ -44,7 +41,7 @@
       "newline-space": 9,
       "page-count": 5,
       "shared-line": 10,
-      "term-missing": 808
+      "term-missing": 809
     },
     "missing_glyphs": [],
     "copied": [
@@ -570,169 +567,7 @@
         "units": 9
       }
     ],
-    "notes": [
-      {
-        "key": "BattleKeywords-BossRaid.json|/dataList/38/name",
-        "batch": "20261217T031657-d46cf877",
-        "kr_sha": "e614d4960d8c7079331849090efc5b66dd7f87074c043666db47b4588951de81",
-        "model": "claude-opus-5-5",
-        "note": "新名稱：사영 → 射影（照 JP），무음 → 無音"
-      },
-      {
-        "key": "BattleKeywords-BossRaid.json|/dataList/39/name",
-        "batch": "20261217T031657-d46cf877",
-        "kr_sha": "bda9fd56f89f067aa8bdd15f00a8fde65f23b2497d5425e5c85cbdec17b38d5d",
-        "model": "claude-opus-5-5",
-        "note": "무형 → 無形（JP 寫「無型」，依 KR 一般詞義用「無形」）"
-      },
-      {
-        "key": "BattleKeywords-BossRaid.json|/dataList/39/desc",
-        "batch": "20261217T031657-d46cf877",
-        "kr_sha": "d3a600a068cbbe1a91a461209e401f0e05d08fbfd42473cf2e96c6865b137d3c",
-        "model": "claude-opus-5-5",
-        "note": "<H사>是特性關鍵字（韓文，非標籤），譯為 <H公司>"
-      },
-      {
-        "key": "BattleKeywords-BossRaid.json|/dataList/41/desc",
-        "batch": "20261217T031657-d46cf877",
-        "kr_sha": "f676c6bec8fb3e4282507aca48dc8dcda6d693f37af378fde0dc20eaf64abd26",
-        "model": "claude-opus-5-5",
-        "note": "페이즈 → 階段"
-      },
-      {
-        "key": "BattleKeywords-BossRaid.json|/dataList/45/name",
-        "batch": "20261217T031657-d46cf877",
-        "kr_sha": "fc8634c331c767a1874fdc05759d4784d5ce1cdab70af735aaa373eb25e9230b",
-        "model": "claude-opus-5-5",
-        "note": "新名稱：가르침대로 → 謹遵教誨"
-      },
-      {
-        "key": "BattleKeywords-BossRaid.json|/dataList/48/name",
-        "batch": "20261217T031657-d46cf877",
-        "kr_sha": "dc2f75e8f9d59c4f7aaabcb357c38ba31faccca6f97d6fc3c529a7e4ced2cc6d",
-        "model": "claude-opus-5-5",
-        "note": "취운[醉雲]：KR 方括號附的是漢字原文，與中文相同，只寫「醉雲」（同 names 취고(醉靠) → 醉靠 的寫法，JP 亦只寫「酔雲」）"
-      },
-      {
-        "key": "BattleKeywords-BossRaid.json|/dataList/49/name",
-        "batch": "20261217T031657-d46cf877",
-        "kr_sha": "28965e6a37ecf788d67d96e8aae7be229abaed94cd54bfac0206cfb8ed22fe25",
-        "model": "claude-opus-5-5",
-        "note": "新名稱：무념 → 無念"
-      },
-      {
-        "key": "BattleKeywords-BossRaid.json|/dataList/50/name",
-        "batch": "20261217T031657-d46cf877",
-        "kr_sha": "aa57ad38537cc9447d7aef223eec2039eed163a164a5007c61a49d66480dbc45",
-        "model": "claude-opus-5-5",
-        "note": "호운[護雲]：方括號是漢字原文，與中文相同，只寫「護雲」"
-      },
-      {
-        "key": "BattleKeywords-BossRaid.json|/dataList/51/name",
-        "batch": "20261217T031657-d46cf877",
-        "kr_sha": "798166a56d35528cade05a85e6c59dafa5a7fef7c9853980c117f64a2f13a879",
-        "model": "claude-opus-5-5",
-        "note": "호운-춘[護雲-春]：方括號是漢字原文，只寫「護雲-春」"
-      },
-      {
-        "key": "Passives-BossRaid.json|/dataList/34/desc",
-        "batch": "20261217T031831-e09cae83",
-        "kr_sha": "b9d5ba2b7f2259977401266ad6c33265bb97fd76125bb52ec8c478d0d9b790c3",
-        "model": "claude-opus-5-5",
-        "note": "技能名：뱀 잡을 준비 하시게 → 準備捉蛇吧；뱀 휩쓸기 → 蛇之橫掃（names 휩쓸기 → 橫掃）"
-      },
-      {
-        "key": "Passives-BossRaid.json|/dataList/38/name",
-        "batch": "20261217T031831-e09cae83",
-        "kr_sha": "bebdbb5cc3689544cff3d34a9c28f0572b12196de1403a5aedcae08112147a1f",
-        "model": "claude-opus-5-5",
-        "note": "新名稱：기회포착 → 捕捉時機"
-      },
-      {
-        "key": "Passives-BossRaid.json|/dataList/46/name",
-        "batch": "20261217T031831-e09cae83",
-        "kr_sha": "4c8a604031f3f3678f00ee83ac6dc6821937029e4fac4c1ce5326ab71cfe328c",
-        "model": "claude-opus-5-5",
-        "note": "취수낭랑-춘[醉睡浪浪-春]：方括號是漢字原文，與中文相同，只寫「醉睡浪浪-春」（names 취수낭랑 → 醉睡浪浪）"
-      },
-      {
-        "key": "Passives-BossRaid.json|/dataList/46/desc",
-        "batch": "20261217T031831-e09cae83",
-        "kr_sha": "5bf01e438e74b9787ae6147d23f5627ba05561207f294d4956b5ce91e97fc7f8",
-        "model": "claude-opus-5-5",
-        "note": "技能名：조기 → 調息（照 JP「調息」）；파훼 → 破解"
-      },
-      {
-        "key": "Skills_Abnormality-BossRaid.json|/dataList/39/levelList/0/name",
-        "batch": "20261217T031953-201ec4ed",
-        "kr_sha": "b3ffd2419886c0f106f59ad4b69ce94fdaf85c2d86e1724f3b6d2b32267357ad",
-        "model": "claude-opus-5-5",
-        "note": "낙주(落酒)：括號是漢字原文，只寫「落酒」（同 names 其他 (漢字) 技能名的寫法）"
-      },
-      {
-        "key": "Skills_Abnormality-BossRaid.json|/dataList/43/levelList/0/name",
-        "batch": "20261217T031953-201ec4ed",
-        "kr_sha": "cf4ba3c90ed5c40aa63ef74f4872ec051c9667caa3075f9eda4c96cd48a4215e",
-        "model": "claude-opus-5-5",
-        "note": "新技能名：뱀 잡을 준비 하시게 → 準備捉蛇吧（Passives-BossRaid 已用此寫法）"
-      },
-      {
-        "key": "Skills_Abnormality-BossRaid.json|/dataList/56/levelList/0/name",
-        "batch": "20261217T032118-1ac32f9f",
-        "kr_sha": "fc38f67fe540b3646723bdb4bdd6d8743285acc64b124c3a091d40766158500f",
-        "model": "claude-opus-5-5",
-        "note": "조기[調息]：方括號是漢字原文，只寫「調息」（Passives-BossRaid 已用此寫法）"
-      },
-      {
-        "key": "Skills_Abnormality-BossRaid.json|/dataList/57/levelList/0/name",
-        "batch": "20261217T032118-1ac32f9f",
-        "kr_sha": "726d845fdfa62434873b04d4d34db7e0a92483aa61f59e065f8e161864dab87e",
-        "model": "claude-opus-5-5",
-        "note": "조력[助力]：方括號是漢字原文，只寫「助力」"
-      },
-      {
-        "key": "Skills_Abnormality-BossRaid.json|/dataList/58/levelList/0/name",
-        "batch": "20261217T032118-1ac32f9f",
-        "kr_sha": "c4b22f36cfc0d1b56c7833b180d70c11291522217c76c46b0c90cc48e2761423",
-        "model": "claude-opus-5-5",
-        "note": "파훼[破毀]：KR 附的漢字是「破毀」，JP 寫「破解」；「破解」已用在 Passives-BossRaid 46 desc（照 JP），為一致寫「破解」。若要改用 KR 漢字「破毀」，兩處需一起改"
-      },
-      {
-        "key": "StoryTheaterDanteNoteDetail_15.json|/dataList/0/desc",
-        "batch": "20261217T032205-1276b34a",
-        "kr_sha": "f3a48fb9713f71f1123d7cc845ba95fece042e63045bd371e6ddfe1fe8373c41",
-        "model": "claude-opus-5-5",
-        "note": "신부：本檔是第十章百貨公司的筆記，莫里斯在第十章譯「牧師」（詞彙表另一條），故不用「神父」。황금송진 → 黃金松脂（詞彙表沒有）"
-      },
-      {
-        "key": "StoryTheaterDanteNoteDetail_15.json|/dataList/3/desc",
-        "batch": "20261217T032205-1276b34a",
-        "kr_sha": "21462f3d9a44ab756b1b6217bd752aa620c6be6dc44ed8f4c228fc2394653eb2",
-        "model": "claude-opus-5-5",
-        "note": "신부：第十章的莫里斯譯「牧師」，不用「神父」。칼프 마을 → 卡爾夫村（詞彙表與 names 都沒有，若既有譯名不同請統一）"
-      },
-      {
-        "key": "StoryTheaterDanteNoteDetail_15.json|/dataList/4/desc",
-        "batch": "20261217T032205-1276b34a",
-        "kr_sha": "4562f9b1582bee21db51524dbd9291fedfc9592a1ec2f8b3809b9ba7d6752786",
-        "model": "claude-opus-5-5",
-        "note": "KR 開頭「재고정리’」缺左引號，譯文補成成對的「」。재고정리 → 庫存清理"
-      },
-      {
-        "key": "StoryTheaterDanteNoteDetail_15.json|/dataList/5/desc",
-        "batch": "20261217T032205-1276b34a",
-        "kr_sha": "5db2589b7c5475a159044e1ebbb6357ed5ee6a9abeda211f119ee0b2b97536ba",
-        "model": "claude-opus-5-5",
-        "note": "관리자：指薛西弗斯系統的管理者，不是但丁的職稱「經理」，譯「管理者」"
-      },
-      {
-        "key": "BossRaidUI-5.json|/dataList/3/content",
-        "batch": "20261217T032308-31c226b9",
-        "kr_sha": "cded2eedb55ab183bca7782d24041c13e12e4392039854c267b0a2a5400edb6e",
-        "model": "claude-opus-5-5",
-        "note": "사영전투][투전영사：names 사영전투 → 映射戰鬥，倒寫部分寫「鬥戰射映」；사영 효과 → 映射效果（同 names）；고난 → 苦難；빼기 코인 → 負硬幣（詞彙表沒有，若既有譯法不同請統一）"
-      }
-    ],
+    "notes": [],
     "new_translated": 186,
     "shown": {
       "claude": 23510,
@@ -839,177 +674,8 @@
     ],
     "misaligned_files": 19,
     "name_diffs": [],
-    "term_diffs": [
-      {
-        "kr": "사영",
-        "zh": "射影",
-        "old_units": 52,
-        "old_with": 0,
-        "examples": [
-          {
-            "key": "BattleKeywords-BossRaid.json|/dataList/0/name",
-            "kr": "사영 [루주]",
-            "zh": "映射 [赤紅]"
-          },
-          {
-            "key": "BattleKeywords-BossRaid.json|/dataList/1/name",
-            "kr": "사영 [블뢰]",
-            "zh": "映射 [青藍]"
-          },
-          {
-            "key": "BattleKeywords-BossRaid.json|/dataList/10/name",
-            "kr": "사영 [급습]",
-            "zh": "映射 [襲擊]"
-          }
-        ],
-        "keys": [
-          "BattleKeywords-BossRaid.json|/dataList/38/name",
-          "BattleKeywords-BossRaid.json|/dataList/39/name",
-          "BattleKeywords-BossRaid.json|/dataList/42/name",
-          "BattleKeywords-BossRaid.json|/dataList/43/name",
-          "Bufs-BossRaid.json|/dataList/38/name",
-          "Bufs-BossRaid.json|/dataList/39/name",
-          "Bufs-BossRaid.json|/dataList/42/name",
-          "Bufs-BossRaid.json|/dataList/43/name"
-        ]
-      }
-    ],
-    "provisional_terms": [
-      {
-        "kr": "가르침대로",
-        "zh": "謹遵教誨",
-        "key": "BattleKeywords-BossRaid.json|/dataList/45/name",
-        "raw_tag": "raw-20261217",
-        "units": 5,
-        "with": 5,
-        "without": []
-      },
-      {
-        "kr": "기회포착",
-        "zh": "捕捉時機",
-        "key": "Passives-BossRaid.json|/dataList/38/name",
-        "raw_tag": "raw-20261217",
-        "units": 1,
-        "with": 1,
-        "without": []
-      },
-      {
-        "kr": "낙주",
-        "zh": "落酒",
-        "key": "Skills_Abnormality-BossRaid.json|/dataList/39/levelList/0/name",
-        "raw_tag": "raw-20261217",
-        "units": 5,
-        "with": 5,
-        "without": []
-      },
-      {
-        "kr": "무념",
-        "zh": "無念",
-        "key": "BattleKeywords-BossRaid.json|/dataList/49/name",
-        "raw_tag": "raw-20261217",
-        "units": 13,
-        "with": 12,
-        "without": [
-          "StoryData/E725B.json|/dataList/17/content"
-        ]
-      },
-      {
-        "kr": "뱀 잡을 준비",
-        "zh": "準備捉蛇",
-        "key": "Skills_Abnormality-BossRaid.json|/dataList/43/levelList/0/name",
-        "raw_tag": "raw-20261217",
-        "units": 3,
-        "with": 3,
-        "without": []
-      },
-      {
-        "kr": "뱀 휩쓸기",
-        "zh": "蛇之橫掃",
-        "key": "Passives-BossRaid.json|/dataList/34/desc",
-        "raw_tag": "raw-20261217",
-        "units": 3,
-        "with": 3,
-        "without": []
-      },
-      {
-        "kr": "시지프 탑",
-        "zh": "薛西弗斯塔",
-        "key": "StoryTheaterDanteNoteDetail_15.json|/dataList/4/desc",
-        "raw_tag": "raw-20261217",
-        "units": 25,
-        "with": 25,
-        "without": []
-      },
-      {
-        "kr": "재고정리",
-        "zh": "庫存清理",
-        "key": "StoryTheaterDanteNoteDetail_15.json|/dataList/4/desc",
-        "raw_tag": "raw-20261217",
-        "units": 3,
-        "with": 1,
-        "without": [
-          "RPGSuicideBoxUI.json|/dataList/0/content",
-          "RPGSuicideBoxUI.json|/dataList/1/content"
-        ]
-      },
-      {
-        "kr": "취운",
-        "zh": "醉雲",
-        "key": "BattleKeywords-BossRaid.json|/dataList/48/name",
-        "raw_tag": "raw-20261217",
-        "units": 2,
-        "with": 2,
-        "without": []
-      },
-      {
-        "kr": "페이즈",
-        "zh": "階段",
-        "key": "BattleKeywords-BossRaid.json|/dataList/41/desc",
-        "raw_tag": "raw-20261217",
-        "units": 116,
-        "with": 93,
-        "without": [
-          "BattleKeywords-a1c8p3.json|/dataList/36/desc",
-          "BattleKeywords.json|/dataList/235/desc",
-          "BattleKeywords.json|/dataList/395/desc",
-          "Bufs-a1c8p3.json|/dataList/36/desc",
-          "Bufs-a1c8p3.json|/dataList/53/desc",
-          "Bufs.json|/dataList/282/desc",
-          "Bufs.json|/dataList/471/desc",
-          "DanteAbility.json|/dataList/0/desc",
-          "Passives-BossRaid.json|/dataList/4/desc",
-          "Passives-BossRaid.json|/dataList/8/desc",
-          "Passives.json|/dataList/199/desc",
-          "Passives.json|/dataList/200/desc",
-          "Passives_Abnormality-a1c9p3.json|/dataList/72/desc",
-          "Passives_Abnormality-a1c9p3.json|/dataList/77/desc",
-          "Passives_Abnormality-cultivation.json|/dataList/8/desc",
-          "Passives_Abnormality-mr7-extreme.json|/dataList/0/desc",
-          "Passives_Abnormality-mr7.json|/dataList/24/desc",
-          "Passives_Abnormality-mr7.json|/dataList/29/desc",
-          "Passives_Abnormality-mr7.json|/dataList/31/desc",
-          "Passives_Abnormality-twth.json|/dataList/13/desc"
-        ]
-      },
-      {
-        "kr": "호운",
-        "zh": "護雲",
-        "key": "BattleKeywords-BossRaid.json|/dataList/50/name",
-        "raw_tag": "raw-20261217",
-        "units": 4,
-        "with": 4,
-        "without": []
-      },
-      {
-        "kr": "황금송진",
-        "zh": "黃金松脂",
-        "key": "StoryTheaterDanteNoteDetail_15.json|/dataList/0/desc",
-        "raw_tag": "raw-20261217",
-        "units": 62,
-        "with": 62,
-        "without": []
-      }
-    ],
+    "term_diffs": [],
+    "provisional_terms": [],
     "kept_rewrites": [],
     "retranslated": [
       {
