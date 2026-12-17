@@ -6,6 +6,7 @@ import (
 	"os"
 	"os/exec"
 	"path/filepath"
+	"reflect"
 	"strings"
 	"testing"
 
@@ -214,6 +215,41 @@ func TestTranslateLogsTheBatchesOfEachRound(t *testing.T) {
 	}
 	if strings.Contains(stderr, "20261101T000000-00000000") {
 		t.Errorf("lct translate reported a batch of the log an earlier one left:\n%s", stderr)
+	}
+	if _, err := os.Stat(filepath.Join(root, batchLogFile)); !errors.Is(err, os.ErrNotExist) {
+		t.Errorf("the batch log is still there after lct translate: %v", err)
+	}
+}
+
+func TestTranslateKeepsTheLogInLogDir(t *testing.T) {
+	root, _, script := translateRepo(t)
+	writeTestFile(t, root, batchLogFile, `{"event":"next","batch":"20261101T000000-00000000","file":"Old.json","units":9}`+"\n")
+	t.Setenv("FAKE_EMPTY", filepath.Join(root, ".work", "tw", ".meta", "pending.jsonl"))
+	fakeLog := `{"event":"next","batch":"20261105T044010-5e6f7a8b","file":"Passives.json","units":31}`
+	t.Setenv("FAKE_LOG", fakeLog)
+	// A relative path is the user's, not the root claude runs in.
+	code, stdout, stderr := lct(t, translateArgs(script, "--log-dir", "out/translate-log")...)
+	if code != 0 {
+		t.Fatalf("lct translate: exit code %d\nstdout:\n%s\nstderr:\n%s", code, stdout, stderr)
+	}
+	dir := filepath.Join(root, "out", "translate-log")
+	if got, want := string(readFile(t, filepath.Join(dir, "round-01.jsonl"))), os.Getenv("FAKE_OUT")+"\n"; got != want {
+		t.Errorf("round-01.jsonl = %q, want %q", got, want)
+	}
+	if got, want := string(readFile(t, filepath.Join(dir, "batches.jsonl"))), fakeLog+"\n"; got != want {
+		t.Errorf("batches.jsonl = %q, want %q", got, want)
+	}
+	want, text := readTranslateJSON(t, root)
+	var got translate.Result
+	logged := string(readFile(t, filepath.Join(dir, "result.json")))
+	if err := json.Unmarshal([]byte(logged), &got); err != nil {
+		t.Fatalf("result.json is not JSON: %v\n%s", err, logged)
+	}
+	if !reflect.DeepEqual(got, want) {
+		t.Errorf("result.json = %+v, want %+v", got, want)
+	}
+	if logged != text {
+		t.Errorf("result.json is not in the format of translate.json:\n%s\nvs\n%s", logged, text)
 	}
 	if _, err := os.Stat(filepath.Join(root, batchLogFile)); !errors.Is(err, os.ErrNotExist) {
 		t.Errorf("the batch log is still there after lct translate: %v", err)

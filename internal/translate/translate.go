@@ -20,6 +20,7 @@ import (
 	"math"
 	"os"
 	"os/exec"
+	"path/filepath"
 	"strconv"
 	"strings"
 	"syscall"
@@ -105,6 +106,13 @@ type Options struct {
 	Available func() (int, error)
 	// Log gets one line a round. Nil means no log.
 	Log io.Writer
+	// LogDir, when not empty, is the directory that keeps what every run
+	// printed: round-NN.jsonl for its stdout and round-NN.stderr for its
+	// stderr, written as the run goes, so that a run that is killed leaves
+	// the lines it had streamed. The directory is made when it is missing.
+	// A log that cannot be written is a line in Log and nothing more: the
+	// translation does not depend on it.
+	LogDir string
 	// SoftTurns, when not zero, is the turn after which a run takes no new
 	// batch: once the run has streamed that many assistant turns, StopFile is
 	// made, lct batch next hands out nothing, and the skill ends the run once
@@ -457,11 +465,27 @@ func runOnce(opt Options, round int, log io.Writer) (cost float64, turns int, st
 	stdout := &streamWatch{soft: opt.SoftTurns, stopFile: opt.StopFile, round: round, log: log, progress: opt.Progress}
 	stderr := &tail{max: stderrKept}
 	cmd.Stdout, cmd.Stderr = stdout, stderr
+	var outLog, errLog *runLog
+	if opt.LogDir != "" {
+		var lerr error
+		outLog, errLog, lerr = openRunLog(opt.LogDir, round)
+		if lerr != nil {
+			fmt.Fprintf(log, "round %d: the log of the run: %v\n", round, lerr)
+		}
+		// The nil logs of a failed open are left out: a nil *runLog in a
+		// MultiWriter would be called all the same.
+		if outLog != nil {
+			cmd.Stdout = io.MultiWriter(stdout, outLog)
+			cmd.Stderr = io.MultiWriter(stderr, errLog)
+		}
+	}
 
 	if err := cmd.Start(); err != nil {
+		closeRunLogs(log, round, outLog, errLog)
 		return 0, 0, false, err
 	}
 	waitErr := cmd.Wait()
+	closeRunLogs(log, round, outLog, errLog)
 	timedOut := errors.Is(ctx.Err(), context.DeadlineExceeded)
 	// Whatever the run left running dies with it, so that no descendant lives
 	// on into the next round. The group may be gone already: best effort.
@@ -521,6 +545,64 @@ func snippet(s string) string {
 		s = string([]rune(s)[:snippetLen]) + "..."
 	}
 	return s
+}
+
+// runLog is a file that takes a copy of what a run prints. Its Write never
+// fails, whatever the file says: io.MultiWriter would stop at the first error
+// and, through the pipe, cut claude off from its own output, and a log must not
+// do that to a run. The first error is kept instead, for close to report.
+type runLog struct {
+	f   *os.File
+	err error
+}
+
+func (l *runLog) Write(p []byte) (int, error) {
+	if l.err == nil {
+		if _, err := l.f.Write(p); err != nil {
+			l.err = err
+		}
+	}
+	return len(p), nil
+}
+
+// close closes the file and returns the first error of writing or closing.
+func (l *runLog) close() error {
+	cerr := l.f.Close()
+	if l.err != nil {
+		return l.err
+	}
+	return cerr
+}
+
+// openRunLog makes dir if it is missing and creates the two files of a round.
+// On an error it returns no logs, and leaves no file open.
+func openRunLog(dir string, round int) (stdout, stderr *runLog, err error) {
+	if err := os.MkdirAll(dir, 0o755); err != nil {
+		return nil, nil, err
+	}
+	out, err := os.Create(filepath.Join(dir, fmt.Sprintf("round-%02d.jsonl", round)))
+	if err != nil {
+		return nil, nil, err
+	}
+	errf, err := os.Create(filepath.Join(dir, fmt.Sprintf("round-%02d.stderr", round)))
+	if err != nil {
+		out.Close()
+		return nil, nil, err
+	}
+	return &runLog{f: out}, &runLog{f: errf}, nil
+}
+
+// closeRunLogs closes the logs of a round, if there are any, and says in log
+// what went wrong with them.
+func closeRunLogs(log io.Writer, round int, logs ...*runLog) {
+	for _, l := range logs {
+		if l == nil {
+			continue
+		}
+		if err := l.close(); err != nil {
+			fmt.Fprintf(log, "round %d: the log of the run: %v\n", round, err)
+		}
+	}
 }
 
 // tail is a writer that keeps the last max bytes written to it.
