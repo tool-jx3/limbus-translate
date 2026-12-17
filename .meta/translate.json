@@ -1,10 +1,10 @@
 {
   "model": "claude-opus-5-5",
-  "runs": 2,
-  "cost_usd": 17.7886132,
+  "runs": 1,
+  "cost_usd": 2.877482,
   "stopped": "done",
-  "pending_before": 1389,
+  "pending_before": 183,
   "pending_after": 0,
-  "raw_tag": "raw-20261210",
-  "rules_commit": "1ec4a0795bf550d18cc1b57e6d78ebbabdd04c9b"
+  "raw_tag": "raw-20261217",
+  "rules_commit": "08caedf88948839ef0718a2e8a468008789d079c"
 }
