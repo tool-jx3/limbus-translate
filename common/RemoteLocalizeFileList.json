@@ -148,6 +148,7 @@
         "RPGSuicideBoxUI",
         "BossRaidUI-3",
         "BossRaidUI-4",
+        "BossRaidUI-5",
         "AttendanceCheckS7",
         "AnnouncerTicketUIPopup",
         "LobbyBGMUI",
@@ -1331,7 +1332,8 @@
         "StoryTheaterDanteNoteDetail_11",
         "StoryTheaterDanteNoteDetail_12",
         "StoryTheaterDanteNoteDetail_13",
-        "StoryTheaterDanteNoteDetail_14"
+        "StoryTheaterDanteNoteDetail_14",
+        "StoryTheaterDanteNoteDetail_15"
     ],
     "danteNoteCategoryKeyword": [
         "StoryTheaterDanteNote",
@@ -1347,7 +1349,8 @@
         "StoryTheaterDanteNote_11",
         "StoryTheaterDanteNote_12",
         "StoryTheaterDanteNote_13",
-        "StoryTheaterDanteNote_14"
+        "StoryTheaterDanteNote_14",
+        "StoryTheaterDanteNote_15"
     ],
     "panicInfo": [
         "PanicInfo",
