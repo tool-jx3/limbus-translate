@@ -853,3 +853,67 @@ func TestResultJSON(t *testing.T) {
 		t.Errorf("JSON = %s, want the error in it", b)
 	}
 }
+
+// Each run's stdout goes to round-NN.jsonl as claude printed it, and its
+// stderr to round-NN.stderr; a LogDir that does not exist yet is made.
+func TestRunWritesTheOutputOfEachRun(t *testing.T) {
+	f := newFake(t, 2, 1)
+	t.Setenv("FAKE_STDERR", "warn")
+	opt := f.opts()
+	opt.LogDir = filepath.Join(t.TempDir(), "log")
+	if res := mustRun(t, opt); res.Runs != 2 {
+		t.Fatalf("runs = %d, want 2", res.Runs)
+	}
+	for _, name := range []string{"round-01", "round-02"} {
+		for ext, want := range map[string]string{".jsonl": okOut + "\n", ".stderr": "warn\n"} {
+			b, err := os.ReadFile(filepath.Join(opt.LogDir, name+ext))
+			if err != nil {
+				t.Fatal(err)
+			}
+			if string(b) != want {
+				t.Errorf("%s%s = %q, want %q", name, ext, b, want)
+			}
+		}
+	}
+}
+
+// A run killed at its timeout never prints its result, but the lines it had
+// streamed by then are what a person reading the log needs most.
+func TestRunKeepsTheStreamOfAKilledRun(t *testing.T) {
+	f := newFake(t, 1, 1)
+	t.Setenv("FAKE_TURNS", "2")
+	t.Setenv("FAKE_STOP", filepath.Join(t.TempDir(), "never"))
+	t.Setenv("FAKE_WAIT", "5")
+	opt := f.opts()
+	opt.RunTimeout = 500 * time.Millisecond
+	opt.LogDir = t.TempDir()
+	if res := mustRun(t, opt); res.Stopped != StopError {
+		t.Fatalf("stopped = %q, want %q", res.Stopped, StopError)
+	}
+	b, err := os.ReadFile(filepath.Join(opt.LogDir, "round-01.jsonl"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	line := `{"type":"assistant","message":{"content":[]}}` + "\n"
+	if string(b) != line+line {
+		t.Errorf("round-01.jsonl = %q, want the two assistant lines streamed before the kill", b)
+	}
+}
+
+// A log that cannot be written is a warning, not a failed translation.
+func TestRunGoesOnWhenTheLogCannotBeWritten(t *testing.T) {
+	f := newFake(t, 1, 1)
+	file := filepath.Join(t.TempDir(), "file")
+	if err := os.WriteFile(file, nil, 0o644); err != nil {
+		t.Fatal(err)
+	}
+	opt := f.opts()
+	opt.LogDir = filepath.Join(file, "log")
+	res := mustRun(t, opt)
+	if res.Stopped != StopDone || !near(res.CostUSD, 0.1) {
+		t.Errorf("result = %+v, want done at $0.1 as without a log", res)
+	}
+	if !strings.Contains(f.log.String(), "round 1: the log of the run:") {
+		t.Errorf("log = %q, want a warning about the log of the run", f.log.String())
+	}
+}
