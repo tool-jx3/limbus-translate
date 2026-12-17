@@ -1,0 +1,5326 @@
+{
+  "tag": "zh-TW-20261217.1",
+  "prev_tag": "zh-TW-20261210.2",
+  "released_at": "2026-12-17T03:24:34Z",
+  "prev_released_at": "2026-12-10T05:52:43Z",
+  "raw_tag": "raw-20261217",
+  "prev_raw_tag": "raw-20261210",
+  "rules_commit": "08caedf88948839ef0718a2e8a468008789d079c",
+  "prev_rules_commit": "b66ff36a9efce743ff7de4043c2c1eadca7b90fa",
+  "counts": {
+    "new": 225,
+    "kr_changed": 4,
+    "deleted": 12,
+    "zh_changed": 0
+  },
+  "copy_counts": {
+    "new": 107,
+    "kr_changed": 0,
+    "deleted": 8,
+    "zh_changed": 0
+  },
+  "other_files": [],
+  "entries": [
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/38/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021AllyOne",
+      "new_zh": "FavorBuff5021AllyOne",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/38/name",
+      "kind": "new",
+      "new_kr": "사영 [무음]",
+      "new_zh": "射影 [無音]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/38/desc",
+      "kind": "new",
+      "new_kr": "- 인격의 스킬 중 호흡을 얻거나 오만 속성에 해당되는 기본 스킬의 피해량 +30% (반격 포함)\n- 오만 속성 스킬을 사용했으면, 해당 스킬 등급에 해당하는 호흡 위력을 얻고, 호흡 횟수 2 증가 (턴당 2회)",
+      "new_zh": "- 人格技能中，會獲得呼吸法或屬於傲慢屬性的基礎技能傷害+30%(包含反擊)\n- 使用傲慢屬性技能後，獲得等同該技能等級的呼吸法強度，並使呼吸法回數增加2(每回合最多2次)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/38/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/39/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021AllyTwo",
+      "new_zh": "FavorBuff5021AllyTwo",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/39/name",
+      "kind": "new",
+      "new_kr": "사영 [무형]",
+      "new_zh": "射影 [無形]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/39/desc",
+      "kind": "new",
+      "new_kr": "- 인격의 스킬 중 파열, 특수 파열을 부여하거나 탐식 속성에 해당되는 기본 스킬의 피해량 +30% (반격 포함)\n- 인격의 공격 스킬 종료 시 적의 파열 횟수가 3 미만이면, 파열 횟수 3 증가 (턴당 2회)\n- <H사> 인격이 가하는 피해량 +15%, 크리티컬 피해량 +15%",
+      "new_zh": "- 人格技能中，會施加破裂、特殊破裂或屬於暴食屬性的基礎技能傷害+30%(包含反擊)\n- 人格的攻擊技能結束時，若敵人的破裂回數低於3，使其增加3回破裂(每回合最多2次)\n- <H公司>人格造成的傷害+15%，暴擊時造成的傷害+15%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/39/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/40/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021Hard",
+      "new_zh": "FavorBuff5021Hard",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/40/name",
+      "kind": "new",
+      "new_kr": "고난",
+      "new_zh": "苦難",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:BattleKeywords-BossRaid.json|/dataList/2/name"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/40/desc",
+      "kind": "new",
+      "new_kr": "- 최대 체력 +25%\n- 출혈 위력/출혈 횟수/파열 위력/파열 횟수 부여량 +1",
+      "new_zh": "- 最大體力+25%\n- 流血強度/流血回數/破裂強度/破裂回數施加量+1",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/40/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/41/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021HardTwo",
+      "new_zh": "FavorBuff5021HardTwo",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/41/name",
+      "kind": "new",
+      "new_kr": "고난",
+      "new_zh": "苦難",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:BattleKeywords-BossRaid.json|/dataList/2/name"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/41/desc",
+      "kind": "new",
+      "new_kr": "- 최대 체력 +25%\n- 출혈 위력/출혈 횟수 부여량 +1\n- [2페이즈 전용 효과]\n· 턴 시작시 호흡 위력 5, 호흡 횟수 3 얻음\n· '취고(醉靠)' 스킬로 얻는 보호막 300 증가",
+      "new_zh": "- 最大體力+25%\n- 流血強度/流血回數施加量+1\n- [第2階段專用效果]\n．回合開始時，獲得5級呼吸法強度、3回呼吸法\n．「醉靠」技能獲得的護盾增加300",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/41/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/42/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021AllyOneForUI",
+      "new_zh": "FavorBuff5021AllyOneForUI",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/42/name",
+      "kind": "new",
+      "new_kr": "사영 [무음]",
+      "new_zh": "射影 [無音]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/42/desc",
+      "kind": "new",
+      "new_kr": "- 인격의 스킬 중 <color=#f8c200>호흡</color>을 얻거나 <color=#f8c200>오만</color> 속성에 해당되는 기본 스킬의 피해량 +30% (반격 포함)\n- <color=#f8c200>오만</color> 속성 스킬을 사용했으면, 해당 스킬 등급에 해당하는 <color=#f8c200>호흡 위력을 얻고, 호흡 횟수 2 증가</color> (턴당 2회)",
+      "new_zh": "- 人格技能中，會獲得<color=#f8c200>呼吸法</color>或屬於<color=#f8c200>傲慢</color>屬性的基礎技能傷害+30%(包含反擊)\n- 使用<color=#f8c200>傲慢</color>屬性技能後，獲得等同該技能等級的<color=#f8c200>呼吸法強度，並使呼吸法回數增加2</color>(每回合最多2次)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/42/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/43/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021AllyTwoForUI",
+      "new_zh": "FavorBuff5021AllyTwoForUI",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/43/name",
+      "kind": "new",
+      "new_kr": "사영 [무형]",
+      "new_zh": "射影 [無形]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/43/desc",
+      "kind": "new",
+      "new_kr": "- 인격의 스킬 중 <color=#f8c200>파열, 특수 파열</color>을 부여하거나 <color=#f8c200>탐식</color> 속성에 해당되는 기본 스킬의 피해량 +30% (반격 포함)\n- 인격의 공격 스킬 종료 시 적의 파열 횟수가 3 미만이면, <color=#f8c200>파열 횟수 3 증가</color> (턴당 2회)\n- <color=#f8c200><H사></color> 인격이 가하는 피해량 +15%, 크리티컬 피해량 +15%",
+      "new_zh": "- 人格技能中，會施加<color=#f8c200>破裂、特殊破裂</color>或屬於<color=#f8c200>暴食</color>屬性的基礎技能傷害+30%(包含反擊)\n- 人格的攻擊技能結束時，若敵人的破裂回數低於3，<color=#f8c200>使其增加3回破裂</color>(每回合最多2次)\n- <color=#f8c200><H公司></color>人格造成的傷害+15%，暴擊時造成的傷害+15%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/43/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/44/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021HardForUI",
+      "new_zh": "FavorBuff5021HardForUI",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/44/name",
+      "kind": "new",
+      "new_kr": "고난",
+      "new_zh": "苦難",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:BattleKeywords-BossRaid.json|/dataList/2/name"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/44/desc",
+      "kind": "new",
+      "new_kr": "- <color=#ff0000>최대 체력</color> +25%\n- [1페이즈 전용 효과]\n- <color=#ff0000>출혈 위력/출혈 횟수/파열 위력/파열 횟수</color> 부여량 +1\n- [2페이즈 전용 효과]\n- <color=#ff0000>출혈 위력/출혈 횟수</color> 부여량 +1\n· 턴 시작시 <color=#ff0000>호흡 위력 5, 호흡 횟수 3</color> 얻음\n· '취고(醉靠)' 스킬로 얻는 <color=#ff0000>보호막 300 증가</color>",
+      "new_zh": "- <color=#ff0000>最大體力</color>+25%\n- [第1階段專用效果]\n- <color=#ff0000>流血強度/流血回數/破裂強度/破裂回數</color>施加量+1\n- [第2階段專用效果]\n- <color=#ff0000>流血強度/流血回數</color>施加量+1\n．回合開始時，獲得<color=#ff0000>5級呼吸法強度、3回呼吸法</color>\n．「醉靠」技能獲得的<color=#ff0000>護盾增加300</color>",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/44/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/45/id",
+      "kind": "new",
+      "new_kr": "DrunkTeaching",
+      "new_zh": "DrunkTeaching",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/45/name",
+      "kind": "new",
+      "new_kr": "가르침대로",
+      "new_zh": "謹遵教誨",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/45/desc",
+      "kind": "new",
+      "new_kr": "- 최댓값: 4\n- 수치당 공격 레벨 +2, 피해량 +10%\n- 이 효과를 얻을 때 마다 정신력 10 증가",
+      "new_zh": "- 最大值：4\n- 每有1層，攻擊等級+2，傷害+10%\n- 每次獲得本效果時，理智值增加10",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/45/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "flavor",
+      "ptr": "/dataList/45/flavor",
+      "kind": "new",
+      "new_kr": "잘했다.",
+      "new_zh": "做得好。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/46/id",
+      "kind": "new",
+      "new_kr": "DrunkTeacher",
+      "new_zh": "DrunkTeacher",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/46/name",
+      "kind": "new",
+      "new_kr": "스승",
+      "new_zh": "師父",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/46/desc",
+      "kind": "new",
+      "new_kr": "- 턴 시작시 자신의 스승 수치만큼 가르침대로를 보유하지 않은 수감자에게 가르침대로 부여",
+      "new_zh": "- 回合開始時，對未持有謹遵教誨的罪人施加等同自身師父層數的謹遵教誨",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/46/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "flavor",
+      "ptr": "/dataList/46/flavor",
+      "kind": "new",
+      "new_kr": "조금만 더 빨리 만났더라면… 아니, 지금 이곳에서 만났으니, 이런 술맛을 느낄 수 있는 것이겠지.",
+      "new_zh": "若能早些相遇……不，正因為是在此時此地相遇，才嚐得到這般酒味吧。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/47/id",
+      "kind": "new",
+      "new_kr": "DrunkAwakeningHard",
+      "new_zh": "DrunkAwakeningHard",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/47/name",
+      "kind": "new",
+      "new_kr": "정신 각성",
+      "new_zh": "精神覺醒",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/47/desc",
+      "kind": "new",
+      "new_kr": "- 최댓값: 1\n- 이 효과를 지니는 동안 공격 스킬의 최종 위력 4 증가\n- 출혈 위력 부여 효과가 있는 코인 적중 시 추가로 출혈을 2 부여함 (턴당 최대 10)\n- 자신에게 호흡이 있으면, 크리티컬 피해량 +50%\n- 턴 종료시 소멸",
+      "new_zh": "- 最大值：1\n- 持有本效果期間，攻擊技能的最終威力增加4\n- 帶有施加流血強度效果的硬幣命中時，額外施加2級流血強度(每回合最多10級)\n- 若自身帶有呼吸法，暴擊時造成的傷害+50%\n- 回合結束時消失",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/47/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/48/id",
+      "kind": "new",
+      "new_kr": "DrunkIntoxication",
+      "new_zh": "DrunkIntoxication",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/48/name",
+      "kind": "new",
+      "new_kr": "취운[醉雲]",
+      "new_zh": "醉雲",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/48/desc",
+      "kind": "new",
+      "new_kr": "- 최댓값: 1",
+      "new_zh": "- 最大值：1",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/48/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/49/id",
+      "kind": "new",
+      "new_kr": "DrunkEmpty",
+      "new_zh": "DrunkEmpty",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/49/name",
+      "kind": "new",
+      "new_kr": "무념",
+      "new_zh": "無念",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/49/desc",
+      "kind": "new",
+      "new_kr": "- 최댓값: 1",
+      "new_zh": "- 最大值：1",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/49/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/50/id",
+      "kind": "new",
+      "new_kr": "DrunkShieldTurn",
+      "new_zh": "DrunkShieldTurn",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/50/name",
+      "kind": "new",
+      "new_kr": "호운[護雲]",
+      "new_zh": "護雲",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/50/desc",
+      "kind": "new",
+      "new_kr": "일정 턴 후에 취고(醉靠) 사용",
+      "new_zh": "一定回合後使用醉靠",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/50/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "flavor",
+      "ptr": "/dataList/50/flavor",
+      "kind": "new",
+      "new_kr": "나를 보호하는 바람을 몸에 두른다고 상상해보게. 지금까지의 경험과 단련한 무의 성과가 바람이 되어 나를 지켜주는 게야.",
+      "new_zh": "試著想像，讓守護自己的風纏繞在身上吧。至今累積的經驗與鍛鍊武藝的成果，將化為風來守護自己啊。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/51/id",
+      "kind": "new",
+      "new_kr": "VulnerableShieldChun",
+      "new_zh": "VulnerableShieldChun",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/51/name",
+      "kind": "new",
+      "new_kr": "호운-춘[護雲-春]",
+      "new_zh": "護雲-春",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/51/desc",
+      "kind": "new",
+      "new_kr": "- 보호막이 있으면, 받는 피해량 증가\n- 턴 종료시 소멸",
+      "new_zh": "- 若帶有護盾，受到的傷害增加\n- 回合結束時消失",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/51/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/52/id",
+      "kind": "new",
+      "new_kr": "DrunkDrifterHard_LowMorale",
+      "new_zh": "DrunkDrifterHard_LowMorale",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/52/name",
+      "kind": "new",
+      "new_kr": "취수야객",
+      "new_zh": "醉掌之夜客",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/52/desc",
+      "kind": "new",
+      "new_kr": "- 사기 저하\n- 받는 피해량 +10%, 반격으로 주는 피해량 +30%",
+      "new_zh": "- 士氣低落\n- 受到的傷害+10%，反擊造成的傷害+30%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/52/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/53/id",
+      "kind": "new",
+      "new_kr": "DrunkDrifterHard_Panic",
+      "new_zh": "DrunkDrifterHard_Panic",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/53/name",
+      "kind": "new",
+      "new_kr": "취수야객",
+      "new_zh": "醉掌之夜客",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/53/desc",
+      "kind": "new",
+      "new_kr": "- 패닉\n- 최종 위력 1 증가, 받는 피해량 +20%, 반격으로 주는 피해량 +50%",
+      "new_zh": "- 陷入恐慌\n- 最終威力增加1，受到的傷害+20%，反擊造成的傷害+50%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BattleKeywords-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/53/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BossRaidUI-5.json",
+      "field": "id",
+      "ptr": "/dataList/0/id",
+      "kind": "new",
+      "new_kr": "boss_raid_10005_banner_title",
+      "new_zh": "boss_raid_10005_banner_title",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BossRaidUI-5.json",
+      "field": "content",
+      "ptr": "/dataList/0/content",
+      "kind": "new",
+      "new_kr": "절차탁춘",
+      "new_zh": "切磋琢春",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BossRaidUI-5.json",
+      "field": "id",
+      "ptr": "/dataList/1/id",
+      "kind": "new",
+      "new_kr": "boss_raid_10005_boss_title",
+      "new_zh": "boss_raid_10005_boss_title",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BossRaidUI-5.json",
+      "field": "content",
+      "ptr": "/dataList/1/content",
+      "kind": "new",
+      "new_kr": "취수야객",
+      "new_zh": "醉掌之夜客",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BossRaidUI-5.json",
+      "field": "id",
+      "ptr": "/dataList/2/id",
+      "kind": "new",
+      "new_kr": "boss_raid_reward_ui_warning_10005",
+      "new_zh": "boss_raid_reward_ui_warning_10005",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BossRaidUI-5.json",
+      "field": "content",
+      "ptr": "/dataList/2/content",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BossRaidUI-5.json",
+      "field": "id",
+      "ptr": "/dataList/3/id",
+      "kind": "new",
+      "new_kr": "boss_raid_rule_popup_desc_10005",
+      "new_zh": "boss_raid_rule_popup_desc_10005",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "BossRaidUI-5.json",
+      "field": "content",
+      "ptr": "/dataList/3/content",
+      "kind": "new",
+      "new_kr": "- ‘사영전투][투전영사’는 <color=#ff0000>고난이도 콘텐츠</color>로,\n인격과 E.G.O를 권장 사양에 맞추어 <color=#ff0000>충분히 성장시킨 후 도전</color>하는 것을 권장드립니다.\n(※ 지원 인격은 사용할 수 없습니다.)\n\n- 보스 전투마다 특별한 효과가 반영됩니다.\n사영 효과는 모든 난이도, <color=#f8c200>고난은 Hard 난이도</color>에서만 적용됩니다.\n\n- 전투에서는 최대 <color=#f8c200>3개의 편성</color>을 순차적으로 사용할 수 있습니다.\n단, 이전 편성에 포함된 인격은 이후 편성에서 다시 사용할 수 없습니다.\n\n- 편성 하나당 최대 <color=#f8c200>99턴</color> 동안 전투를 진행할 수 있습니다.\n전투 진행 중 99턴이 넘거나 전투 종료를 선택하면\n보스의 페이즈와 체력, 정신력, 남은 E.G.O 자원이 저장되고\n다음 편성으로 이어서 진행할 수 있습니다.\n(※ 보스의 패턴, 보스 이외 적들의 체력과 정신력, 적들이 보유한 일부 효과는 저장되지 않습니다.)\n\n- 두 번째 편성부터는 입장할 때 누적 턴수에 비례하여\n<color=#f8c200>시작 정신력이 증가</color>합니다 (※ 턴당 5).\n\n빼기 코인을 사용하는 인격의 경우에는 시작 정신력이 음수 값으로 적용됩니다 (※ 턴당 -5, 최소 -25).",
+      "new_zh": "- 「映射戰鬥][鬥戰射映」為<color=#ff0000>高難度內容</color>，\n建議將人格與E.G.O依推薦配置<color=#ff0000>充分培養後再挑戰</color>。\n（※無法使用支援人格。）\n\n- 每場BOSS戰鬥都會套用特殊效果。\n映射效果適用於所有難度，<color=#f8c200>苦難僅適用於Hard難度</color>。\n\n- 戰鬥中最多可依序使用<color=#f8c200>3組編隊</color>。\n但先前編隊中的人格，無法在之後的編隊中再次使用。\n\n- 每組編隊最多可進行<color=#f8c200>99回合</color>的戰鬥。\n戰鬥進行中超過99回合或選擇戰鬥結束時，\nBOSS的階段與體力、理智值、剩餘的罪孽碎片將被保存，\n並可由下一組編隊接續進行。\n（※BOSS的模式、BOSS以外敵人的體力與理智值，以及敵人持有的部分效果不會被保存。）\n\n- 從第二組編隊起，進場時會依累計回合數\n<color=#f8c200>提高起始理智值</color>（※每回合5）。\n\n使用負硬幣的人格，起始理智值則以負值套用（※每回合-5，最低-25）。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/38/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021AllyOne",
+      "new_zh": "FavorBuff5021AllyOne",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/38/name",
+      "kind": "new",
+      "new_kr": "사영 [무음]",
+      "new_zh": "射影 [無音]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/38/desc",
+      "kind": "new",
+      "new_kr": "- 인격의 스킬 중 호흡을 얻거나 오만 속성에 해당되는 기본 스킬의 피해량 +30% (반격 포함)\n- 오만 속성 스킬을 사용했으면, 해당 스킬 등급에 해당하는 호흡 위력을 얻고, 호흡 횟수 2 증가 (턴당 2회)",
+      "new_zh": "- 人格技能中，會獲得呼吸法或屬於傲慢屬性的基礎技能傷害+30%(包含反擊)\n- 使用傲慢屬性技能後，獲得等同該技能等級的呼吸法強度，並使呼吸法回數增加2(每回合最多2次)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/38/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/39/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021AllyTwo",
+      "new_zh": "FavorBuff5021AllyTwo",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/39/name",
+      "kind": "new",
+      "new_kr": "사영 [무형]",
+      "new_zh": "射影 [無形]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/39/desc",
+      "kind": "new",
+      "new_kr": "- 인격의 스킬 중 파열, 특수 파열을 부여하거나 탐식 속성에 해당되는 기본 스킬의 피해량 +30% (반격 포함)\n- 인격의 공격 스킬 종료 시 적의 파열 횟수가 3 미만이면, 파열 횟수 3 증가 (턴당 2회)\n- <H사> 인격이 가하는 피해량 +15%, 크리티컬 피해량 +15%",
+      "new_zh": "- 人格技能中，會施加破裂、特殊破裂或屬於暴食屬性的基礎技能傷害+30%(包含反擊)\n- 人格的攻擊技能結束時，若敵人的破裂回數低於3，使其增加3回破裂(每回合最多2次)\n- <H公司>人格造成的傷害+15%，暴擊時造成的傷害+15%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/39/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/40/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021Hard",
+      "new_zh": "FavorBuff5021Hard",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/40/name",
+      "kind": "new",
+      "new_kr": "고난",
+      "new_zh": "苦難",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Bufs-BossRaid.json|/dataList/2/name"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/40/desc",
+      "kind": "new",
+      "new_kr": "- 최대 체력 +25%\n- 출혈 위력/출혈 횟수/파열 위력/파열 횟수 부여량 +1",
+      "new_zh": "- 最大體力+25%\n- 流血強度/流血回數/破裂強度/破裂回數施加量+1",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/40/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/41/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021HardTwo",
+      "new_zh": "FavorBuff5021HardTwo",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/41/name",
+      "kind": "new",
+      "new_kr": "고난",
+      "new_zh": "苦難",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Bufs-BossRaid.json|/dataList/2/name"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/41/desc",
+      "kind": "new",
+      "new_kr": "- 최대 체력 +25%\n- 출혈 위력/출혈 횟수 부여량 +1\n- [2페이즈 전용 효과]\n· 턴 시작시 호흡 위력 5, 호흡 횟수 3 얻음\n· '취고(醉靠)' 스킬로 얻는 보호막 300 증가",
+      "new_zh": "- 最大體力+25%\n- 流血強度/流血回數施加量+1\n- [第2階段專用效果]\n．回合開始時，獲得5級呼吸法強度、3回呼吸法\n．「醉靠」技能獲得的護盾增加300",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/41/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/42/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021AllyOneForUI",
+      "new_zh": "FavorBuff5021AllyOneForUI",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/42/name",
+      "kind": "new",
+      "new_kr": "사영 [무음]",
+      "new_zh": "射影 [無音]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/42/desc",
+      "kind": "new",
+      "new_kr": "- 인격의 스킬 중 <color=#f8c200>호흡</color>을 얻거나 <color=#f8c200>오만</color> 속성에 해당되는 기본 스킬의 피해량 +30% (반격 포함)\n- <color=#f8c200>오만</color> 속성 스킬을 사용했으면, 해당 스킬 등급에 해당하는 <color=#f8c200>호흡 위력을 얻고, 호흡 횟수 2 증가</color> (턴당 2회)",
+      "new_zh": "- 人格技能中，會獲得<color=#f8c200>呼吸法</color>或屬於<color=#f8c200>傲慢</color>屬性的基礎技能傷害+30%(包含反擊)\n- 使用<color=#f8c200>傲慢</color>屬性技能後，獲得等同該技能等級的<color=#f8c200>呼吸法強度，並使呼吸法回數增加2</color>(每回合最多2次)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/42/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/43/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021AllyTwoForUI",
+      "new_zh": "FavorBuff5021AllyTwoForUI",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/43/name",
+      "kind": "new",
+      "new_kr": "사영 [무형]",
+      "new_zh": "射影 [無形]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/43/desc",
+      "kind": "new",
+      "new_kr": "- 인격의 스킬 중 <color=#f8c200>파열, 특수 파열</color>을 부여하거나 <color=#f8c200>탐식</color> 속성에 해당되는 기본 스킬의 피해량 +30% (반격 포함)\n- 인격의 공격 스킬 종료 시 적의 파열 횟수가 3 미만이면, <color=#f8c200>파열 횟수 3 증가</color> (턴당 2회)\n- <color=#f8c200><H사></color> 인격이 가하는 피해량 +15%, 크리티컬 피해량 +15%",
+      "new_zh": "- 人格技能中，會施加<color=#f8c200>破裂、特殊破裂</color>或屬於<color=#f8c200>暴食</color>屬性的基礎技能傷害+30%(包含反擊)\n- 人格的攻擊技能結束時，若敵人的破裂回數低於3，<color=#f8c200>使其增加3回破裂</color>(每回合最多2次)\n- <color=#f8c200><H公司></color>人格造成的傷害+15%，暴擊時造成的傷害+15%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/43/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/44/id",
+      "kind": "new",
+      "new_kr": "FavorBuff5021HardForUI",
+      "new_zh": "FavorBuff5021HardForUI",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/44/name",
+      "kind": "new",
+      "new_kr": "고난",
+      "new_zh": "苦難",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Bufs-BossRaid.json|/dataList/2/name"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/44/desc",
+      "kind": "new",
+      "new_kr": "- <color=#ff0000>최대 체력</color> +25%\n- [1페이즈 전용 효과]\n- <color=#ff0000>출혈 위력/출혈 횟수/파열 위력/파열 횟수</color> 부여량 +1\n- [2페이즈 전용 효과]\n- <color=#ff0000>출혈 위력/출혈 횟수</color> 부여량 +1\n· 턴 시작시 <color=#ff0000>호흡 위력 5, 호흡 횟수 3</color> 얻음\n· '취고(醉靠)' 스킬로 얻는 <color=#ff0000>보호막 300 증가</color>",
+      "new_zh": "- <color=#ff0000>最大體力</color>+25%\n- [第1階段專用效果]\n- <color=#ff0000>流血強度/流血回數/破裂強度/破裂回數</color>施加量+1\n- [第2階段專用效果]\n- <color=#ff0000>流血強度/流血回數</color>施加量+1\n．回合開始時，獲得<color=#ff0000>5級呼吸法強度、3回呼吸法</color>\n．「醉靠」技能獲得的<color=#ff0000>護盾增加300</color>",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/44/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/45/id",
+      "kind": "new",
+      "new_kr": "DrunkTeaching",
+      "new_zh": "DrunkTeaching",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/45/name",
+      "kind": "new",
+      "new_kr": "가르침대로",
+      "new_zh": "謹遵教誨",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/45/desc",
+      "kind": "new",
+      "new_kr": "- 최댓값: 4\n- 수치당 공격 레벨 +2, 피해량 +10%\n- 이 효과를 얻을 때 마다 정신력 10 증가",
+      "new_zh": "- 最大值：4\n- 每有1層，攻擊等級+2，傷害+10%\n- 每次獲得本效果時，理智值增加10",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/45/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "flavor",
+      "ptr": "/dataList/45/flavor",
+      "kind": "new",
+      "new_kr": "잘했다.",
+      "new_zh": "做得好。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/46/id",
+      "kind": "new",
+      "new_kr": "DrunkTeacher",
+      "new_zh": "DrunkTeacher",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/46/name",
+      "kind": "new",
+      "new_kr": "스승",
+      "new_zh": "師父",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/46/desc",
+      "kind": "new",
+      "new_kr": "- 턴 시작시 자신의 스승 수치만큼 가르침대로를 보유하지 않은 수감자에게 가르침대로 부여",
+      "new_zh": "- 回合開始時，對未持有謹遵教誨的罪人施加等同自身師父層數的謹遵教誨",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/46/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "flavor",
+      "ptr": "/dataList/46/flavor",
+      "kind": "new",
+      "new_kr": "조금만 더 빨리 만났더라면… 아니, 지금 이곳에서 만났으니, 이런 술맛을 느낄 수 있는 것이겠지.",
+      "new_zh": "若能早些相遇……不，正因為是在此時此地相遇，才嚐得到這般酒味吧。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/47/id",
+      "kind": "new",
+      "new_kr": "DrunkAwakeningHard",
+      "new_zh": "DrunkAwakeningHard",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/47/name",
+      "kind": "new",
+      "new_kr": "정신 각성",
+      "new_zh": "精神覺醒",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/47/desc",
+      "kind": "new",
+      "new_kr": "- 최댓값: 1\n- 이 효과를 지니는 동안 공격 스킬의 최종 위력 4 증가\n- 출혈 위력 부여 효과가 있는 코인 적중 시 추가로 출혈을 2 부여함 (턴당 최대 10)\n- 자신에게 호흡이 있으면, 크리티컬 피해량 +50%\n- 턴 종료시 소멸",
+      "new_zh": "- 最大值：1\n- 持有本效果期間，攻擊技能的最終威力增加4\n- 帶有施加流血強度效果的硬幣命中時，額外施加2級流血強度(每回合最多10級)\n- 若自身帶有呼吸法，暴擊時造成的傷害+50%\n- 回合結束時消失",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/47/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/48/id",
+      "kind": "new",
+      "new_kr": "DrunkIntoxication",
+      "new_zh": "DrunkIntoxication",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/48/name",
+      "kind": "new",
+      "new_kr": "취운[醉雲]",
+      "new_zh": "醉雲",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/48/desc",
+      "kind": "new",
+      "new_kr": "- 최댓값: 1",
+      "new_zh": "- 最大值：1",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/48/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/49/id",
+      "kind": "new",
+      "new_kr": "DrunkEmpty",
+      "new_zh": "DrunkEmpty",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/49/name",
+      "kind": "new",
+      "new_kr": "무념",
+      "new_zh": "無念",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/49/desc",
+      "kind": "new",
+      "new_kr": "- 최댓값: 1",
+      "new_zh": "- 最大值：1",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/49/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/50/id",
+      "kind": "new",
+      "new_kr": "DrunkShieldTurn",
+      "new_zh": "DrunkShieldTurn",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/50/name",
+      "kind": "new",
+      "new_kr": "호운[護雲]",
+      "new_zh": "護雲",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/50/desc",
+      "kind": "new",
+      "new_kr": "{0}턴 후에 취고(醉靠) 사용",
+      "new_zh": "{0}回合後使用醉靠",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/50/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "flavor",
+      "ptr": "/dataList/50/flavor",
+      "kind": "new",
+      "new_kr": "나를 보호하는 바람을 몸에 두른다고 상상해보게. 지금까지의 경험과 단련한 무의 성과가 바람이 되어 나를 지켜주는 게야.",
+      "new_zh": "試著想像，讓守護自己的風纏繞在身上吧。至今累積的經驗與鍛鍊武藝的成果，將化為風來守護自己啊。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/51/id",
+      "kind": "new",
+      "new_kr": "VulnerableShieldChun",
+      "new_zh": "VulnerableShieldChun",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/51/name",
+      "kind": "new",
+      "new_kr": "호운-춘[護雲-春]",
+      "new_zh": "護雲-春",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/51/desc",
+      "kind": "new",
+      "new_kr": "- 보호막이 있으면, 받는 피해량 +{0}0%\n- 턴 종료시 소멸",
+      "new_zh": "- 若帶有護盾，受到的傷害+{0}0%\n- 回合結束時消失",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/51/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/52/id",
+      "kind": "new",
+      "new_kr": "DrunkDrifterHard_LowMorale",
+      "new_zh": "DrunkDrifterHard_LowMorale",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/52/name",
+      "kind": "new",
+      "new_kr": "취수야객",
+      "new_zh": "醉掌之夜客",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/52/desc",
+      "kind": "new",
+      "new_kr": "- 사기 저하\n- 받는 피해량 +10%, 반격으로 주는 피해량 +30%",
+      "new_zh": "- 士氣低落\n- 受到的傷害+10%，反擊造成的傷害+30%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/52/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "id",
+      "ptr": "/dataList/53/id",
+      "kind": "new",
+      "new_kr": "DrunkDrifterHard_Panic",
+      "new_zh": "DrunkDrifterHard_Panic",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/53/name",
+      "kind": "new",
+      "new_kr": "취수야객",
+      "new_zh": "醉掌之夜客",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/53/desc",
+      "kind": "new",
+      "new_kr": "- 패닉\n- 최종 위력 1 증가, 받는 피해량 +20%, 반격으로 주는 피해량 +50%",
+      "new_zh": "- 陷入恐慌\n- 最終威力增加1，受到的傷害+20%，反擊造成的傷害+50%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Bufs-BossRaid.json",
+      "field": "summary",
+      "ptr": "/dataList/53/summary",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1225/id",
+      "kind": "new",
+      "new_kr": "limtochess_final_ego_generic_shards",
+      "new_zh": "limtochess_final_ego_generic_shards",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1225/content",
+      "kind": "new",
+      "new_kr": "E.G.O 범용 조각 개수",
+      "new_zh": "E.G.O通用碎片數量",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1227/content",
+      "old_ptr": "/dataList/1164/content",
+      "kind": "kr-changed",
+      "old_kr": "이미 최고 단계입니다.",
+      "new_kr": "모든 E.G.O가 이미 최고 단계입니다.",
+      "old_zh": "已經是最高階段。",
+      "new_zh": "所有E.G.O都已經是最高階段。",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261217T032336-20de125d"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1228/id",
+      "kind": "new",
+      "new_kr": "limtochess_notice_ego_tier_up",
+      "new_zh": "limtochess_notice_ego_tier_up",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1228/content",
+      "kind": "new",
+      "new_kr": "{0} E.G.O의 환상 해석 단계가 {1}단계에서 {2}단계로 상승했습니다.",
+      "new_zh": "{0}的E.G.O異想解析階段已從{1}階段提升至{2}階段。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1159/id",
+      "kind": "deleted",
+      "old_kr": "limtochess_egogrowth_desc",
+      "old_zh": "limtochess_egogrowth_desc",
+      "old_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1159/content",
+      "kind": "deleted",
+      "old_kr": "장착한 E.G.O를 골라 E.G.O 범용 조각으로 환상 해석 단계를 올립니다. 올린 단계는 이번 구축에서만 유지됩니다.",
+      "old_zh": "選擇已裝備的E.G.O，使用E.G.O通用碎片提升異想解析階段。提升的階段僅在本次構築中保留。",
+      "old_origin": "claude",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1162/id",
+      "kind": "deleted",
+      "old_kr": "limtochess_egogrowth_slot_cost",
+      "old_zh": "limtochess_egogrowth_slot_cost",
+      "old_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1162/content",
+      "kind": "deleted",
+      "old_kr": "E.G.O 범용 조각 {0}개 필요",
+      "old_zh": "需要{0}個E.G.O通用碎片",
+      "old_origin": "claude",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1163/id",
+      "kind": "deleted",
+      "old_kr": "limtochess_egogrowth_slot_cost_short",
+      "old_zh": "limtochess_egogrowth_slot_cost_short",
+      "old_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1163/content",
+      "kind": "deleted",
+      "old_kr": "E.G.O 범용 조각 {0}개 필요 (부족)",
+      "old_zh": "需要{0}個E.G.O通用碎片（不足）",
+      "old_origin": "claude",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1201/id",
+      "kind": "deleted",
+      "old_kr": "limtochess_egogrowth_desc_stored",
+      "old_zh": "limtochess_egogrowth_desc_stored",
+      "old_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1201/content",
+      "kind": "deleted",
+      "old_kr": "장착하거나 보관 중인 E.G.O를 골라 E.G.O 범용 조각으로 환상 해석 단계를 올립니다. 보관 중인 E.G.O는 그 수감자를 영입하면 올린 단계로 장착됩니다. 올린 단계는 이번 구축에서만 유지됩니다.",
+      "old_zh": "選擇已裝備或保管中的E.G.O，使用E.G.O通用碎片提升異想解析階段。保管中的E.G.O會在招募該罪人時，以提升後的階段裝備。提升的階段僅在本次構築中保留。",
+      "old_origin": "claude",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1228/id",
+      "kind": "deleted",
+      "old_kr": "limtochess_egogrowth_back",
+      "old_zh": "limtochess_egogrowth_back",
+      "old_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1228/content",
+      "kind": "deleted",
+      "old_kr": "수감자 선택으로",
+      "old_zh": "前往選擇罪人",
+      "old_origin": "claude",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1229/id",
+      "kind": "deleted",
+      "old_kr": "limtochess_egogrowth_sinner_head",
+      "old_zh": "limtochess_egogrowth_sinner_head",
+      "old_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1229/content",
+      "kind": "deleted",
+      "old_kr": "{0}의 E.G.O 환상해석을 진행합니다.",
+      "old_zh": "進行{0}的E.G.O異想解析。",
+      "old_origin": "claude",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1232/id",
+      "kind": "deleted",
+      "old_kr": "limtochess_egogrowth_current_deck",
+      "old_zh": "limtochess_egogrowth_current_deck",
+      "old_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1232/content",
+      "kind": "deleted",
+      "old_kr": "현재 편성 확인",
+      "old_zh": "確認目前編隊",
+      "old_origin": "claude",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "MirrorDungeonRentalName.json",
+      "field": "content",
+      "ptr": "/dataList/40/content",
+      "kind": "new",
+      "new_kr": "파열",
+      "new_zh": "破裂",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:MirrorDungeonRentalName.json|/dataList/2/content"
+        }
+      ]
+    },
+    {
+      "file": "PanicInfo.json",
+      "field": "panicName",
+      "ptr": "/dataList/25/panicName",
+      "kind": "new",
+      "new_kr": "취수야객",
+      "new_zh": "醉掌之夜客",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "PanicInfo.json",
+      "field": "lowMoraleDescription",
+      "ptr": "/dataList/25/lowMoraleDescription",
+      "kind": "new",
+      "new_kr": "받는 피해량 +10%, 반격으로 주는 피해량 +30%",
+      "new_zh": "受到的傷害+10%，反擊造成的傷害+30%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "PanicInfo.json",
+      "field": "panicDescription",
+      "ptr": "/dataList/25/panicDescription",
+      "kind": "new",
+      "new_kr": "최종 위력 1 증가, 받는 피해량 +20%, 반격으로 주는 피해량 +50%",
+      "new_zh": "最終威力增加1，受到的傷害+20%，反擊造成的傷害+50%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/34/name",
+      "kind": "new",
+      "new_kr": "뱀은 머리부터 노려야 하거늘",
+      "new_zh": "打蛇本該先打頭啊",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/34/desc",
+      "kind": "new",
+      "new_kr": "일정 턴 수 마다 살아있는 <color=#ff6000><mark color=#ff000040><b><u>흑수 - 사</color></mark></b></u> 아군 1명을 타겟으로 <color=#ff6000><mark color=#ff000040><b><u>‘뱀 잡을 준비 하시게’ 스킬을 사용함</color></mark></b></u>\n\n해당 턴 종료시 <color=#ff6000><mark color=#ff000040><b><u>지정한 흑수 - 사가 사망한 상태면</color></mark></b></u>, 취수야객이 [DrunkTeacher]을 1 얻음\n- 턴 시작시 자신의 [DrunkTeacher] 수치만큼 [DrunkTeaching]을 보유하지 않은 수감자에게 [DrunkTeaching] 부여\n\n<color=#ff6000><mark color=#ff000040><b><u>처치하지 못했으면, 다음 턴에 해당 흑수 - 사가 ‘뱀 휩쓸기’를 사용함</color></mark></b></u>\n- 턴 종료시 해당 흑수 - 사가 흐트러짐 상태면, 다음 턴 시작시 흐트러짐 해제\n\n체력이 60% 이하면, 페이즈 변경\n- 흐트러짐 상태면, 흐트러짐 해제\n- 1페이즈에서 얻은 [DrunkTeaching]은 페이즈가 변경되어도 유지됨",
+      "new_zh": "每隔一定回合數，以1名存活的<color=#ff6000><mark color=#ff000040><b><u>黑獸 - 巳</color></mark></b></u>友方單位為目標，<color=#ff6000><mark color=#ff000040><b><u>使用「準備捉蛇吧」技能</color></mark></b></u>\n\n該回合結束時，<color=#ff6000><mark color=#ff000040><b><u>若指定的黑獸 - 巳已死亡</color></mark></b></u>，醉掌之夜客獲得1層 [DrunkTeacher]\n- 回合開始時，對未持有 [DrunkTeaching] 的罪人施加等同自身 [DrunkTeacher] 層數的 [DrunkTeaching]\n\n<color=#ff6000><mark color=#ff000040><b><u>若未能擊殺，下回合該黑獸 - 巳將使用「蛇之橫掃」</color></mark></b></u>\n- 回合結束時，若該黑獸 - 巳處於混亂狀態，則在下回合開始時解除混亂\n\n體力不高於60%時，變更階段\n- 若處於混亂狀態，解除混亂\n- 第1階段獲得的 [DrunkTeaching] 在變更階段後仍會保留",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "flavor",
+      "ptr": "/dataList/34/flavor",
+      "kind": "new",
+      "new_kr": "수업이 아니라고 그새 해이해졌는가?",
+      "new_zh": "不是在上課，就這麼快鬆懈了嗎？",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/35/name",
+      "kind": "new",
+      "new_kr": "혈적성하(血滴成河)",
+      "new_zh": "血滴成河",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/35/desc",
+      "kind": "new",
+      "new_kr": "턴 종료 시 [Laceration]이 10 이상인 수감자가 한 명이라도 있을 경우 아래 효과 발동\n- [Laceration]을 가지고 있는 수감자에게 [Laceration] 위력 5씩 소모해서 [DrunkBlood] 1 부여\n(수감자당 턴당 3회, 대상의 [DrunkBlood]이 최댓값이면 발동하지 않음, [Laceration] 위력을 많이 보유한 순으로 적용)",
+      "new_zh": "回合結束時，若有任一罪人的 [Laceration] 不低於10，發動以下效果\n- 對帶有 [Laceration] 的罪人，各消耗5級 [Laceration] 強度，使其增加1層 [DrunkBlood]\n(每名罪人每回合最多3次，目標的 [DrunkBlood] 已達最大值時不發動，依 [Laceration] 強度由高至低的順序適用)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/36/name",
+      "kind": "new",
+      "new_kr": "취수야객 - 전 동부십검",
+      "new_zh": "醉掌之夜客 - 前東部十劍",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/36/desc",
+      "kind": "new",
+      "new_kr": "[Combustion], [Laceration], [Vibration], [Sinking]으로 받는 피해량 -30%\n\n정신력이 -15미만으로 감소하지 않음\n\n패닉 변경 불가 효과가 적용되며, 턴 종료시 정신력이 -15면 정신력이 45로 변경됨",
+      "new_zh": "受到 [Combustion]、[Laceration]、[Vibration]、[Sinking] 的傷害-30%\n\n理智值不會低於-15\n\n套用固定恐慌 效果，回合結束時若理智值為-15，理智值變為45",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/37/name",
+      "kind": "new",
+      "new_kr": "사영전투",
+      "new_zh": "映射戰鬥",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Passives-BossRaid.json|/dataList/16/name"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/37/desc",
+      "kind": "new",
+      "new_kr": "동일한 대상과의 합 횟수가 10 이상이 되면, 합 위력이 현재 (합 횟수/10)만큼 무작위로 증가 또는 감소 (소수점 버림)",
+      "new_zh": "與同一目標的拚點次數不低於10時，拚點威力隨機增加或減少當前的(拚點次數/10) (小數點以下捨去)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/38/name",
+      "kind": "new",
+      "new_kr": "기회포착",
+      "new_zh": "捕捉時機",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/38/desc",
+      "kind": "new",
+      "new_kr": "체력이 가장 적은 수감자 우선 타겟팅 (동률일 경우, 속도가 높은 대상 우선 타겟팅)\n\n취수야객의 <color=#ff6000><mark color=#ff000040><b><u>‘뱀 잡을 준비 하시게’ 스킬에 타겟이 된 다음 턴에</color></mark></b></u> 수감자에게 ‘뱀 휩쓸기’을 사용함",
+      "new_zh": "優先以體力最低的罪人為目標(體力相同時，優先以速度值較高的目標為目標)\n\n成為醉掌之夜客<color=#ff6000><mark color=#ff000040><b><u>「準備捉蛇吧」技能的目標後，於下回合</color></mark></b></u>對罪人使用「蛇之橫掃」",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "flavor",
+      "ptr": "/dataList/38/flavor",
+      "kind": "new",
+      "new_kr": "뱀은 때를 노린다. 그때가 오기 전에 목을 쳐야 한다.",
+      "new_zh": "蛇會伺機而動。必須在那一刻到來之前斬下牠的頭。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/39/name",
+      "kind": "new",
+      "new_kr": "흑수",
+      "new_zh": "黑獸",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/39/desc",
+      "kind": "new",
+      "new_kr": "[Combustion], [Laceration], [Vibration], [Sinking]으로 받는 피해량 -30%\n\n[PanicChangeLock] 효과가 적용되며, 턴 종료시 패닉 상태면 정신력이 0으로 변경됨",
+      "new_zh": "受到 [Combustion]、[Laceration]、[Vibration]、[Sinking] 的傷害-30%\n\n套用 [PanicChangeLock] 效果，回合結束時若處於恐慌狀態，理智值變為0",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/40/name",
+      "kind": "new",
+      "new_kr": "혈적성하(血滴成河)",
+      "new_zh": "血滴成河",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/40/desc",
+      "kind": "new",
+      "new_kr": "턴 종료 시 [Laceration]이 10 이상인 수감자가 한 명이라도 있을 경우 아래 효과 발동\n- [Laceration]을 가지고 있는 수감자에게 [Laceration] 위력 5씩 소모해서 [DrunkBlood] 1 부여 (수감자당 턴당 3회, 대상의 [DrunkBlood]이 최댓값이면 발동하지 않음, [Laceration] 위력을 많이 보유한 순으로 적용)",
+      "new_zh": "回合結束時，若有任一罪人的 [Laceration] 不低於10，發動以下效果\n- 對帶有 [Laceration] 的罪人，各消耗5級 [Laceration] 強度，使其增加1層 [DrunkBlood] (每名罪人每回合最多3次，目標的 [DrunkBlood] 已達最大值時不發動，依 [Laceration] 強度由高至低的順序適用)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/41/name",
+      "kind": "new",
+      "new_kr": "취수야객 - 전 동부십검",
+      "new_zh": "醉掌之夜客 - 前東部十劍",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/41/desc",
+      "kind": "new",
+      "new_kr": "[Combustion], [Laceration], [Vibration], [Sinking]으로 받는 피해량 -30%\n\n정신력이 -15미만으로 감소하지 않음\n\n패닉 변경 불가 효과가 적용되며, 턴 종료시 정신력이 -15면 정신력이 45로 변경됨",
+      "new_zh": "受到 [Combustion]、[Laceration]、[Vibration]、[Sinking] 的傷害-30%\n\n理智值不會低於-15\n\n套用固定恐慌 效果，回合結束時若理智值為-15，理智值變為45",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/42/name",
+      "kind": "new",
+      "new_kr": "사영전투",
+      "new_zh": "映射戰鬥",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Passives-BossRaid.json|/dataList/16/name"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/42/desc",
+      "kind": "new",
+      "new_kr": "동일한 대상과의 합 횟수가 10 이상이 되면, 합 위력이 현재 (합 횟수/10)만큼 무작위로 증가 또는 감소 (소수점 버림)",
+      "new_zh": "與同一目標的拚點次數不低於10時，拚點威力隨機增加或減少當前的(拚點次數/10) (小數點以下捨去)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/43/name",
+      "kind": "new",
+      "new_kr": "맛난 술",
+      "new_zh": "美酒",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/43/desc",
+      "kind": "new",
+      "new_kr": "턴 시작 시 자신의 [SipOfAlcoholJin]이 최댓값이면, [SipOfAlcoholJin] 3 소모하고 [DrunkAwakeningHard]을 획득하고 <color=#ff6000><mark color=#ff000040><b><u>자신의 잃은 체력 10%당 정신력 10 회복</color></mark></b></u>",
+      "new_zh": "回合開始時，若自身的 [SipOfAlcoholJin] 已達最大值，消耗3層 [SipOfAlcoholJin]，獲得 [DrunkAwakeningHard]，並<color=#ff6000><mark color=#ff000040><b><u>自身每失去10%體力，恢復10點理智值</color></mark></b></u>",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/44/name",
+      "kind": "new",
+      "new_kr": "취수낭랑[醉睡浪浪]",
+      "new_zh": "醉睡浪浪",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_personality-10.json|/dataList/63/levelList/0/name"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/44/desc",
+      "kind": "new",
+      "new_kr": "페이즈 변경 및 스테이지 시작시, 정신력을 30까지 회복하고 <color=#ff6000><mark color=#ff000040><b><u>‘취고(醉靠)’ 스킬을 장착함</color></mark></b></u>\n\n[DrunkShieldTurn]가 0이면, <color=#ff6000><mark color=#ff000040><b><u>‘취고(醉靠)’ 스킬을 장착함</color></mark></b></u>\n- 해당 스킬을 사용한 <color=#ff6000><mark color=#ff000040><b><u>다음 턴 종료시까지 보호막이 유지</color></mark></b></u>된 후 해당 턴 종료시 보호막이 남아있을 경우 <color=#ff6000><mark color=#ff000040><b><u>[DrunkIntoxication] 1 얻고 보호막이 제거됨</color></mark></b></u>\n- 해당 스킬로 얻은 <color=#ff6000><mark color=#ff000040><b><u>보호막이 전부 파괴</color></mark></b></u>되었으면, <color=#ff6000><mark color=#ff000040><b><u>다음 턴에 [Vulnerable]을 2 얻고 해당 턴을 종료함</color></mark></b></u>\n\n보호막이 제거되었으면, 다음 턴에 [DrunkShieldTurn] 3, [DrunkEmpty] 1을 얻음\n\n[DrunkEmpty]를 얻은 턴 종료시, [DrunkEmpty]를 제거 하고, <color=#ff6000><mark color=#ff000040><b><u>다음 턴에 속도가 1로 고정되며 ‘진 - 진진종참’을 가시춘에게 우선 사용함</color></mark></b></u>\n- 해당 스킬의 타겟이 <color=#ff6000><mark color=#ff000040><b><u>가시춘이면, 타겟 변경이 불가함</color></mark></b></u>",
+      "new_zh": "變更階段及關卡開始時，將理智值恢復至30，並<color=#ff6000><mark color=#ff000040><b><u>裝備「醉靠」技能</color></mark></b></u>\n\n[DrunkShieldTurn] 為0時，<color=#ff6000><mark color=#ff000040><b><u>裝備「醉靠」技能</color></mark></b></u>\n- 使用該技能後，<color=#ff6000><mark color=#ff000040><b><u>護盾會維持至下回合結束時</color></mark></b></u>，若該回合結束時護盾仍有剩餘，<color=#ff6000><mark color=#ff000040><b><u>獲得1層 [DrunkIntoxication]，並移除護盾</color></mark></b></u>\n- 若該技能獲得的<color=#ff6000><mark color=#ff000040><b><u>護盾被完全破壞</color></mark></b></u>，<color=#ff6000><mark color=#ff000040><b><u>下回合獲得2層 [Vulnerable]，並結束該回合</color></mark></b></u>\n\n若護盾被移除，下回合獲得3層 [DrunkShieldTurn]、1層 [DrunkEmpty]\n\n獲得 [DrunkEmpty] 的回合結束時，移除 [DrunkEmpty]，<color=#ff6000><mark color=#ff000040><b><u>下回合速度值固定為1，並優先對賈惜春使用「真 - 真鎮終斬」</color></mark></b></u>\n- 該技能的目標<color=#ff6000><mark color=#ff000040><b><u>為賈惜春時，無法變更目標</color></mark></b></u>",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "flavor",
+      "ptr": "/dataList/44/flavor",
+      "kind": "new",
+      "new_kr": "급히 지은 이름치고는 운치가 있구나.",
+      "new_zh": "以倉促取的名字來說，倒挺有韻味的。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/45/name",
+      "kind": "new",
+      "new_kr": "가주",
+      "new_zh": "家主",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/45/desc",
+      "kind": "new",
+      "new_kr": "정신력이 45로 고정됨\n\n<color=#ff6000><mark color=#ff000040><b><u>특정 패턴을 제외하고 취수야객의 타겟이 되지 않음</color></mark></b></u>",
+      "new_zh": "理智值固定為45\n\n<color=#ff6000><mark color=#ff000040><b><u>除特定模式外，不會成為醉掌之夜客的目標</color></mark></b></u>",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "flavor",
+      "ptr": "/dataList/45/flavor",
+      "kind": "new",
+      "new_kr": "사람을 이끄는 자들은 제각각의 방식으로 사람을 이끕니다. 누군가는 정으로 작은 무리를 이끌고, 누군가는 정신적 신념 아래 이끌고, 누군가는 종교적 믿음으로 이끌겠지요. 그중에서도 누구보다 많은 것을 짊어지고, 정치로 치세를 펼치고자 하는 이를 다스리는 자라 하니, 가주를 다스리는 자라 일컫는 것입니다.",
+      "new_zh": "引領他人之人，各有各的引領方式。有人以情誼引領一小群人，有人在精神信念之下引領眾人，也有人以宗教信仰引領吧。而其中背負得比任何人都多、欲以政治開創治世之人，被稱為「治理者」，所以家主才被稱作「治理者」。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/46/name",
+      "kind": "new",
+      "new_kr": "취수낭랑-춘[醉睡浪浪-春]",
+      "new_zh": "醉睡浪浪-春",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/46/desc",
+      "kind": "new",
+      "new_kr": "스테이지 첫 등장시, 속도 최솟값, 최댓값이 15 증가하고, <color=#ff6000><mark color=#ff000040><b><u>‘조기’</color></mark></b></u>를 추가로 장착함\n\n취수야객이 <color=#ff6000><mark color=#ff000040><b><u>보호막</color></mark></b></u> 획득 스킬을 장착했거나 취수야객에게 <color=#ff6000><mark color=#ff000040><b><u>보호막</color></mark></b></u>이 있으면 <color=#ff6000><mark color=#ff000040><b><u>‘파훼’</color></mark></b></u>를 장착함\n\n취수야객이 <color=#ff6000><mark color=#ff000040><b><u>진 - 진진종참 장착 시</color></mark></b></u> 속도가 1로 고정되고 <color=#ff6000><mark color=#ff000040><b><u>‘취수낭랑’</color></mark></b></u>을 장착함",
+      "new_zh": "首次登場於關卡時，速度值的最小值與最大值增加15，並額外<color=#ff6000><mark color=#ff000040><b><u>裝備「調息」</color></mark></b></u>\n\n若醉掌之夜客裝備了獲得<color=#ff6000><mark color=#ff000040><b><u>護盾</color></mark></b></u>的技能，或醉掌之夜客帶有<color=#ff6000><mark color=#ff000040><b><u>護盾</color></mark></b></u>，則<color=#ff6000><mark color=#ff000040><b><u>裝備「破解」</color></mark></b></u>\n\n醉掌之夜客<color=#ff6000><mark color=#ff000040><b><u>裝備「真 - 真鎮終斬」時</color></mark></b></u>，速度值固定為1，並<color=#ff6000><mark color=#ff000040><b><u>裝備「醉睡浪浪」</color></mark></b></u>",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Abnormality-a1c10p3.json",
+      "field": "desc",
+      "ptr": "/dataList/4/desc",
+      "kind": "kr-changed",
+      "old_kr": "전투 중 누적으로 자신의 [ChargeNoir] 횟수를\n10 소모할 때마다 [ChargeNoir] 위력 1 얻음\n\n턴 시작 시 자신의 [ChargeNoir] 위력이 3, [ChargeNoir] 횟수가 10 미만이면,\n자신의 [ChargeNoir] 횟수 5 증가\n\n[ChargeNoir]의 턴 종료 시 횟수 1이 감소하는 효과가 발동하지 않음",
+      "new_kr": "전투 중 누적으로 자신의 [ChargeNoir] 횟수를\n10 소모할 때마다 [ChargeNoir] 위력 1 얻음\n\n[ChargeNoir]의 턴 종료 시 횟수 1이 감소하는 효과가 발동하지 않음",
+      "old_zh": "本場戰鬥中，自身每累計消耗10回 [ChargeNoir]，\n則使自身獲得1級 [ChargeNoir] 強度\n\n回合開始時，若自身的 [ChargeNoir] 強度低於3級且 [ChargeNoir] 回數低於10回，\n則使自身的 [ChargeNoir] 回數增加5回\n\n[ChargeNoir] 的「回合結束時回數減少1回」效果不會觸發",
+      "new_zh": "本場戰鬥中，自身每累計消耗10回 [ChargeNoir]，\n則使自身獲得1級 [ChargeNoir] 強度\n\n[ChargeNoir] 的「回合結束時回數減少1回」效果不會觸發",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261217T031953-201ec4ed"
+        }
+      ]
+    },
+    {
+      "file": "Passives_Enemy-cultivation.json",
+      "field": "desc",
+      "ptr": "/dataList/7/desc",
+      "kind": "kr-changed",
+      "old_kr": "흐트러짐 상태가 되면, 아래 효과 발동\n- 이번 턴에 체력 피해를 받지 않음\n- 자신의 해제 가능한 부정적인 효과 전부 제거\n- 해당 턴을 종료함\n\n턴 시작 시, 흐트러짐 상태면 흐트러짐 해제하고 [StudySignSinclair] 획득(전투 당 1회)\n- 이후 모든 스킬 사용 시, 파괴 불가 코인으로 변경됨",
+      "new_kr": "체력이 70%가 되면, 아래 효과 발동\n- 이번 턴에 체력 피해를 받지 않음\n- 자신의 해제 가능한 부정적인 효과 전부 제거\n- 해당 턴을 종료함\n\n턴 시작 시, 체력이 70% 이하면 흐트러짐 해제하고 [StudySignSinclair] 획득(전투 당 1회)\n- 흐트러짐 구간이 남아있는 경우 흐트러짐 구간 제거\n- 이후 모든 스킬 사용 시, 파괴 불가 코인으로 변경됨",
+      "old_zh": "陷入混亂時，發動以下效果\n- 本回合不會受到體力傷害\n- 移除自身所有可解除的負面效果\n- 結束該回合\n\n回合開始時，若自身陷入混亂，則解除自身的混亂並使自身獲得 [StudySignSinclair] (每場戰鬥最多1次)\n- 以上效果觸發後，自身所有技能的硬幣轉變為無法被破壞的硬幣 ",
+      "new_zh": "體力降至70%時，發動以下效果\n- 本回合不會受到體力傷害\n- 移除自身所有可解除的負面效果\n- 結束該回合\n\n回合開始時，若自身體力不高於70%，則解除自身的混亂並使自身獲得 [StudySignSinclair] (每場戰鬥最多1次)\n- 若仍有剩餘的混亂閾值，則移除混亂閾值\n- 以上效果觸發後，自身所有技能的硬幣轉變為無法被破壞的硬幣 ",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261217T031953-201ec4ed"
+        }
+      ]
+    },
+    {
+      "file": "Personalities.json",
+      "field": "title",
+      "ptr": "/dataList/201/title",
+      "kind": "deleted",
+      "old_kr": "경멸하고, 경외하라",
+      "old_zh": "輕蔑吧，敬畏吧",
+      "old_origin": "claude",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "Personalities.json",
+      "field": "name",
+      "ptr": "/dataList/201/name",
+      "kind": "deleted",
+      "old_kr": "료슈",
+      "old_zh": "良秀",
+      "old_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "Personalities.json",
+      "field": "nameWithTitle",
+      "ptr": "/dataList/201/nameWithTitle",
+      "kind": "deleted",
+      "old_kr": "",
+      "old_zh": "",
+      "old_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "Personalities.json",
+      "field": "desc",
+      "ptr": "/dataList/201/desc",
+      "kind": "deleted",
+      "old_kr": "도상구축 Beta 패스 보상 80레벨에 획득",
+      "old_zh": "於圖式構築 Beta 通行證獎勵第80級獲得",
+      "old_origin": "claude",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "Personalities.json",
+      "field": "skinItemTitle",
+      "ptr": "/dataList/201/skinItemTitle",
+      "kind": "deleted",
+      "old_kr": "[외형 투영] 경멸하고, 경외하라",
+      "old_zh": "[外觀投影] 輕蔑吧，敬畏吧",
+      "old_origin": "claude",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "Personalities.json",
+      "field": "skinItemDesc",
+      "ptr": "/dataList/201/skinItemDesc",
+      "kind": "deleted",
+      "old_kr": "도상구축 Beta 패스 보상 80레벨에 획득",
+      "old_zh": "於圖式構築 Beta 通行證獎勵第80級獲得",
+      "old_origin": "claude",
+      "causes": [
+        {
+          "kind": "deleted"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/37/levelList/0/name",
+      "kind": "new",
+      "new_kr": "전선참(前旋斬)",
+      "new_zh": "前旋斬",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/37/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] [Breath] 5 얻음",
+      "new_zh": "[WhenUse] 使自身獲得5級 [Breath] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c7p3.json|/dataList/20/levelList/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/37/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/37/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 횟수 2 증가",
+      "new_zh": "[OnSucceedAttack] 使目標增加2回 [Laceration]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c10p1.json|/dataList/7/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/38/levelList/0/name",
+      "kind": "new",
+      "new_kr": "인도주(咽道酒)",
+      "new_zh": "咽道酒",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/38/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] [Breath] 횟수 3 얻음",
+      "new_zh": "[WhenUse] 使自身獲得3回 [Breath]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/38/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 횟수 2 증가",
+      "new_zh": "[OnSucceedAttack] 使目標增加2回 [Laceration]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c10p1.json|/dataList/7/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/38/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/39/levelList/0/name",
+      "kind": "new",
+      "new_kr": "낙주(落酒)",
+      "new_zh": "落酒",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/39/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 3)\n[WhenUse] [Breath] 5 얻음\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+      "new_zh": "[WhenUse] 目標的 [Laceration] 強度與自身的 [Breath] 強度之和每達3，最終威力+1(最多3)\n[WhenUse] 使自身獲得5級 [Breath] 強度\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/39/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/39/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/39/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/39/levelList/0/coinlist/1/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/39/levelList/0/coinlist/2/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/39/levelList/0/coinlist/2/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/39/levelList/0/coinlist/2/coindescs/2/desc",
+      "kind": "new",
+      "new_kr": "[UnBrokenCoinOnSucceedAttack] [Laceration] 횟수 3 증가",
+      "new_zh": "[UnBrokenCoinOnSucceedAttack] 使目標增加3回 [Laceration]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c10p2.json|/dataList/23/levelList/0/coinlist/0/coindescs/2/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/40/levelList/0/name",
+      "kind": "new",
+      "new_kr": "취(取)",
+      "new_zh": "取",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/40/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 3)\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+      "new_zh": "[WhenUse] 目標的 [Laceration] 強度與自身的 [Breath] 強度之和每達3，最終威力+1(最多3)\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/40/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/40/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 횟수 2 증가",
+      "new_zh": "[OnSucceedAttack] 使目標增加2回 [Laceration]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c10p1.json|/dataList/7/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/40/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/40/levelList/0/coinlist/1/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/40/levelList/0/coinlist/2/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/40/levelList/0/coinlist/2/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "대상의 ([Laceration] + [Laceration] 횟수)당 피해량 +1% (최대 20%)",
+      "new_zh": "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+20%)",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-cultivation-re.json|/dataList/11/levelList/0/coinlist/2/coindescs/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/40/levelList/0/coinlist/2/coindescs/2/desc",
+      "kind": "new",
+      "new_kr": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>이 코인 1회 재사용</color></mark></b></u> (스킬당 1회)",
+      "new_zh": "[UnBrokenCoinOnSucceedAttack]<color=#ff6000><mark color=#ff000040><b><u>再使用1次本硬幣</color></mark></b></u>(每個技能最多1次)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/41/levelList/0/name",
+      "kind": "new",
+      "new_kr": "진진종참(眞鎭終斬)",
+      "new_zh": "真鎮終斬",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-cultivation-re.json|/dataList/12/levelList/0/name"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/41/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 4)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>메인 타겟에게 [DrunkBlood]가 있으면</color></mark></b></u>, 이 스킬의 모든 코인이 [SuperCoin]으로 변경됨\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+      "new_zh": "[WhenUse] 目標的 [Laceration] 強度與自身的 [Breath] 強度之和每達3，最終威力+1(最多4)\n[WhenUse]<color=#ff6000><mark color=#ff000040><b><u>若主要目標帶有 [DrunkBlood]</color></mark></b></u>，本技能的所有硬幣變為 [SuperCoin]\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/41/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "메인 타겟의 ([Laceration] + [Laceration] 횟수)당 피해량 +1% (최대 100%)",
+      "new_zh": "主要目標的([Laceration] + [Laceration] 回數)每有1，造成的傷害+1%(最多100%)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/41/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "대상의 [DrunkBlood] 1당 피해량 +10% (최대 50%)",
+      "new_zh": "目標的 [DrunkBlood] 每有1層，造成的傷害+10%(最多50%)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/41/levelList/0/coinlist/0/coindescs/2/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] 이 코인 최종 피해량의 (대상의 [DrunkBlood] x 5)%만큼 색욕 피해",
+      "new_zh": "[OnSucceedAttack] 造成本硬幣最終傷害的(目標的 [DrunkBlood] x 5)%的色慾傷害",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/42/levelList/0/name",
+      "kind": "new",
+      "new_kr": "취영보(醉影步)",
+      "new_zh": "醉影步",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/42/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>현재 생존한 자신 제외 아군 1명당</color></mark></b></u> 기본 위력 +3 (최대 12)\n[OnSucceedEvade] [Breath] 3 얻음\n[EndBattle] [Breath] 횟수 2 얻음",
+      "new_zh": "[WhenUse]<color=#ff6000><mark color=#ff000040><b><u>當前除自身外每有1名存活的友方單位</color></mark></b></u>，基礎威力+3(最多12)\n[OnSucceedEvade] 使自身獲得3級 [Breath] 強度\n[EndBattle] 使自身獲得2回 [Breath]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/43/levelList/0/name",
+      "kind": "new",
+      "new_kr": "뱀 잡을 준비 하시게",
+      "new_zh": "準備捉蛇吧",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/43/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[SupportAlly]\n체력이 가장 적은 <color=#ff6000><mark color=#ff000040><b><u>흑수 - 사</color></mark></b></u>를 타겟으로 함 (대상이 없으면 스킬 취소)\n[CantChangeTarget]\n[EndSkill] 대상이 아군이면, <color=#ff6000><mark color=#ff000040><b><u>[Vulnerable] 5 부여</color></mark></b></u>",
+      "new_zh": "[SupportAlly]\n以體力最低的<color=#ff6000><mark color=#ff000040><b><u>黑獸 - 巳</color></mark></b></u>為目標(若無目標則取消技能)\n[CantChangeTarget]\n[EndSkill] 若目標為友方單位，<color=#ff6000><mark color=#ff000040><b><u>使其增加5層 [Vulnerable]</color></mark></b></u>",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/44/levelList/0/name",
+      "kind": "new",
+      "new_kr": "전선참(前旋斬)",
+      "new_zh": "前旋斬",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/44/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 4)\n[WhenUse] [SipOfAlcoholJin] 1 얻음",
+      "new_zh": "[WhenUse] 目標的 [Laceration] 強度與自身的 [Breath] 強度之和每達3，最終威力+1(最多4)\n[WhenUse] 使自身獲得1層 [SipOfAlcoholJin]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/44/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 횟수 2 증가",
+      "new_zh": "[OnSucceedAttack] 使目標增加2回 [Laceration]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c10p1.json|/dataList/7/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/44/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/45/levelList/0/name",
+      "kind": "new",
+      "new_kr": "낙주(落酒)",
+      "new_zh": "落酒",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/45/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 4)\n[WhenUse] [SipOfAlcoholJin] 1 얻음\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+      "new_zh": "[WhenUse] 目標的 [Laceration] 強度與自身的 [Breath] 強度之和每達3，最終威力+1(最多4)\n[WhenUse] 使自身獲得1層 [SipOfAlcoholJin]\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/45/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/45/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/45/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/45/levelList/0/coinlist/1/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/45/levelList/0/coinlist/2/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/45/levelList/0/coinlist/2/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/45/levelList/0/coinlist/2/coindescs/2/desc",
+      "kind": "new",
+      "new_kr": "[UnBrokenCoinOnSucceedAttack] [Laceration] 횟수 3 증가",
+      "new_zh": "[UnBrokenCoinOnSucceedAttack] 使目標增加3回 [Laceration]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c10p2.json|/dataList/23/levelList/0/coinlist/0/coindescs/2/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/46/levelList/0/name",
+      "kind": "new",
+      "new_kr": "취(取)",
+      "new_zh": "取",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/46/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 4)\n[WhenUse] [SipOfAlcoholJin] 1 얻음\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+      "new_zh": "[WhenUse] 目標的 [Laceration] 強度與自身的 [Breath] 強度之和每達3，最終威力+1(最多4)\n[WhenUse] 使自身獲得1層 [SipOfAlcoholJin]\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/46/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/46/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 횟수 2 증가",
+      "new_zh": "[OnSucceedAttack] 使目標增加2回 [Laceration]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c10p1.json|/dataList/7/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/46/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/46/levelList/0/coinlist/1/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Laceration] 2 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-BossRaid.json|/dataList/25/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/46/levelList/0/coinlist/2/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/46/levelList/0/coinlist/2/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "대상의 [Laceration] 위력과 [Laceration] 횟수의 합 당 피해량 +1% (최대 40%)",
+      "new_zh": "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1，造成的傷害+1%(最多40%)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/46/levelList/0/coinlist/2/coindescs/2/desc",
+      "kind": "new",
+      "new_kr": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>이 코인 1회 재사용</color></mark></b></u> (스킬당 1회)",
+      "new_zh": "[UnBrokenCoinOnSucceedAttack]<color=#ff6000><mark color=#ff000040><b><u>再使用1次本硬幣</color></mark></b></u>(每個技能最多1次)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/47/levelList/0/name",
+      "kind": "new",
+      "new_kr": "진진종참(眞鎭終斬)",
+      "new_zh": "真鎮終斬",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-cultivation-re.json|/dataList/12/levelList/0/name"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/47/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 6)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>메인 타겟에게 [DrunkBlood]가 있으면</color></mark></b></u>, 이 스킬의 모든 코인이 [SuperCoin]으로 변경됨\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+      "new_zh": "[WhenUse] 目標的 [Laceration] 強度與自身的 [Breath] 強度之和每達3，最終威力+1(最多6)\n[WhenUse]<color=#ff6000><mark color=#ff000040><b><u>若主要目標帶有 [DrunkBlood]</color></mark></b></u>，本技能的所有硬幣變為 [SuperCoin]\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/47/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "메인 타겟의 ([Laceration] + [Laceration] 횟수)당 피해량 +1% (최대 100%)",
+      "new_zh": "主要目標的([Laceration] + [Laceration] 回數)每有1，造成的傷害+1%(最多100%)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/47/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "대상의 [DrunkBlood] 1당 피해량 +10% (최대 50%)",
+      "new_zh": "目標的 [DrunkBlood] 每有1層，造成的傷害+10%(最多50%)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/47/levelList/0/coinlist/0/coindescs/2/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] 이 코인 최종 피해량의 (대상의 [DrunkBlood] x 5)%만큼 색욕 피해",
+      "new_zh": "[OnSucceedAttack] 造成本硬幣最終傷害的(目標的 [DrunkBlood] x 5)%的色慾傷害",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/48/levelList/0/name",
+      "kind": "new",
+      "new_kr": "진 - 진진종참(眞-眞鎭終斬)",
+      "new_zh": "真 - 真鎮終斬",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-cultivation-re.json|/dataList/15/levelList/0/name"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/48/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "<color=#ff6000><mark color=#ff000040><b><u>이 스킬은 가시춘을 우선 타겟으로 함</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>이 스킬을 장착한 턴에 공격 스킬로 피격 시, [ResultReduction] 1 얻음 (최대 7)</color></mark></b></u>\n[WhenUse] 자신에게 [DrunkIntoxication]가 있으면, 최종 위력 +1, 피해량 +30%\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음\n[EndSkill] 자신의 [DrunkIntoxication]를 제거하고 이번 턴 종료",
+      "new_zh": "<color=#ff6000><mark color=#ff000040><b><u>本技能優先以賈惜春為目標</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>裝備本技能的回合中，受到攻擊技能命中時，使自身獲得1層 [ResultReduction] (最多7層)</color></mark></b></u>\n[WhenUse] 若自身帶有 [DrunkIntoxication]，最終威力+1，造成的傷害+30%\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂\n[EndSkill] 移除自身的 [DrunkIntoxication]，並結束本回合",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/48/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/48/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "메인 타겟의 ([Laceration] + [Laceration] 횟수)당 피해량 +1% (최대 100%)",
+      "new_zh": "主要目標的([Laceration] + [Laceration] 回數)每有1，造成的傷害+1%(最多100%)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/48/levelList/0/coinlist/0/coindescs/2/desc",
+      "kind": "new",
+      "new_kr": "대상의 [DrunkBlood] 1 당 피해량 +10% (최대 50%)",
+      "new_zh": "目標的 [DrunkBlood] 每有1層，造成的傷害+10%(最多50%)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/48/levelList/0/coinlist/0/coindescs/3/desc",
+      "kind": "new",
+      "new_kr": "[UnBrokenCoinOnSucceedAttack] [Laceration] 10 부여",
+      "new_zh": "[UnBrokenCoinOnSucceedAttack] 使目標增加10級 [Laceration] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c9p1.json|/dataList/20/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/48/levelList/0/coinlist/0/coindescs/4/desc",
+      "kind": "new",
+      "new_kr": "[UnBrokenCoinOnSucceedAttack] 이 코인 최종 피해량의 (대상의 [DrunkBlood] x 10)%만큼 색욕 피해",
+      "new_zh": "[UnBrokenCoinOnSucceedAttack] 造成本硬幣最終傷害的(目標的 [DrunkBlood] x 10)%的色慾傷害",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/49/levelList/0/name",
+      "kind": "new",
+      "new_kr": "취고(醉靠)",
+      "new_zh": "醉靠",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/49/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>보호막 1300 얻고</color></mark></b></u> [DrunkShieldTurn]를 제거함\n(이 효과로 얻은 보호막은 턴 종료시에도 사라지지 않음)\n[WhenUse] [Breath] 6 얻음, 자신의 [Breath] 횟수 6 증가",
+      "new_zh": "[StartBattle]<color=#ff6000><mark color=#ff000040><b><u>獲得1300點護盾</color></mark></b></u>，並移除 [DrunkShieldTurn]\n(透過此效果獲得的護盾在回合結束時也不會消失)\n[WhenUse] 使自身獲得6級 [Breath] 強度，並使自身增加6回 [Breath]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/50/levelList/0/name",
+      "kind": "new",
+      "new_kr": "취회공(醉回攻)",
+      "new_zh": "醉回攻",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/50/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[DuelCounter]\n[WhenUse] 대상에게 [DrunkBlood]가 있으면, 피해량 +50%",
+      "new_zh": "[DuelCounter]\n[WhenUse] 若目標帶有 [DrunkBlood]，造成的傷害+50%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/50/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] 다음 턴에 [SlashResistDown] 2 부여",
+      "new_zh": "[OnSucceedAttack] 下回合對目標施加2層 [SlashResistDown]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-cultivation-re.json|/dataList/14/levelList/0/coinlist/0/coindescs/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/50/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] 이 코인 최종 피해량의 (대상의 [DrunkBlood] x 5)%만큼 색욕 피해",
+      "new_zh": "[OnSucceedAttack] 造成本硬幣最終傷害的(目標的 [DrunkBlood] x 5)%的色慾傷害",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/51/levelList/0/name",
+      "kind": "new",
+      "new_kr": "신장완(伸長腕)",
+      "new_zh": "伸長臂",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/51/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 6당 최종 위력 +1 (최대 2)\n[WhenUse] 자신의 [Breath] 횟수 4 증가",
+      "new_zh": "[WhenUse] 自身的 [Breath] 強度與目標的 [Burst] 強度之和每達6，最終威力+1(最多2)\n[WhenUse] 使自身增加4回 [Breath]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/51/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Burst] 4 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加4級 [Burst] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c7p3.json|/dataList/38/levelList/0/coinlist/0/coindescs/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/51/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] 대상에게 [BurstPoison]이 있으면, [Burst] 횟수 2 증가",
+      "new_zh": "[OnSucceedAttack] 若目標帶有 [BurstPoison]，則使其增加2回 [Burst]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Enemy-cultivation.json|/dataList/0/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/52/levelList/0/name",
+      "kind": "new",
+      "new_kr": "사감완(蛇噛腕)",
+      "new_zh": "蛇齧臂",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/52/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 6당 최종 위력 +1 (최대 3)\n[WhenUse] [Breath] 위력 4 얻음",
+      "new_zh": "[WhenUse] 自身的 [Breath] 強度與目標的 [Burst] 強度之和每達6，最終威力+1(最多3)\n[WhenUse] 使自身獲得4級 [Breath] 強度",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/52/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Burst] 횟수 3 증가",
+      "new_zh": "[OnSucceedAttack] 使目標增加3回 [Burst]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c10p2.json|/dataList/2/levelList/0/coinlist/0/coindescs/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/52/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] 대상에게 [BurstPoison]이 있으면, [Burst] 2 부여",
+      "new_zh": "[OnSucceedAttack] 若目標帶有 [BurstPoison]，則使其增加2級 [Burst] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Enemy-cultivation.json|/dataList/1/levelList/0/coinlist/1/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/53/levelList/0/name",
+      "kind": "new",
+      "new_kr": "음격관사(陰擊貫蛇)",
+      "new_zh": "陰擊貫蛇",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Enemy-cultivation.json|/dataList/6/levelList/0/name"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/53/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "<color=#ff6000><mark color=#ff000040><b><u>자신에게 [SnakeStance], 대상에게 [BurstPoison]이 있다면 합 불가 스킬이 됨</color></mark></b></u>\n[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 6당 최종 위력 +2 (최대 10)\n[WinDuel] 대상의 [Burst] 횟수 2, 자신의 [Breath] 횟수 2 증가",
+      "new_zh": "<color=#ff6000><mark color=#ff000040><b><u>若自身帶有 [SnakeStance]，且目標帶有 [BurstPoison]，本技能變為無法拚點的技能</color></mark></b></u>\n[WhenUse] 自身的 [Breath] 強度與目標的 [Burst] 強度之和每達6，最終威力+2(最多10)\n[WinDuel] 使目標增加2回 [Burst]，使自身增加2回 [Breath]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/53/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "자신의 [SnakeStance]당 피해량 +25% (최대 50%)",
+      "new_zh": "自身每有1層 [SnakeStance]，造成的傷害+25%(最多50%)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/53/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Burst] 8 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加8級 [Burst] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality_Refraction1_bokgak.json|/dataList/7/levelList/0/coinlist/0/coindescs/1/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/53/levelList/0/coinlist/0/coindescs/2/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] 자신의 [SnakeStance]당 [BurstPoison] 3 소모",
+      "new_zh": "[OnSucceedAttack] 自身每有1層 [SnakeStance]，消耗3層 [BurstPoison]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/53/levelList/0/coinlist/0/coindescs/3/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [BurstPoison] 부여",
+      "new_zh": "[OnSucceedAttack] 對目標施加 [BurstPoison]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Enemy-cultivation.json|/dataList/2/levelList/0/coinlist/0/coindescs/3/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/54/levelList/0/name",
+      "kind": "new",
+      "new_kr": "기회를 찾지",
+      "new_zh": "觀察機會",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/54/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[CanDuelGuard]\n[StartBattle] [SnakeStance] 3 얻음 (스킬당 1회)\n[WhenUse] 대상의 [Burst] 4당 최종 위력 +1 (최대 2)",
+      "new_zh": "[CanDuelGuard]\n[StartBattle] 使自身獲得3層 [SnakeStance] (每個技能最多1次)\n[WhenUse] 目標的 [Burst] 每有4級，最終威力+1(最多2)",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/54/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/55/levelList/0/name",
+      "kind": "new",
+      "new_kr": "뱀 휩쓸기",
+      "new_zh": "蛇之橫掃",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/55/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 모든 공격 대상의 [Burst] 위력의 합 4당 최종 위력 +1, 피해량 +15% (최대 5/75%)\n[DefeatDuel] 피해량이 75%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+      "new_zh": "[WhenUse] 所有攻擊目標的 [Burst] 強度之和每達4，最終威力+1，造成的傷害+15%(最多5/75%)\n[DefeatDuel] 使本技能造成的傷害-75%，且本技能造成的傷害不會使目標陷入混亂",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/55/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/55/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Burst] 횟수 2 증가",
+      "new_zh": "[OnSucceedAttack] 使目標增加2回 [Burst]",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality-a1c10p2.json|/dataList/5/levelList/0/coinlist/0/coindescs/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/55/levelList/0/coinlist/0/coindescs/2/desc",
+      "kind": "new",
+      "new_kr": "[UnBrokenCoinOnSucceedAttack] [Burst] 15 부여",
+      "new_zh": "[UnBrokenCoinOnSucceedAttack] 使目標增加15級 [Burst] 強度",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/55/levelList/0/coinlist/1/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[SuperCoin]",
+      "new_zh": "[SuperCoin]",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/55/levelList/0/coinlist/1/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [BurstPoison] 부여",
+      "new_zh": "[OnSucceedAttack] 對目標施加 [BurstPoison]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Enemy-cultivation.json|/dataList/2/levelList/0/coinlist/0/coindescs/3/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/55/levelList/0/coinlist/1/coindescs/2/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [BurstPoison] 전부 소모",
+      "new_zh": "[OnSucceedAttack] 消耗全部 [BurstPoison]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/56/levelList/0/name",
+      "kind": "new",
+      "new_kr": "조기[調息]",
+      "new_zh": "調息",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/56/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 대상의 [Burst] 횟수 2 증가\n[WhenUse] 모든 수감자에게 [Breath] 5 부여, [Breath] 횟수 3 증가",
+      "new_zh": "[WhenUse] 使目標增加2回 [Burst]\n[WhenUse] 使所有罪人增加5級 [Breath] 強度與3回 [Breath]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/56/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Burst] 6 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加6級 [Burst] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality_Refraction1_bokgak.json|/dataList/2/levelList/0/coinlist/0/coindescs/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/57/levelList/0/name",
+      "kind": "new",
+      "new_kr": "조력[助力]",
+      "new_zh": "助力",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/57/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[SupportAlly]\n[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>편성 순서가 빠른 행동 가능한 수감자</color></mark></b></u>를 타겟으로 지정함\n[EndSkill] 대상이 아군이면, [AttackDmgUp] 2, [AttackUp] 3 부여",
+      "new_zh": "[SupportAlly]\n[CantChangeTarget]\n以<color=#ff6000><mark color=#ff000040><b><u>編隊順序最前且可行動的罪人</color></mark></b></u>為目標\n[EndSkill] 若目標為友方單位，使其增加2層 [AttackDmgUp]、3層 [AttackUp]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/58/levelList/0/name",
+      "kind": "new",
+      "new_kr": "파훼[破毀]",
+      "new_zh": "破解",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/58/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[WhenUse] 대상의 [Burst] 횟수 2 증가\n[WhenUse] 모든 수감자에게 [Breath] 5 부여, [Breath] 횟수 3 증가",
+      "new_zh": "[WhenUse] 使目標增加2回 [Burst]\n[WhenUse] 使所有罪人增加5級 [Breath] 強度與3回 [Breath]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/58/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Burst] 6 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加6級 [Burst] 強度",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "new"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:Skills_Abnormality_Refraction1_bokgak.json|/dataList/2/levelList/0/coinlist/0/coindescs/0/desc"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/58/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [VulnerableShieldChun] 4 부여",
+      "new_zh": "[OnSucceedAttack] 使目標增加4層 [VulnerableShieldChun]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "name",
+      "ptr": "/dataList/59/levelList/0/name",
+      "kind": "new",
+      "new_kr": "취수낭랑[醉睡浪浪]",
+      "new_zh": "醉睡浪浪",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/59/levelList/0/desc",
+      "kind": "new",
+      "new_kr": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>이 스킬은 취수야객을 타겟으로 함</color></mark></b></u>\n[WhenUse] 대상의 [Burst] 횟수 2 증가\n[WhenUse] [Breath] 10 얻음, [Breath] 횟수 2 증가\n[StartDuel] 자신의 코인 앞면 확률 100% 고정",
+      "new_zh": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>本技能以醉掌之夜客為目標</color></mark></b></u>\n[WhenUse] 使目標增加2回 [Burst]\n[WhenUse] 使自身獲得10級 [Breath] 強度，並使自身增加2回 [Breath]\n[StartDuel] 使自身硬幣翻為正面的機率固定為100%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/59/levelList/0/coinlist/0/coindescs/0/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] [Burst] 7 부여, [Burst] 횟수 2 증가",
+      "new_zh": "[OnSucceedAttack] 使目標增加7級 [Burst] 強度與2回 [Burst]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/59/levelList/0/coinlist/0/coindescs/1/desc",
+      "kind": "new",
+      "new_kr": "[OnSucceedAttack] 다음 턴에 [Vulnerable] 4 부여",
+      "new_zh": "[OnSucceedAttack] 下回合使目標增加4層 [Vulnerable]",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-BossRaid.json",
+      "field": "desc",
+      "ptr": "/dataList/59/levelList/0/coinlist/0/coindescs/2/desc",
+      "kind": "new",
+      "new_kr": "[CriticalOnSucceedAttack] 피해량 +300%",
+      "new_zh": "[CriticalOnSucceedAttack] 使本技能造成的傷害+300%",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Assist.json",
+      "field": "name",
+      "ptr": "/dataList/2/levelList/4/name",
+      "kind": "kr-changed",
+      "old_kr": "적춘 제5형 - 花(화)",
+      "new_kr": "적춘 제5형 - 화(花)",
+      "old_zh": "赤春伍型 - 花",
+      "new_zh": "赤春伍型 - 花",
+      "old_origin": "paratranz",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261217T031831-e09cae83"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "id",
+      "ptr": "/dataList/0/id",
+      "kind": "new",
+      "new_kr": "DanteNoteDetail_187",
+      "new_zh": "DanteNoteDetail_187",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "title",
+      "ptr": "/dataList/0/title",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "desc",
+      "ptr": "/dataList/0/desc",
+      "kind": "new",
+      "new_kr": "- 백화점의 균열을 메우고 있는 황금송진을 보존하려는 세력.\n- 검은 신, 신부 모리스의 말을 따르며 황금송진의 고갈을 막으려 한다.\n- 르누아르의 옷은 어떤 면에서 보면 세련되었다고 느껴질 법하다. 어떤 부분은 고급스러운 의체 같기도 하고… 하지만 또 만져보면 너무 단단하고 꽉 죄어서 불편한 갑옷 같아 보이기도 했다.\n- 르누아르의 ‘보존’ 끝에 다다른 백화점의 결말은 다시는 경험하고 싶지 않다. 나와 뫼르소를 제외한 수감자들의 정신이 리셋되는 것이 다행이라고 여겨질 정도로. 한없이 긴 시간을 그저 바라보기만 하는 것은 끔찍했다…",
+      "new_zh": "- 試圖保存填補百貨公司裂縫的黃金松脂的勢力。\n- 遵從漆黑之神——牧師莫里斯的話語，試圖阻止黃金松脂枯竭。\n- 漆黑派的服裝從某個角度來看，或許會讓人覺得很有品味。有些部分看起來像高級義體……但摸起來又太過堅硬、緊繃，像一副穿起來很不舒服的盔甲。\n- 我再也不想經歷漆黑派的「保存」走到盡頭時，百貨公司迎來的結局了。甚至讓我覺得除了我和莫梭以外，罪人們的精神會被重置反而是件幸事。只能眼睜睜看著無比漫長的時間流逝，實在太可怕了……",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "id",
+      "ptr": "/dataList/1/id",
+      "kind": "new",
+      "new_kr": "DanteNoteDetail_188",
+      "new_zh": "DanteNoteDetail_188",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "title",
+      "ptr": "/dataList/1/title",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "desc",
+      "ptr": "/dataList/1/desc",
+      "kind": "new",
+      "new_kr": "- 백화점의 균열을 메우고 있는 황금가죽을 고갈시키려는 세력.\n- 뿌이… 아니, 붉은 신의 말을 따르며 백화점의 모든 것을 먹어 치우고 소비하려 한다.\n- 르루주의 옷은 화려한 느낌이지만… 옷감이 무엇인지 알고 난다면 조금 거부감이 들었던 것 같다.\n- 르루주의 ‘소비’ 끝에 다다른 백화점의 결말은 허무했다. 우리는 성장한 뿌이의 식사를 바라보며 백화점이 무너지는 것을 지켜볼 수밖에 없었다. 우리의 선택이 가져올 결과를 어렴풋이 알긴 했지만… 막상 마주하니 이상한 기분이 들었다.",
+      "new_zh": "- 試圖讓填補百貨公司裂縫的黃金皮革枯竭的勢力。\n- 遵從普依……不，是丹紅之神的話語，打算吃光、消費掉百貨公司裡的一切。\n- 丹紅派的服裝給人華麗的感覺……但知道布料是什麼之後，好像就有點排斥了。\n- 丹紅派的「消費」走到盡頭時，百貨公司迎來的結局令人空虛。我們只能看著長大的普依進食，眼睜睜看著百貨公司崩塌。雖然隱約知道我們的選擇會帶來什麼結果……但真正面對時，還是有種奇怪的感覺。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "id",
+      "ptr": "/dataList/2/id",
+      "kind": "new",
+      "new_kr": "DanteNoteDetail_189",
+      "new_zh": "DanteNoteDetail_189",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "title",
+      "ptr": "/dataList/2/title",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "desc",
+      "ptr": "/dataList/2/desc",
+      "kind": "new",
+      "new_kr": "- 르누아르, 르루주 어느 쪽에도 속하지 않은 채 백화점에서 떠도는… 겉도는 고객들이다.\n- 르누아르나 르루주와 달리 공통된 목표나 소속감을 가진 집단은 아닌 것 같다.\n- 백화점의 흐름에 따라 움직인다. 눈알을 벌고, 소비하고, 유행을 따라간다. 어쩌면 백화점의 목적에 가장 충실한 집단일지도 모르겠다.\n- 플로어 매니저들도 르카키라고 봐야 하나? 기회가 되면 나중에 잔느에게 물어봐야겠다.",
+      "new_zh": "- 不屬於漆黑派也不屬於丹紅派，在百貨公司裡遊蕩……格格不入的顧客們。\n- 和漆黑派或丹紅派不同，他們似乎不是擁有共同目標或歸屬感的集團。\n- 他們隨著百貨公司的潮流行動。賺取眼球、消費、追隨流行。說不定是最忠於百貨公司目的的集團。\n- 樓層經理們也該算是卡其派嗎？有機會的話，之後得問問簡。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "id",
+      "ptr": "/dataList/3/id",
+      "kind": "new",
+      "new_kr": "DanteNoteDetail_190",
+      "new_zh": "DanteNoteDetail_190",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "title",
+      "ptr": "/dataList/3/title",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "desc",
+      "ptr": "/dataList/3/desc",
+      "kind": "new",
+      "new_kr": "- 소속을 숨긴 채 백화점을 붕괴시키려는 세력.\n- 황금가죽, 황금송진에서 새어 나오는 목소리를 따른다.\n- 르네앙의 거인은 크로머… 였다. 칼프 마을에서 만난 크로머의 언니.\n- 다른 르네앙과는 달리, 크로머는 딱히 햇빛을 따르는 건 아닌 것 같기도 하고…\n- 신부와 전투를 치르고 나온 뒤 이들이 백화점을 점거했다.\n- 아, 5층은 성장한 뿌이와 르루주가 차지했으니 전부는 아닐지도…",
+      "new_zh": "- 隱藏所屬，試圖讓百貨公司崩塌的勢力。\n- 遵從從黃金皮革、黃金松脂中流洩而出的聲音。\n- 虛無派的巨人是……克羅默。是我們在卡爾夫村遇見的那個克羅默的姊姊。\n- 和其他虛無派不同，克羅默似乎也不是特別在追隨陽光……\n- 我們與牧師交戰後出來時，他們佔領了百貨公司。\n- 啊，5樓被長大的普依和丹紅派佔據了，所以也許不是全部……",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "id",
+      "ptr": "/dataList/4/id",
+      "kind": "new",
+      "new_kr": "DanteNoteDetail_191",
+      "new_zh": "DanteNoteDetail_191",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "title",
+      "ptr": "/dataList/4/title",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "desc",
+      "ptr": "/dataList/4/desc",
+      "kind": "new",
+      "new_kr": "- 재고정리’ 라고 불리는 초기화로 정기적으로 백화점을 정리한다. 경험 통조림 원료의 생산량과 관련이 있다는 것 같다.\n- 시간을 되돌리는 것처럼 보이지만 기억소거에 가깝다는 것 같다. 그러는 편이 에너지 소모도 적고 경제적이라고 잔느가 덧붙이기도 했다.\n- 대부분의 문제는 에너지 탓인 것 같네…\n- 뫼르소의 어머니가 사망한 뒤로 완전 초기화는 불가능하고, 특정 시점까지만 가능하다고 한다.\n- 시지프 백화점 내부의 시간과 바깥의 시간은 다르게 흐르는 것 같다. 밖으로 나와보니 겨우… 아니, 어느새 3개월이 흘러있었다. \n- 현실에서는 수많은 캡슐로 가득한 거대한 탑의 모습이다. 실제로 시지프 탑이라고 불리기도 하고.\n- 시지프 탑의 내부에는 수많은, 아니 3억 명의 사람들이 캡슐에 담겨져 있었다. 뫼르소도 아마 저 캡슐 중 하나에 들어있었겠지.",
+      "new_zh": "- 以名為「庫存清理」的初始化，定期整理百貨公司。似乎與經驗罐頭原料的產量有關。\n- 看起來像是讓時間倒流，但似乎更接近記憶消除。簡還補充說，這樣能源消耗較少，也比較經濟。\n- 大部分的問題似乎都出在能源上呢……\n- 據說自從莫梭的母親過世後，就無法完全初始化，只能回到特定的時間點。\n- 薛西弗斯百貨公司內部和外面的時間流動似乎不同。出來一看，才……不，不知不覺間已經過了3個月。\n- 現實中是一座塞滿無數膠囊的巨大高塔。實際上也被稱為薛西弗斯塔。\n- 薛西弗斯塔的內部有無數的人，不，是3億人被裝在膠囊裡。莫梭大概也曾待在那些膠囊之一吧。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "id",
+      "ptr": "/dataList/5/id",
+      "kind": "new",
+      "new_kr": "DanteNoteDetail_192",
+      "new_zh": "DanteNoteDetail_192",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "title",
+      "ptr": "/dataList/5/title",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "desc",
+      "ptr": "/dataList/5/desc",
+      "kind": "new",
+      "new_kr": "- 시지프 시스템의 관리자를 N사에서는 거인이라고 부른다. 잔느의 말에 따르면 이곳을 지탱하기 때문에 거인이라는 것 같은데… 거대한 백화점을 짊어지고 있다는 의미인가?\n- 거인은 자원 혹은 시스템의 일부로 취급되는 것 같다.\n- 뫼르소의 혐의도 살인죄가 아닌 ‘중대한 재물 손괴’ 인 것을 보면….\n- 뫼르소의 어머니가 커피로 뫼르소를 훈련했던 것처럼, 거인의 능력도 훈련이나 연습으로 계속 성장 시켜야 하는 걸까? 물론 애초에 구토감을 느낄 수 있어야 의미가 있겠지만.",
+      "new_zh": "- 在N公司，薛西弗斯系統的管理者被稱為巨人。據簡所說，因為他們支撐著這個地方，所以叫做巨人……意思是扛著這座巨大的百貨公司嗎？\n- 巨人似乎被當作資源，或是系統的一部分。\n- 從莫梭的罪名也不是殺人罪，而是「重大財物毀損」來看……\n- 就像莫梭的母親用咖啡訓練莫梭那樣，巨人的能力也必須透過訓練或練習持續成長嗎？當然，前提是得先感受得到噁心感才有意義吧。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "id",
+      "ptr": "/dataList/6/id",
+      "kind": "new",
+      "new_kr": "DanteNoteDetail_193",
+      "new_zh": "DanteNoteDetail_193",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "title",
+      "ptr": "/dataList/6/title",
+      "kind": "new",
+      "new_kr": "",
+      "new_zh": "",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNoteDetail_15.json",
+      "field": "desc",
+      "ptr": "/dataList/6/desc",
+      "kind": "new",
+      "new_kr": "- 시지프 백화점이라는, 원래 세계와는 다른 곳에서도 황금가지는 쓸 수 있었다.\n- 거인을 대신해 황금가지를 꽂아 놨지만 원래 기능까지 돌아오지 않은 것으로 볼 때, 인간을 완벽히 대신하지는 못하는 걸까? 아니면… 대신하지 않았던 걸까.\n- 워더링하이츠에서는 다른 거울 세계의 인격을 불러오는 데 쓰이기도 했었지. 이번에는 그 매개체가 아니라 인간 하나를 대리하는 형태로 활용했었고… 그렇다면 혹시…\n- 아니다. 아직은 억측이라는 생각이 든다. 다른 예시가 하나쯤 더 생긴다면… 생각해 볼 여지가 있을 것 같다.",
+      "new_zh": "- 即使在薛西弗斯百貨公司這個與原本世界不同的地方，金枝也能使用。\n- 我們把金枝插上去代替巨人，卻沒能恢復原本的功能，這表示它無法完全取代人類嗎？還是說……它並沒有取代。\n- 在咆哮山莊時，它也曾被用來召喚其他鏡像世界的人格。這次則不是作為那種媒介，而是以代替一個人的形式被運用……這樣的話，難道……\n- 不。現在還只是臆測。如果再多一個例子……或許就有思考的餘地了。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNote_15.json",
+      "field": "id",
+      "ptr": "/dataList/0/id",
+      "kind": "new",
+      "new_kr": "LeNoir",
+      "new_zh": "LeNoir",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNote_15.json",
+      "field": "content",
+      "ptr": "/dataList/0/content",
+      "kind": "new",
+      "new_kr": "르누아르",
+      "new_zh": "漆黑派",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNote_15.json",
+      "field": "id",
+      "ptr": "/dataList/1/id",
+      "kind": "new",
+      "new_kr": "LeRouge",
+      "new_zh": "LeRouge",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNote_15.json",
+      "field": "content",
+      "ptr": "/dataList/1/content",
+      "kind": "new",
+      "new_kr": "르루주",
+      "new_zh": "丹紅派",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNote_15.json",
+      "field": "id",
+      "ptr": "/dataList/2/id",
+      "kind": "new",
+      "new_kr": "LeKhaki",
+      "new_zh": "LeKhaki",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNote_15.json",
+      "field": "content",
+      "ptr": "/dataList/2/content",
+      "kind": "new",
+      "new_kr": "르카키",
+      "new_zh": "卡其派",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNote_15.json",
+      "field": "id",
+      "ptr": "/dataList/3/id",
+      "kind": "new",
+      "new_kr": "LeNeant",
+      "new_zh": "LeNeant",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "StoryTheaterDanteNote_15.json",
+      "field": "content",
+      "ptr": "/dataList/3/content",
+      "kind": "new",
+      "new_kr": "르네앙",
+      "new_zh": "虛無派",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "TutorialMainUIText.json",
+      "field": "id",
+      "ptr": "/dataList/1497/id",
+      "kind": "new",
+      "new_kr": "TutoBossraid_P7_D2",
+      "new_zh": "TutoBossraid_P7_D2",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "TutorialMainUIText.json",
+      "field": "content",
+      "ptr": "/dataList/1497/content",
+      "kind": "new",
+      "new_kr": "편성 하나당 각 전투에 정해진 턴 수 만큼 전투를 진행할 수 있습니다.",
+      "new_zh": "每組編隊可在各場戰鬥規定的回合數內進行戰鬥。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "TutorialMainUIText.json",
+      "field": "id",
+      "ptr": "/dataList/1498/id",
+      "kind": "new",
+      "new_kr": "TutoBossraid_P8_D2",
+      "new_zh": "TutoBossraid_P8_D2",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "TutorialMainUIText.json",
+      "field": "content",
+      "ptr": "/dataList/1498/content",
+      "kind": "new",
+      "new_kr": "전투 진행 중 정해진 턴 수가 넘거나 전투 종료를 선택하면 보스의 페이즈와 체력 상태, 남은 E.G.O 자원이 저장되고 다음 편성으로 이어서 진행할 수 있습니다.",
+      "new_zh": "戰鬥進行中超過規定的回合數或選擇戰鬥結束時，BOSS的階段與體力狀態、剩餘的罪孽碎片將被保存，並可由下一組編隊接續進行。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "UnlockCode-1.json",
+      "field": "openCondition",
+      "ptr": "/dataList/46/openCondition",
+      "kind": "new",
+      "new_kr": "절차탁춘 BokGak 클리어",
+      "new_zh": "通關切磋琢春 BokGak",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "UnlockCode-1.json",
+      "field": "openConditionNumber",
+      "ptr": "/dataList/46/openConditionNumber",
+      "kind": "new",
+      "new_kr": "8.5-12 Hard 클리어",
+      "new_zh": "通關8.5-12 Hard",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "UnlockCode-1.json",
+      "field": "relatedChapterText",
+      "ptr": "/dataList/46/relatedChapterText",
+      "kind": "new",
+      "new_kr": "절차탁춘 BokGak",
+      "new_zh": "切磋琢春 BokGak",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "UnlockCode-1.json",
+      "field": "openCondition",
+      "ptr": "/dataList/47/openCondition",
+      "kind": "new",
+      "new_kr": "사영전투][투전영사 - 절차탁춘 BokGak Normal 난이도 클리어",
+      "new_zh": "以Normal難度通關映射戰鬥][鬥戰射映 - 切磋琢春 BokGak",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "UnlockCode-1.json",
+      "field": "openCondition",
+      "ptr": "/dataList/48/openCondition",
+      "kind": "new",
+      "new_kr": "사영전투][투전영사 - 절차탁춘 BokGak Hard 난이도 클리어",
+      "new_zh": "以Hard難度通關映射戰鬥][鬥戰射映 - 切磋琢春 BokGak",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    }
+  ],
+  "causes_version": 1
+}

@@ -30,7 +30,7 @@
     {
       "id": 148504,
       "name": "完美保存",
-      "desc": "本場戰鬥中，自身每累計消耗10回 [ChargeNoir]，\n則使自身獲得1級 [ChargeNoir] 強度\n\n回合開始時，若自身的 [ChargeNoir] 強度低於3級且 [ChargeNoir] 回數低於10回，\n則使自身的 [ChargeNoir] 回數增加5回\n\n[ChargeNoir] 的「回合結束時回數減少1回」效果不會觸發",
+      "desc": "本場戰鬥中，自身每累計消耗10回 [ChargeNoir]，\n則使自身獲得1級 [ChargeNoir] 強度\n\n[ChargeNoir] 的「回合結束時回數減少1回」效果不會觸發",
       "flavor": "就薛西弗斯系統而言，這份保存被完美地保存著。",
       "summary": "累計消耗 [ChargeNoir] 回數時，獲得 [ChargeNoir] 強度\n[ChargeNoir] 回數不會在回合結束時減少"
     },

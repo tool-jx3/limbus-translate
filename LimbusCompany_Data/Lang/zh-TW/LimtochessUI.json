@@ -4637,32 +4637,12 @@
       "content": "E.G.O異想解析"
     },
     {
-      "id": "limtochess_egogrowth_desc",
-      "content": "選擇已裝備的E.G.O，使用E.G.O通用碎片提升異想解析階段。提升的階段僅在本次構築中保留。"
-    },
-    {
       "id": "limtochess_egogrowth_slot_change",
       "content": "異想解析{0}階段 ▶ {1}階段"
     },
     {
       "id": "limtochess_egogrowth_slot_max",
       "content": "異想解析{0}階段（最高階段）"
-    },
-    {
-      "id": "limtochess_egogrowth_slot_cost",
-      "content": "需要{0}個E.G.O通用碎片"
-    },
-    {
-      "id": "limtochess_egogrowth_slot_cost_short",
-      "content": "需要{0}個E.G.O通用碎片（不足）"
-    },
-    {
-      "id": "limtochess_egogrowth_notice_max",
-      "content": "已經是最高階段。"
-    },
-    {
-      "id": "limtochess_egogrowth_notice_short",
-      "content": "E.G.O通用碎片不足。"
     },
     {
       "id": "limtochess_egogrowth_confirm",
@@ -4805,10 +4785,6 @@
       "content": "+"
     },
     {
-      "id": "limtochess_egogrowth_desc_stored",
-      "content": "選擇已裝備或保管中的E.G.O，使用E.G.O通用碎片提升異想解析階段。保管中的E.G.O會在招募該罪人時，以提升後的階段裝備。提升的階段僅在本次構築中保留。"
-    },
-    {
       "id": "limtochess_egogrowth_slot_stored",
       "content": "{0}、保管中"
     },
@@ -4913,14 +4889,6 @@
       "content": "請選擇要進行E.G.O異想解析的罪人。"
     },
     {
-      "id": "limtochess_egogrowth_back",
-      "content": "前往選擇罪人"
-    },
-    {
-      "id": "limtochess_egogrowth_sinner_head",
-      "content": "進行{0}的E.G.O異想解析。"
-    },
-    {
       "id": "limtochess_egogrowth_cancel",
       "content": "取消"
     },
@@ -4929,12 +4897,24 @@
       "content": "確認"
     },
     {
-      "id": "limtochess_egogrowth_current_deck",
-      "content": "確認目前編隊"
-    },
-    {
       "id": "limtochess_sideview_focus_badge",
       "content": "焦點：{0}"
+    },
+    {
+      "id": "limtochess_final_ego_generic_shards",
+      "content": "E.G.O通用碎片數量"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_short",
+      "content": "E.G.O通用碎片不足。"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_max",
+      "content": "所有E.G.O都已經是最高階段。"
+    },
+    {
+      "id": "limtochess_notice_ego_tier_up",
+      "content": "{0}的E.G.O異想解析階段已從{1}階段提升至{2}階段。"
     }
   ]
 }
