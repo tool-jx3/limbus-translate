@@ -1,5 +1,5 @@
 {
-  "raw_tag": "raw-20261210",
+  "raw_tag": "raw-20261217",
   "fields": [
     "name",
     "abName",
@@ -1196,6 +1196,25 @@
       ]
     },
     {
+      "kr": "2호선 - 종착역",
+      "variants": [
+        {
+          "jp": "2号線 - 終着駅",
+          "en": "Line 2 - Terminus",
+          "renderings": [
+            {
+              "zh": "2號線 - 終點站",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "MirrorDungeonTheme-1.json|/dataList/126/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "2호선 : 뫼비우스",
       "variants": [
         {
@@ -2274,6 +2293,63 @@
       ]
     },
     {
+      "kr": "6호선 - 애증",
+      "variants": [
+        {
+          "jp": "6号線 - 愛憎",
+          "en": "Line 6 - Affection and Resentment",
+          "renderings": [
+            {
+              "zh": "6號線 - 愛憎",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "MirrorDungeonTheme-1.json|/dataList/125/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "6호선 - 염오",
+      "variants": [
+        {
+          "jp": "6号線 - 染汚",
+          "en": "Line 6 - Tarnishing",
+          "renderings": [
+            {
+              "zh": "6號線 - 染汙",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "MirrorDungeonTheme-1.json|/dataList/123/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "6호선 - 회상",
+      "variants": [
+        {
+          "jp": "6号線 - 回想",
+          "en": "Line 6 - Recollection",
+          "renderings": [
+            {
+              "zh": "6號線 - 回想",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "MirrorDungeonTheme-1.json|/dataList/124/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "6호선 : Maru no Uchi no Sanzu no Kawa",
       "variants": [
         {
@@ -2604,6 +2680,196 @@
           ],
           "examples": [
             "SkillTag.json|/dataList/43/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<color=#7d7d7d><s>가씨 가문</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#7d7d7d><s>ジア家</s></color>",
+          "en": "<color=#7d7d7d><s>Jia Family</s></color>",
+          "renderings": [
+            {
+              "zh": "賈氏家族",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/58/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<color=#7d7d7d><s>거미집</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#7d7d7d><s>蜘蛛の巣</s></color>",
+          "en": "<color=#7d7d7d><s>The House of Spiders</s></color>",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/77/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<color=#7d7d7d><s>동부십검</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#7d7d7d><s>東部十剣</s></color>",
+          "en": "<color=#7d7d7d><s>Ten Blades of the East</s></color>",
+          "renderings": [
+            {
+              "zh": "東部十劍",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/85/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<color=#7d7d7d><s>보필하는 자</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#7d7d7d><s>輔弼する者</s></color>",
+          "en": "<color=#7d7d7d><s>Those Who Attend</s></color>",
+          "renderings": [
+            {
+              "zh": "輔佐者",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/91/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<color=#7d7d7d><s>손가락</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#7d7d7d><s>指</s></color>",
+          "en": "<color=#7d7d7d><s>Fingers</s></color>",
+          "renderings": [
+            {
+              "zh": "手指",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/75/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<color=#7d7d7d><s>중지</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#7d7d7d><s>中指</s></color>",
+          "en": "<color=#7d7d7d><s>The Middle</s></color>",
+          "renderings": [
+            {
+              "zh": "中指",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/76/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<color=#7d7d7d><s>지혜성</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#7d7d7d><s>地慧星</s></color>",
+          "en": "<color=#7d7d7d><s>Dihui Star</s></color>",
+          "renderings": [
+            {
+              "zh": "地慧星",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/80/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<color=#7d7d7d><s>큰 누님</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#7d7d7d><s>長姉</s></color>",
+          "en": "<color=#7d7d7d><s>Great Sister</s></color>",
+          "renderings": [
+            {
+              "zh": "長姐",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/81/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<color=#7d7d7d><s>통치하는 자</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#7d7d7d><s>統治する者</s></color>",
+          "en": "<color=#7d7d7d><s>Those Who Govern</s></color>",
+          "renderings": [
+            {
+              "zh": "統治者",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/90/content"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "<color=#7d7d7d><s>흑수 필두</s></color>",
+      "variants": [
+        {
+          "jp": "<color=#7d7d7d><s>黒獣 筆頭</s></color>",
+          "en": "<color=#7d7d7d><s>Heishou Pack Adept</s></color>",
+          "renderings": [
+            {
+              "zh": "黑獸 筆頭",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/62/content"
           ]
         }
       ]
@@ -3505,10 +3771,11 @@
           "renderings": [
             {
               "zh": "H公司",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "ActionEvents-cultivation-re.json|/dataList/0/name",
             "UnitKeyword.json|/dataList/57/content"
           ]
         }
@@ -5556,6 +5823,25 @@
           ],
           "examples": [
             "AbnormalityGuides-mowe.json|/dataList/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "[가주 후보 이스마엘 전용 상시 효과]",
+      "variants": [
+        {
+          "jp": "[家主候補イシュメール専用 常時効果]",
+          "en": "[Always Active - Family Hierarch Candidate Ishmael Exclusive Effect]",
+          "renderings": [
+            {
+              "zh": "[家主候選人以實瑪利專用常駐效果]",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "SkillTag.json|/dataList/75/name"
           ]
         }
       ]
@@ -7739,13 +8025,13 @@
           "renderings": [
             {
               "zh": "假設成立",
-              "units": 3
+              "units": 4
             }
           ],
           "examples": [
             "Passive-a1c971.json|/dataList/21/name",
             "Passives_Abnormality-a1c9p3.json|/dataList/86/name",
-            "Passives_Abnormality_Refraction6.json|/dataList/58/name"
+            "Passives_Abnormality-mr8.json|/dataList/9/name"
           ]
         }
       ]
@@ -8225,13 +8511,13 @@
           "renderings": [
             {
               "zh": "賈惜春",
-              "units": 10
+              "units": 11
             }
           ],
           "examples": [
+            "ActionEvents-cultivation-re.json|/dataList/1/name",
             "Assist-a1c7p2.json|/dataList/0/name",
-            "Characters.json|/dataList/12/name",
-            "ScenarioModelCodes-AutoCreated.json|/dataList/309/name"
+            "Characters.json|/dataList/12/name"
           ]
         }
       ]
@@ -8396,11 +8682,12 @@
           "renderings": [
             {
               "zh": "秋之暮落",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/9/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/9/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/1/levelList/0/name"
           ]
         }
       ]
@@ -9364,6 +9651,26 @@
           "examples": [
             "Skills_Abnormality-a1c8p2.json|/dataList/19/levelList/0/name",
             "Skills_Abnormality-a1c9116.json|/dataList/7/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "각주살검[刻呪殺劍]",
+      "variants": [
+        {
+          "jp": "刻呪殺剣",
+          "en": "Cursewrit Butcherblade [刻呪殺劍]",
+          "renderings": [
+            {
+              "zh": "刻咒殺劍",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-11.json|/dataList/30/levelList/0/name",
+            "Skills_personality-11.json|/dataList/30/levelList/1/name"
           ]
         }
       ]
@@ -13692,6 +13999,25 @@
       ]
     },
     {
+      "kr": "검은 면갑",
+      "variants": [
+        {
+          "jp": "黒い面甲",
+          "en": "Black Faceguard",
+          "renderings": [
+            {
+              "zh": "黑色面甲",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_cultivation-BokGak.json|/dataList/2/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "검은 물 웅덩이",
       "variants": [
         {
@@ -14729,10 +15055,11 @@
           "renderings": [
             {
               "zh": "擊碎斬",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Skills_Abnormality-cultivation-re.json|/dataList/3/levelList/0/name",
             "Skills_Abnormality-cultivation.json|/dataList/3/levelList/0/name"
           ]
         }
@@ -17004,10 +17331,11 @@
           "renderings": [
             {
               "zh": "孤高的精氣",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Passives_Abnormality-mr8.json|/dataList/35/name",
             "Passives_Abnormality_Refraction6.json|/dataList/34/name"
           ]
         }
@@ -17241,7 +17569,7 @@
           "renderings": [
             {
               "zh": "苦難",
-              "units": 24
+              "units": 30
             }
           ],
           "examples": [
@@ -20530,13 +20858,13 @@
           "renderings": [
             {
               "zh": "觀察",
-              "units": 3
+              "units": 4
             }
           ],
           "examples": [
             "Passive-a1c971.json|/dataList/17/name",
             "Passives_Abnormality-a1c9p3.json|/dataList/82/name",
-            "Passives_Abnormality_Refraction6.json|/dataList/54/name"
+            "Passives_Abnormality-mr8.json|/dataList/5/name"
           ]
         },
         {
@@ -21422,12 +21750,13 @@
           "renderings": [
             {
               "zh": "狂化",
-              "units": 2
+              "units": 4
             }
           ],
           "examples": [
+            "BattleKeywords-cultivation-re.json|/dataList/0/name",
             "BattleKeywords-cultivation.json|/dataList/21/name",
-            "Bufs-cultivation.json|/dataList/21/name"
+            "Bufs-cultivation-re.json|/dataList/0/name"
           ]
         }
       ]
@@ -25236,10 +25565,11 @@
           "renderings": [
             {
               "zh": "折射的出口",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Passives_Abnormality-mr8.json|/dataList/36/name",
             "Passives_Abnormality_Refraction6.json|/dataList/35/name"
           ]
         }
@@ -26854,13 +27184,13 @@
           "renderings": [
             {
               "zh": "受擊之時",
-              "units": 3
+              "units": 4
             }
           ],
           "examples": [
+            "Passives_Abnormality-cultivation-re.json|/dataList/6/name",
             "Passives_Abnormality-cultivation.json|/dataList/5/name",
-            "Passives_Enemy-a1c8p1.json|/dataList/12/name",
-            "Passives_Enemy-a1c8p1.json|/dataList/17/name"
+            "Passives_Enemy-a1c8p1.json|/dataList/12/name"
           ]
         }
       ]
@@ -27880,6 +28210,25 @@
           ],
           "examples": [
             "Passives_Abnormality-a1c8p3.json|/dataList/32/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "금적금왕[擒賊擒王]",
+      "variants": [
+        {
+          "jp": "擒賊擒王",
+          "en": "To Fell Your Enemies, Slay Their King [擒賊擒王]",
+          "renderings": [
+            {
+              "zh": "擒賊擒王",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/663/name"
           ]
         }
       ]
@@ -31899,11 +32248,12 @@
           "renderings": [
             {
               "zh": "花堆",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/16/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/16/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/8/levelList/0/name"
           ]
         }
       ]
@@ -33765,10 +34115,11 @@
           "renderings": [
             {
               "zh": "遊戲結束",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Passives_Abnormality-mr8.json|/dataList/19/name",
             "Passives_Abnormality_Refraction6.json|/dataList/51/name"
           ]
         }
@@ -35517,10 +35868,11 @@
           "renderings": [
             {
               "zh": "落酒",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Skills_Abnormality-cultivation-re.json|/dataList/10/levelList/0/name",
             "Skills_Abnormality-cultivation.json|/dataList/10/levelList/0/name"
           ]
         }
@@ -35535,10 +35887,11 @@
           "renderings": [
             {
               "zh": "落醉斬",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Skills_Abnormality-cultivation-re.json|/dataList/16/levelList/0/name",
             "Skills_Abnormality-cultivation.json|/dataList/16/levelList/0/name"
           ]
         }
@@ -37234,6 +37587,46 @@
           "examples": [
             "BattleKeywords.json|/dataList/616/name",
             "Bufs.json|/dataList/700/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "낭랑[浪浪]",
+      "variants": [
+        {
+          "jp": "浪浪",
+          "en": "Unrestrained Ripples [浪浪]",
+          "renderings": [
+            {
+              "zh": "浪浪",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/657/name",
+            "Bufs.json|/dataList/741/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "낭랑검법",
+      "variants": [
+        {
+          "jp": "浪浪剣法",
+          "en": "Blade Art of Unrestrained Ripples",
+          "renderings": [
+            {
+              "zh": "浪浪劍法",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/654/name",
+            "Bufs.json|/dataList/738/name"
           ]
         }
       ]
@@ -41852,17 +42245,13 @@
           "renderings": [
             {
               "zh": "全員集合",
-              "units": 2
-            },
-            {
-              "zh": "全體集合",
-              "units": 1
+              "units": 4
             }
           ],
           "examples": [
             "Skills_Abnormality-BossRaid.json|/dataList/4/levelList/0/name",
-            "Skills_Abnormality_Mirror6.json|/dataList/46/levelList/0/name",
-            "Skills_Abnormality-a1c5p2.json|/dataList/6/levelList/0/name"
+            "Skills_Abnormality-a1c5p2.json|/dataList/6/levelList/0/name",
+            "Skills_Abnormality_Mirror6.json|/dataList/46/levelList/0/name"
           ]
         }
       ]
@@ -44912,11 +45301,12 @@
           "en": "Tarnished Body",
           "renderings": [
             {
-              "zh": "汙穢之驅",
-              "units": 1
+              "zh": "汙穢之軀",
+              "units": 2
             }
           ],
           "examples": [
+            "Passives_Abnormality-mr8.json|/dataList/26/name",
             "Passives_Abnormality_Refraction6.json|/dataList/25/name"
           ]
         }
@@ -47599,6 +47989,27 @@
       ]
     },
     {
+      "kr": "돌파[突破]",
+      "variants": [
+        {
+          "jp": "突破",
+          "en": "Breakthrough [突破]",
+          "renderings": [
+            {
+              "zh": "突破",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-03.json|/dataList/36/levelList/0/name",
+            "Skills_personality-03.json|/dataList/36/levelList/1/name",
+            "Skills_personality-03.json|/dataList/36/levelList/2/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "돌하르방",
       "variants": [
         {
@@ -47699,6 +48110,25 @@
           "examples": [
             "Enemies.json|/dataList/307/name",
             "Enemies.json|/dataList/368/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "동부",
+      "variants": [
+        {
+          "jp": "東部",
+          "en": "East",
+          "renderings": [
+            {
+              "zh": "東部",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/86/content"
           ]
         }
       ]
@@ -53330,18 +53760,6 @@
             "Personalities-x1p1c1.json|/dataList/3/name",
             "ScenarioModelCodes-AutoCreated.json|/dataList/645/name"
           ]
-        },
-        {
-          "jp": "良秀",
-          "renderings": [
-            {
-              "zh": "良秀",
-              "units": 1
-            }
-          ],
-          "examples": [
-            "Personalities.json|/dataList/201/name"
-          ]
         }
       ]
     },
@@ -56729,11 +57147,12 @@
           "renderings": [
             {
               "zh": "心之裂痕",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/17/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/17/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/9/levelList/0/name"
           ]
         }
       ]
@@ -57857,16 +58276,13 @@
           "renderings": [
             {
               "zh": "泥醉修行",
-              "units": 1
-            },
-            {
-              "zh": "爛醉修行",
-              "units": 1
+              "units": 4
             }
           ],
           "examples": [
-            "Passives_Abnormality-cultivation.json|/dataList/6/name",
-            "Passives_Enemy-a1c8p1.json|/dataList/18/name"
+            "Passives.json|/dataList/667/name",
+            "Passives_Abnormality-cultivation-re.json|/dataList/7/name",
+            "Passives_Abnormality-cultivation.json|/dataList/6/name"
           ]
         }
       ]
@@ -58073,6 +58489,25 @@
           "examples": [
             "BattleKeywords-a1c9p2.json|/dataList/39/name",
             "Bufs-a1c9p2.json|/dataList/39/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "맑은 술병",
+      "variants": [
+        {
+          "jp": "澄んだ酒瓶",
+          "en": "Bottle of Clear Wine",
+          "renderings": [
+            {
+              "zh": "清澈的酒瓶",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_cultivation-BokGak.json|/dataList/4/name"
           ]
         }
       ]
@@ -58999,11 +59434,33 @@
           "renderings": [
             {
               "zh": "葬花楔",
-              "units": 1
+              "units": 3
             }
           ],
           "examples": [
+            "BattleKeywords_Mirror8.json|/dataList/1/name",
+            "Bufs_Mirror8.json|/dataList/1/name",
             "Enemies_Refraction6.json|/dataList/17/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "매화첨-춘[埋花櫼-春]",
+      "variants": [
+        {
+          "jp": "埋花櫼 - 春",
+          "en": "Flower-burying Wedge - Spring [埋花櫼-春]",
+          "renderings": [
+            {
+              "zh": "葬花楔-春",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/649/name",
+            "Bufs.json|/dataList/733/name"
           ]
         }
       ]
@@ -60336,12 +60793,13 @@
           "renderings": [
             {
               "zh": "止不住的哭聲",
-              "units": 1,
+              "units": 2,
               "own": true
             }
           ],
           "examples": [
-            "Passives_Abnormality-a1c10p2.json|/dataList/0/name"
+            "Passives_Abnormality-a1c10p2.json|/dataList/0/name",
+            "Passives_Abnormality-mr8.json|/dataList/42/name"
           ]
         }
       ]
@@ -67195,6 +67653,27 @@
       ]
     },
     {
+      "kr": "반축[反蹴]",
+      "variants": [
+        {
+          "jp": "反蹴",
+          "en": "Reversal Kick [反蹴]",
+          "renderings": [
+            {
+              "zh": "返蹴",
+              "units": 6,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-05.json|/dataList/42/levelList/0/name",
+            "Skills_personality-05.json|/dataList/42/levelList/1/name",
+            "Skills_personality-09.json|/dataList/25/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "반항하는 르루주",
       "variants": [
         {
@@ -67812,6 +68291,26 @@
       ]
     },
     {
+      "kr": "발파각쇄[發破角碎]",
+      "variants": [
+        {
+          "jp": "発破角砕",
+          "en": "Explosive Battering Ram [發破角碎]",
+          "renderings": [
+            {
+              "zh": "發破角碎",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/473/name",
+            "Passives.json|/dataList/474/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "발해의 수확자",
       "variants": [
         {
@@ -68345,7 +68844,7 @@
           "renderings": [
             {
               "zh": "防禦機制",
-              "units": 6
+              "units": 8
             }
           ],
           "examples": [
@@ -69041,12 +69540,32 @@
           "renderings": [
             {
               "zh": "蛇毒",
-              "units": 2
+              "units": 4
             }
           ],
           "examples": [
             "BattleKeywords-cultivation.json|/dataList/22/name",
+            "BattleKeywords.json|/dataList/647/name",
             "Bufs-cultivation.json|/dataList/22/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "뱀 비늘 목도리",
+      "variants": [
+        {
+          "jp": "蛇鱗のマフラー",
+          "en": "Snakeskin Scarf",
+          "renderings": [
+            {
+              "zh": "蛇鱗圍巾",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_cultivation-BokGak.json|/dataList/3/name"
           ]
         }
       ]
@@ -69060,13 +69579,13 @@
           "renderings": [
             {
               "zh": "蛇之牙",
-              "units": 6
+              "units": 9
             }
           ],
           "examples": [
-            "Skills_personality-09.json|/dataList/23/levelList/0/name",
-            "Skills_personality-09.json|/dataList/23/levelList/1/name",
-            "Skills_personality-09.json|/dataList/23/levelList/2/name"
+            "Skills_personality-05.json|/dataList/40/levelList/0/name",
+            "Skills_personality-05.json|/dataList/40/levelList/1/name",
+            "Skills_personality-05.json|/dataList/40/levelList/2/name"
           ]
         }
       ]
@@ -71166,6 +71685,25 @@
       ]
     },
     {
+      "kr": "보필하는 자",
+      "variants": [
+        {
+          "jp": "輔弼する者",
+          "en": "Those Who Attend",
+          "renderings": [
+            {
+              "zh": "輔佐者",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/89/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "보호",
       "variants": [
         {
@@ -72091,17 +72629,18 @@
           "en": "Spring's Genesis",
           "renderings": [
             {
-              "zh": "春之誕",
-              "units": 1
+              "zh": "春之誕生",
+              "units": 2
             },
             {
-              "zh": "春之誕生",
+              "zh": "春之誕",
               "units": 1
             }
           ],
           "examples": [
-            "Passives.json|/dataList/523/name",
-            "Skills_Abnormality-a1c10p2.json|/dataList/8/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/8/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/0/levelList/0/name",
+            "Passives.json|/dataList/523/name"
           ]
         }
       ]
@@ -72533,7 +73072,7 @@
           "en": "Spirit Talisman School - Deathrite Doll",
           "renderings": [
             {
-              "zh": "符靈術 - 詛咒人偶",
+              "zh": "符靈術 - 咒殺人偶",
               "units": 2
             }
           ],
@@ -72997,10 +73536,11 @@
           "renderings": [
             {
               "zh": "損壞之鱗",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Passives_Abnormality-mr8.json|/dataList/28/name",
             "Passives_Abnormality_Refraction6.json|/dataList/27/name"
           ]
         }
@@ -73549,7 +74089,7 @@
           "renderings": [
             {
               "zh": "不適應",
-              "units": 6
+              "units": 8
             }
           ],
           "examples": [
@@ -74552,10 +75092,11 @@
           "renderings": [
             {
               "zh": "曾飄揚著粉色花瓣的異想體之卵",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "EGOgift_MirrorDungeon_8.json|/dataList/16/name",
             "RPGSystem/rpg-loc-item-common-a1c10p2.json|/dataList/1/displayName"
           ]
         }
@@ -74577,6 +75118,26 @@
             "BattleKeywords.json|/dataList/50/name",
             "BattleKeywords.json|/dataList/52/name",
             "Bufs.json|/dataList/55/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "분홍빛 꽃의 잔향",
+      "variants": [
+        {
+          "jp": "桃色の花の残香",
+          "en": "Faint Aroma of the Pink Bouquet",
+          "renderings": [
+            {
+              "zh": "粉紅色花朵的餘香",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords_Mirror8.json|/dataList/4/name",
+            "Bufs_Mirror8.json|/dataList/4/name"
           ]
         }
       ]
@@ -76227,6 +76788,25 @@
       ]
     },
     {
+      "kr": "붉은 부채",
+      "variants": [
+        {
+          "jp": "赤い扇",
+          "en": "Crimson Fan",
+          "renderings": [
+            {
+              "zh": "紅扇",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_cultivation-BokGak.json|/dataList/1/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "붉은 색술",
       "variants": [
         {
@@ -77067,6 +77647,25 @@
       ]
     },
     {
+      "kr": "블랙 컨슈머",
+      "variants": [
+        {
+          "jp": "カスハラ客",
+          "en": "Difficult Customers",
+          "renderings": [
+            {
+              "zh": "奧客",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "MirrorDungeonTheme-1.json|/dataList/127/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "블러드슈팅!!",
       "variants": [
         {
@@ -77472,6 +78071,25 @@
           ],
           "examples": [
             "Passives_Enemy-x1p1c1.json|/dataList/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "비어있는 검좌대",
+      "variants": [
+        {
+          "jp": "空いた剣台",
+          "en": "Unladen Katanakake",
+          "renderings": [
+            {
+              "zh": "空著的刀架",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_MirrorDungeon_8.json|/dataList/14/name"
           ]
         }
       ]
@@ -80541,6 +81159,27 @@
       ]
     },
     {
+      "kr": "사모[巳募]",
+      "variants": [
+        {
+          "jp": "巳募",
+          "en": "Serpent Summons [巳募]",
+          "renderings": [
+            {
+              "zh": "巳募",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-05.json|/dataList/39/levelList/0/name",
+            "Skills_personality-05.json|/dataList/39/levelList/1/name",
+            "Skills_personality-05.json|/dataList/39/levelList/2/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "사미윤의 힘이 되어주셔요!",
       "variants": [
         {
@@ -80779,6 +81418,27 @@
           ],
           "examples": [
             "Passives.json|/dataList/23/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "사섬[巳閃]",
+      "variants": [
+        {
+          "jp": "巳閃",
+          "en": "Serpent Glint [巳閃]",
+          "renderings": [
+            {
+              "zh": "巳閃",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-09.json|/dataList/22/levelList/0/name",
+            "Skills_personality-09.json|/dataList/22/levelList/1/name",
+            "Skills_personality-09.json|/dataList/22/levelList/2/name"
           ]
         }
       ]
@@ -81158,13 +81818,13 @@
           "renderings": [
             {
               "zh": "映射戰鬥",
-              "units": 4
+              "units": 6
             }
           ],
           "examples": [
             "Passives-BossRaid.json|/dataList/16/name",
             "Passives-BossRaid.json|/dataList/22/name",
-            "Passives_Abnormality-twth.json|/dataList/14/name"
+            "Passives-BossRaid.json|/dataList/37/name"
           ]
         }
       ]
@@ -85646,6 +86306,26 @@
       ]
     },
     {
+      "kr": "선봉주파[先鋒走破]",
+      "variants": [
+        {
+          "jp": "先鋒走破",
+          "en": "Cavalry's Vanguard Charge",
+          "renderings": [
+            {
+              "zh": "衝鋒陷陣",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-01.json|/dataList/38/levelList/0/name",
+            "Skills_personality-01.json|/dataList/38/levelList/1/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "선불 시간 영수증",
       "variants": [
         {
@@ -87030,6 +87710,25 @@
       ]
     },
     {
+      "kr": "세븐 협회 뱃지",
+      "variants": [
+        {
+          "jp": "セブン協会のバッジ",
+          "en": "Seven Association Badge",
+          "renderings": [
+            {
+              "zh": "Seven協會徽章",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_cultivation-BokGak.json|/dataList/5/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "세븐 협회의 티타임",
       "variants": [
         {
@@ -88212,11 +88911,12 @@
           "renderings": [
             {
               "zh": "贖罪的月桂冠",
-              "units": 2
+              "units": 4
             }
           ],
           "examples": [
             "BattleKeywords-a1c10p2.json|/dataList/7/name",
+            "BattleKeywords_Mirror8.json|/dataList/5/name",
             "Bufs-a1c10p2.json|/dataList/7/name"
           ]
         }
@@ -89503,6 +90203,27 @@
       ]
     },
     {
+      "kr": "순보[瞬步]",
+      "variants": [
+        {
+          "jp": "瞬歩",
+          "en": "Blinkstep [瞬步]",
+          "renderings": [
+            {
+              "zh": "瞬步",
+              "units": 9,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-02.json|/dataList/25/levelList/0/name",
+            "Skills_personality-02.json|/dataList/25/levelList/1/name",
+            "Skills_personality-02.json|/dataList/25/levelList/2/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "순수",
       "variants": [
         {
@@ -89641,11 +90362,32 @@
           "renderings": [
             {
               "zh": "巡迴",
-              "units": 1
+              "units": 3
             }
           ],
           "examples": [
-            "Bufs.json|/dataList/263/name"
+            "BattleKeywords_Mirror8.json|/dataList/3/name",
+            "Bufs.json|/dataList/263/name",
+            "Bufs_Mirror8.json|/dataList/3/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "순환식무작위보상장치",
+      "variants": [
+        {
+          "jp": "循環式無作為報酬装置",
+          "en": "RandomizedCyclicalRewardApparatus",
+          "renderings": [
+            {
+              "zh": "循環式隨機獎勵裝置",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_MirrorDungeon_8.json|/dataList/15/name"
           ]
         }
       ]
@@ -89792,10 +90534,11 @@
           "renderings": [
             {
               "zh": "開始鬼抓人囉",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Passives_Abnormality-mr8.json|/dataList/17/name",
             "Passives_Abnormality_Refraction6.json|/dataList/49/name"
           ]
         }
@@ -90131,6 +90874,25 @@
           ],
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/166/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "스승",
+      "variants": [
+        {
+          "jp": "師匠",
+          "en": "Teacher",
+          "renderings": [
+            {
+              "zh": "師父",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/87/content"
           ]
         }
       ]
@@ -91852,7 +92614,7 @@
           "renderings": [
             {
               "zh": "永生花",
-              "units": 3
+              "units": 4
             }
           ],
           "examples": [
@@ -99736,6 +100498,25 @@
       ]
     },
     {
+      "kr": "아동용 가위",
+      "variants": [
+        {
+          "jp": "子供用のハサミ",
+          "en": "Safety Scissors",
+          "renderings": [
+            {
+              "zh": "兒童用剪刀",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_MirrorDungeon_8.json|/dataList/13/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "아라야",
       "variants": [
         {
@@ -101752,6 +102533,25 @@
       ]
     },
     {
+      "kr": "암림출아[暗林出牙]",
+      "variants": [
+        {
+          "jp": "暗林出牙",
+          "en": "Past the Penumbra, a Fang Slithers into View [暗林出牙]",
+          "renderings": [
+            {
+              "zh": "暗林出牙",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/662/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "암수",
       "variants": [
         {
@@ -102726,10 +103526,11 @@
           "renderings": [
             {
               "zh": "喜歡的布偶",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Passives_Abnormality-mr8.json|/dataList/20/name",
             "Passives_Abnormality_Refraction6.json|/dataList/52/name"
           ]
         }
@@ -105655,13 +106456,13 @@
           "renderings": [
             {
               "zh": "被抑制的力量",
-              "units": 3
+              "units": 4
             }
           ],
           "examples": [
             "BattleKeywords_Refraction6.json|/dataList/27/name",
             "Bufs_Refraction6.json|/dataList/27/name",
-            "Passives_Abnormality_Refraction6.json|/dataList/72/name"
+            "Passives_Abnormality-mr8.json|/dataList/21/name"
           ]
         }
       ]
@@ -106560,13 +107361,13 @@
           "renderings": [
             {
               "zh": "簡陋的防禦機制",
-              "units": 3
+              "units": 4
             }
           ],
           "examples": [
             "Passive-a1c971.json|/dataList/23/name",
             "Passives_Abnormality-a1c9p3.json|/dataList/88/name",
-            "Passives_Abnormality_Refraction6.json|/dataList/60/name"
+            "Passives_Abnormality-mr8.json|/dataList/11/name"
           ]
         }
       ]
@@ -106598,12 +107399,13 @@
           "renderings": [
             {
               "zh": "糾結的黑線",
-              "units": 1,
+              "units": 2,
               "own": true
             }
           ],
           "examples": [
-            "Passives_Abnormality-a1c10p2.json|/dataList/1/name"
+            "Passives_Abnormality-a1c10p2.json|/dataList/1/name",
+            "Passives_Abnormality-mr8.json|/dataList/43/name"
           ]
         }
       ]
@@ -107612,12 +108414,32 @@
           "renderings": [
             {
               "zh": "逆鱗",
-              "units": 2
+              "units": 4
             }
           ],
           "examples": [
-            "Enemies_Refraction6.json|/dataList/14/name",
-            "Enemies_Refraction6.json|/dataList/18/name"
+            "BattleKeywords_Mirror8.json|/dataList/2/name",
+            "Bufs_Mirror8.json|/dataList/2/name",
+            "Enemies_Refraction6.json|/dataList/14/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "역린: 매화첨",
+      "variants": [
+        {
+          "jp": "逆鱗：埋花櫼",
+          "en": "Inverted Scale: Flower-burying Wedge",
+          "renderings": [
+            {
+              "zh": "逆鱗：葬花楔",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_MirrorDungeon_8.json|/dataList/12/name"
           ]
         }
       ]
@@ -110331,12 +111153,13 @@
           "renderings": [
             {
               "zh": "回到古老之海",
-              "units": 1,
+              "units": 2,
               "own": true
             }
           ],
           "examples": [
-            "Passives_Abnormality-a1c10p2.json|/dataList/2/name"
+            "Passives_Abnormality-a1c10p2.json|/dataList/2/name",
+            "Passives_Abnormality-mr8.json|/dataList/44/name"
           ]
         }
       ]
@@ -110611,6 +111434,25 @@
             "Skills_Abnormality-exme.json|/dataList/0/levelList/0/name",
             "Skills_personality-06.json|/dataList/47/levelList/0/name",
             "Skills_personality-06.json|/dataList/47/levelList/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오래되어 독한 탁주에… 맑은 정수가 떠오를 터.",
+      "variants": [
+        {
+          "jp": "古うてきつい濁酒に…澄んだ真髄が浮かぶんじゃろう。",
+          "en": "The unsieved dregs of old, cloudy wine will settle... and the clear, crisp waters shall spring forth.",
+          "renderings": [
+            {
+              "zh": "陳年烈濁酒中……將浮現清澈的精髓。",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/665/name"
           ]
         }
       ]
@@ -111592,6 +112434,87 @@
       ]
     },
     {
+      "kr": "오혈루",
+      "variants": [
+        {
+          "jp": "汚血涙",
+          "en": "Tarnished Bloodtears",
+          "renderings": [
+            {
+              "zh": "汙血淚",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/648/name",
+            "Bufs.json|/dataList/732/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오혈읍루",
+      "variants": [
+        {
+          "jp": "汚血泣涙",
+          "en": "Tears of the Tarnished Blood",
+          "renderings": [
+            {
+              "zh": "汙血泣淚",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "SynergyKeyword.json|/dataList/2/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오혈읍루 - 시[汚血泣淚 - 始]",
+      "variants": [
+        {
+          "jp": "汚血泣涙 - 始",
+          "en": "Tears of the Tarnished Blood - Inception [汚血泣淚 - 始]",
+          "renderings": [
+            {
+              "zh": "汙血泣淚 - 始",
+              "units": 6,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_Ego_Personality-06.json|/dataList/10/levelList/0/name",
+            "Skills_Ego_Personality-06.json|/dataList/10/levelList/1/name",
+            "Skills_Ego_Personality-06.json|/dataList/10/levelList/2/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오혈읍루 - 종[汚血泣淚 - 終]",
+      "variants": [
+        {
+          "jp": "汚血泣涙 - 終",
+          "en": "Tears of the Tarnished Blood - The End [汚血泣淚 - 終]",
+          "renderings": [
+            {
+              "zh": "汙血泣淚 - 終",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_Ego_Personality-06.json|/dataList/9/levelList/0/name",
+            "Skills_Ego_Personality-06.json|/dataList/9/levelList/1/name",
+            "Skills_Ego_Personality-06.json|/dataList/9/levelList/2/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "오혈읍루 [汚血泣淚]",
       "variants": [
         {
@@ -111607,6 +112530,27 @@
             "Egos.json|/dataList/117/name",
             "Egos.json|/dataList/93/name",
             "Egos.json|/dataList/94/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오혈읍루[汚血泣淚]",
+      "variants": [
+        {
+          "jp": "汚血泣涙",
+          "en": "Tears of the Tarnished Blood [汚血泣淚]",
+          "renderings": [
+            {
+              "zh": "汙血泣淚",
+              "units": 12,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_Ego_Personality-08.json|/dataList/12/levelList/0/name",
+            "Skills_Ego_Personality-08.json|/dataList/12/levelList/1/name",
+            "Skills_Ego_Personality-08.json|/dataList/12/levelList/2/name"
           ]
         }
       ]
@@ -113382,6 +114326,25 @@
       ]
     },
     {
+      "kr": "용 문양 놀이패",
+      "variants": [
+        {
+          "jp": "龍模様の遊戯牌",
+          "en": "Dragon-Motif Playing Tiles",
+          "renderings": [
+            {
+              "zh": "龍紋遊戲牌",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_cultivation-BokGak.json|/dataList/0/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "용감한 모험가",
       "variants": [
         {
@@ -113445,10 +114408,12 @@
           "renderings": [
             {
               "zh": "龍淚成濤",
-              "units": 1
+              "units": 3
             }
           ],
           "examples": [
+            "Passive_Ego.json|/dataList/129/name",
+            "Passive_Ego.json|/dataList/130/name",
             "Skills_Abnormality_Refraction6.json|/dataList/36/levelList/0/name"
           ]
         }
@@ -113463,10 +114428,11 @@
           "renderings": [
             {
               "zh": "龍脈",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Passives_Abnormality-mr8.json|/dataList/32/name",
             "Passives_Abnormality_Refraction6.json|/dataList/31/name"
           ]
         }
@@ -113537,10 +114503,11 @@
           "renderings": [
             {
               "zh": "龍鱗",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Passives_Abnormality-mr8.json|/dataList/24/name",
             "Passives_Abnormality_Refraction6.json|/dataList/23/name"
           ]
         }
@@ -113560,6 +114527,26 @@
           ],
           "examples": [
             "Skills_Abnormality_Refraction6.json|/dataList/28/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "용취[龍取]",
+      "variants": [
+        {
+          "jp": "龍取",
+          "en": "Dragon's Claim [龍取]",
+          "renderings": [
+            {
+              "zh": "龍取",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/650/name",
+            "Bufs.json|/dataList/734/name"
           ]
         }
       ]
@@ -118600,6 +119587,19 @@
           "examples": [
             "Skills_Enemy-cultivation.json|/dataList/6/levelList/0/name"
           ]
+        },
+        {
+          "jp": "陰撃貫巳",
+          "en": "Serpent's Shadowed Puncture (陰擊貫蛇)",
+          "renderings": [
+            {
+              "zh": "陰擊貫蛇",
+              "units": 1
+            }
+          ],
+          "examples": [
+            "Skills_Abnormality-BossRaid.json|/dataList/53/levelList/0/name"
+          ]
         }
       ]
     },
@@ -118617,6 +119617,27 @@
           ],
           "examples": [
             "RPGSystem/rpg-loc-item-common-a1c10p1.json|/dataList/72/displayName"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "읍루[泣淚]",
+      "variants": [
+        {
+          "jp": "泣涙",
+          "en": "Crying Tears [泣淚]",
+          "renderings": [
+            {
+              "zh": "泣淚",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passive_Ego.json|/dataList/128/name",
+            "Passive_Ego.json|/dataList/97/name",
+            "Passive_Ego.json|/dataList/98/name"
           ]
         }
       ]
@@ -118648,7 +119669,7 @@
           "renderings": [
             {
               "zh": "應龍",
-              "units": 16
+              "units": 22
             }
           ],
           "examples": [
@@ -121664,10 +122685,11 @@
           "renderings": [
             {
               "zh": "咽道酒",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Skills_Abnormality-cultivation-re.json|/dataList/9/levelList/0/name",
             "Skills_Abnormality-cultivation.json|/dataList/9/levelList/0/name"
           ]
         }
@@ -122940,11 +123962,12 @@
           "renderings": [
             {
               "zh": "立春",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Passives_Abnormality-a1c10p2.json|/dataList/6/name"
+            "Passives_Abnormality-a1c10p2.json|/dataList/6/name",
+            "Passives_Abnormality-mr8.json|/dataList/40/name"
           ]
         }
       ]
@@ -123264,13 +124287,13 @@
           "renderings": [
             {
               "zh": "自我懷疑",
-              "units": 3
+              "units": 4
             }
           ],
           "examples": [
             "Passive-a1c971.json|/dataList/24/name",
             "Passives_Abnormality-a1c9p3.json|/dataList/89/name",
-            "Passives_Abnormality_Refraction6.json|/dataList/61/name"
+            "Passives_Abnormality-mr8.json|/dataList/12/name"
           ]
         }
       ]
@@ -123584,18 +124607,14 @@
           "en": "Suicide Vending Machine",
           "renderings": [
             {
-              "zh": "自動販賣機",
-              "units": 2
-            },
-            {
               "zh": "自殺販賣機",
-              "units": 1
+              "units": 3
             }
           ],
           "examples": [
+            "UserTicket-EGOBg-a1c10p3.json|/dataList/1/name",
             "UserTicket-L-a1c10p3.json|/dataList/1/name",
-            "UserTicket-R-a1c10p3.json|/dataList/1/name",
-            "UserTicket-EGOBg-a1c10p3.json|/dataList/1/name"
+            "UserTicket-R-a1c10p3.json|/dataList/1/name"
           ]
         }
       ]
@@ -123663,13 +124682,13 @@
           "renderings": [
             {
               "zh": "喪子之物",
-              "units": 4
+              "units": 8
             }
           ],
           "examples": [
             "BattleKeywords-a1c10p2.json|/dataList/5/name",
             "BattleKeywords-a1c10p2.json|/dataList/6/name",
-            "Bufs-a1c10p2.json|/dataList/5/name"
+            "BattleKeywords_Mirror8.json|/dataList/7/name"
           ]
         }
       ]
@@ -125037,13 +126056,13 @@
           "renderings": [
             {
               "zh": "餘香",
-              "units": 4
+              "units": 6
             }
           ],
           "examples": [
             "BattleKeywords-a1c10p2.json|/dataList/8/name",
             "BattleKeywords.json|/dataList/480/name",
-            "Bufs-a1c10p2.json|/dataList/8/name"
+            "BattleKeywords_Mirror8.json|/dataList/6/name"
           ]
         },
         {
@@ -128337,12 +129356,13 @@
           "renderings": [
             {
               "zh": "積雨",
-              "units": 2
+              "units": 4
             }
           ],
           "examples": [
-            "Skills_Abnormality_Refraction6.json|/dataList/26/levelList/0/name",
-            "Skills_Abnormality_Refraction6.json|/dataList/34/levelList/0/name"
+            "BattleKeywords.json|/dataList/652/name",
+            "Bufs.json|/dataList/736/name",
+            "Skills_Abnormality_Refraction6.json|/dataList/26/levelList/0/name"
           ]
         }
       ]
@@ -128356,7 +129376,7 @@
           "renderings": [
             {
               "zh": "適應",
-              "units": 6
+              "units": 8
             }
           ],
           "examples": [
@@ -128510,24 +129530,6 @@
           ],
           "examples": [
             "Skills_Assist.json|/dataList/2/levelList/3/name"
-          ]
-        }
-      ]
-    },
-    {
-      "kr": "적춘 제5형 - 花(화)",
-      "variants": [
-        {
-          "jp": "赤春伍型 - 花",
-          "en": "Crimson Spring Fifth Form - 花 (Blossom)",
-          "renderings": [
-            {
-              "zh": "赤春伍型 - 花",
-              "units": 1
-            }
-          ],
-          "examples": [
-            "Skills_Assist.json|/dataList/2/levelList/4/name"
           ]
         }
       ]
@@ -129093,11 +130095,33 @@
           "renderings": [
             {
               "zh": "前旋斬",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Skills_Abnormality-cultivation-re.json|/dataList/8/levelList/0/name",
             "Skills_Abnormality-cultivation.json|/dataList/8/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "전선참[前旋斬]",
+      "variants": [
+        {
+          "jp": "前旋斬",
+          "en": "Frontal Swirl [前旋斬]",
+          "renderings": [
+            {
+              "zh": "前旋斬",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-10.json|/dataList/58/levelList/0/name",
+            "Skills_personality-10.json|/dataList/58/levelList/1/name",
+            "Skills_personality-10.json|/dataList/58/levelList/2/name"
           ]
         }
       ]
@@ -130131,6 +131155,26 @@
       ]
     },
     {
+      "kr": "절명사난[絶命巳亂]",
+      "variants": [
+        {
+          "jp": "絶命巳乱",
+          "en": "Serpent's Mortal Flurry [絶命巳亂]",
+          "renderings": [
+            {
+              "zh": "絕命巳亂",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-09.json|/dataList/24/levelList/0/name",
+            "Skills_personality-09.json|/dataList/24/levelList/1/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "절박",
       "variants": [
         {
@@ -130265,6 +131309,46 @@
       ]
     },
     {
+      "kr": "절사교살[絶巳絞殺]",
+      "variants": [
+        {
+          "jp": "絶巳絞殺",
+          "en": "Garroting Serpentcoil [絶巳絞殺]",
+          "renderings": [
+            {
+              "zh": "絕巳絞殺",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-05.json|/dataList/41/levelList/0/name",
+            "Skills_personality-05.json|/dataList/41/levelList/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "절사완철[絶巳捥徹]",
+      "variants": [
+        {
+          "jp": "絶巳捥徹",
+          "en": "Serpentshear Puncturing Arm [絶巳捥徹]",
+          "renderings": [
+            {
+              "zh": "絕巳臂穿",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-12.json|/dataList/26/levelList/0/name",
+            "Skills_personality-12.json|/dataList/26/levelList/1/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "절삭 기계",
       "variants": [
         {
@@ -130391,6 +131475,25 @@
             "UserTicket-EGOBg.json|/dataList/59/name",
             "UserTicket-L.json|/dataList/59/name",
             "UserTicket-R.json|/dataList/59/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "절차탁춘 BokGak",
+      "variants": [
+        {
+          "jp": "切磋琢春 BokGak",
+          "en": "Spring Cultivation BokGak",
+          "renderings": [
+            {
+              "zh": "切磋琢春 BokGak",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "MirrorDungeonTheme-1.json|/dataList/122/name"
           ]
         }
       ]
@@ -131251,6 +132354,26 @@
           "examples": [
             "BattleKeywords-cultivation.json|/dataList/6/name",
             "Bufs-cultivation.json|/dataList/6/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "정신 각성[취기]",
+      "variants": [
+        {
+          "jp": "精神覚醒[酔い]",
+          "en": "Mental Awakening [Drunken Haze]",
+          "renderings": [
+            {
+              "zh": "精神覺醒[醉意]",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/653/name",
+            "Bufs.json|/dataList/737/name"
           ]
         }
       ]
@@ -137853,12 +138976,33 @@
           "renderings": [
             {
               "zh": "真 - 真鎮終斬",
-              "units": 2
+              "units": 3
             }
           ],
           "examples": [
+            "Skills_Abnormality-BossRaid.json|/dataList/48/levelList/0/name",
             "Skills_Abnormality-cultivation-re.json|/dataList/15/levelList/0/name",
             "Skills_Abnormality-cultivation.json|/dataList/15/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "진 - 진진종참[眞-眞鎭終斬]",
+      "variants": [
+        {
+          "jp": "真 - 真鎮終斬",
+          "en": "Ultimate True Decapitation Deathblow [眞-眞鎭終斬]",
+          "renderings": [
+            {
+              "zh": "真 - 真鎮終斬",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-10.json|/dataList/62/levelList/0/name",
+            "Skills_personality-10.json|/dataList/62/levelList/1/name"
           ]
         }
       ]
@@ -137910,12 +139054,13 @@
           "renderings": [
             {
               "zh": "震怒",
-              "units": 2
+              "units": 4
             }
           ],
           "examples": [
-            "Passives_Abnormality_Refraction6.json|/dataList/22/name",
-            "Passives_Abnormality_Refraction6.json|/dataList/30/name"
+            "Passives_Abnormality-mr8.json|/dataList/23/name",
+            "Passives_Abnormality-mr8.json|/dataList/31/name",
+            "Passives_Abnormality_Refraction6.json|/dataList/22/name"
           ]
         }
       ]
@@ -138637,12 +139782,33 @@
           "renderings": [
             {
               "zh": "真鎮終斬",
-              "units": 2
+              "units": 4
             }
           ],
           "examples": [
-            "Skills_Abnormality-cultivation-re.json|/dataList/12/levelList/0/name",
-            "Skills_Abnormality-cultivation.json|/dataList/12/levelList/0/name"
+            "Skills_Abnormality-BossRaid.json|/dataList/41/levelList/0/name",
+            "Skills_Abnormality-BossRaid.json|/dataList/47/levelList/0/name",
+            "Skills_Abnormality-cultivation-re.json|/dataList/12/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "진진종참[眞鎭終斬]",
+      "variants": [
+        {
+          "jp": "真鎮終斬",
+          "en": "True Decapitation Deathblow [眞鎭終斬]",
+          "renderings": [
+            {
+              "zh": "真鎮終斬",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-10.json|/dataList/60/levelList/0/name",
+            "Skills_personality-10.json|/dataList/60/levelList/1/name"
           ]
         }
       ]
@@ -143170,6 +144336,27 @@
       ]
     },
     {
+      "kr": "척살[刺殺]",
+      "variants": [
+        {
+          "jp": "刺殺",
+          "en": "Perforating Kill [刺殺]",
+          "renderings": [
+            {
+              "zh": "刺殺",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-11.json|/dataList/29/levelList/0/name",
+            "Skills_personality-11.json|/dataList/29/levelList/1/name",
+            "Skills_personality-11.json|/dataList/29/levelList/2/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "천가닥 줄기 고래 인어",
       "variants": [
         {
@@ -143220,6 +144407,25 @@
           ],
           "examples": [
             "Skills_Abnormality_Refraction6.json|/dataList/16/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "천구성[天究星]",
+      "variants": [
+        {
+          "jp": "天究星",
+          "en": "Tianjiu Star [天究星]",
+          "renderings": [
+            {
+              "zh": "天究星",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/405/name"
           ]
         }
       ]
@@ -143566,10 +144772,11 @@
           "renderings": [
             {
               "zh": "鐵馬碎",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Skills_Abnormality-cultivation-re.json|/dataList/0/levelList/0/name",
             "Skills_Abnormality-cultivation.json|/dataList/0/levelList/0/name"
           ]
         }
@@ -144569,6 +145776,26 @@
           ],
           "examples": [
             "Skills_Abnormality-a1c8p2.json|/dataList/54/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "초속호위[超速護衛]",
+      "variants": [
+        {
+          "jp": "超速護衛",
+          "en": "Swiftfeet Protection [超速護衛]",
+          "renderings": [
+            {
+              "zh": "超速護駕",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-02.json|/dataList/30/levelList/0/name",
+            "Skills_personality-02.json|/dataList/30/levelList/1/name"
           ]
         }
       ]
@@ -147442,11 +148669,33 @@
           "renderings": [
             {
               "zh": "取",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Skills_Abnormality-cultivation-re.json|/dataList/11/levelList/0/name",
             "Skills_Abnormality-cultivation.json|/dataList/11/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "취[取]",
+      "variants": [
+        {
+          "jp": "取",
+          "en": "Drunklaim [取]",
+          "renderings": [
+            {
+              "zh": "取",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-10.json|/dataList/59/levelList/0/name",
+            "Skills_personality-10.json|/dataList/59/levelList/1/name",
+            "Skills_personality-10.json|/dataList/59/levelList/2/name"
           ]
         }
       ]
@@ -147478,10 +148727,11 @@
           "renderings": [
             {
               "zh": "醉靠",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Skills_Abnormality-cultivation-re.json|/dataList/13/levelList/0/name",
             "Skills_Abnormality-cultivation.json|/dataList/13/levelList/0/name"
           ]
         }
@@ -147558,6 +148808,27 @@
       ]
     },
     {
+      "kr": "취수낭랑[醉睡浪浪]",
+      "variants": [
+        {
+          "jp": "酔睡浪浪",
+          "en": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]",
+          "renderings": [
+            {
+              "zh": "醉睡浪浪",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives-BossRaid.json|/dataList/44/name",
+            "Skills_personality-10.json|/dataList/63/levelList/0/name",
+            "Skills_personality-10.json|/dataList/63/levelList/1/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "취수야객",
       "variants": [
         {
@@ -147566,13 +148837,13 @@
           "renderings": [
             {
               "zh": "醉掌之夜客",
-              "units": 7
+              "units": 9
             }
           ],
           "examples": [
+            "Announcer.json|/dataList/59/name",
             "BattleKeywords-cultivation.json|/dataList/10/name",
-            "BattleKeywords-cultivation.json|/dataList/9/name",
-            "Bufs-cultivation.json|/dataList/10/name"
+            "BattleKeywords-cultivation.json|/dataList/9/name"
           ]
         },
         {
@@ -147586,6 +148857,97 @@
           ],
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/427/name"
+          ]
+        },
+        {
+          "jp": "酔手夜客",
+          "en": "Night Drifter\nof the Drunken Palm",
+          "renderings": [
+            {
+              "zh": "醉掌之夜客",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/200/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "취수야객 - 무념",
+      "variants": [
+        {
+          "jp": "酔手夜客 - 無念",
+          "en": "Night Drifter of the Drunken Palm - Emptiness of Mind",
+          "renderings": [
+            {
+              "zh": "醉掌之夜客 - 無念",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "ActionEvents-cultivation-re.json|/dataList/6/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "취수야객 - 무형",
+      "variants": [
+        {
+          "jp": "酔手夜客 - 無型",
+          "en": "Night Drifter of the Drunken Palm - Emptiness of Form",
+          "renderings": [
+            {
+              "zh": "醉掌之夜客 - 無形",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "ActionEvents-cultivation-re.json|/dataList/5/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "취수야객 - 시작",
+      "variants": [
+        {
+          "jp": "酔手夜客 - 始まり",
+          "en": "Night Drifter of the Drunken Palm - First Lesson",
+          "renderings": [
+            {
+              "zh": "醉掌之夜客 - 開始",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "ActionEvents-cultivation-re.json|/dataList/4/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "취수의 가르침",
+      "variants": [
+        {
+          "jp": "酔手の教え",
+          "en": "Teachings of the Drunken Palm",
+          "renderings": [
+            {
+              "zh": "醉掌之教誨",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/664/name",
+            "Passives.json|/dataList/666/name"
           ]
         }
       ]
@@ -147655,11 +149017,32 @@
           "renderings": [
             {
               "zh": "醉影步",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Skills_Abnormality-cultivation-re.json|/dataList/17/levelList/0/name",
             "Skills_Abnormality-cultivation.json|/dataList/17/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "취영보[醉影步]",
+      "variants": [
+        {
+          "jp": "酔影歩",
+          "en": "Drunken Shadowwalking [醉影步]",
+          "renderings": [
+            {
+              "zh": "醉影步",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-10.json|/dataList/61/levelList/0/name",
+            "Skills_personality-10.json|/dataList/61/levelList/1/name"
           ]
         }
       ]
@@ -147731,10 +149114,11 @@
           "renderings": [
             {
               "zh": "醉回攻",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Skills_Abnormality-cultivation-re.json|/dataList/14/levelList/0/name",
             "Skills_Abnormality-cultivation.json|/dataList/14/levelList/0/name"
           ]
         }
@@ -149928,6 +151312,25 @@
           "examples": [
             "Skills_Abnormality-a1c8p2.json|/dataList/2/levelList/0/name",
             "Skills_Enemy-a1c9116.json|/dataList/24/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "쾌도[快刀]",
+      "variants": [
+        {
+          "jp": "快刀",
+          "en": "Blinkblade [快刀]",
+          "renderings": [
+            {
+              "zh": "快刀",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/404/name"
           ]
         }
       ]
@@ -153048,6 +154451,25 @@
       ]
     },
     {
+      "kr": "통치하는 자",
+      "variants": [
+        {
+          "jp": "統治する者",
+          "en": "Those Who Govern",
+          "renderings": [
+            {
+              "zh": "統治者",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UnitKeyword.json|/dataList/88/content"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "퇴각 불가",
       "variants": [
         {
@@ -153115,6 +154537,26 @@
           ],
           "examples": [
             "Passives.json|/dataList/601/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "투계[鬪鷄]",
+      "variants": [
+        {
+          "jp": "闘鶏",
+          "en": "Gamefowl [鬪鷄]",
+          "renderings": [
+            {
+              "zh": "鬥雞",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/437/name",
+            "Passives.json|/dataList/469/name"
           ]
         }
       ]
@@ -153691,10 +155133,11 @@
           "renderings": [
             {
               "zh": "被破壞的頭部",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Passives_Abnormality-mr8.json|/dataList/29/name",
             "Passives_Abnormality_Refraction6.json|/dataList/28/name"
           ]
         }
@@ -154048,10 +155491,11 @@
           "renderings": [
             {
               "zh": "破踏碎",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Skills_Abnormality-cultivation-re.json|/dataList/1/levelList/0/name",
             "Skills_Abnormality-cultivation.json|/dataList/1/levelList/0/name"
           ]
         }
@@ -154977,6 +156421,26 @@
       ]
     },
     {
+      "kr": "파주",
+      "variants": [
+        {
+          "jp": "把酒",
+          "en": "Ruinpour",
+          "renderings": [
+            {
+              "zh": "把酒",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/656/name",
+            "Bufs.json|/dataList/740/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "파죽지세",
       "variants": [
         {
@@ -154990,6 +156454,27 @@
           ],
           "examples": [
             "MirrorDungeonTheme-1.json|/dataList/55/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "파죽지세[破竹之勢]",
+      "variants": [
+        {
+          "jp": "破竹之勢",
+          "en": "Seize the Momentum, Shatter the Wall [破竹之勢]",
+          "renderings": [
+            {
+              "zh": "破竹之勢",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-03.json|/dataList/37/levelList/0/name",
+            "Skills_personality-03.json|/dataList/37/levelList/1/name",
+            "Skills_personality-03.json|/dataList/37/levelList/2/name"
           ]
         }
       ]
@@ -155471,7 +156956,7 @@
           "renderings": [
             {
               "zh": "固定恐慌",
-              "units": 7
+              "units": 8
             }
           ],
           "examples": [
@@ -155554,6 +157039,46 @@
           "examples": [
             "Passives.json|/dataList/466/name",
             "Passives.json|/dataList/467/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "패사암야[伯巳暗夜]",
+      "variants": [
+        {
+          "jp": "伯巳暗夜",
+          "en": "Headserpent's Shadowskulk [伯巳暗夜]",
+          "renderings": [
+            {
+              "zh": "伯巳暗夜",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/646/name",
+            "Bufs.json|/dataList/730/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "패사절명사난[伯巳絶命巳亂]",
+      "variants": [
+        {
+          "jp": "伯巳絶命巳乱",
+          "en": "Headserpent's Mortal Flurry [伯巳絶命巳亂]",
+          "renderings": [
+            {
+              "zh": "伯巳絕命巳亂",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-05.json|/dataList/43/levelList/0/name",
+            "Skills_personality-05.json|/dataList/43/levelList/1/name"
           ]
         }
       ]
@@ -156015,12 +157540,13 @@
           "renderings": [
             {
               "zh": "蔓延的蛇毒",
-              "units": 2
+              "units": 4
             }
           ],
           "examples": [
+            "BattleKeywords-cultivation-re.json|/dataList/1/name",
             "BattleKeywords-cultivation.json|/dataList/23/name",
-            "Bufs-cultivation.json|/dataList/23/name"
+            "Bufs-cultivation-re.json|/dataList/1/name"
           ]
         }
       ]
@@ -159649,6 +161175,25 @@
       ]
     },
     {
+      "kr": "필두선봉[筆頭先鋒]",
+      "variants": [
+        {
+          "jp": "筆頭先鋒",
+          "en": "Adept Vanguard [筆頭先鋒]",
+          "renderings": [
+            {
+              "zh": "筆頭先鋒",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/443/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "필립",
       "variants": [
         {
@@ -160673,6 +162218,21 @@
     {
       "kr": "한 모금(眞)",
       "variants": [
+        {
+          "jp": "ひとくち(真)",
+          "en": "Swig (眞)",
+          "renderings": [
+            {
+              "zh": "一口酒(真)",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/655/name",
+            "Bufs.json|/dataList/739/name"
+          ]
+        },
         {
           "jp": "一口(真)",
           "en": "Swig (眞)",
@@ -164070,6 +165630,26 @@
       ]
     },
     {
+      "kr": "혈혈단신-군[孑孑單身-君]",
+      "variants": [
+        {
+          "jp": "孑孑単身 - 君",
+          "en": "Lonesome Stand - Lord [孑孑單身-君]",
+          "renderings": [
+            {
+              "zh": "孑孑單身-君",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/651/name",
+            "Bufs.json|/dataList/735/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "혈화",
       "variants": [
         {
@@ -166017,13 +167597,13 @@
           "renderings": [
             {
               "zh": "驗證偏差",
-              "units": 3
+              "units": 4
             }
           ],
           "examples": [
             "Passive-a1c971.json|/dataList/20/name",
             "Passives_Abnormality-a1c9p3.json|/dataList/85/name",
-            "Passives_Abnormality_Refraction6.json|/dataList/57/name"
+            "Passives_Abnormality-mr8.json|/dataList/8/name"
           ]
         }
       ]
@@ -168151,11 +169731,12 @@
           "renderings": [
             {
               "zh": "席捲而來的絕望",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/18/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/18/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/10/levelList/0/name"
           ]
         }
       ]
@@ -168713,6 +170294,25 @@
       ]
     },
     {
+      "kr": "흐려진 판단력",
+      "variants": [
+        {
+          "jp": "鈍った判断力",
+          "en": "Clouded Mind",
+          "renderings": [
+            {
+              "zh": "模糊的判斷力",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives_Abnormality-cultivation-re.json|/dataList/5/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "흐르는 무력한 눈물",
       "variants": [
         {
@@ -169191,6 +170791,25 @@
       ]
     },
     {
+      "kr": "흑수 - 사 필두",
+      "variants": [
+        {
+          "jp": "黒獣 - 巳 筆頭",
+          "en": "Heishou Pack -\nSi Branch Adept",
+          "renderings": [
+            {
+              "zh": "黑獸 - 巳 筆頭",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/199/title"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "흑수 - 오",
       "variants": [
         {
@@ -169312,6 +170931,45 @@
       ]
     },
     {
+      "kr": "흑수 묘 오의 - 운해현현[雲解顯現]",
+      "variants": [
+        {
+          "jp": "黒獣 卯 奥義 - 雲解顕現",
+          "en": "Ascendant Heishou - Mao Technique: Cloudsplitting Manifestation [雲解顯現]",
+          "renderings": [
+            {
+              "zh": "黑獸 卯 奧義 - 雲解顯現",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-02.json|/dataList/29/levelList/0/name",
+            "Skills_personality-02.json|/dataList/29/levelList/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑수 사",
+      "variants": [
+        {
+          "jp": "黒獣 巳",
+          "en": "Heishou Pack - Si Branch",
+          "renderings": [
+            {
+              "zh": "黑獸 巳",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "ActionEvents-cultivation-re.json|/dataList/3/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "흑수 선택지 이후",
       "variants": [
         {
@@ -169325,6 +170983,25 @@
           ],
           "examples": [
             "ActionEvents_night-clean-up-re.json|/dataList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑수 오",
+      "variants": [
+        {
+          "jp": "黒獣 午",
+          "en": "Heishou Pack - Wu Branch",
+          "renderings": [
+            {
+              "zh": "黑獸 午",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "ActionEvents-cultivation-re.json|/dataList/2/name"
           ]
         }
       ]
@@ -169548,6 +171225,25 @@
           "examples": [
             "Passives.json|/dataList/399/name",
             "Passives.json|/dataList/401/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "흑수화[사] / 사 필두",
+      "variants": [
+        {
+          "jp": "黒獣化【巳】/ 巳 筆頭",
+          "en": "Heishou Mutation [Si] / Si Branch Adept",
+          "renderings": [
+            {
+              "zh": "黑獸化[巳] / 巳 筆頭",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/661/name"
           ]
         }
       ]
@@ -170120,10 +171816,11 @@
           "renderings": [
             {
               "zh": "龍脈流出",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
+            "Passives_Abnormality-mr8.json|/dataList/33/name",
             "Passives_Abnormality_Refraction6.json|/dataList/32/name"
           ]
         }
@@ -170306,12 +172003,13 @@
           "renderings": [
             {
               "zh": "自土而來",
-              "units": 1,
+              "units": 2,
               "own": true
             }
           ],
           "examples": [
-            "Passives_Abnormality-a1c10p2.json|/dataList/7/name"
+            "Passives_Abnormality-a1c10p2.json|/dataList/7/name",
+            "Passives_Abnormality-mr8.json|/dataList/41/name"
           ]
         }
       ]

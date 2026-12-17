@@ -93,3 +93,16 @@
 {"kr":"신구인회","zh":"新九人會","key":"StoryTheaterDanteNoteDetail_14.json|/dataList/3/desc","batch":"20261210T033603-254cede8","raw_tag":"raw-20261210","time":"2026-12-10T03:37:16Z"}
 {"kr":"샘터","zh":"泉","key":"StoryTheaterDanteNoteDetail_14.json|/dataList/6/desc","batch":"20261210T033603-254cede8","raw_tag":"raw-20261210","time":"2026-12-10T03:37:16Z"}
 {"kr":"주살","zh":"咒殺","key":"ActionEvents-cultivation-re.json|/dataList/2/desc","batch":"20261210T033722-ac21113a","raw_tag":"raw-20261210","time":"2026-12-10T03:39:14Z"}
+{"kr":"사영","zh":"射影","key":"BattleKeywords-BossRaid.json|/dataList/38/name","batch":"20261217T031657-d46cf877","raw_tag":"raw-20261217","time":"2026-12-17T03:18:11Z","old":{"units":52,"with":0}}
+{"kr":"페이즈","zh":"階段","key":"BattleKeywords-BossRaid.json|/dataList/41/desc","batch":"20261217T031657-d46cf877","raw_tag":"raw-20261217","time":"2026-12-17T03:18:11Z"}
+{"kr":"가르침대로","zh":"謹遵教誨","key":"BattleKeywords-BossRaid.json|/dataList/45/name","batch":"20261217T031657-d46cf877","raw_tag":"raw-20261217","time":"2026-12-17T03:18:11Z"}
+{"kr":"취운","zh":"醉雲","key":"BattleKeywords-BossRaid.json|/dataList/48/name","batch":"20261217T031657-d46cf877","raw_tag":"raw-20261217","time":"2026-12-17T03:18:11Z"}
+{"kr":"무념","zh":"無念","key":"BattleKeywords-BossRaid.json|/dataList/49/name","batch":"20261217T031657-d46cf877","raw_tag":"raw-20261217","time":"2026-12-17T03:18:11Z"}
+{"kr":"호운","zh":"護雲","key":"BattleKeywords-BossRaid.json|/dataList/50/name","batch":"20261217T031657-d46cf877","raw_tag":"raw-20261217","time":"2026-12-17T03:18:11Z"}
+{"kr":"뱀 휩쓸기","zh":"蛇之橫掃","key":"Passives-BossRaid.json|/dataList/34/desc","batch":"20261217T031831-e09cae83","raw_tag":"raw-20261217","time":"2026-12-17T03:19:46Z"}
+{"kr":"기회포착","zh":"捕捉時機","key":"Passives-BossRaid.json|/dataList/38/name","batch":"20261217T031831-e09cae83","raw_tag":"raw-20261217","time":"2026-12-17T03:19:46Z"}
+{"kr":"낙주","zh":"落酒","key":"Skills_Abnormality-BossRaid.json|/dataList/39/levelList/0/name","batch":"20261217T031953-201ec4ed","raw_tag":"raw-20261217","time":"2026-12-17T03:21:11Z"}
+{"kr":"뱀 잡을 준비","zh":"準備捉蛇","key":"Skills_Abnormality-BossRaid.json|/dataList/43/levelList/0/name","batch":"20261217T031953-201ec4ed","raw_tag":"raw-20261217","time":"2026-12-17T03:21:11Z"}
+{"kr":"황금송진","zh":"黃金松脂","key":"StoryTheaterDanteNoteDetail_15.json|/dataList/0/desc","batch":"20261217T032205-1276b34a","raw_tag":"raw-20261217","time":"2026-12-17T03:23:00Z"}
+{"kr":"재고정리","zh":"庫存清理","key":"StoryTheaterDanteNoteDetail_15.json|/dataList/4/desc","batch":"20261217T032205-1276b34a","raw_tag":"raw-20261217","time":"2026-12-17T03:23:00Z"}
+{"kr":"시지프 탑","zh":"薛西弗斯塔","key":"StoryTheaterDanteNoteDetail_15.json|/dataList/4/desc","batch":"20261217T032205-1276b34a","raw_tag":"raw-20261217","time":"2026-12-17T03:23:00Z"}
