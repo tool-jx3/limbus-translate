@@ -217,7 +217,7 @@ jobs:
           DISABLE_AUTOUPDATER: '1'
         run: |
           status=0
-          bin/lct translate --max-usd "${MAX_USD}" --deadline 5h --max-turns 130 --soft-turns 100 --run-timeout 90m --push-each-run || status=$?
+          bin/lct translate --max-usd "${MAX_USD}" --deadline 5h --max-turns 130 --soft-turns 100 --run-timeout 90m --push-each-run --log-dir out/translate-log || status=$?
           if [ "$status" -ne 0 ]; then
             echo "::warning::lct translate stopped with exit code $status; what was translated is built and released"
           fi
@@ -253,6 +253,25 @@ jobs:
             echo "::warning::the push of tw was refused; trying again in ${wait}s"
             sleep "$wait"
           done
+
+      # What the translation did, kept as an artifact: the stream of every
+      # round of the claude CLI (round-NN.jsonl and its stderr), the batch
+      # events (batches.jsonl), result.json, and the batch in and out files of
+      # work/batches/. It is not committed to tw, as it would make tw grow
+      # every week. It is kept for 90 days, the most a public repo allows. A
+      # failed upload stops nothing, and nothing is uploaded when there is
+      # nothing to upload.
+      - name: Upload the translation log
+        if: always() && steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: translate-log-${{ steps.decide.outputs.raw_tag }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            out/translate-log/
+            work/batches/
+          retention-days: 90
+          if-no-files-found: ignore
 
       # Units are pending and the API key or the model is missing, or the
       # claude CLI did not install. Nothing is translated and nothing is

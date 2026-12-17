@@ -1574,6 +1574,7 @@ var (
 	workflowActions = []string{
 		"actions/checkout@v5", "actions/setup-go@v6", "anthropics/claude-code-action@v1",
 		"actions/setup-node@v7", "actions/configure-pages@v6", "actions/upload-pages-artifact@v5", "actions/deploy-pages@v5",
+		"actions/upload-artifact@v7",
 	}
 	// workflowRunner is the runner of every job that has steps.
 	workflowRunner = "ubuntu-24.04"
@@ -3809,9 +3810,9 @@ func TestWorkflowContract(t *testing.T) {
 		{"translations pushed only at the end", "--run-timeout 90m --push-each-run", "--run-timeout 90m", "--push-each-run"},
 
 		// The translations are kept right after translating.
-		{"translations kept without always()", "if: always() && steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'", "if: steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'", "always()"},
-		{"translations kept when the translate step did not run", "if: always() && steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'", "if: always()", "exactly when the translate step does"},
-		{"translations kept whatever decide says", "if: always() && steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'", "if: always() && steps.cli.outputs.installed == 'true'", "exactly when the translate step does"},
+		{"translations kept without always()", "- name: Keep the translations on tw\n        if: always() && steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'", "- name: Keep the translations on tw\n        if: steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'", "always()"},
+		{"translations kept when the translate step did not run", "- name: Keep the translations on tw\n        if: always() && steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'", "- name: Keep the translations on tw\n        if: always()", "exactly when the translate step does"},
+		{"translations kept whatever decide says", "- name: Keep the translations on tw\n        if: always() && steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'", "- name: Keep the translations on tw\n        if: always() && steps.cli.outputs.installed == 'true'", "exactly when the translate step does"},
 		{"translations not looked for", "git -C .work/tw status --porcelain", "git -C .work/tw status --short", `"git -C .work/tw status --porcelain"`},
 		{"translations not committed", "git -C .work/tw commit", "git -C .work/tw stash", `"git -C .work/tw commit"`},
 		{"translations committed with a message of no meaning", `-m "translate: keep the progress of $RAW_TAG"`, `-m "wip $RAW_TAG"`, `"translate: keep the progress of"`},
