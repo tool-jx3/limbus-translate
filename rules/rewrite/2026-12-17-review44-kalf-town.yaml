@@ -1,0 +1,7 @@
+# 審核 #44（2026-12-17 更新）：「칼프 마을」寫既有譯名「卡爾夫鎮」（既有 50 處），新譯寫成「卡爾夫村」。
+reason: '審核 #44：「칼프 마을」寫既有譯名「卡爾夫鎮」'
+files: ['StoryTheaterDanteNoteDetail_15.json']
+origins: [claude]
+pattern: '卡爾夫村'
+replace: '卡爾夫鎮'
+kr_pattern: '칼프 마을'

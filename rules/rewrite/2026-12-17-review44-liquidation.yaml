@@ -1,0 +1,7 @@
+# 審核 #44（2026-12-17 更新）：「재고정리」寫既有譯法「庫存整理」：既有「재고 정리」16 處寫「庫存整理」、9 處寫「整理庫存」，新譯寫成第三種「庫存清理」。
+reason: '審核 #44：「재고정리」寫既有譯法「庫存整理」'
+files: ['StoryTheaterDanteNoteDetail_15.json']
+origins: [claude]
+pattern: '庫存清理'
+replace: '庫存整理'
+kr_pattern: '재고정리'

@@ -1,0 +1,7 @@
+# 審核 #44（2026-12-17 更新）：「사영 [X]」寫既有譯名「映射 [X]」：既有 52 個單位（Paratranz）寫「映射」，新譯 8 處照 JP 寫成「射影」。
+reason: '審核 #44：「사영」寫既有譯名「映射」'
+files: ['BattleKeywords-BossRaid.json', 'Bufs-BossRaid.json']
+origins: [claude]
+pattern: '^射影 \['
+replace: '映射 ['
+kr_pattern: '^사영 \['

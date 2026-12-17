@@ -1,0 +1,7 @@
+# 審核 #44（2026-12-17 更新）：「빼기 코인」寫既有譯法「減算硬幣」（既有 154 處），新譯寫成「負硬幣」。
+reason: '審核 #44：「빼기 코인」寫既有譯法「減算硬幣」'
+files: ['BossRaidUI-5.json']
+origins: [claude]
+pattern: '負硬幣'
+replace: '減算硬幣'
+kr_pattern: '빼기 코인'
