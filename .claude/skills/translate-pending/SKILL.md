@@ -41,7 +41,9 @@ allowed-tools:
 
 `batch submit` 的結果有 `accepted`、`rejected`（`[{key, errors: [{code, severity, class, message}]}]`）、`warnings`、`needs_review`、`released`，另有 `terms`（新記下的暫定詞數）與 `terms_skipped`（略過的登記與理由，不影響單位，不必處理）。
 
-`terms_differ` 是與既有譯名或舊譯不同的暫定詞（`existing` 是名稱表的既有譯名，`old_units` 是 KR 含這個詞的舊譯單位數，`old_with` 是其中含暫定譯法的，`examples` 是舊譯例句）：已記下但沒有生效，之後的批次不會帶它。已收下的單位不必重送；同一批次還沒送出的單位、之後的批次，依例句與批次的 `names` 用舊譯的寫法。
+`term-differs` 退回：這次第一次登記的暫定詞與既有譯名或舊譯不同，用了這個寫法的單位都退回，`message` 列出舊譯的寫法與例句。指的是同一個東西就改用舊譯的寫法，並把那筆 `terms` 拿掉；語境真的不同才保留寫法，在 `note` 寫出 KR 原詞與理由。
+
+`terms_differ` 是這樣收下（`note` 寫出了 KR 原詞）、與既有譯名或舊譯不同的暫定詞（`existing` 是名稱表的既有譯名，`old_units` 是 KR 含這個詞的舊譯單位數，`old_with` 是其中含暫定譯法的，`examples` 是舊譯例句）：已記下但沒有生效，之後的批次不會帶它。
 
 - **要修正的單位**：在 `rejected` 中、不在 `needs_review` 中，而且 `errors` 裡沒有任何一個 `code` 是協定錯誤碼：`lease-lost`、`not-in-batch`、`duplicate-key`、`kr-missing`、`kr-changed`、`needs-review`
 - 其他被退回的單位不再處理：`needs_review` 中的已用完嘗試次數，`lct` 已寫入替代文字；含協定錯誤碼的不能重送

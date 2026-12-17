@@ -5271,9 +5271,13 @@ func tauntEnvWith(t *testing.T, more map[string]string) (Env, *Batch) {
 	return env, mustNext(t, env, NextOptions{})
 }
 
+// differNote writes the KR word of the differing term, so that a unit that
+// uses it is accepted.
+const differNote = "도발치：此處是另一個機制"
+
 func TestSubmitMarksDifferingTerm(t *testing.T) {
 	env, b := tauntEnv(t)
-	out := []OutUnit{{Key: key("Other.json", 5), ZH: "獲得嘲諷值", Terms: []NewTerm{{KR: "도발치", ZH: "嘲諷值"}}}}
+	out := []OutUnit{{Key: key("Other.json", 5), ZH: "獲得嘲諷值", Note: differNote, Terms: []NewTerm{{KR: "도발치", ZH: "嘲諷值"}}}}
 	res, err := Submit(env, b, out, "test-model", 3)
 	if err != nil {
 		t.Fatal(err)
@@ -5293,6 +5297,86 @@ func TestSubmitMarksDifferingTerm(t *testing.T) {
 	terms, _ := env.Store.LoadTerms()
 	if len(terms) != 1 || terms[0].Old == nil || terms[0].Old.Units != 5 || terms[0].Old.With != 0 {
 		t.Errorf("terms = %+v, want one with old 5/0", terms)
+	}
+}
+
+// A unit that uses a term the out file registers for the first time, with a
+// rendering the old translations do not use, is rejected before anything is
+// stored, whether it registers the term or not; a unit with the old rendering
+// and one whose note writes the KR word are accepted.
+func TestSubmitRejectsDifferingTerm(t *testing.T) {
+	const kr = "도발치가 쌓였다"
+	pending := []string{"도발치 획득", "도발치 상승", "도발치 감소", "도발치 유지"} // units 5 to 8
+	text := func(i int) string {
+		if i >= 5 {
+			return pending[i-5]
+		}
+		return kr
+	}
+	env := newEnv(t, map[string]string{"Other.json": dataList(t, 9, "", text)}, nil, nil)
+	recs := map[string]store.Record{}
+	for i := 0; i < 5; i++ {
+		recs[key("Other.json", i)] = store.Record{Key: key("Other.json", i), KRSha: units.KRSha(kr), ZH: "挑釁值累積了", Origin: store.OriginParatranz, Since: testTag}
+	}
+	if err := env.Store.SaveRecords(recs); err != nil {
+		t.Fatal(err)
+	}
+	seed(t, env, items("Other.json", 5, 9)...)
+	b := mustNext(t, env, NextOptions{})
+	out := []OutUnit{
+		{Key: key("Other.json", 5), ZH: "獲得嘲諷值", Terms: []NewTerm{{KR: "도발치", ZH: "嘲諷值"}}}, // registers it
+		{Key: key("Other.json", 6), ZH: "獲得嘲諷值"},                                           // uses it
+		{Key: key("Other.json", 7), ZH: "獲得挑釁值"},                                           // the old rendering
+		{Key: key("Other.json", 8), ZH: "獲得嘲諷值", Note: differNote},                         // says why
+	}
+	res, err := Submit(env, b, out, "test-model", 3)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !slices.Equal(res.Accepted, []string{key("Other.json", 7), key("Other.json", 8)}) {
+		t.Errorf("Accepted = %v, want units 7 and 8", res.Accepted)
+	}
+	if len(res.Rejected) != 2 {
+		t.Fatalf("Rejected = %+v, want units 5 and 6", res.Rejected)
+	}
+	for i, r := range res.Rejected {
+		if r.Key != key("Other.json", 5+i) || !hasCode(r.Issues, CodeTermDiffers) {
+			t.Errorf("rejection %d = %+v, want term-differs of unit %d", i, r, 5+i)
+		}
+		for _, is := range r.Issues {
+			if is.Code == CodeTermDiffers && (is.Severity != validate.SeverityHard || is.Term != "도발치" || is.TermZH != "嘲諷值" ||
+				!strings.Contains(is.Message, "0 of the 5 old units") || strings.Count(is.Message, `"挑釁值累積了"`) != 1) {
+				t.Errorf("issue = %+v, want hard, with the tally and the old translation once", is)
+			}
+		}
+	}
+	if res.Terms != 0 || len(res.TermsDiffer) != 0 {
+		t.Errorf("Terms = %d, TermsDiffer = %+v, want nothing stored: the unit that registers it is rejected", res.Terms, res.TermsDiffer)
+	}
+	for _, p := range pendingOf(t, env) {
+		if p.Lease == nil || p.Attempts != 1 {
+			t.Errorf("pending %+v, want the lease kept for the fix and one attempt", p)
+		}
+	}
+
+	// The fix: the old rendering, without the term.
+	fix := []OutUnit{{Key: key("Other.json", 5), ZH: "獲得挑釁值"}, {Key: key("Other.json", 6), ZH: "挑釁值上升"}}
+	if res, err = Submit(env, b, fix, "test-model", 3); err != nil || len(res.Accepted) != 2 || len(res.Rejected) != 0 {
+		t.Errorf("fix = %+v, %v, want both accepted", res, err)
+	}
+}
+
+// A rendering most old units use is no differing term: the unit is accepted
+// and the term stored in force.
+func TestSubmitAcceptsTermOfTheOldTranslations(t *testing.T) {
+	env, b := tauntEnv(t)
+	out := []OutUnit{{Key: key("Other.json", 5), ZH: "獲得挑釁值", Terms: []NewTerm{{KR: "도발치", ZH: "挑釁值"}}}}
+	res, err := Submit(env, b, out, "test-model", 3)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(res.Accepted) != 1 || res.Terms != 1 || len(res.TermsDiffer) != 0 {
+		t.Errorf("result = %+v, want accepted and the term stored", res)
 	}
 }
 
@@ -5371,7 +5455,7 @@ func TestSubmitDoesNotCompareAGlossaryKR(t *testing.T) {
 func TestDifferingTermNotInForce(t *testing.T) {
 	env, b := tauntEnv(t)
 	r := env.Rules
-	out := []OutUnit{{Key: key("Other.json", 5), ZH: "獲得嘲諷值", Terms: []NewTerm{{KR: "도발치", ZH: "嘲諷值"}}}}
+	out := []OutUnit{{Key: key("Other.json", 5), ZH: "獲得嘲諷值", Note: differNote, Terms: []NewTerm{{KR: "도발치", ZH: "嘲諷值"}}}}
 	if res, err := Submit(env, b, out, "test-model", 3); err != nil || len(res.TermsDiffer) != 1 {
 		t.Fatalf("first submit: %+v, %v", res, err)
 	}
