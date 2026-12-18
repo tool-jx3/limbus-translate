@@ -178,7 +178,7 @@ func TestRunStopsWhenNothingIsPending(t *testing.T) {
 	if len(lines) != 6 {
 		t.Fatalf("log has %d lines, want two for each of the 3 rounds:\n%s", len(lines), f.log.String())
 	}
-	if lines[1] != "round 1: ended after 4 turns, cost $0.10" {
+	if !strings.HasPrefix(lines[1], "round 1: ended after 4 turns and ") || !strings.Contains(lines[1], ", cost $0.10; tokens: ") {
 		t.Errorf("log line 2 = %q, want the 4 turns and the $0.10 of round 1", lines[1])
 	}
 	for i, want := range []string{"round 1", "$0.00", "available 3"} {
@@ -341,7 +341,7 @@ func TestRunReadsTheResultOfAStream(t *testing.T) {
 	if res.Stopped != StopDone || !near(res.CostUSD, 0.3) {
 		t.Errorf("result = %+v, want done at the 0.3 of the result event", res)
 	}
-	if !strings.Contains(f.log.String(), "round 1: ended after 2 turns, cost $0.30") {
+	if !strings.Contains(f.log.String(), "round 1: ended after 2 turns and ") || !strings.Contains(f.log.String(), "cost $0.30") {
 		t.Errorf("the log does not say how many turns round 1 took:\n%s", f.log.String())
 	}
 }
@@ -782,6 +782,21 @@ func waitGone(t *testing.T, what string, pid int) {
 	}
 }
 
+// An effort that is given goes to every run; none given leaves the flag out
+// (TestRunPassesModelAndArguments), and the Result names it.
+func TestRunPassesTheEffort(t *testing.T) {
+	f := newFake(t, 1, 1)
+	opt := f.opts()
+	opt.Effort = "high"
+	res := mustRun(t, opt)
+	if got := f.recorded("args"); len(got) != 1 || !strings.HasSuffix(got[0], " --disallowedTools Read(./.git/**) --effort high") {
+		t.Errorf("arguments = %q, want --effort high at the end", got)
+	}
+	if res.Effort != "high" {
+		t.Errorf("Result.Effort = %q, want high", res.Effort)
+	}
+}
+
 func TestRunPassesModelAndArguments(t *testing.T) {
 	f := newFake(t, 1, 1)
 	t.Setenv("LCT_MODEL", "from-the-environment") // the run's own model wins
@@ -825,6 +840,7 @@ func TestRunRejectsBadOptions(t *testing.T) {
 		"no available":  func(o *Options) { o.Available = nil },
 		"negative cap":  func(o *Options) { o.MaxUSD = -1 },
 		"negative time": func(o *Options) { o.RunTimeout = -time.Second },
+		"bad effort":    func(o *Options) { o.Effort = "highest" },
 	} {
 		opt := f.opts()
 		change(&opt)
@@ -843,7 +859,7 @@ func TestResultJSON(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	const text = `{"model":"m","runs":2,"cost_usd":1.5,"stopped":"cost","pending_before":9,"pending_after":4,"raw_tag":"raw-1","rules_commit":"abc"}`
+	const text = `{"model":"m","runs":2,"cost_usd":1.5,"usage":{"input_tokens":0,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":0},"stopped":"cost","pending_before":9,"pending_after":4,"raw_tag":"raw-1","rules_commit":"abc"}`
 	if string(b) != text {
 		t.Errorf("JSON = %s, want %s", b, text)
 	}
@@ -851,6 +867,11 @@ func TestResultJSON(t *testing.T) {
 	b, _ = json.Marshal(want)
 	if !strings.Contains(string(b), `"error":"boom"`) {
 		t.Errorf("JSON = %s, want the error in it", b)
+	}
+	want.Effort = "high"
+	b, _ = json.Marshal(want)
+	if !strings.Contains(string(b), `"model":"m","effort":"high",`) {
+		t.Errorf("JSON = %s, want the effort after the model", b)
 	}
 }
 

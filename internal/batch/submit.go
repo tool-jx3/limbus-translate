@@ -57,6 +57,10 @@ type SubmitResult struct {
 	Reused []string `json:"reused"`
 	// Rejected are the units that were not recorded, with the reasons.
 	Rejected []Rejection `json:"rejected"`
+	// ToFix are the keys of Rejected that the translator corrects and submits
+	// again: rejected for their text, not for how they were submitted, and not
+	// waiting for a person (NeedsReview).
+	ToFix []string `json:"to_fix"`
 	// Warnings are issues of accepted units.
 	Warnings []Rejection `json:"warnings"`
 	// NeedsReview are the rejected units that ran out of attempts and now
@@ -184,7 +188,7 @@ func Submit(env Env, b *Batch, out []OutUnit, model string, maxAttempts int) (*S
 	}
 
 	res := &SubmitResult{
-		Accepted: []string{}, Reused: []string{}, Rejected: []Rejection{}, Warnings: []Rejection{}, NeedsReview: []string{}, Released: []string{}, TermsSkipped: []SkippedTerm{}, TermsDiffer: []DifferingTerm{},
+		Accepted: []string{}, Reused: []string{}, Rejected: []Rejection{}, ToFix: []string{}, Warnings: []Rejection{}, NeedsReview: []string{}, Released: []string{}, TermsSkipped: []SkippedTerm{}, TermsDiffer: []DifferingTerm{},
 	}
 	err := env.Store.WithLock(func() error {
 		records, err := env.Store.LoadRecords()
@@ -247,7 +251,31 @@ func Submit(env Env, b *Batch, out []OutUnit, model string, maxAttempts int) (*S
 	if err != nil {
 		return nil, err
 	}
+	res.ToFix = toFix(res)
 	return res, nil
+}
+
+// protocolCodes are the codes of the issues protocolIssue makes: a unit
+// rejected with one of them cannot be fixed by changing its translation.
+var protocolCodes = map[string]bool{
+	CodeLeaseLost: true, CodeNotInBatch: true, CodeDuplicateKey: true,
+	CodeKRMissing: true, CodeKRChanged: true, CodeNeedsReview: true,
+}
+
+// toFix is SubmitResult.ToFix of res, in the order of res.Rejected.
+func toFix(res *SubmitResult) []string {
+	waiting := map[string]bool{}
+	for _, k := range res.NeedsReview {
+		waiting[k] = true
+	}
+	keys := []string{}
+	for _, r := range res.Rejected {
+		if waiting[r.Key] || slices.ContainsFunc(r.Issues, func(i validate.Issue) bool { return protocolCodes[i.Code] }) {
+			continue
+		}
+		keys = append(keys, r.Key)
+	}
+	return keys
 }
 
 // checkKeys returns an ErrBadKey error for the first key of the batch or of

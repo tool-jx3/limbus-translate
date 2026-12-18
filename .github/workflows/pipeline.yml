@@ -207,12 +207,14 @@ jobs:
       # and ends once its batch is submitted; 130 turns is the hard limit, well
       # inside 90 minutes, and a batch a run leaves is submitted (its out file
       # there) or released at once. The 90 minutes only guard against a run
-      # that hangs.
+      # that hangs. The effort of the runs comes from the variable LCT_EFFORT,
+      # high when it is not set: the model's own default can be lower.
       - name: Translate what is pending
         if: steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           LCT_MODEL: ${{ vars.LCT_MODEL }}
+          LCT_EFFORT: ${{ vars.LCT_EFFORT || 'high' }}
           MAX_USD: ${{ inputs.max_usd || vars.LCT_MAX_USD || '30' }}
           DISABLE_AUTOUPDATER: '1'
         run: |
@@ -254,6 +256,23 @@ jobs:
             sleep "$wait"
           done
 
+      # The problems the translator reported with its task or environment
+      # (translate-pending, "回報任務或環境的問題"): shown on the summary page,
+      # where a person reads them after the update. Text the model wrote: it
+      # goes in a code block, so that it renders as written.
+      - name: Show the problems the translator reported
+        if: always() && steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'
+        run: |
+          if [ -s work/problems.md ]; then
+            {
+              echo '### 翻譯時回報的問題'
+              echo '````text'
+              cat work/problems.md
+              echo '````'
+            } >> "$GITHUB_STEP_SUMMARY"
+            echo "::warning::the translator reported problems; see the summary page"
+          fi
+
       # What the translation did, kept as an artifact: the stream of every
       # round of the claude CLI (round-NN.jsonl and its stderr), the batch
       # events (batches.jsonl), result.json, and the batch in and out files of
@@ -274,6 +293,7 @@ jobs:
           path: |
             out/translate-log/
             work/batches/
+            work/problems.md
           retention-days: 90
           include-hidden-files: true
           if-no-files-found: warn

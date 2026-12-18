@@ -2053,7 +2053,7 @@ func TestResultJSONShape(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if want := `{"accepted":[],"reused":[],"rejected":[],"warnings":[],"needs_review":[],"released":[],"notes":0,"terms":0,"terms_skipped":[],"terms_differ":[]}`; string(data) != want {
+	if want := `{"accepted":[],"reused":[],"rejected":[],"to_fix":[],"warnings":[],"needs_review":[],"released":[],"notes":0,"terms":0,"terms_skipped":[],"terms_differ":[]}`; string(data) != want {
 		t.Errorf("result JSON = %s, want %s", data, want)
 	}
 
@@ -5857,5 +5857,30 @@ func TestBatchSameTextRefOfShortText(t *testing.T) {
 	b := mustNext(t, env, NextOptions{})
 	if got, want := b.Units[0].Refs[RefSameText], "B.json：春之誕生"; got != want {
 		t.Errorf("Refs[same_text] = %q, want %q", got, want)
+	}
+}
+
+// to_fix is what the model has to fix and submit again: the rejected units,
+// less those that wait for a person and those whose rejection is about the
+// batch rather than the translation.
+func TestToFixLeavesOutWhatTheModelCannotFix(t *testing.T) {
+	issue := func(code string) []validate.Issue {
+		return []validate.Issue{{Code: code, Severity: validate.SeverityHard}}
+	}
+	res := &SubmitResult{
+		Rejected: []Rejection{
+			{Key: "a", Issues: issue("term-missing")},
+			{Key: "b", Issues: issue("term-missing")},
+			{Key: "c", Issues: append(issue("term-missing"), issue(CodeLeaseLost)...)},
+			{Key: "d", Issues: issue(CodeKRChanged)},
+			{Key: "e", Issues: issue("placeholder-missing")},
+		},
+		NeedsReview: []string{"b"},
+	}
+	if got := toFix(res); !slices.Equal(got, []string{"a", "e"}) {
+		t.Errorf("toFix = %q, want [a e]", got)
+	}
+	if got := toFix(&SubmitResult{}); got == nil || len(got) != 0 {
+		t.Errorf("toFix of nothing rejected = %#v, want an empty list (JSON [])", got)
 	}
 }
