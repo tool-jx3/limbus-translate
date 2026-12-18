@@ -8,6 +8,7 @@ import (
 	"io"
 	"os"
 	"path/filepath"
+	"slices"
 	"strings"
 	"time"
 
@@ -26,7 +27,7 @@ func init() {
 	cli.Register(cli.Command{
 		Name: "translate",
 		Usage: "run the translate-pending skill with the claude CLI until nothing is pending, the money or the time is out, " +
-			"or a run fails: --max-usd F --deadline D --max-turns N --run-timeout D [--soft-turns N] [--claude PATH] [--model M] [--push-each-run] [--log-dir DIR] " +
+			"or a run fails: --max-usd F --deadline D --max-turns N --run-timeout D [--soft-turns N] [--claude PATH] [--model M] [--effort E] [--push-each-run] [--log-dir DIR] " +
 			"(--soft-turns: after this many turns a run gets no new batch and ends once its batch is submitted; the batches a run leaves unsubmitted are submitted when their out file is there and released otherwise) " +
 			"(--push-each-run: after every run, commit the tw worktree as \"" + progressSubject + " <raw tag>\" and push it to the tw of origin) " +
 			"(--log-dir: keep the stream of every run, the batch log and the result in DIR); " +
@@ -49,6 +50,7 @@ func runTranslate(ctx *cli.Context, args []string) error {
 	softTurns := flags.Int("soft-turns", 0, "after this many turns a run gets no new batch, and ends once the batch it has is submitted (0: only --max-turns)")
 	claude := flags.String("claude", "", "the claude command (default: claude, from PATH)")
 	model := flags.String("model", "", "the model of the runs (default: $LCT_MODEL)")
+	effort := flags.String("effort", "", "the --effort of the runs: "+strings.Join(translate.Efforts, ", ")+" (default: $LCT_EFFORT; neither: the default of the CLI)")
 	pushEachRun := flags.Bool("push-each-run", false, "after every run, commit the tw worktree and push it to the tw of origin, so that a runner that is lost loses one run at most")
 	logDir := flags.String("log-dir", "", "keep the process in this directory: round-NN.jsonl and round-NN.stderr of every run, batches.jsonl and result.json")
 	notRun := flags.String("not-run", "", "run nothing: record in .meta/translate.json that the translation was not run, for this reason "+
@@ -83,6 +85,12 @@ func runTranslate(ctx *cli.Context, args []string) error {
 	}
 	if *model == "" {
 		return cli.UserError("translate: no model to run: set LCT_MODEL (or give --model)")
+	}
+	if *effort == "" {
+		*effort = os.Getenv("LCT_EFFORT")
+	}
+	if *effort != "" && !slices.Contains(translate.Efforts, *effort) {
+		return cli.UserError("translate: --effort must be one of " + strings.Join(translate.Efforts, ", "))
 	}
 	// A command with a directory in it is relative to where the user is, not
 	// to the repo root the runs work in.
@@ -146,6 +154,7 @@ func runTranslate(ctx *cli.Context, args []string) error {
 		Root:       ctx.Root,
 		Claude:     *claude,
 		Model:      *model,
+		Effort:     *effort,
 		MaxUSD:     *maxUSD,
 		Deadline:   time.Now().Add(*deadline),
 		MaxTurns:   *maxTurns,

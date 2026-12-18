@@ -16,7 +16,7 @@ allowed-tools:
 
 ## 限制
 
-- 只寫 `work/` 底下的檔案，也就是 `work/batches/<id>.out.json`。不改 `.meta/`、指引、詞彙表、規則（`guides/`、`glossary/`、`rules/`）或其他任何檔案；狀態只經由 `bin/lct` 改變
+- 只寫 `work/` 底下的檔案，也就是 `work/batches/<id>.out.json` 與 `work/problems.md`（見「回報任務或環境的問題」）。不改 `.meta/`、指引、詞彙表、規則（`guides/`、`glossary/`、`rules/`）或其他任何檔案；狀態只經由 `bin/lct` 改變
 - 規則有問題、不清楚或互相矛盾時，照最合理的方式翻，並寫在該單位的 `note`
 - 執行 `bin/lct` 時不加 `--model`：模型由環境變數 `LCT_MODEL` 提供；沒有設定時 `batch submit` 會失敗，就停止並回報
 
@@ -39,17 +39,18 @@ allowed-tools:
 
 ## 退回
 
-`batch submit` 的結果有 `accepted`、`rejected`（`[{key, errors: [{code, severity, class, message}]}]`）、`warnings`、`needs_review`、`released`，另有 `terms`（新記下的暫定詞數）與 `terms_skipped`（略過的登記與理由，不影響單位，不必處理）。
+`batch submit` 的結果有 `accepted`、`rejected`（`[{key, errors: [{code, severity, class, message}]}]`）、`to_fix`、`warnings`、`needs_review`、`released`，另有 `terms`（新記下的暫定詞數）與 `terms_skipped`（略過的登記與理由，不影響單位，不必處理）。
 
 `term-differs` 退回：這次第一次登記的暫定詞與既有譯名或舊譯不同，用了這個寫法的單位都退回，`message` 列出舊譯的寫法與例句。指的是同一個東西就改用舊譯的寫法，並把那筆 `terms` 拿掉；語境真的不同才保留寫法，在 `note` 寫出 KR 原詞與理由。
 
 `terms_differ` 是這樣收下（`note` 寫出了 KR 原詞）、與既有譯名或舊譯不同的暫定詞（`existing` 是名稱表的既有譯名，`old_units` 是 KR 含這個詞的舊譯單位數，`old_with` 是其中含暫定譯法的，`examples` 是舊譯例句）：已記下但沒有生效，之後的批次不會帶它。
 
-- **要修正的單位**：在 `rejected` 中、不在 `needs_review` 中，而且 `errors` 裡沒有任何一個 `code` 是協定錯誤碼：`lease-lost`、`not-in-batch`、`duplicate-key`、`kr-missing`、`kr-changed`、`needs-review`
-- 其他被退回的單位不再處理：`needs_review` 中的已用完嘗試次數，`lct` 已寫入替代文字；含協定錯誤碼的不能重送
+- **要修正的單位**是 `to_fix` 列出的 key；`rejected` 裡的其他單位不再處理（已用完嘗試次數，或不能重送）
 - **修正方式**：依 `errors` 的 `message` 修正（`severity` 為 `hard` 的一定要改）。保留整個 `work/batches/<id>.out.json`，只就地修改要修正的單位的條目，其他條目與 `note` 都不動，再執行 `bin/lct batch submit <id> --json` 送出整個檔案。用同一個 `<id>`：這些單位的租約仍屬於這個批次。已收下的單位重送不會有影響；不處理的單位會再被退回，不必理會。重複到沒有要修正的單位為止
-- 批次有 `glossary_check: "warn"` 時，`term-missing` 只是警告，不會退回；詞彙表譯名是預設，語境不合可以不用，不用時請在 `note` 寫出 KR 原詞與理由（會列入詞彙統計，不寫也不會退回）。`forbidden-term` 照樣退回
-- `term-missing` 預設只是警告，`check: "off"` 的條目不會有；條目有 `check: "hard"` 時，缺少詞彙表指定的譯法才會退回（`glossary_check: "warn"` 的批次除外，見上一點），暫定詞不會：先改用指定的譯法。真有例外（例如 KR 的詞在這裡是別的意思）就不改譯文，在該單位的 `note` 寫出 KR 原詞與理由（如「시즌：劇中季節，非遊戲賽季」）再送出；`note` 沒有寫出原詞，一樣會被退回
 - 嘗試次數由 `lct` 計算，到上限的單位會出現在 `needs_review`，不必自己數
-- `warnings` 的單位已經收下，不必處理。沒有 `key` 的一筆 `code: rules-dirty` 是整批的警告：規則有沒 commit 的修改，這批紀錄記下的規則 commit 不含這些修改；照樣繼續，最後的回報中提一句
-- `released` 不是空的，表示 out 檔漏了這些單位。這是錯誤，不可忽略：在最後的回報中列出批次 id 與這些 key（它們已放回待譯清單，之後會再發放）
+- `warnings` 的單位已經收下，不必處理。沒有 `key` 的一筆 `code: rules-dirty` 是整批的警告：規則有沒 commit 的修改，這批紀錄記下的規則 commit 不含這些修改；照樣繼續，在 `work/problems.md` 記一行
+- `released` 不是空的，表示 out 檔漏了這些單位。這是錯誤，不可忽略：在 `work/problems.md` 記下批次 id 與這些 key（它們已放回待譯清單，之後會再發放）
+
+## 回報任務或環境的問題
+
+CI 裡沒有人看這次執行的最後回報。任務或環境本身有問題時，在 `work/problems.md` 加一行，寫明哪個批次、哪個指令或檔案、哪裡不對，例如：批次檔缺欄位或讀不到、`lct` 失敗卻沒有說明、錯誤訊息與實際情形不符、指引指向不存在的檔案。不寫金鑰、權杖或檔案內容。每次更新後由人閱讀，執行中不會有人回覆：寫完照常繼續，要停止的情形照「流程」的規定。翻譯規則的疑問照舊寫在單位的 `note`。

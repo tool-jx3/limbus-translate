@@ -5030,65 +5030,18 @@ func TestWorkflowReadsLctJSON(t *testing.T) {
 	})
 }
 
-// A missing glossary rendering is rejected at submission (term-missing); the
-// exception is a note that names the Korean term. The translator is told so
-// by the shared prompt and by the translate-pending skill, which also fixes
-// the rejected units.
+// A glossary rendering the translation departs from is explained in the note,
+// with the KR term and the reason; the shared prompt says so once, for every
+// batch. How hard submission holds a unit to it (term-missing, check: hard,
+// glossary_check: warn) is not the translator's to weigh: the message of the
+// issue says what to do (validate's TestTermMissing checks that it names the
+// term and the note).
 func TestTermMissingExceptionIsExplained(t *testing.T) {
 	_, prompt := readRepoFile(t, filepath.Join(repoRoot, "prompts", "translate.md"))
-	_, skill := readRepoFile(t, filepath.Join(repoRoot, ".claude", "skills", "translate-pending", "SKILL.md"))
-	for name, text := range map[string]string{"prompts/translate.md": prompt, "translate-pending/SKILL.md": skill} {
-		for _, want := range []string{"term-missing", "`note`", "시즌"} {
-			if !strings.Contains(text, want) {
-				t.Errorf("%s does not mention %s (the glossary rendering is held to, and a note names the exception)", name, want)
-			}
+	for _, want := range []string{"`note` 寫出 KR 原詞與理由", "시즌"} {
+		if !strings.Contains(prompt, want) {
+			t.Errorf("prompts/translate.md does not mention %s (a note names the exception)", want)
 		}
-	}
-	// The whole sentence: the note has to write the KR term, or the unit is
-	// rejected all the same.
-	texts := map[string]string{"prompts/translate.md": prompt, "translate-pending/SKILL.md": skill}
-	for name, want := range map[string]string{
-		"prompts/translate.md":       "又沒有寫出這個原詞，照樣退回",
-		"translate-pending/SKILL.md": "`note` 沒有寫出原詞，一樣會被退回",
-	} {
-		text := texts[name]
-		if !strings.Contains(text, want) {
-			t.Errorf("%s lacks %q (a note that does not write the KR term does not excuse the missing rendering)", name, want)
-		}
-	}
-}
-
-// A batch with glossary_check: warn makes the glossary rendering a default:
-// the translator may depart from it, and still gives the reason in the note.
-func TestGlossaryWarnIsExplained(t *testing.T) {
-	_, prompt := readRepoFile(t, filepath.Join(repoRoot, "prompts", "translate.md"))
-	_, skill := readRepoFile(t, filepath.Join(repoRoot, ".claude", "skills", "translate-pending", "SKILL.md"))
-	for name, text := range map[string]string{"prompts/translate.md": prompt, "translate-pending/SKILL.md": skill} {
-		for _, want := range []string{"glossary_check", "預設", "`note` 寫出 KR 原詞與理由", "不寫也不會退回", "請在", "forbidden"} {
-			if !strings.Contains(text, want) {
-				t.Errorf("%s does not mention %s (a warn batch makes the rendering a default, the reason still goes in the note)", name, want)
-			}
-		}
-	}
-	for name, text := range map[string]string{"prompts/translate.md": prompt, "translate-pending/SKILL.md": skill} {
-		if strings.Contains(text, "仍要") {
-			t.Errorf("%s says 仍要: the note is optional in a warn batch, the wording must be advisory", name)
-		}
-	}
-	for name, want := range map[string]string{
-		"prompts/translate.md":       "`glossary_check: \"warn\"` 的批次除外",
-		"translate-pending/SKILL.md": "`glossary_check: \"warn\"` 的批次除外",
-	} {
-		text := prompt
-		if name != "prompts/translate.md" {
-			text = skill
-		}
-		if !strings.Contains(text, want) {
-			t.Errorf("%s lacks %q (the unconditional term-missing rejection is qualified for warn batches)", name, want)
-		}
-	}
-	if !strings.Contains(prompt, "詞彙統計") {
-		t.Error("prompts/translate.md does not say the reasons feed the term statistics")
 	}
 }
 
@@ -5111,19 +5064,20 @@ func TestMergedBatchIsExplained(t *testing.T) {
 	}
 }
 
-// A glossary entry applies where its kr stands as a word (a following particle
-// or ending still counts) and inside a longer word only with match: substring;
-// the shared prompt says so, or the translator reads "KR 含 kr" as a substring
-// test and is told of entries that do not apply.
+// Where a glossary entry applies (its kr as a word, inside a longer word only
+// with match: substring) is worked out by lct (rules.Term.OccursIn), and the
+// entry's units list the units it applies to. The shared prompt says the
+// units are already worked out, and does not ask the translator to match the
+// words again.
 func TestPromptExplainsWhereAGlossaryEntryApplies(t *testing.T) {
 	_, prompt := readRepoFile(t, filepath.Join(repoRoot, "prompts", "translate.md"))
-	for _, want := range []string{"單獨成詞", "後面接助詞或語尾仍算", "`match: substring`"} {
-		if !strings.Contains(prompt, want) {
-			t.Errorf("prompts/translate.md lacks %q (an entry applies where its kr stands as a word, inside a longer word only with match: substring)", want)
-		}
+	if !strings.Contains(prompt, "哪些單位的 KR 含這個詞，`lct` 已經算好") {
+		t.Error("prompts/translate.md does not say lct has worked out which units hold an entry")
 	}
-	if strings.Contains(prompt, "KR 含 `kr` 時用 `zh`；") {
-		t.Error("prompts/translate.md still says a glossary entry applies wherever the KR contains kr")
+	for _, old := range []string{"KR 含 `kr` 時用 `zh`；", "單獨成詞才算含"} {
+		if strings.Contains(prompt, old) {
+			t.Errorf("prompts/translate.md still asks the translator to match the entry (%q)", old)
+		}
 	}
 }
 
@@ -5219,20 +5173,14 @@ func TestReviewPageMissingScopeID(t *testing.T) {
 	}
 }
 
-// glossaryCheckSays are the texts of the shared prompt and of the
-// translate-pending skill that tell the translator only an entry with
-// check: hard has a missing rendering rejected, that one of check: off does
-// not even warn, and that any listed jp or en form counts, with why each is
-// needed.
+// glossaryCheckSays are the texts of the shared prompt that tell the
+// translator the glossary renderings are defaults for the units of each
+// entry, that one of check: off is a suggestion only, and that any listed jp
+// or en form counts, with why each is needed.
 var glossaryCheckSays = []struct{ in, text, why string }{
 	{"prompt", "`glossary` 的 `zh` 是本專案的預設譯名，用在條目的 `units` 列出的單位", "the glossary renderings are not the defaults used in the units of each entry"},
-	{"prompt", "只有條目有 `check: \"hard\"` 時，缺少 `zh` 才會退回", "only check: hard rejects a missing rendering"},
-	{"prompt", "`note` 寫出原詞就收下", "a note that names the term is not said to be accepted"},
-	{"prompt", "暫定詞不會退回", "a provisional term is not said to only warn"},
-	{"skill", "條目有 `check: \"hard\"` 時，缺少詞彙表指定的譯法才會退回", "only check: hard rejects a missing rendering"},
-	{"prompt", "`check: \"off\"` 的條目是一般用語，`zh` 只是建議，缺少也不警告", "an entry of check: off is not said to draw no warning"},
+	{"prompt", "`check: \"off\"` 的條目是一般用語，`zh` 只是建議", "an entry of check: off is not said to be a suggestion only"},
 	{"prompt", "條目的 `jp`、`en` 是清單時，是同一個詞的幾種詞形，含任一個就算", "a list of jp or en forms is not said to count by any of them"},
-	{"skill", "`term-missing` 預設只是警告，`check: \"off\"` 的條目不會有", "an entry of check: off is not said to have no term-missing"},
 }
 
 // glossaryCheckProblems lists what prompt and skill lack of glossaryCheckSays.
@@ -5286,7 +5234,7 @@ func TestGlossaryCheckHardIsExplained(t *testing.T) {
 // schema declares them and the shared prompt explains them.
 func TestNamesAreExplainedToTheTranslator(t *testing.T) {
 	_, prompt := readRepoFile(t, filepath.Join(repoRoot, "prompts", "translate.md"))
-	for _, want := range []string{"`names`", "`name-differs`", "`same_text`", "順序表示優先"} {
+	for _, want := range []string{"`names`", "`own: true`", "`same_text`", "依據的先後"} {
 		if !strings.Contains(prompt, want) {
 			t.Errorf("prompts/translate.md does not say %q", want)
 		}

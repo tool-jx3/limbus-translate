@@ -21,6 +21,7 @@ import (
 	"os"
 	"os/exec"
 	"path/filepath"
+	"slices"
 	"strconv"
 	"strings"
 	"syscall"
@@ -88,6 +89,10 @@ type Options struct {
 	// Model is the model of the runs. It is given with --model and in the
 	// environment variable LCT_MODEL, which lct batch submit records.
 	Model string
+	// Effort, when not empty, is the --effort of the runs (low, medium, high,
+	// xhigh, max). Empty leaves it to the CLI and the model, whose default can
+	// be lower than the work needs.
+	Effort string
 	// MaxUSD caps the spend: no new run starts once the runs so far cost this
 	// much, so the last run may go over it by what one run costs.
 	MaxUSD float64
@@ -142,14 +147,22 @@ type Options struct {
 	waitDelay time.Duration
 }
 
+// Efforts are the values --effort of the CLI takes.
+var Efforts = []string{"low", "medium", "high", "xhigh", "max"}
+
 // Result is what a Run did.
 type Result struct {
 	Model string `json:"model"`
+	// Effort is the --effort of the runs; empty when none was given.
+	Effort string `json:"effort,omitempty"`
 	// Runs counts the claude processes that were started.
 	Runs int `json:"runs"`
 	// CostUSD is the sum of total_cost_usd of the runs. A run that failed but
 	// said what it cost is in it.
 	CostUSD float64 `json:"cost_usd"`
+	// Usage is the sum of the usage of the runs, by billing class, as their
+	// results report it; a run that reported none adds nothing.
+	Usage Usage `json:"usage"`
 	// Stopped is why Run ended, one of the Stop constants; Error says what
 	// went wrong when it is StopError.
 	Stopped string `json:"stopped"`
@@ -188,6 +201,8 @@ func (o Options) check() error {
 		bad = "Root is empty"
 	case o.Model == "":
 		bad = "Model is empty"
+	case o.Effort != "" && !slices.Contains(Efforts, o.Effort):
+		bad = "Effort must be empty or one of " + strings.Join(Efforts, ", ")
 	case !(o.MaxUSD > 0):
 		bad = "MaxUSD must be positive"
 	case o.SoftTurns < 0 || (o.SoftTurns > 0 && (o.SoftTurns >= o.MaxTurns || o.StopFile == "")):
@@ -240,7 +255,7 @@ func Run(opt Options) (*Result, error) {
 		log = io.Discard
 	}
 
-	res := &Result{Model: opt.Model}
+	res := &Result{Model: opt.Model, Effort: opt.Effort}
 	removeStop := func() {
 		if opt.StopFile != "" {
 			if err := os.Remove(opt.StopFile); err != nil && !errors.Is(err, os.ErrNotExist) {
@@ -287,18 +302,23 @@ func Run(opt Options) (*Result, error) {
 
 		fmt.Fprintf(log, "round %d: cost so far $%.2f, available %d\n", round, res.CostUSD, avail)
 		removeStop()
-		cost, turns, started, err := runOnce(opt, round, log)
+		var usage Usage
+		start := time.Now()
+		cost, turns, started, err := runOnce(opt, round, log, &usage)
+		took := time.Since(start).Round(time.Second)
 		if started {
 			res.Runs++
 		}
 		res.CostUSD += cost
+		res.Usage.add(usage)
 		if started && opt.Settle != nil {
 			if serr := opt.Settle(round); serr != nil {
 				fmt.Fprintf(log, "round %d: settling the batches of the run: %v\n", round, serr)
 			}
 		}
 		if err == nil {
-			fmt.Fprintf(log, "round %d: ended after %d turns, cost $%.2f\n", round, turns, cost)
+			fmt.Fprintf(log, "round %d: ended after %d turns and %v, cost $%.2f; tokens: input %d, cache write %d, cache read %d, output %d\n",
+				round, turns, took, cost, usage.InputTokens, usage.CacheCreationInputTokens, usage.CacheReadInputTokens, usage.OutputTokens)
 		}
 		if err != nil {
 			// The run may have translated some units before it failed.
@@ -315,6 +335,22 @@ func Run(opt Options) (*Result, error) {
 	}
 }
 
+// Usage is the tokens of runs by billing class, as the result of a run of
+// the claude CLI reports them.
+type Usage struct {
+	InputTokens              int64 `json:"input_tokens"`
+	CacheCreationInputTokens int64 `json:"cache_creation_input_tokens"`
+	CacheReadInputTokens     int64 `json:"cache_read_input_tokens"`
+	OutputTokens             int64 `json:"output_tokens"`
+}
+
+func (u *Usage) add(v Usage) {
+	u.InputTokens += v.InputTokens
+	u.CacheCreationInputTokens += v.CacheCreationInputTokens
+	u.CacheReadInputTokens += v.CacheReadInputTokens
+	u.OutputTokens += v.OutputTokens
+}
+
 // errNoCost is the error of a run whose result does not say what it cost.
 var errNoCost = errors.New("claude printed no total_cost_usd: the cost of the run is unknown")
 
@@ -328,6 +364,7 @@ type output struct {
 	Subtype      string   `json:"subtype"`
 	NumTurns     int      `json:"num_turns"`
 	Result       string   `json:"result"`
+	Usage        *Usage   `json:"usage"`
 }
 
 // decodeOutput reads the result a run printed: the last event of type result
@@ -436,17 +473,23 @@ func (w *streamWatch) line(line []byte) {
 // runOnce runs claude once in the process group of its own, so that a run
 // that hangs is killed with everything it started. It returns the cost the
 // run reported (0 when it did not), whether the process was started, and the
-// reason the run failed, if it did.
-func runOnce(opt Options, round int, log io.Writer) (cost float64, turns int, started bool, err error) {
+// reason the run failed, if it did. The usage the run reported, if any, is
+// written to usage.
+func runOnce(opt Options, round int, log io.Writer, usage *Usage) (cost float64, turns int, started bool, err error) {
 	ctx, cancel := context.WithTimeout(context.Background(), opt.RunTimeout)
 	defer cancel()
 
-	cmd := exec.CommandContext(ctx, opt.Claude,
+	args := []string{
 		"-p", skill,
 		"--output-format", "stream-json", "--verbose",
 		"--model", opt.Model,
 		"--max-turns", strconv.Itoa(opt.MaxTurns),
-		"--disallowedTools", gitDenied)
+		"--disallowedTools", gitDenied,
+	}
+	if opt.Effort != "" {
+		args = append(args, "--effort", opt.Effort)
+	}
+	cmd := exec.CommandContext(ctx, opt.Claude, args...)
 	cmd.Dir = opt.Root
 	cmd.Env = append(os.Environ(), "LCT_MODEL="+opt.Model)
 	cmd.SysProcAttr = &syscall.SysProcAttr{Setpgid: true}
@@ -493,6 +536,9 @@ func runOnce(opt Options, round int, log io.Writer) (cost float64, turns int, st
 
 	out, decodeErr := decodeOutput(stdout.buf.Bytes())
 	turns = out.NumTurns
+	if decodeErr == nil && out.Usage != nil {
+		*usage = *out.Usage
+	}
 	badCost := false
 	if decodeErr == nil && out.TotalCostUSD != nil {
 		if validCost(*out.TotalCostUSD) {
