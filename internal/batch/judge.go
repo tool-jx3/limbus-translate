@@ -2,6 +2,7 @@ package batch
 
 import (
 	"slices"
+	"strings"
 
 	"github.com/tool-jx3/limbus-translate/internal/rules"
 	"github.com/tool-jx3/limbus-translate/internal/units"
@@ -44,7 +45,10 @@ type Verdict struct {
 // translations that are already there.
 //
 // Foreign names are warned about only when the translation is accepted, so a
-// rejected verdict never carries them.
+// rejected verdict never carries them. A foreign name that this translation
+// itself gives a name of kr, by an entry or by the main rendering of the
+// existing name, is not foreign there: the list dates from the bootstrap, and
+// the names have moved on since.
 func Judge(env Env, prov []rules.Term, file, pointer, kr, zh, note, jp, en string) Verdict {
 	zh = validate.Normalize(kr, zh)
 	if validate.KeywordField(file, pointer) {
@@ -74,7 +78,12 @@ func Judge(env Env, prov []rules.Term, file, pointer, kr, zh, note, jp, en strin
 	if validate.HasHard(issues) {
 		return Verdict{ZH: zh, Issues: issues, Rejected: true}
 	}
-	issues = append(issues, foreignNameIssues(zh, env.ForeignNames, env.Rules.ForeignIgnore)...)
+	ours := func(name string) bool {
+		return slices.ContainsFunc(entries, func(t rules.Term) bool {
+			return strings.Contains(t.ZH, name) || slices.ContainsFunc(t.Also, func(a string) bool { return strings.Contains(a, name) })
+		}) || env.Names.Gives(kr, name)
+	}
+	issues = append(issues, foreignNameIssues(zh, env.ForeignNames, env.Rules.ForeignIgnore, ours)...)
 	return Verdict{ZH: zh, Issues: issues}
 }
 

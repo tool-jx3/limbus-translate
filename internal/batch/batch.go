@@ -62,7 +62,8 @@ type Env struct {
 	RulesCommit string
 	// ForeignNames are names the translation must not use (see
 	// bootstrap.ForeignNames); Submit warns about them, except the words of
-	// Rules.ForeignIgnore.
+	// Rules.ForeignIgnore and the names this translation itself gives a name
+	// of the KR text (see Judge).
 	ForeignNames []string
 	// KeywordNames are the Chinese names of the keywords (see KeywordNames).
 	// Submit puts a half-width space after each of them that follows a count

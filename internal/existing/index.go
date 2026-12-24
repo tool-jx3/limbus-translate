@@ -210,6 +210,29 @@ func (ix *Index) Mentions(kr string, always map[string]bool) []*Name {
 	return out
 }
 
+// Gives reports whether zh is, or is part of, the main rendering of a name
+// that kr is or mentions (see Mentions): this translation then calls that name
+// zh. A rendering that is not the main one does not count, as it may be the
+// slip a check on zh is there to find.
+func (ix *Index) Gives(kr, zh string) bool {
+	zh = oneLine(Plain(zh))
+	if ix == nil || zh == "" {
+		return false
+	}
+	found := ix.Mentions(kr, nil)
+	if n := ix.Lookup(kr); n != nil {
+		found = append(found, n) // a short name on its own is no mention
+	}
+	for _, n := range found {
+		for _, v := range n.Variants {
+			if len(v.Renderings) > 0 && strings.Contains(oneLine(v.Renderings[0].ZH), zh) {
+				return true
+			}
+		}
+	}
+	return false
+}
+
 // oneLine turns each line break of s into a space, for Mentions: a name such
 // as a personality title is often written on two lines ("LCB\n수감자") and
 // mentioned on one ("LCB 수감자").

@@ -3,6 +3,7 @@
     "allow": [
       "Bash(bin/lct batch *)",
       "Bash(bin/lct pending *)",
+      "Bash(bin/lct search *)",
       "Bash(bin/lct validate *)",
       "Bash(bin/lct rules lint*)",
       "Bash(bin/lct guide resolve *)",

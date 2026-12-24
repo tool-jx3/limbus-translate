@@ -5,6 +5,7 @@ disable-model-invocation: true
 allowed-tools:
   - Bash(bin/lct batch *)
   - Bash(bin/lct pending *)
+  - Bash(bin/lct search *)
   - Bash(go build -o bin/lct ./cmd/lct)
   - Read(./**)
   - Edit(./work/**)
@@ -29,6 +30,8 @@ allowed-tools:
    - 否則記下 `batch`（批次 id，以下寫作 `<id>`）、`path`（批次檔）與 `units`（單位數）
 2. 讀批次檔，格式見 `schemas/batch.schema.json`。檔案長時分段讀，確定讀到全部 `units`。劇情以外的批次可能含同族群的多個檔案（`files`），每個單位的 `file` 是它所在的檔案，依檔名判斷的事（語氣）以單位的 `file` 為準；`glossary` 條目哪些單位要用，看條目的 `units`。讀 `prompts/translate.md`，再依序讀批次 `guides` 列出的檔案。讀過的檔案只有在內容仍完整留在上下文中時才可以不重讀；不確定就重讀
 3. 依 `prompts/translate.md` 翻譯全部單位，寫成 `work/batches/<id>.out.json`，格式見 `schemas/batch-out.schema.json`；物件數要等於 `units`。詞彙表沒有、但應統一譯法的名稱，除了 `note`，也在該單位的 `terms` 登記 `{kr, zh}`（`kr` 用 KR 原文中的完整詞），規則見 `prompts/translate.md`
+   - 批次的資料不夠判斷既有譯文怎麼寫時，用 `bin/lct search --json --limit 20 --text '<正規表示式>'` 查：比對 KR 或譯文，結果把兩者並列。這次更新已送出的譯文只有這樣查得到，`.work/tw/LimbusCompany_Data/` 是上次建置的內容，還沒有它們。結果是整段文字，查常見的詞時用 `--file 'Skills*'` 之類的樣式縮小範圍；只想看句式片段時，用 `grep` 查 `.work/` 也可以
+   - 一次只執行一個指令，不接 `|`、`;`、`&&` 或 `echo`：沒有列在工具清單的指令會被擋下
 4. 執行 `bin/lct batch submit <id> --json`：
    - exit 0：全部收下
    - exit 1 且有 JSON 結果：有單位被退回，依下方「退回」處理

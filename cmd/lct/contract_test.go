@@ -67,10 +67,12 @@ type skillFrontmatter struct {
 
 // translatePendingTools are the tools of the translate-pending skill (R35):
 // batch text is untrusted, so it may write nothing outside work/ and run no
-// lct command beyond batch and pending.
+// lct command beyond batch, pending and search. search only reads, and only
+// the KR texts and translations that Read(./**) reaches as well.
 var translatePendingTools = []string{
 	"Bash(bin/lct batch *)",
 	"Bash(bin/lct pending *)",
+	"Bash(bin/lct search *)",
 	"Bash(go build -o bin/lct ./cmd/lct)",
 	"Read(./**)",
 	"Edit(./work/**)",
@@ -103,6 +105,7 @@ var weeklyUpdateTools = []string{
 	"Bash(bin/lct plan *)",
 	"Bash(bin/lct batch *)",
 	"Bash(bin/lct pending *)",
+	"Bash(bin/lct search *)",
 	"Bash(bin/lct build *)",
 	"Bash(go build -o bin/lct ./cmd/lct)",
 	"Read(./**)",
@@ -421,6 +424,7 @@ func checkSkillTools(file string, tools, commands []string) []string {
 var settingsAllow = []string{
 	"Bash(bin/lct batch *)",
 	"Bash(bin/lct pending *)",
+	"Bash(bin/lct search *)",
 	"Bash(bin/lct validate *)",
 	"Bash(bin/lct rules lint*)",
 	"Bash(bin/lct guide resolve *)",

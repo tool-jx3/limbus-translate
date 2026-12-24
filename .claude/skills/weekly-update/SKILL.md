@@ -8,6 +8,7 @@ allowed-tools:
   - Bash(bin/lct plan *)
   - Bash(bin/lct batch *)
   - Bash(bin/lct pending *)
+  - Bash(bin/lct search *)
   - Bash(bin/lct build *)
   - Bash(go build -o bin/lct ./cmd/lct)
   - Read(./**)

@@ -2873,6 +2873,37 @@ func TestGlossaryFileScopeReplacesTheGeneralTerm(t *testing.T) {
 	}
 }
 
+// The list of foreign names dates from the bootstrap: one that this translation
+// has come to use for a name of the KR text is not warned about there, and
+// still is where the KR text names somebody else.
+func TestForeignNameThatIsOurs(t *testing.T) {
+	texts := []string{"뒤부아", "신부가 왔다", "뫼르소가 왔다"}
+	kr := map[string]string{"Other.json": dataList(t, len(texts), "", func(i int) string { return texts[i] })}
+	env := newEnv(t, kr, nil, nil)
+	env.ForeignNames = []string{"杜布瓦", "神父"}
+	env.Rules.Glossary = []rules.Term{{KR: "신부", ZH: "神父", Status: "approved"}}
+	env.Names = existing.NewIndex(&existing.Table{RawTag: testTag, Fields: []string{"teller"}, Names: []existing.Name{
+		{KR: "뒤부아", Variants: []existing.Variant{{Renderings: []existing.Rendering{{ZH: "杜布瓦", Units: 9}}}}},
+	}}, env.Rules, nil)
+	seed(t, env, items("Other.json", 0, len(texts))...)
+	b := mustNext(t, env, NextOptions{})
+
+	res, err := Submit(env, b, []OutUnit{
+		{Key: key("Other.json", 0), ZH: "杜布瓦"},
+		{Key: key("Other.json", 1), ZH: "神父來了"},
+		{Key: key("Other.json", 2), ZH: "杜布瓦來了"},
+	}, "m", 3)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(res.Accepted) != 3 {
+		t.Fatalf("accepted %v rejected %v, want all accepted", res.Accepted, res.Rejected)
+	}
+	if len(res.Warnings) != 1 || res.Warnings[0].Key != key("Other.json", 2) || !hasCode(res.Warnings[0].Issues, CodeForeignName) {
+		t.Errorf("warnings = %+v, want a foreign-name for the third unit only", res.Warnings)
+	}
+}
+
 func TestForeignNameIgnoreList(t *testing.T) {
 	kr := map[string]string{"Other.json": dataList(t, 2, "", func(i int) string { return fmt.Sprintf("엄마와 뫼르소 %d", i) })}
 	env := newEnv(t, kr, nil, nil)
