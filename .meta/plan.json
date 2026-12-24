@@ -1,7 +1,7 @@
 {
   "raw_tag": "raw-20261224",
   "prev_raw_tag": "raw-20261217",
-  "rules_commit": "af20e1bae6b9a03a78beb4b0e0e645f3a438599c",
+  "rules_commit": "8faf58082c91c2c985d761dc4c037a04eddc8066",
   "changes": {
     "unchanged": 282458,
     "moved": 2209,
@@ -70,8 +70,8 @@
       "LimtochessUI.json"
     ]
   },
-  "copy": 379,
-  "reused": 272,
+  "copy": 0,
+  "reused": 0,
   "number_patched": 0,
   "adjustments": {
     "applied": 508,
@@ -136,15 +136,24 @@
     "expired": []
   },
   "requeue_applied": [],
-  "rewrite_applied": [],
+  "rewrite_applied": [
+    {
+      "id": "2026-12-24-review49-christmas-eve",
+      "units": 1
+    },
+    {
+      "id": "2026-12-24-review49-tv-special",
+      "units": 4
+    }
+  ],
   "frozen_changed": [],
   "new_speakers": [],
   "field_changes": [],
   "new_files_default_family": [],
-  "pending": 750,
+  "pending": 0,
   "name_table": {
     "raw_tag": "raw-20261224",
-    "built": true,
+    "built": false,
     "names": 9069,
     "same_texts": 5611
   }

@@ -1,0 +1,132 @@
+{
+  "tag": "zh-TW-20261224.2",
+  "prev_tag": "zh-TW-20261224.1",
+  "released_at": "2026-12-24T04:20:10Z",
+  "prev_released_at": "2026-12-24T03:45:22Z",
+  "raw_tag": "raw-20261224",
+  "prev_raw_tag": "raw-20261224",
+  "rules_commit": "8faf58082c91c2c985d761dc4c037a04eddc8066",
+  "prev_rules_commit": "af20e1bae6b9a03a78beb4b0e0e645f3a438599c",
+  "counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 5
+  },
+  "copy_counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 0
+  },
+  "other_files": [],
+  "entries": [
+    {
+      "file": "GachaTitle.json",
+      "field": "content",
+      "ptr": "/dataList/226/content",
+      "kind": "zh-changed",
+      "new_kr": "신규 인격 · E.G.O 특정 추출 오트쿠튀르::르누아르 B2F 염색실 이스마엘 · 특별 편성 : 크리스마스의 노동 돈키호테",
+      "old_zh": "新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別節目：聖誕節的勞動 唐吉訶德",
+      "new_zh": "新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別編成：聖誕節的勞動 唐吉訶德",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-review49-tv-special"
+        }
+      ]
+    },
+    {
+      "file": "IAPProduct-a1c10.json",
+      "field": "desc",
+      "ptr": "/dataList/25/desc",
+      "kind": "zh-changed",
+      "new_kr": "「신규 인격 · E.G.O 특정 추출 오트쿠튀르::르누아르 B2F 염색실 이스마엘 · 특별 편성 : 크리스마스의 노동 돈키호테」 출시 기념 상품으로, 다음 구성품을 획득할 수 있습니다.\n\n· 추출 10회 티켓 x 4",
+      "old_zh": "「新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別節目：聖誕節的勞動 唐吉訶德」發布紀念限量組合包，內含以下物品：\n\n．十連提取券 × 4",
+      "new_zh": "「新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別編成：聖誕節的勞動 唐吉訶德」發布紀念限量組合包，內含以下物品：\n\n．十連提取券 × 4",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-review49-tv-special"
+        }
+      ]
+    },
+    {
+      "file": "IAPProduct-a1c10.json",
+      "field": "desc",
+      "ptr": "/dataList/26/desc",
+      "kind": "zh-changed",
+      "new_kr": "「신규 인격 · E.G.O 특정 추출 오트쿠튀르::르누아르 B2F 염색실 이스마엘 · 특별 편성 : 크리스마스의 노동 돈키호테」 출시 기념 상품으로, 다음 구성품을 획득할 수 있습니다.\n\n· 도약 모듈 - 인격 동기화 x 1\n· 인격 학습 티켓 IV x 90\n· 인격 학습 티켓 III x 40",
+      "old_zh": "「新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別節目：聖誕節的勞動 唐吉訶德」發布紀念限量組合包，內含以下物品：\n\n．跳躍成長模組 - 人格同步 × 1\n．人格訓練券IV × 90\n．人格訓練券III × 40",
+      "new_zh": "「新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別編成：聖誕節的勞動 唐吉訶德」發布紀念限量組合包，內含以下物品：\n\n．跳躍成長模組 - 人格同步 × 1\n．人格訓練券IV × 90\n．人格訓練券III × 40",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-review49-tv-special"
+        }
+      ]
+    },
+    {
+      "file": "IAPProduct-a1c10.json",
+      "field": "desc",
+      "ptr": "/dataList/27/desc",
+      "kind": "zh-changed",
+      "new_kr": "「신규 인격 · E.G.O 특정 추출 오트쿠튀르::르누아르 B2F 염색실 이스마엘 · 특별 편성 : 크리스마스의 노동 돈키호테」 출시 기념 상품으로, 다음 구성품을 획득할 수 있습니다.\n\n· 도약 모듈 - E.G.O 해석 [HE] x 1",
+      "old_zh": "「新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別節目：聖誕節的勞動 唐吉訶德」發布紀念限量組合包，內含以下物品：\n\n．跳躍成長模組 - E.G.O解析 [HE] × 1",
+      "new_zh": "「新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別編成：聖誕節的勞動 唐吉訶德」發布紀念限量組合包，內含以下物品：\n\n．跳躍成長模組 - E.G.O解析 [HE] × 1",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-review49-tv-special"
+        }
+      ]
+    },
+    {
+      "file": "MainUIText.json",
+      "field": "content",
+      "ptr": "/dataList/534/content",
+      "kind": "zh-changed",
+      "new_kr": "2026 크리스마스 이벤트 기념 상품으로, 다음 구성품을 획득할 수 있습니다.\n\n· 외형 투영 : 외곽 이웃들을 위한 선물을 준비하던 성탄 전야\n· 유저 배너 : 2026 크리스마스 이벤트 배너\n· 티켓 꾸미기 : 2026 크리스마스 이벤트\n\n※ 이미 보유한 유저 배너, 티켓 꾸미기를 중복하여 획득하는 경우에는 각각 끈 상자 25개로 전환되어 획득하게 됩니다.",
+      "old_zh": "此為2026聖誕節活動紀念商品，可獲得以下物品。\n\n．外觀投影：為郊區鄰居們準備禮物的平安夜\n．使用者橫幅：2026聖誕節活動橫幅\n．個人名片裝飾：2026聖誕節活動\n\n※ 重複獲得已持有的使用者橫幅、個人名片裝飾時，將分別轉換為25個紡錘箱。",
+      "new_zh": "此為2026聖誕節活動紀念商品，可獲得以下物品。\n\n．外觀投影：為郊區鄰居們準備禮物的聖誕前夕\n．使用者橫幅：2026聖誕節活動橫幅\n．個人名片裝飾：2026聖誕節活動\n\n※ 重複獲得已持有的使用者橫幅、個人名片裝飾時，將分別轉換為25個紡錘箱。",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-review49-christmas-eve"
+        }
+      ]
+    }
+  ],
+  "causes_version": 1,
+  "rules": {
+    "rewrite:2026-12-24-review49-christmas-eve": {
+      "kind": "rewrite",
+      "id": "2026-12-24-review49-christmas-eve",
+      "path": "rules/rewrite/2026-12-24-review49-christmas-eve.yaml",
+      "title": "審核 #49：外觀投影名稱寫人格名稱的「為郊區鄰居們準備禮物的聖誕前夕」",
+      "commit": "8faf58082c91c2c985d761dc4c037a04eddc8066"
+    },
+    "rewrite:2026-12-24-review49-tv-special": {
+      "kind": "rewrite",
+      "id": "2026-12-24-review49-tv-special",
+      "path": "rules/rewrite/2026-12-24-review49-tv-special.yaml",
+      "title": "審核 #49：「특별 편성」寫 E.G.O 名稱的「特別編成」",
+      "commit": "8faf58082c91c2c985d761dc4c037a04eddc8066"
+    }
+  }
+}
