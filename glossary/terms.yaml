@@ -7483,10 +7483,10 @@
 - kr: 특별 편성
   jp: 特別編成
   en: TV Special
-  zh: 特別編成
+  zh: 特別節目
   status: approved
   category: [ego]
-  notes: 2026-12-24 審核 #49：E.G.O「특별 편성 : 크리스마스의 노동」。E.G.O 名稱欄位等 10 個單位寫「特別編成」（照 JP），抽卡標題與商品說明 4 個單位寫成登記的「特別節目」（照 EN TV Special），以 rules/rewrite/2026-12-24-review49-tv-special.yaml 統一成「特別編成」。改用「特別節目」也說得通（KR 是電視的特別節目，遊戲裡「편성」多指編隊），待人決定
+  notes: 2026-12-24 ph 決定（審核 #49 後）：E.G.O「특별 편성 : 크리스마스의 노동」寫「特別節目」。KR、EN 都是電視特別節目；JP「特別編成」是電視台改播特別節目的用語，中文沒有這層意思，「編成」在遊戲裡又是編隊。rules/rewrite/2026-12-24-tv-special-programme.yaml 把 14 個單位改成「特別節目」
 
 - kr: 환봉과 본봉
   jp: 環縫いと本縫い

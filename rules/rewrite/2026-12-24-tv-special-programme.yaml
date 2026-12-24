@@ -1,0 +1,8 @@
+# ph 決定（2026-12-24）：「특별 편성」改用「特別節目」。KR、EN（TV Special）都是電視特別節目；JP「特別編成」是電視台改播特別節目的用語，中文沒有這層意思，「編成」在遊戲裡又是編隊。
+# 原本 10 個單位寫「特別編成」，審核 #49 的改寫檔 2026-12-24-review49-tv-special 又把另外 4 個改成「特別編成」；這個檔把 14 個單位都改成「特別節目」。
+reason: 'ph 決定「특별 편성」寫「特別節目」'
+files: ['BattleKeywords_Synergy.json', 'Bufs_Synergy.json', 'Egos.json', 'GachaTitle.json', 'IAPProduct-a1c10.json', 'Passive_Ego.json', 'Skills_Ego_Personality-03.json']
+origins: [claude]
+pattern: '特別編成：聖誕節的勞動'
+replace: '特別節目：聖誕節的勞動'
+kr_pattern: '특별 편성 : 크리스마스의 노동'
