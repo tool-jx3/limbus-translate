@@ -1,8 +1,8 @@
 {
   "raw_tag": "raw-20261224",
   "raw_token": "l20261224_Ei_dVMnlTAOOSyMNFY8q",
-  "rules_commit": "8faf58082c91c2c985d761dc4c037a04eddc8066",
-  "built_at": "2026-12-24T04:19:30Z",
+  "rules_commit": "8498a7806b218e19fde684c5cbab0e9bc0017660",
+  "built_at": "2026-12-24T04:28:22Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
@@ -10,8 +10,8 @@
   },
   "notes_seen": 1435,
   "zips": {
-    "zh-TW_complete_raw-20261224.zip": "d3aa9719b5b3f51350c99fd9864fa56750f53995ea916e91aeab6e5e9cde9d81",
-    "zh-TW_text_raw-20261224.zip": "9e0db1d5b5c67d6459b67530a12c6f24c3207101b6bcb310b85a757fa14c4d1e"
+    "zh-TW_complete_raw-20261224.zip": "248df965e3e5e9f74154faa478737020ce0983ba30f011b015d50e4a18958af9",
+    "zh-TW_text_raw-20261224.zip": "07b6dab248c0d06b4347dd326de71a112ccbee8e7fc9a091efb200a9d93a7c5a"
   },
   "report": {
     "origins": {
@@ -41,7 +41,7 @@
       "newline-space": 9,
       "page-count": 5,
       "shared-line": 10,
-      "term-missing": 815
+      "term-missing": 813
     },
     "missing_glyphs": [],
     "copied": [
@@ -188,7 +188,7 @@
     },
     "new_warnings": {
       "cross-group": 1,
-      "term-missing": 3
+      "term-missing": 1
     },
     "inconsistent": [
       {
@@ -673,25 +673,7 @@
       }
     ],
     "misaligned_files": 19,
-    "name_diffs": [
-      {
-        "kr": "LCB\n수감자",
-        "existing": [
-          {
-            "zh": "LCB\n罪人",
-            "units": 12
-          }
-        ],
-        "units": [
-          {
-            "key": "UI_Mission_MirrorDungeon8Event.json|/dataList/24/content",
-            "zh": "擊殺「開店搶購」、「繁雜的色彩」、「保存的信念」、「貪食的再臨」4種主題卡包BOSS時在編隊中（不包括待命人員）編入「LCB 罪人 莫梭」與至少6名屬於薛西弗斯的人格（不可使用租借編隊完成）",
-            "note": "句型照同檔既有任務（「擊殺「…」主題卡包BOSS時在編隊中（不包括待命人員）編入…（不可使用租借編隊完成）」）",
-            "kind": "mention"
-          }
-        ]
-      }
-    ],
+    "name_diffs": [],
     "term_diffs": [],
     "provisional_terms": [],
     "kept_rewrites": [],
