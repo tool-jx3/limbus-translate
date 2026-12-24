@@ -7398,3 +7398,108 @@
   status: approved
   category: [combat]
   notes: 2026-12-17 審核 #44：既有 154 處寫「減算硬幣」（Paratranz 135），這次新譯 BossRaidUI-5 寫成「負硬幣」（譯者 note 已請人確認），以 rules/rewrite/2026-12-17-review44-minus-coin.yaml 改回。「빼기 코인 스킬」等依語境寫「減算技能硬幣」「變動值為減算的技能硬幣」，所以只當參考、不警告；見 빼기 코인 인격
+
+- kr: 깊은바다염료
+  jp: 深海の染料
+  en: Deep-sea Dye
+  zh: 深海染料
+  status: approved
+  category: [city]
+  notes: 2026-12-24 暫定詞定案（審核 #49）：1/1 個單位寫「深海染料」，RPG 的「깊은 바다 염료」也寫「深海染料」。랭콜로르（無色染料）的別名
+
+- kr: 노을빛호숫물염료
+  jp: 夕焼け色の湖水の染料
+  en: Sunset Lakewater Dye
+  zh: 晚霞湖水染料
+  status: approved
+  category: [city]
+  notes: 2026-12-24 暫定詞定案（審核 #49）：2/2 個單位寫「晚霞湖水染料」。薛西弗斯百貨公司染坊的流行色
+
+- kr: 땀수조절장치
+  jp: 縫い目調節装置
+  en: Stitch Count Regulator
+  zh: 針數調節器
+  status: approved
+  category: [combat]
+  notes: 2026-12-24 暫定詞定案（審核 #49）：4/4 個單位寫「針數調節器」（땀수조절장치 가속 針數調節器加速、땀수조절장치 조정 調整針數調節器）
+
+- kr: 르 코르 모르슬레
+  jp: ル・コール・モルスレ
+  en: Le Corps Morcelé
+  zh: 破碎的身體
+  status: approved
+  category: [buff]
+  notes: 2026-12-24 暫定詞定案（審核 #49）：2/2 個單位寫「破碎的身體（le corps morcelé）」。拉岡的「碎裂身體」概念，KR、JP 是法文音譯並附原文，照漆黑派等名稱意譯，原文括號保留
+
+- kr: 리뉴얼 패치워크
+  jp: リニューアルパッチワーク
+  en: Patchwork (Renewal)
+  zh: 翻新拼布
+  status: approved
+  category: [buff]
+  notes: 2026-12-24 暫定詞定案（審核 #49）：2/2 個單位寫「翻新拼布」。與既有「패치워크 拼布」「다층 레이어 패치워크 多層拼布」一致
+
+- kr: 선물 상자
+  jp: プレゼントの箱
+  en: Gift Box
+  zh: 禮物盒
+  status: approved
+  not_files: ['StoryData/**']
+  category: [buff]
+  notes: 2026-12-24 暫定詞定案（審核 #49）：狀態名，7/8 個單位寫「禮物盒」。劇情的一般用法（StoryData/P10115「未拆開的禮物緞帶」）以 not_files 排除
+
+- kr: 열번째 순록
+  jp: 10番目のトナカイ
+  en: The Tenth Reindeer
+  zh: 第十隻馴鹿
+  status: approved
+  category: [ego]
+  notes: 2026-12-24 暫定詞定案（審核 #49）：6/6 個單位寫「第十隻馴鹿」。E.G.O 的異想體名
+
+- kr: 울보
+  jp: 泣き虫
+  en: Crybaby
+  zh: 愛哭鬼
+  status: approved
+  category: [buff]
+  notes: 2026-12-24 暫定詞定案（審核 #49）：4/4 個單位寫「愛哭鬼」。狀態名
+
+- kr: 자유로운 목소리
+  jp: 自由な声
+  en: Uncaged Voice
+  zh: 自由的聲音
+  status: approved
+  category: [buff]
+  notes: 2026-12-24 暫定詞定案（審核 #49）：4/4 個單位寫「自由的聲音」。鏡牢 8 的狀態名
+
+- kr: 크리스마스의 노동
+  jp: クリスマスの労働
+  en: Christmas Shift
+  zh: 聖誕節的勞動
+  status: approved
+  category: [ego]
+  notes: 2026-12-24 暫定詞定案（審核 #49）：14/14 個單位寫「聖誕節的勞動」。E.G.O「특별 편성 : 크리스마스의 노동」的一部分
+
+- kr: 특별 편성
+  jp: 特別編成
+  en: TV Special
+  zh: 特別編成
+  status: approved
+  category: [ego]
+  notes: 2026-12-24 審核 #49：E.G.O「특별 편성 : 크리스마스의 노동」。E.G.O 名稱欄位等 10 個單位寫「特別編成」（照 JP），抽卡標題與商品說明 4 個單位寫成登記的「特別節目」（照 EN TV Special），以 rules/rewrite/2026-12-24-review49-tv-special.yaml 統一成「特別編成」。改用「特別節目」也說得通（KR 是電視的特別節目，遊戲裡「편성」多指編隊），待人決定
+
+- kr: 환봉과 본봉
+  jp: 環縫いと本縫い
+  en: Chainstitch and Lockstitch
+  zh: 環縫與平縫
+  status: approved
+  category: [combat]
+  notes: 2026-12-24 暫定詞定案（審核 #49）：3/3 個單位寫「環縫與平縫」。技能名；lockstitch 臺灣縫紉用語是「平縫」
+
+- kr: 휴일근로수당
+  jp: 休日労働手当
+  en: Holiday Shift Premium
+  zh: 假日加班津貼
+  status: approved
+  category: [buff]
+  notes: 2026-12-24 暫定詞定案（審核 #49）：2/2 個單位寫「假日加班津貼」。狀態名
