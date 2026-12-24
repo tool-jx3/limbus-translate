@@ -118,11 +118,12 @@ func protocolIssue(code, format string, args ...any) validate.Issue {
 }
 
 // foreignNameIssues warns about each of names that zh contains, except the
-// names on the ignore list.
-func foreignNameIssues(zh string, names, ignore []string) []validate.Issue {
+// names on the ignore list and those that ours reports to be this
+// translation's own. ours is asked only about a name zh contains.
+func foreignNameIssues(zh string, names, ignore []string, ours func(name string) bool) []validate.Issue {
 	var issues []validate.Issue
 	for _, name := range names {
-		if name != "" && strings.Contains(zh, name) && !slices.Contains(ignore, name) {
+		if name != "" && strings.Contains(zh, name) && !slices.Contains(ignore, name) && !ours(name) {
 			issues = append(issues, validate.Issue{
 				Code:     CodeForeignName,
 				Severity: validate.SeverityWarn,

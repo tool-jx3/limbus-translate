@@ -355,3 +355,34 @@ func TestMentionsAcrossALineBreak(t *testing.T) {
 		t.Errorf("Mentions = %v, want the name written over a CRLF", got)
 	}
 }
+
+// Gives tells the names this translation uses for a name of the KR text from
+// the slips: only the main rendering counts.
+func TestIndexGives(t *testing.T) {
+	r := &rules.Rules{Glossary: []rules.Term{{KR: "신부", ZH: "神父", Status: "approved"}}}
+	ix := NewIndex(&Table{RawTag: "raw1", Fields: []string{"teller"}, Names: []Name{
+		{KR: "뒤부아", Variants: []Variant{{Renderings: []Rendering{{ZH: "杜布瓦", Units: 9}, {ZH: "杜波依斯", Units: 1}}}}},
+		{KR: "쥐", Variants: []Variant{{Renderings: []Rendering{{ZH: "老鼠", Units: 2}}}}},
+		{KR: "LCB\n수감자", Variants: []Variant{{Renderings: []Rendering{{ZH: "LCB\n罪人", Units: 2}}}}},
+	}}, r, nil)
+	for _, tc := range []struct {
+		kr, zh string
+		want   bool
+	}{
+		{"뒤부아", "杜布瓦", true},
+		{"뒤부아?", "杜布瓦", true},
+		{"그때 뒤부아가 말했다", "杜布瓦", true},
+		{"뒤부아", "杜波依斯", false}, // not the main rendering
+		{"뫼르소", "杜布瓦", false},  // another name
+		{"쥐", "老鼠", true},      // short, and the whole text
+		{"LCB 수감자", "LCB 罪人", true},
+		{"뒤부아", "", false},
+	} {
+		if got := ix.Gives(tc.kr, tc.zh); got != tc.want {
+			t.Errorf("Gives(%q, %q) = %v, want %v", tc.kr, tc.zh, got, tc.want)
+		}
+	}
+	if (*Index)(nil).Gives("뒤부아", "杜布瓦") {
+		t.Error("a nil index gives a name")
+	}
+}
