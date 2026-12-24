@@ -694,7 +694,7 @@
     {
       "id": 50011,
       "name": "聖誕節禮物、聖誕樹與哭泣的孩子",
-      "desc": "[SynergyActivationConditions]\n依滿足 [SynergyActivationConditions_OvertimeReindeer] 的悲慘假日 E.G.O、聖誕夢魘 E.G.O、特別編成：聖誕節的勞動 E.G.O的編成數量，觸發以下效果(包含未參與戰鬥的人格)\n\n[SynergyActivationEffect]\n(2)\n每編成1個滿足 [SynergyActivationConditions_OvertimeReindeer] 的E.G.O技能，使該E.G.O技能對主要目標造成的傷害+(40/硬幣數)%(最多(200/硬幣數)%，無條件捨去)",
+      "desc": "[SynergyActivationConditions]\n依滿足 [SynergyActivationConditions_OvertimeReindeer] 的悲慘假日 E.G.O、聖誕夢魘 E.G.O、特別節目：聖誕節的勞動 E.G.O的編成數量，觸發以下效果(包含未參與戰鬥的人格)\n\n[SynergyActivationEffect]\n(2)\n每編成1個滿足 [SynergyActivationConditions_OvertimeReindeer] 的E.G.O技能，使該E.G.O技能對主要目標造成的傷害+(40/硬幣數)%(最多(200/硬幣數)%，無條件捨去)",
       "summary": "(2) 滿足 [SynergyActivationConditions_OvertimeReindeer] 的E.G.O技能造成的傷害提升[TabExplain]"
     },
     {

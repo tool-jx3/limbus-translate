@@ -1,7 +1,7 @@
 {
   "raw_tag": "raw-20261224",
   "prev_raw_tag": "raw-20261217",
-  "rules_commit": "8498a7806b218e19fde684c5cbab0e9bc0017660",
+  "rules_commit": "e88d17b0320e0d4ebd106429003b829ebaa73d95",
   "changes": {
     "unchanged": 282458,
     "moved": 2209,
@@ -136,7 +136,12 @@
     "expired": []
   },
   "requeue_applied": [],
-  "rewrite_applied": [],
+  "rewrite_applied": [
+    {
+      "id": "2026-12-24-tv-special-programme",
+      "units": 14
+    }
+  ],
   "frozen_changed": [],
   "new_speakers": [],
   "field_changes": [],

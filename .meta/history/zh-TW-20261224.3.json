@@ -1,0 +1,287 @@
+{
+  "tag": "zh-TW-20261224.3",
+  "prev_tag": "zh-TW-20261224.2",
+  "released_at": "2026-12-24T04:58:54Z",
+  "prev_released_at": "2026-12-24T04:20:11Z",
+  "raw_tag": "raw-20261224",
+  "prev_raw_tag": "raw-20261224",
+  "rules_commit": "e88d17b0320e0d4ebd106429003b829ebaa73d95",
+  "prev_rules_commit": "8faf58082c91c2c985d761dc4c037a04eddc8066",
+  "counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 14
+  },
+  "copy_counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 0
+  },
+  "other_files": [],
+  "entries": [
+    {
+      "file": "BattleKeywords_Synergy.json",
+      "field": "desc",
+      "ptr": "/dataList/1/desc",
+      "kind": "zh-changed",
+      "new_kr": "[특별 편성 : 크리스마스의 노동] 돈키호테 - 환상 해석 4단계\n[홀리데이] 히스클리프 - 환상 해석 4단계\n[크리스마스 악몽] 이스마엘 - 환상 해석 4단계\n[홀리데이] 오티스 - 환상 해석 4단계\n[크리스마스 악몽] 그레고르 - 환상 해석 4단계",
+      "old_zh": "[特別編成：聖誕節的勞動] 唐吉訶德 - 異想解析4階段\n[悲慘假日] 希斯克利夫 - 異想解析4階段\n[聖誕夢魘] 以實瑪利 - 異想解析4階段\n[悲慘假日] 奧提斯 - 異想解析4階段\n[聖誕夢魘] 格里高爾 - 異想解析4階段",
+      "new_zh": "[特別節目：聖誕節的勞動] 唐吉訶德 - 異想解析4階段\n[悲慘假日] 希斯克利夫 - 異想解析4階段\n[聖誕夢魘] 以實瑪利 - 異想解析4階段\n[悲慘假日] 奧提斯 - 異想解析4階段\n[聖誕夢魘] 格里高爾 - 異想解析4階段",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    },
+    {
+      "file": "Bufs_Synergy.json",
+      "field": "desc",
+      "ptr": "/dataList/1/desc",
+      "kind": "zh-changed",
+      "new_kr": "[특별 편성 : 크리스마스의 노동] 돈키호테 - 환상 해석 4단계\n[홀리데이] 히스클리프 - 환상 해석 4단계\n[크리스마스 악몽] 이스마엘 - 환상 해석 4단계\n[홀리데이] 오티스 - 환상 해석 4단계\n[크리스마스 악몽] 그레고르 - 환상 해석 4단계",
+      "old_zh": "[特別編成：聖誕節的勞動] 唐吉訶德 - 異想解析4階段\n[悲慘假日] 希斯克利夫 - 異想解析4階段\n[聖誕夢魘] 以實瑪利 - 異想解析4階段\n[悲慘假日] 奧提斯 - 異想解析4階段\n[聖誕夢魘] 格里高爾 - 異想解析4階段",
+      "new_zh": "[特別節目：聖誕節的勞動] 唐吉訶德 - 異想解析4階段\n[悲慘假日] 希斯克利夫 - 異想解析4階段\n[聖誕夢魘] 以實瑪利 - 異想解析4階段\n[悲慘假日] 奧提斯 - 異想解析4階段\n[聖誕夢魘] 格里高爾 - 異想解析4階段",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    },
+    {
+      "file": "Egos.json",
+      "field": "name",
+      "ptr": "/dataList/118/name",
+      "kind": "zh-changed",
+      "new_kr": "특별 편성 : 크리스마스의 노동",
+      "old_zh": "特別編成：聖誕節的勞動",
+      "new_zh": "特別節目：聖誕節的勞動",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    },
+    {
+      "file": "GachaTitle.json",
+      "field": "content",
+      "ptr": "/dataList/226/content",
+      "kind": "zh-changed",
+      "new_kr": "신규 인격 · E.G.O 특정 추출 오트쿠튀르::르누아르 B2F 염색실 이스마엘 · 특별 편성 : 크리스마스의 노동 돈키호테",
+      "old_zh": "新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別編成：聖誕節的勞動 唐吉訶德",
+      "new_zh": "新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別節目：聖誕節的勞動 唐吉訶德",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    },
+    {
+      "file": "IAPProduct-a1c10.json",
+      "field": "desc",
+      "ptr": "/dataList/25/desc",
+      "kind": "zh-changed",
+      "new_kr": "「신규 인격 · E.G.O 특정 추출 오트쿠튀르::르누아르 B2F 염색실 이스마엘 · 특별 편성 : 크리스마스의 노동 돈키호테」 출시 기념 상품으로, 다음 구성품을 획득할 수 있습니다.\n\n· 추출 10회 티켓 x 4",
+      "old_zh": "「新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別編成：聖誕節的勞動 唐吉訶德」發布紀念限量組合包，內含以下物品：\n\n．十連提取券 × 4",
+      "new_zh": "「新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別節目：聖誕節的勞動 唐吉訶德」發布紀念限量組合包，內含以下物品：\n\n．十連提取券 × 4",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    },
+    {
+      "file": "IAPProduct-a1c10.json",
+      "field": "desc",
+      "ptr": "/dataList/26/desc",
+      "kind": "zh-changed",
+      "new_kr": "「신규 인격 · E.G.O 특정 추출 오트쿠튀르::르누아르 B2F 염색실 이스마엘 · 특별 편성 : 크리스마스의 노동 돈키호테」 출시 기념 상품으로, 다음 구성품을 획득할 수 있습니다.\n\n· 도약 모듈 - 인격 동기화 x 1\n· 인격 학습 티켓 IV x 90\n· 인격 학습 티켓 III x 40",
+      "old_zh": "「新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別編成：聖誕節的勞動 唐吉訶德」發布紀念限量組合包，內含以下物品：\n\n．跳躍成長模組 - 人格同步 × 1\n．人格訓練券IV × 90\n．人格訓練券III × 40",
+      "new_zh": "「新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別節目：聖誕節的勞動 唐吉訶德」發布紀念限量組合包，內含以下物品：\n\n．跳躍成長模組 - 人格同步 × 1\n．人格訓練券IV × 90\n．人格訓練券III × 40",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    },
+    {
+      "file": "IAPProduct-a1c10.json",
+      "field": "desc",
+      "ptr": "/dataList/27/desc",
+      "kind": "zh-changed",
+      "new_kr": "「신규 인격 · E.G.O 특정 추출 오트쿠튀르::르누아르 B2F 염색실 이스마엘 · 특별 편성 : 크리스마스의 노동 돈키호테」 출시 기념 상품으로, 다음 구성품을 획득할 수 있습니다.\n\n· 도약 모듈 - E.G.O 해석 [HE] x 1",
+      "old_zh": "「新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別編成：聖誕節的勞動 唐吉訶德」發布紀念限量組合包，內含以下物品：\n\n．跳躍成長模組 - E.G.O解析 [HE] × 1",
+      "new_zh": "「新人格．E.G.O特定提取 - 高級訂製服::漆黑派 B2F 染坊 以實瑪利＆特別節目：聖誕節的勞動 唐吉訶德」發布紀念限量組合包，內含以下物品：\n\n．跳躍成長模組 - E.G.O解析 [HE] × 1",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    },
+    {
+      "file": "Passive_Ego.json",
+      "field": "desc",
+      "ptr": "/dataList/132/desc",
+      "kind": "zh-changed",
+      "new_kr": "[SynergyActivationConditions]\n[SynergyActivationConditions_OvertimeReindeer]을 만족한 홀리데이 E.G.O, 크리스마스 악몽 E.G.O, 특별 편성 : 크리스마스의 노동 E.G.O가 편성된 수에 따라 아래 효과 발동 (전투에 참여하지 않은 인격 포함)\n\n[SynergyActivationEffect]\n(2)\n[SynergyActivationConditions_OvertimeReindeer]을 만족한 E.G.O 스킬이 편성된 수 1당, 해당 E.G.O 스킬로 메인 타겟에게 가하는 피해량 +(40/코인 수)% (최대 (200/코인 수)%, 소수점 버림)",
+      "old_zh": "[SynergyActivationConditions]\n依滿足 [SynergyActivationConditions_OvertimeReindeer] 的悲慘假日 E.G.O、聖誕夢魘 E.G.O、特別編成：聖誕節的勞動 E.G.O的編成數量，觸發以下效果(包含未參與戰鬥的人格)\n\n[SynergyActivationEffect]\n(2)\n每編成1個滿足 [SynergyActivationConditions_OvertimeReindeer] 的E.G.O技能，使該E.G.O技能對主要目標造成的傷害+(40/硬幣數)%(最多(200/硬幣數)%，無條件捨去)",
+      "new_zh": "[SynergyActivationConditions]\n依滿足 [SynergyActivationConditions_OvertimeReindeer] 的悲慘假日 E.G.O、聖誕夢魘 E.G.O、特別節目：聖誕節的勞動 E.G.O的編成數量，觸發以下效果(包含未參與戰鬥的人格)\n\n[SynergyActivationEffect]\n(2)\n每編成1個滿足 [SynergyActivationConditions_OvertimeReindeer] 的E.G.O技能，使該E.G.O技能對主要目標造成的傷害+(40/硬幣數)%(最多(200/硬幣數)%，無條件捨去)",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Ego_Personality-03.json",
+      "field": "name",
+      "ptr": "/dataList/12/levelList/0/name",
+      "kind": "zh-changed",
+      "new_kr": "특별 편성 : 크리스마스의 노동",
+      "old_zh": "特別編成：聖誕節的勞動",
+      "new_zh": "特別節目：聖誕節的勞動",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Ego_Personality-03.json",
+      "field": "name",
+      "ptr": "/dataList/12/levelList/1/name",
+      "kind": "zh-changed",
+      "new_kr": "특별 편성 : 크리스마스의 노동",
+      "old_zh": "特別編成：聖誕節的勞動",
+      "new_zh": "特別節目：聖誕節的勞動",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Ego_Personality-03.json",
+      "field": "name",
+      "ptr": "/dataList/12/levelList/2/name",
+      "kind": "zh-changed",
+      "new_kr": "특별 편성 : 크리스마스의 노동",
+      "old_zh": "特別編成：聖誕節的勞動",
+      "new_zh": "特別節目：聖誕節的勞動",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Ego_Personality-03.json",
+      "field": "name",
+      "ptr": "/dataList/13/levelList/0/name",
+      "kind": "zh-changed",
+      "new_kr": "특별 편성 : 크리스마스의 노동",
+      "old_zh": "特別編成：聖誕節的勞動",
+      "new_zh": "特別節目：聖誕節的勞動",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Ego_Personality-03.json",
+      "field": "name",
+      "ptr": "/dataList/13/levelList/1/name",
+      "kind": "zh-changed",
+      "new_kr": "특별 편성 : 크리스마스의 노동",
+      "old_zh": "特別編成：聖誕節的勞動",
+      "new_zh": "特別節目：聖誕節的勞動",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Ego_Personality-03.json",
+      "field": "name",
+      "ptr": "/dataList/13/levelList/2/name",
+      "kind": "zh-changed",
+      "new_kr": "특별 편성 : 크리스마스의 노동",
+      "old_zh": "特別編成：聖誕節的勞動",
+      "new_zh": "特別節目：聖誕節的勞動",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "cause": "retranslated",
+      "causes": [
+        {
+          "kind": "rewrite",
+          "id": "2026-12-24-tv-special-programme"
+        }
+      ]
+    }
+  ],
+  "causes_version": 1,
+  "rules": {
+    "rewrite:2026-12-24-tv-special-programme": {
+      "kind": "rewrite",
+      "id": "2026-12-24-tv-special-programme",
+      "path": "rules/rewrite/2026-12-24-tv-special-programme.yaml",
+      "title": "ph 決定「특별 편성」寫「特別節目」",
+      "commit": "e88d17b0320e0d4ebd106429003b829ebaa73d95"
+    }
+  }
+}
