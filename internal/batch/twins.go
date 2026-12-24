@@ -1,6 +1,7 @@
 package batch
 
 import (
+	"fmt"
 	"time"
 
 	"github.com/tool-jx3/limbus-translate/internal/store"
@@ -104,9 +105,11 @@ func (f *twinFilter) pick(fd *fileData, pos int, item store.PendingItem) bool {
 // acceptedUnit is a unit a submission accepted: the translation its twins can
 // take over.
 type acceptedUnit struct {
+	key   string
 	file  string
 	group TextGroup
 	zh    string
+	note  string // the translator's note on it, "" when none
 }
 
 // reuseForTwins gives the translations that the submission accepted to their
@@ -177,6 +180,15 @@ func (s *submission) reuseForTwins() error {
 		s.records[it.Key] = s.claudeRecord(it.Key, u.KR, src.zh)
 		s.removed[i] = true
 		s.res.Reused = append(s.res.Reused, it.Key)
+		if src.note != "" {
+			// The twin takes the note with the text: what the note explains
+			// (why a name is not used, most often) holds for it too, and the
+			// build and the review page read the note of each unit.
+			s.notes = append(s.notes, store.Note{
+				Key: it.Key, Batch: s.batch.ID, KRSha: units.KRSha(u.KR), Model: s.model,
+				Note: fmt.Sprintf("同 %s：%s", src.key, src.note),
+			})
+		}
 	}
 	return nil
 }

@@ -208,12 +208,14 @@ func SaveTable(st *store.Store, t *Table) error {
 func SuggestionID(kr string) string { return "name/" + kr }
 
 // Has reports whether zh, as a term is looked for in it, holds any rendering
-// of any variant of n.
+// of any variant of n. A line break counts as a space on both sides, as it
+// does for Mentions: a name written on two lines ("LCB\n罪人") is the same name
+// on one line ("LCB 罪人").
 func (n *Name) Has(zh string) bool {
-	text := validate.MatchText(zh)
+	text := oneLine(validate.MatchText(zh))
 	for _, v := range n.Variants {
 		for _, r := range v.Renderings {
-			if strings.Contains(text, r.ZH) {
+			if strings.Contains(text, oneLine(r.ZH)) {
 				return true
 			}
 		}
