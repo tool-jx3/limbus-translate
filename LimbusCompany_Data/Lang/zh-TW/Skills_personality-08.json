@@ -3097,6 +3097,300 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1081701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "弦線藝數",
+          "desc": "[WhenUse] 消耗自身3回 [ChargeNoirAlly]，最終威力+1\n[WhenUse] 使自身增加6回 [ChargeNoirAlly] (每回合最多2次)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1級 [Vibration] 強度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 對目標施加1層 [ThreadDyeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 消耗自身4層 [Agility]，重複使用本硬幣(每個技能最多1次)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "弦線藝數",
+          "desc": "<style=\"highlight\">若自身的速度值高於目標，則拚點威力+(速度值差距/2)(最多3，無條件捨去)</style>\n\n[WhenUse] 消耗自身3回 [ChargeNoirAlly]，最終威力+1\n[WhenUse] 使自身增加6回 [ChargeNoirAlly] (每回合最多2次)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>級 [Vibration] 強度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 對目標施加1層 [ThreadDyeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 消耗自身4層 [Agility]，重複使用本硬幣(每個技能最多1次)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "弦線藝數",
+          "desc": "若自身的速度值高於目標，則拚點威力+<style=\"highlight\">(速度值差距)</style>(最多3)\n\n[WhenUse] 消耗自身3回 [ChargeNoirAlly]，最終威力+1\n<style=\"highlight\">[WhenUse] 若自身的 [ChargeNoirAlly] 強度不低於3，則最終威力+1、造成的傷害+20%</style>\n[WhenUse] 使自身增加6回 [ChargeNoirAlly] (每回合最多2次)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 對目標施加1層 [ThreadDyeAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 消耗自身4層 [Agility]，重複使用本硬幣(每個技能最多1次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "環縫與平縫",
+          "desc": "[WhenUse] 消耗自身3回 [ChargeNoirAlly]，最終威力+1\n\n[WinDuel] 下回合獲得1層 [Agility]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身的 [ChargeNoirAlly] 回數增加8"
+                }
+              ]
+            },
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 若自身的 [Agility] 不低於2層，則觸發 [VibrationExplosion]，並使目標的 [Vibration] 回數減少1回"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "環縫與平縫",
+          "desc": "<style=\"highlight\">若自身的速度值高於目標至少2點，則硬幣威力+1</style>\n\n[WhenUse] 消耗自身3回 [ChargeNoirAlly]，最終威力+1\n\n[WinDuel] 下回合獲得1層 [Agility]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身的 [ChargeNoirAlly] 回數增加8"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加1回 [Vibration]</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 若自身的 [Agility] 不低於2層，則觸發 [VibrationExplosion]，並使目標的 [Vibration] 回數減少1回"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "環縫與平縫",
+          "desc": "若自身的速度值高於目標至少2點，則硬幣威力+1\n\n[WhenUse] 消耗自身3回 [ChargeNoirAlly]，最終威力+1\n<style=\"highlight\">[WhenUse] 若自身的 [ChargeNoirAlly] 強度不低於3，則硬幣威力+1、造成的傷害+40%</style>\n\n[WinDuel] 下回合獲得1層 [Agility]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身的 [ChargeNoirAlly] 回數增加8"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 若自身的 [Agility] 不低於2層，則觸發 [VibrationExplosion]，並使目標的 [Vibration] 回數減少1回"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "三針虹彩包縫",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] 獲得3層 [SpreadingDyeAlly] (每回合最多1次)\n\n[WhenUse] 消耗自身5回 [ChargeNoirAlly]，硬幣威力+1\n[WhenUse] 若自身的 [ChargeNoirAlly] 強度不低於2，則硬幣威力+1、造成的傷害+10%\n[WhenUse] 下回合獲得1層 [Agility] (每回合最多1次)\n[WhenUse] 若自身的 [CompressedCylinderIgnition] 不低於12層，則適用以下效果(每回合最多1次)\n- 攻擊目標數量每比本技能的攻擊容量少1，造成的傷害+30%(集中遭遇戰中以部位判定)\n- 最終威力+1\n- 所有硬幣變為 [SuperCoin]\n- 最後一枚硬幣的最終威力+4\n- 最後一枚硬幣攻擊所有攻擊目標\n- [EndSkill] 消耗12層 [CompressedCylinderIgnition]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得4回 [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1回 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的 [Agility] 不低於2層，則觸發 [VibrationExplosion]，並使目標的 [Vibration] 回數減少1回"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "三針虹彩包縫",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] 獲得3層 [SpreadingDyeAlly] (每回合最多1次)\n\n[WhenUse] 消耗自身5回 [ChargeNoirAlly]，硬幣威力+1\n[WhenUse] 自身的 [ChargeNoirAlly] 強度<style=\"highlight\">每有2級</style>，硬幣威力+1、造成的傷害+10% <style=\"highlight\">(分別最多2、最多20%)</style>\n[WhenUse] 下回合獲得1層 [Agility] (每回合最多1次)\n[WhenUse] 若自身的 [CompressedCylinderIgnition] 不低於12層，則適用以下效果(每回合最多1次)\n- 攻擊目標數量每比本技能的攻擊容量少1，造成的傷害+30%(集中遭遇戰中以部位判定)\n- 最終威力+1\n- 所有硬幣變為 [SuperCoin]\n- 最後一枚硬幣的最終威力+4\n- 最後一枚硬幣攻擊所有攻擊目標\n- [EndSkill] 消耗12層 [CompressedCylinderIgnition]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得4回 [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>回 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的 [Agility] 不低於2層，則觸發 [VibrationExplosion]，並使目標的 [Vibration] 回數減少1回"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "始動",
+          "desc": "[DuelCounter]\n\n[StartBattle] 獲得3層 [SpreadingDyeAlly] (每回合最多1次)\n[StartBattle] 使自身增加4回 [ChargeNoirAlly] (每回合最多1次)\n[StartBattle] 下回合獲得1層 [Agility] (每回合最多1次)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得2回 [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 3,
+          "name": "始動",
+          "desc": "[DuelCounter]\n<style=\"highlight\">若自身的速度值高於目標至少2點，則硬幣威力+1</style>\n\n[StartBattle] 獲得3層 [SpreadingDyeAlly] (每回合最多1次)\n[StartBattle] 使自身增加4回 [ChargeNoirAlly] (每回合最多1次)\n[StartBattle] 下回合獲得1層 [Agility] (每回合最多1次)\n<style=\"highlight\">[BeforeUse] 若自身的 [CompressedCylinderIgnition] 不低於12層，則改為發動「三針虹彩包縫」(每回合最多1次)</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得2回 [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "始動",
+          "desc": "[DuelCounter]\n若自身的速度值高於目標至少2點，則硬幣威力+1\n\n[StartBattle] 獲得3層 [SpreadingDyeAlly] (每回合最多1次)\n[StartBattle] 使自身增加4回 [ChargeNoirAlly] (每回合最多1次)\n[StartBattle] 下回合獲得1層 [Agility] (每回合最多1次)\n[BeforeUse] 若自身的 [CompressedCylinderIgnition] 不低於12層，則改為發動「三針虹彩包縫」(每回合最多1次)\n\n<style=\"highlight\">[WhenUse] 若自身的 [ChargeNoirAlly] 強度不低於3，則硬幣威力+1</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身獲得2回 [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加1回 [Vibration]</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

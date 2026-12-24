@@ -390,7 +390,7 @@
                   "desc": "自身每有10層 [DawnOfficeStigmaYOne] ，本硬幣重複使用1次 (每個技能最多2次)"
                 },
                 {
-                  "desc": "- 重複使用時，本硬幣會命中所有攻擊目標"
+                  "desc": "- 重複使用時，本硬幣會攻擊所有攻擊目標"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標增加1級 [Combustion] 強度"

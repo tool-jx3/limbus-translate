@@ -286,6 +286,102 @@
           "simpleDesc": "對隨機敵方單位造成暴食傷害"
         }
       ]
+    },
+    {
+      "id": 9314,
+      "name": "請服從管制",
+      "desc": "全體友方單位加算硬幣技能的硬幣威力+(8/硬幣數)、減算硬幣技能的最終威力+(8/硬幣數)(最少+1，無條件<noparse>捨去</noparse>；包括E.G.O技能)\n\n打擊技能命中時，對目標施加1層 [DefenseDown]\n打擊技能對敵方護盾造成的傷害+50%\n\n戰鬥結束時，向隨機1名敵方單位發射被鞣製的罪犯，造成30～120點打擊傷害\n- 本效果重複觸發的次數等同於當前回合數(最多6次)\n\n戰鬥結束時，對給予友方單位最多傷害的1名敵方單位施加1層 [RestrictDeniedExtreme]\n戰鬥結束時，若所有敵方單位的 [RestrictDeniedExtreme] 層數之和不低於3層，則監工登場，對所有敵方單位造成360～1080點打擊傷害，下回合對其施加2層 [Vulnerable]，並使所有目標的 [RestrictDeniedExtreme] 消失(每場戰鬥最多2次)",
+      "simpleDesc": [
+        {
+          "abilityID": 9314,
+          "simpleDesc": "施加 [DefenseDown]"
+        },
+        {
+          "abilityID": 93141,
+          "simpleDesc": "對護盾造成的傷害增加"
+        },
+        {
+          "abilityID": 93142,
+          "simpleDesc": "發射被鞣製的罪犯"
+        },
+        {
+          "abilityID": 93143,
+          "simpleDesc": "施加 [RestrictDeniedExtreme]"
+        },
+        {
+          "abilityID": 93144,
+          "simpleDesc": "監工登場"
+        }
+      ]
+    },
+    {
+      "id": 9315,
+      "name": "丹紅之神的蛇腹劍",
+      "desc": "全體友方單位加算硬幣技能的硬幣威力+(8/硬幣數)、減算硬幣技能的最終威力+(8/硬幣數)(最少+1，無條件<noparse>捨去</noparse>；包括E.G.O技能)\n\n屬於<丹紅派>的友方單位獲得以下效果\n- 每失去1%體力，則受到的傷害-1%(最多-80%)、使用基礎攻擊技能造成的傷害+1%\n- 若帶有 [BuffetSinclair]，則使基礎技能的最終威力+1\n- 觸發色慾完全共鳴時，失去10%體力，並使最終威力+2\n\n編隊順序最靠前的人格獲得以下效果\n- 獲得或消耗 [Charge] 回數或特殊充能的突刺基礎攻擊技能命中時，對目標施加1層 [BuffetSwordMirror]\n．若為增加 [Laceration] 強度、[Laceration] 回數或特殊流血的技能，則改為施加2層\n- 本技能的最後一枚硬幣命中時，若主要目標的 [BuffetSwordMirror] 層數為最大值，則對其造成最終傷害量(10 + [Laceration] 強度 / 2)%的色慾傷害，隨後使 [BuffetSwordMirror] 消失(無條件進位)\n\n[高級訂製服::丹紅派 丹紅之神 辛克萊 專屬效果]\n- 關卡中首次登場時，使自身獲得3層 [BuffetSinclair]",
+      "simpleDesc": [
+        {
+          "abilityID": 9315,
+          "simpleDesc": "受到的傷害減少、造成的傷害增加"
+        },
+        {
+          "abilityID": 93151,
+          "simpleDesc": "體力減少、最終威力增加"
+        },
+        {
+          "abilityID": 93152,
+          "simpleDesc": "施加 [BuffetSwordMirror]"
+        },
+        {
+          "abilityID": 93153,
+          "simpleDesc": "對主要目標造成色慾傷害"
+        },
+        {
+          "abilityID": 93154,
+          "simpleDesc": "獲得 [BuffetSinclair]"
+        }
+      ]
+    },
+    {
+      "id": 9316,
+      "name": "被解放的聲音",
+      "desc": "全體友方單位加算硬幣技能的硬幣威力+(8/硬幣數)、減算硬幣技能的最終威力+(8/硬幣數)(最少+1，無條件<noparse>捨去</noparse>；包括E.G.O技能)\n\n關卡開始時，對所有友方單位施加30層 [UnresolvedFeelingsMirror] (包括待命人員)\n\n對戰場上隨機1名友方單位施加1層 [BirdFree]\n\n對所有敵方單位施加6層 [WarinessMirror]",
+      "simpleDesc": [
+        {
+          "abilityID": 9316,
+          "simpleDesc": "施加 [UnresolvedFeelingsMirror]"
+        },
+        {
+          "abilityID": 93161,
+          "simpleDesc": "施加 [BirdFree]"
+        },
+        {
+          "abilityID": 93162,
+          "simpleDesc": "施加 [WarinessMirror]"
+        }
+      ]
+    },
+    {
+      "id": 9317,
+      "name": "薛西弗斯聖經",
+      "desc": "全體友方單位加算硬幣技能的硬幣威力+(8/硬幣數)、減算硬幣技能的最終威力+(8/硬幣數)(最少+1，無條件<noparse>捨去</noparse>；包括E.G.O技能)\n\n使用對敵方單位增加 [Vibration] 強度、[Vibration] 回數或特殊震顫的基礎技能拚點勝利時，使主要目標 [Switch_Vibration] 為 [VibrationFocusing]，使其 [VibrationExplosion] 並使其 [Vibration] 回數減少1回(每名目標每回合最多1次)\n- 若目標帶有 [VibrationFocusing] 以外的特殊震顫，則不會觸發本效果(但若為 [FusionVibration]，則會觸發本效果)\n\n使用消耗或獲得 [Charge] 回數或特殊充能的基礎技能拚點勝利時，觸發1次 [VibrationExplosion] (每個技能1次，每回合最多3次)\n\n屬於<薛西弗斯>的友方單位獲得以下效果\n- 完全共鳴的技能造成的傷害+(完全共鳴的技能數×4)%(最多+28%)\n．若為屬於<漆黑派>的友方單位，則改為造成的傷害+(完全共鳴的技能數×7)%(最多+49%)\n\n屬於<漆黑派>的友方單位獲得以下效果\n- 使用技能時，自身每帶有2級 [ChargeNoirAlly] 強度，則使最終威力+1、造成的傷害+8%(分別最多+5、+40%)\n- 本場戰鬥中首次受到使自身體力降至33%以下的傷害時，體力不會降至33%以下，並立即使自身獲得自身體力上限25%的護盾(每個人格每場戰鬥最多1次)",
+      "simpleDesc": [
+        {
+          "abilityID": 9317,
+          "simpleDesc": "[Switch_Vibration] 為 [VibrationFocusing] 並觸發 [VibrationExplosion]"
+        },
+        {
+          "abilityID": 93171,
+          "simpleDesc": "[VibrationExplosion]"
+        },
+        {
+          "abilityID": 93172,
+          "simpleDesc": "造成的傷害增加"
+        },
+        {
+          "abilityID": 93173,
+          "simpleDesc": "最終威力增加、造成的傷害增加、獲得護盾"
+        }
+      ]
     }
   ]
 }

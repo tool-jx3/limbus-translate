@@ -1052,6 +1052,262 @@
           ]
         }
       ]
+    },
+    {
+      "id": 2031111,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "特別編成：聖誕節的勞動",
+          "abName": "第十隻馴鹿",
+          "desc": "[BeforeAttack] 使編隊順序最靠前的(最大共鳴數)名友方人格增加4回 [Breath]\n\n[EndSkill] 對所有友方人格與所有可指定目標的敵人施加2層 [OvertimePayDonQuixote] (集中遭遇戰中以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "對主要目標造成的傷害+(自身在戰場上的累計回合數×5)%(最多40%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 本回合與下回合對目標施加1層 [IndigoTakeDamageUp]、1層 [AmberTakeDamageUp]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "特別編成：聖誕節的勞動",
+          "abName": "第十隻馴鹿",
+          "desc": "<style=\"highlight\">自身的 [Breath] 強度與所有攻擊目標的 [Vibration] 強度之和每有6級，拚點威力+1(最多3)</style>\n\n[BeforeAttack] 使編隊順序最靠前的(最大共鳴數)名友方人格增加4回 [Breath]\n<style=\"highlight\">[BeforeAttack] 獲得(自身在戰場上的累計回合數)級 [Breath] 強度(最多10)</style>\n\n[EndSkill] 對所有友方人格與所有可指定目標的敵人施加2層 [OvertimePayDonQuixote] (集中遭遇戰中以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "對主要目標造成的傷害+(自身在戰場上的累計回合數×<style=\"highlight\">10</style>)%(最多<style=\"highlight\">80</style>%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 本回合與下回合對目標施加1層 [IndigoTakeDamageUp]、1層 [AmberTakeDamageUp]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "特別編成：聖誕節的勞動",
+          "abName": "第十隻馴鹿",
+          "desc": "自身的 [Breath] 強度與所有攻擊目標的 [Vibration] 強度之和每有6級，拚點威力+1(最多<style=\"highlight\">4</style>)\n\n[BeforeAttack] 使編隊順序最靠前的(<style=\"highlight\">3+</style>最大共鳴數)名友方人格增加4回 [Breath]\n[BeforeAttack] 獲得(<style=\"highlight\">4+</style>自身在戰場上的累計回合數)級 [Breath] 強度(最多10)\n\n[EndSkill] 對所有友方人格與所有可指定目標的敵人施加2層 [OvertimePayDonQuixote] (集中遭遇戰中以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">3</style>回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "對主要目標造成的傷害+(自身在戰場上的累計回合數×<style=\"highlight\">20</style>)%(最多<style=\"highlight\">120</style>%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 本回合與下回合對目標施加1層 [IndigoTakeDamageUp]、1層 [AmberTakeDamageUp]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2031121,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "特別編成：聖誕節的勞動",
+          "abName": "第十隻馴鹿",
+          "desc": "[CantIdentify]\n隨機指定目標\n[BeforeAttack] 每有1枚被破壞的硬幣，基礎威力-4(最多-12)\n[BeforeAttack] 使所有友方人格增加4回 [Breath]\n\n[EndSkill] 對所有友方人格與所有可指定目標的敵人施加2層 [OvertimePayDonQuixote] (集中遭遇戰中以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加1回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "對主要目標造成的傷害+(自身在戰場上的累計回合數×5)%(最多40%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 對目標施加1層 [OvertimePayDonQuixote]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 本回合與下回合對目標施加1層 [IndigoTakeDamageUp]、1層 [AmberTakeDamageUp]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "特別編成：聖誕節的勞動",
+          "abName": "第十隻馴鹿",
+          "desc": "[CantIdentify]\n隨機指定目標\n<style=\"highlight\">自身的 [Breath] 強度與所有攻擊目標的 [Vibration] 強度之和每有6級，拚點威力+1(最多3)</style>\n\n[BeforeAttack] 每有1枚被破壞的硬幣，基礎威力-4(最多-12)\n[BeforeAttack] 使所有友方人格增加4回 [Breath]\n<style=\"highlight\">[BeforeAttack] 若自身的 [Breath] 強度不低於30，則消耗10級 [Breath] 強度，造成的傷害+20%</style>\n\n[EndSkill] 對所有友方人格與所有可指定目標的敵人施加2層 [OvertimePayDonQuixote] (集中遭遇戰中以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "對主要目標造成的傷害+(自身在戰場上的累計回合數×<style=\"highlight\">10</style>)%(最多<style=\"highlight\">80</style>%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 對目標施加1層 [OvertimePayDonQuixote]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 本回合與下回合對目標施加1層 [IndigoTakeDamageUp]、1層 [AmberTakeDamageUp]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "特別編成：聖誕節的勞動",
+          "abName": "第十隻馴鹿",
+          "desc": "[CantIdentify]\n隨機指定目標\n自身的 [Breath] 強度與所有攻擊目標的 [Vibration] 強度之和每有6級，拚點威力+1(最多<style=\"highlight\">4</style>)\n\n[BeforeAttack] 每有1枚被破壞的硬幣，基礎威力-4(最多-12)\n[BeforeAttack] 使所有友方人格增加4回 [Breath]\n[BeforeAttack] 若自身的 [Breath] 強度不低於30，則消耗10級 [Breath] 強度，造成的傷害+20%\n\n[EndSkill] 對所有友方人格與所有可指定目標的敵人施加2層 [OvertimePayDonQuixote] (集中遭遇戰中以部位判定)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">3</style>回 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "對主要目標造成的傷害+(自身在戰場上的累計回合數×<style=\"highlight\">20</style>)%(最多<style=\"highlight\">120</style>%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 對目標施加1層 [OvertimePayDonQuixote]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 本回合與下回合對目標施加1層 [IndigoTakeDamageUp]、1層 [AmberTakeDamageUp]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

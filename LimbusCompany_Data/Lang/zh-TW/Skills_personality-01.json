@@ -3492,7 +3492,7 @@
                   "desc": "消耗6層 [BulletJoesu]"
                 },
                 {
-                  "desc": "本硬幣會命中全體攻擊目標"
+                  "desc": "本硬幣會攻擊全體攻擊目標"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標增加1回 [Vibration]"
@@ -3529,7 +3529,7 @@
                   "desc": "消耗6層 [BulletJoesu]"
                 },
                 {
-                  "desc": "本硬幣會命中全體攻擊目標"
+                  "desc": "本硬幣會攻擊全體攻擊目標"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>回 [Vibration]"

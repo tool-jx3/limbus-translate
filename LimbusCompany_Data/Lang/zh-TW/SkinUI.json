@@ -135,6 +135,18 @@
     {
       "id": "button_title_source_item_reset",
       "content": "返還所選道具"
+    },
+    {
+      "id": "label_recommended_identity",
+      "content": "推薦人格"
+    },
+    {
+      "id": "desc_skin_acquisition_Reward_40701",
+      "content": "自動販賣機 - 透過購買2026聖誕節活動紀念商品獲取"
+    },
+    {
+      "id": "desc_skin_acquisition_Reward_41101",
+      "content": "聖誕節簽到活動 - 作為累計簽到第14天的獎勵獲取"
     }
   ]
 }

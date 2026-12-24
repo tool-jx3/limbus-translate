@@ -4602,6 +4602,116 @@
       "id": "battle_special_10516_1",
       "desc": "3-2스킬 사용",
       "dlg": "既然連距離與方向都無法判斷，就只能交出首級了。"
+    },
+    {
+      "id": "battle_special_10817_1",
+      "desc": "",
+      "dlg": "這是正當防衛。您明白吧？"
+    },
+    {
+      "id": "battle_special_10817_2_3-03",
+      "desc": "",
+      "dlg": "<nobr>雙重染色<space=-3.762em><voffset=1em><size=50%>Double dyeing</size></voffset><space=0.238em></nobr>。"
+    },
+    {
+      "id": "battle_special_10817_2_1-04",
+      "desc": "",
+      "dlg": "<nobr>紮<space=-0.884em><voffset=1em><size=50%>Tie</size></voffset><space=0.116em></nobr>。"
+    },
+    {
+      "id": "battle_special_10817_2_2-04",
+      "desc": "",
+      "dlg": "<nobr>染<space=-1.516em><voffset=1em><size=50%>And dye</size></voffset><space=-0.516em></nobr>。"
+    },
+    {
+      "id": "battle_special_10817_2_3-04",
+      "desc": "",
+      "dlg": "……<nobr>結束了<space=-2.6em><voffset=1em><size=50%>C'est fini</size></voffset><space=0.4em></nobr>。"
+    },
+    {
+      "id": "battle_special_10817_3_1",
+      "desc": "",
+      "dlg": "有點平淡呢。"
+    },
+    {
+      "id": "battle_special_10817_3_4",
+      "desc": "",
+      "dlg": "果然，還是成衣水洗比較好。"
+    },
+    {
+      "id": "battle_s3_10817_1_2",
+      "desc": "",
+      "dlg": "彩度稍微……"
+    },
+    {
+      "id": "battle_s3_10817_1_3",
+      "desc": "",
+      "dlg": "<nobr>殺掉<space=-1.5em><voffset=1em><size=50%>調低</size></voffset><space=0.5em></nobr>吧。"
+    },
+    {
+      "id": "battle_s2_40701_1_1-05",
+      "desc": "",
+      "dlg": "是這個嗎？"
+    },
+    {
+      "id": "battle_s2_40701_1_2-05",
+      "desc": "",
+      "dlg": "哈，"
+    },
+    {
+      "id": "battle_s2_40701_1_3-05",
+      "desc": "",
+      "dlg": "都叫你等到送貨了……！"
+    },
+    {
+      "id": "battle_s3_40701_1_2",
+      "desc": "",
+      "dlg": "禮物為什麼一直在動啊？！"
+    },
+    {
+      "id": "battle_s4_40701_1_1-02",
+      "desc": "",
+      "dlg": "大家……"
+    },
+    {
+      "id": "battle_s4_40701_1_2-02",
+      "desc": "",
+      "dlg": "收下禮物吧！"
+    },
+    {
+      "id": "battle_s3_41101_1_1",
+      "desc": "",
+      "dlg": "哈！"
+    },
+    {
+      "id": "battle_s3_41101_1_2",
+      "desc": "",
+      "dlg": "禮物還滿意嗎？"
+    },
+    {
+      "id": "battle_s3_41101_1_1-01",
+      "desc": "",
+      "dlg": "哎呀，"
+    },
+    {
+      "id": "battle_s3_41101_1_2-01",
+      "desc": "",
+      "dlg": "看來不是個乖孩子啊。"
+    },
+    {
+      "id": "battle_special_41101_1",
+      "desc": "",
+      "dlg": "處理完畢。包裝起來。"
+    },
+    {
+      "id": "battle_special_41101_2",
+      "desc": "",
+      "dlg": "禮物怎麼能有瑕疵呢。"
+    },
+    {
+      "id": "battle_special_41101_3",
+      "desc": "",
+      "dlg": "是不良品啊。"
     }
   ]
 }

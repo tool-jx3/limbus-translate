@@ -685,6 +685,29 @@
       "name": "龍淚成濤",
       "desc": "(3) <統治者>、<輔佐者>人格的基礎技能最終威力+1\n\n協同效果(2)的解除混亂效果，每場戰鬥的次數上限+1\n\n所有<統治者>或<輔佐者>人格的(透過協同效果(2)防止混亂的次數+在戰鬥中陷入混亂的次數)總和每達3次，所有<統治者>、<輔佐者>人格獲得1層 [YesdragonEnhance] (強制混亂除外，包含待機人員)\n\n若自身為<東部>人格，則自身使用的「汙血泣淚」E.G.O技能攻擊開始前，獲得1層 [YesdragonEnhanceHead]",
       "summary": ""
+    },
+    {
+      "id": 2031111,
+      "name": "加班所需的習慣性反芻",
+      "desc": "戰鬥開始時，使與自身所屬相同、編隊順序最靠前的3名友方人格獲得以下效果\n- 獲得2級 [Breath] 強度、1回 [Breath]，以及各自體力上限10%的護盾\n- 若最大共鳴數不低於3，則獲得1層 [OvertimePayDonQuixote]、1層 [IndigoResultUp]\n- 本場戰鬥中首次陷入混亂時，獲得自身體力上限40%的護盾(不包括強制混亂)"
+    },
+    {
+      "id": 50011,
+      "name": "聖誕節禮物、聖誕樹與哭泣的孩子",
+      "desc": "[SynergyActivationConditions]\n依滿足 [SynergyActivationConditions_OvertimeReindeer] 的悲慘假日 E.G.O、聖誕夢魘 E.G.O、特別編成：聖誕節的勞動 E.G.O的編成數量，觸發以下效果(包含未參與戰鬥的人格)\n\n[SynergyActivationEffect]\n(2)\n每編成1個滿足 [SynergyActivationConditions_OvertimeReindeer] 的E.G.O技能，使該E.G.O技能對主要目標造成的傷害+(40/硬幣數)%(最多(200/硬幣數)%，無條件捨去)",
+      "summary": "(2) 滿足 [SynergyActivationConditions_OvertimeReindeer] 的E.G.O技能造成的傷害提升[TabExplain]"
+    },
+    {
+      "id": 50012,
+      "name": "聖誕節禮物、聖誕樹與哭泣的孩子",
+      "desc": "(3)\n滿足 [SynergyActivationConditions_OvertimeReindeer] 的E.G.O技能攻擊結束時，使用該技能的友方人格於下回合開始時獲得1層 [ChristmasGiftBox] (每個人格每回合最多1次)\n\n回合開始時，若友方單位帶有 [ChristmasGiftBox]，則對可指定目標的敵人中體力上限最高的1名敵人施加 [ChristmasCryingChild] (每回合最多1次，集中遭遇戰中以部位判定)",
+      "summary": "(3) 滿足 [SynergyActivationConditions_OvertimeReindeer] 的E.G.O技能攻擊結束時，於下回合開始時對使用該技能的友方人格施加 [ChristmasGiftBox]；回合開始時，若友方單位帶有 [ChristmasGiftBox]，則對體力上限最高的1名敵人施加 [ChristmasCryingChild]"
+    },
+    {
+      "id": 50013,
+      "name": "聖誕節禮物、聖誕樹與哭泣的孩子",
+      "desc": "(5)\n透過協同效果(3)獲得的 [ChristmasGiftBox] 由1層改為2層\n\n帶有 [ChristmasGiftBox] 的友方人格以技能3(包含E.G.O技能)對帶有 [ChristmasCryingChild] 的目標造成的傷害+(60/硬幣數)%(無條件捨去)\n- 若該友方單位滿足 [PersonalityVibration]、[PersonalitySinking]、[PersonalityBreath] 中任一項，則改為造成的傷害+(120/硬幣數)%(無條件捨去)\n\n本場戰鬥中首次使用滿足 [SynergyActivationConditions_OvertimeReindeer] 的E.G.O覺醒技能時，理智值消耗量與所需的罪孽碎片減半(無條件捨去)",
+      "summary": "(5) 以技能3(包含E.G.O技能)對帶有 [ChristmasCryingChild] 的目標造成的傷害提升[TabExplain]，首次使用的E.G.O覺醒技能理智值消耗量與所需的罪孽碎片減半"
     }
   ]
 }

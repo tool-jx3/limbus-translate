@@ -2107,6 +2107,46 @@
     {
       "id": "unitinfo_synergy_member_ego_required_level",
       "content": "{0} - 異想解析{1}階段"
+    },
+    {
+      "id": "buy_skin",
+      "content": "購買外觀投影"
+    },
+    {
+      "id": "mainui_lobby_illust_skin_empty",
+      "content": "沒有持有的外觀投影。"
+    },
+    {
+      "id": "xmas26_attendance_makeup_title",
+      "content": "補簽"
+    },
+    {
+      "id": "xmas26_attendance_makeup_desc",
+      "content": "可使用<color=#E5452F>{0}個付費狂氣</color>購買已解鎖購買的獎勵。（每日06:00（KST）解鎖購買）"
+    },
+    {
+      "id": "xmas26_attendance_makeup_consume",
+      "content": "（消耗{0}）"
+    },
+    {
+      "id": "xmas26_attendance_title",
+      "content": "聖誕節簽到活動"
+    },
+    {
+      "id": "xmas26_attendance_desc",
+      "content": "活動期間，可根據累計簽到天數獲得獎勵。\n每日06:00（KST）起可進行補簽，\n已解鎖補簽的獎勵可使用130個付費狂氣購買。"
+    },
+    {
+      "id": "xmas26_vending_skin_package_desc",
+      "content": "此為2026聖誕節活動紀念商品，可獲得以下物品。\n\n．外觀投影：為郊區鄰居們準備禮物的平安夜\n．使用者橫幅：2026聖誕節活動橫幅\n．個人名片裝飾：2026聖誕節活動\n\n※ 重複獲得已持有的使用者橫幅、個人名片裝飾時，將分別轉換為25個紡錘箱。"
+    },
+    {
+      "id": "mainui_replace_if_owned_reward_title",
+      "content": "重複獲得時的轉換獎勵"
+    },
+    {
+      "id": "mainui_replace_if_owned_reward_desc",
+      "content": "若已持有該獎勵，將轉換為以下獎勵。"
     }
   ]
 }

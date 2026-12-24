@@ -87,6 +87,50 @@
     {
       "id": "mission_ui_condition_tags_201005018",
       "content": "在與異想體「無我入定」的戰鬥中，透過「業報」擊殺{0}名敵方單位"
+    },
+    {
+      "id": "ui_condition_clear_201100014_CLEAR",
+      "content": "淨化受詛咒的E.G.O飾品，於E.G.O飾品列表中解鎖騎士的驕傲"
+    },
+    {
+      "id": "ui_condition_clear_201100014_NONE",
+      "content": "淨化受詛咒的E.G.O飾品，於E.G.O飾品列表中解鎖？？？"
+    },
+    {
+      "id": "mission_ui_condition_tags_201100015",
+      "content": "擊殺「開店搶購」、「繁雜的色彩」、「保存的信念」、「貪食的再臨」4種主題卡包BOSS時在編隊中（不包括待命人員）編入「LCB 罪人 莫梭」與至少6名屬於薛西弗斯的人格（不可使用租借編隊完成）"
+    },
+    {
+      "id": "ui_condition_clear_201100020_CLEAR",
+      "content": "通關隱藏節點 - 丹紅之神[成熟]"
+    },
+    {
+      "id": "ui_condition_clear_201100020_NONE",
+      "content": "通關隱藏節點 - ？？？"
+    },
+    {
+      "id": "ui_condition_clear_201100021_CLEAR",
+      "content": "通關隱藏節點 - 牧師"
+    },
+    {
+      "id": "ui_condition_clear_201100021_NONE",
+      "content": "通關隱藏節點 - ？？？"
+    },
+    {
+      "id": "ui_condition_clear_201100022_CLEAR",
+      "content": "通關隱藏節點 - 監工"
+    },
+    {
+      "id": "ui_condition_clear_201100022_NONE",
+      "content": "通關隱藏節點 - ？？？"
+    },
+    {
+      "id": "ui_condition_clear_201100023_CLEAR",
+      "content": "通關隱藏節點 - 3F 樓層經理"
+    },
+    {
+      "id": "ui_condition_clear_201100023_NONE",
+      "content": "通關隱藏節點 - ？？？"
     }
   ]
 }

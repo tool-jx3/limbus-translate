@@ -376,7 +376,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "本硬幣會命中全體攻擊目標"
+                  "desc": "本硬幣會攻擊全體攻擊目標"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標增加1級 [Vibration] 強度"
@@ -715,7 +715,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "本硬幣會命中全體目標"
+                  "desc": "本硬幣會攻擊全體目標"
                 },
                 {
                   "desc": "[UnBrokenCoinOnSucceedAttack] 觸發目標帶有的 [Laceration] 1次並使其減少1回 [Laceration]"
@@ -1690,7 +1690,7 @@
         {
           "level": 1,
           "name": "腦部鞣製",
-          "desc": "無法改變拚點目標\n本技能優先指定現存體力最低的友方單位\n\n若自身無法攻擊指定的目標，則取消本技能",
+          "desc": "[CantChangeTarget]\n本技能優先指定現存體力最低的友方單位\n\n若自身無法攻擊指定的目標，則取消本技能",
           "flavor": "以分解生皮的腦脂鞣製而成。地下3樓的秘傳醬汁。",
           "coinlist": [
             {

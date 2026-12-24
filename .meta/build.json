@@ -1,24 +1,27 @@
 {
-  "raw_tag": "raw-20261217",
-  "raw_token": "l20261217_n_n6Jw7Fvq5uev1Xq0bI",
-  "rules_commit": "6bc7537bcc8a8ab4ab4abd258dfb55d4c15d171c",
-  "built_at": "2026-12-17T08:47:33Z",
+  "raw_tag": "raw-20261224",
+  "raw_token": "l20261224_Ei_dVMnlTAOOSyMNFY8q",
+  "rules_commit": "af20e1bae6b9a03a78beb4b0e0e645f3a438599c",
+  "built_at": "2026-12-18T06:08:23Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
     "paratranz": "user-unknown-0711/ParatranzUploader@1793285016"
   },
-  "notes_seen": 1354,
+  "model": "claude-opus-5-5",
+  "cost_usd": 15.268294000000003,
+  "stopped": "done",
+  "notes_seen": 1435,
   "zips": {
-    "zh-TW_complete_raw-20261217.zip": "d0e98e48acc4ef07cc0528cfe7161f28d8ad56f1b12d772b1662d0818b48df48",
-    "zh-TW_text_raw-20261217.zip": "98e7d533e376978094b2b120e3f6172d2993ac4ad847e1c4f388d4488bea212a"
+    "zh-TW_complete_raw-20261224.zip": "baa35ef879b8dffa57495a57904486731486dd53748e43807b8d670c7f0b6231",
+    "zh-TW_text_raw-20261224.zip": "552ae815d760e150c03c068a599a037da933ad39eebf434383bd8ede7669ad75"
   },
   "report": {
     "origins": {
-      "claude": 23510,
-      "copy": 94627,
-      "human": 524,
-      "paratranz": 163935
+      "claude": 24229,
+      "copy": 94959,
+      "human": 525,
+      "paratranz": 164146
     },
     "pending": 0,
     "needs_review": 0,
@@ -30,7 +33,7 @@
       "ascii-ellipsis": 13,
       "bracket-text": 4,
       "bullet-count": 2,
-      "cross-group": 260,
+      "cross-group": 262,
       "curly-quotes": 4,
       "forbidden-term": 3,
       "halfwidth-punct": 9,
@@ -41,14 +44,14 @@
       "newline-space": 9,
       "page-count": 5,
       "shared-line": 10,
-      "term-missing": 809
+      "term-missing": 815
     },
     "missing_glyphs": [],
     "copied": [
       "ErrorCodeMsgLocal.json"
     ],
     "stand_in": 0,
-    "ruby_converted": 80,
+    "ruby_converted": 85,
     "warning_samples": {
       "ascii-ellipsis": [
         "AbEvents-pilgrimage.json|/dataList/3/successDesc/0",
@@ -187,7 +190,7 @@
       ]
     },
     "new_warnings": {
-      "keyword-link": 1,
+      "cross-group": 1,
       "term-missing": 3
     },
     "inconsistent": [
@@ -204,10 +207,10 @@
           "Skills_Abnormality_Mirror7.json|/dataList/1/levelList/0/coinlist/0/coindescs/0/desc"
         ],
         "counts": [
-          177,
+          182,
           2
         ],
-        "units": 179
+        "units": 184
       },
       {
         "family": "enemy",
@@ -284,6 +287,24 @@
       {
         "family": "enemy",
         "field": "desc",
+        "kr": "[OnSucceedAttack] [VibrationExplosion]. [Vibration] 횟수 1 감소",
+        "zh": [
+          "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]",
+          "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回"
+        ],
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/55/levelList/0/coinlist/0/coindescs/3/desc",
+          "Skills_Abnormality-a1c971.json|/dataList/1/levelList/0/coinlist/0/coindescs/1/desc"
+        ],
+        "counts": [
+          7,
+          8
+        ],
+        "units": 15
+      },
+      {
+        "family": "enemy",
+        "field": "desc",
         "kr": "[OnSucceedAttack] 파열 2 부여",
         "zh": [
           "[OnSucceedAttack] 使目標增加2級破裂 強度",
@@ -314,24 +335,6 @@
         "counts": [
           11,
           1
-        ],
-        "units": 12
-      },
-      {
-        "family": "enemy",
-        "field": "desc",
-        "kr": "[OnSucceedAttack] [VibrationExplosion]. [Vibration] 횟수 1 감소",
-        "zh": [
-          "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]",
-          "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回"
-        ],
-        "keys": [
-          "Skills_Abnormality-a1c10p2.json|/dataList/55/levelList/0/coinlist/0/coindescs/3/desc",
-          "Skills_Abnormality-a1c971.json|/dataList/1/levelList/0/coinlist/0/coindescs/1/desc"
-        ],
-        "counts": [
-          4,
-          8
         ],
         "units": 12
       },
@@ -567,13 +570,581 @@
         "units": 9
       }
     ],
-    "notes": [],
-    "new_translated": 186,
+    "notes": [
+      {
+        "key": "BattleKeywords.json|/dataList/352/desc",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "1c50b58b24b6abf351691e9c9af51a4d82dbf1fd4e2dccba7e888acf33a759f1",
+        "model": "claude-opus-5-5",
+        "note": "KR 第2行由「적중함」改為「공격함」，只把「擊中」改為「攻擊」，其餘沿用 prev_zh"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/658/desc",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "e962ae91d2ff9f25751ed26160652619a1c7bf2130372205437c0453e1eee140",
+        "model": "claude-opus-5-5",
+        "note": "염색실：依 EN Dyed Thread 用 names 的「染紗」（非「染坊」）"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/659/name",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "3f54dffc0a74378e443f13e354e40f0f6b0be57fc904ebd9b343320cc94841d6",
+        "model": "claude-opus-5-5",
+        "note": "염색실：依 EN Dyed Thread 與 same_text 用「染紗」（names 另有「染坊」是 Dyehouse）"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/660/name",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "329fa3d373544a359ce1abe9fb0aaf7becfeb427978cc3d6ff26d275ee91edad",
+        "model": "claude-opus-5-5",
+        "note": "땀수조절장치：沿用 Passives_Abnormality-a1c10p2「調整針數調節器」的「針數調節器」"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/661/name",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "09dc497a1be1c72c03b86fdf0d6228c72c425aff41318272377ba604cddf02cf",
+        "model": "claude-opus-5-5",
+        "note": "휴일근로수당：假日加班津貼（EN Holiday Shift Premium）"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/662/name",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "ec67e8afee57fec51bf0afd70a8b2489f324c203f600a7acdc3ae353440ac124",
+        "model": "claude-opus-5-5",
+        "note": "선물 상자：狀態名稱，譯「禮物盒」"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/662/desc",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "2fb1d5288d7895db48457ea6570364b4050ca930b3e860e6506f267cdce44235",
+        "model": "claude-opus-5-5",
+        "note": "울보：愛哭鬼；선물 상자：禮物盒；더하기 코인：加算硬幣（對應詞彙表 빼기 코인 → 減算硬幣）"
+      },
+      {
+        "key": "BattleKeywords.json|/dataList/663/name",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "d701f249f2748a24acd92dd3aadca6d6abb59d03adf47addfd5ae3c13aff98c3",
+        "model": "claude-opus-5-5",
+        "note": "울보：狀態名稱，譯「愛哭鬼」"
+      },
+      {
+        "key": "BattleKeywords_Mirror8.json|/dataList/9/name",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "e8c34cf6f380d7cd5330f98f3377e69c26655dcc1f94cc586f4aba54c848614c",
+        "model": "claude-opus-5-5",
+        "note": "르 코르 모르슬레(le corps morcelé)：依 base.md「KR 已在括號附上原文」寫「中文意思（原文）」，用全形括號"
+      },
+      {
+        "key": "BattleKeywords_Mirror8.json|/dataList/10/name",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "f61d6fba50f099d1f53d35c7f3266de5dcedd29ae727cade0ebb477fad4176de",
+        "model": "claude-opus-5-5",
+        "note": "자유로운 목소리：自由的聲音（EN Uncaged Voice）"
+      },
+      {
+        "key": "BattleKeywords_Mirror8.json|/dataList/12/name",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "c3155b13599641888ea64452377b50abe77c535ab39a9eca7bf5c73ce9a18cc8",
+        "model": "claude-opus-5-5",
+        "note": "리뉴얼 패치워크：names 的 패치워크 → 拼布，리뉴얼 譯「翻新」"
+      },
+      {
+        "key": "BattleKeywords_Mirror8.json|/dataList/12/desc",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "4741c170a0fab1f55be7b0f7ff6e75b7c5fcad09d10a1eb31614c73a4564c5c1",
+        "model": "claude-opus-5-5",
+        "note": "방어 레벨 증가：這裡是動詞「增加防禦等級」，不是狀態名「防禦等級提升」；寫法同 BattleKeywords-a1c10p1 的「多層拼布」"
+      },
+      {
+        "key": "BattleKeywords_Mirror8.json|/dataList/13/desc",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "c3e83687ffae3c9e6ea5a4463e74c4ceda1df056f7f99133dcf6d19f2d00f224",
+        "model": "claude-opus-5-5",
+        "note": "공격 레벨 감소、방어 레벨 감소：這裡是動詞「減少攻擊等級、防禦等級」，不是狀態名「攻擊等級降低」「防禦等級降低」；寫法同 BattleKeywords-a1c10p1 的「戒心」"
+      },
+      {
+        "key": "BattleKeywords_Mirror8.json|/dataList/14/name",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "1f7546935a10c4067e6ea33c91138d7c7bffead9ec3030e4fc35f992fa518eb0",
+        "model": "claude-opus-5-5",
+        "note": "규칙 위반 : 원피 손상：규칙 위반 用 names 的「犯規」；원피 손상 沿用 BattleKeywords-a1c10p2「規範：禁止損傷原皮」的「損傷原皮」"
+      },
+      {
+        "key": "BattleKeywords_Synergy.json|/dataList/1/desc",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "c7291d704ad3607a5387a6d9d4f84112e07d03f1b58d91864fdd7beec0cd3afc",
+        "model": "claude-opus-5-5",
+        "note": "특별 편성 : 크리스마스의 노동：人格名稱，譯「特別編成：聖誕節的勞動」（EN TV Special: Christmas Shift）；格式照 KR 用「 - 」"
+      },
+      {
+        "key": "Bufs.json|/dataList/743/name",
+        "batch": "20261224T031637-9d54063c",
+        "kr_sha": "3f54dffc0a74378e443f13e354e40f0f6b0be57fc904ebd9b343320cc94841d6",
+        "model": "claude-opus-5-5",
+        "note": "염색실：依 EN Dyed Thread 與 same_text 用「染紗」"
+      },
+      {
+        "key": "BattleAnnouncerDlg/Announcer_Palette_62.json|/dataList/6/dlg",
+        "batch": "20261224T031941-a85aba0c",
+        "kr_sha": "603384c04630e204af49dd035532147e12e41d03fea15974c6f15c003271ffc3",
+        "model": "claude-opus-5-5",
+        "note": "염색실：這裡是工作場所（EN Dyehouse），用 names 的「染坊」，不是狀態「染紗」"
+      },
+      {
+        "key": "BattleAnnouncerDlg/Announcer_Palette_62.json|/dataList/15/dlg",
+        "batch": "20261224T031941-a85aba0c",
+        "kr_sha": "029efc5a7cc3d7b1c3d8c72ded994498106248f6c7cf9df2aad2d99e90d78533",
+        "model": "claude-opus-5-5",
+        "note": "시즌：百貨公司的季度，沿用既有「季度」的說法"
+      },
+      {
+        "key": "BattleAnnouncerDlg/Announcer_Palette_62.json|/dataList/18/dlg",
+        "batch": "20261224T031941-a85aba0c",
+        "kr_sha": "24b17613fa7248594778f725ee46c8fd332140c63325de3247e9a1364b7eb812",
+        "model": "claude-opus-5-5",
+        "note": "세미 아닐린：皮革染色的半苯胺（semi-aniline）"
+      },
+      {
+        "key": "BattleAnnouncerDlg/Announcer_Palette_62.json|/dataList/28/dlg",
+        "batch": "20261224T031941-a85aba0c",
+        "kr_sha": "ab12cea444ca5f472d1880945c20405f68201658195539fe5d5053629cae443d",
+        "model": "claude-opus-5-5",
+        "note": "염색실：工作場所（EN dyehouse），用 names 的「染坊」"
+      },
+      {
+        "key": "BattleAnnouncerDlg/Announcer_Palette_62.json|/dataList/31/dlg",
+        "batch": "20261224T031941-a85aba0c",
+        "kr_sha": "bc7568f8d7b184dd5399be925e293e6144dd6d8e822de277f3e87bd18f527b32",
+        "model": "claude-opus-5-5",
+        "note": "팔레트：用 names 的「調色盤」作為播報員名稱"
+      },
+      {
+        "key": "BattleSpeechBubbleDlg.json|/dataList/922/dlg",
+        "batch": "20261224T032047-0c3fc0d9",
+        "kr_sha": "5d8587dcfdc1aa5d47ce649417cdc02b353bf5784f1f0e10f7a27ae2592e0f08",
+        "model": "claude-opus-5-5",
+        "note": "더블 다잉：KR 用韓文拼寫的英文（dyeing／dying 雙關），依 base.md 白名單位置寫中文意思、原文放注音；死亡的雙關無法在中文重現"
+      },
+      {
+        "key": "BattleSpeechBubbleDlg.json|/dataList/923/dlg",
+        "batch": "20261224T032047-0c3fc0d9",
+        "kr_sha": "791728aad424b982c970bc63c5b161ba4200b41c19e29bef5a210d44e50c9bc8",
+        "model": "claude-opus-5-5",
+        "note": "타이、앤 다이：Tie and dye（紮染，dye／die 雙關），兩句連起來寫成「紮」「染」，原文放注音"
+      },
+      {
+        "key": "BattleSpeechBubbleDlg.json|/dataList/924/dlg",
+        "batch": "20261224T032047-0c3fc0d9",
+        "kr_sha": "515b36482c289455d96e36f4eeb33b14960f476b1b32f20d7754a75ec4656fe9",
+        "model": "claude-opus-5-5",
+        "note": "앤 다이：接上一句「타이」成為 Tie and dye（紮染），dye／die 雙關無法在中文重現"
+      },
+      {
+        "key": "BattleSpeechBubbleDlg.json|/dataList/925/dlg",
+        "batch": "20261224T032047-0c3fc0d9",
+        "kr_sha": "55e34b18b7cb63606f3d03215ce7b743a30cf7582d7601ccef9674c0c1129416",
+        "model": "claude-opus-5-5",
+        "note": "세 피니：法語 C'est fini，寫中文意思、原文放注音"
+      },
+      {
+        "key": "BattleSpeechBubbleDlg.json|/dataList/927/dlg",
+        "batch": "20261224T032047-0c3fc0d9",
+        "kr_sha": "2810892a8b39ca9c83b48c0369f9a3b2f14ae832355d3af3f6e2faaf8963cae6",
+        "model": "claude-opus-5-5",
+        "note": "가먼트 워싱：成衣水洗（garment washing）"
+      },
+      {
+        "key": "BattleSpeechBubbleDlg.json|/dataList/929/dlg",
+        "batch": "20261224T032047-0c3fc0d9",
+        "kr_sha": "1439024746a397ba068cf9e2f3027fc2b9bb912c9bb1c90cca7d6c87c0830654",
+        "model": "claude-opus-5-5",
+        "note": "죽이죠：接上一句「채도를 조금만...」，죽이다 兼指調低彩度與殺死；中文沒有同樣的說法，本文寫「殺掉」、注音寫原意「調低」"
+      },
+      {
+        "key": "BattleSpeechBubbleDlg.json|/dataList/935/dlg",
+        "batch": "20261224T032047-0c3fc0d9",
+        "kr_sha": "3d425da327c93359dc1caace36ebd7b135469313880c5fe2812e983682cfcdc9",
+        "model": "claude-opus-5-5",
+        "note": "선물 받아라!：一般台詞（接上一句「모두...」），不用 names 中技能名「받아라! → 接招吧！」"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/0/desc",
+        "batch": "20261224T032047-0c3fc0d9",
+        "kr_sha": "177d52fc9a1a8b398cca8277de92ea4ea02c6f8577e4f6e9d602ae173a1692a6",
+        "model": "claude-opus-5-5",
+        "note": "외형 투영 획득：新的分類標籤；외형 투영 沿用 SkinUI 的「外觀投影」"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/2/dlg",
+        "batch": "20261224T032220-bec562f9",
+        "kr_sha": "73e1d955388292c905049b87561449c7f0603b7da60bf226e282de4b89a642ef",
+        "model": "claude-opus-5-5",
+        "note": "노을빛호숫물염료：晚霞湖水染料（EN Sunset Lakewater Dye）"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/6/dlg",
+        "batch": "20261224T032220-bec562f9",
+        "kr_sha": "088592a053c4ddd04fa1e20c9305dd7650db6feedf18bb016643bc6ed55baa3b",
+        "model": "claude-opus-5-5",
+        "note": "깊은바다염료：沿用 RPG 道具名「深海染料」"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/7/dlg",
+        "batch": "20261224T032336-300d479d",
+        "kr_sha": "ed69e8f59fbb5cb335fa8e9e0fb86d8bc8457a6f31b4e1a013cb2d371f99d497",
+        "model": "claude-opus-5-5",
+        "note": "관리자：「중간 관리자」是職場的中階主管，不是稱呼但丁，不用「經理」"
+      },
+      {
+        "key": "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/16/dlg",
+        "batch": "20261224T032429-eecc870d",
+        "kr_sha": "58ae158655e9fe400319f61ce59adfedb6a0d330f6ce60714bb5225aebd0227c",
+        "model": "claude-opus-5-5",
+        "note": "크레용：這裡是一般名詞「蠟筆」，不是 names 中的人名「柯蕾昂」"
+      },
+      {
+        "key": "StoryData/P10817.json|/dataList/27/content",
+        "batch": "20261224T032456-9f55e7a7",
+        "kr_sha": "34a1db6001020ca8b2f99840862e3bf9b2dec9146d86b55c8c7bb67eb3dbc6f6",
+        "model": "claude-opus-5-5",
+        "note": "거예요：一般語尾，不是 names 中的名稱「就是這樣喔」"
+      },
+      {
+        "key": "StoryData/P10817.json|/dataList/29/content",
+        "batch": "20261224T032456-9f55e7a7",
+        "kr_sha": "6c635504e4bd43b3c5af58e1e3f5e4b1a47348d60d2f11d4daf6c2aa5f1b8916",
+        "model": "claude-opus-5-5",
+        "note": "염색실：工作場所（EN Dyehouse），用 names 的「染坊」"
+      },
+      {
+        "key": "StoryData/P10817.json|/dataList/45/content",
+        "batch": "20261224T032456-9f55e7a7",
+        "kr_sha": "5bc4322311e83b86ff26a10725b5b035e2a7e9ff86ab4ae41dd7712f4e84c696",
+        "model": "claude-opus-5-5",
+        "note": "거예요：一般語尾，不是 names 中的名稱「就是這樣喔」"
+      },
+      {
+        "key": "StoryData/P10817.json|/dataList/72/content",
+        "batch": "20261224T032456-9f55e7a7",
+        "kr_sha": "8287ce938b9a909deaefb5b4a4d5d0399332492bcca911275d200bb88803b63a",
+        "model": "claude-opus-5-5",
+        "note": "염색실：工作場所（EN Dyehouse），用 names 的「染坊」"
+      },
+      {
+        "key": "StoryData/P10817.json|/dataList/91/content",
+        "batch": "20261224T032456-9f55e7a7",
+        "kr_sha": "3a1e404f58b7492ffddf0c9d70c921c4b12cb775ef28ac6138bef55e0999813f",
+        "model": "claude-opus-5-5",
+        "note": "염색실：工作場所（EN Dyehouse），用 names 的「染坊」"
+      },
+      {
+        "key": "Passive_Ego.json|/dataList/132/desc",
+        "batch": "20261224T032702-90240bb1",
+        "kr_sha": "a0d1764ca9d5812e5e4b2b70c78345b98b92c55e1829ac737b3f4075f219dac8",
+        "model": "claude-opus-5-5",
+        "note": "格式照既有協同效果「第四根火柴」的寫法"
+      },
+      {
+        "key": "Passive_Ego.json|/dataList/132/summary",
+        "batch": "20261224T032702-90240bb1",
+        "kr_sha": "2f5a8897b03111014a0827eb6e0be5a24f404dbe8f49e3694b53ebd6a48c7ce3",
+        "model": "claude-opus-5-5",
+        "note": "피해량 증가：這裡是一般敘述「傷害提升」，不是狀態名「傷害強化」；寫法同既有協同效果摘要"
+      },
+      {
+        "key": "Passive_Ego.json|/dataList/134/summary",
+        "batch": "20261224T032702-90240bb1",
+        "kr_sha": "1b129721005e97d536bdf7b8eb35f2ee3e099d057f8731091164c8a5cc1b3873",
+        "model": "claude-opus-5-5",
+        "note": "피해량 증가：這裡是一般敘述「傷害提升」，不是狀態名「傷害強化」"
+      },
+      {
+        "key": "Passives-BossRaid.json|/dataList/34/desc",
+        "batch": "20261224T032702-90240bb1",
+        "kr_sha": "ea87c4a16ba1d836d921bd1a4a49589fb0465674fef3bada154581fde435797b",
+        "model": "claude-opus-5-5",
+        "note": "KR 只改了助詞（刪去一個을、을→를、은→는），譯文沿用 prev_zh"
+      },
+      {
+        "key": "Passives-BossRaid.json|/dataList/35/desc",
+        "batch": "20261224T032702-90240bb1",
+        "kr_sha": "d1f6133ab5a32fd8c009e666bdb7816057d56d9181bf6309ffaca1278e8cf6f9",
+        "model": "claude-opus-5-5",
+        "note": "KR 只改了助詞（이→가），譯文沿用 prev_zh"
+      },
+      {
+        "key": "Passives-BossRaid.json|/dataList/38/desc",
+        "batch": "20261224T032702-90240bb1",
+        "kr_sha": "2130d677c345088c1c7d0a5bcc9a0e0fc20b438ebc6f43560b898280d0c2cfb9",
+        "model": "claude-opus-5-5",
+        "note": "KR 只改了助詞（을→를），譯文沿用 prev_zh"
+      },
+      {
+        "key": "Passives-BossRaid.json|/dataList/40/desc",
+        "batch": "20261224T032702-90240bb1",
+        "kr_sha": "e613d565e134391fe57316be4cc6ccf61213366a105f795417747d0ebfa26da2",
+        "model": "claude-opus-5-5",
+        "note": "KR 只改了助詞（이→가），譯文沿用 prev_zh"
+      },
+      {
+        "key": "Passives-BossRaid.json|/dataList/44/desc",
+        "batch": "20261224T032702-90240bb1",
+        "kr_sha": "6db1bafbf9a4892e1ce7856932e209b4cf79f0ea3479f5d1abd9ec63890f5f5c",
+        "model": "claude-opus-5-5",
+        "note": "KR 只改了助詞（가→이、를→을），譯文沿用 prev_zh"
+      },
+      {
+        "key": "Personalities.json|/dataList/201/title",
+        "batch": "20261224T032702-90240bb1",
+        "kr_sha": "234722f0083197b8484f1135e134a71e4405206aa74ee3d6085dfd8618a4820a",
+        "model": "claude-opus-5-5",
+        "note": "KR 結尾多一個空格，譯文不留（標籤不留結尾空格）"
+      },
+      {
+        "key": "Personalities.json|/dataList/201/skinItemTitle",
+        "batch": "20261224T032702-90240bb1",
+        "kr_sha": "fc36e64ca189d93a167a2dca12d6b8264d286ea7065d65df60ca19c870b4265f",
+        "model": "claude-opus-5-5",
+        "note": "외형 투영：沿用 SkinUI 的「外觀投影」"
+      },
+      {
+        "key": "Personalities.json|/dataList/203/title",
+        "batch": "20261224T032702-90240bb1",
+        "kr_sha": "301d3ebfee598a622c88551a094c644b24d9dc676d2b332dcd0ff5bfc093264a",
+        "model": "claude-opus-5-5",
+        "note": "염색실：地點（EN Dyehouse），用 names 的「染坊」"
+      },
+      {
+        "key": "Skills_Ego_Personality-03.json|/dataList/12/levelList/0/abName",
+        "batch": "20261224T032702-90240bb1",
+        "kr_sha": "ffa17c389ac3d824581374fdafa1795455da3c69695359a4ab9fc82208d3fb1d",
+        "model": "claude-opus-5-5",
+        "note": "열번째 순록：異想體名稱，譯「第十隻馴鹿」"
+      },
+      {
+        "key": "Skills_Ego_Personality-05.json|/dataList/10/levelList/0/coinlist/0/coindescs/1/desc",
+        "batch": "20261224T032936-120f5888",
+        "kr_sha": "f5a6a08450639767c8b3ad2822d93e2ae95c17eeb799e485a8ee06dc485fd097",
+        "model": "claude-opus-5-5",
+        "note": "KR「적중함」改為「공격함」，「命中」改為「攻擊」"
+      },
+      {
+        "key": "Skills_Ego_Personality-05.json|/dataList/10/levelList/1/coinlist/0/coindescs/1/desc",
+        "batch": "20261224T032936-120f5888",
+        "kr_sha": "7a57414ad75022f2b4fd6d0143c600c4145734f5dcee25f8c54a1b166086b1b8",
+        "model": "claude-opus-5-5",
+        "note": "KR「적중함」改為「공격함」，「命中」改為「攻擊」"
+      },
+      {
+        "key": "Skills_Ego_Personality-12.json|/dataList/4/levelList/0/desc",
+        "batch": "20261224T032936-120f5888",
+        "kr_sha": "7cce4945256c095635be48df45a0a3fabc7d014b65ba5de865877ecb330672aa",
+        "model": "claude-opus-5-5",
+        "note": "KR 第2行「적중함」改為「공격함」，prev_zh「指定」改為「攻擊」，其餘沿用"
+      },
+      {
+        "key": "Skills_Ego_Personality-12.json|/dataList/4/levelList/1/desc",
+        "batch": "20261224T032936-120f5888",
+        "kr_sha": "44becc134651cf7eeb01c5be11b8a725da8ef3f96b2849aeb685078fa4bf2168",
+        "model": "claude-opus-5-5",
+        "note": "KR 第2行「적중함」改為「공격함」，prev_zh「指定」改為「攻擊」，其餘沿用"
+      },
+      {
+        "key": "Skills_Ego_Personality-12.json|/dataList/4/levelList/2/desc",
+        "batch": "20261224T032936-120f5888",
+        "kr_sha": "f283be985af0802bfb2496a87f911bd5e180d5aebd572e2e139ea43ab8177b9a",
+        "model": "claude-opus-5-5",
+        "note": "KR 第2行「적중함」改為「공격함」，prev_zh「指定」改為「攻擊」，其餘沿用"
+      },
+      {
+        "key": "Skills_personality-01.json|/dataList/53/levelList/0/coinlist/2/coindescs/1/desc",
+        "batch": "20261224T032936-120f5888",
+        "kr_sha": "5167c3c2d3d22d0958d8c85fdd801b49c3f8c15bb5bddcdc7fc6b9d5734f7b86",
+        "model": "claude-opus-5-5",
+        "note": "KR「적중함」改為「공격함」，「命中」改為「攻擊」"
+      },
+      {
+        "key": "Skills_personality-05.json|/dataList/33/levelList/0/coinlist/0/coindescs/0/desc",
+        "batch": "20261224T032936-120f5888",
+        "kr_sha": "1d6f9514ad301d966f9d213d5c14ff2b97c58235545efb59fa70995ee47f81e3",
+        "model": "claude-opus-5-5",
+        "note": "KR「적중함」改為「공격함」，「命中」改為「攻擊」"
+      },
+      {
+        "key": "Skills_personality-08.json|/dataList/47/levelList/0/name",
+        "batch": "20261224T032936-120f5888",
+        "kr_sha": "38ed7dc654c87a12fd32b5e99fe3d1e8997512b3cd699687e424966e98de2e3d",
+        "model": "claude-opus-5-5",
+        "note": "환봉과 본봉：縫紉用語，環縫（chainstitch）與平縫（lockstitch）"
+      },
+      {
+        "key": "Passives_Abnormality-mr8.json|/dataList/49/desc",
+        "batch": "20261224T033108-7b0d5979",
+        "kr_sha": "44ac6796bdc7a5fd9449fd3d5010d4ee4c4a01f994a66b2db91f515df351c690",
+        "model": "claude-opus-5-5",
+        "note": "寫法沿用 Passives_Abnormality-a1c10p3「外在私密性」"
+      },
+      {
+        "key": "Passives_Abnormality-mr8.json|/dataList/50/desc",
+        "batch": "20261224T033108-7b0d5979",
+        "kr_sha": "517700306abc0d30a15c92cdbb057b15f704a27f6f3c6230f1523e16f11d0fb6",
+        "model": "claude-opus-5-5",
+        "note": "寫法沿用 Passives_Abnormality-a1c10p3「我（le moi）」，最後一段為新增內容"
+      },
+      {
+        "key": "Passives_Abnormality-mr8.json|/dataList/51/desc",
+        "batch": "20261224T033108-7b0d5979",
+        "kr_sha": "60d77c2d46e9e6e016efdffd07ddba19653ecfb88a8234b96c4154e2188718de",
+        "model": "claude-opus-5-5",
+        "note": "寫法沿用 Passives_Abnormality-a1c10p3「陽具享樂」"
+      },
+      {
+        "key": "Passives_Abnormality-mr8.json|/dataList/59/desc",
+        "batch": "20261224T033108-7b0d5979",
+        "kr_sha": "be103273ad61057152ae8e388a4b8837514628140185bf5ea025995e679ff8c3",
+        "model": "claude-opus-5-5",
+        "note": "寫法沿用 Passives_Abnormality-a1c10p3「審判之日」"
+      },
+      {
+        "key": "Passives_Abnormality-mr8.json|/dataList/60/desc",
+        "batch": "20261224T033108-7b0d5979",
+        "kr_sha": "91d619c7cb9bc4bb26397dd69bb6c41808bc3e414ecd722b791d3e9db1c20500",
+        "model": "claude-opus-5-5",
+        "note": "寫法沿用 Passives_Abnormality-a1c10p3「「依照保存的規律」」"
+      },
+      {
+        "key": "Passives_Abnormality-mr8.json|/dataList/62/desc",
+        "batch": "20261224T033108-7b0d5979",
+        "kr_sha": "0c19d28dbb781a1bf0c5062cb0cd310994e60443b0462860ac1bb44bbf4949f5",
+        "model": "claude-opus-5-5",
+        "note": "寫法沿用 Passives_Abnormality-a1c10p3「升騰的罪惡」，第一段為新增內容"
+      },
+      {
+        "key": "Skills_Abnormality-BossRaid.json|/dataList/48/levelList/0/desc",
+        "batch": "20261224T033108-7b0d5979",
+        "kr_sha": "bf7d0522f752722efb67c150d7fdb76a8de7865bf8c4e9fe70f35ca370d15064",
+        "model": "claude-opus-5-5",
+        "note": "KR 只改了助詞（가→이、를→을），譯文沿用 prev_zh"
+      },
+      {
+        "key": "Skills_Abnormality-BossRaid.json|/dataList/49/levelList/0/desc",
+        "batch": "20261224T033108-7b0d5979",
+        "kr_sha": "49b00a50de20805091c24ffdcdffbc65a7276b976cbbc4b08e619feade17c6b4",
+        "model": "claude-opus-5-5",
+        "note": "KR 只改了助詞（를→을），譯文沿用 prev_zh"
+      },
+      {
+        "key": "Skills_Abnormality-a1c10p2.json|/dataList/11/levelList/0/coinlist/2/coindescs/1/desc",
+        "batch": "20261224T033108-7b0d5979",
+        "kr_sha": "5167c3c2d3d22d0958d8c85fdd801b49c3f8c15bb5bddcdc7fc6b9d5734f7b86",
+        "model": "claude-opus-5-5",
+        "note": "KR「적중함」改為「공격함」，「命中」改為「攻擊」"
+      },
+      {
+        "key": "Skills_Abnormality-a1c10p2.json|/dataList/23/levelList/0/coinlist/3/coindescs/1/desc",
+        "batch": "20261224T033108-7b0d5979",
+        "kr_sha": "3f7ca3c74a4e85680f3286206b8915e5f0d287c962d22896a7b583c9f71c0e2c",
+        "model": "claude-opus-5-5",
+        "note": "KR「적중」改為「공격」，「命中」改為「攻擊」"
+      },
+      {
+        "key": "Skills_Abnormality-a1c10p2.json|/dataList/51/levelList/0/desc",
+        "batch": "20261224T033108-7b0d5979",
+        "kr_sha": "c6f5a714999644966ea56f03ae9a6d0a79e9c1059f5373b964f2e9466a5eba15",
+        "model": "claude-opus-5-5",
+        "note": "KR 第1行「대상 변경 불가」改為 [CantChangeTarget]，譯文照改；其餘沿用 prev_zh"
+      },
+      {
+        "key": "Skills_Abnormality-a1c10p3.json|/dataList/7/levelList/0/coinlist/2/coindescs/1/desc",
+        "batch": "20261224T033108-7b0d5979",
+        "kr_sha": "ffc89178aabcd6142bc109f70e59d2816ee6a9ddd0eff582d1bebbe2e17fd2a5",
+        "model": "claude-opus-5-5",
+        "note": "KR「적중함」改為「공격함」，「命中」改為「攻擊」"
+      },
+      {
+        "key": "Skills_Abnormality-a1c10p3.json|/dataList/11/levelList/0/coinlist/4/coindescs/0/desc",
+        "batch": "20261224T033108-7b0d5979",
+        "kr_sha": "392a22f0ab9a89df6272ca35fc06b6ee9d801fb5abd9eadc98dca6c415274c0c",
+        "model": "claude-opus-5-5",
+        "note": "KR「적중」改為「공격」，「命中」改為「攻擊」"
+      },
+      {
+        "key": "Skills_Abnormality_Mirror8-extreme.json|/dataList/21/levelList/0/desc",
+        "batch": "20261224T033338-ecf2e009",
+        "kr_sha": "513d8dc2f8b68306aec2649bbb26ba40adc8630782d6a48ec1ec4feb3f9dbfd8",
+        "model": "claude-opus-5-5",
+        "note": "제약：依 MirrorDungeonUI_6 的既有譯名寫「制約」"
+      },
+      {
+        "key": "Skills_Abnormality_Mirror8-extreme.json|/dataList/23/levelList/0/desc",
+        "batch": "20261224T033338-ecf2e009",
+        "kr_sha": "b2e28d4888f5830d288c8299518fdb189cca5847870081b7b878002fa5067f4a",
+        "model": "claude-opus-5-5",
+        "note": "제약：依 MirrorDungeonUI_6 的既有譯名寫「制約」"
+      },
+      {
+        "key": "Skills_Abnormality_Mirror8-extreme.json|/dataList/33/levelList/0/desc",
+        "batch": "20261224T033338-ecf2e009",
+        "kr_sha": "ccb73fc9d5015764956a2caf937e3a326b97126cae968325325dcef4a322b225",
+        "model": "claude-opus-5-5",
+        "note": "신부：未用詞彙表的「神父」，寫「牧師」。這裡是第十章的同一位角色（EN Chaplain、JP 司祭），詞彙表註明第十章檔案譯「牧師」，a1c10p3 的同一句也寫「牧師」；本檔（鏡牢）不在那一條的 files 裡"
+      },
+      {
+        "key": "EGOgift_MirrorDungeon_8.json|/dataList/18/desc",
+        "batch": "20261224T033808-4853d336",
+        "kr_sha": "79d3e9e51cc99b629b5275c526f25cbab2b6482e6df7a9e8295fc0256a628cf1",
+        "model": "claude-opus-5-5",
+        "note": "<르루주>、<시지프>、<르누아르> 這類 KR 以角括號標出的派系名稱，EN 也保留角括號，譯文照樣寫成「<丹紅派>」等；指引沒寫到這種寫法"
+      },
+      {
+        "key": "StoryTheaterMirrorWorldStoryTitle.json|/dataList/187/content",
+        "batch": "20261224T033808-4853d336",
+        "kr_sha": "64370487c1bd401d55ab6d4ea96fb1c732dec2c92ad6a034a78dfa22817abe56",
+        "model": "claude-opus-5-5",
+        "note": "염색실：EN Dyehouse，照名稱表的「染坊」（不是 Dyed Thread 的「染紗」）；格式照同檔「高級訂製服::丹紅派 B2F 線團之巢，格里高爾的故事」"
+      },
+      {
+        "key": "GachaTitle.json|/dataList/226/content",
+        "batch": "20261224T034041-20addab9",
+        "kr_sha": "8c5d823cd064da7d5b618e7095fd790db7d43d8321707fc2900ff8f6e1af031d",
+        "model": "claude-opus-5-5",
+        "note": "특별 편성：EN TV Special，寫「特別節目」並登記；염색실：EN Dyehouse，照名稱表寫「染坊」；格式照同檔近期的「新人格特定提取 - 高級訂製服::…＆…」"
+      },
+      {
+        "key": "MainUIText.json|/dataList/534/content",
+        "batch": "20261224T034041-20addab9",
+        "kr_sha": "5d61e22af64dde1cceeeb622c84fc234617b5a79f174c5e5698409571c2cbe31",
+        "model": "claude-opus-5-5",
+        "note": "외형 투영 寫 SkinUI 多數的「外觀投影」；티켓 꾸미기 照 UserInfo_Friends 的「個人名片裝飾」；外觀名稱「외곽 이웃들을 위한 선물을 준비하던 성탄 전야」還沒有譯名，登記"
+      },
+      {
+        "key": "UI_Mission_MirrorDungeon8Event.json|/dataList/22/content",
+        "batch": "20261224T034041-20addab9",
+        "kr_sha": "f86f0033baab44f599fd28e65c6e6b1075af29c810b470001655a41dc7c59c7c",
+        "model": "claude-opus-5-5",
+        "note": "照 UI_Mission_MirrorDungeon7Event 同句的寫法（「於E.G.O飾品列表中解鎖…」）"
+      },
+      {
+        "key": "UI_Mission_MirrorDungeon8Event.json|/dataList/24/content",
+        "batch": "20261224T034401-f8d7399c",
+        "kr_sha": "544e505ed15d3bb8cd770a206de968bf4afcd9a7109acdbc59fc1ee79e0c6623",
+        "model": "claude-opus-5-5",
+        "note": "句型照同檔既有任務（「擊殺「…」主題卡包BOSS時在編隊中（不包括待命人員）編入…（不可使用租借編隊完成）」）"
+      },
+      {
+        "key": "UI_Mission_MirrorDungeon8Event.json|/dataList/27/content",
+        "batch": "20261224T034401-f8d7399c",
+        "kr_sha": "380105cae2a1648a9d95c0292425f2216078cfdeefaea307d32bd20b14242109",
+        "model": "claude-opus-5-5",
+        "note": "신부：未用詞彙表的「神父」，寫「牧師」。這是第十章的同一位角色（EN The Chaplain、JP 司祭），詞彙表註明第十章檔案譯「牧師」；本檔不在那一條的 files 裡"
+      }
+    ],
+    "new_translated": 778,
     "shown": {
-      "claude": 23510,
-      "copy": 94627,
-      "human": 524,
-      "paratranz": 163935
+      "claude": 24229,
+      "copy": 94959,
+      "human": 525,
+      "paratranz": 164146
     },
     "misaligned": [
       {
@@ -673,58 +1244,565 @@
       }
     ],
     "misaligned_files": 19,
-    "name_diffs": [],
-    "term_diffs": [],
-    "provisional_terms": [],
-    "kept_rewrites": [],
-    "retranslated": [
+    "name_diffs": [
       {
-        "key": "LimtochessUI.json|/dataList/1227/content",
-        "hunks": [
+        "kr": "LCB\n수감자",
+        "existing": [
           {
-            "old_kr": "이미 최고 단계입니다.",
-            "new_kr": "모든 E.G.O가 이미 최고 단계입니다.",
-            "old_zh": "已經是最高階段。",
-            "new_zh": "所有E.G.O都已經是最高階段。"
+            "zh": "LCB\n罪人",
+            "units": 12
+          }
+        ],
+        "units": [
+          {
+            "key": "UI_Mission_MirrorDungeon8Event.json|/dataList/24/content",
+            "zh": "擊殺「開店搶購」、「繁雜的色彩」、「保存的信念」、「貪食的再臨」4種主題卡包BOSS時在編隊中（不包括待命人員）編入「LCB 罪人 莫梭」與至少6名屬於薛西弗斯的人格（不可使用租借編隊完成）",
+            "note": "句型照同檔既有任務（「擊殺「…」主題卡包BOSS時在編隊中（不包括待命人員）編入…（不可使用租借編隊完成）」）",
+            "kind": "mention"
           }
         ]
       },
       {
-        "key": "Passives_Abnormality-a1c10p3.json|/dataList/4/desc",
+        "kr": "공격 레벨 감소",
+        "existing": [
+          {
+            "zh": "攻擊等級降低",
+            "units": 2
+          }
+        ],
+        "units": [
+          {
+            "key": "Bufs_Mirror8.json|/dataList/13/desc",
+            "zh": "- 最大值：10\n- 使自身減少等同於本效果層數的攻擊等級與防禦等級\n- 本角色拚點失敗時，本效果層數減少3層",
+            "kind": "mention"
+          }
+        ]
+      },
+      {
+        "kr": "방어 레벨 감소",
+        "existing": [
+          {
+            "zh": "防禦等級降低",
+            "units": 2
+          }
+        ],
+        "units": [
+          {
+            "key": "Bufs_Mirror8.json|/dataList/13/desc",
+            "zh": "- 最大值：10\n- 使自身減少等同於本效果層數的攻擊等級與防禦等級\n- 本角色拚點失敗時，本效果層數減少3層",
+            "kind": "mention"
+          }
+        ]
+      },
+      {
+        "kr": "방어 레벨 증가",
+        "existing": [
+          {
+            "zh": "防禦等級提升",
+            "units": 2
+          }
+        ],
+        "units": [
+          {
+            "key": "Bufs_Mirror8.json|/dataList/12/desc",
+            "zh": "- 最大值：30\n- 使自身增加等同於本效果層數的防禦等級\n- 命中時或受到攻擊時，本效果層數減少1層\n- 回合結束時，本效果層數減少5層",
+            "kind": "mention"
+          }
+        ]
+      }
+    ],
+    "term_diffs": [],
+    "provisional_terms": [
+      {
+        "kr": "깊은바다염료",
+        "zh": "深海染料",
+        "key": "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/6/dlg",
+        "raw_tag": "raw-20261224",
+        "units": 1,
+        "with": 1,
+        "without": []
+      },
+      {
+        "kr": "노을빛호숫물염료",
+        "zh": "晚霞湖水染料",
+        "key": "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/2/dlg",
+        "raw_tag": "raw-20261224",
+        "units": 2,
+        "with": 2,
+        "without": []
+      },
+      {
+        "kr": "땀수조절장치",
+        "zh": "針數調節器",
+        "key": "BattleKeywords.json|/dataList/660/name",
+        "raw_tag": "raw-20261224",
+        "units": 4,
+        "with": 4,
+        "without": []
+      },
+      {
+        "kr": "르 코르 모르슬레",
+        "zh": "破碎的身體",
+        "key": "BattleKeywords_Mirror8.json|/dataList/9/name",
+        "raw_tag": "raw-20261224",
+        "units": 2,
+        "with": 2,
+        "without": []
+      },
+      {
+        "kr": "리뉴얼 패치워크",
+        "zh": "翻新拼布",
+        "key": "BattleKeywords_Mirror8.json|/dataList/12/name",
+        "raw_tag": "raw-20261224",
+        "units": 2,
+        "with": 2,
+        "without": []
+      },
+      {
+        "kr": "선물 상자",
+        "zh": "禮物盒",
+        "key": "BattleKeywords.json|/dataList/662/name",
+        "raw_tag": "raw-20261224",
+        "units": 8,
+        "with": 7,
+        "without": [
+          "StoryData/P10115.json|/dataList/60/content"
+        ]
+      },
+      {
+        "kr": "열번째 순록",
+        "zh": "第十隻馴鹿",
+        "key": "Skills_Ego_Personality-03.json|/dataList/12/levelList/0/abName",
+        "raw_tag": "raw-20261224",
+        "units": 6,
+        "with": 6,
+        "without": []
+      },
+      {
+        "kr": "외곽 이웃들을 위한 선물을 준비하던 성탄 전야",
+        "zh": "為郊區鄰居們準備禮物的平安夜",
+        "key": "MainUIText.json|/dataList/534/content",
+        "raw_tag": "raw-20261224",
+        "units": 3,
+        "with": 1,
+        "without": [
+          "Personalities.json|/dataList/201/skinItemTitle",
+          "Personalities.json|/dataList/201/title"
+        ]
+      },
+      {
+        "kr": "울보",
+        "zh": "愛哭鬼",
+        "key": "BattleKeywords.json|/dataList/662/desc",
+        "raw_tag": "raw-20261224",
+        "units": 4,
+        "with": 4,
+        "without": []
+      },
+      {
+        "kr": "자유로운 목소리",
+        "zh": "自由的聲音",
+        "key": "BattleKeywords_Mirror8.json|/dataList/10/name",
+        "raw_tag": "raw-20261224",
+        "units": 4,
+        "with": 4,
+        "without": []
+      },
+      {
+        "kr": "크리스마스의 노동",
+        "zh": "聖誕節的勞動",
+        "key": "BattleKeywords_Synergy.json|/dataList/1/desc",
+        "raw_tag": "raw-20261224",
+        "units": 14,
+        "with": 14,
+        "without": []
+      },
+      {
+        "kr": "특별 편성",
+        "zh": "特別節目",
+        "key": "GachaTitle.json|/dataList/226/content",
+        "raw_tag": "raw-20261224",
+        "units": 14,
+        "with": 4,
+        "without": [
+          "BattleKeywords_Synergy.json|/dataList/1/desc",
+          "Bufs_Synergy.json|/dataList/1/desc",
+          "Egos.json|/dataList/118/name",
+          "Passive_Ego.json|/dataList/132/desc",
+          "Skills_Ego_Personality-03.json|/dataList/12/levelList/0/name",
+          "Skills_Ego_Personality-03.json|/dataList/12/levelList/1/name",
+          "Skills_Ego_Personality-03.json|/dataList/12/levelList/2/name",
+          "Skills_Ego_Personality-03.json|/dataList/13/levelList/0/name",
+          "Skills_Ego_Personality-03.json|/dataList/13/levelList/1/name",
+          "Skills_Ego_Personality-03.json|/dataList/13/levelList/2/name"
+        ]
+      },
+      {
+        "kr": "환봉과 본봉",
+        "zh": "環縫與平縫",
+        "key": "Skills_personality-08.json|/dataList/47/levelList/0/name",
+        "raw_tag": "raw-20261224",
+        "units": 3,
+        "with": 3,
+        "without": []
+      },
+      {
+        "kr": "휴일근로수당",
+        "zh": "假日加班津貼",
+        "key": "BattleKeywords.json|/dataList/661/name",
+        "raw_tag": "raw-20261224",
+        "units": 2,
+        "with": 2,
+        "without": []
+      }
+    ],
+    "kept_rewrites": [],
+    "retranslated": [
+      {
+        "key": "BattleKeywords.json|/dataList/352/desc",
         "hunks": [
           {
-            "old_kr": "턴 시작 시 자신의 [ChargeNoir] 위력이 3, [ChargeNoir] 횟수가 10 미만이면,\n자신의 [ChargeNoir] 횟수 5 증가\n",
+            "old_kr": "· 첫 코인은 반드시 메인 공격 대상에게 적중함",
+            "new_kr": "· 첫 코인은 반드시 메인 공격 대상을 공격함",
+            "old_zh": "．第一枚硬幣必定擊中主要攻擊目標",
+            "new_zh": "．第一枚硬幣必定攻擊主要攻擊目標"
+          }
+        ]
+      },
+      {
+        "key": "BossRaidUI-2.json|/dataList/0/content",
+        "hunks": [
+          {
+            "old_kr": "<color=#f8c200>[익은 렌즈]</color>을 지불하여 다양한 보상을 얻을 수 있습니다.",
+            "new_kr": "<color=#f8c200>[익은 렌즈]</color>를 지불하여 다양한 보상을 얻을 수 있습니다.",
+            "old_zh": "可透過支付<color=#f8c200>[燒灼的鏡片]</color>來獲得各種獎勵。",
+            "new_zh": "可透過支付<color=#f8c200>[燒灼的鏡片]</color>來獲得各種獎勵。"
+          }
+        ]
+      },
+      {
+        "key": "EGOgift_MirrorDungeon_7.json|/dataList/33/desc",
+        "hunks": [
+          {
+            "old_kr": "아군이 사용하는 스킬의 코인 위력 +(8/ 코인 수) (더하기 코인 적용), 최종 위력 +(8 / 코인 수) (빼기 코인 적용) (최소 증가 값 1, 소수점 <noparse>버림</noparse>, E.G.O 스킬 포함)\n",
             "new_kr": "",
-            "old_zh": "回合開始時，若自身的 [ChargeNoir] 強度低於3級且 [ChargeNoir] 回數低於10回，\n則使自身的 [ChargeNoir] 回數增加5回\n",
+            "old_zh": "全體友方單位加算硬幣技能的硬幣威力+(8÷硬幣數)、減算硬幣技能的最終威力+(8÷硬幣數)(最少+1，無條件<noparse>捨去</noparse>；包括E.G.O技能)\n",
             "new_zh": ""
           }
         ]
       },
       {
-        "key": "Passives_Enemy-cultivation.json|/dataList/7/desc",
+        "key": "EGOgift_MirrorDungeon_7.json|/dataList/34/desc",
         "hunks": [
           {
-            "old_kr": "흐트러짐 상태가 되면, 아래 효과 발동",
-            "new_kr": "체력이 70%가 되면, 아래 효과 발동",
-            "old_zh": "陷入混亂時，發動以下效果",
-            "new_zh": "體力降至70%時，發動以下效果"
-          },
-          {
-            "old_kr": "턴 시작 시, 흐트러짐 상태면 흐트러짐 해제하고 [StudySignSinclair] 획득(전투 당 1회)",
-            "new_kr": "턴 시작 시, 체력이 70% 이하면 흐트러짐 해제하고 [StudySignSinclair] 획득(전투 당 1회)\n- 흐트러짐 구간이 남아있는 경우 흐트러짐 구간 제거",
-            "old_zh": "回合開始時，若自身陷入混亂，則解除自身的混亂並使自身獲得 [StudySignSinclair] (每場戰鬥最多1次)",
-            "new_zh": "回合開始時，若自身體力不高於70%，則解除自身的混亂並使自身獲得 [StudySignSinclair] (每場戰鬥最多1次)\n- 若仍有剩餘的混亂閾值，則移除混亂閾值"
+            "old_kr": "아군이 사용하는 스킬의 코인 위력 +(8/ 코인 수) (더하기 코인 적용), 최종 위력 +(8 / 코인 수) (빼기 코인 적용) (최소 증가 값 1, 소수점 <noparse>버림</noparse>, E.G.O 스킬 포함)\n",
+            "new_kr": "",
+            "old_zh": "全體友方單位加算硬幣技能的硬幣威力+(8÷硬幣數)、減算硬幣技能的最終威力+(8÷硬幣數)(最少+1，無條件<noparse>捨去</noparse>；包括E.G.O技能)\n",
+            "new_zh": ""
           }
         ]
       },
       {
-        "key": "Skills_Assist.json|/dataList/2/levelList/4/name",
+        "key": "EGOgift_MirrorDungeon_7.json|/dataList/34/simpleDesc/0/simpleDesc",
         "hunks": [
           {
-            "old_kr": "적춘 제5형 - 花(화)",
-            "new_kr": "적춘 제5형 - 화(花)",
-            "old_zh": "赤春伍型 - 花",
-            "new_zh": "赤春伍型 - 花"
+            "old_kr": "대상의 침잠과 자신의 호흡의 합에 비례하여 합 위력 증가",
+            "new_kr": "대상의 [Sinking]과 자신의 [Breath]의 합에 비례하여 합 위력이 증가",
+            "old_zh": "根據目標的沉淪 強度與自身的呼吸法 強度之和相應增加拚點威力",
+            "new_zh": "根據目標的 [Sinking] 強度與自身的 [Breath] 強度之和相應增加拚點威力"
+          }
+        ]
+      },
+      {
+        "key": "EGOgift_MirrorDungeon_7.json|/dataList/34/simpleDesc/2/simpleDesc",
+        "hunks": [
+          {
+            "old_kr": "지령 대상을 보유한 적에게 가하는 피해량 +50%",
+            "new_kr": "[IndexPrescriptTargetToEnemy]을 보유한 적에게 가하는 피해량 +50%",
+            "old_zh": "使自身對指令對象造成的傷害+50%",
+            "new_zh": "使自身對帶有 [IndexPrescriptTargetToEnemy] 的敵方單位造成的傷害+50%"
+          }
+        ]
+      },
+      {
+        "key": "EGOgift_MirrorDungeon_7.json|/dataList/35/desc",
+        "hunks": [
+          {
+            "old_kr": "아군이 사용하는 스킬의 코인 위력 +(8/ 코인 수) (더하기 코인 적용), 최종 위력 +(8 / 코인 수) (빼기 코인 적용) (최소 증가 값 1, 소수점 <noparse>버림</noparse>, E.G.O 스킬 포함)\n",
+            "new_kr": "",
+            "old_zh": "全體友方單位加算硬幣技能的硬幣威力+(8/硬幣數)、減算硬幣技能的最終威力+(8/硬幣數)(最少+1，無條件<noparse>捨去</noparse>；包括E.G.O技能)\n",
+            "new_zh": ""
+          }
+        ]
+      },
+      {
+        "key": "EGOgift_MirrorDungeon_7.json|/dataList/36/desc",
+        "hunks": [
+          {
+            "old_kr": "아군이 사용하는 스킬의 코인 위력 +(8/ 코인 수) (더하기 코인 적용), 최종 위력 +(8 / 코인 수) (빼기 코인 적용) (최소 증가 값 1, 소수점 <noparse>버림</noparse>, E.G.O 스킬 포함)\n",
+            "new_kr": "",
+            "old_zh": "全體友方單位加算硬幣技能的硬幣威力+(8÷硬幣數)、減算硬幣技能的最終威力+(8÷硬幣數)(最少+1，無條件<noparse>捨去</noparse>；包括E.G.O技能)\n",
+            "new_zh": ""
+          }
+        ]
+      },
+      {
+        "key": "Passives-BossRaid.json|/dataList/34/desc",
+        "hunks": [
+          {
+            "old_kr": "해당 턴 종료시 <color=#ff6000><mark color=#ff000040><b><u>지정한 흑수 - 사가 사망한 상태면</color></mark></b></u>, 취수야객이 [DrunkTeacher]을 1 얻음\n- 턴 시작시 자신의 [DrunkTeacher] 수치만큼 [DrunkTeaching]을 보유하지 않은 수감자에게 [DrunkTeaching] 부여",
+            "new_kr": "해당 턴 종료시 <color=#ff6000><mark color=#ff000040><b><u>지정한 흑수 - 사가 사망한 상태면</color></mark></b></u>, 취수야객이 [DrunkTeacher] 1 얻음\n- 턴 시작시 자신의 [DrunkTeacher] 수치만큼 [DrunkTeaching]를 보유하지 않은 수감자에게 [DrunkTeaching] 부여",
+            "old_zh": "該回合結束時，<color=#ff6000><mark color=#ff000040><b><u>若指定的黑獸 - 巳已死亡</color></mark></b></u>，醉掌之夜客獲得1層 [DrunkTeacher]\n- 回合開始時，對未持有 [DrunkTeaching] 的罪人施加等同自身 [DrunkTeacher] 層數的 [DrunkTeaching]",
+            "new_zh": "該回合結束時，<color=#ff6000><mark color=#ff000040><b><u>若指定的黑獸 - 巳已死亡</color></mark></b></u>，醉掌之夜客獲得1層 [DrunkTeacher]\n- 回合開始時，對未持有 [DrunkTeaching] 的罪人施加等同自身 [DrunkTeacher] 層數的 [DrunkTeaching]"
+          },
+          {
+            "old_kr": "- 1페이즈에서 얻은 [DrunkTeaching]은 페이즈가 변경되어도 유지됨",
+            "new_kr": "- 1페이즈에서 얻은 [DrunkTeaching]는 페이즈가 변경되어도 유지됨",
+            "old_zh": "- 第1階段獲得的 [DrunkTeaching] 在變更階段後仍會保留",
+            "new_zh": "- 第1階段獲得的 [DrunkTeaching] 在變更階段後仍會保留"
+          }
+        ]
+      },
+      {
+        "key": "Passives-BossRaid.json|/dataList/35/desc",
+        "hunks": [
+          {
+            "old_kr": "(수감자당 턴당 3회, 대상의 [DrunkBlood]이 최댓값이면 발동하지 않음, [Laceration] 위력을 많이 보유한 순으로 적용)",
+            "new_kr": "(수감자당 턴당 3회, 대상의 [DrunkBlood]가 최댓값이면 발동하지 않음, [Laceration] 위력을 많이 보유한 순으로 적용)",
+            "old_zh": "(每名罪人每回合最多3次，目標的 [DrunkBlood] 已達最大值時不發動，依 [Laceration] 強度由高至低的順序適用)",
+            "new_zh": "(每名罪人每回合最多3次，目標的 [DrunkBlood] 已達最大值時不發動，依 [Laceration] 強度由高至低的順序適用)"
+          }
+        ]
+      },
+      {
+        "key": "Passives-BossRaid.json|/dataList/38/desc",
+        "hunks": [
+          {
+            "old_kr": "취수야객의 <color=#ff6000><mark color=#ff000040><b><u>‘뱀 잡을 준비 하시게’ 스킬에 타겟이 된 다음 턴에</color></mark></b></u> 수감자에게 ‘뱀 휩쓸기’을 사용함",
+            "new_kr": "취수야객의 <color=#ff6000><mark color=#ff000040><b><u>‘뱀 잡을 준비 하시게’ 스킬에 타겟이 된 다음 턴에</color></mark></b></u> 수감자에게 ‘뱀 휩쓸기’를 사용함",
+            "old_zh": "成為醉掌之夜客<color=#ff6000><mark color=#ff000040><b><u>「準備捉蛇吧」技能的目標後，於下回合</color></mark></b></u>對罪人使用「蛇之橫掃」",
+            "new_zh": "成為醉掌之夜客<color=#ff6000><mark color=#ff000040><b><u>「準備捉蛇吧」技能的目標後，於下回合</color></mark></b></u>對罪人使用「蛇之橫掃」"
+          }
+        ]
+      },
+      {
+        "key": "Passives-BossRaid.json|/dataList/40/desc",
+        "hunks": [
+          {
+            "old_kr": "- [Laceration]을 가지고 있는 수감자에게 [Laceration] 위력 5씩 소모해서 [DrunkBlood] 1 부여 (수감자당 턴당 3회, 대상의 [DrunkBlood]이 최댓값이면 발동하지 않음, [Laceration] 위력을 많이 보유한 순으로 적용)",
+            "new_kr": "- [Laceration]을 가지고 있는 수감자에게 [Laceration] 위력 5씩 소모해서 [DrunkBlood] 1 부여 (수감자당 턴당 3회, 대상의 [DrunkBlood]가 최댓값이면 발동하지 않음, [Laceration] 위력을 많이 보유한 순으로 적용)",
+            "old_zh": "- 對帶有 [Laceration] 的罪人，各消耗5級 [Laceration] 強度，使其增加1層 [DrunkBlood] (每名罪人每回合最多3次，目標的 [DrunkBlood] 已達最大值時不發動，依 [Laceration] 強度由高至低的順序適用)",
+            "new_zh": "- 對帶有 [Laceration] 的罪人，各消耗5級 [Laceration] 強度，使其增加1層 [DrunkBlood] (每名罪人每回合最多3次，目標的 [DrunkBlood] 已達最大值時不發動，依 [Laceration] 強度由高至低的順序適用)"
+          }
+        ]
+      },
+      {
+        "key": "Passives-BossRaid.json|/dataList/44/desc",
+        "hunks": [
+          {
+            "old_kr": "[DrunkShieldTurn]가 0이면, <color=#ff6000><mark color=#ff000040><b><u>‘취고(醉靠)’ 스킬을 장착함</color></mark></b></u>",
+            "new_kr": "[DrunkShieldTurn]이 0이면, <color=#ff6000><mark color=#ff000040><b><u>‘취고(醉靠)’ 스킬을 장착함</color></mark></b></u>",
+            "old_zh": "[DrunkShieldTurn] 為0時，<color=#ff6000><mark color=#ff000040><b><u>裝備「醉靠」技能</color></mark></b></u>",
+            "new_zh": "[DrunkShieldTurn] 為0時，<color=#ff6000><mark color=#ff000040><b><u>裝備「醉靠」技能</color></mark></b></u>"
+          },
+          {
+            "old_kr": "[DrunkEmpty]를 얻은 턴 종료시, [DrunkEmpty]를 제거 하고, <color=#ff6000><mark color=#ff000040><b><u>다음 턴에 속도가 1로 고정되며 ‘진 - 진진종참’을 가시춘에게 우선 사용함</color></mark></b></u>",
+            "new_kr": "[DrunkEmpty]을 얻은 턴 종료시, [DrunkEmpty]을 제거 하고, <color=#ff6000><mark color=#ff000040><b><u>다음 턴에 속도가 1로 고정되며 ‘진 - 진진종참’을 가시춘에게 우선 사용함</color></mark></b></u>",
+            "old_zh": "獲得 [DrunkEmpty] 的回合結束時，移除 [DrunkEmpty]，<color=#ff6000><mark color=#ff000040><b><u>下回合速度值固定為1，並優先對賈惜春使用「真 - 真鎮終斬」</color></mark></b></u>",
+            "new_zh": "獲得 [DrunkEmpty] 的回合結束時，移除 [DrunkEmpty]，<color=#ff6000><mark color=#ff000040><b><u>下回合速度值固定為1，並優先對賈惜春使用「真 - 真鎮終斬」</color></mark></b></u>"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Abnormality-BossRaid.json|/dataList/48/levelList/0/desc",
+        "hunks": [
+          {
+            "old_kr": "[WhenUse] 자신에게 [DrunkIntoxication]가 있으면, 최종 위력 +1, 피해량 +30%",
+            "new_kr": "[WhenUse] 자신에게 [DrunkIntoxication]이 있으면, 최종 위력 +1, 피해량 +30%",
+            "old_zh": "[WhenUse] 若自身帶有 [DrunkIntoxication]，最終威力+1，造成的傷害+30%",
+            "new_zh": "[WhenUse] 若自身帶有 [DrunkIntoxication]，最終威力+1，造成的傷害+30%"
+          },
+          {
+            "old_kr": "[EndSkill] 자신의 [DrunkIntoxication]를 제거하고 이번 턴 종료",
+            "new_kr": "[EndSkill] 자신의 [DrunkIntoxication]을 제거하고 이번 턴 종료",
+            "old_zh": "[EndSkill] 移除自身的 [DrunkIntoxication]，並結束本回合",
+            "new_zh": "[EndSkill] 移除自身的 [DrunkIntoxication]，並結束本回合"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Abnormality-BossRaid.json|/dataList/49/levelList/0/desc",
+        "hunks": [
+          {
+            "old_kr": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>보호막 1300 얻고</color></mark></b></u> [DrunkShieldTurn]를 제거함",
+            "new_kr": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>보호막 1300 얻고</color></mark></b></u> [DrunkShieldTurn]을 제거함",
+            "old_zh": "[StartBattle]<color=#ff6000><mark color=#ff000040><b><u>獲得1300點護盾</color></mark></b></u>，並移除 [DrunkShieldTurn]",
+            "new_zh": "[StartBattle]<color=#ff6000><mark color=#ff000040><b><u>獲得1300點護盾</color></mark></b></u>，並移除 [DrunkShieldTurn]"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Abnormality-a1c10p2.json|/dataList/11/levelList/0/coinlist/2/coindescs/1/desc",
+        "hunks": [
+          {
+            "old_kr": "이 코인은 모든 공격 대상에게 적중함",
+            "new_kr": "이 코인은 모든 공격 대상을 공격함",
+            "old_zh": "本硬幣會命中全體攻擊目標",
+            "new_zh": "本硬幣會攻擊全體攻擊目標"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Abnormality-a1c10p2.json|/dataList/23/levelList/0/coinlist/3/coindescs/1/desc",
+        "hunks": [
+          {
+            "old_kr": "이 코인은 모든 대상에게 적중",
+            "new_kr": "이 코인은 모든 대상을 공격",
+            "old_zh": "本硬幣會命中全體目標",
+            "new_zh": "本硬幣會攻擊全體目標"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Abnormality-a1c10p2.json|/dataList/51/levelList/0/desc",
+        "hunks": [
+          {
+            "old_kr": "대상 변경 불가",
+            "new_kr": "[CantChangeTarget]",
+            "old_zh": "無法改變拚點目標",
+            "new_zh": "[CantChangeTarget]"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Abnormality-a1c10p3.json|/dataList/11/levelList/0/coinlist/4/coindescs/0/desc",
+        "hunks": [
+          {
+            "old_kr": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게만 적중</u></b></mark></color>함",
+            "new_kr": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격</u></b></mark></color>함",
+            "old_zh": "<color=#ff6000><mark=#ff000040><b><u>拚點失敗</u></b></mark></color>時，使本硬幣<color=#ff6000><mark=#ff000040><b><u>只會命中主要目標</u></b></mark></color>",
+            "new_zh": "<color=#ff6000><mark=#ff000040><b><u>拚點失敗</u></b></mark></color>時，使本硬幣<color=#ff6000><mark=#ff000040><b><u>只會攻擊主要目標</u></b></mark></color>"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Abnormality-a1c10p3.json|/dataList/21/levelList/0/coinlist/4/coindescs/0/desc",
+        "hunks": [
+          {
+            "old_kr": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게만 적중</u></b></mark></color>함",
+            "new_kr": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격</u></b></mark></color>함",
+            "old_zh": "<color=#ff6000><mark=#ff000040><b><u>拚點失敗</u></b></mark></color>時，使本硬幣<color=#ff6000><mark=#ff000040><b><u>只會命中主要目標</u></b></mark></color>",
+            "new_zh": "<color=#ff6000><mark=#ff000040><b><u>拚點失敗</u></b></mark></color>時，使本硬幣<color=#ff6000><mark=#ff000040><b><u>只會攻擊主要目標</u></b></mark></color>"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Abnormality-a1c10p3.json|/dataList/7/levelList/0/coinlist/2/coindescs/1/desc",
+        "hunks": [
+          {
+            "old_kr": "이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게만 적중함</u></b></mark></color>",
+            "new_kr": "이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격함</u></b></mark></color>",
+            "old_zh": "本硬幣<color=#ff6000><mark=#ff000040><b><u>只會命中主要目標</u></b></mark></color>",
+            "new_zh": "本硬幣<color=#ff6000><mark=#ff000040><b><u>只會攻擊主要目標</u></b></mark></color>"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Abnormality-twth.json|/dataList/8/levelList/0/coinlist/4/coindescs/1/desc",
+        "hunks": [
+          {
+            "old_kr": "<color=#ff6000><mark=#ff000040><b><u>이 코인은 모든 대상에게 적중</u></b></mark></color>",
+            "new_kr": "<color=#ff6000><mark=#ff000040><b><u>이 코인은 모든 대상을 공격</u></b></mark></color>",
+            "old_zh": "<color=#ff6000><mark=#ff000040><b><u>此硬幣會命中全體目標</u></b></mark></color>",
+            "new_zh": "<color=#ff6000><mark=#ff000040><b><u>此硬幣會攻擊全體目標</u></b></mark></color>"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Abnormality-walpu10.json|/dataList/10/levelList/0/coinlist/2/coindescs/2/desc",
+        "hunks": [
+          {
+            "old_kr": "- 재사용 시, 이 코인은 모든 공격 대상에게 적중함",
+            "new_kr": "- 재사용 시, 이 코인은 모든 공격 대상을 공격함",
+            "old_zh": "- 重複使用時，本硬幣會命中所有攻擊目標",
+            "new_zh": "- 重複使用時，本硬幣會攻擊所有攻擊目標"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Ego_Personality-05.json|/dataList/10/levelList/0/coinlist/0/coindescs/1/desc",
+        "hunks": [
+          {
+            "old_kr": "이 코인은 메인 타겟에게만 적중함",
+            "new_kr": "이 코인은 메인 타겟만 공격함",
+            "old_zh": "本硬幣只會命中主要目標",
+            "new_zh": "本硬幣只會攻擊主要目標"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Ego_Personality-05.json|/dataList/10/levelList/1/coinlist/0/coindescs/1/desc",
+        "hunks": [
+          {
+            "old_kr": "이 코인은 메인 타겟에게만 적중함<style=\"highlight\"></style>",
+            "new_kr": "이 코인은 메인 타겟만 공격함<style=\"highlight\"></style>",
+            "old_zh": "本硬幣只會命中主要目標<style=\"highlight\"></style>",
+            "new_zh": "本硬幣只會攻擊主要目標<style=\"highlight\"></style>"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Ego_Personality-12.json|/dataList/4/levelList/0/desc",
+        "hunks": [
+          {
+            "old_kr": "- 첫 코인은 반드시 메인 공격 대상에게 적중함.",
+            "new_kr": "- 첫 코인은 반드시 메인 공격 대상을 공격함.",
+            "old_zh": "- 第一枚硬幣必定指定主要目標",
+            "new_zh": "- 第一枚硬幣必定攻擊主要目標"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Ego_Personality-12.json|/dataList/4/levelList/1/desc",
+        "hunks": [
+          {
+            "old_kr": "- 첫 코인은 반드시 메인 공격 대상에게 적중함.",
+            "new_kr": "- 첫 코인은 반드시 메인 공격 대상을 공격함.",
+            "old_zh": "- 第一枚硬幣必定指定主要目標",
+            "new_zh": "- 第一枚硬幣必定攻擊主要目標"
+          }
+        ]
+      },
+      {
+        "key": "Skills_Ego_Personality-12.json|/dataList/4/levelList/2/desc",
+        "hunks": [
+          {
+            "old_kr": "- 첫 코인은 반드시 메인 공격 대상에게 적중함.",
+            "new_kr": "- 첫 코인은 반드시 메인 공격 대상을 공격함.",
+            "old_zh": "- 第一枚硬幣必定指定主要目標",
+            "new_zh": "- 第一枚硬幣必定攻擊主要目標"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-01.json|/dataList/53/levelList/0/coinlist/2/coindescs/1/desc",
+        "hunks": [
+          {
+            "old_kr": "이 코인은 모든 공격 대상에게 적중함",
+            "new_kr": "이 코인은 모든 공격 대상을 공격함",
+            "old_zh": "本硬幣會命中全體攻擊目標",
+            "new_zh": "本硬幣會攻擊全體攻擊目標"
+          }
+        ]
+      },
+      {
+        "key": "Skills_personality-05.json|/dataList/33/levelList/0/coinlist/0/coindescs/0/desc",
+        "hunks": [
+          {
+            "old_kr": "이 코인은 1명의 대상에게만 적중함 (메인 타겟 우선 적용)",
+            "new_kr": "이 코인은 1명의 대상만 공격함 (메인 타겟 우선 적용)",
+            "old_zh": "本硬幣僅能命中1名目標(優先命中主要目標)",
+            "new_zh": "本硬幣僅能攻擊1名目標(優先攻擊主要目標)"
           }
         ]
       }
@@ -744,10 +1822,10 @@
         "Skills_Abnormality_Mirror7.json|/dataList/1/levelList/0/coinlist/0/coindescs/0/desc"
       ],
       "counts": [
-        177,
+        182,
         2
       ],
-      "units": 179
+      "units": 184
     },
     {
       "family": "enemy",
@@ -824,6 +1902,24 @@
     {
       "family": "enemy",
       "field": "desc",
+      "kr": "[OnSucceedAttack] [VibrationExplosion]. [Vibration] 횟수 1 감소",
+      "zh": [
+        "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]",
+        "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回"
+      ],
+      "keys": [
+        "Skills_Abnormality-a1c10p2.json|/dataList/55/levelList/0/coinlist/0/coindescs/3/desc",
+        "Skills_Abnormality-a1c971.json|/dataList/1/levelList/0/coinlist/0/coindescs/1/desc"
+      ],
+      "counts": [
+        7,
+        8
+      ],
+      "units": 15
+    },
+    {
+      "family": "enemy",
+      "field": "desc",
       "kr": "[OnSucceedAttack] 파열 2 부여",
       "zh": [
         "[OnSucceedAttack] 使目標增加2級破裂 強度",
@@ -854,24 +1950,6 @@
       "counts": [
         11,
         1
-      ],
-      "units": 12
-    },
-    {
-      "family": "enemy",
-      "field": "desc",
-      "kr": "[OnSucceedAttack] [VibrationExplosion]. [Vibration] 횟수 1 감소",
-      "zh": [
-        "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]",
-        "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回"
-      ],
-      "keys": [
-        "Skills_Abnormality-a1c10p2.json|/dataList/55/levelList/0/coinlist/0/coindescs/3/desc",
-        "Skills_Abnormality-a1c971.json|/dataList/1/levelList/0/coinlist/0/coindescs/1/desc"
-      ],
-      "counts": [
-        4,
-        8
       ],
       "units": 12
     },
@@ -1147,6 +2225,24 @@
     },
     {
       "family": "enemy",
+      "field": "desc",
+      "kr": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion] 2회. 대상의 [Vibration] 횟수 2 감소",
+      "zh": [
+        "[UnBrokenCoinOnSucceedAttack] 使目標 [VibrationExplosion] 2次，並使其減少2回 [Vibration]",
+        "[UnBrokenCoinOnSucceedAttack] 使目標 [VibrationExplosion] 2次，並使其 [Vibration] 回數減少2回"
+      ],
+      "keys": [
+        "Skills_Abnormality-BossRaid.json|/dataList/31/levelList/0/coinlist/2/coindescs/2/desc",
+        "Skills_Abnormality-a1c8p3.json|/dataList/3/levelList/0/coinlist/2/coindescs/2/desc"
+      ],
+      "counts": [
+        4,
+        5
+      ],
+      "units": 9
+    },
+    {
+      "family": "enemy",
       "field": "name",
       "kr": "숫자 세는 불한당",
       "zh": [
@@ -1307,24 +2403,6 @@
       "counts": [
         4,
         4
-      ],
-      "units": 8
-    },
-    {
-      "family": "enemy",
-      "field": "desc",
-      "kr": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion] 2회. 대상의 [Vibration] 횟수 2 감소",
-      "zh": [
-        "[UnBrokenCoinOnSucceedAttack] 使目標 [VibrationExplosion] 2次，並使其減少2回 [Vibration]",
-        "[UnBrokenCoinOnSucceedAttack] 使目標 [VibrationExplosion] 2次，並使其 [Vibration] 回數減少2回"
-      ],
-      "keys": [
-        "Skills_Abnormality-BossRaid.json|/dataList/31/levelList/0/coinlist/2/coindescs/2/desc",
-        "Skills_Abnormality-a1c8p3.json|/dataList/3/levelList/0/coinlist/2/coindescs/2/desc"
-      ],
-      "counts": [
-        3,
-        5
       ],
       "units": 8
     },

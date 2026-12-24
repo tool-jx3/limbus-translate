@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_62_1",
+      "dlg": "照號碼牌的順序，快點解決吧。之後還有一大堆工作積著呢。"
+    },
+    {
+      "id": "announcer_cheer_62_2",
+      "dlg": "都說染料要涼掉了，還一直叫我……知道了，我會看著的。總得對得起那些線團嘛。"
+    },
+    {
+      "id": "announcer_specialcheer_62_1",
+      "dlg": "顏色全褪光了。那麼蒼白，好像什麼都塗不上去……"
+    },
+    {
+      "id": "announcer_specialcheer_62_2",
+      "dlg": "好像快輪到了。嗯，就這樣看著數字慢慢減少吧。這樣那無聊的等待也會結束的。"
+    },
+    {
+      "id": "announcer_enemy_break_62_1",
+      "dlg": "那些傢伙好像有點脫線了。不然就是原紗太差。總之還是快點報廢比較好。"
+    },
+    {
+      "id": "announcer_ally_break_62_1",
+      "dlg": "啊，顏色要全漏光了……拿點什麼塞住吧。"
+    },
+    {
+      "id": "announcer_killenemy_62_1",
+      "dlg": "姊姊，冷靜點。那些東西又不在染坊裡，那些線頭也不會弄髒染料的。"
+    },
+    {
+      "id": "announcer_ally_dead_62_1",
+      "dlg": "布料一直變少可不太好……你們也會多花時間，我這份工作也會更晚結束。"
+    },
+    {
+      "id": "announcer_enemy_adv_62_1",
+      "dlg": "居然被人台模特兒那種東西耍得團團轉？換作是我姊姊，早就用各種顏色層層塗上去解決掉了。"
+    },
+    {
+      "id": "announcer_ally_adv_62_1",
+      "dlg": "既然都去了，不如帶著這個原料桶，把那些眼淚裝回來嘛……明明該趁有餘裕的時候收好的，真可惜。"
+    },
+    {
+      "id": "announcer_ally_advex_62_1",
+      "dlg": "咦，還以為全都褪色了……顏色又浮上來了呢。從泉來的異鄉人們做的事，果然不按常理走啊。"
+    },
+    {
+      "id": "announcer_danger_62_1",
+      "dlg": "好久沒聽到姊姊的手肘軟骨這樣嘎吱作響了。你們好像得再提高警覺才行。"
+    },
+    {
+      "id": "announcer_enemy_specialskill_62_1",
+      "dlg": "……有股刺鼻的味道。熬煮烈性染料時的那種味道。最好別用空手去接。"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_62_1",
+      "dlg": "啊，那是特殊染料。像是亮粉染料，或是會隨溫度變色的染料。調配稍微出錯就會冒出奇怪的顏色，小心點。"
+    },
+    {
+      "id": "announcer_advatk_physical_62_1",
+      "dlg": "哇，比想像中還會砰砰地弄破嘛？"
+    },
+    {
+      "id": "announcer_disadvatk_physical_62_1",
+      "dlg": "照那樣下去，就算過了三十個季度也結束不了吧。"
+    },
+    {
+      "id": "announcer_advatk_attr_62_1",
+      "dlg": "只要像這樣照順序混合，就不會出什麼問題。"
+    },
+    {
+      "id": "announcer_disadvatk_attr_62_1",
+      "dlg": "混染料的實驗之後再做吧。再這樣下去，媒染劑要逃走了。"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_62_1",
+      "dlg": "什麼啊，才一下子就上了一層染料？是半苯胺嗎……難怪心情會變好。"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_62_1",
+      "dlg": "是少了什麼嗎？彩度一團糟，彼此好像也話不投機，連色調都變得忽紅忽青了。"
+    },
+    {
+      "id": "announcer_ally_specialbuff_62_1",
+      "dlg": "喔，顏色上得很漂亮呢。混了什麼？還不錯嘛。"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_62_1",
+      "dlg": "心上起了好多毛球呢。"
+    },
+    {
+      "id": "announcer_enemy_destroy_62_1",
+      "dlg": "那邊流出來的紅色染料，只要稍微混進這橘色裡，應該會很漂亮吧……"
+    },
+    {
+      "id": "announcer_enemy_destroy_62_2",
+      "dlg": "換作是我，只會一直弄破那些蓄滿的眼淚。也許它們不想哭……但那是你們這些異鄉人要自己判斷的事。"
+    },
+    {
+      "id": "announcer_round_takebigdmg_62_1",
+      "dlg": "你們變得五顏六色了呢。嗯，這也沒辦法。用顏色覆蓋來勾勒輪廓時，難免會沾上各種顏色的汙漬。"
+    },
+    {
+      "id": "announcer_round_takebigdmg_62_2",
+      "dlg": "全身都沾滿了眼淚呢。我是沒關係，但你們會很痛吧。最好趕快洗掉。"
+    },
+    {
+      "id": "announcer_round_givebigdmg_62_1",
+      "dlg": "哇，砰砰地破掉了。"
+    },
+    {
+      "id": "announcer_round_givebigdmg_62_2",
+      "dlg": "別因為好玩就亂弄破。眼淚要是完全乾涸，就會永遠不懂得悲傷了。"
+    },
+    {
+      "id": "announcer_multikillenemy_62_1",
+      "dlg": "做事的腦袋倒是一流嘛……？乾脆趁這個機會來染坊一起工作吧。你朋友們要找的染料，我都讓他們免排隊直接拿。"
+    },
+    {
+      "id": "announcer_battle_win_62_1",
+      "dlg": "比想像中還快結束呢。好了，現在快把線團給我。姊姊，我幫妳量尺寸，把手臂張開。"
+    },
+    {
+      "id": "announcer_battle_defeat_62_1",
+      "dlg": "全都被漂白了啊……嗯，受託的工作我做完了，線團還是要交出來……什麼？居然毀約，我還以為你們會有點不一樣。"
+    },
+    {
+      "id": "announcer_equip_62_1",
+      "dlg": "光是做染料就夠忙了……但既然說好要把給姊姊用的線團交給我，也不能不做，沒辦法。\n叫我調色盤吧。當然，不叫也行，可以少點麻煩事嘛。"
+    }
+  ]
+}

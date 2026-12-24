@@ -241,6 +241,116 @@
       "name": "尚未乾涸的水氣",
       "desc": "自身受到 [Combustion]、[Laceration]、[Vibration]、[Burst] 與 [Sinking] 的體力傷害、理智值傷害與混亂閾值前移量-50%\n\n自身的恐慌類型不會改變；回合結束時，若自身陷入恐慌，則理智值變為0",
       "flavor": "薛西弗斯水族館雖已消失，這副身軀上卻還殘留著當時那股尚未化為絲線的微弱水氣。"
+    },
+    {
+      "id": 164101,
+      "name": "戰鬥續行",
+      "desc": "關卡開始時，以45點理智值開<noparse>始</noparse>戰鬥"
+    },
+    {
+      "id": 164102,
+      "name": "原罪式原皮供應",
+      "desc": "回合開始時，若戰場上的被鞣製的罪犯不多於2名，則生成額外的行動槽\n回合結束時，<color=#ff6000><mark=#ff000040><b><u>戰場上的被鞣製的罪犯</u></b></mark></color>每有1名，使自身於下回合獲得1層 [AttackDmgUp]",
+      "flavor": "剝下罪人的皮，刮除附著其上的罪，以供應皮革。"
+    },
+    {
+      "id": 164610,
+      "name": "威壓的身軀",
+      "desc": "自身每帶有1層 [UnresolvedFeelings]，受到的最終傷害-2%(最多-60%)"
+    },
+    {
+      "id": 164302,
+      "name": "外在私密性（l'extimité）",
+      "desc": "關卡開始時，對所有敵方單位施加 [BuffetScruple] (包括待命人員)\n\n使用技能時，若目標<color=#ff6000><mark=#ff000040><b><u>帶有 [BuffetScruple]</u></b></mark></color>，則失去10點理智值",
+      "flavor": "……你們明明位於我身體的最外側，卻又在我的最深處占有一席之地。",
+      "summary": "失去理智值"
+    },
+    {
+      "id": 164303,
+      "name": "我（le moi）",
+      "desc": "帶有 [BuffetScruple] 的罪人與特定技能拚點勝利時，\n<color=#ff6000><mark=#ff000040><b><u>丹紅之神獲得1層 [BuffetDream]</u></b></mark></color>\n[BuffetDream] 達到5層時改變模式；與改變模式後的技能拚點勝利時，戰鬥勝利\n\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking] 的強度最多可累積至50級，回數最多可累積至15回\n受到 [Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking] 造成的體力與理智值傷害-50%\n固定恐慌\n回合結束時，若處於恐慌狀態，則理智值變為0點\n\n受到的最終傷害-70%。每有1層 [BuffetDream]，減傷效果降低8%",
+      "flavor": "我。我看見了倒映在水中的自己。我擁有完整的身體……"
+    },
+    {
+      "id": 164305,
+      "name": "陽具享樂（la jouissance phallique）",
+      "desc": "回合開始時，若未處於 [BuffetRouge] 狀態，\n且自身的 [ChargeRouge] 回數不低於15回，\n則消耗所有 [ChargeRouge] 回數，使自身獲得最大層數的 [BuffetRouge]。\n每消耗1回 [ChargeRouge]，恢復2點理智值\n\n使用技能時，若未處於 [BuffetRouge] 狀態，\n且自身的 [ChargeRouge] 回數不低於10回，\n則消耗10回 [ChargeRouge]，使硬幣威力+2",
+      "flavor": "享受生之歡愉是有條件的。既然附有條件，肉體的快樂便有其極限與終點，必然以失敗告終。",
+      "summary": "消耗脈動回數以增加硬幣威力"
+    },
+    {
+      "id": 164701,
+      "name": "神的代理人",
+      "desc": "受到 [Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking] 造成的傷害-50%\n\n適用於 [PanicChangeLock] 效果，\n回合結束時，若自身陷入恐慌，則使自身的理智值變為30點\n\n關卡開始時，\n- 理智值變為30點\n- 使自身獲得2層 [UnstableConnection]\n\n每3回合使用強力技能\n- 該回合中受到罪人攻擊時，使自身獲得1層 [ParryingResultDown] (每名罪人1次)\n\n體力不高於1點時，改變階段",
+      "flavor": "對偏離正道之人判罪的，漆黑之神的代理人。",
+      "summary": "每3回合使用強力技能\n體力不高於1點時改變階段\n受到 [Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking] 造成的傷害減少"
+    },
+    {
+      "id": 164702,
+      "name": "神聖刑罰燭台",
+      "desc": "回合開始時，<color=#ff6000><mark=#ff000040><b><u>召喚2支刑罰的燭台</u></b></mark></color>\n- 每經過1回合，回合開始時召喚的<color=#ff6000><mark=#ff000040><b><u>刑罰的燭台數量+1</u></b></mark></color>\n- 戰場上最多可同時存在4支刑罰的燭台\n\n每當戰場上的刑罰的燭台被破壞，使獄卒獲得1層 [Vulnerable]\n\n使用技能時\n- 若主要目標的<color=#ff6000><mark=#ff000040><b><u>速度為1</u></b></mark></color>，則使該技能的<color=#ff6000><mark=#ff000040><b><u>所有硬幣\n變為 [SuperCoin]，最終威力+2，造成的傷害+100%</u></b></mark></color>\n- 若戰場上沒有刑罰的燭台，則使拚點威力-1",
+      "flavor": "從違逆百貨公司命運的罪人頭上落下的燭台。",
+      "summary": "每回合召喚刑罰的燭台，燭台被破壞時獲得 [Vulnerable]\n若主要目標的速度為1，則強化技能"
+    },
+    {
+      "id": 164704,
+      "name": "完美保存",
+      "desc": "關卡開始時，使自身的<color=#ff6000><mark=#ff000040><b><u>[ChargeNoir] 強度增加3級</u></b></mark></color>\n\n本場戰鬥中，自身每累計消耗10回 [ChargeNoir]，\n則使自身獲得1級 [ChargeNoir] 強度\n\n回合開始時，若自身的 [ChargeNoir] 回數低於10回，\n則使自身的 [ChargeNoir] 回數增加5回\n\n[ChargeNoir] 的「回合結束時回數減少1回」效果不會觸發",
+      "flavor": "就薛西弗斯系統而言，這份保存被完美地保存著。",
+      "summary": "累計消耗 [ChargeNoir] 回數時，獲得 [ChargeNoir] 強度\n[ChargeNoir] 回數不會在回合結束時減少\n關卡開始時，[ChargeNoir] 強度增加"
+    },
+    {
+      "id": 164711,
+      "name": "……不可能！",
+      "desc": "回合開始時，隨機使罪人獲得 [GoldenHideWarderFirstPhase] 與 [GoldenFabricWarderFirstPhase]",
+      "flavor": "「那停止與變化的表象……理應是神的權能……！」",
+      "summary": "每回合隨機使罪人獲得 [GoldenHideWarderFirstPhase] 與 [GoldenFabricWarderFirstPhase]"
+    },
+    {
+      "id": 164804,
+      "name": "完美保存",
+      "desc": "本場戰鬥中，自身每累計消耗10回 [ChargeNoir]，\n則使自身獲得1級 [ChargeNoir] 強度\n\n改變階段後的首個回合開始時，若自身的 [ChargeNoir] 強度低於5級，\n則<color=#ff6000><mark=#ff000040><b><u>使 [ChargeNoir] 強度增加至5級</u></b></mark></color>，並於本階段中<color=#ff6000><mark=#ff000040><b><u>獲得等同於增加數值的 [Vulnerable]</u></b></mark></color>\n\n回合開始時，若自身的 [ChargeNoir] 回數低於10回，\n則使自身的 [ChargeNoir] 回數增加5回\n\n[ChargeNoir] 的「回合結束時回數減少1回」效果不會觸發\n\n自身的 [ChargeNoir] 回數上限+5\n- 若自身的 [ChargeNoir] 強度不低於10級，則改為使自身的 [ChargeNoir] 回數上限+10",
+      "flavor": "就薛西弗斯系統而言，這份保存被完美地保存著。",
+      "summary": "累計消耗 [ChargeNoir] 回數時，獲得 [ChargeNoir] 強度\n[ChargeNoir] 回數不會在回合結束時減少\n改變階段後的首個回合，[ChargeNoir] 強度至少為5級，並獲得等同於增加數值的 [Vulnerable]"
+    },
+    {
+      "id": 164904,
+      "name": "完美保存",
+      "desc": "本場戰鬥中，自身每累計消耗10回 [ChargeNoir]，\n則使自身獲得1級 [ChargeNoir] 強度\n\n改變階段後的首個回合開始時，若自身的 [ChargeNoir] 強度低於10級，\n則<color=#ff6000><mark=#ff000040><b><u>使 [ChargeNoir] 強度增加至10級</u></b></mark></color>，並於本階段中<color=#ff6000><mark=#ff000040><b><u>獲得等同於增加數值的 [Vulnerable]</u></b></mark></color> (每場戰鬥最多1次)\n\n回合開始時，若自身的 [ChargeNoir] 回數低於10回，\n則使自身的 [ChargeNoir] 回數增加5回\n\n[ChargeNoir] 的「回合結束時回數減少1回」效果不會觸發\n\n自身的 [ChargeNoir] 回數上限+10",
+      "flavor": "就薛西弗斯系統而言，這份保存被完美地保存著。",
+      "summary": "累計消耗 [ChargeNoir] 回數時，獲得 [ChargeNoir] 強度\n[ChargeNoir] 回數不會在回合結束時減少\n改變階段後的首個回合，[ChargeNoir] 強度至少為10級，並獲得等同於增加數值的 [Vulnerable] (每場戰鬥最多1次)"
+    },
+    {
+      "id": 164801,
+      "name": "依循保存的規律",
+      "desc": "受到 [Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking] 造成的傷害-50%\n\n適用於 [PanicChangeLock] 效果，\n回合結束時，若自身陷入恐慌，則使自身的理智值變為30點\n\n登場後首個回合開始時，\n- 理智值變為45點\n- 使自身獲得100層 [SpreadingVoiceSecondPhase] 與3層 [LeaderVoiceSecondPhase]\n- 保留前一階段的 [ChargeNoir] 強度與回數",
+      "summary": "[PanicChangeLock]\n保留前一階段的 [ChargeNoir] 強度、回數\n受到 [Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking] 造成的傷害減少"
+    },
+    {
+      "id": 164802,
+      "name": "審判之日",
+      "desc": "回合開始時，若自身帶有 [SpreadingVoiceSecondPhase]，\n則改變自身模式並使用<color=#ff6000><mark=#ff000040><b><u>強力技能「審判……！宣告……！判罪……！」</u></b></mark></color>\n- 該回合使自身的最小與最大速度值+20\n- <color=#ff6000><mark=#ff000040><b><u>若獄卒在此模式中拚點失敗</u></b></mark></color>，\n則下回合再次改變自身模式並使用<color=#ff6000><mark=#ff000040><b><u>強力技能「執行死刑」</u></b></mark></color>\n\n每當 [SpreadingVoiceSecondPhase] / [EncompassingVoiceSecondPhase] 轉換時，\n<color=#ff6000><mark=#ff000040><b><u>自身恢復45點理智值</u></b></mark></color>並<color=#ff6000><mark=#ff000040><b><u>獲得1層 [LeaderVoiceSecondPhase]</u></b></mark></color>\n\n體力不高於1點時，改變階段",
+      "flavor": "即便受了刑罰也未能贖罪之人……必將死於審判之日。",
+      "summary": "帶有 [SpreadingVoiceSecondPhase] 時使用強力技能\n此時若拚點失敗，下回合使用「執行死刑」"
+    },
+    {
+      "id": 164901,
+      "name": "「依照保存的規律」",
+      "desc": "<color=#ff6000><mark=#ff000040><b><u>拚點次數不低於10次</u></b></mark></color>時，使該技能的<color=#ff6000><mark=#ff000040><b><u>拚點威力+(已進行的拚點次數)</u></b></mark></color>\n\n自身的 [Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking] <color=#ff6000><mark=#ff000040><b><u>強度最多累積至50級</u></b></mark></color>，<color=#ff6000><mark=#ff000040><b><u>回數最多累積至15回</u></b></mark></color>\n自身受到來自 [Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking] 的傷害-75%\n\n適用 [PanicChangeLock] 效果，\n<color=#ff6000><mark=#ff000040><b><u>理智值不會低於0點</u></b></mark></color>\n\n登場後首個回合開始時，\n- 理智值變更為45點\n- 使自身獲得100層 [SpreadingVoiceThirdPhase] 與3層 [LeaderVoiceThirdPhase] (每場戰鬥最多1次)\n- 維持前一階段的 [ChargeNoir] 強度與回數",
+      "summary": "拚點次數不低於10次時，拚點威力增加\n受到來自 [Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking] 的傷害減少"
+    },
+    {
+      "id": 164902,
+      "name": "「審判之日」",
+      "desc": "回合開始時，若自身帶有 [SpreadingVoiceThirdPhase]，則改變自身模式，\n並<color=#ff6000><mark=#ff000040><b><u>使用強力技能「你打算真的毀掉薛西弗斯系統嗎？」</u></b></mark></color>\n- 該回合最小與最大速度值+20\n- <color=#ff6000><mark=#ff000040><b><u>在此模式下牧師拚點失敗</u></b></mark></color>時，\n下回合再次改變模式，並<color=#ff6000><mark=#ff000040><b><u>使用強力技能「強制退場」</u></b></mark></color>\n\n每當 [SpreadingVoiceThirdPhase] / [EncompassingVoiceThirdPhase] 轉變時，\n<color=#ff6000><mark=#ff000040><b><u>恢復45點理智值</u></b></mark></color>，並<color=#ff6000><mark=#ff000040><b><u>獲得1層 [LeaderVoiceThirdPhase]</u></b></mark></color>",
+      "flavor": "受了罰卻還不反省的話，就該接受審判了。審判到你死為止。",
+      "summary": "若自身帶有 [SpreadingVoiceThirdPhase]，則使用強力技能\n此時若拚點失敗，則下回合使用「強制退場」"
+    },
+    {
+      "id": 165002,
+      "name": "升騰的罪惡",
+      "desc": "體力上限增加獄卒體力上限的1%\n\n被罪人的技能指定為次要目標時，\n受到該技能的傷害-50%\n\n陣亡時，\n- 所有屬性的罪孽碎片+1\n- 使最後攻擊自身的罪人恢復5點理智值\n．若該罪人帶有 [Binding]，則改為恢復10點\n．若無法判定效果的適用對象，則改為對理智值最低的罪人發動",
+      "summary": "被指定為次要目標時，受到的傷害減少\n陣亡時，獲得罪孽碎片，使攻擊者恢復理智值\n體力上限依獄卒的體力上限相應增加"
     }
   ]
 }

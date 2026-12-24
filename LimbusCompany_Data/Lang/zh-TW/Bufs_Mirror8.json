@@ -71,6 +71,54 @@
       "desc": "- 恐慌\n- 所有攻擊的目標皆指定為編隊順序最靠前的人格\n- 使用技能時，若主要目標為編隊順序最靠前的人格，則拚點威力+3\n- 戰鬥開始時，技能的所有硬幣變為[無法被破壞的硬幣]\n- 受到攻擊時，使攻擊者增加1層纏繞(每個技能最多6次)",
       "summary": "",
       "flavor": ""
+    },
+    {
+      "id": "BuffetSwordMirror",
+      "name": "破碎的身體（le corps morcelé）",
+      "excludeAutoLink": true,
+      "desc": "- 最大值：10\n- 每帶有1層本效果，使自身受到的流血傷害+5%\n- 每帶有5層本效果，使自身獲得1層突刺易損",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "BirdFree",
+      "name": "自由的聲音",
+      "excludeAutoLink": true,
+      "desc": "- 最大值：1\n- 使用守備技能時，獲得(自身的防禦等級×3)點護盾，並於下回合獲得1層感謝傾聽(每回合最多1次)\n- 攻擊技能使用結束時，或帶有本效果的友方單位死亡時，於下回合開始時，對帶有本效果的友方單位以外的隨機1名友方單位施加「自由的聲音」",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "ReliefSenseMirror",
+      "name": "感謝傾聽",
+      "excludeAutoLink": true,
+      "desc": "- 最大值：3\n- 回合結束時，本效果層數增加1層\n- 獲得或消耗充能強度或回數、特殊充能的技能3或強化反擊技能適用以下效果\n．造成的傷害+(本效果層數×25)%\n．最後一枚硬幣命中時，每有1層本效果，則觸發1次震顫引爆，並使目標的震顫回數減少1回\n- 若該技能命中，則於技能結束時解除本效果",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "UnresolvedFeelingsMirror",
+      "name": "翻新拼布",
+      "excludeAutoLink": true,
+      "desc": "- 最大值：30\n- 使自身增加等同於本效果層數的防禦等級\n- 命中時或受到攻擊時，本效果層數減少1層\n- 回合結束時，本效果層數減少5層",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "WarinessMirror",
+      "name": "戒心",
+      "excludeAutoLink": true,
+      "desc": "- 最大值：10\n- 使自身減少等同於本效果層數的攻擊等級與防禦等級\n- 本角色拚點失敗時，本效果層數減少3層",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "RestrictDeniedExtreme",
+      "name": "犯規：損傷原皮",
+      "excludeAutoLink": true,
+      "desc": "- 最大值：3\n- 每帶有1層本效果，使自身受到的技能傷害+5%",
+      "summary": "",
+      "undefined": "-"
     }
   ]
 }
