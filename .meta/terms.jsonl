@@ -106,3 +106,15 @@
 {"kr":"황금송진","zh":"黃金松脂","key":"StoryTheaterDanteNoteDetail_15.json|/dataList/0/desc","batch":"20261217T032205-1276b34a","raw_tag":"raw-20261217","time":"2026-12-17T03:23:00Z"}
 {"kr":"재고정리","zh":"庫存清理","key":"StoryTheaterDanteNoteDetail_15.json|/dataList/4/desc","batch":"20261217T032205-1276b34a","raw_tag":"raw-20261217","time":"2026-12-17T03:23:00Z"}
 {"kr":"시지프 탑","zh":"薛西弗斯塔","key":"StoryTheaterDanteNoteDetail_15.json|/dataList/4/desc","batch":"20261217T032205-1276b34a","raw_tag":"raw-20261217","time":"2026-12-17T03:23:00Z"}
+{"kr":"땀수조절장치","zh":"針數調節器","key":"BattleKeywords.json|/dataList/660/name","batch":"20261224T031637-9d54063c","raw_tag":"raw-20261224","time":"2026-12-24T03:19:13Z"}
+{"kr":"휴일근로수당","zh":"假日加班津貼","key":"BattleKeywords.json|/dataList/661/name","batch":"20261224T031637-9d54063c","raw_tag":"raw-20261224","time":"2026-12-24T03:19:13Z"}
+{"kr":"선물 상자","zh":"禮物盒","key":"BattleKeywords.json|/dataList/662/name","batch":"20261224T031637-9d54063c","raw_tag":"raw-20261224","time":"2026-12-24T03:19:13Z"}
+{"kr":"울보","zh":"愛哭鬼","key":"BattleKeywords.json|/dataList/662/desc","batch":"20261224T031637-9d54063c","raw_tag":"raw-20261224","time":"2026-12-24T03:19:13Z"}
+{"kr":"르 코르 모르슬레","zh":"破碎的身體","key":"BattleKeywords_Mirror8.json|/dataList/9/name","batch":"20261224T031637-9d54063c","raw_tag":"raw-20261224","time":"2026-12-24T03:19:13Z"}
+{"kr":"자유로운 목소리","zh":"自由的聲音","key":"BattleKeywords_Mirror8.json|/dataList/10/name","batch":"20261224T031637-9d54063c","raw_tag":"raw-20261224","time":"2026-12-24T03:19:13Z"}
+{"kr":"리뉴얼 패치워크","zh":"翻新拼布","key":"BattleKeywords_Mirror8.json|/dataList/12/name","batch":"20261224T031637-9d54063c","raw_tag":"raw-20261224","time":"2026-12-24T03:19:13Z"}
+{"kr":"크리스마스의 노동","zh":"聖誕節的勞動","key":"BattleKeywords_Synergy.json|/dataList/1/desc","batch":"20261224T031637-9d54063c","raw_tag":"raw-20261224","time":"2026-12-24T03:19:13Z"}
+{"kr":"노을빛호숫물염료","zh":"晚霞湖水染料","key":"PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/2/dlg","batch":"20261224T032220-bec562f9","raw_tag":"raw-20261224","time":"2026-12-24T03:23:27Z"}
+{"kr":"깊은바다염료","zh":"深海染料","key":"PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/6/dlg","batch":"20261224T032220-bec562f9","raw_tag":"raw-20261224","time":"2026-12-24T03:23:27Z"}
+{"kr":"열번째 순록","zh":"第十隻馴鹿","key":"Skills_Ego_Personality-03.json|/dataList/12/levelList/0/abName","batch":"20261224T032702-90240bb1","raw_tag":"raw-20261224","time":"2026-12-24T03:29:28Z"}
+{"kr":"환봉과 본봉","zh":"環縫與平縫","key":"Skills_personality-08.json|/dataList/47/levelList/0/name","batch":"20261224T032936-120f5888","raw_tag":"raw-20261224","time":"2026-12-24T03:30:58Z"}

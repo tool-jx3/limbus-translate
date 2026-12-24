@@ -1,5 +1,5 @@
 {
-  "raw_tag": "raw-20261217",
+  "raw_tag": "raw-20261224",
   "texts": {
     "(800101, FAILURE), (800102, FAILURE), (800104, FAILURE), (800105, FAILURE)": [
       {
@@ -853,12 +853,6 @@
         "keys": [
           "Skills_Enemy-a1c7p1.json|/dataList/31/levelList/0/name"
         ]
-      },
-      {
-        "group": "ui|content||LimtochessUI.json",
-        "keys": [
-          "LimtochessUI.json|/dataList/227/content"
-        ]
       }
     ],
     "...\u0000…。\u0000...": [
@@ -1563,6 +1557,20 @@
         "group": "railway|title||RailwayDungeonNode1BokGak.json",
         "keys": [
           "RailwayDungeonNode1BokGak.json|/dataList/0/title"
+        ]
+      }
+    ],
+    "2026 크리스마스 이벤트 - UI 스킨": [
+      {
+        "group": "ui|content|",
+        "keys": [
+          "SelectDUI.json|/dataList/11/content"
+        ]
+      },
+      {
+        "group": "ui|name|",
+        "keys": [
+          "UiSkin.json|/dataList/1/name"
         ]
       }
     ],
@@ -7793,6 +7801,9 @@
           "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/20/desc",
           "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/21/desc",
           "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/28/desc",
+          "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/30/desc",
+          "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/31/desc",
+          "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/32/desc",
           "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/4/desc",
           "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/6/desc",
           "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/8/desc"
@@ -8092,7 +8103,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/591/content"
+          "LimtochessUI.json|/dataList/545/content"
         ]
       }
     ],
@@ -8320,6 +8331,10 @@
           "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/27/desc",
           "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/29/desc",
           "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/3/desc",
+          "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/33/desc",
+          "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/34/desc",
+          "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/35/desc",
+          "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/36/desc",
           "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/5/desc",
           "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/7/desc",
           "EGOVoiceDig/Voice_EGO_DonQuixote_3.json|/dataList/9/desc"
@@ -8462,6 +8477,7 @@
           "PersonalityVoiceDlg/Voice_Heathcliff_Oufi_10708.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_Qui_10707.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_RCorp4_10703.json|/dataList/22/desc",
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/17/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_ShiAsso4_10702.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_WCorp_10713.json|/dataList/22/desc"
@@ -8496,6 +8512,7 @@
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Ahab_10808.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/22/desc",
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Contem_10816.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Hanafuda_10813.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_KumoMiddle_10814.json|/dataList/22/desc",
@@ -8549,6 +8566,7 @@
           "PersonalityVoiceDlg/Voice_Outis_LEGO_11107.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Outis_Molar_11105.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/22/desc",
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/17/desc",
           "PersonalityVoiceDlg/Voice_Outis_SwordGroup_11102.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Outis_TCorp_11113.json|/dataList/22/desc",
           "PersonalityVoiceDlg/Voice_Outis_Wcorp_11110.json|/dataList/22/desc",
@@ -10938,7 +10956,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/613/content"
+          "LimtochessUI.json|/dataList/567/content"
         ]
       }
     ],
@@ -11189,7 +11207,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/572/content"
+          "LimtochessUI.json|/dataList/526/content"
         ]
       }
     ],
@@ -12884,7 +12902,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/583/content"
+          "LimtochessUI.json|/dataList/537/content"
         ]
       }
     ],
@@ -13425,7 +13443,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/590/content"
+          "LimtochessUI.json|/dataList/544/content"
         ]
       }
     ],
@@ -14034,7 +14052,11 @@
           "Skills_Abnormality-a1c9p3.json|/dataList/58/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality-a1c9p3.json|/dataList/58/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality-a1c9p3.json|/dataList/59/levelList/0/coinlist/0/coindescs/0/desc",
-          "Skills_Abnormality-a1c9p3.json|/dataList/59/levelList/0/coinlist/1/coindescs/0/desc"
+          "Skills_Abnormality-a1c9p3.json|/dataList/59/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/33/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/33/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/33/levelList/0/coinlist/2/coindescs/0/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/51/levelList/0/coinlist/0/coindescs/0/desc"
         ]
       }
     ],
@@ -16914,7 +16936,8 @@
       {
         "group": "enemy|desc|",
         "keys": [
-          "Skills_Abnormality-a1c10p3.json|/dataList/2/levelList/0/coinlist/0/coindescs/0/desc"
+          "Skills_Abnormality-a1c10p3.json|/dataList/2/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/29/levelList/0/coinlist/0/coindescs/0/desc"
         ]
       }
     ],
@@ -17187,6 +17210,7 @@
           "Skills_Abnormality-a1c6p3.json|/dataList/25/levelList/0/coinlist/2/coindescs/0/desc",
           "Skills_Abnormality-twth.json|/dataList/6/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality_Mirror8-extreme.json|/dataList/0/levelList/0/coinlist/0/coindescs/1/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/46/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality_Refraction2_bokgak.json|/dataList/86/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality_Refraction2_bokgak.json|/dataList/86/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality_Refraction4.json|/dataList/0/levelList/0/coinlist/0/coindescs/0/desc",
@@ -17338,6 +17362,9 @@
           "Skills_Abnormality-exme.json|/dataList/15/levelList/0/coinlist/2/coindescs/0/desc",
           "Skills_Abnormality-exme.json|/dataList/16/levelList/0/coinlist/1/coindescs/1/desc",
           "Skills_Abnormality-walpu10.json|/dataList/20/levelList/0/coinlist/2/coindescs/2/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/17/levelList/0/coinlist/0/coindescs/3/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/17/levelList/0/coinlist/0/coindescs/4/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/17/levelList/0/coinlist/0/coindescs/5/desc",
           "Skills_Enemy-tkt.json|/dataList/2/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Enemy-tkt.json|/dataList/6/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Enemy_Mirror7-extreme.json|/dataList/24/levelList/0/coinlist/0/coindescs/0/desc"
@@ -17356,18 +17383,18 @@
           "Skills_Ego_Personality-02.json|/dataList/2/levelList/0/coinlist/3/coindescs/0/desc",
           "Skills_Ego_Personality-02.json|/dataList/3/levelList/0/coinlist/0/coindescs/2/desc",
           "Skills_Ego_Personality-02.json|/dataList/3/levelList/0/coinlist/0/coindescs/3/desc",
+          "Skills_Ego_Personality-03.json|/dataList/12/levelList/0/coinlist/2/coindescs/1/desc",
+          "Skills_Ego_Personality-03.json|/dataList/12/levelList/1/coinlist/2/coindescs/1/desc",
+          "Skills_Ego_Personality-03.json|/dataList/12/levelList/2/coinlist/2/coindescs/1/desc",
+          "Skills_Ego_Personality-03.json|/dataList/13/levelList/0/coinlist/2/coindescs/2/desc",
+          "Skills_Ego_Personality-03.json|/dataList/13/levelList/1/coinlist/2/coindescs/2/desc",
+          "Skills_Ego_Personality-03.json|/dataList/13/levelList/2/coinlist/2/coindescs/2/desc",
           "Skills_Ego_Personality-05.json|/dataList/6/levelList/0/coinlist/3/coindescs/1/desc",
           "Skills_Ego_Personality-06.json|/dataList/4/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Ego_Personality-06.json|/dataList/5/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Ego_Personality-08.json|/dataList/10/levelList/0/coinlist/2/coindescs/3/desc",
           "Skills_Ego_Personality-08.json|/dataList/11/levelList/0/coinlist/3/coindescs/1/desc",
-          "Skills_Ego_Personality-08.json|/dataList/6/levelList/0/coinlist/1/coindescs/0/desc",
-          "Skills_Ego_Personality-08.json|/dataList/7/levelList/0/coinlist/1/coindescs/0/desc",
-          "Skills_Ego_Personality-08.json|/dataList/7/levelList/0/coinlist/2/coindescs/0/desc",
-          "Skills_Ego_Personality-08.json|/dataList/7/levelList/1/coinlist/1/coindescs/0/desc",
-          "Skills_Ego_Personality-09.json|/dataList/12/levelList/0/coinlist/2/coindescs/1/desc",
-          "Skills_Ego_Personality-09.json|/dataList/12/levelList/1/coinlist/2/coindescs/1/desc",
-          "Skills_Ego_Personality-09.json|/dataList/12/levelList/2/coinlist/2/coindescs/1/desc"
+          "Skills_Ego_Personality-08.json|/dataList/6/levelList/0/coinlist/1/coindescs/0/desc"
         ]
       },
       {
@@ -17535,6 +17562,12 @@
       {
         "group": "ally|desc|",
         "keys": [
+          "Skills_Ego_Personality-03.json|/dataList/12/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Ego_Personality-03.json|/dataList/12/levelList/1/coinlist/1/coindescs/0/desc",
+          "Skills_Ego_Personality-03.json|/dataList/12/levelList/2/coinlist/1/coindescs/0/desc",
+          "Skills_Ego_Personality-03.json|/dataList/13/levelList/0/coinlist/1/coindescs/1/desc",
+          "Skills_Ego_Personality-03.json|/dataList/13/levelList/1/coinlist/1/coindescs/1/desc",
+          "Skills_Ego_Personality-03.json|/dataList/13/levelList/2/coinlist/1/coindescs/1/desc",
           "Skills_Ego_Personality-09.json|/dataList/12/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_personality-01.json|/dataList/37/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_personality-01.json|/dataList/38/levelList/0/coinlist/0/coindescs/1/desc",
@@ -17548,13 +17581,7 @@
           "Skills_personality-03.json|/dataList/15/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_personality-03.json|/dataList/15/levelList/1/coinlist/1/coindescs/0/desc",
           "Skills_personality-03.json|/dataList/49/levelList/0/coinlist/0/coindescs/1/desc",
-          "Skills_personality-04.json|/dataList/18/levelList/0/coinlist/0/coindescs/0/desc",
-          "Skills_personality-04.json|/dataList/18/levelList/0/coinlist/1/coindescs/0/desc",
-          "Skills_personality-04.json|/dataList/18/levelList/1/coinlist/0/coindescs/0/desc",
-          "Skills_personality-04.json|/dataList/18/levelList/1/coinlist/1/coindescs/0/desc",
-          "Skills_personality-04.json|/dataList/30/levelList/2/coinlist/0/coindescs/0/desc",
-          "Skills_personality-04.json|/dataList/31/levelList/1/coinlist/0/coindescs/0/desc",
-          "Skills_personality-04.json|/dataList/39/levelList/0/coinlist/1/coindescs/1/desc"
+          "Skills_personality-04.json|/dataList/18/levelList/0/coinlist/0/coindescs/0/desc"
         ]
       },
       {
@@ -17818,6 +17845,8 @@
         "group": "ally|desc|",
         "keys": [
           "Skills_Assist-a1c9p3.json|/dataList/21/levelList/0/coinlist/0/coindescs/2/desc",
+          "Skills_Ego_Personality-03.json|/dataList/12/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Ego_Personality-03.json|/dataList/13/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Ego_Personality-07.json|/dataList/6/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Ego_Personality-07.json|/dataList/6/levelList/1/coinlist/0/coindescs/0/desc",
           "Skills_Ego_Personality-07.json|/dataList/6/levelList/2/coinlist/0/coindescs/0/desc",
@@ -17834,9 +17863,7 @@
           "Skills_personality-01.json|/dataList/53/levelList/0/coinlist/2/coindescs/2/desc",
           "Skills_personality-04.json|/dataList/16/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_personality-04.json|/dataList/16/levelList/1/coinlist/1/coindescs/0/desc",
-          "Skills_personality-04.json|/dataList/17/levelList/2/coinlist/1/coindescs/0/desc",
-          "Skills_personality-04.json|/dataList/29/levelList/1/coinlist/0/coindescs/0/desc",
-          "Skills_personality-04.json|/dataList/29/levelList/2/coinlist/0/coindescs/0/desc"
+          "Skills_personality-04.json|/dataList/17/levelList/2/coinlist/1/coindescs/0/desc"
         ]
       },
       {
@@ -18148,6 +18175,7 @@
           "Skills_Abnormality_Mirror7-extreme.json|/dataList/12/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality_Mirror7-extreme.json|/dataList/40/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality_Mirror7-extreme.json|/dataList/70/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/44/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality_Refraction1_bokgak.json|/dataList/0/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality_Refraction1_bokgak.json|/dataList/120/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality_Refraction1_bokgak.json|/dataList/41/levelList/0/coinlist/0/coindescs/1/desc",
@@ -18270,6 +18298,7 @@
           "Skills_Abnormality-ycgd.json|/dataList/11/levelList/0/coinlist/2/coindescs/1/desc",
           "Skills_Abnormality_Mirror7-extreme.json|/dataList/26/levelList/0/coinlist/1/coindescs/1/desc",
           "Skills_Abnormality_Mirror7-extreme.json|/dataList/66/levelList/0/coinlist/1/coindescs/0/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/19/levelList/0/coinlist/1/coindescs/1/desc",
           "Skills_Abnormality_Refraction1_bokgak.json|/dataList/116/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality_Refraction1_bokgak.json|/dataList/151/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality_Refraction4.json|/dataList/12/levelList/0/coinlist/0/coindescs/0/desc",
@@ -18422,6 +18451,7 @@
           "Skills_Abnormality-a1c7p2.json|/dataList/8/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality-walpu8.json|/dataList/6/levelList/0/coinlist/1/coindescs/2/desc",
           "Skills_Abnormality_Mirror7-extreme.json|/dataList/61/levelList/0/coinlist/3/coindescs/1/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/12/levelList/0/coinlist/2/coindescs/1/desc",
           "Skills_Abnormality_Refraction1_bokgak.json|/dataList/111/levelList/0/coinlist/3/coindescs/1/desc",
           "Skills_Abnormality_Refraction1_bokgak.json|/dataList/45/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality_Refraction1_bokgak.json|/dataList/6/levelList/0/coinlist/1/coindescs/0/desc",
@@ -20807,7 +20837,8 @@
           "Skills_Abnormality-a1c10p3.json|/dataList/59/levelList/0/coinlist/1/coindescs/1/desc",
           "Skills_Abnormality-a1c10p3.json|/dataList/68/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality-a1c10p3.json|/dataList/69/levelList/0/coinlist/2/coindescs/0/desc",
-          "Skills_Abnormality-a1c10p3.json|/dataList/69/levelList/0/coinlist/3/coindescs/0/desc"
+          "Skills_Abnormality-a1c10p3.json|/dataList/69/levelList/0/coinlist/3/coindescs/0/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/27/levelList/0/coinlist/1/coindescs/1/desc"
         ]
       }
     ],
@@ -20839,9 +20870,9 @@
           "Skills_Abnormality-a1c10p3.json|/dataList/62/levelList/0/coinlist/1/coindescs/2/desc",
           "Skills_Abnormality-a1c10p3.json|/dataList/68/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality-twth.json|/dataList/4/levelList/0/coinlist/0/coindescs/0/desc",
-          "Skills_Abnormality_Refraction5.json|/dataList/16/levelList/0/coinlist/0/coindescs/2/desc",
-          "Skills_Enemy-schema.json|/dataList/4/levelList/0/coinlist/1/coindescs/1/desc",
-          "Skills_Enemy-schema.json|/dataList/6/levelList/0/coinlist/0/coindescs/1/desc"
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/24/levelList/0/coinlist/1/coindescs/2/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/26/levelList/0/coinlist/0/coindescs/1/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/26/levelList/0/coinlist/1/coindescs/1/desc"
         ]
       }
     ],
@@ -20911,6 +20942,9 @@
           "Skills_Abnormality-a1c9p3.json|/dataList/94/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Abnormality-a1c9p3.json|/dataList/95/levelList/0/coinlist/2/coindescs/0/desc",
           "Skills_Abnormality-twth.json|/dataList/5/levelList/0/coinlist/0/coindescs/0/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/30/levelList/0/coinlist/1/coindescs/2/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/46/levelList/0/coinlist/1/coindescs/1/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/47/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Enemy-pilgrimage.json|/dataList/3/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Enemy-pilgrimage.json|/dataList/4/levelList/0/coinlist/0/coindescs/0/desc",
           "Skills_Enemy-pilgrimage.json|/dataList/5/levelList/0/coinlist/0/coindescs/0/desc",
@@ -20966,10 +21000,10 @@
           "Skills_Abnormality_Mirror7.json|/dataList/18/levelList/0/coinlist/1/coindescs/0/desc",
           "Skills_Abnormality_Mirror7.json|/dataList/19/levelList/0/coinlist/2/coindescs/1/desc",
           "Skills_Abnormality_Mirror7.json|/dataList/20/levelList/0/coinlist/3/coindescs/1/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/30/levelList/0/coinlist/0/coindescs/2/desc",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/48/levelList/0/coinlist/0/coindescs/1/desc",
           "Skills_Abnormality_Refraction6.json|/dataList/40/levelList/0/coinlist/1/coindescs/0/desc",
-          "Skills_Abnormality_Refraction6.json|/dataList/41/levelList/0/coinlist/2/coindescs/1/desc",
-          "Skills_Abnormality_Refraction6.json|/dataList/42/levelList/0/coinlist/3/coindescs/1/desc",
-          "Skills_Enemy-pilgrimage.json|/dataList/7/levelList/0/coinlist/1/coindescs/1/desc"
+          "Skills_Abnormality_Refraction6.json|/dataList/41/levelList/0/coinlist/2/coindescs/1/desc"
         ]
       }
     ],
@@ -21351,6 +21385,62 @@
         ]
       }
     ],
+    "‘속죄하라’\u0000「贖罪せよ」\u0000\"Repent.\"": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p3.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p3.json|/dataList/19/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/49/levelList/0/name"
+        ]
+      }
+    ],
+    "‘심판’\u0000「審判」\u0000\"Judgment.\"": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p3.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p3.json|/dataList/17/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/35/levelList/0/name"
+        ]
+      }
+    ],
+    "‘심판의 날’\u0000「審判の日」\u0000\"Dies Irae\"": [
+      {
+        "group": "enemy|name||Passives_Abnormality-a1c10p3.json",
+        "keys": [
+          "Passives_Abnormality-a1c10p3.json|/dataList/16/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Passives_Abnormality-mr8.json",
+        "keys": [
+          "Passives_Abnormality-mr8.json|/dataList/61/name"
+        ]
+      }
+    ],
+    "‘형벌받으라’\u0000「刑罰を受けよ」\u0000\"Receive thy punishment.\"": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p3.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p3.json|/dataList/20/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/50/levelList/0/name"
+        ]
+      }
+    ],
     "“…….”\u0000「……。」\u0000“…….”": [
       {
         "group": "story-main|content|donquixote|StoryData/S717A.json",
@@ -21475,6 +21565,12 @@
         "group": "identity|content||StoryData/P10614.json",
         "keys": [
           "StoryData/P10614.json|/dataList/70/content"
+        ]
+      },
+      {
+        "group": "identity|content||StoryData/P10817.json",
+        "keys": [
+          "StoryData/P10817.json|/dataList/80/content"
         ]
       },
       {
@@ -22781,6 +22877,12 @@
         "group": "identity|content||StoryData/P10416.json",
         "keys": [
           "StoryData/P10416.json|/dataList/57/content"
+        ]
+      },
+      {
+        "group": "identity|content||StoryData/P10817.json",
+        "keys": [
+          "StoryData/P10817.json|/dataList/49/content"
         ]
       },
       {
@@ -34194,6 +34296,21 @@
         ]
       }
     ],
+    "…불가능하다!\u0000…不可能だ！\u0000... Impossible!": [
+      {
+        "group": "enemy|name||Passives_Abnormality-a1c10p3.json",
+        "keys": [
+          "Passives_Abnormality-a1c10p3.json|/dataList/0/name",
+          "Passives_Abnormality-a1c10p3.json|/dataList/7/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Passives_Abnormality-mr8.json",
+        "keys": [
+          "Passives_Abnormality-mr8.json|/dataList/55/name"
+        ]
+      }
+    ],
     "…시비인가요?\u0000…喧嘩売ってます？\u0000... Do you have an inexplicable need to get punched in the face?": [
       {
         "group": "identity|content|sinclair|StoryData/P10316.json",
@@ -34227,6 +34344,13 @@
       }
     ],
     "…아.\u0000…あ。\u0000... Ah.": [
+      {
+        "group": "identity|content|ishmael|StoryData/P10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "StoryData/P10817.json|/dataList/0/content"
+        ]
+      },
       {
         "group": "identity|content|rodion|StoryData/P10914.json",
         "speaker": "rodion",
@@ -37025,6 +37149,12 @@
         "keys": [
           "Skills_Abnormality-a1c10p2.json|/dataList/49/levelList/0/name"
         ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/11/levelList/0/name"
+        ]
       }
     ],
     "가죽 밖으로!\u0000皮の外へ！\u0000Leave the Leather Behind!": [
@@ -37436,7 +37566,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/384/content"
+          "LimtochessUI.json|/dataList/338/content"
         ]
       },
       {
@@ -38325,6 +38455,20 @@
         ]
       }
     ],
+    "강제 퇴장\u0000強制退場\u0000Systemwide Ban": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p3.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p3.json|/dataList/22/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/51/levelList/0/name"
+        ]
+      }
+    ],
     "강제공양\u0000強制供養\u0000Compulsory Offering": [
       {
         "group": "enemy|name||Skills_Abnormality_Refraction.json",
@@ -38807,7 +38951,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/557/content"
+          "LimtochessUI.json|/dataList/511/content"
         ]
       },
       {
@@ -40105,7 +40249,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/551/content"
+          "LimtochessUI.json|/dataList/505/content"
         ]
       }
     ],
@@ -40727,7 +40871,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/563/content"
+          "LimtochessUI.json|/dataList/517/content"
         ]
       }
     ],
@@ -41508,9 +41652,21 @@
         ]
       },
       {
+        "group": "keywords|name||BattleKeywords_Mirror8.json",
+        "keys": [
+          "BattleKeywords_Mirror8.json|/dataList/13/name"
+        ]
+      },
+      {
         "group": "keywords|name||Bufs-a1c10p1.json",
         "keys": [
           "Bufs-a1c10p1.json|/dataList/21/name"
+        ]
+      },
+      {
+        "group": "keywords|name||Bufs_Mirror8.json",
+        "keys": [
+          "Bufs_Mirror8.json|/dataList/13/name"
         ]
       }
     ],
@@ -41622,7 +41778,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/575/content"
+          "LimtochessUI.json|/dataList/529/content"
         ]
       }
     ],
@@ -41732,9 +41888,21 @@
         ]
       },
       {
+        "group": "keywords|name||BattleKeywords_Mirror8.json",
+        "keys": [
+          "BattleKeywords_Mirror8.json|/dataList/11/name"
+        ]
+      },
+      {
         "group": "keywords|name||Bufs-a1c10p1.json",
         "keys": [
           "Bufs-a1c10p1.json|/dataList/22/name"
+        ]
+      },
+      {
+        "group": "keywords|name||Bufs_Mirror8.json",
+        "keys": [
+          "Bufs_Mirror8.json|/dataList/11/name"
         ]
       }
     ],
@@ -42363,7 +42531,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/750/content"
+          "LimtochessUI.json|/dataList/704/content"
         ]
       },
       {
@@ -43561,7 +43729,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/533/content"
+          "LimtochessUI.json|/dataList/487/content"
         ]
       }
     ],
@@ -44099,6 +44267,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/11/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -44502,6 +44677,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/14/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/11/desc"
         ]
       },
       {
@@ -45120,6 +45302,13 @@
     ],
     "공격시작\u0000攻撃開始\u0000Commencing Attack": [
       {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/14/desc"
+        ]
+      },
+      {
         "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem_10816.json",
         "speaker": "ishmael",
         "keys": [
@@ -45173,7 +45362,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/398/content"
+          "LimtochessUI.json|/dataList/352/content"
         ]
       },
       {
@@ -50541,9 +50730,21 @@
         ]
       },
       {
+        "group": "keywords|name||BattleKeywords.json",
+        "keys": [
+          "BattleKeywords.json|/dataList/658/name"
+        ]
+      },
+      {
         "group": "keywords|name||Bufs-a1c10p2.json",
         "keys": [
           "Bufs-a1c10p2.json|/dataList/11/name"
+        ]
+      },
+      {
+        "group": "keywords|name||Bufs.json",
+        "keys": [
+          "Bufs.json|/dataList/742/name"
         ]
       }
     ],
@@ -55353,6 +55554,20 @@
         ]
       }
     ],
+    "내놔….\u0000よこせ…。\u0000Hand It Over...": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/1/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/38/levelList/0/name"
+        ]
+      }
+    ],
     "내레이션\u0000ナレーション\u0000Narrator": [
       {
         "group": "story-main|teller||StoryData/S721B.json",
@@ -56402,6 +56617,20 @@
         ]
       }
     ],
+    "네일드 스티치\u0000ネイルドステッチ\u0000Nailed Stitch": [
+      {
+        "group": "ally|name||Passives.json",
+        "keys": [
+          "Passives.json|/dataList/672/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Passives_Abnormality-a1c10p2.json",
+        "keys": [
+          "Passives_Abnormality-a1c10p2.json|/dataList/9/name"
+        ]
+      }
+    ],
     "네잎클로버\u0000四つ葉のクローバー\u0000Four-leaf Clover": [
       {
         "group": "enemy|name||Passives_Enemy-a1c8p3.json",
@@ -57011,6 +57240,34 @@
         ]
       }
     ],
+    "뇌유 문대기\u0000脳油塗り込み\u0000Brain Fat Buffing": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/57/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/19/levelList/0/name"
+        ]
+      }
+    ],
+    "뇌유 뿌리기\u0000脳油撒き\u0000Brain Fat Spray": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/56/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/18/levelList/0/name"
+        ]
+      }
+    ],
     "뇌진탕\u0000脳震盪\u0000Concussion": [
       {
         "group": "keywords|name||BattleKeywords-cultivation.json",
@@ -57552,6 +57809,21 @@
         "group": "keywords|name||Bufs-a1c8p2.json",
         "keys": [
           "Bufs-a1c8p2.json|/dataList/18/name"
+        ]
+      }
+    ],
+    "뉘우쳐라\u0000悔い改めよ\u0000Atone.": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p3.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p3.json|/dataList/1/levelList/0/name",
+          "Skills_Abnormality-a1c10p3.json|/dataList/14/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/46/levelList/0/name"
         ]
       }
     ],
@@ -58542,6 +58814,20 @@
         ]
       }
     ],
+    "단죄\u0000断罪\u0000Condemnation": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p3.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p3.json|/dataList/2/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/29/levelList/0/name"
+        ]
+      }
+    ],
     "단축키 매뉴얼\u0000ショートカットキーマニュアル\u0000Keyboard shortcuts guide": [
       {
         "group": "rpg|text||RPGSystem/rpg-loc-ui-common-a1c10p1.json",
@@ -59502,9 +59788,9 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/1036/content",
-          "LimtochessUI.json|/dataList/1162/content",
-          "LimtochessUI.json|/dataList/260/content"
+          "LimtochessUI.json|/dataList/1116/content",
+          "LimtochessUI.json|/dataList/221/content",
+          "LimtochessUI.json|/dataList/990/content"
         ]
       },
       {
@@ -61441,6 +61727,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/4/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -61592,6 +61885,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/4/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/4/desc"
         ]
       },
       {
@@ -61879,6 +62179,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/4/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/4/desc"
         ]
       },
       {
@@ -62849,6 +63156,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/5/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -63000,6 +63314,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/5/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/5/desc"
         ]
       },
       {
@@ -63287,6 +63608,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/5/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/5/desc"
         ]
       },
       {
@@ -64257,6 +64585,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/6/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -64408,6 +64743,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/6/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/6/desc"
         ]
       },
       {
@@ -64695,6 +65037,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/6/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/6/desc"
         ]
       },
       {
@@ -65987,8 +66336,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/241/content",
-          "LimtochessUI.json|/dataList/771/content"
+          "LimtochessUI.json|/dataList/202/content"
         ]
       },
       {
@@ -66062,7 +66410,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/1118/content"
+          "LimtochessUI.json|/dataList/1072/content"
         ]
       },
       {
@@ -66947,6 +67295,20 @@
         ]
       }
     ],
+    "돌려줘…\u0000返して…\u0000Give It Back...": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/0/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/37/levelList/0/name"
+        ]
+      }
+    ],
     "돌시네아\u0000ドゥルシネーア\u0000Dulcinea": [
       {
         "group": "enemy|name||Enemies-a1c7p2.json",
@@ -67126,8 +67488,8 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/127/content",
-          "LimtochessUI.json|/dataList/334/content"
+          "LimtochessUI.json|/dataList/109/content",
+          "LimtochessUI.json|/dataList/294/content"
         ]
       },
       {
@@ -67723,6 +68085,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/9/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/9/desc"
         ]
       },
       {
@@ -68597,6 +68966,7 @@
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Ahab_10808.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/7/desc",
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Contem_10816.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Hanafuda_10813.json|/dataList/7/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_KumoMiddle_10814.json|/dataList/7/desc",
@@ -68865,6 +69235,7 @@
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Ahab_10808.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/8/desc",
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Contem_10816.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Hanafuda_10813.json|/dataList/8/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_KumoMiddle_10814.json|/dataList/8/desc",
@@ -70521,6 +70892,31 @@
         ]
       },
       {
+        "group": "identity|teller||StoryData/P10817.json",
+        "keys": [
+          "StoryData/P10817.json|/dataList/10/teller",
+          "StoryData/P10817.json|/dataList/12/teller",
+          "StoryData/P10817.json|/dataList/18/teller",
+          "StoryData/P10817.json|/dataList/20/teller",
+          "StoryData/P10817.json|/dataList/21/teller",
+          "StoryData/P10817.json|/dataList/22/teller",
+          "StoryData/P10817.json|/dataList/23/teller",
+          "StoryData/P10817.json|/dataList/25/teller",
+          "StoryData/P10817.json|/dataList/32/teller",
+          "StoryData/P10817.json|/dataList/35/teller",
+          "StoryData/P10817.json|/dataList/37/teller",
+          "StoryData/P10817.json|/dataList/39/teller",
+          "StoryData/P10817.json|/dataList/43/teller",
+          "StoryData/P10817.json|/dataList/46/teller",
+          "StoryData/P10817.json|/dataList/47/teller",
+          "StoryData/P10817.json|/dataList/49/teller",
+          "StoryData/P10817.json|/dataList/5/teller",
+          "StoryData/P10817.json|/dataList/54/teller",
+          "StoryData/P10817.json|/dataList/56/teller",
+          "StoryData/P10817.json|/dataList/60/teller"
+        ]
+      },
+      {
         "group": "identity|teller||StoryData/P10917.json",
         "keys": [
           "StoryData/P10917.json|/dataList/0/teller",
@@ -70675,6 +71071,12 @@
         "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
         "keys": [
           "Skills_Abnormality-a1c10p2.json|/dataList/5/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/42/levelList/0/name"
         ]
       },
       {
@@ -71471,7 +71873,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/584/content"
+          "LimtochessUI.json|/dataList/538/content"
         ]
       }
     ],
@@ -71709,6 +72111,20 @@
         "group": "enemy|name|",
         "keys": [
           "Skills_Abnormality-a1c10p1.json|/dataList/54/levelList/0/name"
+        ]
+      }
+    ],
+    "땀수조절장치 가속\u0000縫い目調節装置の加速\u0000Stitch Count Regulator Acceleration": [
+      {
+        "group": "keywords|name||BattleKeywords.json",
+        "keys": [
+          "BattleKeywords.json|/dataList/660/name"
+        ]
+      },
+      {
+        "group": "keywords|name||Bufs.json",
+        "keys": [
+          "Bufs.json|/dataList/744/name"
         ]
       }
     ],
@@ -72174,7 +72590,8 @@
       {
         "group": "enemy|name|",
         "keys": [
-          "Passives_Abnormality-a1c10p3.json|/dataList/37/name"
+          "Passives_Abnormality-a1c10p3.json|/dataList/37/name",
+          "Passives_Abnormality-mr8.json|/dataList/51/name"
         ]
       }
     ],
@@ -72189,7 +72606,8 @@
       {
         "group": "enemy|name|",
         "keys": [
-          "Skills_Abnormality-a1c10p3.json|/dataList/58/levelList/0/name"
+          "Skills_Abnormality-a1c10p3.json|/dataList/58/levelList/0/name",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/26/levelList/0/name"
         ]
       }
     ],
@@ -72694,7 +73112,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/569/content"
+          "LimtochessUI.json|/dataList/523/content"
         ]
       }
     ],
@@ -74061,7 +74479,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/593/content"
+          "LimtochessUI.json|/dataList/547/content"
         ]
       }
     ],
@@ -74760,7 +75178,8 @@
       {
         "group": "enemy|name|",
         "keys": [
-          "Skills_Abnormality-a1c10p3.json|/dataList/59/levelList/0/name"
+          "Skills_Abnormality-a1c10p3.json|/dataList/59/levelList/0/name",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/27/levelList/0/name"
         ]
       }
     ],
@@ -74902,6 +75321,32 @@
         ]
       },
       {
+        "group": "identity|title|ishmael|StoryData/P10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "StoryData/P10817.json|/dataList/0/title",
+          "StoryData/P10817.json|/dataList/11/title",
+          "StoryData/P10817.json|/dataList/13/title",
+          "StoryData/P10817.json|/dataList/24/title",
+          "StoryData/P10817.json|/dataList/27/title",
+          "StoryData/P10817.json|/dataList/3/title",
+          "StoryData/P10817.json|/dataList/34/title",
+          "StoryData/P10817.json|/dataList/36/title",
+          "StoryData/P10817.json|/dataList/38/title",
+          "StoryData/P10817.json|/dataList/42/title",
+          "StoryData/P10817.json|/dataList/44/title",
+          "StoryData/P10817.json|/dataList/45/title",
+          "StoryData/P10817.json|/dataList/48/title",
+          "StoryData/P10817.json|/dataList/50/title",
+          "StoryData/P10817.json|/dataList/51/title",
+          "StoryData/P10817.json|/dataList/52/title",
+          "StoryData/P10817.json|/dataList/53/title",
+          "StoryData/P10817.json|/dataList/55/title",
+          "StoryData/P10817.json|/dataList/59/title",
+          "StoryData/P10817.json|/dataList/6/title"
+        ]
+      },
+      {
         "group": "identity|title|yisang|StoryData/P10117.json",
         "speaker": "yisang",
         "keys": [
@@ -74964,7 +75409,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/568/content"
+          "LimtochessUI.json|/dataList/522/content"
         ]
       }
     ],
@@ -75610,7 +76055,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/567/content"
+          "LimtochessUI.json|/dataList/521/content"
         ]
       }
     ],
@@ -75658,7 +76103,7 @@
       {
         "group": "ui|content|",
         "keys": [
-          "LimtochessUI.json|/dataList/506/content"
+          "LimtochessUI.json|/dataList/460/content"
         ]
       }
     ],
@@ -76079,6 +76524,31 @@
         ]
       },
       {
+        "group": "identity|title||StoryData/P10817.json",
+        "keys": [
+          "StoryData/P10817.json|/dataList/10/title",
+          "StoryData/P10817.json|/dataList/12/title",
+          "StoryData/P10817.json|/dataList/18/title",
+          "StoryData/P10817.json|/dataList/20/title",
+          "StoryData/P10817.json|/dataList/21/title",
+          "StoryData/P10817.json|/dataList/22/title",
+          "StoryData/P10817.json|/dataList/23/title",
+          "StoryData/P10817.json|/dataList/25/title",
+          "StoryData/P10817.json|/dataList/32/title",
+          "StoryData/P10817.json|/dataList/35/title",
+          "StoryData/P10817.json|/dataList/37/title",
+          "StoryData/P10817.json|/dataList/39/title",
+          "StoryData/P10817.json|/dataList/43/title",
+          "StoryData/P10817.json|/dataList/46/title",
+          "StoryData/P10817.json|/dataList/47/title",
+          "StoryData/P10817.json|/dataList/49/title",
+          "StoryData/P10817.json|/dataList/5/title",
+          "StoryData/P10817.json|/dataList/54/title",
+          "StoryData/P10817.json|/dataList/56/title",
+          "StoryData/P10817.json|/dataList/60/title"
+        ]
+      },
+      {
         "group": "identity|title||StoryData/P10917.json",
         "keys": [
           "StoryData/P10917.json|/dataList/0/title",
@@ -76321,6 +76791,20 @@
         ]
       }
     ],
+    "리뉴얼 패치워크\u0000リニューアルパッチワーク\u0000Patchwork (Renewal)": [
+      {
+        "group": "keywords|name||BattleKeywords_Mirror8.json",
+        "keys": [
+          "BattleKeywords_Mirror8.json|/dataList/12/name"
+        ]
+      },
+      {
+        "group": "keywords|name||Bufs_Mirror8.json",
+        "keys": [
+          "Bufs_Mirror8.json|/dataList/12/name"
+        ]
+      }
+    ],
     "리듬\u0000リズム\u0000Rhythm": [
       {
         "group": "keywords|name||BattleKeywords.json",
@@ -76374,7 +76858,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/589/content"
+          "LimtochessUI.json|/dataList/543/content"
         ]
       }
     ],
@@ -76552,7 +77036,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/502/content"
+          "LimtochessUI.json|/dataList/456/content"
         ]
       },
       {
@@ -77462,7 +77946,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/548/content"
+          "LimtochessUI.json|/dataList/502/content"
         ]
       },
       {
@@ -77523,7 +78007,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/578/content"
+          "LimtochessUI.json|/dataList/532/content"
         ]
       }
     ],
@@ -77992,6 +78476,20 @@
         "group": "mirror|name|",
         "keys": [
           "ActionEvents.json|/dataList/5/name"
+        ]
+      }
+    ],
+    "매시브 스플리팅\u0000マッシブ・スプリッティング\u0000Massive Splitting": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/53/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/15/levelList/0/name"
         ]
       }
     ],
@@ -82434,6 +82932,20 @@
         ]
       }
     ],
+    "무저갱의 아가리\u0000奈落の顎門\u0000Abyssal Maw": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/6/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/43/levelList/0/name"
+        ]
+      }
+    ],
     "무전기\u0000無線機\u0000Radio": [
       {
         "group": "story-interlude|teller||StoryData/E513A.json",
@@ -83294,7 +83806,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/646/content"
+          "LimtochessUI.json|/dataList/600/content"
         ]
       },
       {
@@ -85041,7 +85553,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/534/content"
+          "LimtochessUI.json|/dataList/488/content"
         ]
       }
     ],
@@ -85691,6 +86203,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/7/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -85842,6 +86361,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/10/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/10/desc"
         ]
       },
       {
@@ -86129,6 +86655,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/9/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/7/desc"
         ]
       },
       {
@@ -87397,7 +87930,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/305/content"
+          "LimtochessUI.json|/dataList/266/content"
         ]
       },
       {
@@ -87951,6 +88484,21 @@
         ]
       }
     ],
+    "병든 사람을 치료하기 위해서는 몸에 대한 이해가 필요하다.": [
+      {
+        "group": "identity|content|",
+        "keys": [
+          "StoryData/P10817.json|/dataList/15/content"
+        ]
+      },
+      {
+        "group": "rpg|text|",
+        "keys": [
+          "RPGSystem/rpg-loc-dialogue-common-a1c10p1.json|/dataList/70/texts/2/text",
+          "RPGSystem/rpg-loc-dialogue-common-a1c10p2.json|/dataList/8/texts/2/text"
+        ]
+      }
+    ],
     "보… 보여요…\u0000み…見えます…。\u0000It-it does...": [
       {
         "group": "rpg|text|ishmael|RPGSystem/rpg-loc-dialogue-floor-1-b.json",
@@ -88076,7 +88624,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/835/content"
+          "LimtochessUI.json|/dataList/788/content"
         ]
       }
     ],
@@ -88232,8 +88780,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/17/content",
-          "LimtochessUI.json|/dataList/89/content"
+          "LimtochessUI.json|/dataList/17/content"
         ]
       }
     ],
@@ -88247,7 +88794,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/237/content"
+          "LimtochessUI.json|/dataList/198/content"
         ]
       },
       {
@@ -88501,6 +89048,20 @@
         "group": "keywords|name||Bufs.json",
         "keys": [
           "Bufs.json|/dataList/675/name"
+        ]
+      }
+    ],
+    "보존의 규율대로\u0000保存の規律どおりに\u0000As Ordained by the Rule of Conservation": [
+      {
+        "group": "enemy|name||Passives_Abnormality-a1c10p3.json",
+        "keys": [
+          "Passives_Abnormality-a1c10p3.json|/dataList/9/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Passives_Abnormality-mr8.json",
+        "keys": [
+          "Passives_Abnormality-mr8.json|/dataList/58/name"
         ]
       }
     ],
@@ -89325,6 +89886,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/15/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -89448,6 +90016,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/18/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/18/desc"
         ]
       },
       {
@@ -89665,6 +90240,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/18/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/15/desc"
         ]
       },
       {
@@ -93075,6 +93657,20 @@
         ]
       }
     ],
+    "브레인 태닝\u0000ブレイン・タンニング\u0000Brain Tanning": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/51/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/13/levelList/0/name"
+        ]
+      }
+    ],
     "브리칭!\u0000ブリーチング！\u0000Breaching!": [
       {
         "group": "identity|content|rodion|StoryData/P10903.json",
@@ -94515,7 +95111,7 @@
       {
         "group": "ui|content|",
         "keys": [
-          "LimtochessUI.json|/dataList/579/content"
+          "LimtochessUI.json|/dataList/533/content"
         ]
       }
     ],
@@ -96274,6 +96870,21 @@
         ]
       }
     ],
+    "삼봉 레인보우 오버로크": [
+      {
+        "group": "ally|name|",
+        "keys": [
+          "Skills_personality-08.json|/dataList/48/levelList/0/name",
+          "Skills_personality-08.json|/dataList/48/levelList/1/name"
+        ]
+      },
+      {
+        "group": "enemy|name|",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/23/levelList/0/name"
+        ]
+      }
+    ],
     "삼삼\u0000シャン・サン\u0000Shan San": [
       {
         "group": "stage|name||ScenarioModelCodes-AutoCreated.json",
@@ -96790,7 +97401,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/872/content"
+          "LimtochessUI.json|/dataList/825/content"
         ]
       },
       {
@@ -97423,7 +98034,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/556/content"
+          "LimtochessUI.json|/dataList/510/content"
         ]
       },
       {
@@ -97984,7 +98595,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/587/content"
+          "LimtochessUI.json|/dataList/541/content"
         ]
       }
     ],
@@ -98289,6 +98900,20 @@
         ]
       }
     ],
+    "선물 상자\u0000プレゼントの箱\u0000Gift Box": [
+      {
+        "group": "keywords|name||BattleKeywords.json",
+        "keys": [
+          "BattleKeywords.json|/dataList/662/name"
+        ]
+      },
+      {
+        "group": "keywords|name||Bufs.json",
+        "keys": [
+          "Bufs.json|/dataList/746/name"
+        ]
+      }
+    ],
     "선물 제작소\u0000プレゼント製作所\u0000Gift Assembly": [
       {
         "group": "stage|place||StageNode91-5.json",
@@ -98481,8 +99106,8 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/318/content",
-          "LimtochessUI.json|/dataList/677/content"
+          "LimtochessUI.json|/dataList/279/content",
+          "LimtochessUI.json|/dataList/631/content"
         ]
       },
       {
@@ -99123,6 +99748,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/19/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/19/desc"
         ]
       },
       {
@@ -100528,6 +101160,13 @@
         ]
       },
       {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/20/desc"
+        ]
+      },
+      {
         "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem_10816.json",
         "speaker": "ishmael",
         "keys": [
@@ -101437,7 +102076,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/257/content"
+          "LimtochessUI.json|/dataList/218/content"
         ]
       },
       {
@@ -101838,6 +102477,22 @@
         ]
       }
     ],
+    "성탄절 선물과 크리스마스 트리와 우는 아이": [
+      {
+        "group": "ally|name|",
+        "keys": [
+          "Passive_Ego.json|/dataList/132/name",
+          "Passive_Ego.json|/dataList/133/name",
+          "Passive_Ego.json|/dataList/134/name"
+        ]
+      },
+      {
+        "group": "keywords|name|",
+        "keys": [
+          "SynergyKeyword.json|/dataList/3/name"
+        ]
+      }
+    ],
     "세 번째 종이\u00003枚目の紙\u0000Third Note": [
       {
         "group": "story-interlude|title|ishmael|StoryData/ES290B.json",
@@ -101958,7 +102613,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/586/content"
+          "LimtochessUI.json|/dataList/540/content"
         ]
       }
     ],
@@ -103004,20 +103659,6 @@
         ]
       }
     ],
-    "속도\u0000速度\u0000Speed": [
-      {
-        "group": "ui|content||FormationUI_S6.json",
-        "keys": [
-          "FormationUI_S6.json|/dataList/44/content"
-        ]
-      },
-      {
-        "group": "ui|content||LimtochessUI.json",
-        "keys": [
-          "LimtochessUI.json|/dataList/79/content"
-        ]
-      }
-    ],
     "속도 +1\u0000速度+1\u0000SPD +1": [
       {
         "group": "keywords|summary||BattleKeywords.json",
@@ -103154,6 +103795,26 @@
         "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
         "keys": [
           "Skills_Abnormality-a1c10p2.json|/dataList/58/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/20/levelList/0/name"
+        ]
+      }
+    ],
+    "속죄하라\u0000贖罪せよ\u0000Repent.": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p3.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p3.json|/dataList/9/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/47/levelList/0/name"
         ]
       }
     ],
@@ -103688,8 +104349,8 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/202/content",
-          "LimtochessUI.json|/dataList/651/content"
+          "LimtochessUI.json|/dataList/176/content",
+          "LimtochessUI.json|/dataList/605/content"
         ]
       },
       {
@@ -104985,7 +105646,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/826/content"
+          "LimtochessUI.json|/dataList/779/content"
         ]
       },
       {
@@ -105415,6 +106076,12 @@
         "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
         "keys": [
           "Skills_Abnormality-a1c10p2.json|/dataList/52/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/14/levelList/0/name"
         ]
       }
     ],
@@ -106175,13 +106842,15 @@
       {
         "group": "keywords|name||BattleKeywords_Synergy.json",
         "keys": [
-          "BattleKeywords_Synergy.json|/dataList/0/name"
+          "BattleKeywords_Synergy.json|/dataList/0/name",
+          "BattleKeywords_Synergy.json|/dataList/1/name"
         ]
       },
       {
         "group": "keywords|name||Bufs_Synergy.json",
         "keys": [
-          "Bufs_Synergy.json|/dataList/0/name"
+          "Bufs_Synergy.json|/dataList/0/name",
+          "Bufs_Synergy.json|/dataList/1/name"
         ]
       }
     ],
@@ -106198,6 +106867,22 @@
         "speaker": "잔느변신2",
         "keys": [
           "StoryData/S1039B.json|/dataList/17/content"
+        ]
+      }
+    ],
+    "시동\u0000始動\u0000Revving Up": [
+      {
+        "group": "ally|name||Skills_personality-08.json",
+        "keys": [
+          "Skills_personality-08.json|/dataList/49/levelList/0/name",
+          "Skills_personality-08.json|/dataList/49/levelList/1/name",
+          "Skills_personality-08.json|/dataList/49/levelList/2/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/19/levelList/0/name"
         ]
       }
     ],
@@ -106476,7 +107161,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/217/content"
+          "LimtochessUI.json|/dataList/184/content"
         ]
       }
     ],
@@ -106521,8 +107206,8 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/200/content",
-          "LimtochessUI.json|/dataList/201/content"
+          "LimtochessUI.json|/dataList/174/content",
+          "LimtochessUI.json|/dataList/175/content"
         ]
       },
       {
@@ -107437,6 +108122,20 @@
         ]
       }
     ],
+    "신성형벌촛대\u0000神聖刑罰燭台\u0000Hallowed Candles of Retribution": [
+      {
+        "group": "enemy|name||Passives_Abnormality-a1c10p3.json",
+        "keys": [
+          "Passives_Abnormality-a1c10p3.json|/dataList/2/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Passives_Abnormality-mr8.json",
+        "keys": [
+          "Passives_Abnormality-mr8.json|/dataList/53/name"
+        ]
+      }
+    ],
     "신속\u0000クイック\u0000Haste": [
       {
         "group": "keywords|name||BattleKeywords.json",
@@ -107497,6 +108196,20 @@
         "speaker": "donquixote",
         "keys": [
           "BattleSpeechBubbleDlg.json|/dataList/774/dlg"
+        ]
+      }
+    ],
+    "신의 대리인\u0000神の代理人\u0000Vicarius Dei": [
+      {
+        "group": "enemy|name||Passives_Abnormality-a1c10p3.json",
+        "keys": [
+          "Passives_Abnormality-a1c10p3.json|/dataList/1/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Passives_Abnormality-mr8.json",
+        "keys": [
+          "Passives_Abnormality-mr8.json|/dataList/52/name"
         ]
       }
     ],
@@ -107630,6 +108343,22 @@
         "group": "ui|content||IntroductionPreset.json",
         "keys": [
           "IntroductionPreset.json|/dataList/549/content"
+        ]
+      }
+    ],
+    "실 걸기\u0000糸掛け\u0000Threading": [
+      {
+        "group": "ally|name||Skills_personality-08.json",
+        "keys": [
+          "Skills_personality-08.json|/dataList/46/levelList/0/name",
+          "Skills_personality-08.json|/dataList/46/levelList/1/name",
+          "Skills_personality-08.json|/dataList/46/levelList/2/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/20/levelList/0/name"
         ]
       }
     ],
@@ -108157,6 +108886,20 @@
         ]
       }
     ],
+    "심판\u0000審判\u0000Judgement": [
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/32/levelList/0/name"
+        ]
+      },
+      {
+        "group": "ui|content||IntroductionPreset.json",
+        "keys": [
+          "IntroductionPreset.json|/dataList/87/content"
+        ]
+      }
+    ],
     "심판!\u0000審判！\u0000Judgment!": [
       {
         "group": "ally|name||Skills_personality-03.json",
@@ -108177,13 +108920,28 @@
       {
         "group": "enemy|name|",
         "keys": [
-          "Skills_Abnormality-a1c10p3.json|/dataList/11/levelList/0/name"
+          "Skills_Abnormality-a1c10p3.json|/dataList/11/levelList/0/name",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/34/levelList/0/name"
         ]
       },
       {
         "group": "identity|dlg|",
         "keys": [
           "BattleSpeechBubbleDlg-a1c10p3.json|/dataList/83/dlg"
+        ]
+      }
+    ],
+    "심판의 날\u0000審判の日\u0000Dies Irae": [
+      {
+        "group": "enemy|name||Passives_Abnormality-a1c10p3.json",
+        "keys": [
+          "Passives_Abnormality-a1c10p3.json|/dataList/10/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Passives_Abnormality-mr8.json",
+        "keys": [
+          "Passives_Abnormality-mr8.json|/dataList/59/name"
         ]
       }
     ],
@@ -109344,7 +110102,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/554/content"
+          "LimtochessUI.json|/dataList/508/content"
         ]
       },
       {
@@ -109501,6 +110259,20 @@
         "group": "keywords|name||Bufs.json",
         "keys": [
           "Bufs.json|/dataList/222/name"
+        ]
+      }
+    ],
+    "씻어내기\u0000洗い流す\u0000Cleansing": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/7/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/44/levelList/0/name"
         ]
       }
     ],
@@ -110179,7 +110951,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/272/content"
+          "LimtochessUI.json|/dataList/233/content"
         ]
       }
     ],
@@ -111759,6 +112531,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/1/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -111910,6 +112689,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/1/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/1/desc"
         ]
       },
       {
@@ -112197,6 +112983,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/1/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/1/desc"
         ]
       },
       {
@@ -113544,6 +114337,20 @@
         ]
       }
     ],
+    "앗아가지마….\u0000奪わないで…。\u0000Don't Take It Away From Me...": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/2/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/39/levelList/0/name"
+        ]
+      }
+    ],
     "앙갚음\u0000報復\u0000Vengeance": [
       {
         "group": "enemy|name||Skills_Enemy-a1c5p2.json",
@@ -114170,7 +114977,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/341/content"
+          "LimtochessUI.json|/dataList/295/content"
         ]
       }
     ],
@@ -114287,7 +115094,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/561/content"
+          "LimtochessUI.json|/dataList/515/content"
         ]
       }
     ],
@@ -116647,7 +117454,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/573/content"
+          "LimtochessUI.json|/dataList/527/content"
         ]
       }
     ],
@@ -116693,7 +117500,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/564/content"
+          "LimtochessUI.json|/dataList/518/content"
         ]
       }
     ],
@@ -117013,7 +117820,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/1124/content"
+          "LimtochessUI.json|/dataList/1078/content"
         ]
       },
       {
@@ -117049,7 +117856,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/530/content"
+          "LimtochessUI.json|/dataList/484/content"
         ]
       }
     ],
@@ -117092,6 +117899,20 @@
         "group": "identity|dlg||BattleSpeechBubbleDlg-a1c10p2.json",
         "keys": [
           "BattleSpeechBubbleDlg-a1c10p2.json|/dataList/47/dlg"
+        ]
+      }
+    ],
+    "엉키고 엉킨\u0000絡まりに絡まった\u0000Coiled and Tangled": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/3/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/40/levelList/0/name"
         ]
       }
     ],
@@ -118776,9 +119597,21 @@
         ]
       },
       {
+        "group": "keywords|name||BattleKeywords.json",
+        "keys": [
+          "BattleKeywords.json|/dataList/659/name"
+        ]
+      },
+      {
         "group": "keywords|name||Bufs-a1c10p2.json",
         "keys": [
           "Bufs-a1c10p2.json|/dataList/10/name"
+        ]
+      },
+      {
+        "group": "keywords|name||Bufs.json",
+        "keys": [
+          "Bufs.json|/dataList/743/name"
         ]
       }
     ],
@@ -119629,6 +120462,20 @@
         ]
       }
     ],
+    "옛것의 몸부림\u0000古きものの身悶え\u0000Thrashing of an Elden Being": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/4/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/41/levelList/0/name"
+        ]
+      }
+    ],
     "오…\u0000おぉ…。\u0000Ooh…": [
       {
         "group": "story-main|content|heathcliff|StoryData/5D302B.json",
@@ -120264,6 +121111,7 @@
           "Personalities.json|/dataList/161/name",
           "Personalities.json|/dataList/177/name",
           "Personalities.json|/dataList/194/name",
+          "Personalities.json|/dataList/202/name",
           "Personalities.json|/dataList/22/name",
           "Personalities.json|/dataList/33/name",
           "Personalities.json|/dataList/42/name",
@@ -120822,7 +121670,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/580/content"
+          "LimtochessUI.json|/dataList/534/content"
         ]
       }
     ],
@@ -121208,6 +122056,24 @@
         ]
       }
     ],
+    "완벽 보존\u0000完璧保存\u0000Perfect Conservation": [
+      {
+        "group": "enemy|name||Passives_Abnormality-a1c10p3.json",
+        "keys": [
+          "Passives_Abnormality-a1c10p3.json|/dataList/12/name",
+          "Passives_Abnormality-a1c10p3.json|/dataList/18/name",
+          "Passives_Abnormality-a1c10p3.json|/dataList/4/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Passives_Abnormality-mr8.json",
+        "keys": [
+          "Passives_Abnormality-mr8.json|/dataList/54/name",
+          "Passives_Abnormality-mr8.json|/dataList/56/name",
+          "Passives_Abnormality-mr8.json|/dataList/57/name"
+        ]
+      }
+    ],
     "완성되어가는 교본\u0000完成されゆく教本\u0000Maturing Textbook": [
       {
         "group": "keywords|name||BattleKeywords.json",
@@ -121558,6 +122424,22 @@
         "group": "ui|content||SkinUI.json",
         "keys": [
           "SkinUI.json|/dataList/0/content"
+        ]
+      }
+    ],
+    "외형 투영 획득\u0000外形投影獲得\u0000Façade Acquisition": [
+      {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/0/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/0/desc"
         ]
       }
     ],
@@ -122746,6 +123628,20 @@
         ]
       }
     ],
+    "울보\u0000泣き虫\u0000Crybaby": [
+      {
+        "group": "keywords|name||BattleKeywords.json",
+        "keys": [
+          "BattleKeywords.json|/dataList/663/name"
+        ]
+      },
+      {
+        "group": "keywords|name||Bufs.json",
+        "keys": [
+          "Bufs.json|/dataList/747/name"
+        ]
+      }
+    ],
     "울분\u0000鬱憤\u0000Angst": [
       {
         "group": "keywords|name||BattleKeywords-a1c8p2.json",
@@ -123046,7 +123942,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/582/content"
+          "LimtochessUI.json|/dataList/536/content"
         ]
       }
     ],
@@ -123689,7 +124585,8 @@
       {
         "group": "enemy|name|",
         "keys": [
-          "Skills_Abnormality-a1c10p2.json|/dataList/54/levelList/0/name"
+          "Skills_Abnormality-a1c10p2.json|/dataList/54/levelList/0/name",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/16/levelList/0/name"
         ]
       }
     ],
@@ -123704,6 +124601,12 @@
         "group": "enemy|name||Passives_Abnormality-a1c10p2.json",
         "keys": [
           "Passives_Abnormality-a1c10p2.json|/dataList/27/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Passives_Abnormality-mr8.json",
+        "keys": [
+          "Passives_Abnormality-mr8.json|/dataList/47/name"
         ]
       }
     ],
@@ -124109,7 +125012,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/451/content"
+          "LimtochessUI.json|/dataList/405/content"
         ]
       }
     ],
@@ -124793,8 +125696,8 @@
         "group": "ui|content||LimtochessUI.json",
         "keys": [
           "LimtochessUI.json|/dataList/15/content",
-          "LimtochessUI.json|/dataList/239/content",
-          "LimtochessUI.json|/dataList/322/content"
+          "LimtochessUI.json|/dataList/200/content",
+          "LimtochessUI.json|/dataList/282/content"
         ]
       },
       {
@@ -124815,6 +125718,20 @@
         "group": "ui|content||MainUIText.json",
         "keys": [
           "MainUIText.json|/dataList/431/content"
+        ]
+      }
+    ],
+    "육면 제거\u0000肉面除去\u0000Fleshing": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/50/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/12/levelList/0/name"
         ]
       }
     ],
@@ -126580,7 +127497,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/445/content"
+          "LimtochessUI.json|/dataList/399/content"
         ]
       }
     ],
@@ -126851,7 +127768,7 @@
         ]
       }
     ],
-    "이 코인은 모든 공격 대상에게 적중함": [
+    "이 코인은 모든 공격 대상을 공격함": [
       {
         "group": "ally|desc|",
         "keys": [
@@ -128448,6 +129365,7 @@
           "Personalities.json|/dataList/179/nameWithTitle",
           "Personalities.json|/dataList/188/nameWithTitle",
           "Personalities.json|/dataList/19/nameWithTitle",
+          "Personalities.json|/dataList/203/nameWithTitle",
           "Personalities.json|/dataList/30/nameWithTitle",
           "Personalities.json|/dataList/35/nameWithTitle",
           "Personalities.json|/dataList/53/nameWithTitle",
@@ -128469,6 +129387,7 @@
           "Personalities.json|/dataList/179/name",
           "Personalities.json|/dataList/188/name",
           "Personalities.json|/dataList/19/name",
+          "Personalities.json|/dataList/203/name",
           "Personalities.json|/dataList/30/name",
           "Personalities.json|/dataList/35/name",
           "Personalities.json|/dataList/53/name",
@@ -129358,6 +130277,20 @@
         ]
       }
     ],
+    "인간의 몸에 해부학적인 도상이 존재하듯, 이 나무는 인간 마음의 도상이었다.": [
+      {
+        "group": "identity|content|",
+        "keys": [
+          "StoryData/P10817.json|/dataList/14/content"
+        ]
+      },
+      {
+        "group": "rpg|text|",
+        "keys": [
+          "RPGSystem/rpg-loc-dialogue-common-a1c10p2.json|/dataList/8/texts/1/text"
+        ]
+      }
+    ],
     "인격\u0000人格\u0000Identities": [
       {
         "group": "dante-note|content||StoryTheaterDanteNote.json",
@@ -129431,6 +130364,7 @@
           "IAPProduct-a1c10.json|/dataList/18/name",
           "IAPProduct-a1c10.json|/dataList/21/name",
           "IAPProduct-a1c10.json|/dataList/23/name",
+          "IAPProduct-a1c10.json|/dataList/26/name",
           "IAPProduct-a1c10.json|/dataList/8/name"
         ]
       },
@@ -129956,6 +130890,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/8/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -130107,6 +131048,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/11/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/11/desc"
         ]
       },
       {
@@ -130394,6 +131342,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/11/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/8/desc"
         ]
       },
       {
@@ -131508,6 +132463,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/0/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/0/desc"
         ]
       },
       {
@@ -132700,7 +133662,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/1220/content"
+          "LimtochessUI.json|/dataList/1174/content"
         ]
       },
       {
@@ -132879,8 +133841,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/12/content",
-          "LimtochessUI.json|/dataList/87/content"
+          "LimtochessUI.json|/dataList/12/content"
         ]
       }
     ],
@@ -132909,7 +133870,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/235/content"
+          "LimtochessUI.json|/dataList/196/content"
         ]
       },
       {
@@ -133686,6 +134647,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/9/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -133837,6 +134805,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/12/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/12/desc"
         ]
       },
       {
@@ -134117,6 +135092,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/12/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/9/desc"
         ]
       },
       {
@@ -135049,7 +136031,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/650/content"
+          "LimtochessUI.json|/dataList/604/content"
         ]
       },
       {
@@ -135580,6 +136562,20 @@
         "group": "keywords|name||Bufs_Refraction5.json",
         "keys": [
           "Bufs_Refraction5.json|/dataList/31/name"
+        ]
+      }
+    ],
+    "자유로운 목소리\u0000自由な声\u0000Uncaged Voice": [
+      {
+        "group": "keywords|name||BattleKeywords_Mirror8.json",
+        "keys": [
+          "BattleKeywords_Mirror8.json|/dataList/10/name"
+        ]
+      },
+      {
+        "group": "keywords|name||Bufs_Mirror8.json",
+        "keys": [
+          "Bufs_Mirror8.json|/dataList/10/name"
         ]
       }
     ],
@@ -137104,7 +138100,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/403/content"
+          "LimtochessUI.json|/dataList/357/content"
         ]
       },
       {
@@ -137175,7 +138171,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/1197/content"
+          "LimtochessUI.json|/dataList/1151/content"
         ]
       },
       {
@@ -137963,6 +138959,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/3/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -138114,6 +139117,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/3/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/3/desc"
         ]
       },
       {
@@ -138401,6 +139411,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/3/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/3/desc"
         ]
       },
       {
@@ -139260,7 +140277,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/251/content"
+          "LimtochessUI.json|/dataList/212/content"
         ]
       },
       {
@@ -139280,7 +140297,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/889/content"
+          "LimtochessUI.json|/dataList/842/content"
         ]
       }
     ],
@@ -139841,6 +140858,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/14/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -139992,6 +141016,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/17/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/17/desc"
         ]
       },
       {
@@ -140279,6 +141310,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/17/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/14/desc"
         ]
       },
       {
@@ -140934,6 +141972,7 @@
           "PersonalityVoiceDlg/Voice_Heathcliff_Oufi_10708.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_Qui_10707.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_RCorp4_10703.json|/dataList/15/desc",
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/12/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_ShiAsso4_10702.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_WCorp_10713.json|/dataList/15/desc"
@@ -140968,6 +142007,7 @@
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Ahab_10808.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/15/desc",
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Contem_10816.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Hanafuda_10813.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_KumoMiddle_10814.json|/dataList/15/desc",
@@ -141021,6 +142061,7 @@
           "PersonalityVoiceDlg/Voice_Outis_LEGO_11107.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Outis_Molar_11105.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/15/desc",
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/12/desc",
           "PersonalityVoiceDlg/Voice_Outis_SwordGroup_11102.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Outis_TCorp_11113.json|/dataList/15/desc",
           "PersonalityVoiceDlg/Voice_Outis_Wcorp_11110.json|/dataList/15/desc",
@@ -142119,7 +143160,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/1043/content"
+          "LimtochessUI.json|/dataList/997/content"
         ]
       },
       {
@@ -142150,7 +143191,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/266/content"
+          "LimtochessUI.json|/dataList/227/content"
         ]
       },
       {
@@ -142217,7 +143258,8 @@
       {
         "group": "enemy|name||Passives_Abnormality-mr8.json",
         "keys": [
-          "Passives_Abnormality-mr8.json|/dataList/4/name"
+          "Passives_Abnormality-mr8.json|/dataList/4/name",
+          "Passives_Abnormality-mr8.json|/dataList/46/name"
         ]
       }
     ],
@@ -142671,6 +143713,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/16/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -142822,6 +143871,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/21/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/21/desc"
         ]
       },
       {
@@ -143109,6 +144165,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/21/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/16/desc"
         ]
       },
       {
@@ -143782,6 +144845,7 @@
           "PersonalityVoiceDlg/Voice_Heathcliff_Oufi_10708.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_Qui_10707.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_RCorp4_10703.json|/dataList/13/desc",
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/10/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_ShiAsso4_10702.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Heathcliff_WCorp_10713.json|/dataList/13/desc"
@@ -143816,6 +144880,7 @@
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Ahab_10808.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/13/desc",
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Contem_10816.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_Hanafuda_10813.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Ishmael_KumoMiddle_10814.json|/dataList/13/desc",
@@ -143869,6 +144934,7 @@
           "PersonalityVoiceDlg/Voice_Outis_LEGO_11107.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Outis_Molar_11105.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/13/desc",
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/10/desc",
           "PersonalityVoiceDlg/Voice_Outis_SwordGroup_11102.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Outis_TCorp_11113.json|/dataList/13/desc",
           "PersonalityVoiceDlg/Voice_Outis_Wcorp_11110.json|/dataList/13/desc",
@@ -144508,6 +145574,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/18/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -144659,6 +145732,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/23/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/23/desc"
         ]
       },
       {
@@ -144946,6 +146026,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/23/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/18/desc"
         ]
       },
       {
@@ -146372,6 +147459,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/2/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -146523,6 +147617,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/2/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/2/desc"
         ]
       },
       {
@@ -146810,6 +147911,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/2/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/2/desc"
         ]
       },
       {
@@ -147685,6 +148793,20 @@
         ]
       }
     ],
+    "정신력 감소\u0000精神力が減少\u0000Lose SP": [
+      {
+        "group": "enemy|summary||Passives_Abnormality-a1c10p3.json",
+        "keys": [
+          "Passives_Abnormality-a1c10p3.json|/dataList/34/summary"
+        ]
+      },
+      {
+        "group": "enemy|summary||Passives_Abnormality-mr8.json",
+        "keys": [
+          "Passives_Abnormality-mr8.json|/dataList/49/summary"
+        ]
+      }
+    ],
     "정신력 감소 효율\u0000精神力減少効率\u0000SP Loss Efficiency": [
       {
         "group": "keywords|name||BattleKeywords.json",
@@ -147918,7 +149040,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/236/content"
+          "LimtochessUI.json|/dataList/197/content"
         ]
       },
       {
@@ -149967,6 +151089,21 @@
         ]
       }
     ],
+    "죄를 범했군…\u0000罪を犯したな…。\u0000Thou hast sinned...": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p3.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p3.json|/dataList/0/levelList/0/name",
+          "Skills_Abnormality-a1c10p3.json|/dataList/13/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/45/levelList/0/name"
+        ]
+      }
+    ],
     "죄를 씻어내노라\u0000罪を洗い流さん\u0000You Are Cleansed of Sin": [
       {
         "group": "ally|name||Skills.json",
@@ -151051,7 +152188,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/565/content"
+          "LimtochessUI.json|/dataList/519/content"
         ]
       }
     ],
@@ -153951,6 +155088,20 @@
         ]
       }
     ],
+    "징벌\u0000懲罰\u0000Divine Retribution": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p3.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p3.json|/dataList/4/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/31/levelList/0/name"
+        ]
+      }
+    ],
     "징벌 새\u0000罰鳥\u0000Punishing Bird": [
       {
         "group": "abnormality|title||AbEvents-walpu8.json",
@@ -156315,6 +157466,20 @@
         ]
       }
     ],
+    "초고속 SPM\u0000超高速SPM\u0000Ultra-High-Speed SPM": [
+      {
+        "group": "ally|name||Passives.json",
+        "keys": [
+          "Passives.json|/dataList/669/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Passives_Abnormality-a1c10p2.json",
+        "keys": [
+          "Passives_Abnormality-a1c10p2.json|/dataList/8/name"
+        ]
+      }
+    ],
     "초고압 전기 방출\u0000超高圧電気放出\u0000High-voltage Electric Discharge": [
       {
         "group": "enemy|name||Skills_Abnormality-a1c9p2.json",
@@ -156823,7 +157988,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/255/content"
+          "LimtochessUI.json|/dataList/216/content"
         ]
       },
       {
@@ -157049,7 +158214,7 @@
       {
         "group": "ui|content|",
         "keys": [
-          "LimtochessUI.json|/dataList/247/content"
+          "LimtochessUI.json|/dataList/208/content"
         ]
       }
     ],
@@ -157125,7 +158290,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/751/content"
+          "LimtochessUI.json|/dataList/705/content"
         ]
       },
       {
@@ -158008,10 +159173,10 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/1145/content",
-          "LimtochessUI.json|/dataList/1212/content",
-          "LimtochessUI.json|/dataList/1222/content",
-          "LimtochessUI.json|/dataList/719/content"
+          "LimtochessUI.json|/dataList/1099/content",
+          "LimtochessUI.json|/dataList/1166/content",
+          "LimtochessUI.json|/dataList/1176/content",
+          "LimtochessUI.json|/dataList/673/content"
         ]
       },
       {
@@ -158404,7 +159569,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/588/content"
+          "LimtochessUI.json|/dataList/542/content"
         ]
       }
     ],
@@ -158574,6 +159739,21 @@
         "group": "ui|content||TutorialMainUIText.json",
         "keys": [
           "TutorialMainUIText.json|/dataList/522/content"
+        ]
+      }
+    ],
+    "층 울리기\u0000フロアを揺るがす\u0000Floorwide Echo": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p1.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p1.json|/dataList/32/levelList/0/name",
+          "Skills_Abnormality-a1c10p1.json|/dataList/34/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/22/levelList/0/name"
         ]
       }
     ],
@@ -158902,8 +160082,8 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/383/content",
-          "LimtochessUI.json|/dataList/385/content"
+          "LimtochessUI.json|/dataList/337/content",
+          "LimtochessUI.json|/dataList/339/content"
         ]
       },
       {
@@ -159935,6 +161115,20 @@
         ]
       }
     ],
+    "컬러 스티치\u0000カラーステッチ\u0000Color Stitch": [
+      {
+        "group": "ally|name||Passives.json",
+        "keys": [
+          "Passives.json|/dataList/670/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Passives_Abnormality-a1c10p2.json",
+        "keys": [
+          "Passives_Abnormality-a1c10p2.json|/dataList/10/name"
+        ]
+      }
+    ],
     "켈시\u0000ケルシー\u0000Kal'tsit": [
       {
         "group": "ally|abName||Skills_Ego_Personality-02.json",
@@ -160027,7 +161221,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/1209/content"
+          "LimtochessUI.json|/dataList/1163/content"
         ]
       },
       {
@@ -160041,20 +161235,6 @@
         "keys": [
           "TutorialMainUIText.json|/dataList/342/content",
           "TutorialMainUIText.json|/dataList/508/content"
-        ]
-      }
-    ],
-    "코스트 부족\u0000コスト不足\u0000Not Enough Cost": [
-      {
-        "group": "mirror|content||MirrorDungeonUI_5.json",
-        "keys": [
-          "MirrorDungeonUI_5.json|/dataList/134/content"
-        ]
-      },
-      {
-        "group": "ui|content||LimtochessUI.json",
-        "keys": [
-          "LimtochessUI.json|/dataList/211/content"
         ]
       }
     ],
@@ -161547,7 +162727,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/1037/content"
+          "LimtochessUI.json|/dataList/991/content"
         ]
       }
     ],
@@ -163278,7 +164458,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/392/content"
+          "LimtochessUI.json|/dataList/346/content"
         ]
       }
     ],
@@ -163473,6 +164653,7 @@
           "IAPProduct-a1c10.json|/dataList/17/name",
           "IAPProduct-a1c10.json|/dataList/20/name",
           "IAPProduct-a1c10.json|/dataList/22/name",
+          "IAPProduct-a1c10.json|/dataList/25/name",
           "IAPProduct-a1c10.json|/dataList/7/name",
           "IAPProduct-a1c10.json|/dataList/9/name"
         ]
@@ -165208,6 +166389,12 @@
           "StoryData/S1014B.json|/dataList/4/teller",
           "StoryData/S1014B.json|/dataList/8/teller"
         ]
+      },
+      {
+        "group": "ui|name||Announcer.json",
+        "keys": [
+          "Announcer.json|/dataList/60/name"
+        ]
       }
     ],
     "팔레트에게 랭콜로르 염료를 얻을 수 있냐고 부탁하기": [
@@ -165299,7 +166486,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/382/content"
+          "LimtochessUI.json|/dataList/336/content"
         ]
       }
     ],
@@ -165431,7 +166618,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/1117/content"
+          "LimtochessUI.json|/dataList/1071/content"
         ]
       }
     ],
@@ -165525,7 +166712,8 @@
       {
         "group": "enemy|name|",
         "keys": [
-          "Skills_Abnormality-a1c10p2.json|/dataList/55/levelList/0/name"
+          "Skills_Abnormality-a1c10p2.json|/dataList/55/levelList/0/name",
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/17/levelList/0/name"
         ]
       }
     ],
@@ -165826,7 +167014,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/1039/content"
+          "LimtochessUI.json|/dataList/993/content"
         ]
       }
     ],
@@ -165840,9 +167028,9 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/122/content",
+          "LimtochessUI.json|/dataList/104/content",
           "LimtochessUI.json|/dataList/38/content",
-          "LimtochessUI.json|/dataList/832/content"
+          "LimtochessUI.json|/dataList/785/content"
         ]
       },
       {
@@ -165898,20 +167086,6 @@
           "TutorialMirrorDungeon.json|/dataList/390/content",
           "TutorialMirrorDungeon.json|/dataList/550/content",
           "TutorialMirrorDungeon.json|/dataList/553/content"
-        ]
-      }
-    ],
-    "편성 불가\u0000編成不可\u0000Cannot Deploy": [
-      {
-        "group": "railway|content||RailwayDungeonUI_5.json",
-        "keys": [
-          "RailwayDungeonUI_5.json|/dataList/1/content"
-        ]
-      },
-      {
-        "group": "ui|content||LimtochessUI.json",
-        "keys": [
-          "LimtochessUI.json|/dataList/209/content"
         ]
       }
     ],
@@ -167261,6 +168435,20 @@
         ]
       }
     ],
+    "피어오르는 죄악\u0000沸き上がる罪悪\u0000Sin Aflame": [
+      {
+        "group": "enemy|name||Passives_Abnormality-a1c10p3.json",
+        "keys": [
+          "Passives_Abnormality-a1c10p3.json|/dataList/6/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Passives_Abnormality-mr8.json",
+        "keys": [
+          "Passives_Abnormality-mr8.json|/dataList/62/name"
+        ]
+      }
+    ],
     "피올림\u0000血揚げ\u0000Resanguination": [
       {
         "group": "keywords|name||Bufs-a1c7p3.json",
@@ -167752,7 +168940,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/585/content"
+          "LimtochessUI.json|/dataList/539/content"
         ]
       }
     ],
@@ -167839,6 +169027,20 @@
         "group": "keywords|summary||Bufs_Refraction2.json",
         "keys": [
           "Bufs_Refraction2.json|/dataList/5/summary"
+        ]
+      }
+    ],
+    "피해량 +100%\u0000ダメージ量+100%\u0000Deal +100% damage": [
+      {
+        "group": "enemy|desc||Skills_Abnormality-a1c10p2.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p2.json|/dataList/55/levelList/0/coinlist/0/coindescs/0/desc"
+        ]
+      },
+      {
+        "group": "enemy|desc||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/17/levelList/0/coinlist/0/coindescs/0/desc"
         ]
       }
     ],
@@ -168173,6 +169375,21 @@
           "Skills_Ego_Personality-09.json|/dataList/5/levelList/0/name",
           "Skills_Ego_Personality-09.json|/dataList/5/levelList/1/name",
           "Skills_Ego_Personality-09.json|/dataList/5/levelList/2/name"
+        ]
+      }
+    ],
+    "하!\u0000はっ！\u0000Hah!": [
+      {
+        "group": "identity|content|ryoshu|StoryData/P10412.json",
+        "speaker": "ryoshu",
+        "keys": [
+          "StoryData/P10412.json|/dataList/83/content"
+        ]
+      },
+      {
+        "group": "identity|dlg||BattleSpeechBubbleDlg.json",
+        "keys": [
+          "BattleSpeechBubbleDlg.json|/dataList/936/dlg"
         ]
       }
     ],
@@ -169802,7 +171019,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/592/content"
+          "LimtochessUI.json|/dataList/546/content"
         ]
       },
       {
@@ -170166,7 +171383,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/394/content"
+          "LimtochessUI.json|/dataList/348/content"
         ]
       }
     ],
@@ -171476,6 +172693,20 @@
         ]
       }
     ],
+    "형벌받으라\u0000刑罰を受けよ\u0000Receive thy punishment.": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p3.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p3.json|/dataList/10/levelList/0/name"
+        ]
+      },
+      {
+        "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
+        "keys": [
+          "Skills_Abnormality_Mirror8-extreme.json|/dataList/48/levelList/0/name"
+        ]
+      }
+    ],
     "형세 읽기\u0000形勢判断\u0000Observing the Stones on the Board": [
       {
         "group": "ally|name||Skills_Assist-exme.json",
@@ -172649,7 +173880,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/576/content"
+          "LimtochessUI.json|/dataList/530/content"
         ]
       }
     ],
@@ -173662,7 +174893,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/796/content"
+          "LimtochessUI.json|/dataList/749/content"
         ]
       },
       {
@@ -173744,9 +174975,9 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/1223/content",
-          "LimtochessUI.json|/dataList/178/content",
-          "LimtochessUI.json|/dataList/678/content"
+          "LimtochessUI.json|/dataList/1177/content",
+          "LimtochessUI.json|/dataList/152/content",
+          "LimtochessUI.json|/dataList/632/content"
         ]
       },
       {
@@ -173858,7 +175089,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/996/content"
+          "LimtochessUI.json|/dataList/950/content"
         ]
       }
     ],
@@ -175251,7 +176482,7 @@
         "group": "ui|content||LimtochessUI.json",
         "keys": [
           "LimtochessUI.json|/dataList/14/content",
-          "LimtochessUI.json|/dataList/238/content"
+          "LimtochessUI.json|/dataList/199/content"
         ]
       },
       {
@@ -175293,6 +176524,20 @@
         "speaker": "sinclair",
         "keys": [
           "StoryData/E070X.json|/dataList/78/content"
+        ]
+      }
+    ],
+    "휴일근로수당\u0000休日労働手当\u0000Holiday Shift Premium": [
+      {
+        "group": "keywords|name||BattleKeywords.json",
+        "keys": [
+          "BattleKeywords.json|/dataList/661/name"
+        ]
+      },
+      {
+        "group": "keywords|name||Bufs.json",
+        "keys": [
+          "Bufs.json|/dataList/745/name"
         ]
       }
     ],
@@ -175359,7 +176604,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/574/content"
+          "LimtochessUI.json|/dataList/528/content"
         ]
       }
     ],
@@ -176038,6 +177283,13 @@
         ]
       },
       {
+        "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
+        "speaker": "heathcliff",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json|/dataList/13/desc"
+        ]
+      },
+      {
         "group": "identity|desc|heathcliff|PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json",
         "speaker": "heathcliff",
         "keys": [
@@ -176189,6 +177441,13 @@
         "speaker": "ishmael",
         "keys": [
           "PersonalityVoiceDlg/Voice_Ishmael_Butler_10809.json|/dataList/16/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|ishmael|PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
+        "speaker": "ishmael",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json|/dataList/16/desc"
         ]
       },
       {
@@ -176476,6 +177735,13 @@
         "speaker": "outis",
         "keys": [
           "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json|/dataList/16/desc"
+        ]
+      },
+      {
+        "group": "identity|desc|outis|PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
+        "speaker": "outis",
+        "keys": [
+          "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json|/dataList/13/desc"
         ]
       },
       {
@@ -177032,7 +178298,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/381/content"
+          "LimtochessUI.json|/dataList/335/content"
         ]
       }
     ],
@@ -177807,8 +179073,8 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/505/content",
-          "LimtochessUI.json|/dataList/553/content"
+          "LimtochessUI.json|/dataList/459/content",
+          "LimtochessUI.json|/dataList/507/content"
         ]
       }
     ],
@@ -177950,7 +179216,7 @@
       {
         "group": "ui|content||LimtochessUI.json",
         "keys": [
-          "LimtochessUI.json|/dataList/501/content"
+          "LimtochessUI.json|/dataList/455/content"
         ]
       }
     ],
@@ -178761,6 +180027,7 @@
           "Personalities.json|/dataList/18/name",
           "Personalities.json|/dataList/181/name",
           "Personalities.json|/dataList/192/name",
+          "Personalities.json|/dataList/201/name",
           "Personalities.json|/dataList/29/name",
           "Personalities.json|/dataList/41/name",
           "Personalities.json|/dataList/50/name",
