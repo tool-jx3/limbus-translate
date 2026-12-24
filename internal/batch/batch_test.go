@@ -2538,6 +2538,30 @@ func TestSubmitReusesForPendingTwins(t *testing.T) {
 	}
 }
 
+// A twin takes the note of the unit whose translation it reuses, marked with
+// that unit's key, so that what the note explains holds for the twin too.
+func TestSubmitGivesTheNoteToTwins(t *testing.T) {
+	kr := map[string]string{"A.json": oneLine(t, twinText), "B.json": oneLine(t, twinText)}
+	env := newEnv(t, kr, nil, nil)
+	seed(t, env, append(items("A.json", 0, 1), items("B.json", 0, 1)...)...)
+	b := mustNext(t, env, NextOptions{MaxUnits: 1})
+	res, err := Submit(env, b, []OutUnit{{Key: key("A.json", 0), ZH: "同一句話", Note: "같은 말：一般用語"}}, "test-model", 3)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !slices.Equal(res.Reused, []string{key("B.json", 0)}) || res.Notes != 2 {
+		t.Fatalf("result = %+v, want B reused and two notes", res)
+	}
+	notes, err := env.Store.LoadNotes()
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := store.Note{Key: key("B.json", 0), Batch: b.ID, KRSha: units.KRSha(twinText), Model: "test-model", Note: "同 " + key("A.json", 0) + "：같은 말：一般用語"}
+	if len(notes) != 2 || !reflect.DeepEqual(notes[1], want) {
+		t.Errorf("notes = %+v, want the twin's %+v", notes, want)
+	}
+}
+
 // What makes two units twins is their TextGroup (and the file, for a short
 // text); even then a unit is filled only when nothing speaks against it.
 func TestSubmitReusesOnlyForTwinsInTheSameGroup(t *testing.T) {

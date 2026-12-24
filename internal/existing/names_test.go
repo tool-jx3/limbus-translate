@@ -172,6 +172,27 @@ func TestNameHas(t *testing.T) {
 	}
 }
 
+// A rendering on two lines is found on one line, and the other way round, as
+// Mentions finds the KR name.
+func TestNameHasAcrossLineBreaks(t *testing.T) {
+	two := &Name{KR: "LCB\n수감자", Variants: []Variant{{Renderings: []Rendering{{ZH: "LCB\n罪人", Units: 12}}}}}
+	one := &Name{KR: "LCB 수감자", Variants: []Variant{{Renderings: []Rendering{{ZH: "LCB 罪人", Units: 1}}}}}
+	for _, tc := range []struct {
+		n    *Name
+		zh   string
+		want bool
+	}{
+		{two, "編入「LCB 罪人 莫梭」", true},
+		{two, "LCB\n罪人", true},
+		{one, "LCB\n罪人", true},
+		{two, "LCB罪人", false},
+	} {
+		if got := tc.n.Has(tc.zh); got != tc.want {
+			t.Errorf("%q.Has(%q) = %v, want %v", tc.n.KR, tc.zh, got, tc.want)
+		}
+	}
+}
+
 func TestCollectAndHasAgreeOnTags(t *testing.T) {
 	zh := "霞光<br>劍刃"
 	tbl := Collect("r", nameFields, []Source{src("a", "노을빛 검", zh, "", "")})

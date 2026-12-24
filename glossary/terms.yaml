@@ -399,10 +399,10 @@
   en: The Chaplain
   zh: 牧師
   forbidden: [神父]
-  files: ["*a1c10*", "StoryData/S10[0-9][0-9]*", "RPGSystem/**", "Enemies-a1c10*"]
+  files: ["*a1c10*", "StoryData/S10[0-9][0-9]*", "RPGSystem/**", "Enemies-a1c10*", "*Mirror8*", "UI_Mission_MirrorDungeon8Event.json"]
   status: approved
   category: [general]
-  notes: 第十章（莫梭的劇情、Enemies-a1c10*、S1034B、RPGSystem 百貨公司、*-a1c10* 狀態與技能）的「신부」是牧師莫里斯，譯「牧師」；其他檔譯「神父」（見下一條）
+  notes: 第十章（莫梭的劇情、Enemies-a1c10*、S1034B、RPGSystem 百貨公司、*-a1c10* 狀態與技能）的「신부」是牧師莫里斯，譯「牧師」；其他檔譯「神父」（見下一條）。2026-12-24 加上鏡牢 8（第十章的主題卡包）：Skills_Abnormality_Mirror8-extreme 與 UI_Mission_MirrorDungeon8Event 的 2 個「신부」都是莫里斯（EN Chaplain），譯者兩次都要寫 note 才能不照「神父」
   sources: ["game:Enemies-a1c10p3.json#/dataList/4/name"]
 
 - kr: 신부

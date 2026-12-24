@@ -715,7 +715,7 @@ func (s *submission) unit(o OutUnit) error {
 	s.removed[i] = true
 	s.res.Accepted = append(s.res.Accepted, o.Key)
 	s.collectTerms(o.Key, kr, zh, o.Terms)
-	s.accepted = append(s.accepted, acceptedUnit{file: file, group: TextGroupOf(s.env.Rules, fd.doc, fd.units[pos]), zh: zh})
+	s.accepted = append(s.accepted, acceptedUnit{key: o.Key, file: file, group: TextGroupOf(s.env.Rules, fd.doc, fd.units[pos]), zh: zh, note: o.Note})
 	if len(issues) > 0 {
 		s.res.Warnings = append(s.res.Warnings, Rejection{Key: o.Key, Issues: issues})
 	}
