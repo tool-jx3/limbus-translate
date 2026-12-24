@@ -1108,7 +1108,10 @@
         "Voice_Yisang_Contem_10117",
         "Voice_Gregor_Contem_11217",
         "Voice_Meursault_Heishou_10516",
-        "Voice_Sinclair_Nightdrift_11018"
+        "Voice_Sinclair_Nightdrift_11018",
+        "Voice_Ishmael_Contem2_10817",
+        "Voice_Heathcliff_Santa_40701",
+        "Voice_Outis_Santa_41101"
     ],
     "announcerVoice": [
         "Announcer_Dante_1",
@@ -1179,7 +1182,8 @@
         "Announcer_Walpu10_90008",
         "Announcer_Hokma_59",
         "Announcer_Overseer_60",
-        "Announcer_Nightdrift_61"
+        "Announcer_Nightdrift_61",
+        "Announcer_Palette_62"
     ],
     "egoVoice": [
         "Voice_EGO_YiSang_1",
