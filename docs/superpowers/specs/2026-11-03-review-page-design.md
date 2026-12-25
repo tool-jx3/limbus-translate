@@ -82,7 +82,7 @@ ID 一律是純文字、可以直接貼進對話。四類項目：
 
 ### 5.4 待辦清單
 
-- 來源：`lct review` 的節（`build.ReviewItems`），但只收規則建議分頁沒有的種類：`needs_review`、`frozen_changed`、`frozen_fallback`、`loop_error`、`not_translated`。其餘四種（`new_speaker`、`field_change`、`new_family`、`adjustment_expired`）在規則建議分頁已有對應的 `speaker/`、`field/`、`family/`、`adjustment-expired/` 建議，而且規則已回答的會被略過、也能確認；待辦分頁不重複列出，只在說明中指向規則建議分頁。`lct review` 與審核 Issue 不變
+- 來源：`lct review` 的節（`build.ReviewItems`），但只收規則建議分頁沒有的種類：`needs_review`、`frozen_changed`、`frozen_fallback`、`reported_problem`、`loop_error`、`not_translated`。其餘四種（`new_speaker`、`field_change`、`new_family`、`adjustment_expired`）在規則建議分頁已有對應的 `speaker/`、`field/`、`family/`、`adjustment-expired/` 建議，而且規則已回答的會被略過、也能確認；待辦分頁不重複列出，只在說明中指向規則建議分頁。`lct review` 與審核 Issue 不變
 - 各節的標題、提示與項目文字與 `lct review` 相同；涉及單位的項目（`needs_review`、`frozen_changed`、`frozen_fallback`）連到該單位。連結資料怎麼帶交給實作者（例如 `ReviewSection` 增加與 `items` 等長、可省略的 `keys`；`lct review --json` 的輸出因此多出欄位時，更新它的合約測試）
 - 待辦項目不能「確認」：它們靠調整或重翻解決，解決後自然消失
 

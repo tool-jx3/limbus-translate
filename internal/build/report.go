@@ -53,6 +53,8 @@ type translation struct {
 	// Stopped is why the run ended (translate.Stop*), Error what went wrong
 	// when it is translate.StopError.
 	Stopped, Error string
+	// Problems are what the translator reported (translate.Result.Problems).
+	Problems []string
 }
 
 // readTranslation reads what lct translate left in .meta/translate.json. It
@@ -67,7 +69,7 @@ func readTranslation(st *store.Store, opt Options) (translation, error) {
 	if !found || res.RawTag != opt.RawTag || res.RulesCommit != opt.RulesCommit {
 		return translation{}, nil
 	}
-	return translation{Model: res.Model, CostUSD: res.CostUSD, Stopped: res.Stopped, Error: res.Error}, nil
+	return translation{Model: res.Model, CostUSD: res.CostUSD, Stopped: res.Stopped, Error: res.Error, Problems: res.Problems}, nil
 }
 
 // ReadPlan reads the summary of the plan (.meta/plan.json) of the tw worktree
@@ -115,6 +117,9 @@ type Info struct {
 	// when there is no run of these inputs.
 	Stopped   string `json:"stopped,omitempty"`
 	StopError string `json:"stop_error,omitempty"`
+	// Problems are what the translator reported with its task or environment
+	// during that run; absent when it reported none.
+	Problems []string `json:"problems,omitempty"`
 	// NotesSeen is the number of translator notes (.meta/notes.jsonl) the
 	// build counted: Report.Notes holds those after the number the previous
 	// build saw, so a note is reported once.
@@ -177,7 +182,7 @@ func ReportRel(rawTag string) string { return ".meta/reports/" + rawTag + ".md" 
 func newInfo(v versionInfo, tr translation, zips map[string]string, rep *Report, inconsistent []Inconsistency, notesSeen int) Info {
 	return Info{
 		RawTag: v.RawTag, RawToken: v.RawToken, RulesCommit: v.RulesCommit, BuiltAt: v.BuiltAt, Upstream: v.Upstream,
-		Model: v.Model, CostUSD: v.CostUSD, Stopped: tr.Stopped, StopError: tr.Error, NotesSeen: notesSeen,
+		Model: v.Model, CostUSD: v.CostUSD, Stopped: tr.Stopped, StopError: tr.Error, Problems: tr.Problems, NotesSeen: notesSeen,
 		Zips: zips, Report: *rep, InconsistentAll: inconsistent,
 	}
 }

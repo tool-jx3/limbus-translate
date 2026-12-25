@@ -175,6 +175,28 @@ var reviewTools = []string{
 	"Edit(./lct.yaml)",
 }
 
+// reviewCITools are the tools of the review-ci skill, which goes through the
+// same items as review with nobody there to ask: it writes adjustments,
+// request files, the field rules, the guides, the glossary and the rules, and
+// its report under work/. It does not reach lct.yaml (a person lifts a
+// freeze) nor lct accept (a person declines a provisional term), and does not
+// build lct: the workflow has built it from main.
+var reviewCITools = []string{
+	"Bash(bin/lct review*)",
+	"Bash(bin/lct search *)",
+	"Bash(bin/lct adjust add *)",
+	"Bash(bin/lct adjust tidy*)",
+	"Bash(bin/lct requeue --to-file *)",
+	"Bash(bin/lct fields learn*)",
+	"Bash(bin/lct rules lint*)",
+	"Read(./**)",
+	"Edit(./guides/**)",
+	"Edit(./docs/guides-evidence/**)",
+	"Edit(./glossary/**)",
+	"Edit(./rules/**)",
+	"Edit(./work/**)",
+}
+
 // termDecisionTools are the tools of the term-decision skill: it lists the
 // candidates (lct suggest, lct glossary derive), looks units up, writes a
 // request file, and edits the glossary and the rules (the declined list). It
@@ -237,6 +259,7 @@ var requiredSkills = map[string][]string{
 	"weekly-update":     weeklyUpdateTools,
 	"rules-review":      rulesReviewTools,
 	"review":            reviewTools,
+	"review-ci":         reviewCITools,
 	"term-decision":     termDecisionTools,
 	"review-page":       reviewPageTools,
 	"gold-review":       goldReviewTools,
@@ -1220,6 +1243,11 @@ func TestReviewTools(t *testing.T) {
 	checkExactTools(t, "review", reviewTools)
 }
 
+// The review-ci skill may use exactly its tools.
+func TestReviewCITools(t *testing.T) {
+	checkExactTools(t, "review-ci", reviewCITools)
+}
+
 // The term-decision skill may use exactly its tools: the glossary and the
 // rules, and no guide, no config, no adjustment.
 func TestTermDecisionTools(t *testing.T) {
@@ -1568,7 +1596,7 @@ const (
 )
 
 // workflowNames are the workflows this repo must have.
-var workflowNames = []string{"ci.yml", "pages.yml", "pipeline.yml", "rebuild.yml", "rules-proposal.yml", "update.yml"}
+var workflowNames = []string{"ci.yml", "pages.yml", "pipeline.yml", "rebuild.yml", "review-trial.yml", "rules-proposal.yml", "update.yml"}
 
 var (
 	// workflowActions are the only actions a workflow may use, pinned to the
@@ -3645,6 +3673,9 @@ func TestWorkflowContract(t *testing.T) {
 		t.Error(problem)
 	}
 	for _, problem := range checkPagesWorkflow(pagesFile, pages) {
+		t.Error(problem)
+	}
+	for _, problem := range checkReviewTrialWorkflow(workflowPath("review-trial.yml"), files["review-trial.yml"], pipeline, skillAllowedTools(t, "review-ci")) {
 		t.Error(problem)
 	}
 	for _, problem := range checkWorkflowRunNames(files) {

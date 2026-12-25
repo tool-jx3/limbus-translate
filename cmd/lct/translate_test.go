@@ -17,12 +17,13 @@ import (
 
 // fakeClaudeCLI stands in for the claude CLI in the tests of lct translate.
 // A run records its arguments and LCT_MODEL, adds FAKE_LOG to the batch log
-// as the batch commands would, empties the pending queue when FAKE_EMPTY
+// as the batch commands would, adds FAKE_PROBLEM to work/problems.md, empties the pending queue when FAKE_EMPTY
 // names its file, and prints FAKE_OUT.
 const fakeClaudeCLI = `#!/bin/sh
 echo "$*" >> "$FAKE_DIR/args"
 echo "$LCT_MODEL" >> "$FAKE_DIR/model"
 if [ -n "$FAKE_LOG" ]; then printf '%s\n' "$FAKE_LOG" >> work/batches/.log.jsonl; fi
+if [ -n "$FAKE_PROBLEM" ]; then printf '%s\n' "$FAKE_PROBLEM" >> work/problems.md; fi
 if [ -n "$FAKE_EMPTY" ]; then : > "$FAKE_EMPTY"; fi
 printf '%s\n' "$FAKE_OUT"
 `
@@ -42,6 +43,7 @@ func translateRepo(t *testing.T) (root, fakeDir, script string) {
 	t.Setenv("FAKE_DIR", fakeDir)
 	t.Setenv("FAKE_EMPTY", "")
 	t.Setenv("FAKE_LOG", "")
+	t.Setenv("FAKE_PROBLEM", "")
 	t.Setenv("FAKE_OUT", `{"type":"result","subtype":"success","is_error":false,"num_turns":3,"total_cost_usd":0.25}`)
 	return root, fakeDir, script
 }
@@ -273,7 +275,7 @@ func TestTranslateCommandRecordsTheRun(t *testing.T) {
 		Model: "from-the-flag", Runs: 1, CostUSD: 0.25, Stopped: translate.StopDone,
 		PendingBefore: 2, PendingAfter: 0, RawTag: "raw-20261029", RulesCommit: headCommit(t, root),
 	}
-	if res != want {
+	if !reflect.DeepEqual(res, want) {
 		t.Errorf("translate.json = %+v, want %+v", res, want)
 	}
 
@@ -408,7 +410,7 @@ func TestTranslateNotRun(t *testing.T) {
 		Stopped: translate.StopNotRun, Error: why, PendingBefore: 2, PendingAfter: 2,
 		RawTag: "raw-20261029", RulesCommit: headCommit(t, root),
 	}
-	if res != want {
+	if !reflect.DeepEqual(res, want) {
 		t.Errorf("translate.json = %+v, want %+v", res, want)
 	}
 	if res.Runs != 0 || res.Model != "" || res.CostUSD != 0 {
@@ -443,5 +445,24 @@ func TestTranslateNotRunUserErrors(t *testing.T) {
 	}
 	if _, err := os.Stat(filepath.Join(root, ".work", "tw", ".meta", translate.MetaFile)); !errors.Is(err, os.ErrNotExist) {
 		t.Errorf("translate.json was written although the command was refused (%v)", err)
+	}
+}
+
+// What the translator reports in work/problems.md during the runs is in
+// .meta/translate.json, from which the build puts it in the review issue. What
+// an earlier translation left in the file is not.
+func TestTranslateRecordsTheProblemsReported(t *testing.T) {
+	root, _, script := translateRepo(t)
+	t.Setenv("FAKE_EMPTY", filepath.Join(root, ".work", "tw", ".meta", "pending.jsonl"))
+	writeTestFile(t, root, problemsFile, "- 上次的問題\n")
+	t.Setenv("FAKE_PROBLEM", "- 批次 b1：`lct search` 被拒絕\n  兩次都一樣")
+
+	code, stdout, stderr := lct(t, translateArgs(script)...)
+	if code != 0 {
+		t.Fatalf("lct translate: exit code %d\nstdout:\n%s\nstderr:\n%s", code, stdout, stderr)
+	}
+	res, _ := readTranslateJSON(t, root)
+	if want := []string{"批次 b1：`lct search` 被拒絕 兩次都一樣"}; !reflect.DeepEqual(res.Problems, want) {
+		t.Errorf("Problems = %q, want %q", res.Problems, want)
 	}
 }

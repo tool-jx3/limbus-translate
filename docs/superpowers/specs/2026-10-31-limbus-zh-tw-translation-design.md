@@ -347,6 +347,7 @@ KR 在檔案中間插入資料很常見。`tool-jx3/Assets` 最近 12 次更新�
 | `rules-review` | 把 `lct suggest` 的建議（§11.2）整理成指引、詞彙、規則的修改與 PR 說明；CI 以 `lct proposal publish` 開或更新規則 PR，人在本機只留下修改，自己 commit | CI（開 PR）與人 |
 | `term-decision` | 決定詞彙表候選條目：候選來自 `lct suggest` 的 `term/…` 與 `lct glossary derive`（分頁）；每個詞由人決定採用（`status: approved`）、改譯法、不採用（`rules/declined.yaml`）或略過，譯法與現行譯文不同時提議重翻要求檔 | 人 |
 | `review` | 依 `lct review`（與審核 Issue 相同的項目，讀本機 `tw` 的狀態）帶人逐項處理（調整譯文、改規則、確認過期的調整、決定是否解除凍結），最後提醒 commit 到 `main` 並勾選 Issue | 人 |
+| `review-ci` | 沒有人在場的審核：項目與 `review` 相同，有把握的寫成規則修改，沒把握的（要改既有譯名、解除凍結、改程式等）列在說明的「需要人決定」；只留下修改與說明，由 workflow 推到試跑分支 | CI（`review-trial.yml`，手動觸發） |
 
 SKILL.md 只寫流程；翻譯指示在 `prompts/translate.md`，規則內容都引用 `guides/`、`glossary/` 的檔案。所有狀態變更都經由 `lct`，不手改 JSON／YAML。
 
@@ -354,7 +355,7 @@ SKILL.md 只寫流程；翻譯指示在 `prompts/translate.md`，規則內容都
 
 - 每個 skill 是 `.claude/skills/<名稱>/SKILL.md`，開頭 YAML 寫 `name`、`description`
 - `allowed-tools` 預先允許該 skill 需要的工具（例如 `Bash(lct *)`），CI 與人工執行都不必逐次確認
-- 只該由人或 CI 明確呼叫的 skill（`translate-pending`、`adjust`、`rules-review`、`term-decision`、`review`）設 `disable-model-invocation: true`，避免 Claude 在對話中自行啟動
+- 只該由人或 CI 明確呼叫的 skill（`translate-pending`、`adjust`、`rules-review`、`term-decision`、`review`、`review-ci`）設 `disable-model-invocation: true`，避免 Claude 在對話中自行啟動
 - SKILL.md 保持在 500 行以內，其他內容放在引用的檔案；`CLAUDE.md` 保持精簡（每次執行都會讀）
 - headless 模式（`claude -p "/skill-name"`）一次只能呼叫一個 skill
 
@@ -460,6 +461,7 @@ SKILL.md 只寫流程；翻譯指示在 `prompts/translate.md`，規則內容都
 | `update.yml` | 每週四 11:35 UTC+8（cron `35 3 * * 4`）；`repository_dispatch`（`limbus_update`）；手動（可選 `force`、`requeue`、`max_usd`） | fetch → 有新 token 才 snapshot → plan → 翻譯迴圈 → build → commit `tw` → 語言包與最新的 Release 不同才建立 Release（§13）→ 有需要處理的項目時開審核 Issue（§14）。待譯清單不是空的也會繼續翻。沒有新 token、也沒有待譯，而且沒有還欠著的 Release（`lct publish --check`）、`tw` 最後一個 commit 不是只保存翻譯進度的（`translate: keep the progress of …`，保存後 build 失敗的情況），才直接結束 |
 | `rebuild.yml` | push 到 `main` 且動到 `rules/**`、`glossary/**`、`guides/**`、`lct.yaml`；手動 | 不 fetch；plan → 有待譯才翻 → build → commit `tw` → 語言包與最新的 Release 不同才建立 Release → 有需要處理的項目時開審核 Issue |
 | `rules-proposal.yml` | `update.yml`／`rebuild.yml` 完成且成功時（`workflow_run`，`conclusion == 'success'`）；手動 | §11.2：checkout（完整歷史）→ 取得 `raw`、`tw` 並建 worktree → build `lct` → 設定 git 身分 → `lct proposal start` 選規則 PR 的分支 → `lct suggest --exclude-file work/proposal/exclude.txt`，沒有新建議就結束 → `anthropics/claude-code-action@v1` 跑 `rules-review` skill（`--model` 用 `vars.LCT_MODEL`，`--allowedTools` 與 skill 的 `allowed-tools` 相同，`--disallowedTools "Read(./.git/**)"`；checkout 設 `persist-credentials: false`），開或更新規則 PR → 讀 `work/proposal/outcome.txt`，用 `gh pr list --state open --head <分支>` 確認 PR 有這次新增的建議並把網址寫進 job summary。逾時 60 分鐘 |
+| `review-trial.yml` | 手動（可選 `max_usd`） | 試跑由 CI 審核：claude CLI 跑 `review-ci` skill（工具與 skill 相同，model 步驟只有 API key，沒有 GitHub token）→ 檢查說明與修改沒有像 token 的字串 → commit 到 `review-trial/*` 分支。不開 PR、不改 Issue。用來和人主導的審核比較，再決定要不要自動化 |
 | `pages.yml` | `update.yml`／`rebuild.yml` 完成且成功、在 `main` 上、不是 PR 時（`workflow_run`，條件與 `rules-proposal.yml` 相同）；手動（沒有輸入） | 譯文對照網站（`site/`，設計見 `docs/superpowers/specs/2026-11-03-pages-viewer-design.md`）：checkout（完整歷史與 tag，`persist-credentials: false`）→ 取得 `raw`、`tw` 並建 worktree → build `lct` → `lct site --out site/public/data`（輸出含審核頁用的 `review/*.json`；非 0 就整個執行失敗，不部署）→ setup-node（版本取自 `site/.nvmrc`）→ `npm ci`、`npm run build`（於 `site/`）→ `configure-pages` → `upload-pages-artifact`（`site/dist`）→ `deploy-pages`。`environment: github-pages`，逾時 30 分鐘。第一次部署前，人要到 Settings → Pages 把 Source 選為「GitHub Actions」（README） |
 | `ci.yml` | PR 與 push | `go test`；`lct rules lint`（指引開頭 YAML、詞彙表、調整檔的 schema）；skill 與 workflow 契約測試；改到規則的 PR 另外跑 `lct impact --base origin/<base>`（以目前 `tw` 的譯文與 `raw` 的原文，比較 PR 的規則和 base 分支的規則），把這次規則變更多讓多少既有單位出現硬性問題寫進 job summary；找到也不算失敗。另有 `site` job：於 `site/` 跑 `npm ci`、`npm run typecheck`、`npm test`、`npm run build`（只有 `npm test` 讀 `site/fixtures` 的小型測試資料；這裡的建置沒有網站資料；都不需要 `raw`／`tw`） |
 
@@ -512,6 +514,7 @@ LimbusCompany_Data/
 | 翻譯失敗、暫用英文的單位（`needs_review`） | 3 次都沒通過驗證 | 看原因；用 `adjust` 修正，或改規則後要求重翻 |
 | 人工調整已過期 | KR 改了，已依規則重翻 | 確認新譯文；沒問題就把舊調整刪掉 |
 | 凍結檔的 KR 有變（`BgmLyrics/**`） | 歌詞原文被修改 | 決定是否解除凍結 |
+| 翻譯時回報的問題（`reported_problem`） | 批次檔讀不到、指令被拒絕（翻譯者寫在 `work/problems.md`，`lct translate` 記進 `.meta/translate.json`） | 規則檔的問題在 `main` 修正，程式的問題修 `lct`；已不存在就勾掉 |
 | 翻譯沒有執行（`not_translated`） | 有待譯的單位，但沒有設定 `ANTHROPIC_API_KEY` 或 `LCT_MODEL` | 補上設定後手動執行 `rebuild`，待譯清單還在 |
 | 未對應的說話者 | 新角色、新 NPC 的 `model` | 規則 PR 會附上建議的角色資料，審核 PR 即可 |
 | 新的欄位、檔案族群 | 遊戲新增欄位 | 規則 PR 會附上建議的欄位規則 |
