@@ -3768,7 +3768,7 @@ func TestWorkflowContract(t *testing.T) {
 	// 6. The claude CLI has a fixed version.
 	t.Run("a claude CLI that is not pinned", func(t *testing.T) {
 		for _, repl := range []string{"@anthropic-ai/claude-code@latest", "@anthropic-ai/claude-code", "@anthropic-ai/claude-code@2"} {
-			src := mutate(t, pipeline, "@anthropic-ai/claude-code@2.1.316", repl)
+			src := mutate(t, pipeline, "@anthropic-ai/claude-code@2.1.358", repl)
 			wantProblems(t, checkPipelineWorkflow(pipelineFile, src), "claude CLI")
 		}
 	})
@@ -3982,7 +3982,7 @@ func TestWorkflowContract(t *testing.T) {
 		wantProblems(t, checkPipelineWorkflow(pipelineFile, src), "the decide step does not ask release_check=$(bin/lct publish --check --json)")
 	})
 	t.Run("the claude CLI installed where the API key is", func(t *testing.T) {
-		src := mutate(t, pipeline, "          status=0\n          bin/lct translate", "          npm install -g @anthropic-ai/claude-code@2.1.316\n          status=0\n          bin/lct translate")
+		src := mutate(t, pipeline, "          status=0\n          bin/lct translate", "          npm install -g @anthropic-ai/claude-code@2.1.358\n          status=0\n          bin/lct translate")
 		hasProblem(t, checkPipelineWorkflow(pipelineFile, src), "translate step installs the claude CLI")
 	})
 	t.Run("the API key in the environment of the install step", func(t *testing.T) {

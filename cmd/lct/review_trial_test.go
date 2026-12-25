@@ -151,7 +151,7 @@ func TestReviewTrialWorkflow(t *testing.T) {
 		{"starts by itself", "  workflow_dispatch:\n", "  push:\n  workflow_dispatch:\n", "want only workflow_dispatch"},
 		{"more permissions", "{ contents: write }", "{ contents: write, issues: write }", "permissions"},
 		{"token kept in the checkout", "persist-credentials: false", "persist-credentials: true", "persist-credentials"},
-		{"another CLI", "claude-code@2.1.316", "claude-code@2.1.0", "as pipeline.yml does"},
+		{"another CLI", "claude-code@2.1.358", "claude-code@2.1.0", "as pipeline.yml does"},
 		{"a token for the model", "          DISABLE_AUTOUPDATER: '1'\n", "          GH_TOKEN: x\n", "no token of GitHub"},
 		{"no budget", `--max-budget-usd "$MAX_USD"`, "", "--max-budget-usd"},
 		{"git open", `--disallowedTools "Read(./.git/**)"`, "", "--disallowedTools"},

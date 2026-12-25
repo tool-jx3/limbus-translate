@@ -187,6 +187,8 @@ jobs:
             echo "raw_tag=$raw_tag"
           } >> "$GITHUB_OUTPUT"
 
+      # The version must know the model of LCT_MODEL: one it does not know gets a
+      # context window of 200K. review-trial.yml installs the same version.
       # The CLI is installed in a step of its own: npm runs the install scripts
       # of the package and of everything it needs, and the API key must not be
       # in their environment.
@@ -194,7 +196,7 @@ jobs:
         id: cli
         if: steps.decide.outputs.translate == 'true'
         run: |
-          if npm install -g @anthropic-ai/claude-code@2.1.316; then
+          if npm install -g @anthropic-ai/claude-code@2.1.358; then
             echo 'installed=true' >> "$GITHUB_OUTPUT"
           else
             echo '::warning::the claude CLI did not install: nothing is translated, and the pack is built as it is'
@@ -208,13 +210,17 @@ jobs:
       # inside 90 minutes, and a batch a run leaves is submitted (its out file
       # there) or released at once. The 90 minutes only guard against a run
       # that hangs. The effort of the runs comes from the variable LCT_EFFORT,
-      # high when it is not set: the model's own default can be lower.
+      # high when it is not set: the model's own default can be lower. A run
+      # goes past 400K tokens, where the CLI by default sums the conversation up
+      # and drops the guides and names read so far; the window keeps all of the
+      # 1M of the model.
       - name: Translate what is pending
         if: steps.decide.outputs.translate == 'true' && steps.cli.outputs.installed == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           LCT_MODEL: ${{ vars.LCT_MODEL }}
           LCT_EFFORT: ${{ vars.LCT_EFFORT || 'high' }}
+          CLAUDE_CODE_AUTO_COMPACT_WINDOW: '1000000'
           MAX_USD: ${{ inputs.max_usd || vars.LCT_MAX_USD || '30' }}
           DISABLE_AUTOUPDATER: '1'
         run: |

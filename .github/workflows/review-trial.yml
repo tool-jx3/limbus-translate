@@ -79,7 +79,7 @@ jobs:
       # the API key must not be in their environment.
       - name: Install the claude CLI
         if: steps.items.outputs.count != '0'
-        run: npm install -g @anthropic-ai/claude-code@2.1.316
+        run: npm install -g @anthropic-ai/claude-code@2.1.358
 
       # Only this step has the API key, and it has no GitHub token. The tools
       # are the allowed-tools of the skill (the contract test compares the two),
@@ -94,6 +94,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           LCT_MODEL: ${{ vars.LCT_MODEL }}
           LCT_EFFORT: ${{ vars.LCT_EFFORT || 'high' }}
+          CLAUDE_CODE_AUTO_COMPACT_WINDOW: '1000000' # as in pipeline.yml
           MAX_USD: ${{ inputs.max_usd }}
           DISABLE_AUTOUPDATER: '1'
         run: |
