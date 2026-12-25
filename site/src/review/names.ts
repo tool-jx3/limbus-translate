@@ -55,6 +55,7 @@ export const TODO_KINDS: { kind: string; title: string }[] = [
   { kind: 'needs_review', title: '翻譯失敗、暫用英文的單位' },
   { kind: 'frozen_changed', title: '凍結檔的 KR 有變' },
   { kind: 'frozen_fallback', title: '凍結檔的譯文破壞原文結構' },
+  { kind: 'reported_problem', title: '翻譯時回報的問題' },
   { kind: 'loop_error', title: '翻譯迴圈因錯誤中斷' },
   { kind: 'not_translated', title: '翻譯沒有執行' },
 ]

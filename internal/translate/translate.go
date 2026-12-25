@@ -171,6 +171,10 @@ type Result struct {
 	// run and as of the end.
 	PendingBefore int `json:"pending_before"`
 	PendingAfter  int `json:"pending_after"`
+	// Problems are what the translator reported with its task or environment
+	// during the runs, one item each (see ReadProblems). Run leaves it empty;
+	// the caller, who knows the file, fills it in.
+	Problems []string `json:"problems,omitempty"`
 	// RawTag and RulesCommit name the inputs the translation was made under.
 	// Run leaves them empty; the caller, who knows them, fills them in before
 	// the Result is stored, so that a build can tell whether it is of the same

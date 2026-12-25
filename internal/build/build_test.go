@@ -2235,6 +2235,26 @@ func TestReportShowsATranslationThatDidNotRun(t *testing.T) {
 	}
 }
 
+// What the translator reported goes from .meta/translate.json to the build
+// record, and only when that translation is of the same inputs.
+func TestBuildKeepsTheProblemsReported(t *testing.T) {
+	for _, tc := range []struct {
+		commit string
+		want   []string
+	}{{"abc1234", []string{"讀不到批次檔"}}, {"0000000", nil}} {
+		e := newEnv(t, map[string]string{"A.json": twoUnitsKR}, nil)
+		e.save(rec("A.json", "/dataList/0/content", "가", "甲"))
+		writeTranslation(t, e, translate.Result{
+			Stopped: translate.StopDone, Problems: []string{"讀不到批次檔"}, RawTag: testTag, RulesCommit: tc.commit,
+		})
+		e.run()
+		info, err := ReadInfo(e.opt.TWRoot)
+		if err != nil || !reflect.DeepEqual(info.Problems, tc.want) {
+			t.Errorf("rules %s: Problems = %q, %v, want %q", tc.commit, info.Problems, err, tc.want)
+		}
+	}
+}
+
 // A warning a person accepted (by the id of its KR and translation) is not
 // counted and not sampled; the same unit with another translation still is.
 func TestBuildAcceptedWarningNotCounted(t *testing.T) {

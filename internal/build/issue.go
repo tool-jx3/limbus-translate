@@ -60,6 +60,9 @@ const (
 	// KindTermNew is the provisional terms in force: what translators
 	// registered that no person decided yet.
 	KindTermNew = "term_new"
+	// KindReportedProblem is the problems the translator reported with its
+	// task or environment.
+	KindReportedProblem = "reported_problem"
 	// KindLoopError is the translation loop that stopped on an error.
 	KindLoopError = "loop_error"
 	// KindNotTranslated is the translation that was not run, with units
@@ -73,7 +76,7 @@ const (
 var ReviewKinds = []string{
 	KindNeedsReview, KindAdjustmentExpired, KindFrozenChanged, KindFrozenFallback,
 	KindNewSpeaker, KindFieldChange, KindNewFamily, KindNameDiffers, KindKeptRewritten, KindInconsistentNew,
-	KindTermNew, KindLoopError, KindNotTranslated,
+	KindTermNew, KindReportedProblem, KindLoopError, KindNotTranslated,
 }
 
 // ReviewSection is one kind of thing that needs a person: a heading, what to
@@ -96,7 +99,7 @@ type ReviewSection struct {
 // that ran out of attempts, the adjustments that expired, the frozen files
 // whose KR changed or whose translation broke the structure of KR, the
 // speakers and the files the rules do not know, the field rules that changed,
-// a translation that stopped on an error, and a translation that was not run
+// what the translator reported, a translation that stopped on an error, and a translation that was not run
 // while units wait for it. A kind with no case is left
 // out, so the list is empty (not nil) when nothing needs a person. sum is the
 // plan of this snapshot (nil when there is none) and pending the queue after
@@ -156,6 +159,12 @@ func ReviewItems(info Info, sum *plan.Summary, pending []store.PendingItem) []Re
 	add(KindTermNew, "暫定詞（還沒有人決定）",
 		"翻譯者登記、已在批次裡生效、還不在詞彙表的名稱；每一項是 KR 單獨成詞的單位數與其中用了暫定譯法的數量。全都用了、譯法也對：在 `glossary/terms.yaml` 加條目（`status: approved`）；有沒用的：看那些單位的上下文，同一個意思就加條目並用改寫檔或人工調整改那幾個，是一般用法就用條目的 `files`、`not_files` 限定範圍；不採用：把項目開頭的 ID 寫進 `rules/declined.yaml`（審核頁或 `lct accept`）。",
 		termNewItems(info.Report))
+	var problems []string
+	for _, p := range info.Problems {
+		problems = append(problems, reason(p))
+	}
+	add(KindReportedProblem, "翻譯時回報的問題",
+		"翻譯者遇到的任務或環境問題（批次檔、指令、規則檔有誤等），不是譯文的疑問。看是哪個批次、哪個指令：規則檔的問題在 `main` 修正；程式的問題修 `lct`；已不存在的就勾掉。過程見該次執行的 artifact `translate-log-…`。", problems)
 	if info.Stopped == translate.StopError {
 		add(KindLoopError, "翻譯迴圈因錯誤中斷",
 			"看 Actions 的執行紀錄；修正後重跑，還沒翻的單位仍在待譯清單裡。",

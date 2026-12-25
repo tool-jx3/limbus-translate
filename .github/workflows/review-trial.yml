@@ -1,0 +1,192 @@
+name: review-trial
+
+# A trial of reviewing an update in CI: the review-ci skill goes through what
+# the build left for a person (lct review), and what it changed in guides/,
+# glossary/, rules/ and docs/guides-evidence/ is pushed to a branch of its own,
+# review-trial/<raw tag>-<run>, with its report as the commit message. A person
+# starts it, reads the branch and compares it with the review they did; no pull
+# request is opened, no issue is changed, and nothing reaches main, raw or tw.
+# It reads main, raw and tw as they are when it starts, so it is run after an
+# update and before the review of that update is merged.
+on:
+  workflow_dispatch:
+    inputs:
+      max_usd:
+        description: 'Most US dollars the review may cost'
+        type: string
+        default: '5'
+
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    concurrency: { group: review-trial, cancel-in-progress: false }
+    permissions: { contents: write }
+    defaults:
+      run:
+        shell: bash
+    steps:
+      # The token of the checkout is not kept in .git/config: the review reads
+      # text that anyone can write (the game's, the translator's notes), and
+      # must not find a token there.
+      - name: Check out main with its history
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Fetch the raw and tw branches, add their worktrees
+        run: |
+          git fetch origin '+refs/heads/raw:refs/remotes/origin/raw' '+refs/heads/tw:refs/remotes/origin/tw'
+          git worktree add .work/raw raw
+          git worktree add .work/tw tw
+
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+
+      - name: Build lct
+        run: go build -o bin/lct ./cmd/lct
+
+      - name: Set the git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      # The run ends here, green, when nothing needs a person.
+      - name: Count what needs a person
+        id: items
+        env:
+          LCT_MODEL: ${{ vars.LCT_MODEL }}
+        run: |
+          review=$(bin/lct review --json)
+          count=$(jq -er '[.sections[].items | length] | add // 0' <<<"$review")
+          jq -r '.title, (.sections[] | "\(.kind): \(.items | length)")' <<<"$review"
+          raw_tag=$(jq -er .tag .work/raw/meta/source.json)
+          {
+            echo "count=$count"
+            echo "raw_tag=$raw_tag"
+          } >> "$GITHUB_OUTPUT"
+          if [ "$count" -eq 0 ]; then
+            echo '這次建置沒有需要人處理的項目，不試跑。' | tee -a "$GITHUB_STEP_SUMMARY"
+          elif [ -z "$LCT_MODEL" ]; then
+            echo '::error::the variable LCT_MODEL is not set: there is no model to review with'
+            exit 1
+          fi
+
+      # In a step of its own, as in pipeline.yml: npm runs install scripts, and
+      # the API key must not be in their environment.
+      - name: Install the claude CLI
+        if: steps.items.outputs.count != '0'
+        run: npm install -g @anthropic-ai/claude-code@2.1.316
+
+      # Only this step has the API key, and it has no GitHub token. The tools
+      # are the allowed-tools of the skill (the contract test compares the two),
+      # and the folder of git is closed. A review that stops half way (its
+      # turns, its budget, an error) leaves what it wrote: the next step
+      # publishes that and says the review did not finish.
+      - name: Review what needs a person
+        id: review
+        if: steps.items.outputs.count != '0'
+        timeout-minutes: 60
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LCT_MODEL: ${{ vars.LCT_MODEL }}
+          LCT_EFFORT: ${{ vars.LCT_EFFORT || 'high' }}
+          MAX_USD: ${{ inputs.max_usd }}
+          DISABLE_AUTOUPDATER: '1'
+        run: |
+          mkdir -p work/review-ci out/review-log
+          status=0
+          claude -p "/review-ci" --output-format stream-json --verbose \
+            --model "$LCT_MODEL" --effort "$LCT_EFFORT" --max-turns 150 --max-budget-usd "$MAX_USD" \
+            --allowedTools "Bash(bin/lct review*),Bash(bin/lct search *),Bash(bin/lct adjust add *),Bash(bin/lct adjust tidy*),Bash(bin/lct requeue --to-file *),Bash(bin/lct fields learn*),Bash(bin/lct rules lint*),Read(./**),Edit(./guides/**),Edit(./docs/guides-evidence/**),Edit(./glossary/**),Edit(./rules/**),Edit(./work/**)" \
+            --disallowedTools "Read(./.git/**)" \
+            > out/review-log/stream.jsonl 2> out/review-log/stderr.txt || status=$?
+          if [ "$status" -ne 0 ]; then
+            echo "::warning::the review ended with exit code $status"
+            tail -n 20 out/review-log/stderr.txt
+          fi
+
+      # The report is the message of the commit, so that a person reads the
+      # review and its changes in one place, also when nothing was changed. lct
+      # plan and lct build then apply the changes to the tw worktree of this
+      # runner, which is not pushed, to say what they would do and which items
+      # would be left. A token in what the model wrote stops the push: the
+      # branch is public.
+      - name: Publish the review on a branch of its own
+        if: always() && steps.review.outcome != 'skipped' && steps.review.outcome != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RAW_TAG: ${{ steps.items.outputs.raw_tag }}
+        run: |
+          mkdir -p work/review-ci
+          body=work/review-ci/body.md
+          outcome=$(head -n 1 work/review-ci/outcome.txt 2>/dev/null | tr -d '\r' | cut -c1-300) || outcome=
+          branch="review-trial/$RAW_TAG-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          message=work/review-ci/message.md
+          run_facts=$(jq -rR 'fromjson? | select(.type == "result") | "結束方式 \(.subtype)、\(.num_turns) 個回合、\((.duration_ms // 0) / 60000 | floor) 分鐘、US$\((.total_cost_usd // 0) * 100 | round / 100)、被權限擋下 \(.permission_denials // [] | length) 次"' out/review-log/stream.jsonl | tail -n 1) || run_facts=
+          {
+            echo "審核試跑：$RAW_TAG"
+            echo
+            if [ "$outcome" != done ]; then
+              echo "**這次審核沒有完成**：${outcome:-沒有留下結果檔，中途中斷}"
+              echo
+            fi
+            if [ -s "$body" ]; then cat "$body"; else echo '（沒有寫說明。）'; fi
+            echo
+            echo "## 執行資料"
+            echo
+            echo "- ${run_facts:-沒有結果訊息，見 artifact 的 stderr.txt}"
+          } > "$message"
+
+          git switch --quiet -c "$branch"
+          git add guides glossary rules docs/guides-evidence
+          if { cat "$message"; git diff --cached; } | grep -qiE 'sk-ant-|gh[pousr]_[A-Za-z0-9]{20}|github_pat_|x-access-token'; then
+            echo '::error::the review wrote something that looks like a token: nothing is pushed'
+            exit 1
+          fi
+          # Nothing else may have changed; what did is not published.
+          if ! git diff --quiet; then
+            echo "::warning::files outside the rules were changed and are left out: $(git diff --name-only | tr '\n' ' ')"
+          fi
+          git commit --quiet --allow-empty --cleanup=whitespace -F "$message"
+          git show --stat --format= HEAD
+
+          # Each check says what it found and stops nothing.
+          {
+            if lint=$(bin/lct rules lint 2>&1); then echo '- `lct rules lint`：通過'; else echo "- \`lct rules lint\`：沒通過：$(tail -n 3 <<<"$lint" | tr '\n' ' ')"; fi
+            if plan=$(bin/lct plan --json) && bin/lct build --json > /dev/null; then
+              jq -r '"- 套用後要重翻的單位：\(.pending)", (.requeue_applied[], .rewrite_applied[] | "- 套用 `\(.id)`：\(.units) 個單位")' <<<"$plan"
+              left=$(bin/lct review --json | jq -r '[.sections[] | "`\(.kind)` \(.items | length) 項"] | join("、")')
+              echo "- 套用後還會列出的項目：${left:-沒有}"
+            else
+              echo '- `lct plan`、`lct build` 失敗，看不出套用後的結果，見執行紀錄'
+            fi
+          } >> "$message"
+          git commit --quiet --amend --allow-empty --cleanup=whitespace -F "$message"
+
+          gh auth setup-git
+          git push origin "HEAD:refs/heads/$branch"
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$(git rev-parse HEAD)"
+          echo "review: $url"
+          {
+            echo "試跑結果與修改：<$url>"
+            echo
+            cat "$message"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # What the review did, as the translation log is kept.
+      - name: Upload the review log
+        if: always() && steps.review.outcome != 'skipped' && steps.review.outcome != ''
+        continue-on-error: true
+        timeout-minutes: 10
+        uses: actions/upload-artifact@v7
+        with:
+          name: review-log-${{ steps.items.outputs.raw_tag }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            out/review-log/
+            work/review-ci/
+          retention-days: 90
+          if-no-files-found: warn

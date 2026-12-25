@@ -192,7 +192,7 @@ type TodoSection struct {
 // others have a rule suggestion.
 var todoKinds = []string{
 	build.KindNeedsReview, build.KindFrozenChanged, build.KindFrozenFallback,
-	build.KindLoopError, build.KindNotTranslated,
+	build.KindReportedProblem, build.KindLoopError, build.KindNotTranslated,
 }
 
 // placedUnit is a unit of a file that has a record, kept to place notes.

@@ -150,6 +150,13 @@ func runTranslate(ctx *cli.Context, args []string) error {
 	if *pushEachRun {
 		afterRun = keepProgress(env, filepath.Join(ctx.Root, filepath.FromSlash(ctx.Config.Worktrees.TW)), progressSubject+" "+env.RawTag)
 	}
+	// What an earlier translation reported is not of this one: only what the
+	// runs add to the file is recorded.
+	problemsPath := filepath.Join(ctx.Root, filepath.FromSlash(problemsFile))
+	oldProblems, err := translate.ReadProblems(problemsPath, nil)
+	if err != nil {
+		return err
+	}
 	res, err := translate.Run(translate.Options{
 		Root:       ctx.Root,
 		Claude:     *claude,
@@ -174,6 +181,10 @@ func runTranslate(ctx *cli.Context, args []string) error {
 	}
 	fmt.Fprintln(os.Stderr, watch.summary())
 	res.RawTag, res.RulesCommit = env.RawTag, commit
+	// The paid work is stored whatever became of the file.
+	if res.Problems, err = translate.ReadProblems(problemsPath, oldProblems); err != nil {
+		fmt.Fprintf(os.Stderr, "lct: warning: reading the problems the translator reported: %v\n", err)
+	}
 	// result.json first, so that it exists when storing the result fails.
 	if *logDir != "" {
 		resultLog := filepath.Join(*logDir, "result.json")

@@ -37,6 +37,10 @@ const batchDir = "work/batches"
 // run once the batch it has is submitted (see translate.Options.SoftTurns).
 const batchStopFile = batchDir + "/.stop"
 
+// problemsFile is where the translator reports problems with its task or
+// environment (the translate-pending skill); lct translate records them.
+const problemsFile = "work/problems.md"
+
 func init() {
 	cli.Register(cli.Command{
 		Name:  "batch next",

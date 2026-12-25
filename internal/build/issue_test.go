@@ -319,9 +319,9 @@ func TestReviewItemsMatchTheIssue(t *testing.T) {
 	}
 	// ReviewKinds, which the contract of the review skill reads, lists every
 	// kind in this order, name_differs, kept_rewritten, inconsistent_new and
-	// term_new (which this build has none of) before loop_error,
+	// term_new and reported_problem (which this build has none of) before loop_error,
 	// not_translated last.
-	if want := append(slices.Clone(wantKinds[:7]), "name_differs", "kept_rewritten", "inconsistent_new", "term_new", "loop_error", "not_translated"); !slices.Equal(ReviewKinds, want) {
+	if want := append(slices.Clone(wantKinds[:7]), "name_differs", "kept_rewritten", "inconsistent_new", "term_new", "reported_problem", "loop_error", "not_translated"); !slices.Equal(ReviewKinds, want) {
 		t.Errorf("ReviewKinds = %q, want %q", ReviewKinds, want)
 	}
 
@@ -605,7 +605,7 @@ func sectionOfKind(secs []ReviewSection, kind string) *ReviewSection {
 
 func TestReviewKindsOrder(t *testing.T) {
 	want := []string{"needs_review", "adjustment_expired", "frozen_changed", "frozen_fallback", "new_speaker",
-		"field_change", "new_family", "name_differs", "kept_rewritten", "inconsistent_new", "term_new", "loop_error", "not_translated"}
+		"field_change", "new_family", "name_differs", "kept_rewritten", "inconsistent_new", "term_new", "reported_problem", "loop_error", "not_translated"}
 	if !slices.Equal(ReviewKinds, want) {
 		t.Errorf("ReviewKinds = %v, want %v", ReviewKinds, want)
 	}
@@ -803,5 +803,26 @@ func TestReviewIssueTermNew(t *testing.T) {
 		if s.Kind == KindTermNew {
 			t.Errorf("a term_new section with no provisional term: %+v", s)
 		}
+	}
+}
+
+// Each problem the translator reported is an item of its own, in a code span:
+// it is text a model wrote.
+func TestReviewIssueReportedProblems(t *testing.T) {
+	info := issueInfo()
+	info.Problems = []string{"批次 b1：讀不到 `x.json`", "指引指向不存在的檔案 @someone"}
+	sec := sectionOfKind(ReviewItems(info, nil, nil), KindReportedProblem)
+	if sec == nil {
+		t.Fatal("no reported_problem section")
+	}
+	if want := []string{reason(info.Problems[0]), reason(info.Problems[1])}; !slices.Equal(sec.Items, want) {
+		t.Errorf("items = %q, want %q", sec.Items, want)
+	}
+	if sec.Keys != nil {
+		t.Errorf("Keys = %v, want none", sec.Keys)
+	}
+	info.Problems = nil
+	if sec := sectionOfKind(ReviewItems(info, nil, nil), KindReportedProblem); sec != nil {
+		t.Errorf("a translation without problems has the section %+v", sec)
 	}
 }
