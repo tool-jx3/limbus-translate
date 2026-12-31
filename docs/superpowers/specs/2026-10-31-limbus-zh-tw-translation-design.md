@@ -543,7 +543,7 @@ LimbusCompany_Data/
 | `lct validate` | §10 |
 | `lct build` | 合併、驗證、打包、寫報表 |
 | `lct publish [--check]` | commit `tw`、備妥 Release（tag、說明、zip；語言包與最新的 Release 不同才需要建立）；`--check` 只讀 `tw` 的 git 狀態，回報目前的 `tw` 是否需要 Release、與哪個 tag 相同，不 commit |
-| `lct search` | 依 key、文字、說話者、檔名找單位 |
+| `lct search` | 依 key、文字、說話者、檔名找單位；`--full` 另列對齊的 JP、EN 與譯者的 note |
 | `lct adjust add` | 新增人工調整 |
 | `lct requeue` | 指定範圍送回待譯清單；`--to-file` 只寫 `rules/requeue/` 的要求檔，不動狀態（§11.1） |
 | `lct adjust tidy` | 調整檔跟上目前 snapshot 的 plan：key 已移動的改成新 key，單位已重翻的過期調整刪除（§11.1） |

@@ -22,6 +22,7 @@ var reviewCISays = append([]skillSays{
 	{"## 需要人決定", "what it is not sure of has no place in the report"},
 	{"要改掉既有的譯名", "a change of an existing name is not left to a person"},
 	{"rules/declined.yaml", "an item that is right as it is is not recorded"},
+	{"bin/lct search --json --full --key K", "the JP and EN of a unit are not looked up: search leaves them out without --full"},
 	{"work/review-ci/body.md", "the report the workflow publishes is not written"},
 	{"work/review-ci/outcome.txt", "the workflow cannot tell a review that ended from one that stopped half way"},
 	{"`failed: <原因>`", "a review that failed has no way to say so"},

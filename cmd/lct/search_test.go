@@ -9,6 +9,7 @@ import (
 	"testing"
 
 	"github.com/tool-jx3/limbus-translate/internal/store"
+	"github.com/tool-jx3/limbus-translate/internal/units"
 )
 
 // The KR files of searchRepo, and the units they hold:
@@ -328,6 +329,57 @@ func TestSearchOutput(t *testing.T) {
 	}
 	if _, stdout, _ = lct(t, "search", "--text", "no such text anywhere"); !strings.Contains(stdout, "no units") {
 		t.Errorf("text output of an empty result = %q, want it to say there are no units", stdout)
+	}
+}
+
+// --full adds what the reviewers need to judge a translation: the official JP
+// and EN of the unit, aligned by content and not by place, and the note the
+// translator left on the current KR text.
+func TestSearchFull(t *testing.T) {
+	root := searchRepo(t)
+	rawWT := filepath.Join(root, ".work", "raw")
+	// EN has a line more, so that the unit's place in the file is another.
+	writeTestFile(t, rawWT, "en/StoryData/EN_S1001.json", `{"dataList":[
+ {"id":1,"model":"홍루","content":"Hello, Manager"},
+ {"id":2,"model":"단테","content":"<Tick>"},
+ {"id":3,"model":"파우스트","content":"You are here, Manager"},
+ {"id":4,"model":"홍루","content":"The tea\nis cold"}
+]}`)
+	writeTestFile(t, rawWT, "jp/StoryData/JP_S1001.json", strings.NewReplacer(
+		"매니저님, 안녕하세요", "管理人様、こんにちは", "매니저, 왔나", "管理人、来たか", "차가 식었네요", "お茶が冷めましたね").Replace(searchS1001))
+	st := store.Open(filepath.Join(root, ".work", "tw"))
+	note := func(kr, text string) store.Note {
+		return store.Note{Key: searchKeyS1001c, Batch: "b", KRSha: units.KRSha(kr), Model: "m", Note: text}
+	}
+	if _, err := st.AppendNotes([]store.Note{note("옛 글", "an old note"), note("차가 식었네요", "the new note")}); err != nil {
+		t.Fatal(err)
+	}
+
+	args := []string{"search", "--key", searchKeyS1001c, "--key", searchKeyS1002}
+	plain := []searchHit{
+		{Key: searchKeyS1001c, Field: "content", Speaker: "honglu", KR: "차가 식었네요", ZH: "茶涼了呢", Origin: "claude"},
+		{Key: searchKeyS1002, Field: "content", Speaker: "honglu", KR: "괜찮으세요?", ZH: "您還好嗎", Origin: "claude"},
+	}
+	var hits []searchHit
+	mustLct(t, &hits, args...)
+	if !slices.Equal(hits, plain) {
+		t.Errorf("without --full = %+v, want %+v", hits, plain)
+	}
+
+	// The second file has no JP or EN: its unit stays as it is.
+	full := slices.Clone(plain)
+	full[0].JP, full[0].EN, full[0].Note = "お茶が冷めましたね", "The tea\nis cold", "the new note"
+	hits = nil
+	mustLct(t, &hits, append(args, "--full")...)
+	if !slices.Equal(hits, full) {
+		t.Errorf("with --full = %+v, want %+v", hits, full)
+	}
+
+	_, stdout, _ := lct(t, append(args, "--full")...)
+	for _, line := range []string{"  jp: お茶が冷めましたね\n", `  en: The tea\nis cold` + "\n", "  note: the new note\n"} {
+		if strings.Count(stdout, line) != 1 {
+			t.Errorf("text output has %d of %q, want one:\n%s", strings.Count(stdout, line), line, stdout)
+		}
 	}
 }
 

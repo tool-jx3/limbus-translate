@@ -5,6 +5,7 @@ disable-model-invocation: true
 allowed-tools:
   - Bash(bin/lct review*)
   - Bash(bin/lct search *)
+  - Bash(bin/lct glossary evidence*)
   - Bash(bin/lct adjust add *)
   - Bash(bin/lct adjust tidy*)
   - Bash(bin/lct requeue --to-file *)
@@ -48,9 +49,9 @@ allowed-tools:
 ## 流程
 
 1. 執行 `bin/lct review --json`，結果 `{title, sections: [{kind, title, hint, items}]}`。`items` 的 key 包在反引號裡，去掉反引號原樣使用（key 含 `|`）。`sections` 是空的：直接做第 4 步，說明寫「沒有需要處理的項目」。exit 1 或 2：把訊息寫成第 4 步的 `failed:`，結束
-2. 依 `kind` 處理每一項，用 `bin/lct search --json --key K` 看 KR、JP、EN、譯文與 note。每項處理完就記下 ID 或 key、改了什麼、理由：
+2. 依 `kind` 處理每一項，用 `bin/lct search --json --full --key K` 看 KR、JP、EN、譯文與 note（JP、EN、note 要加 `--full` 才有；結果沒有那個鍵，表示沒有對應的文字）。每項處理完就記下 ID 或 key、改了什麼、理由：
    - `name_differs`：item 開頭是建議的 ID（`name/<kr>` 或 `term-new/<kr>`）。要統一：在 `glossary/terms.yaml` 加條目，`zh` 用既有譯名（格式見 `glossary/README.md`），並寫 `rules/rewrite/<日期>-<主題>.yaml`（`reason`、`files`、`origins: [claude]`、`pattern`、`replace`、`kr_pattern`，格式照該目錄既有的檔），只命中寫法不同的這次新譯單位。要保留：在 `rules/declined.yaml` 加一筆 `id`（雙引號包起來）、`reason`、`date`
-   - `term_new`：item 有暫定譯法、KR 單獨成詞的單位數與用了暫定譯法的數量。全都用了且譯法對：在 `glossary/terms.yaml` 加條目（`status: approved`，`notes` 寫日期與「N/N 個單位寫……」）。有沒用的：逐一看，同一個意思就加條目並用改寫檔改那幾個；是一般用法就用條目的 `files`、`not_files` 限定範圍。沒列全的單位用 `bin/lct search --json --text RE` 找
+   - `term_new`：item 有暫定譯法、KR 單獨成詞的單位數與用了暫定譯法的數量。全都用了且譯法對：在 `glossary/terms.yaml` 加條目（`status: approved`，`notes` 寫日期與「N/N 個單位寫……」）。有沒用的：逐一看，同一個意思就加條目並用改寫檔改那幾個；是一般用法就用條目的 `files`、`not_files` 限定範圍。沒列全的單位用 `bin/lct search --json --text RE` 找。條目寫好後用 `bin/lct glossary evidence --json --kr KR` 看官方 JP、EN 的名稱
    - `inconsistent_new`：同一段 KR 有不同譯法。KR 常比 JP、EN 籠統，先看 JP、EN 與上下文：三種原文都相同就統一成既有的寫法（改寫檔或 `bin/lct requeue --to-file TOPIC --json --reason R --key K …`），依原文本來就該不同就寫進 `rules/declined.yaml`
    - `kept_rewritten`：KR 沒變的行也被改寫。逐行的舊譯與新譯在 `.work/tw/.meta/reports/<raw tag>.md`。改得對（修正漏譯、照既有譯名統一）：不寫檔，在說明寫「已看過，不必改」與理由。把對的改壞了：用 `bin/lct adjust add --json --key K --zh Z --reason R --rule PATH --topic T` 寫回舊的寫法
    - `needs_review`：3 次沒通過驗證，暫用英文。先讀 `prompts/translate.md` 與適用的指引，再用 `bin/lct adjust add` 寫入譯文；exit 1 且有 `issues` 就依它修改，最多重試兩次，仍不過就列進需要人決定。原因是規則有誤也列進去

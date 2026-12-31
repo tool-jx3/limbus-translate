@@ -184,6 +184,7 @@ var reviewTools = []string{
 var reviewCITools = []string{
 	"Bash(bin/lct review*)",
 	"Bash(bin/lct search *)",
+	"Bash(bin/lct glossary evidence*)",
 	"Bash(bin/lct adjust add *)",
 	"Bash(bin/lct adjust tidy*)",
 	"Bash(bin/lct requeue --to-file *)",

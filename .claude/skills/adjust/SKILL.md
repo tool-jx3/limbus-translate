@@ -34,7 +34,7 @@ allowed-tools:
 0. 執行 `go build -o bin/lct ./cmd/lct`。每次開始都執行；失敗就停止並回報。`bin/lct search` 與 `bin/lct adjust add` 讀 `.work/raw`（原文快照）與 `.work/tw`（現行譯文）兩個 worktree；指令說沒有快照或找不到時，停止並請人先在終端機建立（`git fetch origin raw tw`，再 `git worktree add .work/raw raw` 與 `git worktree add .work/tw tw`），不由這個 skill 代做
 1. 請人描述要改的內容：哪一句、哪個角色的哪種說法、哪個詞，以及為什麼。範圍或理由不清楚就追問，不猜
 2. 找出受影響的單位：
-   - 執行 `bin/lct search --json …`。條件全部成立的單位才會列出：`--key K`（可重複）、`--text RE`（Go 正規表示式，比對原文或現行譯文）、`--speaker S`（角色 id，例如 `honglu`；指引沒收錄的說話者是 KR 的 model 原字串）、`--file GLOB`（可重複，例如 `StoryData/S1*`）、`--origin O`（可重複）、`--limit N`（預設 200）
+   - 執行 `bin/lct search --json …`。條件全部成立的單位才會列出：`--key K`（可重複）、`--text RE`（Go 正規表示式，比對原文或現行譯文）、`--speaker S`（角色 id，例如 `honglu`；指引沒收錄的說話者是 KR 的 model 原字串）、`--file GLOB`（可重複，例如 `StoryData/S1*`）、`--origin O`（可重複）、`--limit N`（預設 200）；加 `--full` 另有 JP、EN 與譯者的 note
    - 結果是 `[{key, field, speaker, kr, zh, origin}]`。沒有 `--origin` 時不列 `copy`（識別碼與各語言都相同的文字）；`zh` 與 `origin` 是空的，表示還沒有譯文
    - 結果是空的：放寬條件再找一次；筆數等於 `--limit` 時可能被截斷，縮小條件或加大 `--limit`
    - exit 1：條件有誤（正規表示式、樣式、origin、key），照錯誤訊息修正；exit 2：停止並回報
