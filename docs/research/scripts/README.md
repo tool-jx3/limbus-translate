@@ -42,3 +42,7 @@ python3 -I examples.py DATA      # 挑選角色例句
 bin/lct site --out site/public/data
 python3 -I docs/research/scripts/family_guides.py site/public/data
 ```
+
+## 劇情舊譯的比對
+
+`story_check.py` 不吃 `DATA`：它讀 `lct search --json --full` 的輸出，讓模型逐句比對劇情舊譯與 KR，由 `.github/workflows/story-check.yml` 手動執行，會花 API 費用。加 `--dry-run` 只寫出每批的輸入。用法見檔頭。

@@ -1597,7 +1597,7 @@ const (
 )
 
 // workflowNames are the workflows this repo must have.
-var workflowNames = []string{"ci.yml", "pages.yml", "pipeline.yml", "rebuild.yml", "review-trial.yml", "rules-proposal.yml", "update.yml"}
+var workflowNames = []string{"ci.yml", "pages.yml", "pipeline.yml", "rebuild.yml", "review-trial.yml", "rules-proposal.yml", "story-check.yml", "update.yml"}
 
 var (
 	// workflowActions are the only actions a workflow may use, pinned to the
