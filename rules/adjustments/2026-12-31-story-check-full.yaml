@@ -9493,7 +9493,7 @@
 - key: StoryData/S828B.json|/dataList/31/content
   raw: raw-20261231
   kr_sha: 81fcbb8279905fc79ce19ac0405df829f3e1c5e8b28bdb9b40d735596681c076
-  zh: 懂．自．懂，區區士兵的你也搞不清自己的地位。就算有一百條舌頭也不夠用。
+  zh: 外．行．人，區區士兵的你也搞不清自己的地位。就算有一百條舌頭也不夠用。
   reason: 比對 KR 找出的舊譯錯誤：KR 的「백 가닥」是一百條舌頭，譯文寫成「數百條」
   rule: one-off
 - key: StoryData/S828B.json|/dataList/36/content
