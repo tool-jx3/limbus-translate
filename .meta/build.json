@@ -1,22 +1,25 @@
 {
-  "raw_tag": "raw-20261224",
-  "raw_token": "l20261224_Ei_dVMnlTAOOSyMNFY8q",
-  "rules_commit": "e88d17b0320e0d4ebd106429003b829ebaa73d95",
-  "built_at": "2026-12-24T04:58:10Z",
+  "raw_tag": "raw-20261231",
+  "raw_token": "l20261231_y2ARPX1Ea7VxunTJnILX",
+  "rules_commit": "9bac83dcb7b47772922e175cdaaaa4d697e0cdb2",
+  "built_at": "2026-12-25T08:41:32Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
     "paratranz": "user-unknown-0711/ParatranzUploader@1793285016"
   },
-  "notes_seen": 1435,
+  "model": "claude-opus-5-6",
+  "cost_usd": 0.6164994000000001,
+  "stopped": "done",
+  "notes_seen": 1440,
   "zips": {
-    "zh-TW_complete_raw-20261224.zip": "e187065438aab7937947088b486c0e47e89b8020e592716bf8a848dc38e13c37",
-    "zh-TW_text_raw-20261224.zip": "c6072458ba6d5ec3879eaf08611b17e918083ec70c21dde8ea5526a43413944c"
+    "zh-TW_complete_raw-20261231.zip": "43b43fdd7ae8c0480c349889d9cef24388411fe6152afef4066421fb00c0d275",
+    "zh-TW_text_raw-20261231.zip": "df86bdc42e3d590e0661bedace123bce83034de8614048a032c96d8787101df6"
   },
   "report": {
     "origins": {
-      "claude": 24229,
-      "copy": 94959,
+      "claude": 24248,
+      "copy": 94977,
       "human": 525,
       "paratranz": 164146
     },
@@ -186,10 +189,7 @@
         "AbEvents.json|/dataList/0/behaveDesc"
       ]
     },
-    "new_warnings": {
-      "cross-group": 1,
-      "term-missing": 1
-    },
+    "new_warnings": {},
     "inconsistent": [
       {
         "family": "enemy",
@@ -567,11 +567,47 @@
         "units": 9
       }
     ],
-    "notes": [],
-    "new_translated": 778,
+    "notes": [
+      {
+        "key": "AbnormalityGuideBookUI.json|/dataList/1/content",
+        "batch": "20261231T031646-ef33bc72",
+        "kr_sha": "f8152b235035198a49b4c419b309a16cb41263ab1292e6cefeaa2debac2abd26",
+        "model": "claude-opus-5-6",
+        "note": "일련번호：依既有譯文（劇情 E054X、StageNode91）寫「編號」，指異想體的分類編號（如 O-01-73）"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/404/content",
+        "batch": "20261231T031646-ef33bc72",
+        "kr_sha": "c8498e1058493e25a5e05e77c97fc81758ab138e4ad42fedf4d35babd72a4144",
+        "model": "claude-opus-5-6",
+        "note": "介面檔裡的戰鬥效果說明，括號依 base.md「括號依文本類型」用半形。KR 括號內省略主詞，JP 明寫是罪人，EN 寫 this unit；譯文同 KR 省略"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1193/content",
+        "batch": "20261231T031646-ef33bc72",
+        "kr_sha": "fe31c1901a781ffcddf9cac4f426878f0318b9aca1ffacaa977b7c88fc2b2845",
+        "model": "claude-opus-5-6",
+        "note": "정책：比照同檔「방어 정책」→「防禦方針」"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1194/content",
+        "batch": "20261231T031646-ef33bc72",
+        "kr_sha": "50db30bb25a6c83fdc3e2ec6292437eccb0ee310c261ea6c672a45067852e2af",
+        "model": "claude-opus-5-6",
+        "note": "新功能用語：자동 사용 → 自動使用"
+      },
+      {
+        "key": "LimtochessUI.json|/dataList/1197/content",
+        "batch": "20261231T031646-ef33bc72",
+        "kr_sha": "95d09476cfb135573eb1833cce0ebbd134f91fe4d0a9c191eccaa9de30bcd9d4",
+        "model": "claude-opus-5-6",
+        "note": "新功能用語：수동 사용 → 手動使用，與「自動使用」成對"
+      }
+    ],
+    "new_translated": 22,
     "shown": {
-      "claude": 24229,
-      "copy": 94959,
+      "claude": 24248,
+      "copy": 94977,
       "human": 525,
       "paratranz": 164146
     },
@@ -675,354 +711,58 @@
     "misaligned_files": 19,
     "name_diffs": [],
     "term_diffs": [],
-    "provisional_terms": [],
+    "provisional_terms": [
+      {
+        "kr": "수동 사용",
+        "zh": "手動使用",
+        "key": "LimtochessUI.json|/dataList/1197/content",
+        "raw_tag": "raw-20261231",
+        "units": 2,
+        "with": 2,
+        "without": []
+      },
+      {
+        "kr": "자동 사용",
+        "zh": "自動使用",
+        "key": "LimtochessUI.json|/dataList/1194/content",
+        "raw_tag": "raw-20261231",
+        "units": 6,
+        "with": 6,
+        "without": []
+      }
+    ],
     "kept_rewrites": [],
     "retranslated": [
       {
-        "key": "BattleKeywords.json|/dataList/352/desc",
+        "key": "LimtochessUI.json|/dataList/126/content",
         "hunks": [
           {
-            "old_kr": "· 첫 코인은 반드시 메인 공격 대상에게 적중함",
-            "new_kr": "· 첫 코인은 반드시 메인 공격 대상을 공격함",
-            "old_zh": "．第一枚硬幣必定擊中主要攻擊目標",
-            "new_zh": "．第一枚硬幣必定攻擊主要攻擊目標"
+            "old_kr": "※ 인격 동기화 필요 조각 (동기화 1/2/3단계) : 2/3/3개",
+            "new_kr": "※ 인격 동기화에 필요한 조각 수는 인격 코스트에 따라 다릅니다.",
+            "old_zh": "※ 人格同步所需碎片（同步1/2/3階段）：2/3/3個",
+            "new_zh": "※ 人格同步所需的碎片數量依人格經費而異。"
           }
         ]
       },
       {
-        "key": "BossRaidUI-2.json|/dataList/0/content",
+        "key": "LimtochessUI.json|/dataList/268/content",
         "hunks": [
           {
-            "old_kr": "<color=#f8c200>[익은 렌즈]</color>을 지불하여 다양한 보상을 얻을 수 있습니다.",
-            "new_kr": "<color=#f8c200>[익은 렌즈]</color>를 지불하여 다양한 보상을 얻을 수 있습니다.",
-            "old_zh": "可透過支付<color=#f8c200>[燒灼的鏡片]</color>來獲得各種獎勵。",
-            "new_zh": "可透過支付<color=#f8c200>[燒灼的鏡片]</color>來獲得各種獎勵。"
+            "old_kr": "※ 필요 범용 조각 (동기화 1/2/3단계) : 4/6/6개",
+            "new_kr": "※ 필요한 범용 조각 수는 인격 코스트에 따라 다릅니다.",
+            "old_zh": "※ 所需通用碎片（同步1/2/3階）：4/6/6個",
+            "new_zh": "※ 所需的通用碎片數量依人格經費而異。"
           }
         ]
       },
       {
-        "key": "EGOgift_MirrorDungeon_7.json|/dataList/33/desc",
+        "key": "LimtochessUI.json|/dataList/404/content",
         "hunks": [
           {
-            "old_kr": "아군이 사용하는 스킬의 코인 위력 +(8/ 코인 수) (더하기 코인 적용), 최종 위력 +(8 / 코인 수) (빼기 코인 적용) (최소 증가 값 1, 소수점 <noparse>버림</noparse>, E.G.O 스킬 포함)\n",
-            "new_kr": "",
-            "old_zh": "全體友方單位加算硬幣技能的硬幣威力+(8÷硬幣數)、減算硬幣技能的最終威力+(8÷硬幣數)(最少+1，無條件<noparse>捨去</noparse>；包括E.G.O技能)\n",
-            "new_zh": ""
-          }
-        ]
-      },
-      {
-        "key": "EGOgift_MirrorDungeon_7.json|/dataList/34/desc",
-        "hunks": [
-          {
-            "old_kr": "아군이 사용하는 스킬의 코인 위력 +(8/ 코인 수) (더하기 코인 적용), 최종 위력 +(8 / 코인 수) (빼기 코인 적용) (최소 증가 값 1, 소수점 <noparse>버림</noparse>, E.G.O 스킬 포함)\n",
-            "new_kr": "",
-            "old_zh": "全體友方單位加算硬幣技能的硬幣威力+(8÷硬幣數)、減算硬幣技能的最終威力+(8÷硬幣數)(最少+1，無條件<noparse>捨去</noparse>；包括E.G.O技能)\n",
-            "new_zh": ""
-          }
-        ]
-      },
-      {
-        "key": "EGOgift_MirrorDungeon_7.json|/dataList/34/simpleDesc/0/simpleDesc",
-        "hunks": [
-          {
-            "old_kr": "대상의 침잠과 자신의 호흡의 합에 비례하여 합 위력 증가",
-            "new_kr": "대상의 [Sinking]과 자신의 [Breath]의 합에 비례하여 합 위력이 증가",
-            "old_zh": "根據目標的沉淪 強度與自身的呼吸法 強度之和相應增加拚點威力",
-            "new_zh": "根據目標的 [Sinking] 強度與自身的 [Breath] 強度之和相應增加拚點威力"
-          }
-        ]
-      },
-      {
-        "key": "EGOgift_MirrorDungeon_7.json|/dataList/34/simpleDesc/2/simpleDesc",
-        "hunks": [
-          {
-            "old_kr": "지령 대상을 보유한 적에게 가하는 피해량 +50%",
-            "new_kr": "[IndexPrescriptTargetToEnemy]을 보유한 적에게 가하는 피해량 +50%",
-            "old_zh": "使自身對指令對象造成的傷害+50%",
-            "new_zh": "使自身對帶有 [IndexPrescriptTargetToEnemy] 的敵方單位造成的傷害+50%"
-          }
-        ]
-      },
-      {
-        "key": "EGOgift_MirrorDungeon_7.json|/dataList/35/desc",
-        "hunks": [
-          {
-            "old_kr": "아군이 사용하는 스킬의 코인 위력 +(8/ 코인 수) (더하기 코인 적용), 최종 위력 +(8 / 코인 수) (빼기 코인 적용) (최소 증가 값 1, 소수점 <noparse>버림</noparse>, E.G.O 스킬 포함)\n",
-            "new_kr": "",
-            "old_zh": "全體友方單位加算硬幣技能的硬幣威力+(8/硬幣數)、減算硬幣技能的最終威力+(8/硬幣數)(最少+1，無條件<noparse>捨去</noparse>；包括E.G.O技能)\n",
-            "new_zh": ""
-          }
-        ]
-      },
-      {
-        "key": "EGOgift_MirrorDungeon_7.json|/dataList/36/desc",
-        "hunks": [
-          {
-            "old_kr": "아군이 사용하는 스킬의 코인 위력 +(8/ 코인 수) (더하기 코인 적용), 최종 위력 +(8 / 코인 수) (빼기 코인 적용) (최소 증가 값 1, 소수점 <noparse>버림</noparse>, E.G.O 스킬 포함)\n",
-            "new_kr": "",
-            "old_zh": "全體友方單位加算硬幣技能的硬幣威力+(8÷硬幣數)、減算硬幣技能的最終威力+(8÷硬幣數)(最少+1，無條件<noparse>捨去</noparse>；包括E.G.O技能)\n",
-            "new_zh": ""
-          }
-        ]
-      },
-      {
-        "key": "Passives-BossRaid.json|/dataList/34/desc",
-        "hunks": [
-          {
-            "old_kr": "해당 턴 종료시 <color=#ff6000><mark color=#ff000040><b><u>지정한 흑수 - 사가 사망한 상태면</color></mark></b></u>, 취수야객이 [DrunkTeacher]을 1 얻음\n- 턴 시작시 자신의 [DrunkTeacher] 수치만큼 [DrunkTeaching]을 보유하지 않은 수감자에게 [DrunkTeaching] 부여",
-            "new_kr": "해당 턴 종료시 <color=#ff6000><mark color=#ff000040><b><u>지정한 흑수 - 사가 사망한 상태면</color></mark></b></u>, 취수야객이 [DrunkTeacher] 1 얻음\n- 턴 시작시 자신의 [DrunkTeacher] 수치만큼 [DrunkTeaching]를 보유하지 않은 수감자에게 [DrunkTeaching] 부여",
-            "old_zh": "該回合結束時，<color=#ff6000><mark color=#ff000040><b><u>若指定的黑獸 - 巳已死亡</color></mark></b></u>，醉掌之夜客獲得1層 [DrunkTeacher]\n- 回合開始時，對未持有 [DrunkTeaching] 的罪人施加等同自身 [DrunkTeacher] 層數的 [DrunkTeaching]",
-            "new_zh": "該回合結束時，<color=#ff6000><mark color=#ff000040><b><u>若指定的黑獸 - 巳已死亡</color></mark></b></u>，醉掌之夜客獲得1層 [DrunkTeacher]\n- 回合開始時，對未持有 [DrunkTeaching] 的罪人施加等同自身 [DrunkTeacher] 層數的 [DrunkTeaching]"
-          },
-          {
-            "old_kr": "- 1페이즈에서 얻은 [DrunkTeaching]은 페이즈가 변경되어도 유지됨",
-            "new_kr": "- 1페이즈에서 얻은 [DrunkTeaching]는 페이즈가 변경되어도 유지됨",
-            "old_zh": "- 第1階段獲得的 [DrunkTeaching] 在變更階段後仍會保留",
-            "new_zh": "- 第1階段獲得的 [DrunkTeaching] 在變更階段後仍會保留"
-          }
-        ]
-      },
-      {
-        "key": "Passives-BossRaid.json|/dataList/35/desc",
-        "hunks": [
-          {
-            "old_kr": "(수감자당 턴당 3회, 대상의 [DrunkBlood]이 최댓값이면 발동하지 않음, [Laceration] 위력을 많이 보유한 순으로 적용)",
-            "new_kr": "(수감자당 턴당 3회, 대상의 [DrunkBlood]가 최댓값이면 발동하지 않음, [Laceration] 위력을 많이 보유한 순으로 적용)",
-            "old_zh": "(每名罪人每回合最多3次，目標的 [DrunkBlood] 已達最大值時不發動，依 [Laceration] 強度由高至低的順序適用)",
-            "new_zh": "(每名罪人每回合最多3次，目標的 [DrunkBlood] 已達最大值時不發動，依 [Laceration] 強度由高至低的順序適用)"
-          }
-        ]
-      },
-      {
-        "key": "Passives-BossRaid.json|/dataList/38/desc",
-        "hunks": [
-          {
-            "old_kr": "취수야객의 <color=#ff6000><mark color=#ff000040><b><u>‘뱀 잡을 준비 하시게’ 스킬에 타겟이 된 다음 턴에</color></mark></b></u> 수감자에게 ‘뱀 휩쓸기’을 사용함",
-            "new_kr": "취수야객의 <color=#ff6000><mark color=#ff000040><b><u>‘뱀 잡을 준비 하시게’ 스킬에 타겟이 된 다음 턴에</color></mark></b></u> 수감자에게 ‘뱀 휩쓸기’를 사용함",
-            "old_zh": "成為醉掌之夜客<color=#ff6000><mark color=#ff000040><b><u>「準備捉蛇吧」技能的目標後，於下回合</color></mark></b></u>對罪人使用「蛇之橫掃」",
-            "new_zh": "成為醉掌之夜客<color=#ff6000><mark color=#ff000040><b><u>「準備捉蛇吧」技能的目標後，於下回合</color></mark></b></u>對罪人使用「蛇之橫掃」"
-          }
-        ]
-      },
-      {
-        "key": "Passives-BossRaid.json|/dataList/40/desc",
-        "hunks": [
-          {
-            "old_kr": "- [Laceration]을 가지고 있는 수감자에게 [Laceration] 위력 5씩 소모해서 [DrunkBlood] 1 부여 (수감자당 턴당 3회, 대상의 [DrunkBlood]이 최댓값이면 발동하지 않음, [Laceration] 위력을 많이 보유한 순으로 적용)",
-            "new_kr": "- [Laceration]을 가지고 있는 수감자에게 [Laceration] 위력 5씩 소모해서 [DrunkBlood] 1 부여 (수감자당 턴당 3회, 대상의 [DrunkBlood]가 최댓값이면 발동하지 않음, [Laceration] 위력을 많이 보유한 순으로 적용)",
-            "old_zh": "- 對帶有 [Laceration] 的罪人，各消耗5級 [Laceration] 強度，使其增加1層 [DrunkBlood] (每名罪人每回合最多3次，目標的 [DrunkBlood] 已達最大值時不發動，依 [Laceration] 強度由高至低的順序適用)",
-            "new_zh": "- 對帶有 [Laceration] 的罪人，各消耗5級 [Laceration] 強度，使其增加1層 [DrunkBlood] (每名罪人每回合最多3次，目標的 [DrunkBlood] 已達最大值時不發動，依 [Laceration] 強度由高至低的順序適用)"
-          }
-        ]
-      },
-      {
-        "key": "Passives-BossRaid.json|/dataList/44/desc",
-        "hunks": [
-          {
-            "old_kr": "[DrunkShieldTurn]가 0이면, <color=#ff6000><mark color=#ff000040><b><u>‘취고(醉靠)’ 스킬을 장착함</color></mark></b></u>",
-            "new_kr": "[DrunkShieldTurn]이 0이면, <color=#ff6000><mark color=#ff000040><b><u>‘취고(醉靠)’ 스킬을 장착함</color></mark></b></u>",
-            "old_zh": "[DrunkShieldTurn] 為0時，<color=#ff6000><mark color=#ff000040><b><u>裝備「醉靠」技能</color></mark></b></u>",
-            "new_zh": "[DrunkShieldTurn] 為0時，<color=#ff6000><mark color=#ff000040><b><u>裝備「醉靠」技能</color></mark></b></u>"
-          },
-          {
-            "old_kr": "[DrunkEmpty]를 얻은 턴 종료시, [DrunkEmpty]를 제거 하고, <color=#ff6000><mark color=#ff000040><b><u>다음 턴에 속도가 1로 고정되며 ‘진 - 진진종참’을 가시춘에게 우선 사용함</color></mark></b></u>",
-            "new_kr": "[DrunkEmpty]을 얻은 턴 종료시, [DrunkEmpty]을 제거 하고, <color=#ff6000><mark color=#ff000040><b><u>다음 턴에 속도가 1로 고정되며 ‘진 - 진진종참’을 가시춘에게 우선 사용함</color></mark></b></u>",
-            "old_zh": "獲得 [DrunkEmpty] 的回合結束時，移除 [DrunkEmpty]，<color=#ff6000><mark color=#ff000040><b><u>下回合速度值固定為1，並優先對賈惜春使用「真 - 真鎮終斬」</color></mark></b></u>",
-            "new_zh": "獲得 [DrunkEmpty] 的回合結束時，移除 [DrunkEmpty]，<color=#ff6000><mark color=#ff000040><b><u>下回合速度值固定為1，並優先對賈惜春使用「真 - 真鎮終斬」</color></mark></b></u>"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Abnormality-BossRaid.json|/dataList/48/levelList/0/desc",
-        "hunks": [
-          {
-            "old_kr": "[WhenUse] 자신에게 [DrunkIntoxication]가 있으면, 최종 위력 +1, 피해량 +30%",
-            "new_kr": "[WhenUse] 자신에게 [DrunkIntoxication]이 있으면, 최종 위력 +1, 피해량 +30%",
-            "old_zh": "[WhenUse] 若自身帶有 [DrunkIntoxication]，最終威力+1，造成的傷害+30%",
-            "new_zh": "[WhenUse] 若自身帶有 [DrunkIntoxication]，最終威力+1，造成的傷害+30%"
-          },
-          {
-            "old_kr": "[EndSkill] 자신의 [DrunkIntoxication]를 제거하고 이번 턴 종료",
-            "new_kr": "[EndSkill] 자신의 [DrunkIntoxication]을 제거하고 이번 턴 종료",
-            "old_zh": "[EndSkill] 移除自身的 [DrunkIntoxication]，並結束本回合",
-            "new_zh": "[EndSkill] 移除自身的 [DrunkIntoxication]，並結束本回合"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Abnormality-BossRaid.json|/dataList/49/levelList/0/desc",
-        "hunks": [
-          {
-            "old_kr": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>보호막 1300 얻고</color></mark></b></u> [DrunkShieldTurn]를 제거함",
-            "new_kr": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>보호막 1300 얻고</color></mark></b></u> [DrunkShieldTurn]을 제거함",
-            "old_zh": "[StartBattle]<color=#ff6000><mark color=#ff000040><b><u>獲得1300點護盾</color></mark></b></u>，並移除 [DrunkShieldTurn]",
-            "new_zh": "[StartBattle]<color=#ff6000><mark color=#ff000040><b><u>獲得1300點護盾</color></mark></b></u>，並移除 [DrunkShieldTurn]"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Abnormality-a1c10p2.json|/dataList/11/levelList/0/coinlist/2/coindescs/1/desc",
-        "hunks": [
-          {
-            "old_kr": "이 코인은 모든 공격 대상에게 적중함",
-            "new_kr": "이 코인은 모든 공격 대상을 공격함",
-            "old_zh": "本硬幣會命中全體攻擊目標",
-            "new_zh": "本硬幣會攻擊全體攻擊目標"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Abnormality-a1c10p2.json|/dataList/23/levelList/0/coinlist/3/coindescs/1/desc",
-        "hunks": [
-          {
-            "old_kr": "이 코인은 모든 대상에게 적중",
-            "new_kr": "이 코인은 모든 대상을 공격",
-            "old_zh": "本硬幣會命中全體目標",
-            "new_zh": "本硬幣會攻擊全體目標"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Abnormality-a1c10p2.json|/dataList/51/levelList/0/desc",
-        "hunks": [
-          {
-            "old_kr": "대상 변경 불가",
-            "new_kr": "[CantChangeTarget]",
-            "old_zh": "無法改變拚點目標",
-            "new_zh": "[CantChangeTarget]"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Abnormality-a1c10p3.json|/dataList/11/levelList/0/coinlist/4/coindescs/0/desc",
-        "hunks": [
-          {
-            "old_kr": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게만 적중</u></b></mark></color>함",
-            "new_kr": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격</u></b></mark></color>함",
-            "old_zh": "<color=#ff6000><mark=#ff000040><b><u>拚點失敗</u></b></mark></color>時，使本硬幣<color=#ff6000><mark=#ff000040><b><u>只會命中主要目標</u></b></mark></color>",
-            "new_zh": "<color=#ff6000><mark=#ff000040><b><u>拚點失敗</u></b></mark></color>時，使本硬幣<color=#ff6000><mark=#ff000040><b><u>只會攻擊主要目標</u></b></mark></color>"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Abnormality-a1c10p3.json|/dataList/21/levelList/0/coinlist/4/coindescs/0/desc",
-        "hunks": [
-          {
-            "old_kr": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게만 적중</u></b></mark></color>함",
-            "new_kr": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격</u></b></mark></color>함",
-            "old_zh": "<color=#ff6000><mark=#ff000040><b><u>拚點失敗</u></b></mark></color>時，使本硬幣<color=#ff6000><mark=#ff000040><b><u>只會命中主要目標</u></b></mark></color>",
-            "new_zh": "<color=#ff6000><mark=#ff000040><b><u>拚點失敗</u></b></mark></color>時，使本硬幣<color=#ff6000><mark=#ff000040><b><u>只會攻擊主要目標</u></b></mark></color>"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Abnormality-a1c10p3.json|/dataList/7/levelList/0/coinlist/2/coindescs/1/desc",
-        "hunks": [
-          {
-            "old_kr": "이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게만 적중함</u></b></mark></color>",
-            "new_kr": "이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격함</u></b></mark></color>",
-            "old_zh": "本硬幣<color=#ff6000><mark=#ff000040><b><u>只會命中主要目標</u></b></mark></color>",
-            "new_zh": "本硬幣<color=#ff6000><mark=#ff000040><b><u>只會攻擊主要目標</u></b></mark></color>"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Abnormality-twth.json|/dataList/8/levelList/0/coinlist/4/coindescs/1/desc",
-        "hunks": [
-          {
-            "old_kr": "<color=#ff6000><mark=#ff000040><b><u>이 코인은 모든 대상에게 적중</u></b></mark></color>",
-            "new_kr": "<color=#ff6000><mark=#ff000040><b><u>이 코인은 모든 대상을 공격</u></b></mark></color>",
-            "old_zh": "<color=#ff6000><mark=#ff000040><b><u>此硬幣會命中全體目標</u></b></mark></color>",
-            "new_zh": "<color=#ff6000><mark=#ff000040><b><u>此硬幣會攻擊全體目標</u></b></mark></color>"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Abnormality-walpu10.json|/dataList/10/levelList/0/coinlist/2/coindescs/2/desc",
-        "hunks": [
-          {
-            "old_kr": "- 재사용 시, 이 코인은 모든 공격 대상에게 적중함",
-            "new_kr": "- 재사용 시, 이 코인은 모든 공격 대상을 공격함",
-            "old_zh": "- 重複使用時，本硬幣會命中所有攻擊目標",
-            "new_zh": "- 重複使用時，本硬幣會攻擊所有攻擊目標"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Ego_Personality-05.json|/dataList/10/levelList/0/coinlist/0/coindescs/1/desc",
-        "hunks": [
-          {
-            "old_kr": "이 코인은 메인 타겟에게만 적중함",
-            "new_kr": "이 코인은 메인 타겟만 공격함",
-            "old_zh": "本硬幣只會命中主要目標",
-            "new_zh": "本硬幣只會攻擊主要目標"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Ego_Personality-05.json|/dataList/10/levelList/1/coinlist/0/coindescs/1/desc",
-        "hunks": [
-          {
-            "old_kr": "이 코인은 메인 타겟에게만 적중함<style=\"highlight\"></style>",
-            "new_kr": "이 코인은 메인 타겟만 공격함<style=\"highlight\"></style>",
-            "old_zh": "本硬幣只會命中主要目標<style=\"highlight\"></style>",
-            "new_zh": "本硬幣只會攻擊主要目標<style=\"highlight\"></style>"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Ego_Personality-12.json|/dataList/4/levelList/0/desc",
-        "hunks": [
-          {
-            "old_kr": "- 첫 코인은 반드시 메인 공격 대상에게 적중함.",
-            "new_kr": "- 첫 코인은 반드시 메인 공격 대상을 공격함.",
-            "old_zh": "- 第一枚硬幣必定指定主要目標",
-            "new_zh": "- 第一枚硬幣必定攻擊主要目標"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Ego_Personality-12.json|/dataList/4/levelList/1/desc",
-        "hunks": [
-          {
-            "old_kr": "- 첫 코인은 반드시 메인 공격 대상에게 적중함.",
-            "new_kr": "- 첫 코인은 반드시 메인 공격 대상을 공격함.",
-            "old_zh": "- 第一枚硬幣必定指定主要目標",
-            "new_zh": "- 第一枚硬幣必定攻擊主要目標"
-          }
-        ]
-      },
-      {
-        "key": "Skills_Ego_Personality-12.json|/dataList/4/levelList/2/desc",
-        "hunks": [
-          {
-            "old_kr": "- 첫 코인은 반드시 메인 공격 대상에게 적중함.",
-            "new_kr": "- 첫 코인은 반드시 메인 공격 대상을 공격함.",
-            "old_zh": "- 第一枚硬幣必定指定主要目標",
-            "new_zh": "- 第一枚硬幣必定攻擊主要目標"
-          }
-        ]
-      },
-      {
-        "key": "Skills_personality-01.json|/dataList/53/levelList/0/coinlist/2/coindescs/1/desc",
-        "hunks": [
-          {
-            "old_kr": "이 코인은 모든 공격 대상에게 적중함",
-            "new_kr": "이 코인은 모든 공격 대상을 공격함",
-            "old_zh": "本硬幣會命中全體攻擊目標",
-            "new_zh": "本硬幣會攻擊全體攻擊目標"
-          }
-        ]
-      },
-      {
-        "key": "Skills_personality-05.json|/dataList/33/levelList/0/coinlist/0/coindescs/0/desc",
-        "hunks": [
-          {
-            "old_kr": "이 코인은 1명의 대상에게만 적중함 (메인 타겟 우선 적용)",
-            "new_kr": "이 코인은 1명의 대상만 공격함 (메인 타겟 우선 적용)",
-            "old_zh": "本硬幣僅能命中1名目標(優先命中主要目標)",
-            "new_zh": "本硬幣僅能攻擊1名目標(優先攻擊主要目標)"
+            "old_kr": "적이 받는 스킬 피해 +{0}% 대신, 받은 최종 피해량의 {1}%를 공격한 수감자에게 되돌림",
+            "new_kr": "적이 받는 스킬 피해 +{0}% 대신, 받은 최종 피해량의 {1}%를 공격한 수감자에게 되돌림 (이 효과로 흐트러지지 않고, 체력이 1 미만으로 내려가지 않음)",
+            "old_zh": "敵人受到的技能傷害 +{0}%，但會將受到的最終傷害量的{1}%反彈給發動攻擊的罪人",
+            "new_zh": "敵人受到的技能傷害 +{0}%，但會將受到的最終傷害量的{1}%反彈給發動攻擊的罪人(不會因本效果陷入混亂，體力也不會低於1點)"
           }
         ]
       }

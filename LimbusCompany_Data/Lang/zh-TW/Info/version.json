@@ -1,11 +1,13 @@
 {
-  "raw_tag": "raw-20261224",
-  "raw_token": "l20261224_Ei_dVMnlTAOOSyMNFY8q",
-  "rules_commit": "e88d17b0320e0d4ebd106429003b829ebaa73d95",
-  "built_at": "2026-12-24T04:58:10Z",
+  "raw_tag": "raw-20261231",
+  "raw_token": "l20261231_y2ARPX1Ea7VxunTJnILX",
+  "rules_commit": "9bac83dcb7b47772922e175cdaaaa4d697e0cdb2",
+  "built_at": "2026-12-25T08:41:32Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
     "paratranz": "user-unknown-0711/ParatranzUploader@1793285016"
-  }
+  },
+  "model": "claude-opus-5-6",
+  "cost_usd": 0.6164994000000001
 }

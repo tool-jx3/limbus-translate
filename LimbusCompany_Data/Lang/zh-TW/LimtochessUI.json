@@ -506,7 +506,7 @@
     },
     {
       "id": "limtochess_packselect_summary_none",
-      "content": "沒有選擇的人格、E.G.O。\n※ 人格同步所需碎片（同步1/2/3階段）：2/3/3個"
+      "content": "沒有選擇的人格、E.G.O。\n※ 人格同步所需的碎片數量依人格經費而異。"
     },
     {
       "id": "limtochess_packselect_summary_ego_equip",
@@ -1074,7 +1074,7 @@
     },
     {
       "id": "limtochess_rest_generic_desc",
-      "content": "可以用通用碎片，為同步階段不高於{1}階的人格提升同步。\n※ 所需通用碎片（同步1/2/3階）：4/6/6個\n※ 每持有1個人格碎片，所需通用碎片減少2個。"
+      "content": "可以用通用碎片，為同步階段不高於{1}階的人格提升同步。\n※ 所需的通用碎片數量依人格經費而異。\n※ 每持有1個人格碎片，所需通用碎片減少2個。"
     },
     {
       "id": "limtochess_rest_generic_none",
@@ -1618,7 +1618,7 @@
     },
     {
       "id": "limtochess_elite_fx_companion_desc",
-      "content": "敵人受到的技能傷害 +{0}%，但會將受到的最終傷害量的{1}%反彈給發動攻擊的罪人"
+      "content": "敵人受到的技能傷害 +{0}%，但會將受到的最終傷害量的{1}%反彈給發動攻擊的罪人(不會因本效果陷入混亂，體力也不會低於1點)"
     },
     {
       "id": "limtochess_elite_fx_intimidate",
@@ -4771,6 +4771,58 @@
     {
       "id": "mission_ui_condition_tags_401007008",
       "content": "使黑雲會 第3組長 美音的「拔刀姿勢」被取消不低於2次，並通關BOSS戰鬥"
+    },
+    {
+      "id": "limtochess_battleprep_step_ego",
+      "content": "E.G.O方針"
+    },
+    {
+      "id": "limtochess_ego_auto_title",
+      "content": "E.G.O自動使用"
+    },
+    {
+      "id": "limtochess_ego_auto_all_on",
+      "content": "全選"
+    },
+    {
+      "id": "limtochess_ego_auto_all_off",
+      "content": "取消全選"
+    },
+    {
+      "id": "limtochess_ego_auto_manual_only",
+      "content": "手動使用"
+    },
+    {
+      "id": "limtochess_ego_auto_guide",
+      "content": "請選擇要自動使用的E.G.O。"
+    },
+    {
+      "id": "limtochess_ego_auto_guide_manual",
+      "content": "未選擇的E.G.O也可以在戰鬥中手動使用。"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_title",
+      "content": "E.G.O自動使用批次設定"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_on",
+      "content": "要將編隊中所有罪人的E.G.O設定為<color=#5D86FF>自動使用</color>嗎？"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_off",
+      "content": "要將編隊中所有罪人的E.G.O設定為<color=#FF4242>手動使用</color>嗎？"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_switch_on",
+      "content": "<size=75%>※ E.G.O自動使用功能會維持ON狀態。</size>"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_switch_off",
+      "content": "<size=75%>※ E.G.O自動使用功能會維持OFF狀態。</size>"
+    },
+    {
+      "id": "limtochess_rest_sinner_fragment_label",
+      "content": "{0} 人格碎片"
     }
   ]
 }

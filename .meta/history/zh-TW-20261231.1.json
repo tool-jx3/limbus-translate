@@ -1,0 +1,763 @@
+{
+  "tag": "zh-TW-20261231.1",
+  "prev_tag": "zh-TW-20261224.3",
+  "released_at": "2026-12-31T03:17:51Z",
+  "prev_released_at": "2026-12-24T04:58:54Z",
+  "raw_tag": "raw-20261231",
+  "prev_raw_tag": "raw-20261224",
+  "rules_commit": "9bac83dcb7b47772922e175cdaaaa4d697e0cdb2",
+  "prev_rules_commit": "e88d17b0320e0d4ebd106429003b829ebaa73d95",
+  "counts": {
+    "new": 19,
+    "kr_changed": 10,
+    "deleted": 0,
+    "zh_changed": 0
+  },
+  "copy_counts": {
+    "new": 18,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 0
+  },
+  "other_files": [],
+  "entries": [
+    {
+      "file": "AbnormalityGuideBookUI.json",
+      "field": "id",
+      "ptr": "/dataList/0/id",
+      "kind": "new",
+      "new_kr": "abnormality_guide_book_title",
+      "new_zh": "abnormality_guide_book_title",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuideBookUI.json",
+      "field": "content",
+      "ptr": "/dataList/0/content",
+      "kind": "new",
+      "new_kr": "도감",
+      "new_zh": "圖鑑",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuideBookUI.json",
+      "field": "id",
+      "ptr": "/dataList/1/id",
+      "kind": "new",
+      "new_kr": "abnormality_guide_book_sort_serial_number",
+      "new_zh": "abnormality_guide_book_sort_serial_number",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuideBookUI.json",
+      "field": "content",
+      "ptr": "/dataList/1/content",
+      "kind": "new",
+      "new_kr": "일련번호",
+      "new_zh": "編號",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuideBookUI.json",
+      "field": "id",
+      "ptr": "/dataList/2/id",
+      "kind": "new",
+      "new_kr": "abnormality_guide_book_sort_grade",
+      "new_zh": "abnormality_guide_book_sort_grade",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuideBookUI.json",
+      "field": "content",
+      "ptr": "/dataList/2/content",
+      "kind": "new",
+      "new_kr": "위험 등급",
+      "new_zh": "危險等級",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuideBookUI.json",
+      "field": "id",
+      "ptr": "/dataList/3/id",
+      "kind": "new",
+      "new_kr": "abnormality_guide_book_filter_grade",
+      "new_zh": "abnormality_guide_book_filter_grade",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuideBookUI.json",
+      "field": "content",
+      "ptr": "/dataList/3/content",
+      "kind": "new",
+      "new_kr": "위험 등급",
+      "new_zh": "危險等級",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuideBookUI.json",
+      "field": "id",
+      "ptr": "/dataList/4/id",
+      "kind": "new",
+      "new_kr": "abnormality_guide_book_list_empty",
+      "new_zh": "abnormality_guide_book_list_empty",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuideBookUI.json",
+      "field": "content",
+      "ptr": "/dataList/4/content",
+      "kind": "new",
+      "new_kr": "해당하는 항목이 없습니다.",
+      "new_zh": "沒有符合條件的項目。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuides.json",
+      "field": "story",
+      "ptr": "/dataList/33/storyList/0/story",
+      "kind": "kr-changed",
+      "old_kr": "이것을 관찰한 결과를 소회토록 하겠소.\n이것의 생김새는 마치 거먼 이리를 셋 이어다 얼기설기 붙여놓은 것과도 같소. 아니, 주둥이는 그보다 많으니 어쩌면 셋 그 이상일지도 모르겠소.\n그들의 머리깨에는 누구인지 당췌 알 수가 없을 정도로 거멓게 그슬린 사람의 형태가 있었소. 그만큼 타버렸다면 형체를 유지하지 못하고 재가 되어 무너져 내려야 했을 것을, 그것은 단단한 형태와 근육의 움직임도 간혹 관찰되었소.\n그리고 그들의 몸에는 죄수에게 꽂는 말뚝과 같이 나무 전신주가 한가득 꽂혀있소. 전선도 가득히 걸렸소. 간혹 그곳에서 전기가 나는 듯 하나, 대체 어떠한 원리로 전기가 흐를 수 있는지 본인은 알 수가 없었소.\n보고는 이상이오.",
+      "new_kr": "이것을 관찰한 결과를 소회토록 하겠소.\n이것의 생김새는 마치 거먼 이리를 셋 이어다 얼기설기 붙여놓은 것과도 같소. 아니, 주둥이는 그보다 많으니 어쩌면 셋 그 이상일지도 모르겠소.\n그들의 머리께에는 누구인지 당췌 알 수가 없을 정도로 거멓게 그슬린 사람의 형태가 있었소. 그만큼 타버렸다면 형체를 유지하지 못하고 재가 되어 무너져 내려야 했을 것을, 그것은 단단한 형태와 근육의 움직임도 간혹 관찰되었소.\n그리고 그들의 몸에는 죄수에게 꽂는 말뚝과 같이 나무 전신주가 한가득 꽂혀있소. 전선도 가득히 걸렸소. 간혹 그곳에서 전기가 나는 듯 하나, 대체 어떠한 원리로 전기가 흐를 수 있는지 본인은 알 수가 없었소.\n보고는 이상이오.",
+      "old_zh": "我將會在下文中描述它給我留下的印象。\n從外觀來看，它類似於由三頭通體烏黑的狼以某種精密技藝縫合而成的生物。不，它的嘴不止三張——實際的縫合數也許更多。\n在這隻犬科生物的頭部之上是一具人身，由於遭到了嚴重的燒灼已經無法清晰辨認了。儘管一般來說，這種程度的燃燒已足以使任何自然軀體灰飛煙滅，但這傢伙要多結實有多結實，它的肌肉甚至仍有所動作。\n除此之外，就像處刑犯人時會做的那樣，一排木製的電線桿被穿入了那匹狼的身體裡。它們時不時會釋放電流，但我怎麼也想不明白這些電是從哪來的。\n以上，結束報告。",
+      "new_zh": "我將會在下文中描述它給我留下的印象。\n從外觀來看，它類似於由三頭通體烏黑的狼以某種精密技藝縫合而成的生物。不，它的嘴不止三張——實際的縫合數也許更多。\n在這隻犬科生物的頭部之上是一具人身，由於遭到了嚴重的燒灼已經無法清晰辨認了。儘管一般來說，這種程度的燃燒已足以使任何自然軀體灰飛煙滅，但這傢伙要多結實有多結實，它的肌肉甚至仍有所動作。\n除此之外，就像處刑犯人時會做的那樣，一排木製的電線桿被穿入了那匹狼的身體裡。它們時不時會釋放電流，但我怎麼也想不明白這些電是從哪來的。\n以上，結束報告。",
+      "old_origin": "paratranz",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "kr-changed"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:AbnormalityGuides.json|/dataList/80/storyList/0/story"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuides.json",
+      "field": "story",
+      "ptr": "/dataList/40/storyList/0/story",
+      "kind": "kr-changed",
+      "old_kr": "이것을 관찰한 결과를 소회토록 하겠소.\n이것의 생김새는 마치 거먼 이리를 셋 이어다 얼기설기 붙여놓은 것과도 같소. 아니, 주둥이는 그보다 많으니 어쩌면 셋 그 이상일지도 모르겠소.\n그들의 머리깨에는 누구인지 당췌 알 수가 없을 정도로 거멓게 그슬린 사람의 형태가 있었소. 그만큼 타버렸다면 형체를 유지하지 못하고 재가 되어 무너져 내려야 했을 것을, 그것은 단단한 형태와 근육의 움직임도 간혹 관찰되었소.\n그리고 그들의 몸에는 죄수에게 꽂는 말뚝과 같이 나무 전신주가 한가득 꽂혀있소. 전선도 가득히 걸렸소. 간혹 그곳에서 전기가 나는 듯 하나, 대체 어떠한 원리로 전기가 흐를 수 있는지 본인은 알 수가 없었소.\n보고는 이상이오.",
+      "new_kr": "이것을 관찰한 결과를 소회토록 하겠소.\n이것의 생김새는 마치 거먼 이리를 셋 이어다 얼기설기 붙여놓은 것과도 같소. 아니, 주둥이는 그보다 많으니 어쩌면 셋 그 이상일지도 모르겠소.\n그들의 머리께에는 누구인지 당췌 알 수가 없을 정도로 거멓게 그슬린 사람의 형태가 있었소. 그만큼 타버렸다면 형체를 유지하지 못하고 재가 되어 무너져 내려야 했을 것을, 그것은 단단한 형태와 근육의 움직임도 간혹 관찰되었소.\n그리고 그들의 몸에는 죄수에게 꽂는 말뚝과 같이 나무 전신주가 한가득 꽂혀있소. 전선도 가득히 걸렸소. 간혹 그곳에서 전기가 나는 듯 하나, 대체 어떠한 원리로 전기가 흐를 수 있는지 본인은 알 수가 없었소.\n보고는 이상이오.",
+      "old_zh": "我將會在下文中描述它給我留下的印象。\n從外觀來看，它類似於由三頭通體烏黑的狼以某種精密技藝縫合而成的生物。不，它的嘴不止三張——實際的縫合數也許更多。\n在這隻犬科生物的頭部之上是一具人身，由於遭到了嚴重的燒灼已經無法清晰辨認了。儘管一般來說，這種程度的燃燒已足以使任何自然軀體灰飛煙滅，但這傢伙要多結實有多結實，它的肌肉甚至仍有所動作。\n除此之外，就像處刑犯人時會做的那樣，一排木製的電線桿被穿入了那匹狼的身體裡。它們時不時會釋放電流，但我怎麼也想不明白這些電是從哪來的。\n以上，結束報告。",
+      "new_zh": "我將會在下文中描述它給我留下的印象。\n從外觀來看，它類似於由三頭通體烏黑的狼以某種精密技藝縫合而成的生物。不，它的嘴不止三張——實際的縫合數也許更多。\n在這隻犬科生物的頭部之上是一具人身，由於遭到了嚴重的燒灼已經無法清晰辨認了。儘管一般來說，這種程度的燃燒已足以使任何自然軀體灰飛煙滅，但這傢伙要多結實有多結實，它的肌肉甚至仍有所動作。\n除此之外，就像處刑犯人時會做的那樣，一排木製的電線桿被穿入了那匹狼的身體裡。它們時不時會釋放電流，但我怎麼也想不明白這些電是從哪來的。\n以上，結束報告。",
+      "old_origin": "paratranz",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "kr-changed"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:AbnormalityGuides.json|/dataList/80/storyList/0/story"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuides.json",
+      "field": "story",
+      "ptr": "/dataList/57/storyList/0/story",
+      "kind": "kr-changed",
+      "old_kr": "이것을 관찰한 결과를 소회토록 하겠소.\n이것의 생김새는 마치 거먼 이리를 셋 이어다 얼기설기 붙여놓은 것과도 같소. 아니, 주둥이는 그보다 많으니 어쩌면 셋 그 이상일지도 모르겠소.\n그들의 머리깨에는 누구인지 당췌 알 수가 없을 정도로 거멓게 그슬린 사람의 형태가 있었소. 그만큼 타버렸다면 형체를 유지하지 못하고 재가 되어 무너져 내려야 했을 것을, 그것은 단단한 형태와 근육의 움직임도 간혹 관찰되었소.\n그리고 그들의 몸에는 죄수에게 꽂는 말뚝과 같이 나무 전신주가 한가득 꽂혀있소. 전선도 가득히 걸렸소. 간혹 그곳에서 전기가 나는 듯 하나, 대체 어떠한 원리로 전기가 흐를 수 있는지 본인은 알 수가 없었소.\n보고는 이상이오.",
+      "new_kr": "이것을 관찰한 결과를 소회토록 하겠소.\n이것의 생김새는 마치 거먼 이리를 셋 이어다 얼기설기 붙여놓은 것과도 같소. 아니, 주둥이는 그보다 많으니 어쩌면 셋 그 이상일지도 모르겠소.\n그들의 머리께에는 누구인지 당췌 알 수가 없을 정도로 거멓게 그슬린 사람의 형태가 있었소. 그만큼 타버렸다면 형체를 유지하지 못하고 재가 되어 무너져 내려야 했을 것을, 그것은 단단한 형태와 근육의 움직임도 간혹 관찰되었소.\n그리고 그들의 몸에는 죄수에게 꽂는 말뚝과 같이 나무 전신주가 한가득 꽂혀있소. 전선도 가득히 걸렸소. 간혹 그곳에서 전기가 나는 듯 하나, 대체 어떠한 원리로 전기가 흐를 수 있는지 본인은 알 수가 없었소.\n보고는 이상이오.",
+      "old_zh": "我將會在下文中描述它給我留下的印象。\n從外觀來看，它類似於由三頭通體烏黑的狼以某種精密技藝縫合而成的生物。不，它的嘴不止三張——實際的縫合數也許更多。\n在這隻犬科生物的頭部之上是一具人身，由於遭到了嚴重的燒灼已經無法清晰辨認了。儘管一般來說，這種程度的燃燒已足以使任何自然軀體灰飛煙滅，但這傢伙要多結實有多結實，它的肌肉甚至仍有所動作。\n除此之外，就像處刑犯人時會做的那樣，一排木製的電線桿被穿入了那匹狼的身體裡。它們時不時會釋放電流，但我怎麼也想不明白這些電是從哪來的。\n以上，結束報告。",
+      "new_zh": "我將會在下文中描述它給我留下的印象。\n從外觀來看，它類似於由三頭通體烏黑的狼以某種精密技藝縫合而成的生物。不，它的嘴不止三張——實際的縫合數也許更多。\n在這隻犬科生物的頭部之上是一具人身，由於遭到了嚴重的燒灼已經無法清晰辨認了。儘管一般來說，這種程度的燃燒已足以使任何自然軀體灰飛煙滅，但這傢伙要多結實有多結實，它的肌肉甚至仍有所動作。\n除此之外，就像處刑犯人時會做的那樣，一排木製的電線桿被穿入了那匹狼的身體裡。它們時不時會釋放電流，但我怎麼也想不明白這些電是從哪來的。\n以上，結束報告。",
+      "old_origin": "paratranz",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "kr-changed"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:AbnormalityGuides.json|/dataList/80/storyList/0/story"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuides.json",
+      "field": "story",
+      "ptr": "/dataList/73/storyList/0/story",
+      "kind": "kr-changed",
+      "old_kr": "이것을 관찰한 결과를 소회토록 하겠소.\n이것의 생김새는 마치 거먼 이리를 셋 이어다 얼기설기 붙여놓은 것과도 같소. 아니, 주둥이는 그보다 많으니 어쩌면 셋 그 이상일지도 모르겠소.\n그들의 머리깨에는 누구인지 당췌 알 수가 없을 정도로 거멓게 그슬린 사람의 형태가 있었소. 그만큼 타버렸다면 형체를 유지하지 못하고 재가 되어 무너져 내려야 했을 것을, 그것은 단단한 형태와 근육의 움직임도 간혹 관찰되었소.\n그리고 그들의 몸에는 죄수에게 꽂는 말뚝과 같이 나무 전신주가 한가득 꽂혀있소. 전선도 가득히 걸렸소. 간혹 그곳에서 전기가 나는 듯 하나, 대체 어떠한 원리로 전기가 흐를 수 있는지 본인은 알 수가 없었소.\n보고는 이상이오.",
+      "new_kr": "이것을 관찰한 결과를 소회토록 하겠소.\n이것의 생김새는 마치 거먼 이리를 셋 이어다 얼기설기 붙여놓은 것과도 같소. 아니, 주둥이는 그보다 많으니 어쩌면 셋 그 이상일지도 모르겠소.\n그들의 머리께에는 누구인지 당췌 알 수가 없을 정도로 거멓게 그슬린 사람의 형태가 있었소. 그만큼 타버렸다면 형체를 유지하지 못하고 재가 되어 무너져 내려야 했을 것을, 그것은 단단한 형태와 근육의 움직임도 간혹 관찰되었소.\n그리고 그들의 몸에는 죄수에게 꽂는 말뚝과 같이 나무 전신주가 한가득 꽂혀있소. 전선도 가득히 걸렸소. 간혹 그곳에서 전기가 나는 듯 하나, 대체 어떠한 원리로 전기가 흐를 수 있는지 본인은 알 수가 없었소.\n보고는 이상이오.",
+      "old_zh": "我將會在下文中描述它給我留下的印象。\n從外觀來看，它類似於由三頭通體烏黑的狼以某種精密技藝縫合而成的生物。不，它的嘴不止三張——實際的縫合數也許更多。\n在這隻犬科生物的頭部之上是一具人身，由於遭到了嚴重的燒灼已經無法清晰辨認了。儘管一般來說，這種程度的燃燒已足以使任何自然軀體灰飛煙滅，但這傢伙要多結實有多結實，它的肌肉甚至仍有所動作。\n除此之外，就像處刑犯人時會做的那樣，一排木製的電線桿被穿入了那匹狼的身體裡。它們時不時會釋放電流，但我怎麼也想不明白這些電是從哪來的。\n以上，結束報告。",
+      "new_zh": "我將會在下文中描述它給我留下的印象。\n從外觀來看，它類似於由三頭通體烏黑的狼以某種精密技藝縫合而成的生物。不，它的嘴不止三張——實際的縫合數也許更多。\n在這隻犬科生物的頭部之上是一具人身，由於遭到了嚴重的燒灼已經無法清晰辨認了。儘管一般來說，這種程度的燃燒已足以使任何自然軀體灰飛煙滅，但這傢伙要多結實有多結實，它的肌肉甚至仍有所動作。\n除此之外，就像處刑犯人時會做的那樣，一排木製的電線桿被穿入了那匹狼的身體裡。它們時不時會釋放電流，但我怎麼也想不明白這些電是從哪來的。\n以上，結束報告。",
+      "old_origin": "paratranz",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "kr-changed"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:AbnormalityGuides.json|/dataList/80/storyList/0/story"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuides_Mirror.json",
+      "field": "story",
+      "ptr": "/dataList/3/storyList/0/story",
+      "kind": "kr-changed",
+      "old_kr": "이것을 관찰한 결과를 소회토록 하겠소.\n이것의 생김새는 마치 거먼 이리를 셋 이어다 얼기설기 붙여놓은 것과도 같소. 아니, 주둥이는 그보다 많으니 어쩌면 셋 그 이상일지도 모르겠소.\n그들의 머리깨에는 누구인지 당췌 알 수가 없을 정도로 거멓게 그슬린 사람의 형태가 있었소. 그만큼 타버렸다면 형체를 유지하지 못하고 재가 되어 무너져 내려야 했을 것을, 그것은 단단한 형태와 근육의 움직임도 간혹 관찰되었소.\n그리고 그들의 몸에는 죄수에게 꽂는 말뚝과 같이 나무 전신주가 한가득 꽂혀있소. 전선도 가득히 걸렸소. 간혹 그곳에서 전기가 나는 듯 하나, 대체 어떠한 원리로 전기가 흐를 수 있는지 본인은 알 수가 없었소.\n보고는 이상이오.",
+      "new_kr": "이것을 관찰한 결과를 소회토록 하겠소.\n이것의 생김새는 마치 거먼 이리를 셋 이어다 얼기설기 붙여놓은 것과도 같소. 아니, 주둥이는 그보다 많으니 어쩌면 셋 그 이상일지도 모르겠소.\n그들의 머리께에는 누구인지 당췌 알 수가 없을 정도로 거멓게 그슬린 사람의 형태가 있었소. 그만큼 타버렸다면 형체를 유지하지 못하고 재가 되어 무너져 내려야 했을 것을, 그것은 단단한 형태와 근육의 움직임도 간혹 관찰되었소.\n그리고 그들의 몸에는 죄수에게 꽂는 말뚝과 같이 나무 전신주가 한가득 꽂혀있소. 전선도 가득히 걸렸소. 간혹 그곳에서 전기가 나는 듯 하나, 대체 어떠한 원리로 전기가 흐를 수 있는지 본인은 알 수가 없었소.\n보고는 이상이오.",
+      "old_zh": "我將會在下文中描述它給我留下的印象。\n從外觀來看，它類似於由三頭通體烏黑的狼以某種精密技藝縫合而成的生物。不，它的嘴不止三張——實際的縫合數也許更多。\n在這隻犬科生物的頭部之上是一具人身，由於遭到了嚴重的燒灼已經無法清晰辨認了。儘管一般來說，這種程度的燃燒已足以使任何自然軀體灰飛煙滅，但這傢伙要多結實有多結實，它的肌肉甚至仍有所動作。\n除此之外，就像處刑犯人時會做的那樣，一排木製的電線桿被穿入了那匹狼的身體裡。它們時不時會釋放電流，但我怎麼也想不明白這些電是從哪來的。\n以上，結束報告。",
+      "new_zh": "我將會在下文中描述它給我留下的印象。\n從外觀來看，它類似於由三頭通體烏黑的狼以某種精密技藝縫合而成的生物。不，它的嘴不止三張——實際的縫合數也許更多。\n在這隻犬科生物的頭部之上是一具人身，由於遭到了嚴重的燒灼已經無法清晰辨認了。儘管一般來說，這種程度的燃燒已足以使任何自然軀體灰飛煙滅，但這傢伙要多結實有多結實，它的肌肉甚至仍有所動作。\n除此之外，就像處刑犯人時會做的那樣，一排木製的電線桿被穿入了那匹狼的身體裡。它們時不時會釋放電流，但我怎麼也想不明白這些電是從哪來的。\n以上，結束報告。",
+      "old_origin": "paratranz",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "kr-changed"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:AbnormalityGuides.json|/dataList/80/storyList/0/story"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuides_Mirror.json",
+      "field": "story",
+      "ptr": "/dataList/5/storyList/1/story",
+      "kind": "kr-changed",
+      "old_kr": "펼쳐져 있는 우산이 많을 수록, 그 여우는 더 심하게 공격하는 것 같아요.\n\n특히… 아무것도 안하고 버티고 있을 때가 있는데, 그 후에 덮쳐오는 공격이 더 위력적인 것 같았어요.\n\n…어.\n\n여우는… 가끔 울어요.\n\n하늘을 바라보고 길게… 무언가 슬픈 마음을 하늘에 풀어놓는 것 처럼 말이예요.\n\n여우와 이야기를 해본 것도, 과거를 아는 것도 아니지만… 그 소리를 들을 때 마다 가슴이 너무 아파져요.\n\n특히… 싸우다가 몸에 붙은 우산을 부러뜨리기라도 하면, 저도 마음이 꺾이는 것만…\n\n같아요.\n\n→ 싱클레어, 전투 중 정신력 감소이 있을 뿐이예요. 환상체에게 감화되면 안됩니다.\n\n→ 하지만… 여우는 단순히 저희가 싸워왔던 환상체와는 다른 것만 같아요… 원래 호전적인 게 아닐텐데…\n\n→ 그것을 여우나 개 따위로 지칭하지 마세요. 그건 단순한 환상체입니다. 도시의 동물이라고 착각하면 안됩니다.\n\n→ 야, 전에 그 젤리같던 짝퉁 요정은 싸울만한 거였냐? 우린 싸우라면 싸우고, 자라면 자는 거야. 그렇게 어줍잖게 마음 쓰다가 훅간다고!",
+      "new_kr": "펼쳐져 있는 우산이 많을 수록, 그 여우는 더 심하게 공격하는 것 같아요.\n\n특히… 아무것도 안하고 버티고 있을 때가 있는데, 그 후에 덮쳐오는 공격이 더 위력적인 것 같았어요.\n\n…어.\n\n여우는… 가끔 울어요.\n\n하늘을 바라보고 길게… 무언가 슬픈 마음을 하늘에 풀어놓는 것 처럼 말이예요.\n\n여우와 이야기를 해본 것도, 과거를 아는 것도 아니지만… 그 소리를 들을 때 마다 가슴이 너무 아파져요.\n\n특히… 싸우다가 몸에 붙은 우산을 부러뜨리기라도 하면, 저도 마음이 꺾이는 것만…\n\n같아요.\n\n→ 싱클레어, 전투 중 정신력 감소가 있을 뿐이예요. 환상체에게 감화되면 안됩니다.\n\n→ 하지만… 여우는 단순히 저희가 싸워왔던 환상체와는 다른 것만 같아요… 원래 호전적인 게 아닐텐데…\n\n→ 그것을 여우나 개 따위로 지칭하지 마세요. 그건 단순한 환상체입니다. 도시의 동물이라고 착각하면 안됩니다.\n\n→ 야, 전에 그 젤리같던 짝퉁 요정은 싸울만한 거였냐? 우린 싸우라면 싸우고, 자라면 자는 거야. 그렇게 어줍잖게 마음 쓰다가 훅간다고!",
+      "old_zh": "雨傘打開得越多，狐狸的攻擊就越猛烈。\n\n尤其是……它有時什麼都不做只是忍耐，但那之後它的攻擊卻更加兇猛。\n\n……呃。\n\n那狐狸……有時會哭。\n\n望向天空，長嘯不止……就像在向天空傳達它的悲傷一樣。\n\n我沒有試過與它交談，也不知道它的過往，但是……每當我聽到那種聲音，我的心就好痛。\n\n特別是……當我在戰鬥時打破插在它身上的傘時……我感覺我的心都要碎了……\n\n那一定是它的感覺。\n\n→ 辛克萊，你正經歷的只是戰鬥中的理智喪失。不要讓異想體影響到你。\n\n→ 可是……這隻狐狸與我們一直在對抗的異想體都不一樣……我能肯定它並不是一開始就滿是敵意的……\n\n→ 不要把它說成是狐狸或者別的動物。它只不過是個異想體。不要把它與你在都市中能找到的動物混為一談。\n\n→ 別想了，你小子以為那個肥得和坨果凍一樣的假精靈很好對付嗎？叫我們打就打，讓我們睡就睡。你要是還像個白痴一樣關注那些有的沒的，你難逃一死。",
+      "new_zh": "雨傘打開得越多，狐狸的攻擊就越猛烈。\n\n尤其是……它有時什麼都不做只是忍耐，但那之後它的攻擊卻更加兇猛。\n\n……呃。\n\n那狐狸……有時會哭。\n\n望向天空，長嘯不止……就像在向天空傳達它的悲傷一樣。\n\n我沒有試過與它交談，也不知道它的過往，但是……每當我聽到那種聲音，我的心就好痛。\n\n特別是……當我在戰鬥時打破插在它身上的傘時……我感覺我的心都要碎了……\n\n那一定是它的感覺。\n\n→ 辛克萊，你正經歷的只是戰鬥中的理智喪失。不要讓異想體影響到你。\n\n→ 可是……這隻狐狸與我們一直在對抗的異想體都不一樣……我能肯定它並不是一開始就滿是敵意的……\n\n→ 不要把它說成是狐狸或者別的動物。它只不過是個異想體。不要把它與你在都市中能找到的動物混為一談。\n\n→ 別想了，你小子以為那個肥得和坨果凍一樣的假精靈很好對付麼？叫我們打就打，讓我們睡就睡。你要是還像個白痴一樣關注那些有的沒的，你難逃一死。",
+      "old_origin": "paratranz",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "kr-changed"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:AbnormalityGuides.json|/dataList/92/storyList/1/story"
+        }
+      ]
+    },
+    {
+      "file": "AbnormalityGuides_Refraction2.json",
+      "field": "story",
+      "ptr": "/dataList/0/storyList/1/story",
+      "kind": "kr-changed",
+      "old_kr": "펼쳐져 있는 우산이 많을 수록, 그 여우는 더 심하게 공격하는 것 같아요.\n\n특히… 아무것도 안하고 버티고 있을 때가 있는데, 그 후에 덮쳐오는 공격이 더 위력적인 것 같았어요.\n\n…어.\n\n여우는… 가끔 울어요.\n\n하늘을 바라보고 길게… 무언가 슬픈 마음을 하늘에 풀어놓는 것 처럼 말이예요.\n\n여우와 이야기를 해본 것도, 과거를 아는 것도 아니지만… 그 소리를 들을 때 마다 가슴이 너무 아파져요.\n\n특히… 싸우다가 몸에 붙은 우산을 부러뜨리기라도 하면, 저도 마음이 꺾이는 것만…\n\n같아요.\n\n→ 싱클레어, 전투 중 정신력 감소이 있을 뿐이예요. 환상체에게 감화되면 안됩니다.\n\n→ 하지만… 여우는 단순히 저희가 싸워왔던 환상체와는 다른 것만 같아요… 원래 호전적인 게 아닐텐데…\n\n→ 그것을 여우나 개 따위로 지칭하지 마세요. 그건 단순한 환상체입니다. 도시의 동물이라고 착각하면 안됩니다.\n\n→ 야, 전에 그 젤리같던 짝퉁 요정은 싸울만한 거였냐? 우린 싸우라면 싸우고, 자라면 자는 거야. 그렇게 어줍잖게 마음 쓰다가 훅간다고!",
+      "new_kr": "펼쳐져 있는 우산이 많을 수록, 그 여우는 더 심하게 공격하는 것 같아요.\n\n특히… 아무것도 안하고 버티고 있을 때가 있는데, 그 후에 덮쳐오는 공격이 더 위력적인 것 같았어요.\n\n…어.\n\n여우는… 가끔 울어요.\n\n하늘을 바라보고 길게… 무언가 슬픈 마음을 하늘에 풀어놓는 것 처럼 말이예요.\n\n여우와 이야기를 해본 것도, 과거를 아는 것도 아니지만… 그 소리를 들을 때 마다 가슴이 너무 아파져요.\n\n특히… 싸우다가 몸에 붙은 우산을 부러뜨리기라도 하면, 저도 마음이 꺾이는 것만…\n\n같아요.\n\n→ 싱클레어, 전투 중 정신력 감소가 있을 뿐이예요. 환상체에게 감화되면 안됩니다.\n\n→ 하지만… 여우는 단순히 저희가 싸워왔던 환상체와는 다른 것만 같아요… 원래 호전적인 게 아닐텐데…\n\n→ 그것을 여우나 개 따위로 지칭하지 마세요. 그건 단순한 환상체입니다. 도시의 동물이라고 착각하면 안됩니다.\n\n→ 야, 전에 그 젤리같던 짝퉁 요정은 싸울만한 거였냐? 우린 싸우라면 싸우고, 자라면 자는 거야. 그렇게 어줍잖게 마음 쓰다가 훅간다고!",
+      "old_zh": "雨傘打開得越多，狐狸的攻擊就越猛烈。\n\n尤其是……它有時什麼都不做只是忍耐，但那之後它的攻擊卻更加兇猛。\n\n……呃。\n\n那狐狸……有時會哭。\n\n望向天空，長嘯不止……就像在向天空傳達它的悲傷一樣。\n\n我沒有試過與它交談，也不知道它的過往，但是……每當我聽到那種聲音，我的心就好痛。\n\n特別是……當我在戰鬥時打破插在它身上的傘時……我感覺我的心都要碎了……\n\n那一定是它的感覺。\n\n→ 辛克萊，你正經歷的只是戰鬥中的理智喪失。不要讓異想體影響到你。\n\n→ 可是……這隻狐狸與我們一直在對抗的異想體都不一樣……我能肯定它並不是一開始就滿是敵意的……\n\n→ 不要把它說成是狐狸或者別的動物。它只不過是個異想體。不要把它與你在都市中能找到的動物混為一談。\n\n→ 別想了，你小子以為那個肥得和坨果凍一樣的假精靈很好對付嗎？叫我們打就打，讓我們睡就睡。你要是還像個白痴一樣關注那些有的沒的，你難逃一死。",
+      "new_zh": "雨傘打開得越多，狐狸的攻擊就越猛烈。\n\n尤其是……它有時什麼都不做只是忍耐，但那之後它的攻擊卻更加兇猛。\n\n……呃。\n\n那狐狸……有時會哭。\n\n望向天空，長嘯不止……就像在向天空傳達它的悲傷一樣。\n\n我沒有試過與它交談，也不知道它的過往，但是……每當我聽到那種聲音，我的心就好痛。\n\n特別是……當我在戰鬥時打破插在它身上的傘時……我感覺我的心都要碎了……\n\n那一定是它的感覺。\n\n→ 辛克萊，你正經歷的只是戰鬥中的理智喪失。不要讓異想體影響到你。\n\n→ 可是……這隻狐狸與我們一直在對抗的異想體都不一樣……我能肯定它並不是一開始就滿是敵意的……\n\n→ 不要把它說成是狐狸或者別的動物。它只不過是個異想體。不要把它與你在都市中能找到的動物混為一談。\n\n→ 別想了，你小子以為那個肥得和坨果凍一樣的假精靈很好對付麼？叫我們打就打，讓我們睡就睡。你要是還像個白痴一樣關注那些有的沒的，你難逃一死。",
+      "old_origin": "paratranz",
+      "new_origin": "paratranz",
+      "causes": [
+        {
+          "kind": "kr-changed"
+        },
+        {
+          "kind": "reuse",
+          "batch": "reuse:AbnormalityGuides.json|/dataList/92/storyList/1/story"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/126/content",
+      "kind": "kr-changed",
+      "old_kr": "선택한 인격 · E.G.O가 없습니다.\n※ 인격 동기화 필요 조각 (동기화 1/2/3단계) : 2/3/3개",
+      "new_kr": "선택한 인격 · E.G.O가 없습니다.\n※ 인격 동기화에 필요한 조각 수는 인격 코스트에 따라 다릅니다.",
+      "old_zh": "沒有選擇的人格、E.G.O。\n※ 人格同步所需碎片（同步1/2/3階段）：2/3/3個",
+      "new_zh": "沒有選擇的人格、E.G.O。\n※ 人格同步所需的碎片數量依人格經費而異。",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261231T031646-ef33bc72"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/268/content",
+      "kind": "kr-changed",
+      "old_kr": "범용 조각으로 동기화 {1}단계 이하 인격을 동기화할 수 있습니다.\n※ 필요 범용 조각 (동기화 1/2/3단계) : 4/6/6개\n※ 보유한 인격 조각 1개당 필요한 범용 조각이 2개씩 줄어듭니다.",
+      "new_kr": "범용 조각으로 동기화 {1}단계 이하 인격을 동기화할 수 있습니다.\n※ 필요한 범용 조각 수는 인격 코스트에 따라 다릅니다.\n※ 보유한 인격 조각 1개당 필요한 범용 조각이 2개씩 줄어듭니다.",
+      "old_zh": "可以用通用碎片，為同步階段不高於{1}階的人格提升同步。\n※ 所需通用碎片（同步1/2/3階）：4/6/6個\n※ 每持有1個人格碎片，所需通用碎片減少2個。",
+      "new_zh": "可以用通用碎片，為同步階段不高於{1}階的人格提升同步。\n※ 所需的通用碎片數量依人格經費而異。\n※ 每持有1個人格碎片，所需通用碎片減少2個。",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261231T031646-ef33bc72"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/404/content",
+      "kind": "kr-changed",
+      "old_kr": "적이 받는 스킬 피해 +{0}% 대신, 받은 최종 피해량의 {1}%를 공격한 수감자에게 되돌림",
+      "new_kr": "적이 받는 스킬 피해 +{0}% 대신, 받은 최종 피해량의 {1}%를 공격한 수감자에게 되돌림 (이 효과로 흐트러지지 않고, 체력이 1 미만으로 내려가지 않음)",
+      "old_zh": "敵人受到的技能傷害 +{0}%，但會將受到的最終傷害量的{1}%反彈給發動攻擊的罪人",
+      "new_zh": "敵人受到的技能傷害 +{0}%，但會將受到的最終傷害量的{1}%反彈給發動攻擊的罪人(不會因本效果陷入混亂，體力也不會低於1點)",
+      "old_origin": "claude",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "kr-changed",
+          "batch": "20261231T031646-ef33bc72"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1193/id",
+      "kind": "new",
+      "new_kr": "limtochess_battleprep_step_ego",
+      "new_zh": "limtochess_battleprep_step_ego",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1193/content",
+      "kind": "new",
+      "new_kr": "E.G.O 정책",
+      "new_zh": "E.G.O方針",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1194/id",
+      "kind": "new",
+      "new_kr": "limtochess_ego_auto_title",
+      "new_zh": "limtochess_ego_auto_title",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1194/content",
+      "kind": "new",
+      "new_kr": "E.G.O 자동 사용",
+      "new_zh": "E.G.O自動使用",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1195/id",
+      "kind": "new",
+      "new_kr": "limtochess_ego_auto_all_on",
+      "new_zh": "limtochess_ego_auto_all_on",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1195/content",
+      "kind": "new",
+      "new_kr": "전체 선택",
+      "new_zh": "全選",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1196/id",
+      "kind": "new",
+      "new_kr": "limtochess_ego_auto_all_off",
+      "new_zh": "limtochess_ego_auto_all_off",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1196/content",
+      "kind": "new",
+      "new_kr": "전체 해제",
+      "new_zh": "取消全選",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1197/id",
+      "kind": "new",
+      "new_kr": "limtochess_ego_auto_manual_only",
+      "new_zh": "limtochess_ego_auto_manual_only",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1197/content",
+      "kind": "new",
+      "new_kr": "수동 사용",
+      "new_zh": "手動使用",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1198/id",
+      "kind": "new",
+      "new_kr": "limtochess_ego_auto_guide",
+      "new_zh": "limtochess_ego_auto_guide",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1198/content",
+      "kind": "new",
+      "new_kr": "자동으로 사용할 E.G.O를 선택해 주세요.",
+      "new_zh": "請選擇要自動使用的E.G.O。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1199/id",
+      "kind": "new",
+      "new_kr": "limtochess_ego_auto_guide_manual",
+      "new_zh": "limtochess_ego_auto_guide_manual",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1199/content",
+      "kind": "new",
+      "new_kr": "선택하지 않은 E.G.O도 전투 중 직접 사용할 수 있습니다.",
+      "new_zh": "未選擇的E.G.O也可以在戰鬥中手動使用。",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1200/id",
+      "kind": "new",
+      "new_kr": "limtochess_confirm_ego_auto_all_title",
+      "new_zh": "limtochess_confirm_ego_auto_all_title",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1200/content",
+      "kind": "new",
+      "new_kr": "E.G.O 자동 사용 일괄 설정",
+      "new_zh": "E.G.O自動使用批次設定",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1201/id",
+      "kind": "new",
+      "new_kr": "limtochess_confirm_ego_auto_all_on",
+      "new_zh": "limtochess_confirm_ego_auto_all_on",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1201/content",
+      "kind": "new",
+      "new_kr": "편성한 모든 수감자의 E.G.O를 <color=#5D86FF>자동 사용</color>으로 설정하시겠습니까?",
+      "new_zh": "要將編隊中所有罪人的E.G.O設定為<color=#5D86FF>自動使用</color>嗎？",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1202/id",
+      "kind": "new",
+      "new_kr": "limtochess_confirm_ego_auto_all_off",
+      "new_zh": "limtochess_confirm_ego_auto_all_off",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1202/content",
+      "kind": "new",
+      "new_kr": "편성한 모든 수감자의 E.G.O를 <color=#FF4242>수동 사용</color>으로 설정하시겠습니까?",
+      "new_zh": "要將編隊中所有罪人的E.G.O設定為<color=#FF4242>手動使用</color>嗎？",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1203/id",
+      "kind": "new",
+      "new_kr": "limtochess_confirm_ego_auto_switch_on",
+      "new_zh": "limtochess_confirm_ego_auto_switch_on",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1203/content",
+      "kind": "new",
+      "new_kr": "<size=75%>※ E.G.O 자동 사용 기능은 ON 상태로 유지됩니다.</size>",
+      "new_zh": "<size=75%>※ E.G.O自動使用功能會維持ON狀態。</size>",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1204/id",
+      "kind": "new",
+      "new_kr": "limtochess_confirm_ego_auto_switch_off",
+      "new_zh": "limtochess_confirm_ego_auto_switch_off",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1204/content",
+      "kind": "new",
+      "new_kr": "<size=75%>※ E.G.O 자동 사용 기능은 OFF 상태로 유지됩니다.</size>",
+      "new_zh": "<size=75%>※ E.G.O自動使用功能會維持OFF狀態。</size>",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "id",
+      "ptr": "/dataList/1205/id",
+      "kind": "new",
+      "new_kr": "limtochess_rest_sinner_fragment_label",
+      "new_zh": "limtochess_rest_sinner_fragment_label",
+      "new_origin": "copy",
+      "copy": true,
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "LimtochessUI.json",
+      "field": "content",
+      "ptr": "/dataList/1205/content",
+      "kind": "new",
+      "new_kr": "{0} 인격 조각",
+      "new_zh": "{0} 人格碎片",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    },
+    {
+      "file": "MirrorDungeonRentalName.json",
+      "field": "content",
+      "ptr": "/dataList/41/content",
+      "kind": "new",
+      "new_kr": "충전, 진동",
+      "new_zh": "充能．震顫",
+      "new_origin": "claude",
+      "causes": [
+        {
+          "kind": "new"
+        }
+      ]
+    }
+  ],
+  "causes_version": 1
+}

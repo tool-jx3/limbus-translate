@@ -1,0 +1,24 @@
+{
+  "dataList": [
+    {
+      "id": "abnormality_guide_book_title",
+      "content": "圖鑑"
+    },
+    {
+      "id": "abnormality_guide_book_sort_serial_number",
+      "content": "編號"
+    },
+    {
+      "id": "abnormality_guide_book_sort_grade",
+      "content": "危險等級"
+    },
+    {
+      "id": "abnormality_guide_book_filter_grade",
+      "content": "危險等級"
+    },
+    {
+      "id": "abnormality_guide_book_list_empty",
+      "content": "沒有符合條件的項目。"
+    }
+  ]
+}
