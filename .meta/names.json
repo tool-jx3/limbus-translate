@@ -1,5 +1,5 @@
 {
-  "raw_tag": "raw-20261224",
+  "raw_tag": "raw-20261231",
   "fields": [
     "name",
     "abName",
@@ -838,6 +838,105 @@
           ],
           "examples": [
             "UserBanner.json|/dataList/24/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "2026 크리스마스 이벤트",
+      "variants": [
+        {
+          "jp": "2026クリスマスイベント",
+          "en": "2026 Christmas Event",
+          "renderings": [
+            {
+              "zh": "2026聖誕節活動",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UserTicket-EGOBg.json|/dataList/83/name",
+            "UserTicket-L.json|/dataList/83/name",
+            "UserTicket-R.json|/dataList/83/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "2026 크리스마스 이벤트 - UI 스킨",
+      "variants": [
+        {
+          "jp": "2026クリスマスイベント - UIスキン",
+          "en": "2026 Christmas Event - UI Skin",
+          "renderings": [
+            {
+              "zh": "2026聖誕節活動 - UI造型",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UiSkin.json|/dataList/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "2026 크리스마스 이벤트 - 특별 티켓",
+      "variants": [
+        {
+          "jp": "2026クリスマスイベント - 特別チケット",
+          "en": "2026 Christmas Event - Special Ticket",
+          "renderings": [
+            {
+              "zh": "2026聖誕節活動 - 特別車票",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UserTicket-EGOBg.json|/dataList/84/name",
+            "UserTicket-L.json|/dataList/84/name",
+            "UserTicket-R.json|/dataList/84/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "2026 크리스마스 이벤트 배너",
+      "variants": [
+        {
+          "jp": "2026クリスマスイベントバナー",
+          "en": "2026 Christmas Event Banner",
+          "renderings": [
+            {
+              "zh": "2026聖誕節活動橫幅",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UserBanner.json|/dataList/99/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "2026 크리스마스 이벤트 특별 배너",
+      "variants": [
+        {
+          "jp": "2026クリスマスイベント特別バナー",
+          "en": "2026 Christmas Event Special Banner",
+          "renderings": [
+            {
+              "zh": "2026聖誕節活動特別橫幅",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "UserBanner.json|/dataList/100/name"
           ]
         }
       ]
@@ -7195,11 +7294,12 @@
           "renderings": [
             {
               "zh": "「贖罪吧」",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p3.json|/dataList/19/levelList/0/name"
+            "Skills_Abnormality-a1c10p3.json|/dataList/19/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/49/levelList/0/name"
           ]
         }
       ]
@@ -7231,11 +7331,12 @@
           "renderings": [
             {
               "zh": "「審判」",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p3.json|/dataList/17/levelList/0/name"
+            "Skills_Abnormality-a1c10p3.json|/dataList/17/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/35/levelList/0/name"
           ]
         }
       ]
@@ -7249,11 +7350,12 @@
           "renderings": [
             {
               "zh": "「審判之日」",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Passives_Abnormality-a1c10p3.json|/dataList/16/name"
+            "Passives_Abnormality-a1c10p3.json|/dataList/16/name",
+            "Passives_Abnormality-mr8.json|/dataList/61/name"
           ]
         }
       ]
@@ -7322,11 +7424,12 @@
           "renderings": [
             {
               "zh": "「接受刑罰吧」",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p3.json|/dataList/20/levelList/0/name"
+            "Skills_Abnormality-a1c10p3.json|/dataList/20/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/50/levelList/0/name"
           ]
         }
       ]
@@ -7377,13 +7480,14 @@
           "renderings": [
             {
               "zh": "……不可能！",
-              "units": 2,
+              "units": 3,
               "own": true
             }
           ],
           "examples": [
             "Passives_Abnormality-a1c10p3.json|/dataList/0/name",
-            "Passives_Abnormality-a1c10p3.json|/dataList/7/name"
+            "Passives_Abnormality-a1c10p3.json|/dataList/7/name",
+            "Passives_Abnormality-mr8.json|/dataList/55/name"
           ]
         }
       ]
@@ -9010,13 +9114,13 @@
           "renderings": [
             {
               "zh": "剝皮",
-              "units": 4
+              "units": 5
             }
           ],
           "examples": [
             "Skills_Abnormality-a1c10p2.json|/dataList/49/levelList/0/name",
-            "Skills_personality-01.json|/dataList/51/levelList/0/name",
-            "Skills_personality-01.json|/dataList/51/levelList/1/name"
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/11/levelList/0/name",
+            "Skills_personality-01.json|/dataList/51/levelList/0/name"
           ]
         }
       ]
@@ -11359,11 +11463,12 @@
           "renderings": [
             {
               "zh": "強制退場",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p3.json|/dataList/22/levelList/0/name"
+            "Skills_Abnormality-a1c10p3.json|/dataList/22/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/51/levelList/0/name"
           ]
         }
       ]
@@ -12401,6 +12506,82 @@
           ],
           "examples": [
             "Personalities.json|/dataList/164/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "거미집 : 검지",
+      "variants": [
+        {
+          "jp": "蜘蛛の巣 : 人差し指",
+          "en": "The House of Spiders: The Index",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢：食指",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "MirrorDungeonTheme-1.json|/dataList/129/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "거미집 : 약지",
+      "variants": [
+        {
+          "jp": "蜘蛛の巣 : 薬指",
+          "en": "The House of Spiders: The Ring",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢：環指",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "MirrorDungeonTheme-1.json|/dataList/131/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "거미집 : 엄지",
+      "variants": [
+        {
+          "jp": "蜘蛛の巣 : 親指",
+          "en": "The House of Spiders: The Thumb",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢：拇指",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "MirrorDungeonTheme-1.json|/dataList/128/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "거미집 : 중지",
+      "variants": [
+        {
+          "jp": "蜘蛛の巣 : 中指",
+          "en": "The House of Spiders: The Middle",
+          "renderings": [
+            {
+              "zh": "蜘蛛巢：中指",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "MirrorDungeonTheme-1.json|/dataList/130/name"
           ]
         }
       ]
@@ -15764,11 +15945,12 @@
           "renderings": [
             {
               "zh": "戒心",
-              "units": 2
+              "units": 4
             }
           ],
           "examples": [
             "BattleKeywords-a1c10p1.json|/dataList/21/name",
+            "BattleKeywords_Mirror8.json|/dataList/13/name",
             "Bufs-a1c10p1.json|/dataList/21/name"
           ]
         }
@@ -16345,11 +16527,12 @@
           "renderings": [
             {
               "zh": "感謝傾聽",
-              "units": 2
+              "units": 4
             }
           ],
           "examples": [
             "BattleKeywords-a1c10p1.json|/dataList/22/name",
+            "BattleKeywords_Mirror8.json|/dataList/11/name",
             "Bufs-a1c10p1.json|/dataList/22/name"
           ]
         }
@@ -26753,6 +26936,26 @@
       ]
     },
     {
+      "kr": "규칙 위반 : 원피 손상",
+      "variants": [
+        {
+          "jp": "規則違反：原皮損傷",
+          "en": "Rule Violated: Raw Hide Damaged",
+          "renderings": [
+            {
+              "zh": "犯規：損傷原皮",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords_Mirror8.json|/dataList/14/name",
+            "Bufs_Mirror8.json|/dataList/14/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "규칙 위반!",
       "variants": [
         {
@@ -28051,12 +28254,13 @@
           "renderings": [
             {
               "zh": "亮光媒劑",
-              "units": 2,
+              "units": 4,
               "own": true
             }
           ],
           "examples": [
             "BattleKeywords-a1c10p2.json|/dataList/11/name",
+            "BattleKeywords.json|/dataList/658/name",
             "Bufs-a1c10p2.json|/dataList/11/name"
           ]
         }
@@ -38191,11 +38395,12 @@
           "renderings": [
             {
               "zh": "交出來……",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/1/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/1/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/38/levelList/0/name"
           ]
         }
       ]
@@ -39498,11 +39703,12 @@
           "renderings": [
             {
               "zh": "釘縫",
-              "units": 1,
+              "units": 2,
               "own": true
             }
           ],
           "examples": [
+            "Passives.json|/dataList/672/name",
             "Passives_Abnormality-a1c10p2.json|/dataList/9/name"
           ]
         }
@@ -40774,11 +40980,12 @@
           "renderings": [
             {
               "zh": "打磨腦脂",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/57/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/57/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/19/levelList/0/name"
           ]
         }
       ]
@@ -40792,11 +40999,12 @@
           "renderings": [
             {
               "zh": "揮灑腦脂",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/56/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/56/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/18/levelList/0/name"
           ]
         }
       ]
@@ -41715,12 +41923,13 @@
           "renderings": [
             {
               "zh": "懺悔吧",
-              "units": 2
+              "units": 3
             }
           ],
           "examples": [
             "Skills_Abnormality-a1c10p3.json|/dataList/1/levelList/0/name",
-            "Skills_Abnormality-a1c10p3.json|/dataList/14/levelList/0/name"
+            "Skills_Abnormality-a1c10p3.json|/dataList/14/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/46/levelList/0/name"
           ]
         }
       ]
@@ -43341,11 +43550,12 @@
           "renderings": [
             {
               "zh": "判罪",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p3.json|/dataList/2/levelList/0/name"
+            "Skills_Abnormality-a1c10p3.json|/dataList/2/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/29/levelList/0/name"
           ]
         }
       ]
@@ -47710,11 +47920,12 @@
           "renderings": [
             {
               "zh": "還給我……",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/0/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/0/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/37/levelList/0/name"
           ]
         }
       ]
@@ -49551,7 +49762,7 @@
           "renderings": [
             {
               "zh": "糾纏",
-              "units": 3
+              "units": 4
             }
           ],
           "examples": [
@@ -51116,6 +51327,26 @@
             "Skills_Abnormality-a1c10p1.json|/dataList/54/levelList/0/name",
             "Skills_personality-07.json|/dataList/50/levelList/0/name",
             "Skills_personality-07.json|/dataList/50/levelList/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "땀수조절장치 가속",
+      "variants": [
+        {
+          "jp": "縫い目調節装置の加速",
+          "en": "Stitch Count Regulator Acceleration",
+          "renderings": [
+            {
+              "zh": "針數調節器加速",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/660/name",
+            "Bufs.json|/dataList/744/name"
           ]
         }
       ]
@@ -54167,6 +54398,26 @@
       ]
     },
     {
+      "kr": "르 코르 모르슬레(le corps morcelé)",
+      "variants": [
+        {
+          "jp": "ル・コール・モルスレ(le corps morcelé)",
+          "en": "Le Corps Morcelé",
+          "renderings": [
+            {
+              "zh": "破碎的身體（le corps morcelé）",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords_Mirror8.json|/dataList/9/name",
+            "Bufs_Mirror8.json|/dataList/9/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "르 트레튀네르(le trait unaire)",
       "variants": [
         {
@@ -55900,6 +56151,26 @@
           ],
           "examples": [
             "EGOgift_MirrorDungeon.json|/dataList/330/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "리뉴얼 패치워크",
+      "variants": [
+        {
+          "jp": "リニューアルパッチワーク",
+          "en": "Patchwork (Renewal)",
+          "renderings": [
+            {
+              "zh": "翻新拼布",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords_Mirror8.json|/dataList/12/name",
+            "Bufs_Mirror8.json|/dataList/12/name"
           ]
         }
       ]
@@ -59251,11 +59522,12 @@
           "renderings": [
             {
               "zh": "大規模切割",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/53/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/53/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/15/levelList/0/name"
           ]
         }
       ]
@@ -64368,11 +64640,12 @@
           "renderings": [
             {
               "zh": "無底深淵之口",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/6/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/6/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/43/levelList/0/name"
           ]
         }
       ]
@@ -71757,12 +72030,13 @@
           "renderings": [
             {
               "zh": "依循保存的規律",
-              "units": 1,
+              "units": 2,
               "own": true
             }
           ],
           "examples": [
-            "Passives_Abnormality-a1c10p3.json|/dataList/9/name"
+            "Passives_Abnormality-a1c10p3.json|/dataList/9/name",
+            "Passives_Abnormality-mr8.json|/dataList/58/name"
           ]
         }
       ]
@@ -77281,6 +77555,25 @@
       ]
     },
     {
+      "kr": "붉은 신의 사복검",
+      "variants": [
+        {
+          "jp": "赤き神の蛇腹剣",
+          "en": "Whip Sword of the Crimson God",
+          "renderings": [
+            {
+              "zh": "丹紅之神的蛇腹劍",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_MirrorDungeon_8.json|/dataList/18/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "붉은 실",
       "variants": [
         {
@@ -77795,11 +78088,12 @@
           "renderings": [
             {
               "zh": "腦部鞣製",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/51/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/51/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/13/levelList/0/name"
           ]
         }
       ]
@@ -83479,11 +83773,13 @@
           "renderings": [
             {
               "zh": "三針虹彩包縫",
-              "units": 1
+              "units": 3
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/23/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/23/levelList/0/name",
+            "Skills_personality-08.json|/dataList/48/levelList/0/name",
+            "Skills_personality-08.json|/dataList/48/levelList/1/name"
           ]
         }
       ]
@@ -86392,6 +86688,26 @@
       ]
     },
     {
+      "kr": "선물 상자",
+      "variants": [
+        {
+          "jp": "プレゼントの箱",
+          "en": "Gift Box",
+          "renderings": [
+            {
+              "zh": "禮物盒",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/662/name",
+            "Bufs.json|/dataList/746/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "선물 주머니",
       "variants": [
         {
@@ -87771,6 +88087,27 @@
           ],
           "examples": [
             "Passives_Enemy-a1c8p1.json|/dataList/3/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "성탄절 선물과 크리스마스 트리와 우는 아이",
+      "variants": [
+        {
+          "jp": "クリスマスプレゼントとクリスマスツリーと泣く子供",
+          "en": "Holiday Gifts, Christmas Trees, and a Bawling Child",
+          "renderings": [
+            {
+              "zh": "聖誕節禮物、聖誕樹與哭泣的孩子",
+              "units": 4,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passive_Ego.json|/dataList/132/name",
+            "Passive_Ego.json|/dataList/133/name",
+            "Passive_Ego.json|/dataList/134/name"
           ]
         }
       ]
@@ -89181,7 +89518,7 @@
           "renderings": [
             {
               "zh": "贖罪浮雕",
-              "units": 3
+              "units": 4
             }
           ],
           "examples": [
@@ -89201,11 +89538,12 @@
           "renderings": [
             {
               "zh": "贖罪吧",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p3.json|/dataList/9/levelList/0/name"
+            "Skills_Abnormality-a1c10p3.json|/dataList/9/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/47/levelList/0/name"
           ]
         }
       ]
@@ -91640,13 +91978,13 @@
           "renderings": [
             {
               "zh": "切割",
-              "units": 4
+              "units": 5
             }
           ],
           "examples": [
             "Skills_Abnormality-a1c10p2.json|/dataList/52/levelList/0/name",
-            "Skills_personality-01.json|/dataList/52/levelList/0/name",
-            "Skills_personality-01.json|/dataList/52/levelList/1/name"
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/14/levelList/0/name",
+            "Skills_personality-01.json|/dataList/52/levelList/0/name"
           ]
         }
       ]
@@ -92806,11 +93144,13 @@
           "renderings": [
             {
               "zh": "始動",
-              "units": 1
+              "units": 4
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/19/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/19/levelList/0/name",
+            "Skills_personality-08.json|/dataList/49/levelList/0/name",
+            "Skills_personality-08.json|/dataList/49/levelList/1/name"
           ]
         }
       ]
@@ -96567,6 +96907,25 @@
       ]
     },
     {
+      "kr": "시지프 바이블",
+      "variants": [
+        {
+          "jp": "シーシュポスバイブル",
+          "en": "Sisyphean Bible",
+          "renderings": [
+            {
+              "zh": "薛西弗斯聖經",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_MirrorDungeon_8.json|/dataList/20/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "시지프 백화점",
       "variants": [
         {
@@ -97955,11 +98314,12 @@
           "renderings": [
             {
               "zh": "神聖刑罰燭台",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Passives_Abnormality-a1c10p3.json|/dataList/2/name"
+            "Passives_Abnormality-a1c10p3.json|/dataList/2/name",
+            "Passives_Abnormality-mr8.json|/dataList/53/name"
           ]
         }
       ]
@@ -98193,11 +98553,12 @@
           "renderings": [
             {
               "zh": "神的代理人",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Passives_Abnormality-a1c10p3.json|/dataList/1/name"
+            "Passives_Abnormality-a1c10p3.json|/dataList/1/name",
+            "Passives_Abnormality-mr8.json|/dataList/52/name"
           ]
         }
       ]
@@ -98501,11 +98862,13 @@
           "renderings": [
             {
               "zh": "弦線藝數",
-              "units": 1
+              "units": 4
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/20/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/20/levelList/0/name",
+            "Skills_personality-08.json|/dataList/46/levelList/0/name",
+            "Skills_personality-08.json|/dataList/46/levelList/1/name"
           ]
         }
       ]
@@ -98909,11 +99272,12 @@
           "renderings": [
             {
               "zh": "審判",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p3.json|/dataList/7/levelList/0/name"
+            "Skills_Abnormality-a1c10p3.json|/dataList/7/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/32/levelList/0/name"
           ]
         }
       ]
@@ -98965,11 +99329,12 @@
           "renderings": [
             {
               "zh": "審判之日",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Passives_Abnormality-a1c10p3.json|/dataList/10/name"
+            "Passives_Abnormality-a1c10p3.json|/dataList/10/name",
+            "Passives_Abnormality-mr8.json|/dataList/59/name"
           ]
         }
       ]
@@ -100603,11 +100968,12 @@
           "renderings": [
             {
               "zh": "洗淨",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/7/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/7/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/44/levelList/0/name"
           ]
         }
       ]
@@ -103233,11 +103599,12 @@
           "renderings": [
             {
               "zh": "別奪走……",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/2/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/2/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/39/levelList/0/name"
           ]
         }
       ]
@@ -104029,6 +104396,25 @@
           ],
           "examples": [
             "EGOgift_MirrorDungeon.json|/dataList/112/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "야근에 필요한 습관적 되새김질",
+      "variants": [
+        {
+          "jp": "残業に必要な反芻の習慣",
+          "en": "Compulsory Habitual Rumination for Late Night Overtime",
+          "renderings": [
+            {
+              "zh": "加班所需的習慣性反芻",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passive_Ego.json|/dataList/131/name"
           ]
         }
       ]
@@ -107645,11 +108031,12 @@
           "renderings": [
             {
               "zh": "纏來纏去",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/3/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/3/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/40/levelList/0/name"
           ]
         }
       ]
@@ -109748,6 +110135,27 @@
       ]
     },
     {
+      "kr": "열번째 순록",
+      "variants": [
+        {
+          "jp": "10番目のトナカイ",
+          "en": "The Tenth Reindeer",
+          "renderings": [
+            {
+              "zh": "第十隻馴鹿",
+              "units": 6,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_Ego_Personality-03.json|/dataList/12/levelList/0/abName",
+            "Skills_Ego_Personality-03.json|/dataList/12/levelList/1/abName",
+            "Skills_Ego_Personality-03.json|/dataList/12/levelList/2/abName"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "열선",
       "variants": [
         {
@@ -109963,6 +110371,21 @@
       "kr": "염색실",
       "variants": [
         {
+          "jp": "染色糸",
+          "en": "Dyed Thread",
+          "renderings": [
+            {
+              "zh": "染紗",
+              "units": 4
+            }
+          ],
+          "examples": [
+            "BattleKeywords-a1c10p2.json|/dataList/10/name",
+            "BattleKeywords.json|/dataList/659/name",
+            "Bufs-a1c10p2.json|/dataList/10/name"
+          ]
+        },
+        {
           "jp": "染色室",
           "en": "Dyehouse",
           "renderings": [
@@ -109974,20 +110397,6 @@
           "examples": [
             "ScenarioModelCodes-AutoCreated.json|/dataList/719/nickName",
             "ScenarioModelCodes-AutoCreated.json|/dataList/722/nickName"
-          ]
-        },
-        {
-          "jp": "染色糸",
-          "en": "Dyed Thread",
-          "renderings": [
-            {
-              "zh": "染紗",
-              "units": 2
-            }
-          ],
-          "examples": [
-            "BattleKeywords-a1c10p2.json|/dataList/10/name",
-            "Bufs-a1c10p2.json|/dataList/10/name"
           ]
         }
       ]
@@ -111493,11 +111902,12 @@
           "renderings": [
             {
               "zh": "古老之物的掙扎",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/4/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/4/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/41/levelList/0/name"
           ]
         }
       ]
@@ -112453,6 +112863,25 @@
           ],
           "examples": [
             "Personalities.json|/dataList/193/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "오트쿠튀르::\n르누아르 B2F 염색실",
+      "variants": [
+        {
+          "jp": "オートクチュール::\nル・ノワール B2F 染色室",
+          "en": "Haute Couture::\nLe Noir\nB2F Dyehouse",
+          "renderings": [
+            {
+              "zh": "高級訂製服::\n漆黑派 B2F 染坊",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/203/title"
           ]
         }
       ]
@@ -113520,7 +113949,7 @@
           "renderings": [
             {
               "zh": "完美保存",
-              "units": 3
+              "units": 6
             }
           ],
           "examples": [
@@ -113913,6 +114342,44 @@
             "Enemies-a1c8p2.json|/dataList/13/name",
             "ScenarioModelCodes-AutoCreated.json|/dataList/476/name",
             "ScenarioModelCodes-AutoCreated.json|/dataList/524/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "외곽 이웃들을 위한 선물을 준비하던 성탄 전야",
+      "variants": [
+        {
+          "jp": "外郭の隣人たちへのプレゼントを用意していた聖夜",
+          "en": "Vigil of the Nativity: Loading Sledfuls of Gifts for Our Neighbors of the Outskirts",
+          "renderings": [
+            {
+              "zh": "為郊區鄰居們準備禮物的聖誕前夕",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/201/title"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "외곽 이웃들의 선물을 준비하는 야근의 중요성을 설파하던 크리스마스 이브",
+      "variants": [
+        {
+          "jp": "外郭の隣人たちへのプレゼントを用意する上で、残業がいかに重要かを説いていたクリスマスイブ",
+          "en": "Christmas Eve: Sermon on the Importance of Overtime Gift-wrapping for Our Neighbors of the Outskirts",
+          "renderings": [
+            {
+              "zh": "宣揚為郊區鄰居們準備禮物之加班重要性的平安夜",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Personalities.json|/dataList/202/title"
           ]
         }
       ]
@@ -115801,6 +116268,26 @@
       ]
     },
     {
+      "kr": "울보",
+      "variants": [
+        {
+          "jp": "泣き虫",
+          "en": "Crybaby",
+          "renderings": [
+            {
+              "zh": "愛哭鬼",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/663/name",
+            "Bufs.json|/dataList/747/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "울부짖는 물결",
       "variants": [
         {
@@ -116831,13 +117318,14 @@
           "renderings": [
             {
               "zh": "原罪式原皮供應",
-              "units": 2,
+              "units": 3,
               "own": true
             }
           ],
           "examples": [
             "Passives.json|/dataList/653/name",
-            "Passives_Abnormality-a1c10p2.json|/dataList/27/name"
+            "Passives_Abnormality-a1c10p2.json|/dataList/27/name",
+            "Passives_Abnormality-mr8.json|/dataList/47/name"
           ]
         }
       ]
@@ -117828,6 +118316,25 @@
       ]
     },
     {
+      "kr": "위압적인 몸",
+      "variants": [
+        {
+          "jp": "威圧的な身体",
+          "en": "Intimidating Bulk",
+          "renderings": [
+            {
+              "zh": "威壓的身軀",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives_Abnormality-mr8.json|/dataList/48/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "위장된 화평",
       "variants": [
         {
@@ -118633,11 +119140,12 @@
           "renderings": [
             {
               "zh": "削除肉部",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p2.json|/dataList/50/levelList/0/name"
+            "Skills_Abnormality-a1c10p2.json|/dataList/50/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/12/levelList/0/name"
           ]
         }
       ]
@@ -124602,6 +125110,26 @@
       ]
     },
     {
+      "kr": "자동 보호 모드",
+      "variants": [
+        {
+          "jp": "自動保護モード",
+          "en": "Automatic Safestitch Mode",
+          "renderings": [
+            {
+              "zh": "自動保護模式",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Passives.json|/dataList/668/name",
+            "Passives.json|/dataList/671/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "자라나는 꽃",
       "variants": [
         {
@@ -125189,6 +125717,26 @@
           "examples": [
             "BattleKeywords_Refraction5.json|/dataList/31/name",
             "Bufs_Refraction5.json|/dataList/31/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "자유로운 목소리",
+      "variants": [
+        {
+          "jp": "自由な声",
+          "en": "Uncaged Voice",
+          "renderings": [
+            {
+              "zh": "自由的聲音",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords_Mirror8.json|/dataList/10/name",
+            "Bufs_Mirror8.json|/dataList/10/name"
           ]
         }
       ]
@@ -135083,12 +135631,13 @@
           "renderings": [
             {
               "zh": "犯下罪孽了吧……",
-              "units": 2
+              "units": 3
             }
           ],
           "examples": [
             "Skills_Abnormality-a1c10p3.json|/dataList/0/levelList/0/name",
-            "Skills_Abnormality-a1c10p3.json|/dataList/13/levelList/0/name"
+            "Skills_Abnormality-a1c10p3.json|/dataList/13/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/45/levelList/0/name"
           ]
         }
       ]
@@ -141305,11 +141854,12 @@
           "renderings": [
             {
               "zh": "懲罰",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p3.json|/dataList/4/levelList/0/name"
+            "Skills_Abnormality-a1c10p3.json|/dataList/4/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/31/levelList/0/name"
           ]
         }
       ]
@@ -145748,11 +146298,12 @@
           "renderings": [
             {
               "zh": "超高速SPM",
-              "units": 1,
+              "units": 2,
               "own": true
             }
           ],
           "examples": [
+            "Passives.json|/dataList/669/name",
             "Passives_Abnormality-a1c10p2.json|/dataList/8/name"
           ]
         }
@@ -149598,12 +150149,13 @@
           "renderings": [
             {
               "zh": "震響樓層",
-              "units": 2
+              "units": 3
             }
           ],
           "examples": [
             "Skills_Abnormality-a1c10p1.json|/dataList/32/levelList/0/name",
-            "Skills_Abnormality-a1c10p1.json|/dataList/34/levelList/0/name"
+            "Skills_Abnormality-a1c10p1.json|/dataList/34/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/22/levelList/0/name"
           ]
         }
       ]
@@ -151091,11 +151643,12 @@
           "renderings": [
             {
               "zh": "彩色縫線",
-              "units": 1,
+              "units": 2,
               "own": true
             }
           ],
           "examples": [
+            "Passives.json|/dataList/670/name",
             "Passives_Abnormality-a1c10p2.json|/dataList/10/name"
           ]
         }
@@ -154787,6 +155340,25 @@
       ]
     },
     {
+      "kr": "통제를 따르세요",
+      "variants": [
+        {
+          "jp": "統制に従ってください",
+          "en": "Obey My Oversight, Please",
+          "renderings": [
+            {
+              "zh": "請服從管制",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_MirrorDungeon_8.json|/dataList/17/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "통제를위한통제",
       "variants": [
         {
@@ -155208,6 +155780,27 @@
           ],
           "examples": [
             "EGOgift_MirrorDungeon.json|/dataList/328/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "특별 편성 : 크리스마스의 노동",
+      "variants": [
+        {
+          "jp": "特別編成：クリスマスの労働",
+          "en": "TV Special: Christmas Shift",
+          "renderings": [
+            {
+              "zh": "特別節目：聖誕節的勞動",
+              "units": 7,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Egos.json|/dataList/118/name",
+            "Skills_Ego_Personality-03.json|/dataList/12/levelList/0/name",
+            "Skills_Ego_Personality-03.json|/dataList/12/levelList/1/name"
           ]
         }
       ]
@@ -157253,13 +157846,13 @@
           "renderings": [
             {
               "zh": "調色盤",
-              "units": 4
+              "units": 5
             }
           ],
           "examples": [
+            "Announcer.json|/dataList/60/name",
             "RPGSystem/rpg-loc-item-common-a1c10p1.json|/dataList/52/displayName",
-            "RPGSystem/rpg-loc-npc-floor-b2-b.json|/dataList/7/displayName",
-            "RPGSystem/rpg-loc-npc-floor-b2.json|/dataList/9/displayName"
+            "RPGSystem/rpg-loc-npc-floor-b2-b.json|/dataList/7/displayName"
           ]
         }
       ]
@@ -160914,12 +161507,13 @@
           "renderings": [
             {
               "zh": "升騰的罪惡",
-              "units": 1,
+              "units": 2,
               "own": true
             }
           ],
           "examples": [
-            "Passives_Abnormality-a1c10p3.json|/dataList/6/name"
+            "Passives_Abnormality-a1c10p3.json|/dataList/6/name",
+            "Passives_Abnormality-mr8.json|/dataList/62/name"
           ]
         }
       ]
@@ -163869,6 +164463,25 @@
       ]
     },
     {
+      "kr": "해방된 목소리",
+      "variants": [
+        {
+          "jp": "解放された声",
+          "en": "Liberated Voice",
+          "renderings": [
+            {
+              "zh": "被解放的聲音",
+              "units": 1,
+              "own": true
+            }
+          ],
+          "examples": [
+            "EGOgift_MirrorDungeon_8.json|/dataList/19/name"
+          ]
+        }
+      ]
+    },
+    {
       "kr": "해방된 분노",
       "variants": [
         {
@@ -166375,11 +166988,12 @@
           "renderings": [
             {
               "zh": "接受刑罰吧",
-              "units": 1
+              "units": 2
             }
           ],
           "examples": [
-            "Skills_Abnormality-a1c10p3.json|/dataList/10/levelList/0/name"
+            "Skills_Abnormality-a1c10p3.json|/dataList/10/levelList/0/name",
+            "Skills_Abnormality_Mirror8-extreme.json|/dataList/48/levelList/0/name"
           ]
         }
       ]
@@ -168090,6 +168704,27 @@
           ],
           "examples": [
             "Skills_Abnormality-a1c10p2.json|/dataList/21/levelList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "환봉과 본봉",
+      "variants": [
+        {
+          "jp": "環縫いと本縫い",
+          "en": "Chainstitch and Lockstitch",
+          "renderings": [
+            {
+              "zh": "環縫與平縫",
+              "units": 3,
+              "own": true
+            }
+          ],
+          "examples": [
+            "Skills_personality-08.json|/dataList/47/levelList/0/name",
+            "Skills_personality-08.json|/dataList/47/levelList/1/name",
+            "Skills_personality-08.json|/dataList/47/levelList/2/name"
           ]
         }
       ]
@@ -170537,6 +171172,26 @@
           ],
           "examples": [
             "ActionEvents_mowe-re.json|/dataList/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "kr": "휴일근로수당",
+      "variants": [
+        {
+          "jp": "休日労働手当",
+          "en": "Holiday Shift Premium",
+          "renderings": [
+            {
+              "zh": "假日加班津貼",
+              "units": 2,
+              "own": true
+            }
+          ],
+          "examples": [
+            "BattleKeywords.json|/dataList/661/name",
+            "Bufs.json|/dataList/745/name"
           ]
         }
       ]

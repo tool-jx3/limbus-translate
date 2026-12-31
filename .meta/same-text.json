@@ -1,5 +1,5 @@
 {
-  "raw_tag": "raw-20261224",
+  "raw_tag": "raw-20261231",
   "texts": {
     "(800101, FAILURE), (800102, FAILURE), (800104, FAILURE), (800105, FAILURE)": [
       {
@@ -66166,6 +66166,25 @@
         ]
       }
     ],
+    "도감\u0000図鑑\u0000Observation Logs": [
+      {
+        "group": "ui|content||AbnormalityGuideBookUI.json",
+        "keys": [
+          "AbnormalityGuideBookUI.json|/dataList/0/content"
+        ]
+      },
+      {
+        "group": "ui|content||TutorialMainUIText.json",
+        "keys": [
+          "TutorialMainUIText.json|/dataList/1060/content",
+          "TutorialMainUIText.json|/dataList/1216/content",
+          "TutorialMainUIText.json|/dataList/1310/content",
+          "TutorialMainUIText.json|/dataList/580/content",
+          "TutorialMainUIText.json|/dataList/678/content",
+          "TutorialMainUIText.json|/dataList/810/content"
+        ]
+      }
+    ],
     "도깨비팔\u0000ドッケビの腕\u0000Dokkaebi Arms": [
       {
         "group": "keywords|name||BattleKeywords-exme.json",
@@ -108886,17 +108905,17 @@
         ]
       }
     ],
-    "심판\u0000審判\u0000Judgement": [
+    "심판\u0000審判\u0000Judgment": [
+      {
+        "group": "enemy|name||Skills_Abnormality-a1c10p3.json",
+        "keys": [
+          "Skills_Abnormality-a1c10p3.json|/dataList/7/levelList/0/name"
+        ]
+      },
       {
         "group": "enemy|name||Skills_Abnormality_Mirror8-extreme.json",
         "keys": [
           "Skills_Abnormality_Mirror8-extreme.json|/dataList/32/levelList/0/name"
-        ]
-      },
-      {
-        "group": "ui|content||IntroductionPreset.json",
-        "keys": [
-          "IntroductionPreset.json|/dataList/87/content"
         ]
       }
     ],
@@ -143123,6 +143142,34 @@
         "group": "rpg|text||RPGSystem/rpg-loc-ui-common-a1c10p3.json",
         "keys": [
           "RPGSystem/rpg-loc-ui-common-a1c10p3.json|/dataList/16/text"
+        ]
+      }
+    ],
+    "전체 선택\u0000全選択\u0000Select All": [
+      {
+        "group": "ui|content||LimtochessUI.json",
+        "keys": [
+          "LimtochessUI.json|/dataList/1195/content"
+        ]
+      },
+      {
+        "group": "ui|content||StoryVoiceSettingUI.json",
+        "keys": [
+          "StoryVoiceSettingUI.json|/dataList/0/content"
+        ]
+      }
+    ],
+    "전체 해제\u0000全解除\u0000Deselect All": [
+      {
+        "group": "ui|content||LimtochessUI.json",
+        "keys": [
+          "LimtochessUI.json|/dataList/1196/content"
+        ]
+      },
+      {
+        "group": "ui|content||StoryVoiceSettingUI.json",
+        "keys": [
+          "StoryVoiceSettingUI.json|/dataList/1/content"
         ]
       }
     ],

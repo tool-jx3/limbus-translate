@@ -1,77 +1,26 @@
 {
-  "raw_tag": "raw-20261224",
-  "prev_raw_tag": "raw-20261217",
-  "rules_commit": "e88d17b0320e0d4ebd106429003b829ebaa73d95",
+  "raw_tag": "raw-20261231",
+  "prev_raw_tag": "raw-20261224",
+  "rules_commit": "9bac83dcb7b47772922e175cdaaaa4d697e0cdb2",
   "changes": {
-    "unchanged": 282458,
-    "moved": 2209,
-    "changed": 43,
-    "new": 1358,
-    "deleted": 95,
+    "unchanged": 283849,
+    "moved": 0,
+    "changed": 10,
+    "new": 37,
+    "deleted": 0,
     "files_added": [
-      "BattleAnnouncerDlg/Announcer_Palette_62.json",
-      "PersonalityVoiceDlg/Voice_Heathcliff_Santa_40701.json",
-      "PersonalityVoiceDlg/Voice_Ishmael_Contem2_10817.json",
-      "PersonalityVoiceDlg/Voice_Outis_Santa_41101.json",
-      "StoryData/P10817.json"
+      "AbnormalityGuideBookUI.json"
     ],
     "files_changed": [
-      "Announcer.json",
-      "BattleKeywords.json",
-      "BattleKeywords_Mirror8.json",
-      "BattleKeywords_Synergy.json",
-      "BattleSpeechBubbleDlg.json",
-      "BossRaidUI-2.json",
-      "Bufs.json",
-      "Bufs_Mirror8.json",
-      "Bufs_Synergy.json",
-      "EGOVoiceDig/Voice_EGO_DonQuixote_3.json",
-      "EGOgift_MirrorDungeon_7.json",
-      "EGOgift_MirrorDungeon_8.json",
-      "Egos.json",
-      "GachaTitle.json",
-      "IAPProduct-a1c10.json",
-      "IntroductionPreset.json",
+      "AbnormalityGuides.json",
+      "AbnormalityGuides_Mirror.json",
+      "AbnormalityGuides_Refraction2.json",
       "LimtochessUI.json",
-      "MainUIText.json",
-      "MirrorDungeonTheme-1.json",
-      "Passive_Ego.json",
-      "Passives-BossRaid.json",
-      "Passives.json",
-      "Passives_Abnormality-mr8.json",
-      "Personalities.json",
-      "Personality_Get_Condition.json",
-      "SelectDUI.json",
-      "Skills_Abnormality-BossRaid.json",
-      "Skills_Abnormality-a1c10p2.json",
-      "Skills_Abnormality-a1c10p3.json",
-      "Skills_Abnormality-twth.json",
-      "Skills_Abnormality-walpu10.json",
-      "Skills_Abnormality_Mirror8-extreme.json",
-      "Skills_Ego_Personality-03.json",
-      "Skills_Ego_Personality-05.json",
-      "Skills_Ego_Personality-12.json",
-      "Skills_personality-01.json",
-      "Skills_personality-05.json",
-      "Skills_personality-08.json",
-      "Skills_personality-09.json",
-      "SkinUI.json",
-      "StoryTheaterMirrorWorldStoryTitle.json",
-      "SynergyKeyword.json",
-      "UI_Mission_MirrorDungeon8Event.json",
-      "UiSkin.json",
-      "UserBanner.json",
-      "UserTicket-EGOBg.json",
-      "UserTicket-L.json",
-      "UserTicket-R.json"
-    ],
-    "files_shifted": [
-      "EGOgift_MirrorDungeon_7.json",
-      "LimtochessUI.json"
+      "MirrorDungeonRentalName.json"
     ]
   },
-  "copy": 0,
-  "reused": 0,
+  "copy": 18,
+  "reused": 7,
   "number_patched": 0,
   "adjustments": {
     "applied": 508,
@@ -136,21 +85,16 @@
     "expired": []
   },
   "requeue_applied": [],
-  "rewrite_applied": [
-    {
-      "id": "2026-12-24-tv-special-programme",
-      "units": 14
-    }
-  ],
+  "rewrite_applied": [],
   "frozen_changed": [],
   "new_speakers": [],
   "field_changes": [],
   "new_files_default_family": [],
-  "pending": 0,
+  "pending": 22,
   "name_table": {
-    "raw_tag": "raw-20261224",
-    "built": false,
-    "names": 9069,
-    "same_texts": 5611
+    "raw_tag": "raw-20261231",
+    "built": true,
+    "names": 9100,
+    "same_texts": 5614
   }
 }

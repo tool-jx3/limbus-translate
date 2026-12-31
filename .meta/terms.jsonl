@@ -120,3 +120,5 @@
 {"kr":"환봉과 본봉","zh":"環縫與平縫","key":"Skills_personality-08.json|/dataList/47/levelList/0/name","batch":"20261224T032936-120f5888","raw_tag":"raw-20261224","time":"2026-12-24T03:30:58Z"}
 {"kr":"특별 편성","zh":"特別節目","key":"GachaTitle.json|/dataList/226/content","batch":"20261224T034041-20addab9","raw_tag":"raw-20261224","time":"2026-12-24T03:43:53Z"}
 {"kr":"외곽 이웃들을 위한 선물을 준비하던 성탄 전야","zh":"為郊區鄰居們準備禮物的平安夜","key":"MainUIText.json|/dataList/534/content","batch":"20261224T034041-20addab9","raw_tag":"raw-20261224","time":"2026-12-24T03:43:53Z"}
+{"kr":"자동 사용","zh":"自動使用","key":"LimtochessUI.json|/dataList/1194/content","batch":"20261231T031646-ef33bc72","raw_tag":"raw-20261231","time":"2026-12-31T03:17:19Z"}
+{"kr":"수동 사용","zh":"手動使用","key":"LimtochessUI.json|/dataList/1197/content","batch":"20261231T031646-ef33bc72","raw_tag":"raw-20261231","time":"2026-12-31T03:17:19Z"}
