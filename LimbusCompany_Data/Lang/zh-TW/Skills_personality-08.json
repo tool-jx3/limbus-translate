@@ -3103,7 +3103,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "弦線藝數",
+          "name": "穿線",
           "desc": "[WhenUse] 消耗自身3回 [ChargeNoirAlly]，最終威力+1\n[WhenUse] 使自身增加6回 [ChargeNoirAlly] (每回合最多2次)",
           "coinlist": [
             {},
@@ -3124,7 +3124,7 @@
         },
         {
           "level": 2,
-          "name": "弦線藝數",
+          "name": "穿線",
           "desc": "<style=\"highlight\">若自身的速度值高於目標，則拚點威力+(速度值差距/2)(最多3，無條件捨去)</style>\n\n[WhenUse] 消耗自身3回 [ChargeNoirAlly]，最終威力+1\n[WhenUse] 使自身增加6回 [ChargeNoirAlly] (每回合最多2次)",
           "coinlist": [
             {},
@@ -3145,7 +3145,7 @@
         },
         {
           "level": 4,
-          "name": "弦線藝數",
+          "name": "穿線",
           "desc": "若自身的速度值高於目標，則拚點威力+<style=\"highlight\">(速度值差距)</style>(最多3)\n\n[WhenUse] 消耗自身3回 [ChargeNoirAlly]，最終威力+1\n<style=\"highlight\">[WhenUse] 若自身的 [ChargeNoirAlly] 強度不低於3，則最終威力+1、造成的傷害+20%</style>\n[WhenUse] 使自身增加6回 [ChargeNoirAlly] (每回合最多2次)",
           "coinlist": [
             {},

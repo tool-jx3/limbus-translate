@@ -1174,7 +1174,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "予彌留者以莊嚴哀悼",
+          "name": "予生者以莊嚴哀悼",
           "desc": "",
           "coinlist": [
             {
@@ -1201,7 +1201,7 @@
         },
         {
           "level": 2,
-          "name": "予彌留者以莊嚴哀悼",
+          "name": "予生者以莊嚴哀悼",
           "desc": "若目標的 [Sinking] 強度與兩種 [SinkingWhite] 的點數之和不低於6點，則使本技能的硬幣威力+1\n[WinDuel] 使目標增加1回 [Sinking]\n[EndSkill] 使自身獲得(最大共鳴數)點 [BulletLament] (最多6點)\n- 若該共鳴為完全共鳴，則改為使自身獲得(最大共鳴數×2)點(最多12點)",
           "coinlist": [
             {
@@ -1228,7 +1228,7 @@
         },
         {
           "level": 4,
-          "name": "予彌留者以莊嚴哀悼",
+          "name": "予生者以莊嚴哀悼",
           "desc": "若自身的 [BulletLament] 不低於10點，則使本技能的拚點威力+1\n目標的 [Sinking] 強度與兩種 [SinkingWhite] 的點數之和<style=\"highlight\">每有6點，使本技能的硬幣威力+1(最多+2)</style>\n[WinDuel] 使目標增加1回 [Sinking]\n[EndSkill] 使自身獲得(最大共鳴數)點 [BulletLament] (最多6點)\n- 若該共鳴為完全共鳴，則改為獲得(最大共鳴數×2)點 (最多12點)\n<style=\"highlight\">- 若該共鳴為完全共鳴且共鳴數不低於4點，則改為使自身 [ReloadLament]</style>",
           "coinlist": [
             {

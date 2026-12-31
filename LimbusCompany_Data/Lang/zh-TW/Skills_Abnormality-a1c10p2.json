@@ -581,7 +581,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "弦線藝數",
+          "name": "穿線",
           "desc": "自身每帶有2級 [ChargeKhaki] 強度，則使本技能的拚點威力+1(最多+3)\n[WhenUse] 下回合使自身獲得1層 [Agility]",
           "coinlist": [
             {

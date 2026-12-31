@@ -922,7 +922,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "碎骨機",
+          "name": "碎骨",
           "desc": "",
           "coinlist": [
             {
@@ -943,7 +943,7 @@
         },
         {
           "level": 2,
-          "name": "碎骨機",
+          "name": "碎骨",
           "desc": "[WhenUse] 若目標的 [Burst] 強度不低於15級且 [Burst] 回數不低於3回，則本技能不會增加 [Burst] 強度或 [Burst] 回數，而改為使本技能的硬幣威力+1\n[WinDuel] 使目標增加1回 [Burst]",
           "coinlist": [
             {
@@ -967,7 +967,7 @@
         },
         {
           "level": 4,
-          "name": "碎骨機",
+          "name": "碎骨",
           "desc": "若目標的 [Burst] 強度不低於6級，則使本技能的硬幣威力+1\n[WhenUse] 若目標的 [Burst] 強度不低於15級且 [Burst] 回數不低於3回，則本技能不會增加 [Burst] 強度或 [Burst] 回數，而改為使本技能的硬幣威力+1\n- 若目標屬於<血魔>或<血袋>，則使本技能的硬幣威力額外+1\n[WinDuel] 使目標增加1回 [Burst]",
           "coinlist": [
             {

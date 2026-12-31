@@ -1,0 +1,681 @@
+{
+  "tag": "zh-TW-20261231.7",
+  "prev_tag": "zh-TW-20261231.6",
+  "released_at": "2026-12-31T08:36:05Z",
+  "prev_released_at": "2026-12-31T08:31:18Z",
+  "raw_tag": "raw-20261231",
+  "prev_raw_tag": "raw-20261231",
+  "rules_commit": "3543b7c59c3f5fcd7dbf4f56a4247852619bb6da",
+  "prev_rules_commit": "77790020ba6a7db95849580d2a6932b193b4f583",
+  "counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 34
+  },
+  "copy_counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 0
+  },
+  "other_files": [],
+  "entries": [
+    {
+      "file": "Passives.json",
+      "field": "desc",
+      "ptr": "/dataList/668/desc",
+      "kind": "zh-changed",
+      "new_kr": "전투 시작 시 자신의 최대 체력의 ([ChargeNoirAlly] 위력 + [Agility] x 2)%만큼 보호막 얻음 (최대 8%)\n\n자신을 포함한 <르누아르> 소속 아군 인격이 적에게 피격 후 해당 스킬 공격 종료 시 공격자를 ‘실 걸기’로 일방 공격함 (턴당 1회)",
+      "old_zh": "戰鬥開始時，獲得自身體力上限( [ChargeNoirAlly] 強度+ [Agility] ×2)%的護盾(最多8%)\n\n包含自身在內的<漆黑派>所屬友方人格受到敵人攻擊後，於該技能攻擊結束時，以「弦線藝數」對攻擊者發動單方面攻擊(每回合最多1次)",
+      "new_zh": "戰鬥開始時，獲得自身體力上限( [ChargeNoirAlly] 強度+ [Agility] ×2)%的護盾(最多8%)\n\n包含自身在內的<漆黑派>所屬友方人格受到敵人攻擊後，於該技能攻擊結束時，以「穿線」對攻擊者發動單方面攻擊(每回合最多1次)",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "引用的技能名「실 걸기」改為「穿線」"
+        }
+      ]
+    },
+    {
+      "file": "Passives.json",
+      "field": "desc",
+      "ptr": "/dataList/671/desc",
+      "kind": "zh-changed",
+      "new_kr": "전투 시작 시 자신의 최대 체력의 ([ChargeNoirAlly] 위력 <style=\"highlight\">x 2</style> + [Agility] x <style=\"highlight\">4</style>)%만큼 보호막 얻음 (최대 <style=\"highlight\">16%</style>)\n\n자신을 포함한 <르누아르> 소속 아군 인격이 적에게 피격 후 해당 스킬 공격 종료 시 공격자를 ‘실 걸기’로 일방 공격함 (턴당 1회)",
+      "old_zh": "戰鬥開始時，獲得自身體力上限( [ChargeNoirAlly] 強度<style=\"highlight\">×2</style>+ [Agility] ×<style=\"highlight\">4</style>)%的護盾(最多<style=\"highlight\">16%</style>)\n\n包含自身在內的<漆黑派>所屬友方人格受到敵人攻擊後，於該技能攻擊結束時，以「弦線藝數」對攻擊者發動單方面攻擊(每回合最多1次)",
+      "new_zh": "戰鬥開始時，獲得自身體力上限( [ChargeNoirAlly] 強度<style=\"highlight\">×2</style>+ [Agility] ×<style=\"highlight\">4</style>)%的護盾(最多<style=\"highlight\">16%</style>)\n\n包含自身在內的<漆黑派>所屬友方人格受到敵人攻擊後，於該技能攻擊結束時，以「穿線」對攻擊者發動單方面攻擊(每回合最多1次)",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "引用的技能名「실 걸기」改為「穿線」"
+        }
+      ]
+    },
+    {
+      "file": "Skills_Abnormality-a1c10p2.json",
+      "field": "name",
+      "ptr": "/dataList/20/levelList/0/name",
+      "kind": "zh-changed",
+      "new_kr": "실 걸기",
+      "old_zh": "弦線藝數",
+      "new_zh": "穿線",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "「실 걸기」是縫紉的穿線（JP 糸掛け、EN Threading）"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-01.json",
+      "field": "name",
+      "ptr": "/dataList/21/levelList/0/name",
+      "kind": "zh-changed",
+      "new_kr": "남은자에게 엄숙한 애도를",
+      "old_zh": "予彌留者以莊嚴哀悼",
+      "new_zh": "予生者以莊嚴哀悼",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "「남은 자」是留下來的人，「彌留者」是快過世的人"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-01.json",
+      "field": "name",
+      "ptr": "/dataList/21/levelList/1/name",
+      "kind": "zh-changed",
+      "new_kr": "남은자에게 엄숙한 애도를",
+      "old_zh": "予彌留者以莊嚴哀悼",
+      "new_zh": "予生者以莊嚴哀悼",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "「남은 자」是留下來的人，「彌留者」是快過世的人"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-01.json",
+      "field": "name",
+      "ptr": "/dataList/21/levelList/2/name",
+      "kind": "zh-changed",
+      "new_kr": "남은자에게 엄숙한 애도를",
+      "old_zh": "予彌留者以莊嚴哀悼",
+      "new_zh": "予生者以莊嚴哀悼",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "「남은 자」是留下來的人，「彌留者」是快過世的人"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-06.json",
+      "field": "name",
+      "ptr": "/dataList/17/levelList/0/name",
+      "kind": "zh-changed",
+      "new_kr": "뼈 부수기",
+      "old_zh": "碎骨機",
+      "new_zh": "碎骨",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "「뼈 부수기」是打碎骨頭的動作，不是機器"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-06.json",
+      "field": "name",
+      "ptr": "/dataList/17/levelList/1/name",
+      "kind": "zh-changed",
+      "new_kr": "뼈 부수기",
+      "old_zh": "碎骨機",
+      "new_zh": "碎骨",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "「뼈 부수기」是打碎骨頭的動作，不是機器"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-06.json",
+      "field": "name",
+      "ptr": "/dataList/17/levelList/2/name",
+      "kind": "zh-changed",
+      "new_kr": "뼈 부수기",
+      "old_zh": "碎骨機",
+      "new_zh": "碎骨",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "「뼈 부수기」是打碎骨頭的動作，不是機器"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-08.json",
+      "field": "name",
+      "ptr": "/dataList/46/levelList/0/name",
+      "kind": "zh-changed",
+      "new_kr": "실 걸기",
+      "old_zh": "弦線藝數",
+      "new_zh": "穿線",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "「실 걸기」是縫紉的穿線（JP 糸掛け、EN Threading）"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-08.json",
+      "field": "name",
+      "ptr": "/dataList/46/levelList/1/name",
+      "kind": "zh-changed",
+      "new_kr": "실 걸기",
+      "old_zh": "弦線藝數",
+      "new_zh": "穿線",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "「실 걸기」是縫紉的穿線（JP 糸掛け、EN Threading）"
+        }
+      ]
+    },
+    {
+      "file": "Skills_personality-08.json",
+      "field": "name",
+      "ptr": "/dataList/46/levelList/2/name",
+      "kind": "zh-changed",
+      "new_kr": "실 걸기",
+      "old_zh": "弦線藝數",
+      "new_zh": "穿線",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "「실 걸기」是縫紉的穿線（JP 糸掛け、EN Threading）"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S322B.json",
+      "field": "content",
+      "ptr": "/dataList/8/content",
+      "kind": "zh-changed",
+      "new_kr": "보아라, 눈물도 흘리지 않지 않는가? 거짓 고해라는 것이다.",
+      "old_zh": "看，他不是連眼淚都流不出來嗎？這是虛偽的告解。",
+      "new_zh": "看，他不是連眼淚都沒流嗎？這是虛偽的告解。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：KR 是「沒流」，不是「流不出來」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S409B.json",
+      "field": "content",
+      "ptr": "/dataList/43/content",
+      "kind": "zh-changed",
+      "new_kr": "괜찮을 거야, 삼조 씨. 이분들은 우리 재생 앰플을 장착한 K사 경비들과도 맞서 싸워 놓고 생채기 하나 없으신 실력자들인데.",
+      "old_zh": "不會有事的，三朝先生。他們可是與配備了再生安瓿的K公司員工戰鬥後還能毫髮無傷的實力派。",
+      "new_zh": "不會有事的，三朝先生。他們可是與配備了再生安瓿的K公司警衛戰鬥後還能毫髮無傷的實力派。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「경비들」是警衛，不是員工"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S421B.json",
+      "field": "content",
+      "ptr": "/dataList/34/content",
+      "kind": "zh-changed",
+      "new_kr": "죄다 수틀린 것 마냥 의심을 지울 기회를 걷어차는 게, 나 죽여주세요~ 하는 것 같네요.",
+      "old_zh": "你竟然如此欣然地放棄了唯一脫罪的機會，就像是在說「請殺了我～」一樣呢。",
+      "new_zh": "一個個都像是鬧彆扭似的，把洗清嫌疑的機會一腳踢開，就像是在說「請殺了我吧～」一樣呢。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「죄다」是所有人，「수틀린」是不順心；譯文寫成「欣然」「唯一」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S427B.json",
+      "field": "content",
+      "ptr": "/dataList/31/content",
+      "kind": "zh-changed",
+      "new_kr": "아직 한 명 더 남아있는 모양인데.",
+      "old_zh": "你似乎還有一個人要見。",
+      "new_zh": "看來還剩下一個人呢。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：KR 是「還剩一個人」，不是「你還有一個人要見」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S428B.json",
+      "field": "content",
+      "ptr": "/dataList/20/content",
+      "kind": "zh-changed",
+      "new_kr": "…동백은 틀림없이 저를 찌를 생각으로 기다리고 있었을 거예요.",
+      "old_zh": "……冬柏一定是為了刺傷我而在這裡等這著。",
+      "new_zh": "……冬柏一定是打算刺殺我，才會在那裡等著。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：錯字「等這著」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S428B.json",
+      "field": "content",
+      "ptr": "/dataList/26/content",
+      "kind": "zh-changed",
+      "new_kr": "뭔…? 무슨… 우리 동료가 대신 칼에 찔려서 죽다가 살아났는데 잘 됐다는 말이나 하다니…",
+      "old_zh": "啥……？什麼……我們的同伴被刺死後又復生，你卻在說什麼這很好之類的話……",
+      "new_zh": "啥……？什麼……我們的同伴替人挨了刀，死了又活過來，你居然還說什麼這很好……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：漏掉「대신」（替人挨刀）"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S447B.json",
+      "field": "content",
+      "ptr": "/dataList/60/content",
+      "kind": "zh-changed",
+      "new_kr": "머리가 함몰된 사람이 ‘재생 앰플’을 맞으면 머리가 멀쩡한 모습을 원형이라고 기억하니까.",
+      "old_zh": "如果一個頭袋上有洞的人使用了再生安瓿，就會把頭部完好無損的模樣認為是原本的模樣。",
+      "new_zh": "如果一個頭部凹陷的人使用了再生安瓿，就會把頭部完好無損的模樣記成原本的模樣。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：錯字「頭袋」；「함몰」是凹陷，不是破洞"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S447B.json",
+      "field": "content",
+      "ptr": "/dataList/82/content",
+      "kind": "zh-changed",
+      "new_kr": "그러니까 자유로울 수 있었던 거야. 생존에 대한 집착으로부터.",
+      "old_zh": "這就是我們為什麼能夠從對生存的迷戀中解脫出來。",
+      "new_zh": "所以我們才能夠自由。擺脫對生存的執著。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「집착」是執著，不是迷戀"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S504B.json",
+      "field": "content",
+      "ptr": "/dataList/67/content",
+      "kind": "zh-changed",
+      "new_kr": "그럼 우리가 맛집은 풀코스로 알려줄게. 서비스로.",
+      "old_zh": "然後為了讓這筆交易更令人開心，我們還會派人給你們當美食嚮導。是售後服務哦。",
+      "new_zh": "那樣的話，我們就把好吃的店整套介紹給你們。算免費招待。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「서비스」是免費招待，不是售後服務；「派人當嚮導」是 KR 沒有的內容"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S514B.json",
+      "field": "content",
+      "ptr": "/dataList/43/content",
+      "kind": "zh-changed",
+      "new_kr": "허탈함… 이었슴다.",
+      "old_zh": "純粹的……無力感。",
+      "new_zh": "是……虛脫感。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「純粹的」是 KR 沒有的內容，「허탈함」是虛脫"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S610B.json",
+      "field": "content",
+      "ptr": "/dataList/47/content",
+      "kind": "zh-changed",
+      "new_kr": "보고 있으니까 기가 차 죽겠군.",
+      "old_zh": "聽得我都傻眼了。",
+      "new_zh": "看得我都傻眼了。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：KR 是「看著」，不是聽"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S632B.json",
+      "field": "content",
+      "ptr": "/dataList/20/content",
+      "kind": "zh-changed",
+      "new_kr": "…모노리스 때와는 달리 이번은 정석적인 뒤틀림. 파우스트에 의하면 뒤틀림은 필연처럼 진행되기 시작합니다. 뒤틀림 주체의 강한 의지 없이 물리적 개입만으로는 해당 현상을 사전에 막을 수 없습니다.",
+      "old_zh": "……與獨石那一次不同，這次是正常產生的扭曲。浮士德認為，扭曲就像是必然一般開始並進行。如果沒有扭曲主體自身的強烈意志，僅僅進行物理干預的話，是無法在事前阻止這種現象發生的。",
+      "new_zh": "……與獨石那一次不同，這次是典型的扭曲。浮士德認為，扭曲就像是必然一般開始並進行。如果沒有扭曲主體自身的強烈意志，僅僅進行物理干預的話，是無法在事前阻止這種現象發生的。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「정석적인」是典型的"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S647B.json",
+      "field": "content",
+      "ptr": "/dataList/77/content",
+      "kind": "zh-changed",
+      "new_kr": "터가 좋지 않으니, 아무것도 세우면 안 된다고. 수많은 건축가가 입을 모아서 말했대.",
+      "old_zh": "這裡地勢不好，什麼都不能建。許多建築家們都這麼說過。",
+      "new_zh": "這塊地不好，什麼都不能建。許多建築家都異口同聲地這麼說過。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「터」是地，不是地勢；「입을 모아서」漏譯"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S713B.json",
+      "field": "content",
+      "ptr": "/dataList/10/content",
+      "kind": "zh-changed",
+      "new_kr": "서로 만나면 헐뜯고 싸우기에 바빴죠. 혈귀는 인간들을 사냥하려고 했고… 인간들은 혈귀를 미워하기 시작했습니다.",
+      "old_zh": "每次相遇都相互廝殺，忙於戰鬥。血魔試圖捕食人類……而人類開始憎恨血魔。",
+      "new_zh": "每次相遇都忙著互相詆毀、爭鬥。血魔試圖捕食人類……而人類開始憎恨血魔。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「헐뜯고」是詆毀，不是廝殺"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S728B.json",
+      "field": "content",
+      "ptr": "/dataList/22/content",
+      "kind": "zh-changed",
+      "new_kr": "신부는 이 모두에게 정성스러운 마음을 담아 보살피려고 했지만 실패했죠. ",
+      "old_zh": "神父真誠地關心這裡的每個人……但失敗了。",
+      "new_zh": "神父曾真心誠意地想照料這裡的每個人，但失敗了。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「보살피려고」是想照料，不只是關心"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S736B.json",
+      "field": "content",
+      "ptr": "/dataList/136/content",
+      "kind": "zh-changed",
+      "new_kr": "하지만 저는… …입니다. 인간들과 살 수는…",
+      "old_zh": "但我是……和人類一起生活的話……",
+      "new_zh": "但我是……。我不能和人類一起生活……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「살 수는…」是「不能生活」，譯文沒有否定"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S737B.json",
+      "field": "content",
+      "ptr": "/dataList/79/content",
+      "kind": "zh-changed",
+      "new_kr": "그분의 가르침 대로.",
+      "old_zh": "正如他所說的一樣。",
+      "new_zh": "一如那一位的教誨。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「가르침」是教誨，不是「所說的」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S810B.json",
+      "field": "content",
+      "ptr": "/dataList/29/content",
+      "kind": "zh-changed",
+      "new_kr": "놓치지 말고, 버리지 말라. 젊음은 영원무궁하리라.",
+      "old_zh": "機不可失，亦不可棄。青春將永恆不朽。",
+      "new_zh": "莫失，莫棄。芳齡永繼。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「놓치지 말고」是不要失去，不是「機不可失」；原典是《紅樓夢》寶玉與金鎖上的句子"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S812A.json",
+      "field": "content",
+      "ptr": "/dataList/18/content",
+      "kind": "zh-changed",
+      "new_kr": "스물여덟 번 째 참가자… 사씨 가문의 대정.",
+      "old_zh": "第二十八位參加者……史氏家族的達正。",
+      "new_zh": "第二十八位參加者……史氏家族的大政。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：同一人在 P10516 已譯「史大政」，JP 也寫「大政」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S830I1.json",
+      "field": "content",
+      "ptr": "/dataList/34/content",
+      "kind": "zh-changed",
+      "new_kr": "어느새 그 바람이 저를 조금씩 흘러가게 하고 있었나 봐요.",
+      "old_zh": "不知不覺間，那陣風將我吹往他處。",
+      "new_zh": "不知不覺間，那陣風似乎正一點一點地推著我往前走。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「조금씩」與推測語氣漏譯"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S912B.json",
+      "field": "content",
+      "ptr": "/dataList/145/content",
+      "kind": "zh-changed",
+      "new_kr": "관리자님께서 황금가지의 위치를 묻는군요.",
+      "old_zh": "其正在詢問金枝的位置。",
+      "new_zh": "經理在詢問金枝的位置。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「관리자님」漏譯成「其」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S951B.json",
+      "field": "content",
+      "ptr": "/dataList/58/content",
+      "kind": "zh-changed",
+      "new_kr": "내게는 고통밖에 없습니다. 그 외에는…",
+      "old_zh": "我只剩下我的痛苦，而我……",
+      "new_zh": "我唯有痛苦。除此之外……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-community-review.yaml",
+          "reason": "對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「그 외에는」是「除此之外」，譯文寫成「而我……」"
+        }
+      ]
+    }
+  ],
+  "causes_version": 1,
+  "rules": {
+    "adjustment:2026-12-31-community-review.yaml": {
+      "kind": "adjustment",
+      "id": "2026-12-31-community-review.yaml",
+      "path": "rules/adjustments/2026-12-31-community-review.yaml",
+      "title": "2026-12-31-community-review.yaml",
+      "commit": "3543b7c59c3f5fcd7dbf4f56a4247852619bb6da"
+    }
+  }
+}
