@@ -44,6 +44,11 @@ type Verdict struct {
 // none). The build and the site keep name-differs a warning, as they judge
 // translations that are already there.
 //
+// A number of a game mechanic that does not match KR (number-mismatch,
+// threshold-mismatch) is a warning in the check and hard here, unless the note
+// writes the KR numbers in question: the check cannot read every wording, so a
+// translator who looked again may keep the text by saying why.
+//
 // Foreign names are warned about only when the translation is accepted, so a
 // rejected verdict never carries them. A foreign name that this translation
 // itself gives a name of kr, by an entry or by the main rendering of the
@@ -66,6 +71,11 @@ func Judge(env Env, prov []rules.Term, file, pointer, kr, zh, note, jp, en strin
 	warnOnly := env.Rules.GlossaryWarnOnly(file)
 	for j := range issues {
 		if issues[j].Code == validate.CodeTermMissing && !warnOnly && hardEntry(entries, issues[j]) && !noteNames(entries, issues[j], note) {
+			issues[j].Severity = validate.SeverityHard
+		}
+	}
+	for j := range issues {
+		if len(issues[j].Numbers) > 0 && !validate.HasNumbers(note, issues[j].Numbers) {
 			issues[j].Severity = validate.SeverityHard
 		}
 	}

@@ -1,0 +1,1071 @@
+- key: EGOgift_StoryDungeon.json|/dataList/35/desc
+  raw: raw-20261231
+  kr_sha: 37afe645ce7df279f4c8f54872f2e4a087eaf961d54c532a8043ead980865dd3
+  zh: 若自身的速度值高於目標，則使自身的拚點威力+(速度值÷2)(最多+3)。
+  reason: 數值檢查找出的舊譯錯誤：KR 是速度除以 2，舊譯寫除以 3
+  rule: one-off
+- key: Skills_Abnormality_Refraction2_bokgak.json|/dataList/72/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 4f962a4c27ce851d2e908c31ce5465c302bad11eeed09a9a47c7f66848c0713b
+  zh: |-
+    每有1朵玫瑰存活，則使本技能的基礎威力+3
+    [EndBattle] 若沒有玫瑰存活，則下回合對自身施加2層 [Vulnerable]
+  reason: 數值檢查找出的舊譯錯誤：KR 基礎威力 +3，舊譯寫 +2
+  rule: one-off
+- key: Passives-BossRaid.json|/dataList/18/desc
+  raw: raw-20261231
+  kr_sha: 92f7d5689d3351bbd4b3156b00ab707062f232b287261426ba3e64887ca5b9a4
+  zh: |-
+    關卡開始時，使自身獲得5層 [ChoiSwordsmanship]
+
+    每經過3回合，改變自身的本國架勢
+
+    自身的斬擊技能命中時，使自身獲得1級 [Breath] 強度 (每個技能最多1次)
+
+    當下列條件遭到觸發時，使自身改變至包含技能「本國弓術[肉] - 有的放矢」的行動模式
+    - 自身連續2個回合所有技能拚點均失敗時 (無視單方面攻擊)
+    - 自身陷入混亂狀態的下回合
+    - 自身陷入士氣低落或恐慌時
+
+    回合開始時，若自身的 [ChoiSwordsmanship] 層數為最小值或最大值，則發動強力技能
+    若自身於上回合使用了技能「本國弓術[肉] - 有的放矢」，則無視自身 [ChoiSwordsmanship] 層數，發動強力技能
+    自身體力值減少至60%以下時，將無視自身 [ChoiSwordsmanship] 層數，發動強力技能 (每場戰鬥最多1次)
+  reason: 數值檢查找出的舊譯錯誤：漏譯「전투당 1회」
+  rule: one-off
+- key: BattleKeywords-a1c9p2.json|/dataList/18/desc
+  raw: raw-20261231
+  kr_sha: f3fd03508ed11d2ce5110862b5ec23744f32a997c544b6e555a6187de01a85fd
+  zh: |-
+    - 基礎攻擊等級+3、基礎防禦等級+3
+    - 攻擊上回合攻擊過自己的敵方單位時，使自身恢復3點理智值
+    - 理智值不低於0點時，使自身的最終威力+(理智值÷10) (無條件捨去)
+  reason: 數值檢查找出的舊譯錯誤：KR「0 이상」舊譯寫「高於0點」，照比較用語改成「不低於0點」
+  rule: guides/base.md
+- key: Bufs-a1c9p2.json|/dataList/18/desc
+  raw: raw-20261231
+  kr_sha: f3fd03508ed11d2ce5110862b5ec23744f32a997c544b6e555a6187de01a85fd
+  zh: |-
+    - 基礎攻擊等級+3、基礎防禦等級+3
+    - 攻擊上回合攻擊過自己的敵方單位時，使自身恢復3點理智值
+    - 理智值不低於0點時，使自身的最終威力+(理智值÷10) (無條件捨去)
+  reason: 數值檢查找出的舊譯錯誤：KR「0 이상」舊譯寫「高於0點」，照比較用語改成「不低於0點」
+  rule: guides/base.md
+- key: Passives_Assist-a1c9p3.json|/dataList/12/desc
+  raw: raw-20261231
+  kr_sha: b09cb5a60ff04262f468de9651157d1df4892884b3f6c8b89bb4bc8514cd42c2
+  zh: |-
+    戰鬥開始時，使自身獲得 [YellowHarpoon]
+
+    回合開始時，若自身的理智值不低於0點且中指 父輩帶有2層 [ReinforcedTattooSpider] 時，使自身獲得 [YellowHarpoonSin]
+
+    當自身的理智值低於0點時，則使自身失去 [YellowHarpoonSin]
+  reason: 數值檢查找出的舊譯錯誤：KR「0 이상」舊譯寫「高於0點」，照比較用語改成「不低於0點」
+  rule: guides/base.md
+- key: Passives_Assist-a1c9p3.json|/dataList/21/desc
+  raw: raw-20261231
+  kr_sha: 5edc887cf1718a51dbff7b2d67f623cb98ac66296f5e11a47bf0d23c417661d3
+  zh: |-
+    回合結束時，下回合對現存體力不低於50%的敵方單位施加3層 [Binding]。
+    <color=#ff6000><mark=#ff000040><b><u>對即將對自身使用攻擊技能的敵人施加1層 [Reduction]</u></b></mark></color>
+  reason: 數值檢查找出的舊譯錯誤：KR「50% 이상」舊譯寫「高於50%」，照比較用語改成「不低於50%」
+  rule: guides/base.md
+- key: Passives_Assist-a1c9p3.json|/dataList/40/desc
+  raw: raw-20261231
+  kr_sha: d890467e4276193ab334b15d6cdfef63c59c524f21dc6be815592a1c4345080f
+  zh: |-
+    攻擊命中時，對目標施加1層 [CutoffRyoshu]
+    - 回合開始時，自身每帶有10層 [CutbondRyoshu]，使自身施加的 [CutoffRyoshu] 層數+1(最多+4)
+
+    受到攻擊時，使自身受到的傷害減少(自身帶有的 [CutbondRyoshu] 層數 + 目標帶有的 [CutoffRyoshu] 層數)%(最多90%)
+
+    當自身完成攻擊時，若有敵方單位帶有100層 [CutoffRyoshu]，則對其使用強力技能
+  reason: 數值檢查找出的舊譯錯誤：漏譯「최대 90%」
+  rule: one-off
+- key: EGOgift_MirrorDungeon-StoryTheme_2.json|/dataList/15/desc
+  raw: raw-20261231
+  kr_sha: d6a33a8d566ffbadcf8f537fd6587e3f1592abe7a93b5dac60fd1ff930dc7a08
+  zh: |-
+    屬於血魔的所有友方單位基礎技能的硬幣威力+1
+
+    遭遇戰中新的敵方單位增援時，戰鬥開始時使其增加3級 [Laceration] 強度與3回 [Laceration]。
+
+    若友方單位中存在<血魔>，則新的敵方單位增援時觸發全體敵方單位的 [Laceration] 1次，並使全體敵方單位減少1回 [Laceration]
+  reason: 數值檢查找出的舊譯錯誤：KR 流血回數 3，舊譯寫 2
+  rule: one-off
+- key: Bufs-exme.json|/dataList/5/desc
+  raw: raw-20261231
+  kr_sha: 1874cb3185c9261d244436e98e3b9e08956a07e240f21eacd0871a0bece11d9a
+  zh: |-
+    - 最大層數：10
+    - 回合開始時，自身每帶有2層束縛，則對自身施加1層攻擊等級降低 (最多3層)
+    - 回合開始時，對自身施加與本效果層數相同級數的流血強度
+    - 遭到震顫引爆時，對自身施加與本效果層數相同的流血回數 (每回合最多1次)
+    - 回合結束時，下回合對自身施加與本效果層數相同的束縛層數(最多6層)，並使本效果層數減少1層
+  reason: 數值檢查找出的舊譯錯誤：漏譯「턴당 1회」
+  rule: one-off
+- key: BattleKeywords-exme.json|/dataList/5/desc
+  raw: raw-20261231
+  kr_sha: 1874cb3185c9261d244436e98e3b9e08956a07e240f21eacd0871a0bece11d9a
+  zh: |-
+    - 最大層數：10
+    - 回合開始時，自身每帶有2層束縛，則對自身施加1層攻擊等級降低 (最多3層)
+    - 回合開始時，對自身施加與本效果層數相同級數的流血強度
+    - 遭到震顫引爆時，對自身施加與本效果層數相同的流血回數 (每回合最多1次)
+    - 回合結束時，下回合對自身施加與本效果層數相同的束縛層數(最多6層)，並使本效果層數減少1層
+  reason: 數值檢查找出的舊譯錯誤：漏譯「턴당 1회」
+  rule: one-off
+- key: EGOgift_MirrorDungeon_7.json|/dataList/9/desc
+  raw: raw-20261231
+  kr_sha: 0278a78e3868f2576341ec391401403fba7c0ba0f97dd2fd8bbb66c1fbf24f78
+  zh: |-
+    若敵方單位帶有 [VibrationIgnition]，則觸發以下效果
+    - 基礎技能命中時，使其增加1級 [Combustion] 強度(每個技能最多3次)
+    - 基礎技能命中時，若其 [VibrationIgnition] 強度不低於15級，則使其增加1回 [Combustion] (每個技能最多2次)
+    - 其每帶有3級 [Combustion] 強度，使其受到 [VibrationExplosion] 時造成的混亂閾值前移量+1%(最多+15%)
+  reason: 數值檢查找出的舊譯錯誤：KR 上限 15%，舊譯寫 50%
+  rule: one-off
+- key: EGOgift_MirrorDungeon_7.json|/dataList/11/desc
+  raw: raw-20261231
+  kr_sha: 17c5174a0156faba60178e2f08b3522e4edb89803afa1d343c5e94126107f8b9
+  zh: |-
+    回合開始時，若擁有增加 [Combustion] 強度、[Combustion] 回數或施加特殊燒傷攻擊技能的友方單位不低於5名，則在本場戰鬥期間觸發該效果(不包括E.G.O技能、不包括待命人員)
+
+    六協會所屬人格的友方單位，其基礎攻擊技能的加算硬幣威力+2(若為減算硬幣技能，則改為基礎威力+(8÷技能硬幣數)(最少+1；無條件捨去))
+
+    增加 [Combustion] 強度、[Combustion] 回數或施加特殊燒傷之3技能以外的技能，其傷害量+20%(包含E.G.O技能)
+
+    增加 [Combustion] 強度、[Combustion] 回數或施加特殊燒傷攻擊之3技能的加算硬幣威力+1(若為減算硬幣技能，則改為獲得基礎威力+(4÷技能硬幣數) (最少+1；無條件捨去))，且造成的傷害+30%
+    - 編隊內每有一名友方單位與自身所屬同陣營，則該所屬人格的技能造成的傷害+5%(最多+20%，包含待命人員)
+
+    回合結束時，使理智值最低的2名友方單位恢復8點理智值
+    - 若其理智值不高於0點，則使其額外恢復5點理智值
+  reason: 數值檢查找出的舊譯錯誤：KR 傷害 +20%，舊譯寫 +30%
+  rule: one-off
+- key: EGOgift_MirrorDungeon_7.json|/dataList/38/desc
+  raw: raw-20261231
+  kr_sha: 67c6a19efcd225201dcc09636055fc8f92fac1fd322956ef4fcc790b30c1e2a7
+  zh: |-
+    [Combustion] 強度上限 +30
+
+    與帶有 [Combustion] 的目標拚點勝利時，觸發目標的 [Combustion] 1次，並使其的 [Combustion] 回數減少1回 (每人格最多1次)
+
+    對帶有 [Combustion] 的敵方單位使用技能時，根據主要目標帶有的燒傷強度，使該技能的攻擊等級提升(主要目標帶有的 [Combustion] 強度級數 ÷ 10)(最多+8)
+  reason: 數值檢查找出的舊譯錯誤：漏譯「최대 8」
+  rule: one-off
+- key: EGOgift_MirrorDungeon_7.json|/dataList/50/desc
+  raw: raw-20261231
+  kr_sha: 9a2e2a57f17d092cbdc47a5a4f5b4e530c261028f10e9f617db6213134fdfc1c
+  zh: |-
+    若敵方目標的斬擊耐性為1.5或以下時，使其斬擊抗性 +0.3
+    斬擊技能的攻擊等級 +2
+    攻擊斬擊耐性為脆弱(抗性高於1.0；不包含因陷入混亂而導致的抗性改動)的敵方目標時，使造成的斬擊傷害量 +(5+目標的斬擊抗性 × 10)% (最多+25%)
+
+    每帶有1級 [Breath] 強度，則使斬擊技能造成的傷害量 +1.5% (最多+30%)
+
+    將編入順序最早的1名非劍契組的S公司人格計算為屬於劍契組的人格，並使其每回合獲得 [BongukGiftEnhance]
+
+    回合開始時，若戰場上屬於劍契組的人格不少於3名，則觸發該E.G.O飾品 (以參戰人員為基準)
+    - 戰鬥開始時，使裝備了暴怒或傲慢屬性技能的劍契組人格獲得1層 [BongukGiftEnhance]
+  reason: 數值檢查找出的舊譯錯誤：KR「1.0 초과」舊譯寫「抗性1.0以上」，照比較用語改成「抗性高於1.0」
+  rule: guides/base.md
+- key: BattleKeywords_Refraction5.json|/dataList/31/desc
+  raw: raw-20261231
+  kr_sha: e405041e4dd9147a23223c46d2bd65eb65ce5aeb43260bc6e0f9b637a68af4a9
+  zh: 覺醒E.G.O技能攻擊結束後，按持有量由多到少的順序，消耗持有量不低於1個的罪孽碎片各1個，總計消耗2個
+  reason: 數值檢查找出的舊譯錯誤：KR「1개 이상」舊譯寫「多於1個」，照比較用語改成「不低於1個」
+  rule: guides/base.md
+- key: Skills_Abnormality_Mirror8-extreme.json|/dataList/34/levelList/0/coinlist/4/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 3d2b81881e8748763df052c5a4defd72be417b9bf9296e77a888d263c03488d4
+  zh: '[OnSucceedAttack] 若目標為主要目標，則對其施加3層 [BlackStigmata]'
+  reason: 數值檢查找出的舊譯錯誤：KR 是 3，舊譯寫 5 層
+  rule: one-off
+- key: Skills_Abnormality-a1c10p3.json|/dataList/11/levelList/0/coinlist/4/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 3d2b81881e8748763df052c5a4defd72be417b9bf9296e77a888d263c03488d4
+  zh: '[OnSucceedAttack] 若目標為主要目標，則對其施加3層 [BlackStigmata]'
+  reason: 數值檢查找出的舊譯錯誤：KR 是 3，舊譯寫 5 層
+  rule: one-off
+- key: Passives_Abnormality-walpu8.json|/dataList/1/desc
+  raw: raw-20261231
+  kr_sha: 6853841c8fdacce54a2b3eebee025dd2dab82ae7ff4e89fce993334a2cfdc618
+  zh: 攻擊命中時，若目標對該攻擊的抗性為脆弱、致命(抗性高於1時)，下回合對該目標施加1層 [Binding] (每個技能最多1次)
+  reason: 數值檢查找出的舊譯錯誤：KR「1 초과」舊譯寫「抗性為1以上時」，照比較用語改成「抗性高於1時」
+  rule: guides/base.md
+- key: BattleKeywords.json|/dataList/203/desc
+  raw: raw-20261231
+  kr_sha: b087147c9003dc7dee46b829b5674acbb7cd62aa7fad6bc8038dfc583224405d
+  zh: 層數不低於3時，東朗獲得強化
+  reason: 數值檢查找出的舊譯錯誤：KR「3 이상」舊譯寫「高於3」，照比較用語改成「不低於3」
+  rule: guides/base.md
+- key: Bufs.json|/dataList/218/desc
+  raw: raw-20261231
+  kr_sha: b087147c9003dc7dee46b829b5674acbb7cd62aa7fad6bc8038dfc583224405d
+  zh: 層數不低於3時，東朗獲得強化
+  reason: 數值檢查找出的舊譯錯誤：KR「3 이상」舊譯寫「高於3」，照比較用語改成「不低於3」
+  rule: guides/base.md
+- key: BattleKeywords.json|/dataList/204/desc
+  raw: raw-20261231
+  kr_sha: 933f2d0eb9e74ac183ab4f1cdc4c77d592a35c09387b076a851d1a2ebc25b03c
+  zh: 層數不低於4時，東朗陷入混亂
+  reason: 數值檢查找出的舊譯錯誤：KR「4 이상」舊譯寫「高於4」，照比較用語改成「不低於4」
+  rule: guides/base.md
+- key: Bufs.json|/dataList/219/desc
+  raw: raw-20261231
+  kr_sha: 933f2d0eb9e74ac183ab4f1cdc4c77d592a35c09387b076a851d1a2ebc25b03c
+  zh: 層數不低於4時，東朗陷入混亂
+  reason: 數值檢查找出的舊譯錯誤：KR「4 이상」舊譯寫「高於4」，照比較用語改成「不低於4」
+  rule: guides/base.md
+- key: BattleKeywords.json|/dataList/433/desc
+  raw: raw-20261231
+  kr_sha: 7f3ef85239ec67adbcfe2171ac695c8a13cda14dfe25e7ee1c50c42525d04e81
+  zh: |-
+    - 最大層數：2
+    - 使自身受到的傷害減少(本效果層數×10)%
+    - 回合開始時，使自身獲得與自身帶有的呼吸法強度等量的護盾值(最多20點)
+    - 回合結束時，使自身獲得3級呼吸法與1回呼吸法；下回合使自身位於儀錶盤最左側的技能槽挑釁值+5
+    - 回合結束時，使本效果減少1層
+  reason: 數值檢查找出的舊譯錯誤：KR 護盾上限 20，舊譯寫 30
+  rule: one-off
+- key: Bufs.json|/dataList/513/desc
+  raw: raw-20261231
+  kr_sha: 7f3ef85239ec67adbcfe2171ac695c8a13cda14dfe25e7ee1c50c42525d04e81
+  zh: |-
+    - 最大層數：2
+    - 使自身受到的傷害減少(本效果層數×10)%
+    - 回合開始時，使自身獲得與自身帶有的呼吸法強度等量的護盾值(最多20點)
+    - 回合結束時，使自身獲得3級呼吸法與1回呼吸法；下回合使自身位於儀錶盤最左側的技能槽挑釁值+5
+    - 回合結束時，使本效果減少1層
+  reason: 數值檢查找出的舊譯錯誤：KR 護盾上限 20，舊譯寫 30
+  rule: one-off
+- key: BattleKeywords.json|/dataList/557/desc
+  raw: raw-20261231
+  kr_sha: 308af63cbd79685d58149ab65dd904035251c66ce172d561559b351e72b87d05
+  zh: "- 若自身的混亂閾值不低於3條，則移除自身的第一混亂閾值\n- 回合結束時，若自身陷入混亂，則解除自身混亂；若自身的人格同步階段不低於3階，則使1個基礎技能轉變為3技能\n(不包括強制混亂；每場戰鬥最多1次；優先轉變級別最低的技能)\n\n- 回合開始時，使自身恢復5點理智值\n- 被動「不穩定的自我外殼」、基礎技能效果、不穩定的神采效果不會使自身的理智值降至25點以下\n\n- 若自身處於不穩定E.G.O::蠟翼狀態，則額外觸發以下效果\n．回合開始時，使自身獲得體力上限15%的護盾\n．若自身帶有護盾時受到攻擊，則使該攻擊者增加1級燒傷強度(每回合最多2次)\n．觸發本戰場的灼熱地帶 \n\n※ 灼熱地帶效果\n- 儲存在該戰場造成的燒傷傷害\n- 改變戰場時重置本效果\n- 全體單位共享本效果層數"
+  reason: 數值檢查找出的舊譯錯誤：漏譯「전투당 1회」
+  rule: one-off
+- key: Bufs.json|/dataList/641/desc
+  raw: raw-20261231
+  kr_sha: 308af63cbd79685d58149ab65dd904035251c66ce172d561559b351e72b87d05
+  zh: "- 若自身的混亂閾值不低於3條，則移除自身的第一混亂閾值\n- 回合結束時，若自身陷入混亂，則解除自身混亂；若自身的人格同步階段不低於3階，則使1個基礎技能轉變為3技能\n(不包括強制混亂；每場戰鬥最多1次；優先轉變級別最低的技能)\n\n- 回合開始時，使自身恢復5點理智值\n- 被動「不穩定的自我外殼」、基礎技能效果、不穩定的神采效果不會使自身的理智值降至25點以下\n\n- 若自身處於不穩定E.G.O::蠟翼狀態，則額外觸發以下效果\n．回合開始時，使自身獲得體力上限15%的護盾\n．若自身帶有護盾時受到攻擊，則使該攻擊者增加1級燒傷強度(每回合最多2次)\n．觸發本戰場的灼熱地帶 \n\n※ 灼熱地帶效果\n- 儲存在該戰場造成的燒傷傷害\n- 改變戰場時重置本效果\n- 全體單位共享本效果層數"
+  reason: 數值檢查找出的舊譯錯誤：漏譯「전투당 1회」
+  rule: one-off
+- key: BattleKeywords.json|/dataList/559/desc
+  raw: raw-20261231
+  kr_sha: fe9f8156214f8be53672b8b4cee857898373a39504f4288a3eb3391270886d96
+  zh: "- 若自身的混亂閾值不低於3條，則移除自身的第一混亂閾值\n- 回合結束時，若自身陷入混亂，則解除自身混亂；若自身的人格同步階段不低於3階，則使1個基礎技能轉變為3技能\n(不包括強制混亂；每場戰鬥最多1次；優先轉變級別最低的技能)\n\n- 回合開始時，使自身恢復8點理智值\n- 被動「不穩定的自我外殼」、基礎技能效果、不穩定的神采效果不會使自身的理智值降至45點以下\n\n- 回合開始時，進入不穩定E.G.O::蠟翼狀態，使自身恢復體力上限50%的體力，並使自身的理智值恢復至最大值(每場戰鬥最多1次)\n- 回合開始時，若自身的理智值不高於0點，也會保留不穩定E.G.O::蠟翼狀態\n\n- 若自身處於不穩定E.G.O::蠟翼狀態，則額外觸發以下效果\n．回合開始時，使自身獲得體力上限20%的護盾\n．若自身帶有護盾時受到攻擊，則使該攻擊者增加2級燒傷強度(每回合最多2次)\n．觸發本戰場的灼熱地帶 \n\n※ 灼熱地帶效果\n- 儲存在該戰場造成的燒傷傷害\n- 改變戰場時重置本效果\n- 全體單位共享本效果層數"
+  reason: 數值檢查找出的舊譯錯誤：漏譯「전투당 1회」
+  rule: one-off
+- key: Bufs.json|/dataList/643/desc
+  raw: raw-20261231
+  kr_sha: fe9f8156214f8be53672b8b4cee857898373a39504f4288a3eb3391270886d96
+  zh: "- 若自身的混亂閾值不低於3條，則移除自身的第一混亂閾值\n- 回合結束時，若自身陷入混亂，則解除自身混亂；若自身的人格同步階段不低於3階，則使1個基礎技能轉變為3技能\n(不包括強制混亂；每場戰鬥最多1次；優先轉變級別最低的技能)\n\n- 回合開始時，使自身恢復8點理智值\n- 被動「不穩定的自我外殼」、基礎技能效果、不穩定的神采效果不會使自身的理智值降至45點以下\n\n- 回合開始時，進入不穩定E.G.O::蠟翼狀態，使自身恢復體力上限50%的體力，並使自身的理智值恢復至最大值(每場戰鬥最多1次)\n- 回合開始時，若自身的理智值不高於0點，也會保留不穩定E.G.O::蠟翼狀態\n\n- 若自身處於不穩定E.G.O::蠟翼狀態，則額外觸發以下效果\n．回合開始時，使自身獲得體力上限20%的護盾\n．若自身帶有護盾時受到攻擊，則使該攻擊者增加2級燒傷強度(每回合最多2次)\n．觸發本戰場的灼熱地帶 \n\n※ 灼熱地帶效果\n- 儲存在該戰場造成的燒傷傷害\n- 改變戰場時重置本效果\n- 全體單位共享本效果層數"
+  reason: 數值檢查找出的舊譯錯誤：漏譯「전투당 1회」
+  rule: one-off
+- key: BattleKeywords-a1c8p1.json|/dataList/2/desc
+  raw: raw-20261231
+  kr_sha: 77829ea72279744787e0c144dd0c89eca9b610ff62c63c60f128a1545401d015
+  zh: |-
+    - 最大值：5
+    - 回合結束時若具有3層以上，則恢復體力上限3%的體力(本體、部位)
+    - 回合結束時若具有5層以上，下回合獲得3層強壯、2層易損
+  reason: 數值檢查找出的舊譯錯誤：KR 恢復 3%，舊譯寫 5%
+  rule: one-off
+- key: Bufs-a1c8p1.json|/dataList/2/desc
+  raw: raw-20261231
+  kr_sha: 77829ea72279744787e0c144dd0c89eca9b610ff62c63c60f128a1545401d015
+  zh: |-
+    - 最大值：5
+    - 回合結束時若具有3層以上，則恢復體力上限3%的體力(本體、部位)
+    - 回合結束時若具有5層以上，下回合獲得3層強壯、2層易損
+  reason: 數值檢查找出的舊譯錯誤：KR 恢復 3%，舊譯寫 5%
+  rule: one-off
+- key: Bufs-BossRaid.json|/dataList/24/desc
+  raw: raw-20261231
+  kr_sha: bd600368544e5cc590ca99ae1295a6bffb37fd87e22ed1a93ff3f84b569484f4
+  zh: |-
+    - 最大體力值 +25%
+    - 理智值不會低於0點
+    - [林慶業專屬效果] 使用技能「本國劍術[肉] - 重擺架勢」與「本國劍術[肉] - 磨礪鋒刃」時，若自身帶有的呼吸法回數不高於5回，則使自身獲得2回呼吸法
+  reason: 數值檢查找出的舊譯錯誤：KR「5 이하」舊譯寫「低於5回」，照比較用語改成「不高於5回」
+  rule: guides/base.md
+- key: BattleKeywords-BossRaid.json|/dataList/24/desc
+  raw: raw-20261231
+  kr_sha: bd600368544e5cc590ca99ae1295a6bffb37fd87e22ed1a93ff3f84b569484f4
+  zh: |-
+    - 最大體力值 +25%
+    - 理智值不會低於0點
+    - [林慶業專屬效果] 使用技能「本國劍術[肉] - 重擺架勢」與「本國劍術[肉] - 磨礪鋒刃」時，若自身帶有的呼吸法回數不高於5回，則使自身獲得2回呼吸法
+  reason: 數值檢查找出的舊譯錯誤：KR「5 이하」舊譯寫「低於5回」，照比較用語改成「不高於5回」
+  rule: guides/base.md
+- key: Bufs-BossRaid.json|/dataList/25/desc
+  raw: raw-20261231
+  kr_sha: 8179855cc38efd6aab3fd1e6c7536da8bc4170d77e1b2558db9a29de98a0b132
+  zh: |-
+    - 最大體力值 +25%
+    - 理智值不會低於0點
+    - [林慶業專屬效果] 使用技能「本國劍術[肉] - 重擺架勢」與「本國劍術[肉] - 磨礪鋒刃」時，若自身帶有的呼吸法回數不高於5回，則使自身獲得2回呼吸法
+    - [第二階段專屬效果] 當自身的本國劍術[肉]層數因被動技能「本國劍術[肉] - 更換架勢」的效果重置為5層時，根據自身的本國架勢型態，使自身額外獲得或失去2層本國劍術[肉]
+    ．本國架勢 - 獵熊時：獲得層數
+    ．本國架勢 - 獵虎時：失去層數
+  reason: 數值檢查找出的舊譯錯誤：KR「5 이하」舊譯寫「低於5回」，照比較用語改成「不高於5回」
+  rule: guides/base.md
+- key: BattleKeywords-BossRaid.json|/dataList/25/desc
+  raw: raw-20261231
+  kr_sha: 8179855cc38efd6aab3fd1e6c7536da8bc4170d77e1b2558db9a29de98a0b132
+  zh: |-
+    - 最大體力值 +25%
+    - 理智值不會低於0點
+    - [林慶業專屬效果] 使用技能「本國劍術[肉] - 重擺架勢」與「本國劍術[肉] - 磨礪鋒刃」時，若自身帶有的呼吸法回數不高於5回，則使自身獲得2回呼吸法
+    - [第二階段專屬效果] 當自身的本國劍術[肉]層數因被動技能「本國劍術[肉] - 更換架勢」的效果重置為5層時，根據自身的本國架勢型態，使自身額外獲得或失去2層本國劍術[肉]
+    ．本國架勢 - 獵熊時：獲得層數
+    ．本國架勢 - 獵虎時：失去層數
+  reason: 數值檢查找出的舊譯錯誤：KR「5 이하」舊譯寫「低於5回」，照比較用語改成「不高於5回」
+  rule: guides/base.md
+- key: Bufs-BossRaid.json|/dataList/28/desc
+  raw: raw-20261231
+  kr_sha: ae963898353b2077f8b10ad663be9f3e435312c626b071620b540c8be7d43de9
+  zh: |-
+    - <color=#ff0000>最大體力值</color> +25%
+    - 理智值不會低於0點
+    - [林慶業專屬效果] 使用技能「本國劍術[肉] - 重擺架勢」與「本國劍術[肉] - 磨礪鋒刃」時，若自身帶有的<color=#ff0000>呼吸法回數不高於5回</color>，則使自身獲得2回呼吸法
+    - [第二階段專屬效果] 當自身的本國劍術[肉]層數因被動技能「本國劍術[肉] - 更換架勢」的效果<color=#ff0000>重置為5層</color>時，根據自身的本國架勢型態，使自身額外<color=#ff0000>獲得或失去2層本國劍術[肉]</color>
+    ．本國架勢 - 獵熊時：獲得層數
+    ．本國架勢 - 獵虎時：失去層數
+  reason: 數值檢查找出的舊譯錯誤：KR「5 이하」舊譯寫「低於5回」，照比較用語改成「不高於5回」
+  rule: guides/base.md
+- key: BattleKeywords-BossRaid.json|/dataList/28/desc
+  raw: raw-20261231
+  kr_sha: ae963898353b2077f8b10ad663be9f3e435312c626b071620b540c8be7d43de9
+  zh: |-
+    - <color=#ff0000>最大體力值</color> +25%
+    - 理智值不會低於0點
+    - [林慶業專屬效果] 使用技能「本國劍術[肉] - 重擺架勢」與「本國劍術[肉] - 磨礪鋒刃」時，若自身帶有的<color=#ff0000>呼吸法回數不高於5回</color>，則使自身獲得2回呼吸法
+    - [第二階段專屬效果] 當自身的本國劍術[肉]層數因被動技能「本國劍術[肉] - 更換架勢」的效果<color=#ff0000>重置為5層</color>時，根據自身的本國架勢型態，使自身額外<color=#ff0000>獲得或失去2層本國劍術[肉]</color>
+    ．本國架勢 - 獵熊時：獲得層數
+    ．本國架勢 - 獵虎時：失去層數
+  reason: 數值檢查找出的舊譯錯誤：KR「5 이하」舊譯寫「低於5回」，照比較用語改成「不高於5回」
+  rule: guides/base.md
+- key: Bufs-a1c9p3.json|/dataList/70/desc
+  raw: raw-20261231
+  kr_sha: c8b28b007b9a0689202d211e087c73f6ca2925d58640ed941f71e620d0678cd2
+  zh: |-
+    - 最小與最大速度值+3
+    - 自身單方面攻擊造成的傷害+20%
+    - 透過技能效果獲得的呼吸法強度+2、回數+1
+    - 理智值不低於20點時，使加算硬幣翻向正面的機率+10%
+    - 回合結束時，每有10點理智值，下回合自身獲得1層迅捷(最多4層)
+    - 回合結束時，每有20點理智值，下回合自身獲得1層強壯(最多2層)
+  reason: 數值檢查找出的舊譯錯誤：KR「20 이상」舊譯寫「高於20點」，照比較用語改成「不低於20點」；同單位的呼吸法強度 KR 是 +2，舊譯與回數併成 +1
+  rule: guides/base.md
+- key: BattleKeywords-a1c9p3.json|/dataList/70/desc
+  raw: raw-20261231
+  kr_sha: c8b28b007b9a0689202d211e087c73f6ca2925d58640ed941f71e620d0678cd2
+  zh: |-
+    - 最小與最大速度值+3
+    - 自身單方面攻擊造成的傷害+20%
+    - 透過技能效果獲得的呼吸法強度+2、回數+1
+    - 理智值不低於20點時，使加算硬幣翻向正面的機率+10%
+    - 回合結束時，每有10點理智值，下回合自身獲得1層迅捷(最多4層)
+    - 回合結束時，每有20點理智值，下回合自身獲得1層強壯(最多2層)
+  reason: 數值檢查找出的舊譯錯誤：KR「20 이상」舊譯寫「高於20點」，照比較用語改成「不低於20點」；同單位的呼吸法強度 KR 是 +2，舊譯與回數併成 +1
+  rule: guides/base.md
+- key: Bufs-a1c9p3.json|/dataList/106/desc
+  raw: raw-20261231
+  kr_sha: f0c2d1bf2ef4b6392f87494f4544a59c027f014509b7e3c335fbc57da6e67f20
+  zh: |-
+    - 使用攻擊技能時，獲得1層本效果(每個技能最多1次；使用相同的技能時無法獲得2層以上)
+    - 回合開始時，若本效果層數為9層，將使用強力技能
+    - 使用特定技能時，消耗本效果
+  reason: 數值檢查找出的舊譯錯誤：KR「2 이상 획득 불가」是不能獲得 2 層以上，舊譯寫成不能超過 2 次
+  rule: one-off
+- key: BattleKeywords-a1c9p3.json|/dataList/106/desc
+  raw: raw-20261231
+  kr_sha: f0c2d1bf2ef4b6392f87494f4544a59c027f014509b7e3c335fbc57da6e67f20
+  zh: |-
+    - 使用攻擊技能時，獲得1層本效果(每個技能最多1次；使用相同的技能時無法獲得2層以上)
+    - 回合開始時，若本效果層數為9層，將使用強力技能
+    - 使用特定技能時，消耗本效果
+  reason: 數值檢查找出的舊譯錯誤：KR「2 이상 획득 불가」是不能獲得 2 層以上，舊譯寫成不能超過 2 次
+  rule: one-off
+- key: Bufs-a1c9p3.json|/dataList/126/desc
+  raw: raw-20261231
+  kr_sha: af6e9870728a1087899e2dfc93bc5999ec2133113c4d741d30fa474203cbe9b2
+  zh: |-
+    - 本場戰鬥至少還有1名友方單位存活時，良秀的體力值無法減少至1點以下
+    - 拚點威力+2；攻擊命中時，造成的傷害+25%
+    - 目標每帶有1層「灼燒的傷口」時：
+    ．自身攻擊等級+1、防禦等級+1
+    ．自身攻擊命中時造成的傷害+5%(最多+25%)；若自身使用過基礎E.G.O，則改為+50%(最多+250%)
+    - 拚點勝利時，我方獲得持有數量最少的3種屬性罪孽碎片各1個
+    - 當自身受到會使自身陷入混亂的傷害時，不會陷入混亂且移除該混亂閾值；並在下回合使自身獲得1層強壯(該效果發動次數無上限)
+    - 無法撤退
+  reason: 數值檢查找出的舊譯錯誤：KR 拚點威力 +2，舊譯寫 +1
+  rule: one-off
+- key: BattleKeywords-a1c9p3.json|/dataList/126/desc
+  raw: raw-20261231
+  kr_sha: af6e9870728a1087899e2dfc93bc5999ec2133113c4d741d30fa474203cbe9b2
+  zh: |-
+    - 本場戰鬥至少還有1名友方單位存活時，良秀的體力值無法減少至1點以下
+    - 拚點威力+2；攻擊命中時，造成的傷害+25%
+    - 目標每帶有1層「灼燒的傷口」時：
+    ．自身攻擊等級+1、防禦等級+1
+    ．自身攻擊命中時造成的傷害+5%(最多+25%)；若自身使用過基礎E.G.O，則改為+50%(最多+250%)
+    - 拚點勝利時，我方獲得持有數量最少的3種屬性罪孽碎片各1個
+    - 當自身受到會使自身陷入混亂的傷害時，不會陷入混亂且移除該混亂閾值；並在下回合使自身獲得1層強壯(該效果發動次數無上限)
+    - 無法撤退
+  reason: 數值檢查找出的舊譯錯誤：KR 拚點威力 +2，舊譯寫 +1
+  rule: one-off
+- key: Bufs_Refraction2.json|/dataList/10/summary
+  raw: raw-20261231
+  kr_sha: 475d1d3ad96e87601450db2f4e6f96fd59b52e5b4fa3d0142acc22a09def9863
+  zh: |-
+    若層數不低於9層，則在回合開始時對自身施加5層束縛 。
+    若層數不低於12層，則在回合開始時對自身施加5層虛弱 。
+  reason: 數值檢查找出的舊譯錯誤：KR「9이상／12이상」舊譯寫「高於」，照比較用語改成「不低於」
+  rule: guides/base.md
+- key: BattleKeywords_Refraction2.json|/dataList/10/summary
+  raw: raw-20261231
+  kr_sha: 475d1d3ad96e87601450db2f4e6f96fd59b52e5b4fa3d0142acc22a09def9863
+  zh: |-
+    若層數不低於9層，則在回合開始時對自身施加5層束縛 。
+    若層數不低於12層，則在回合開始時對自身施加5層虛弱 。
+  reason: 數值檢查找出的舊譯錯誤：KR「9이상／12이상」舊譯寫「高於」，照比較用語改成「不低於」
+  rule: guides/base.md
+- key: Skills_Abnormality-a1c10p2.json|/dataList/30/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 5eeae49594f8e07e593d0640960d29765a25583bd662f847735227c65a3157d9
+  zh: '[WhenUse] 自身每帶有3級 [ChargeNoir] 強度，則使本技能的硬幣威力+1(最多+3)'
+  reason: 數值檢查找出的舊譯錯誤：KR 每 3 級，舊譯寫每 1 級
+  rule: one-off
+- key: Skills_Abnormality-a1c10p2.json|/dataList/32/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 5eeae49594f8e07e593d0640960d29765a25583bd662f847735227c65a3157d9
+  zh: '[WhenUse] 自身每帶有3級 [ChargeNoir] 強度，則使本技能的硬幣威力+1(最多+3)'
+  reason: 數值檢查找出的舊譯錯誤：KR 每 3 級，舊譯寫每 1 級
+  rule: one-off
+- key: Bufs.json|/dataList/172/desc
+  raw: raw-20261231
+  kr_sha: 5ff874f32d1f8dbd97c6a0b8d929af8bf062fea662a1087a2f8c57976eebd384
+  zh: "造成的傷害+{0}%\n若層數不低於9層，則在回合開始時對自身施加2層虛弱 "
+  reason: 數值檢查找出的舊譯錯誤：KR「9이상」舊譯寫「高於9層」，照比較用語改成「不低於9層」
+  rule: guides/base.md
+- key: Bufs.json|/dataList/172/summary
+  raw: raw-20261231
+  kr_sha: ca74792de7cf4a091c8ebd9bd48a2476dc1dc10fe9cdc88a53693af60c691507
+  zh: '造成的傷害+{0}%；若層數不低於9層，則在回合開始時對自身施加2層虛弱 '
+  reason: 數值檢查找出的舊譯錯誤：KR「9이상」舊譯寫「高於9層」，照比較用語改成「不低於9層」
+  rule: guides/base.md
+- key: Bufs.json|/dataList/190/desc
+  raw: raw-20261231
+  kr_sha: 3f26d2ea3ceb66ea5d4354527b7a945399ea0ec044e94166c7d762c57486a5fe
+  zh: |-
+    下回合施加與本效果層數相同的虛弱 。
+    回合結束時，若層數不低於3層，則轉換為愈加膨脹的哀傷 。
+  reason: 數值檢查找出的舊譯錯誤：KR「3 이상」舊譯寫「高於3層」，照比較用語改成「不低於3層」
+  rule: guides/base.md
+- key: Skills_personality-06.json|/dataList/47/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: e6ff90c7365ba5d33137458a35d5670c7c34fcc1422ad42bee7a25b622a6e325
+  zh: |-
+    [WhenUse] 若自身帶有的 [Breath] 強度與目標帶有的 [Laceration] 強度之和每有6級，則使本技能的硬幣威力+1(最多+2)
+    [WhenUse] 若目標帶有 [TiedRopeHonglu]，則使本技能的最終威力+1
+    [WhenUse] 使自身獲得3回 [Breath]
+  reason: 數值檢查找出的舊譯錯誤：KR「6당…(최대 2)」是每 6 級 +1、最多 +2，舊譯寫成「不低於6級」並漏了上限
+  rule: one-off
+- key: Bufs-a1c8p3.json|/dataList/0/desc
+  raw: raw-20261231
+  kr_sha: b3945baa9234f7728bd25f18ab336fd59088c9857dfd9f6e477f3043b6c47522
+  zh: |-
+    - 目標的斬擊抗性視為脆弱(1.5) (對於斬擊抗性不低於1.5的目標不生效)
+    - 回合結束時解除本效果
+  reason: 數值檢查找出的舊譯錯誤：KR「1.5 이상」舊譯寫「高於1.5」，照比較用語改成「不低於1.5」
+  rule: guides/base.md
+- key: BattleKeywords-a1c8p3.json|/dataList/0/desc
+  raw: raw-20261231
+  kr_sha: b3945baa9234f7728bd25f18ab336fd59088c9857dfd9f6e477f3043b6c47522
+  zh: |-
+    - 目標的斬擊抗性視為脆弱(1.5) (對於斬擊抗性不低於1.5的目標不生效)
+    - 回合結束時解除本效果
+  reason: 數值檢查找出的舊譯錯誤：KR「1.5 이상」舊譯寫「高於1.5」，照比較用語改成「不低於1.5」
+  rule: guides/base.md
+- key: Skills_Ego_Personality-04.json|/dataList/8/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: a24c42438a38f5e79cfb1f03b08b354cf685ee2957a980a6e543cf2e948a2acd
+  zh: |-
+    [BeforeAttack] 使自身獲得(最大共鳴數)級的 [Breath] 強度(最多7級)
+    [BeforeAttack] 使自身獲得<style="highlight">3</style>回 [Breath]
+
+    [EndSkill] 使自身獲得1層 [RyoshuEGOPF]
+    [EndSkill] 3回合內，每回合結束時使自身失去10點理智值
+  reason: 數值檢查找出的舊譯錯誤：KR 呼吸法回數 3，舊譯寫 2
+  rule: one-off
+- key: PanicInfo-exme.json|/dataList/2/panicDescription
+  raw: raw-20261231
+  kr_sha: 0e6d868bb0c02b20b28c864faa9617d9202f337eaf401daf643ff1b63e2d38e4
+  zh: |-
+    - 與帶有 [TakePicture] 的目標拚點時，使自身的基礎威力 +1，且造成的傷害 +20%
+    - 回合開始時，對自身施加2層 [Vulnerable]
+  reason: 數值檢查找出的舊譯錯誤：KR 傷害 +20%，舊譯寫 +0%
+  rule: one-off
+- key: Passives_Abnormality.json|/dataList/40/desc
+  raw: raw-20261231
+  kr_sha: 976956687fafc790f2932c1901f9d65080107d2e6281eacbbc87600ec86929b4
+  zh: 回合開始時，若未被破壞的部位帶有流血 或燒傷 ，則恢復體力上限15%的體力，獲得3層強壯 。恢復比例與威力提升 根據某個印記 的個數依比例減少，最低減少至0。
+  reason: 數值檢查找出的舊譯錯誤：漏譯「최대 0까지 감소」
+  rule: one-off
+- key: Passives_Abnormality.json|/dataList/48/desc
+  raw: raw-20261231
+  kr_sha: 6c4b45fe48a8b11998cac96762a9f39f62fe63d949f3f72c12766f89c596aa57
+  zh: |-
+    電線桿被攻擊時，對攻擊者施加2層感電 。
+    帶有不低於5層帶電狀態 時，下回合起改為對攻擊者施加3層感電 。
+    (持續到帶電狀態 層數降至0為止。)
+    受到怠惰屬性的攻擊時，對攻擊者施加的感電 層數減半。(無條件進位)
+  reason: 數值檢查找出的舊譯錯誤：KR「5 이상」舊譯寫「超過5層」，照比較用語改成「不低於5層」
+  rule: guides/base.md
+- key: Bufs_Mirror6.json|/dataList/5/desc
+  raw: raw-20261231
+  kr_sha: e7eafd3b34b060a670a19ae56c9ae9c3747bc2d7303409cc3d2f88c8bf20f01b
+  zh: 拚點威力+3，攻擊等級+2，防禦等級+2，體力上限+42.5%，造成的傷害+10%，BOSS遭遇戰體力上限+30%
+  reason: 數值檢查找出的舊譯錯誤：KR 防禦等級 +2，舊譯寫 +3
+  rule: one-off
+- key: BattleKeywords_Mirror6.json|/dataList/5/desc
+  raw: raw-20261231
+  kr_sha: e7eafd3b34b060a670a19ae56c9ae9c3747bc2d7303409cc3d2f88c8bf20f01b
+  zh: 拚點威力+3，攻擊等級+2，防禦等級+2，體力上限+42.5%，造成的傷害+10%，BOSS遭遇戰體力上限+30%
+  reason: 數值檢查找出的舊譯錯誤：KR 防禦等級 +2，舊譯寫 +3
+  rule: one-off
+- key: Skills_personality-05.json|/dataList/27/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: bce614910b2dd3a9fcefca69f79b2308148160d0ebf7286897021735e5821c89
+  zh: |-
+    [WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner] 使自身與另一名最大體力值最高的友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次；不包含已帶有最大效果層數的友方)
+    - 優先指定隸屬為<拉．曼查領>和<血魔>(高等眷屬) 的友方單位
+    - 若該效果指定的友方單位隸屬為<拉．曼查領>，則使自身與友方額外獲得1層 [BloodArmorMeursault]
+    - 若本技能未能消耗 [BloodDinner]，則使自身獲得10級 [Laceration] 強度
+    [WhenUse] 指定的敵方目標每帶有4級 [Laceration] 強度，則使本技能的硬幣威力 +1 (最多+2)
+    <style="highlight">[WhenUse] 指定的敵方目標每帶有3回 [Laceration]，使本技能的最終威力 +1 (最多+2)</style>
+    <style="highlight">[WhenUse] 根據自身擁有的 [BloodArmorMeursault]，每1層使本技能造成的傷害 +10% (最多+30%)</style>
+  reason: 數值檢查找出的舊譯錯誤：漏譯「최대 2」與「최대 30%」
+  rule: one-off
+- key: EGOgift_MirrorDungeon.json|/dataList/230/simpleDesc/1/simpleDesc
+  raw: raw-20261231
+  kr_sha: 35ca3be47aff49d041cf18b275f6add4ad62daeaebe0882ea0593fba72a34d19
+  zh: '使目標增加3級 [Burst] 強度與2回 [Burst] '
+  reason: 數值檢查找出的舊譯錯誤：KR 破裂強度 3，舊譯寫 2
+  rule: one-off
+- key: EGOgift_MirrorDungeon.json|/dataList/250/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: 8c75b731f053a210dadd11ab91a46d905c5e3f8be60f01fc98306e7f7121f281
+  zh: '使速度值最高的1名友方單位增加4級 [Breath] 強度並使其獲得4回 [Breath] '
+  reason: 數值檢查找出的舊譯錯誤：KR 呼吸法強度 4，舊譯寫 5
+  rule: one-off
+- key: EGOgift_MirrorDungeon.json|/dataList/251/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: 8c75b731f053a210dadd11ab91a46d905c5e3f8be60f01fc98306e7f7121f281
+  zh: '使速度值最高的1名友方單位增加4級 [Breath] 強度並使其獲得4回 [Breath] '
+  reason: 數值檢查找出的舊譯錯誤：KR 呼吸法強度 4，舊譯寫 5
+  rule: one-off
+- key: Passives_Abnormality-a1c9p2.json|/dataList/3/desc
+  raw: raw-20261231
+  kr_sha: d48e1f63be5c4c822462ec898aa1e435050f1e20a5f90f123b143bc3cb9db60d
+  zh: |-
+    每4回合將使用強力的攻擊行動模式
+    - 若自身帶有的 [PhantomIncisionTotal] 層數不低於50層，則強化上述的行動模式，使其更加致命
+  reason: 數值檢查找出的舊譯錯誤：KR「50 이상」舊譯寫「高於50層」，照比較用語改成「不低於50層」
+  rule: guides/base.md
+- key: Passives_Abnormality-a1c9p2.json|/dataList/17/desc
+  raw: raw-20261231
+  kr_sha: f8c5be6f34c5ba539c57e0cc032678d31abb270fce184192c6f635eced9250d8
+  zh: |-
+    若自身於回合開始時帶有 [UnlockBuff_Base] 且自身理智值不低於25點：
+    則消耗自身15點理智值，使自身進入綻放[TabExplain]E.G.O::代行狀態，並解除自身的混亂
+    - 使自身獲得 [Blandishment_Enemy] 並且改變自身的抗性
+    - 若自身的理智值不高於0，則於回合開始時解除綻放[TabExplain]E.G.O::代行狀態
+  reason: 數值檢查找出的舊譯錯誤：KR「25 이상」舊譯寫「高於25點」，照比較用語改成「不低於25點」
+  rule: guides/base.md
+- key: BattleKeywords_Refraction6.json|/dataList/20/desc
+  raw: raw-20261231
+  kr_sha: dcd76068c63b938aa2ec7bc62f541a0a8104caebec35345a2fd81138854bcfc9
+  zh: |-
+    - 最大強度：50
+    - 回合結束時，根據本效果強度，每1級使自身受到最大體力值1%的固定傷害 (最低1點；不會因此陷入混亂)
+    - 使用守備技能時，將使本效果回數減少1回 (每回合最多1次)
+    - 回合結束時，使本效果強度加倍，並使本效果回數減少1回
+    - 可以透過將回數減少至0來移除本效果
+  reason: 數值檢查找出的舊譯錯誤：漏譯「턴당 1회」
+  rule: one-off
+- key: Bufs_Refraction6.json|/dataList/20/desc
+  raw: raw-20261231
+  kr_sha: dcd76068c63b938aa2ec7bc62f541a0a8104caebec35345a2fd81138854bcfc9
+  zh: |-
+    - 最大強度：50
+    - 回合結束時，根據本效果強度，每1級使自身受到最大體力值1%的固定傷害 (最低1點；不會因此陷入混亂)
+    - 使用守備技能時，將使本效果回數減少1回 (每回合最多1次)
+    - 回合結束時，使本效果強度加倍，並使本效果回數減少1回
+    - 可以透過將回數減少至0來移除本效果
+  reason: 數值檢查找出的舊譯錯誤：漏譯「턴당 1회」
+  rule: one-off
+- key: BattleKeywords_Refraction6.json|/dataList/27/desc
+  raw: raw-20261231
+  kr_sha: db237b3f08f42787812c3e5a553a358d25eff9e5faa16eb8855d24fcb552222a
+  zh: |-
+    - 自身的單方面攻擊造成的傷害 -100%
+    - 當陣亡的友方單位不低於3名時，則於回合結束時，解除本效果
+  reason: 數值檢查找出的舊譯錯誤：KR「3명 이상」舊譯寫「超過3名」，照比較用語改成「不低於3名」
+  rule: guides/base.md
+- key: Bufs_Refraction6.json|/dataList/27/desc
+  raw: raw-20261231
+  kr_sha: db237b3f08f42787812c3e5a553a358d25eff9e5faa16eb8855d24fcb552222a
+  zh: |-
+    - 自身的單方面攻擊造成的傷害 -100%
+    - 當陣亡的友方單位不低於3名時，則於回合結束時，解除本效果
+  reason: 數值檢查找出的舊譯錯誤：KR「3명 이상」舊譯寫「超過3名」，照比較用語改成「不低於3名」
+  rule: guides/base.md
+- key: Skills_Enemy-tkt.json|/dataList/26/levelList/0/coinlist/1/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: 8e8de28f332e7d55fb8d239f01f45fdc782f8d8e58e3e633609c0696c678d781
+  zh: '[OnSucceedAttack] 消耗自身的2回 [Vibration] 並在下回合對目標施加1層 [ParryingResultDown]'
+  reason: 數值檢查找出的舊譯錯誤：KR、JP 都是 1，舊譯照 EN 寫 2
+  rule: one-off
+- key: Skills_personality-11.json|/dataList/22/levelList/1/coinlist/3/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: a97f94801d3618ff7ae879830b247990b4ab5439186d9e5e5393f0371c0f0149
+  zh: '[OnSucceedAttack] 若本技能使用時消耗了15回 [Charge]，則使目標增加3級 [Burst] 強度'
+  reason: 數值檢查找出的舊譯錯誤：KR 破裂強度 3，舊譯寫 2
+  rule: one-off
+- key: Skills_personality-11.json|/dataList/38/levelList/1/coinlist/2/coindescs/4/desc
+  raw: raw-20261231
+  kr_sha: 2314bdff2d2af8e3cd5d759bb785df2326b4e63d5fe067d387f3bad3b1ab1ee2
+  zh: |-
+    <style="highlight">[OnSucceedAttack] 若目標帶有理智值，使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回
+    若目標帶有的理智值低於0點，則對目標施加1層 [AzureTakeDamageUp] (每回合最多1次)</style>
+  reason: 數值檢查找出的舊譯錯誤：漏譯「턴당 1회」
+  rule: one-off
+- key: Skills_personality-11.json|/dataList/39/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: db2302155de60152c4dc4a82c12c4b5e7182faf0d64f8f0ed92a75deb2ab1633
+  zh: |-
+    當自身帶有護盾值時遭到攻擊命中，則使攻擊者增加3級 [Sinking] 強度(每回合最多3次)
+    <style="highlight">[WhenUse] 若自身帶有 [TheUdjatOutis]，則使自身獲得1層 [Protection] (每回合最多1次)</style>
+    [WhenUse] 自身每帶有1層 [Protection]，則使自身獲得與自身最大體力值5%等量的護盾值(最多15%；每回合最多1次)
+  reason: 數值檢查找出的舊譯錯誤：漏譯護盾一行的「턴당 1회」
+  rule: one-off
+- key: Skills_personality-11.json|/dataList/46/levelList/1/coinlist/3/coindescs/2/desc
+  raw: raw-20261231
+  kr_sha: 03811c9f609f247768b792a72fa46ab415d8f5c95a8c074d4cff1a51cf4d2f10
+  zh: <style="highlight">[OnSucceedAttack] 對目標造成本硬幣最終傷害量((目標的 [Combustion] 強度與 [Laceration] 強度之和)×2)%的斬擊傷害(最多50%)</style>
+  reason: 數值檢查找出的舊譯錯誤：KR 是合計 ×2、上限 50%，舊譯漏了 ×2，上限寫 25%
+  rule: one-off
+- key: Passive_Ego.json|/dataList/93/desc
+  raw: raw-20261231
+  kr_sha: 2cf3a426b776d779797ad3771d205a435f5bc3e6fa63384da96c6cd1eadef714
+  zh: |-
+    使用本E.G.O技能的下回合開始時，使自身獲得1層 [NebulizerExhale] (每回合最多1次)
+    - 該層數將在本場戰鬥期間累計
+
+    戰鬥開始時，每當自身透過 [NebulizerExhale] 效果使友方單位累計獲得10回 [Breath] 時，使自身獲得1層 [NebulizerExhale]
+
+    回合結束時，依現存體力比例由低到高的順序，使(最大共鳴數)名友方單位恢復體力上限(自身的 [NebulizerExhale] 層數)%的體力(最多6名)
+    - 若受到恢復的友方單位的 [Breath] 強度不低於20級，則使其額外恢復1次體力
+  reason: 數值檢查找出的舊譯錯誤：漏譯「턴 당 1회」
+  rule: one-off
+- key: Passive_Ego.json|/dataList/117/desc
+  raw: raw-20261231
+  kr_sha: 329279ed3513335d0fbf97bd07c09bcbf69e63dc04b224fa74d79aa0a6395374
+  zh: |-
+    反面命中時，若目標為敵方單位，則使目標增加1級 [Combustion] 強度
+
+    <style="highlight">對敵方單位使用增加 [Combustion] 強度與回數的基礎攻擊技能時，
+
+    - 若該技能為加算硬幣技能
+    ．理智值低於40點時，使自身恢復4點理智值
+    ．理智值不低於40點時，使自身造成的傷害+10%
+
+    - 若該技能為減算硬幣技能
+    ．理智值高於-25點時，使自身失去4點理智值(該效果不會使自身的理智值低於-40點)
+    ．理智值不高於-25點時，使自身造成的傷害+10%</style>
+  reason: 數值檢查找出的舊譯錯誤：KR「40 미만／-25 초과」舊譯寫「不高於40點／不低於-25點」，照比較用語改成「低於40點／高於-25點」
+  rule: guides/base.md
+- key: Skills_personality-02.json|/dataList/44/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 37101800edc5b8d3b36e2d32dc546b7bc7c4fb8d0a1fff8921f4fd5c172770a5
+  zh: |-
+    [CanDuelGuard]
+    [IronMaidenPersonality] 專用技能
+    [WinDuel] 使攻擊者增加2回 [Laceration] (每回合最多2次)
+    [WinDuel] 對攻擊者造成<style="highlight">(其 [Laceration] 強度×2)</style>的突刺傷害(最多<style="highlight">30</style>點)
+  reason: 數值檢查找出的舊譯錯誤：KR 流血回數 2，舊譯寫 1
+  rule: one-off
+- key: Skills_Assist-a1c9p3.json|/dataList/18/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: be5b0ecadc1e025eee3801526b916555483382cddb7fedfed9cbccec1bfe1d6a
+  zh: |-
+    自身的速度值不低於6點時，使本技能造成的傷害+50%
+    [WhenUse] 下回合使自身獲得3層 [Agility]
+  reason: 數值檢查找出的舊譯錯誤：KR「6 이상」舊譯寫「高於6點」，照比較用語改成「不低於6點」
+  rule: guides/base.md
+- key: Skills_Assist-a1c9p3.json|/dataList/43/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: e639d7464fff870b7e928e90bb1686f03df11c976d337fddcbbcf7df618bb7dc
+  zh: |-
+    [WhenUse] 自身的速度值不低於6點時，使本技能造成的傷害+20%
+    [WhenUse] 使自身獲得4級 [Breath] 強度與2回 [Breath]
+  reason: 數值檢查找出的舊譯錯誤：KR「6 이상」舊譯寫「高於6點」，照比較用語改成「不低於6點」
+  rule: guides/base.md
+- key: Skills_Assist-a1c9p3.json|/dataList/44/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 54709e0ef468dea29d879b53109de2c0cd81cd90ee4c83bd504f3e3666e9dbe7
+  zh: |-
+    [WhenUse] 自身的速度值不低於6點時，使本技能造成的傷害+30%
+    [WhenUse] 使自身獲得1級 [Breath] 強度與3回 [Breath]
+    [WinDuel] 使本技能造成的傷害+30%
+  reason: 數值檢查找出的舊譯錯誤：KR「6 이상」舊譯寫「高於6點」，照比較用語改成「不低於6點」
+  rule: guides/base.md
+- key: Skills_Assist-a1c9p3.json|/dataList/45/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 0321858bdc8ae18bc4e764c60ac4d50752dfd12494bdaaf8c4b9bc3499579405
+  zh: |-
+    [WhenUse] 自身的速度值不低於7點時，使本技能造成的傷害+40%
+    [WhenUse] 使自身獲得4回 [Breath]
+    [WinDuel] 使自身獲得1層 [Enhancement]
+  reason: 數值檢查找出的舊譯錯誤：KR「7 이상」舊譯寫「高於7點」，照比較用語改成「不低於7點」
+  rule: guides/base.md
+- key: Skills_Assist-a1c9p3.json|/dataList/48/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 47477a28900545bfbac80778384ea47fb5fad649aa72bd0593acc837e077f330
+  zh: |-
+    [CantDuel]
+    優先指定體力上限最低的敵人
+    本技能不會觸發守備技能
+    [BeforeAttack] 使本技能的攻擊容量+(所有敵方單位的行動槽總數)
+    [WhenUse] 自身的速度值不低於4點時，使本技能造成的傷害+50%
+  reason: 數值檢查找出的舊譯錯誤：KR「4 이상」舊譯寫「高於4點」，照比較用語改成「不低於4點」
+  rule: guides/base.md
+- key: Skills_Assist-a1c9p3.json|/dataList/19/levelList/0/coinlist/0/coindescs/2/desc
+  raw: raw-20261231
+  kr_sha: 97a160c3424126dd1a55d762e560c9dfd1f3f889aa0cf25af2f01a99710c6840
+  zh: '- 自身的速度值不低於6點時，額外使目標增加2級 [Vibration] 強度'
+  reason: 數值檢查找出的舊譯錯誤：KR「6 이상」舊譯寫「高於6點」，照比較用語改成「不低於6點」
+  rule: guides/base.md
+- key: Skills_Assist-a1c9p3.json|/dataList/24/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 7acbf8cf35c971b3224319799001389b3956c0066fb05a8e311b9407bce6ee4a
+  zh: |-
+    目標每帶有1種負面效果，則使本技能造成的傷害+50% (最多+100%)
+    [WhenUse] 若目標帶有的 [Vibration] 強度不低於6級，則使本技能的基礎威力+3
+    [WhenUse] 若自身的理智值不低於0點，則生成1望
+    - 基礎威力+2，造成的傷害+20%
+    [EndSkill] 若本技能生成了望，則使自身失去10點理智值
+  reason: 數值檢查找出的舊譯錯誤：KR「6 이상」舊譯寫「高於6級」，照比較用語改成「不低於6級」
+  rule: guides/base.md
+- key: Skills_Assist-a1c9p3.json|/dataList/33/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 6f1515dadf8e32b1adcbbf9a6ffc25fc545efd85ae6353595ab5b22e1bb11441
+  zh: |-
+    直到單方面攻擊結束前，自身不會受到體力值傷害；且無法被施加負面效果
+    若目標的速度值高於自身，則每相差1點，使本技能的硬幣威力+1 (最多+6)
+    - 自身的速度值為1時，則改為直接使硬幣威力+6
+    若目標帶有 [DelusionHohenheimBigBird]，則直到攻擊結束前，使目標的突刺抗性+0.5
+    [EndSkill] 將目標帶有的 [DelusionHohenheimBigBird] 解除
+  reason: 數值檢查找出的舊譯錯誤：KR 每相差 1，舊譯寫每相差 2
+  rule: one-off
+- key: Passives.json|/dataList/269/desc
+  raw: raw-20261231
+  kr_sha: b1e8316af91a057b1515802d3e38690b3d87a7ece6a7fc3ebac125241ee6c2a7
+  zh: |-
+    令自身透過技能使目標增加的 [Combustion] 強度額外+1級(每回合最多6次)
+    若自身處於不穩定E.G.O狀態，且理智值不低於0點，則使自身的硬幣威力+(自身的理智值/20)。若自身的理智值為45點，則改為使自身的硬幣威力+3
+  reason: 數值檢查找出的舊譯錯誤：KR「0 이상」舊譯寫「高於0點」，照比較用語改成「不低於0點」
+  rule: guides/base.md
+- key: Passives.json|/dataList/331/desc
+  raw: raw-20261231
+  kr_sha: 8c919ba23c6e2badca9dedeb48df825b62bb6945574c9560eeff7cc05257f403
+  zh: |-
+    與帶有 [LineCuttingPersonality] 的目標拚點時，使自身的拚點威力+1。
+    攻擊命中時，自身每帶有10層 [BloodDinner_Accumulation]，使自身造成的傷害+1.5%(最多+30%)
+    攻擊命中時，目標每帶有1級 [Laceration] 強度，使自身造成的傷害+0.5%(最多+10%)
+  reason: 數值檢查找出的舊譯錯誤：KR 傷害 +1.5%，舊譯寫 +1%
+  rule: one-off
+- key: Passives.json|/dataList/424/desc
+  raw: raw-20261231
+  kr_sha: 00cca77204504c758f9f08c4c73e12a844f1ea5e002d2a4f9bbd3b776a195bf9
+  zh: |-
+    擁有獲得 [Charge] 回數的基礎攻擊技能的友方單位中，[Charge] 回數最低的1名友方單位使用獲得 [Charge] 回數的基礎攻擊技能時，使其獲得2回 [Charge] (每回合最多2次)
+    - 若其理智值不低於0點，則使其恢復(其 [Charge] 強度×2)點體力(最多10點，每回合最多20點)
+    - 若其理智值低於0點，則使其恢復(其 [Charge] 強度)點理智值(最多5點，每回合最多10點)
+  reason: 數值檢查找出的舊譯錯誤：漏譯「턴 당 2회 발동」
+  rule: one-off
+- key: Passives.json|/dataList/505/desc
+  raw: raw-20261231
+  kr_sha: 4201cd7b3bac26aa387a5a6a3059ece432a063792196ba7d8e3f6c577a1af79b
+  zh: |-
+    戰鬥開始時，使自身獲得 (傲慢共鳴數 ÷ 2) +1級的 [Breath] 強度 (最多4級；無條件捨去)
+
+    戰鬥結束時，若自身的 [Breath] 強度不低於20級，則使自身獲得1回 [Breath]
+  reason: 數值檢查找出的舊譯錯誤：KR「20 이상」舊譯寫「高於20級」，照比較用語改成「不低於20級」
+  rule: guides/base.md
+- key: Passives.json|/dataList/524/desc
+  raw: raw-20261231
+  kr_sha: 0435e84ce85b98a06cb51fe9d0412a858ab4ad3e8f21f682331c447b6c3fbe88
+  zh: |-
+    自身在戰鬥中每累積消耗10回 [Charge] 後，使自身獲得1級 [Charge] 強度
+    自身獲得的 [ChargeForceField] 轉變為 [HighVoltageExoshell]
+
+    當自身的 [Charge] 強度不低於3級時，使自身最小與最大速度值 +1
+
+    自身在戰鬥中受到使自身體力值降至0的傷害時：
+    使自身獲得(5 + 自身的 [Charge] 強度×3)層 [SelfChargeAlly] (最多20層；每場戰鬥最多1次)
+  reason: 數值檢查找出的舊譯錯誤：KR「3 이상」舊譯寫「高於3級」，照比較用語改成「不低於3級」
+  rule: guides/base.md
+- key: Passives_Abnormality-mowe-re.json|/dataList/1/desc
+  raw: raw-20261231
+  kr_sha: 471d4662375f3b32bec4d07811a7a475c377b514b85db825c925c189a0f1ed08
+  zh: |-
+    於回合結束時，根據自身帶有的 [KeptBlood] 層數：
+    - 每1層使下回合對自身施加2級 [Laceration] 強度與1回 [Laceration]
+    - 層數不高於5時，(6 - 層數)每有1點，下回合對自身施加1層 [Binding]、1層 [Vulnerable] 與1層 [AttackDown]，並使自身失去5點理智值 (該效果無法將自身理智值減少至-20以下)
+    - 層數高於5時，(層數 - 5)每有1點，下回合使自身獲得1層 [AttackUp] 與1層 [DefenseUp]，並恢復8點理智值 (該效果無法將自身理智值增加至30以上)
+  reason: 數值檢查找出的舊譯錯誤：KR 是每回合依（6 - 數值）、（數值 - 5）的量在下回合獲得，舊譯寫成「每 N 回合過後」，第二行的算式也抄成（6 - 層數）
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/2/levelList/0/coinlist/0/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: 8104caa65415e0bd4a672b86b8c263087823812a7e0620fa227e6619f208ba43
+  zh: '[OnSucceedAttack] 使目標增加3級 [Combustion] 強度與3回 [Combustion]'
+  reason: 數值檢查找出的舊譯錯誤：KR 燒傷回數 3，舊譯寫 2
+  rule: one-off
+- key: Skills_personality-07.json|/dataList/48/levelList/0/coinlist/0/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 8104caa65415e0bd4a672b86b8c263087823812a7e0620fa227e6619f208ba43
+  zh: '[OnSucceedAttack] 使目標增加3級 [Combustion] 強度與3回 [Combustion]'
+  reason: 數值檢查找出的舊譯錯誤：KR 燒傷回數 3，舊譯寫 2
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/77/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 44064ce9b9b37c1cab332628fa9dd7f7963e9471c4e16a0c09f01181eb8a1180
+  zh: |-
+    [WhenUse]<color=#ff6000><mark=#ff000040><b><u>若自身的理智值不低於0點，則生成1望</u></b></mark></color>
+    - <color=#ff6000><mark=#ff000040><b><u>本技能造成的傷害+20%，最終威力+2，硬幣威力+2</u></b></mark></color>
+    [EndSkill] 使自身失去15點理智值
+    [EndSkill] 若本技能生成了望，則使自身失去20點理智值
+    [EndSkill] 解除自身帶有的 [PressureOfPrescript]
+  reason: 數值檢查找出的舊譯錯誤：KR「0 이상」舊譯寫「高於0點」，照比較用語改成「不低於0點」
+  rule: guides/base.md
+- key: Skills_personality-12.json|/dataList/24/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: b39cf800a0dd78207541ccee54b73a16243976d42f7adab28171d21c00a46215
+  zh: '[WhenUse] 使自身獲得1回 [Breath]'
+  reason: 數值檢查找出的舊譯錯誤：KR 呼吸法回數 1，舊譯寫 2
+  rule: one-off
+- key: Skills_personality-12.json|/dataList/32/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: c6b366b943d6333a5cf625f9ecc85f394c877998b3a884cce91a897d4bb968c8
+  zh: |-
+    [CantDuel]
+    本技能不會觸發目標的守備技能；使用本技能不會獲得罪孽碎片
+    目標(若為異想體，則以本體為準)每失去最大體力值的20%，則使本技能硬幣威力+1(最多+2)
+    目標(若為異想體，則以本體為準)帶有的體力不高於最大值的20%，則使本技能造成的傷害+80%
+  reason: 數值檢查找出的舊譯錯誤：KR「20% 이하」舊譯寫「少於最大值的20%」，照比較用語改成「不高於最大值的20%」
+  rule: guides/base.md
+- key: Skills_personality-12.json|/dataList/33/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: e34c2e37837203f34d650dc77d72f05ef25123b42e94d0bc95573590dc43d5f2
+  zh: |-
+    自身每帶有1層 [Agility] 以及目標每帶有1層 [Binding]，則使本技能造成的傷害+10%(最多+40%)
+    若目標(若為異想體，則以本體為準)帶有的體力不高於最大值的20%，則使本技能造成的傷害+50%
+    [WhenUse] 目標帶有的 [Laceration]、[Vibration] 強度之和每有4級，則使本技能硬幣威力+1(最多+2)
+    [WinDuel] 使目標 [VibrationExplosion]
+  reason: 數值檢查找出的舊譯錯誤：KR「20% 이하」舊譯寫「少於最大值的20%」，照比較用語改成「不高於最大值的20%」
+  rule: guides/base.md
+- key: Skills_personality-12.json|/dataList/36/levelList/1/coinlist/2/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 3ff32c70b6a7f54be7aefc872d567980bcd48b84a7d6240c2244188134591e33
+  zh: '[OnSucceedAttack] 若目標帶有 [DelusionGregBigBird]，則額外造成與本硬幣最終傷害量80%等量的憂鬱傷害'
+  reason: 數值檢查找出的舊譯錯誤：KR 80%，舊譯寫 60%
+  rule: one-off
+- key: Skills_personality-07.json|/dataList/35/levelList/0/coinlist/0/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 98a1f70c562885d7007163f694f75320e0e04737bb95fd2653898dfb0342cb7f
+  zh: '[OnSucceedAttackHead] 若自身的現存體力值不低於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害'
+  reason: 數值檢查找出的舊譯錯誤：KR「50% 이상」舊譯寫「高於體力上限的50%」，照比較用語改成「不低於體力上限的50%」
+  rule: guides/base.md
+- key: Skills_personality-07.json|/dataList/35/levelList/0/coinlist/1/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 98a1f70c562885d7007163f694f75320e0e04737bb95fd2653898dfb0342cb7f
+  zh: '[OnSucceedAttackHead] 若自身的現存體力值不低於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害'
+  reason: 數值檢查找出的舊譯錯誤：KR「50% 이상」舊譯寫「高於體力上限的50%」，照比較用語改成「不低於體力上限的50%」
+  rule: guides/base.md
+- key: Skills_personality-07.json|/dataList/35/levelList/0/coinlist/2/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 98a1f70c562885d7007163f694f75320e0e04737bb95fd2653898dfb0342cb7f
+  zh: '[OnSucceedAttackHead] 若自身的現存體力值不低於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害'
+  reason: 數值檢查找出的舊譯錯誤：KR「50% 이상」舊譯寫「高於體力上限的50%」，照比較用語改成「不低於體力上限的50%」
+  rule: guides/base.md
+- key: Skills_personality-07.json|/dataList/35/levelList/1/coinlist/0/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 98a1f70c562885d7007163f694f75320e0e04737bb95fd2653898dfb0342cb7f
+  zh: '[OnSucceedAttackHead] 若自身的現存體力值不低於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害'
+  reason: 數值檢查找出的舊譯錯誤：KR「50% 이상」舊譯寫「高於體力上限的50%」，照比較用語改成「不低於體力上限的50%」
+  rule: guides/base.md
+- key: Skills_personality-07.json|/dataList/35/levelList/1/coinlist/1/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 98a1f70c562885d7007163f694f75320e0e04737bb95fd2653898dfb0342cb7f
+  zh: '[OnSucceedAttackHead] 若自身的現存體力值不低於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害'
+  reason: 數值檢查找出的舊譯錯誤：KR「50% 이상」舊譯寫「高於體力上限的50%」，照比較用語改成「不低於體力上限的50%」
+  rule: guides/base.md
+- key: Skills_personality-07.json|/dataList/35/levelList/1/coinlist/2/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 98a1f70c562885d7007163f694f75320e0e04737bb95fd2653898dfb0342cb7f
+  zh: '[OnSucceedAttackHead] 若自身的現存體力值不低於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害'
+  reason: 數值檢查找出的舊譯錯誤：KR「50% 이상」舊譯寫「高於體力上限的50%」，照比較用語改成「不低於體力上限的50%」
+  rule: guides/base.md
+- key: Skills_personality-07.json|/dataList/42/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: e4feaaca4c17055dcb59f252261ee1897b412ac6365c924f54b715dafbcd6471
+  zh: |-
+    本技能不會因外部效果而重複使用
+    自身每失去1%的體力，使本技能造成的傷害+1%(最多+30%)
+    主要目標的 [Combustion] 強度與 [Laceration] 強度之和每有4級，使本技能的最終威力+1(最多+5)
+    [StartBattle] 使本技能增加(最大共鳴數)級攻擊等級(最多+6)
+    [WhenUse] 若主要目標帶有 [RetaliationBook]，使本技能的最終威力+3
+    [WhenUse] 若自身的 [VengeanceBookHeathcliff] 層數不低於20層，則使本技能的攻擊容量+1
+    [WhenUse] 本技能的攻擊容量高於攻擊目標數時，每高於1點，使本技能造成的傷害+60%(若為集中遭遇戰，則改為以部位判定)
+    [EnemyKill] 本技能每擊殺1名敵方單位，隨機獲得1個持有量最少的罪孽碎片(最多4個)
+    [EndSkill] 消耗自身15層 [MiddleFingerTattooID]
+  reason: 數值檢查找出的舊譯錯誤：漏譯「최대 30%」
+  rule: one-off
+- key: Skills_personality-01.json|/dataList/42/levelList/2/coinlist/2/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: 3acf17a8671b8b384eb409e660bf160e9bed75432a96eec43e3242331bf1cdc3
+  zh: '[OnSucceedAttack] 使自身獲得<style="highlight">2</style>回 [Breath]'
+  reason: 數值檢查找出的舊譯錯誤：KR 呼吸法回數 2，舊譯寫 1
+  rule: one-off
+- key: Skills_Abnormality-exme.json|/dataList/12/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: e1b4897a8613c76da247af923b4e85a91c623cf978a249a1105e145d0b15c5be
+  zh: |-
+    若目標的 [Laceration] 強度與 [Vibration] 強度之和每有6級，則使本技能的硬幣威力+1(最多+2)
+    [WhenUse] 若自身的速度值高於目標，則使本技能全部的硬幣轉變為 [SuperCoin]
+  reason: 數值檢查找出的舊譯錯誤：KR「6당…(최대 2)」是每 6 級 +1、最多 +2，舊譯寫成「不低於6級」並漏了上限
+  rule: one-off
+- key: Skills_Abnormality-exme.json|/dataList/16/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: e1b4897a8613c76da247af923b4e85a91c623cf978a249a1105e145d0b15c5be
+  zh: |-
+    若目標的 [Laceration] 強度與 [Vibration] 強度之和每有6級，則使本技能的硬幣威力+1(最多+2)
+    [WhenUse] 若自身的速度值高於目標，則使本技能全部的硬幣轉變為 [SuperCoin]
+  reason: 數值檢查找出的舊譯錯誤：KR「6당…(최대 2)」是每 6 級 +1、最多 +2，舊譯寫成「不低於6級」並漏了上限
+  rule: one-off
+- key: Skills_Enemy-pilgrimage.json|/dataList/4/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 3bc9291d6725d5835de851ccbb2c82cb06b93dbfa741f6170e9afbab37426345
+  zh: |-
+    目標每帶有6級 [Sinking] 強度，則使本技能的最終威力+1(最多+3)
+    [StartBattle] 若現存體力不高於50%，則使本技能的所有硬幣變更為 [SuperCoin]
+  reason: 數值檢查找出的舊譯錯誤：漏譯「최대 3」
+  rule: one-off
+- key: Skills_Enemy-pilgrimage.json|/dataList/5/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 3bc9291d6725d5835de851ccbb2c82cb06b93dbfa741f6170e9afbab37426345
+  zh: |-
+    目標每帶有6級 [Sinking] 強度，則使本技能的最終威力+1(最多+3)
+    [StartBattle] 若現存體力不高於50%，則使本技能的所有硬幣變更為 [SuperCoin]
+  reason: 數值檢查找出的舊譯錯誤：漏譯「최대 3」
+  rule: one-off
+- key: Passives_Enemy-a1c8p1.json|/dataList/12/desc
+  raw: raw-20261231
+  kr_sha: 5be252bedafaca5c5a3e16cf4fd3a9b66d8f185968388f82cbe376e383e5bdde
+  zh: |-
+    戰鬥中受到攻擊時：本回合自身造成的傷害 +10%
+    戰鬥中受到攻擊時：拚點勝利時，自身造成的傷害 +20%
+  reason: 數值檢查找出的舊譯錯誤：KR 拚點勝利時 +20%，舊譯寫 +10%
+  rule: one-off
+- key: Skills_personality-09.json|/dataList/23/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 08ff2f6d1307998bcb5b62a97560e1f991742916546c1c2c2a99e886c3d7424a
+  zh: |-
+    <style="highlight">[WhenUse] 若自身帶有的 [Breath] 強度與目標帶有的 [Burst] 強度之和每有10級，則使本技能的硬幣威力+1(最多+2)</style>
+    [WinDuel] 使目標增加2回 [Burst]
+    [WinDuel] 使自身獲得2回 [Breath]
+  reason: 數值檢查找出的舊譯錯誤：KR 呼吸法回數 2，舊譯寫 1
+  rule: one-off
+- key: Skills_Enemy-a1c8p1.json|/dataList/6/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: adb03d5b602bffa22d1ffce598bfd38d64ef6abecb2cb574e7e06a05bea7d0f7
+  zh: |-
+    [WhenUse] 若目標的 [Laceration] 回數不低於3回，則使本技能的拚點威力+1
+    [WhenUse] 若目標的 [Vibration] 回數不低於4回，則使本技能的硬幣威力+1
+  reason: 數值檢查找出的舊譯錯誤：KR 震顫回數 4 이상，舊譯寫 6
+  rule: one-off
+- key: EGOgift_walpu8.json|/dataList/10/desc
+  raw: raw-20261231
+  kr_sha: c81a9d2f091c9cd4f19c60edcc2fb2c9d5f74e99ae292d9917ba80bd4321bdaa
+  zh: |-
+    使用突刺技能命中敵方目標時，下回合獲得1層 [Agility] 與1層 [PenetrateDamageUp] (每人每回合最多2次)
+    - 若該技能擊殺了敵方目標，則下回合額外獲得1層 [Agility] 與2層 [PenetrateDamageUp] (每人每回合最多1次)
+
+    使用增加 [Sinking] 強度、[Sinking] 回數或特殊沉淪的技能命中敵方目標時，對其施加2層 [PinkPetals]
+    - 該敵方目標每帶有5級 [Sinking]，則額外施加1層 [PinkPetals] (最多4層)
+    - 若該敵方單位至少帶有10層 [PinkPetals]，則命中時使其增加2級 [Vibration] 強度(每回合最多3次)
+
+    回合結束時，下回合對帶有 [Sinking] 與 [Vibration] 強度之和不低於5的敵方單位(異想體則改為部位)施加2層 [Binding] 以及3層 [DefenseDown]
+    - 若該敵方單位帶有的 [Sinking] 強度與 [Vibration] 強度之和不低於10級，則改為施加2層 [Binding]、1層 [Paralysis] 以及4層 [DefenseDown]
+
+    回合結束時，若全體敵方單位均帶有 [PinkPetals] 層數，則下回合使所有友方單位獲得1層 [Enhancement]
+  reason: 數值檢查找出的舊譯錯誤：KR 震顫強度 2，舊譯寫 3
+  rule: one-off
+- key: Skills_personality-10.json|/dataList/38/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 4946e29dc124cd5395e333d1903b5311cb1aa642da92c2c7c88498f75ea0661d
+  zh: |-
+    [CanDuelGuard]
+    回合開始時，若自身帶有的 [Breath] 強度不低於25級，則改為使用「回」
+
+    [StartBattle] 使自身獲得6級 [Breath] 強度 (每回合最多1次)
+    [StartBattle] 使自身獲得1回 [Breath] (每回合最多1次)
+  reason: 數值檢查找出的舊譯錯誤：KR「25 이상」舊譯寫「高於25級」，照比較用語改成「不低於25級」
+  rule: guides/base.md
+- key: EGOgift_pilgrimage.json|/dataList/1/desc
+  raw: raw-20261231
+  kr_sha: d2a5494442231da272694305647f9a0facb6c2391330dcf0fd07204ac3d5de28
+  zh: |-
+    友方單位使用加算硬幣技能時，使其恢復5點理智值；使用減算硬幣技能時，使其失去5點理智值(該效果不會使理智值低於-40，每回合每名友方單位最多1次)
+
+    回合開始時，使理智值為最高值或不高於-30的友方單位獲得1層 [ResultEnhancement] 與2層 [Protection]
+  reason: 數值檢查找出的舊譯錯誤：KR「-30 이하」舊譯寫「低於-30」，照比較用語改成「不高於-30」
+  rule: guides/base.md
+- key: Skills_personality-06.json|/dataList/29/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: e6b215cfa863cc2995da68ef81eff5bbf45206d77b174648a92e83dc6b9bccd4
+  zh: |-
+    [WhenUse] 若自身的 [Charge] 回數在5～9回之間
+    - 使自身增加15級 [Sinking] 強度，並使自身的 [Charge] 回數增加至10回
+    - 此技能變更為 [CantIdentify]，且獲得 [WideAreaRampage]，使本技能攻擊容量 +1
+    [WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力 +1
+  reason: 數值檢查找出的舊譯錯誤：KR「10으로 증가」是增加到 10 回，舊譯寫成增加 10 回
+  rule: one-off
+- key: Skills_personality-06.json|/dataList/29/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 755dab602dfb0e681276d9e282a35ee4581560f5f482918cf4f8594f68167da1
+  zh: |-
+    <style="highlight">自身每帶有1級 [Charge] 強度，則使本技能造成的傷害+2%(最多+10%)</style>
+    [WhenUse] 若自身的 [Charge] 回數在5～9回之間
+    - 使自身增加15級 [Sinking] 強度，並使自身的 [Charge] 回數增加至10回
+    - 此技能變更為 [CantIdentify]，且獲得 [WideAreaRampage]，使本技能攻擊容量 +1
+    [WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力 +1
+  reason: 數值檢查找出的舊譯錯誤：KR「10으로 증가」是增加到 10 回，舊譯寫成增加 10 回
+  rule: one-off
+- key: Skills_personality-06.json|/dataList/29/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 9f20e47d94b21edfd12814884b1c5920e93b3253eae4d4040e4bd37ffcc326d3
+  zh: |-
+    自身每帶有1級 [Charge] 強度，則使本技能造成的傷害<style="highlight">+4%</style>(最多<style="highlight">+20%</style>)
+    [WhenUse] 若自身的 [Charge] 回數在5～9回之間
+    - 使自身增加<style="highlight">10</style>級 [Sinking] 強度，並使自身的 [Charge] 回數增加至10回
+    - 此技能變更為 [CantIdentify]，且獲得 [WideAreaRampage]，使本技能攻擊容量+1
+    <style="highlight">- [BeforeUse] 自身的 [Charge] 強度不低於5級時，本技能不再變更為 [CantIdentify]</style>
+    [WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力<style="highlight">+2</style>
+    <style="highlight">[BeforeAttack] 如果 [Charge] 回數不低於8回，則消耗8回 [Charge]，使本技能傷害 +40%</style>
+  reason: 數值檢查找出的舊譯錯誤：KR「10으로 증가」是增加到 10 回，舊譯寫成增加 10 回
+  rule: one-off

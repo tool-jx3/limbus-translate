@@ -47,7 +47,8 @@ const (
 // gamechecks.go (bracket-text, page-count, story-comment, stray-brace,
 // regex-char, literal-newline, reserved-value, newline-space, qmark-count,
 // bullet-count, ruby-form, keyword-link, level-diff, shared-line and
-// cross-group).
+// cross-group) and the number codes of mechanics.go (number-mismatch and
+// threshold-mismatch).
 const (
 	CodeEmpty               = "empty"
 	CodeIDMismatch          = "id-mismatch"
@@ -89,6 +90,12 @@ const (
 	CodeLevelDiff     = "level-diff"
 	CodeSharedLine    = "shared-line"
 	CodeCrossGroup    = "cross-group"
+
+	// Number codes: a number, a cap (최대 N) or a limit per turn of KR that the
+	// translation of a game mechanic does not have, and a threshold (N 이상)
+	// that the translation draws on the other side of N. See mechanics.go.
+	CodeNumberMismatch    = "number-mismatch"
+	CodeThresholdMismatch = "threshold-mismatch"
 )
 
 // Issue is one problem Check found in a translation.
@@ -103,6 +110,9 @@ type Issue struct {
 	// TermZH is the rendering of the entry behind a term-missing issue: two
 	// entries of one KR text (one of them limited by files) differ in it.
 	TermZH string `json:"term_zh,omitempty"`
+	// Numbers are the KR numbers behind a number-mismatch or a
+	// threshold-mismatch issue, as KR writes them.
+	Numbers []string `json:"numbers,omitempty"`
 }
 
 // Term is the part of a glossary entry that Check needs.
@@ -249,6 +259,7 @@ func Check(kr, zh string, ctx Context) []Issue {
 	issues = append(issues, checkContent(kr, zh, ctx)...)
 	issues = append(issues, checkStyle(kr, zh, ctx)...)
 	issues = append(issues, checkGame(kr, zh, ctx)...)
+	issues = append(issues, checkNumbers(kr, zh, ctx)...)
 	return issues
 }
 
