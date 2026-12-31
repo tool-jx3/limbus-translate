@@ -549,12 +549,6 @@
     <style="highlight">[WhenUse] 根據自身擁有的 [BloodArmorMeursault]，每1層使本技能造成的傷害 +10% (最多+30%)</style>
   reason: 數值檢查找出的舊譯錯誤：漏譯「최대 2」與「최대 30%」
   rule: one-off
-- key: EGOgift_MirrorDungeon.json|/dataList/230/simpleDesc/1/simpleDesc
-  raw: raw-20261231
-  kr_sha: 35ca3be47aff49d041cf18b275f6add4ad62daeaebe0882ea0593fba72a34d19
-  zh: '使目標增加3級 [Burst] 強度與2回 [Burst] '
-  reason: 數值檢查找出的舊譯錯誤：KR 破裂強度 3，舊譯寫 2
-  rule: one-off
 - key: EGOgift_MirrorDungeon.json|/dataList/250/simpleDesc/0/simpleDesc
   raw: raw-20261231
   kr_sha: 8c75b731f053a210dadd11ab91a46d905c5e3f8be60f01fc98306e7f7121f281

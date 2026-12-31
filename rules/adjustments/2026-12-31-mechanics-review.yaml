@@ -74,18 +74,6 @@
   zh: 最終威力 +3，硬幣/最終威力增加，造成的傷害 +(50 ÷ 硬幣數)%
   reason: 比對 KR 找出的舊譯錯誤：KR 是硬幣／最終威力
   rule: one-off
-- key: Skills_Assist-a1c9p3.json|/dataList/27/levelList/0/coinlist/2/coindescs/1/desc
-  raw: raw-20261231
-  kr_sha: 740c15d2fe7ded46908fac7c82145c7c8cf6e03b064921c13a563e7dd7fa6796
-  zh: '[OnSucceedAttack] 使自身增加2級 [Combustion] 強度'
-  reason: 比對 KR 找出的舊譯錯誤：KR 是自身獲得
-  rule: one-off
-- key: Skills_Enemy-a1c9p1.json|/dataList/10/levelList/0/coinlist/2/coindescs/2/desc
-  raw: raw-20261231
-  kr_sha: e08a5b3d579fa3b2e9edbc6d094397e12503cba1d834daa142279223018cb630
-  zh: '[OnSucceedAttack] 使自身增加5級 [Laceration] 強度'
-  reason: 比對 KR 找出的舊譯錯誤：KR 是自身獲得
-  rule: one-off
 - key: Skills_Ego_Personality-a1c9p3.json|/dataList/2/levelList/0/coinlist/0/coindescs/3/desc
   raw: raw-20261231
   kr_sha: b1df129402081a9c2f0ea9a8a10c8a80fcfa5b8136455cd5b0a4bea4bbba29bc
@@ -1788,12 +1776,6 @@
   zh: 回合結束時，若除了自身以外的全體友方單位因外部效果而進入無法行動的狀態時，則在下回合裝備「紅艷煞 最大感應【劣化侵蝕】」
   reason: 比對 KR 找出的舊譯錯誤：KR 是因外部效果
   rule: one-off
-- key: Skills_personality-x1p1c1.json|/dataList/26/levelList/0/coinlist/0/coindescs/0/desc
-  raw: raw-20261231
-  kr_sha: 455eba62a9fcb609db98c836c262ab9cea6014031e32b98969e4328b154f7e0e
-  zh: '[OnSucceedAttackHead] 使下一枚硬幣威力+2'
-  reason: 比對 KR 找出的舊譯錯誤：KR 是「下一枚硬幣」，不是下回合
-  rule: one-off
 - key: Skills_Abnormality-a1c10p3.json|/dataList/55/levelList/0/desc
   raw: raw-20261231
   kr_sha: c3dfd8d007ca327d99fed1dad7011cc616f8010617f2ae1965acba6bee963b38
@@ -1834,12 +1816,6 @@
     - 使本技能造成的傷害不會使目標陷入混亂，且命中時不會觸發目標的 [Sinking]
   reason: 比對 KR 找出的舊譯錯誤：漏掉「主要」（메인 타겟）
   rule: one-off
-- key: Skills_Abnormality_Refraction3.json|/dataList/22/levelList/0/desc
-  raw: raw-20261231
-  kr_sha: 5c618f1662eeb70eb939435f30b6c8fa5d98d5e7abd226d74348ed1e399dce8d
-  zh: "[CantDuel] [CantChangeTarget]\n代替目標承受傷害，下回合使自身陷入混亂\n下回合隨機對未帶有 [AaCePcBa] 的1名敵方單位施加標識 \n[EndBattle] 使所有蠟燭恢復全部體力"
-  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
-  rule: one-off
 - key: TutorialRenewalDesc.json|/dataList/32/content
   raw: raw-20261231
   kr_sha: 8bc35cefe71b4a7af176b7c7470062e7f1c40764a1e8c278e7c12c90ca619952
@@ -1879,32 +1855,6 @@
   kr_sha: f9c5e99d7c3ccb533efac19dfef848b9792af1cdfbe26a69ab12a04acd7b3cd4
   zh: 對自身施加易損
   reason: 比對 KR 找出的舊譯錯誤：KR 是自身獲得
-  rule: one-off
-- key: BossRaidUI-2.json|/dataList/8/content
-  raw: raw-20261231
-  kr_sha: 362c4285e405e6db64fc225d7579966006bdb7676527fbf39b268c3c982e3978
-  zh: |-
-    映射戰鬥][鬥戰射映是<color=#ff0000>高難度的遊戲內容</color>，
-    請配合推薦事項<color=#ff0000>充分提升人格與E.G.O後再進行挑戰</color>。
-    （※無法使用助戰人格。）
-
-    - 每場BOSS戰皆會套用特殊效果。
-    映射效果適用於所有難度，<color=#f8c200>苦難僅適用於困難難度</color>。
-
-    - 整個戰鬥流程中，最多可依序使用<color=#f8c200>3個編隊</color>。
-    但編入前一場戰鬥編隊的人格，不得再編入後續的隊伍。
-
-    - 每個編成最多可進行<color=#f8c200>12回合</color>戰鬥。
-    當戰鬥進行超過12回合或選擇戰鬥結束時，
-    可保存BOSS當前階段、體力、理智值、剩餘的罪孽碎片，
-    由下個編成繼承並接續戰鬥。
-    （※不會保存BOSS的模式、BOSS以外的敵方體力及理智值、敵方持有的效果。）
-
-    - 從第二個編隊開始，依入場時累積的回合數依比例
-    <color=#f8c200>增加初始理智值</color>。（※每回合增加5點）
-
-    對於使用減算硬幣的人格，初始理智值將會以負數適用。（※每回合減少5點，最低-25點）
-  reason: 比對 KR 找出的舊譯錯誤：KR 是理智值，不是能力提升
   rule: one-off
 - key: Skills_Abnormality-cultivation-re.json|/dataList/9/levelList/0/desc
   raw: raw-20261231
@@ -1959,32 +1909,6 @@
   kr_sha: 106908e66bff518fba75efaaf789ea825576407f82913657885f1fdf48230d40
   zh: '[WhenUse] 目標每帶有5級 [Laceration] 強度，則使本技能的硬幣威力+1(最多+2)'
   reason: 比對 KR 找出的舊譯錯誤：KR 是「每 N 級」，不是「不低於 N 級」
-  rule: one-off
-- key: BossRaidUI.json|/dataList/45/content
-  raw: raw-20261231
-  kr_sha: 362c4285e405e6db64fc225d7579966006bdb7676527fbf39b268c3c982e3978
-  zh: |-
-    映射戰鬥][鬥戰射映是<color=#ff0000>高難度的遊戲內容</color>，
-    請配合推薦事項<color=#ff0000>充分提升人格與E.G.O後再進行挑戰</color>。
-    （※無法使用助戰人格。）
-
-    - 每場BOSS戰皆會套用特殊效果。
-    映射效果適用於所有難度，<color=#f8c200>苦難僅適用於困難難度</color>。
-
-    - 整個戰鬥流程中，最多可依序使用<color=#f8c200>3個編隊</color>。
-    但編入前一場戰鬥編隊的人格，不得再編入後續的隊伍。
-
-    - 每個編成最多可進行<color=#f8c200>12回合</color>戰鬥。
-    當戰鬥進行超過12回合或選擇戰鬥結束時，
-    可保存BOSS當前階段、體力、理智值、剩餘的罪孽碎片，
-    由下個編成繼承並接續戰鬥。
-    （※不會保存BOSS的模式、BOSS以外的敵方體力及理智值、敵方持有的效果。）
-
-    - 從第二個編隊開始，依入場時累積的回合數依比例
-    <color=#f8c200>增加初始理智值</color>。（※每回合增加5點）
-
-    對於使用減算硬幣的人格，初始理智值將會以負數適用。（※每回合減少5點，最低-25點）
-  reason: 比對 KR 找出的舊譯錯誤：KR 是理智值，不是能力提升
   rule: one-off
 - key: Skills_Abnormality-a1c9p2.json|/dataList/32/levelList/0/desc
   raw: raw-20261231

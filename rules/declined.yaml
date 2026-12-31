@@ -1043,3 +1043,210 @@
 - id: "term-new/외곽 이웃들을 위한 선물을 준비하던 성탄 전야"
   reason: '審核 #49：這是人格「외곽 이웃들을 위한 선물을 준비하던 성탄 전야」的名稱（Personalities 寫「為郊區鄰居們準備禮物的聖誕前夕」），由名稱表管，不設暫定詞；商品說明的「平安夜」以改寫檔改成名稱的寫法'
   date: 2026-12-24
+- id: "inconsistent/enemy/name/fe4c2368"
+  reason: KR 名稱相同但 EN 不同，是不同技能的名稱
+  date: 2027-01-01
+- id: "inconsistent/ally/name/4ffe7d60"
+  reason: KR 名稱相同但 EN 不同，是不同技能的名稱
+  date: 2027-01-01
+- id: "inconsistent/enemy/name/80032b54"
+  reason: KR 名稱相同但 EN 不同，是不同技能的名稱
+  date: 2027-01-01
+- id: "inconsistent/ally/name/4a3517d7"
+  reason: KR 名稱相同但 EN 不同，是不同技能的名稱
+  date: 2027-01-01
+- id: "inconsistent/enemy/name/ead4f51b"
+  reason: KR 名稱相同但 EN 不同，是不同技能的名稱
+  date: 2027-01-01
+- id: "inconsistent/keywords/name/0e23f48c"
+  reason: 和復仇帳簿有關，是中指的「仇怨」，與另一個狀態「怨恨」不同
+  date: 2027-01-01
+- id: "inconsistent/keywords/name/2b75b444"
+  reason: 魁魁格這場戰鬥的「援護防禦、援護攻擊、援護護盾」是一組名稱，只改一個會對不上
+  date: 2027-01-01
+- id: "inconsistent/ui/content/6cf9ee33"
+  reason: 「人格檔案」（2 筆）與「鏡像故事」（EN Tales from the Mirror）EN 不同，指的是不同功能
+  date: 2027-01-01
+- id: "inconsistent/ui/content/6d810555"
+  reason: 「소지」在 FormationNameEtcFilter 是「小指」（手指，JP／EN 皆為小指），另兩筆是「持有」「已擁有」；小指必須保留
+  date: 2027-01-01
+- id: "inconsistent/ally/name/131d0577"
+  reason: x1p1c1 檔的 JP『ゆうぎ』、EN『Entewtainment』是刻意的錯字／諧擬，第一種「玩四不工」刻意仿「玩世不恭」的諧音錯字；是有意為之
+  date: 2027-01-01
+- id: "inconsistent/ally/name/185b8fe0"
+  reason: x1p1c1 檔的 JP/EN（せなかをおちゅ／Hustlwe）是刻意的錯字，第一種「推波住闌」刻意仿「推波助瀾」的諧音錯字
+  date: 2027-01-01
+- id: "inconsistent/ally/name/4c612bbe"
+  reason: x1p1c1 檔的 JP『おーえん』是刻意的錯字，第一種「吶罕住威」刻意仿「吶喊助威」的諧音錯字
+  date: 2027-01-01
+- id: "inconsistent/identity/dlg/1835ea00"
+  reason: 短台詞，場景不同，不宜硬合
+  date: 2027-01-01
+- id: "inconsistent/identity/dlg/1c6207aa"
+  reason: 不同罪人說的；浮士德自稱「浮士德」
+  date: 2027-01-01
+- id: "inconsistent/railway/content/1512c0a2"
+  reason: 第 2 份折射軌道介面整份寫 BUFF，另一份寫增益，單改一句會和同畫面不一致
+  date: 2027-01-01
+- id: "inconsistent/story-interlude/content/bda57b7c"
+  reason: 同義改寫，皆通
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/0cc266a3"
+  reason: JP/EN 相同或相近，僅同義措辭不同，兩種皆通，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/126b2829"
+  reason: 同義措辭或語氣詞微差(如『嗎／了嗎』『呢』)，兩種皆通順，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/13f66763"
+  reason: 同義措辭或語氣詞微差(如『嗎／了嗎』『呢』)，兩種皆通順，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/1cd3e0ba"
+  reason: 同義措辭或語氣詞微差(如『嗎／了嗎』『呢』)，兩種皆通順，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/22de24ff"
+  reason: 同義措辭或語氣詞微差(如『嗎／了嗎』『呢』)，兩種皆通順，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/2f159366"
+  reason: 同義措辭或語氣詞微差(如『嗎／了嗎』『呢』)，兩種皆通順，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/32f79a63"
+  reason: 同義措辭或語氣詞微差(如『嗎／了嗎』『呢』)，兩種皆通順，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/346e64fe"
+  reason: 同義措辭或語氣詞微差(如『嗎／了嗎』『呢』)，兩種皆通順，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/3a5a1730"
+  reason: 同義措辭或語氣詞微差(如『嗎／了嗎』『呢』)，兩種皆通順，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/3a90723c"
+  reason: 同義措辭或語氣詞微差(如『嗎／了嗎』『呢』)，兩種皆通順，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/3b1edec9"
+  reason: 同義措辭或語氣詞微差(如『嗎／了嗎』『呢』)，兩種皆通順，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/3bbc9be5"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/3c4a9950"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/3eab9115"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/48961d01"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/4945c336"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/4e84fdf2"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/50831154"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/585f5da0"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/599f7605"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/6a61335d"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/6b4c41ea"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/7c5fcfc3"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/83f97b9d"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/88e5beae"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/8e81627a"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/94fd5363"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/98a130f9"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/9da14c1f"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/b5118696"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/b81c9a3c"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/bacd54a0"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/ccd230d5"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/e058dd1a"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/e3c91c21"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/e7563c0b"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/e85dfe45"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/ed68ff60"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/ee884673"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/efa7f60b"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/f5ce653a"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/f9139ddf"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/fac25779"
+  reason: 意思相同，只是用詞、語序或語氣詞不同，兩種都正確，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/719a4204"
+  reason: JP「そうか…」EN「I see...」與「Right...」不同；「對了……」語意偏弱但依 EN 可通，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/a2c05593"
+  reason: 短台詞，說話的場景不同，語氣依上下文
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/b6f55376"
+  reason: KR 相同但各譯法對應不同的 JP/EN 用字或語氣，兩種都符合各自的 JP/EN，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/e921b02c"
+  reason: 「三」與「3」僅數字寫法不同，兩者皆可，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/content/f493abfd"
+  reason: 只差有無「卻」，意思相同，保留
+  date: 2027-01-01
+- id: "inconsistent/story-main/teller/958ef764"
+  reason: 不同章節的不同人（皮廓德號鎮民、第 8 章居民）
+  date: 2027-01-01
+- id: "inconsistent/ui/content/86aa8e08"
+  reason: EN 不同（罪人／友方），是不同畫面
+  date: 2027-01-01
+- id: "inconsistent/ui/content/b6f67fb0"
+  reason: EN 不同（罪人／友方），是不同畫面
+  date: 2027-01-01
+- id: "inconsistent/ui/content/a300f23c"
+  reason: 兩者只差結尾冒號；EN 也分 "Last Online:" 與 "Last Online"，可能是標籤搭配顯示值的不同介面
+  date: 2027-01-01
+- id: "inconsistent/ui/content/b81deee1"
+  reason: 「重置設定」（Reset Settings）與「恢復預設值」（Reset）EN 不同，可能是不同按鈕
+  date: 2027-01-01

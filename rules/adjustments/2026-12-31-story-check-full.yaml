@@ -9058,12 +9058,6 @@
   zh: 看樣子似乎並非任何人都能靠近她，鴻璐得到侍女允許後才走到了賈母身旁。
   reason: 比對 KR 找出的舊譯錯誤：KR 是說她身邊似乎不是任何人都能靠近，所以要先得到允許，譯文「並非禁止所有人靠近」意思相反
   rule: one-off
-- key: StoryData/S806B.json|/dataList/186/content
-  raw: raw-20261231
-  kr_sha: b11d286acf4d298cd4fb72ffe2714e289101e917bea5d34b227d6185e7ec61f3
-  zh: 能成為獨當一面的男子漢並平安地回來，光是這樣，我就別無所求了……
-  reason: 比對 KR 找出的舊譯錯誤：KR「제 몫을 하는 사내가 되어」是成為能獨當一面的男人，譯文寫成已完成使命，與後文催他早日完成使命矛盾
-  rule: one-off
 - key: StoryData/S806B.json|/dataList/191/content
   raw: raw-20261231
   kr_sha: 229ddccd808d1c916f3b8f3ff458bc9102c0888766f1c084e1bc2e7632f555ea
