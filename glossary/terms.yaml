@@ -7503,3 +7503,19 @@
   status: approved
   category: [buff]
   notes: 2026-12-24 暫定詞定案（審核 #49）：2/2 個單位寫「假日加班津貼」。狀態名
+
+- kr: 수동 사용
+  jp: 手動使用
+  en: Manual Only
+  zh: 手動使用
+  status: approved
+  category: [system]
+  notes: 2026-12-31 暫定詞定案（審核 #56）：2/2 個單位寫「手動使用」。LimtochessUI 的 E.G.O 方針設定用語，和「自動使用」成對
+
+- kr: 자동 사용
+  jp: 自動使用
+  en: Auto-use
+  zh: 自動使用
+  status: approved
+  category: [system]
+  notes: 2026-12-31 暫定詞定案（審核 #56）：6/6 個單位寫「自動使用」。5 個是 LimtochessUI 的 E.G.O 方針設定用語，1 個是 RPG 道具說明的一般用法，意思相同
