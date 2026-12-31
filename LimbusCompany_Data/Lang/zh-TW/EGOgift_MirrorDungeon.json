@@ -137,7 +137,7 @@
       "simpleDesc": [
         {
           "abilityID": 29005,
-          "simpleDesc": "增加5級 [Laceration] 強度並施加1回 [Laceration] "
+          "simpleDesc": "增加5級 [Laceration] 強度並施加1回 [Laceration]"
         }
       ]
     },
@@ -238,11 +238,11 @@
       "simpleDesc": [
         {
           "abilityID": 9010,
-          "simpleDesc": "獲得2層 [AttackDmgUp] "
+          "simpleDesc": "獲得2層 [AttackDmgUp]"
         },
         {
           "abilityID": 90101,
-          "simpleDesc": "獲得3層 [AttackDmgUp] "
+          "simpleDesc": "獲得3層 [AttackDmgUp]"
         }
       ]
     },
@@ -253,7 +253,7 @@
       "simpleDesc": [
         {
           "abilityID": 19010,
-          "simpleDesc": "獲得2層 [AttackDmgUp] "
+          "simpleDesc": "獲得2層 [AttackDmgUp]"
         },
         {
           "abilityID": 190101,
@@ -268,7 +268,7 @@
       "simpleDesc": [
         {
           "abilityID": 29010,
-          "simpleDesc": "獲得2層 [AttackDmgUp] "
+          "simpleDesc": "獲得2層 [AttackDmgUp]"
         },
         {
           "abilityID": 290101,
@@ -324,7 +324,7 @@
         },
         {
           "abilityID": 190131,
-          "simpleDesc": "增加5級 [Burst] 強度 "
+          "simpleDesc": "增加5級 [Burst] 強度"
         }
       ]
     },
@@ -599,7 +599,7 @@
         },
         {
           "abilityID": 290231,
-          "simpleDesc": "增加3級 [Burst] 強度並施加2回 [Burst] "
+          "simpleDesc": "增加3級 [Burst] 強度並施加2回 [Burst]"
         }
       ]
     },
@@ -1039,7 +1039,7 @@
       "simpleDesc": [
         {
           "abilityID": 9043,
-          "simpleDesc": "獲得3回 [Charge] "
+          "simpleDesc": "獲得3回 [Charge]"
         }
       ]
     },
@@ -1050,7 +1050,7 @@
       "simpleDesc": [
         {
           "abilityID": 19043,
-          "simpleDesc": "獲得3回 [Charge] "
+          "simpleDesc": "獲得3回 [Charge]"
         }
       ]
     },
@@ -1061,7 +1061,7 @@
       "simpleDesc": [
         {
           "abilityID": 29043,
-          "simpleDesc": "獲得4回 [Charge] "
+          "simpleDesc": "獲得4回 [Charge]"
         }
       ]
     },
@@ -1181,7 +1181,7 @@
         },
         {
           "abilityID": 90471,
-          "simpleDesc": "增加3級 [Burst] 強度並施加3回 [Burst] "
+          "simpleDesc": "增加3級 [Burst] 強度並施加3回 [Burst]"
         }
       ]
     },
@@ -1196,7 +1196,7 @@
         },
         {
           "abilityID": 190471,
-          "simpleDesc": "增加4級 [Burst] 強度並施加3回 [Burst] "
+          "simpleDesc": "增加4級 [Burst] 強度並施加3回 [Burst]"
         }
       ]
     },
@@ -1657,11 +1657,11 @@
         },
         {
           "abilityID": 90612,
-          "simpleDesc": "造成的傷害增加20%"
+          "simpleDesc": "造成的傷害+20%"
         },
         {
           "abilityID": 90613,
-          "simpleDesc": "受到的傷害減少20%"
+          "simpleDesc": "受到的傷害-20%"
         }
       ]
     },
@@ -3185,7 +3185,7 @@
         },
         {
           "abilityID": 91191,
-          "simpleDesc": "使目標增加3級 [Burst] 強度與2回 [Burst] "
+          "simpleDesc": "增加3級 [Burst] 強度並施加2回 [Burst]"
         }
       ]
     },
@@ -3553,7 +3553,7 @@
       "simpleDesc": [
         {
           "abilityID": 19132,
-          "simpleDesc": "下回合開始時獲得3回 [Charge] "
+          "simpleDesc": "下回合開始時獲得3回 [Charge]"
         },
         {
           "abilityID": 191321,
@@ -3746,7 +3746,7 @@
       "simpleDesc": [
         {
           "abilityID": 29138,
-          "simpleDesc": "斬擊技能的傷害+20%"
+          "simpleDesc": "斬擊技能造成的傷害+20%"
         }
       ]
     },
@@ -4682,7 +4682,7 @@
         },
         {
           "abilityID": 91931,
-          "simpleDesc": "獲得拚點威力提升 "
+          "simpleDesc": "拚點威力提升 "
         }
       ]
     },
@@ -4697,7 +4697,7 @@
         },
         {
           "abilityID": 191931,
-          "simpleDesc": "獲得拚點威力提升 "
+          "simpleDesc": "拚點威力提升 "
         }
       ]
     },
@@ -4806,7 +4806,7 @@
         },
         {
           "abilityID": 91981,
-          "simpleDesc": "增加呼吸法 強度"
+          "simpleDesc": "獲得呼吸法 強度"
         }
       ]
     },
@@ -4821,7 +4821,7 @@
         },
         {
           "abilityID": 191981,
-          "simpleDesc": "增加呼吸法 強度"
+          "simpleDesc": "獲得呼吸法 強度"
         }
       ]
     },
@@ -4836,7 +4836,7 @@
         },
         {
           "abilityID": 291981,
-          "simpleDesc": "增加呼吸法 強度"
+          "simpleDesc": "獲得呼吸法 強度"
         }
       ]
     },
@@ -4975,7 +4975,7 @@
       "simpleDesc": [
         {
           "abilityID": 9203,
-          "simpleDesc": "攻擊等級增加"
+          "simpleDesc": "增加攻擊等級"
         },
         {
           "abilityID": 92031,

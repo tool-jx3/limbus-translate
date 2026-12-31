@@ -10,7 +10,7 @@
     {
       "id": "BlessingOfIndexPrescriptEnemy",
       "name": "指令加護",
-      "desc": "- 本效果每有3層，使本單位的攻擊等級+1\n- 最大層數：9",
+      "desc": "- 本效果每有3層，則使本單位的攻擊等級+1\n- 最大層數：9",
       "summary": "",
       "undefined": "-"
     },

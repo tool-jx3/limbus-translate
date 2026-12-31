@@ -245,7 +245,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "血宴之時",
+          "name": "血宴時刻",
           "desc": "[CantIdentify]\n[WhenUse] 消耗最多300層 [BloodDinner]，每消耗10層 [BloodDinner]，則使自身獲得1層 [RegainedStrength] 並恢復3點理智值\n[WhenUse] 若消耗了 [BloodDinner]，則使自身恢復30點理智值\n[DefeatDuel] 使本技能造成的最終傷害-80%",
           "coinlist": [
             {

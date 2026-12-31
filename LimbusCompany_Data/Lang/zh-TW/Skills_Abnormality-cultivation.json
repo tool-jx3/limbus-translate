@@ -477,7 +477,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "若目標帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+100%)"
+                  "desc": "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+100%)"
                 },
                 {
                   "desc": "目標每帶有1層 [DrunkBlood]，則使本硬幣造成的傷害+10%(最多+50%)"
@@ -547,7 +547,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "若目標帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，則使本硬幣造成傷害+1%(最多+100%)"
+                  "desc": "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+100%)"
                 },
                 {
                   "desc": "目標每帶有1層 [DrunkBlood]，則使本硬幣造成的傷害+10%(最多+50%)"
@@ -619,7 +619,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "若目標帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，則使本硬幣造成傷害+1%(最多+100%)"
+                  "desc": "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+100%)"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使自身獲得5層 [SipOfAlcohol]"

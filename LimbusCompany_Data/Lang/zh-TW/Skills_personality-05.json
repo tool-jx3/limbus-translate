@@ -767,7 +767,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加(自身的 [KnowledgeExplored] 層數)級 [Sinking] 強度"
+                  "desc": "[OnSucceedAttack] 根據自身帶有的 [KnowledgeExplored] 層數，使目標增加相應的 [Sinking] 強度"
                 }
               ]
             }
@@ -847,7 +847,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "專注探求",
+          "name": "專注探究",
           "desc": "[WhenUse] [Discard] 自身所有行動槽中級別最高的1個技能",
           "coinlist": [
             {
@@ -861,7 +861,7 @@
         },
         {
           "level": 4,
-          "name": "專注探求",
+          "name": "專注探究",
           "desc": "[WhenUse] [Discard] 自身所有行動槽中級別最高的1個技能\n<style=\"highlight\">[WhenUse] 下回合使本技能對應行動槽的挑釁值 +6</style>",
           "coinlist": [
             {
@@ -1341,7 +1341,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>回 [Combustion]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若目標的 [Vibration] 回數不低於3回，則使其 [VibrationExplosion]，並使其減少1回 [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 若目標的 [Vibration] 回數不低於3回，則使目標 [VibrationExplosion]，並使其減少1回 [Vibration]<style=\"highlight\"></style>"
                 }
               ]
             }

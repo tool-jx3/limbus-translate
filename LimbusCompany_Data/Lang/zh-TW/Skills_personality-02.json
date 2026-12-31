@@ -212,7 +212,7 @@
                   "desc": "[OnSucceedAttack] 對自身施加3回震顫 "
                 },
                 {
-                  "desc": "[OnSucceedAttack] 對目標施加2回震顫 "
+                  "desc": "[OnSucceedAttack] 使目標增加2回震顫 "
                 }
               ]
             }
@@ -229,7 +229,7 @@
                   "desc": "[OnSucceedAttack] 對自身施加3回震顫 "
                 },
                 {
-                  "desc": "[OnSucceedAttack] 對目標施加3回震顫 "
+                  "desc": "[OnSucceedAttack] 使目標增加3回震顫 "
                 }
               ]
             }
@@ -246,7 +246,7 @@
                   "desc": "[OnSucceedAttack] 對自身施加3回震顫 "
                 },
                 {
-                  "desc": "[OnSucceedAttack] 對目標施加3回震顫 "
+                  "desc": "[OnSucceedAttack] 使目標增加3回震顫 "
                 }
               ]
             }
@@ -1399,7 +1399,7 @@
         {
           "level": 4,
           "name": "瞬步",
-          "desc": "<style=\"highlight\">若自身的速度值高於目標至少3點，則使本技能的硬幣威力+1</style>\n[WhenUse] 若目標的 [Burst] 強度不低於4級，則使本技能的硬幣威力+1\n[WinDuel] 對目標施加1回 [Burst]",
+          "desc": "<style=\"highlight\">若自身的速度值高於目標至少3點，則使本技能的硬幣威力+1</style>\n[WhenUse] 若目標的 [Burst] 強度不低於4級，則使本技能的硬幣威力+1\n[WinDuel] 使目標增加1回 [Burst]",
           "coinlist": [
             {
               "coindescs": [
@@ -2121,7 +2121,7 @@
         {
           "level": 1,
           "name": "確實地，遵循指令。",
-          "desc": "若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能造成的傷害+10%\n[WhenUse] 使自身獲得2回 [Breath]",
+          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能造成的傷害+10%\n[WhenUse] 使自身獲得2回 [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -2142,7 +2142,7 @@
         {
           "level": 2,
           "name": "確實地，遵循指令。",
-          "desc": "若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能造成的傷害+10%\n<style=\"highlight\">若自身的 [Breath] 強度與目標的 [Sinking] 強度之和不低於6級，則使本技能的硬幣威力+1</style>\n[WhenUse] 使自身獲得2回 [Breath]",
+          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能造成的傷害+10%\n<style=\"highlight\">若自身的 [Breath] 強度與目標的 [Sinking] 強度之和不低於6級，則使本技能的硬幣威力+1</style>\n[WhenUse] 使自身獲得2回 [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -2163,7 +2163,7 @@
         {
           "level": 4,
           "name": "確實地，遵循指令。",
-          "desc": "若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能<style=\"highlight\">的拚點威力+1</style>，造成的傷害<style=\"highlight\">+20%</style>\n自身的 [Breath] 強度與目標的 [Sinking] 強度之和<style=\"highlight\">每有6級，使本技能的硬幣威力+1(最多+2)</style>\n[WhenUse] 使自身獲得2回 [Breath]",
+          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能<style=\"highlight\">的拚點威力+1</style>，造成的傷害<style=\"highlight\">+20%</style>\n自身的 [Breath] 強度與目標的 [Sinking] 強度之和<style=\"highlight\">每有6級，使本技能的硬幣威力+1(最多+2)</style>\n[WhenUse] 使自身獲得2回 [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -2192,7 +2192,7 @@
         {
           "level": 1,
           "name": "完成指令並修行",
-          "desc": "若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能的拚點威力+1\n[WhenUse] 使自身增加3級 [Breath] 強度",
+          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能的拚點威力+1\n[WhenUse] 使自身獲得3級 [Breath] 強度",
           "coinlist": [
             {
               "coindescs": [
@@ -2214,7 +2214,7 @@
         {
           "level": 2,
           "name": "完成指令並修行",
-          "desc": "若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能的拚點威力+1\n<style=\"highlight\">若自身的 [Breath] 強度與目標的 [Sinking] 強度之和不低於6級，則使本技能的硬幣威力+1</style>\n[WhenUse] 使自身增加3級 [Breath] 強度<style=\"highlight\">並獲得1回 [Breath]</style>",
+          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能的拚點威力+1\n<style=\"highlight\">若自身的 [Breath] 強度與目標的 [Sinking] 強度之和不低於6級，則使本技能的硬幣威力+1</style>\n[WhenUse] 使自身獲得3級 [Breath] 強度<style=\"highlight\">並獲得1回 [Breath]</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2242,7 +2242,7 @@
         {
           "level": 4,
           "name": "完成指令並修行",
-          "desc": "若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能的<style=\"highlight\">最終威力+1</style>\n自身的 [Breath] 強度與目標的 [Sinking] 強度之和<style=\"highlight\">每有6級，使本技能的硬幣威力+1(最多+2)</style>\n[WhenUse] 使自身增加3級 [Breath] 強度並獲得<style=\"highlight\">2</style>回 [Breath]",
+          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能的<style=\"highlight\">最終威力+1</style>\n自身的 [Breath] 強度與目標的 [Sinking] 強度之和<style=\"highlight\">每有6級，使本技能的硬幣威力+1(最多+2)</style>\n[WhenUse] 使自身獲得3級 [Breath] 強度並獲得<style=\"highlight\">2</style>回 [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -2278,7 +2278,7 @@
         {
           "level": 3,
           "name": "遵循指令將您處決。",
-          "desc": "若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能暴擊時造成的傷害+20%\n若自身的 [Breath] 強度與目標的 [Sinking] 強度之和不低於6級，則使本技能的硬幣威力+1\n[StartBattle] 若自身的 [BlessingOfIndexPrescriptAlly] 層數不低於6層，則使本技能的所有硬幣變更為 [SuperCoin]\n[WhenUse] 使自身獲得3回 [Breath]",
+          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能暴擊時造成的傷害+20%\n若自身的 [Breath] 強度與目標的 [Sinking] 強度之和不低於6級，則使本技能的硬幣威力+1\n[StartBattle] 若自身的 [BlessingOfIndexPrescriptAlly] 層數不低於6層，則使本技能的所有硬幣變更為 [SuperCoin]\n[WhenUse] 使自身獲得3回 [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -2312,7 +2312,7 @@
         {
           "level": 4,
           "name": "遵循指令將您處決。",
-          "desc": "若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能<style=\"highlight\">的最終威力+1</style>，暴擊時造成的傷害<style=\"highlight\">+30%</style>\n自身的 [Breath] 強度與目標的 [Sinking] 強度之和<style=\"highlight\">每有6級，使本技能的硬幣威力+1(最多+2)</style>\n[StartBattle] 若自身的 [BlessingOfIndexPrescriptAlly] 層數不低於6層，則使本技能的所有硬幣變更為 [SuperCoin]<style=\"highlight\">且造成的傷害+30%</style>\n[WhenUse] 使自身獲得3回 [Breath]\n<style=\"highlight\">- 使自身增加(自身的 [BlessingOfIndexPrescriptAlly] 層數/3)級呼吸法強度(無條件捨去)</style>",
+          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能<style=\"highlight\">的最終威力+1</style>，暴擊時造成的傷害<style=\"highlight\">+30%</style>\n自身的 [Breath] 強度與目標的 [Sinking] 強度之和<style=\"highlight\">每有6級，使本技能的硬幣威力+1(最多+2)</style>\n[StartBattle] 若自身的 [BlessingOfIndexPrescriptAlly] 層數不低於6層，則使本技能的所有硬幣變更為 [SuperCoin]<style=\"highlight\">且造成的傷害+30%</style>\n[WhenUse] 使自身獲得3回 [Breath]\n<style=\"highlight\">- 使自身增加(自身的 [BlessingOfIndexPrescriptAlly] 層數/3)級呼吸法強度(無條件捨去)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2350,7 +2350,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "因指令製作的布料",
+          "name": "指令所賜、以指令織成之布",
           "desc": "自身每帶有3層 [BlessingOfIndexPrescriptAlly]，使本技能的最終威力+1(最多+3)\n[StartBattle] 使自身獲得自身體力上限10%的護盾(每回合最多1次)\n- 自身每帶有5層 [KarmaOfIndexAlly]，使該效果獲得的護盾減少1%，若自身的 [KarmaOfIndexAlly] 層數不低於50層，則不會獲得護盾\n[WhenUse] 使自身增加2級 [Breath] 強度",
           "coinlist": [
             {},
@@ -2372,7 +2372,7 @@
         },
         {
           "level": 4,
-          "name": "因指令製作的布料",
+          "name": "指令所賜、以指令織成之布",
           "desc": "自身每帶有3層 [BlessingOfIndexPrescriptAlly]，使本技能的最終威力+1，<style=\"highlight\">造成的傷害+10%</style>(最多+3；<style=\"highlight\">最多+30%</style>)\n[StartBattle] 使自身獲得自身體力上限<style=\"highlight\">15%</style>的護盾(每回合最多1次)\n- 自身每帶有5層 [KarmaOfIndexAlly]，使該效果獲得的護盾減少<style=\"highlight\">1.5%</style>，若自身的 [KarmaOfIndexAlly] 層數不低於50層，則不會獲得護盾\n[WhenUse] 使自身增加2級 [Breath] 強度",
           "coinlist": [
             {},

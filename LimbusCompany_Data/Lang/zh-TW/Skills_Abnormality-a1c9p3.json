@@ -266,7 +266,7 @@
                   "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 減少2回"
+                  "desc": "[CriticalOnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"
                 }
               ]
             }
@@ -340,10 +340,10 @@
                   "desc": "消耗所有 [AccelBullet]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標 [VibrationExplosion] 3次；隨後使目標的 [Vibration] 回數減少3回"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標 [VibrationExplosion] 3次，並使其 [Vibration] 回數減少3回"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 減少2回"
+                  "desc": "[CriticalOnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"
                 }
               ]
             }
@@ -652,7 +652,7 @@
         {
           "level": 1,
           "name": "屠戮 - 肋骨",
-          "desc": "[WhenUse] 若目標帶有的 [Laceration] 強度不低於6級，則使本技能的硬幣威力+1",
+          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於6級，則使本技能的硬幣威力+1",
           "coinlist": [
             {
               "coindescs": [
@@ -681,7 +681,7 @@
         {
           "level": 1,
           "name": "旋轉粉碎",
-          "desc": "[WhenUse] 若目標帶有的 [Laceration] 強度不低於6級，則使本技能的硬幣威力+1",
+          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於6級，則使本技能的硬幣威力+1",
           "coinlist": [
             {
               "coindescs": [
@@ -2641,7 +2641,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "本硬幣暴擊時造成的傷害+100%"
+                  "desc": "使本硬幣暴擊時造成的傷害+100%"
                 },
                 {
                   "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>消耗目標所有 [PhantomIncision]</u></b></mark></color>，並對各個被命中的目標造成其體力上限(消耗的層數)%的體力傷害"
@@ -2755,8 +2755,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "以這雙手代為……",
-          "desc": "自身帶有的 [Breath] 強度與目標帶有的 [Sinking] 強度之和每有6級，則使本技能的最終威力+1 (最多+2)\n[WhenUse] 使自身獲得2回 [Breath]\n[EndSkill] 使自身失去3點理智值",
+          "name": "以此手代為……",
+          "desc": "自身帶有的 [Breath] 強度與目標帶有的 [Sinking] 強度之和每有6級，則使本技能的最終威力+1(最多+2)\n[WhenUse] 使自身獲得2回 [Breath]\n[EndSkill] 使自身失去3點理智值",
           "coinlist": [
             {
               "coindescs": [
@@ -2781,7 +2781,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "刨出來、刨出來",
+          "name": "剖開，再剖開",
           "desc": "自身帶有的 [Breath] 強度與目標帶有的 [Sinking] 強度之和每有6級，則使本技能的最終威力+1(最多+2)\n[StartBattle]<color=#ff6000><mark=#ff000040><b><u>若自身帶有 [PressureOfPrescript]，或目標帶有 [IndexPrescriptTargetToPersonality]</u></b></mark></color>，則使本技能的最後一枚硬幣轉化為 [SuperCoin]\n[DefeatDuel] 使本技能造成的傷害-50%；本技能命中目標時不會使其陷入混亂，也不會觸發其帶有的 [Sinking]\n[WhenUse] 使自身獲得2級 [Breath] 強度\n[EndSkill] 使自身失去3點理智值",
           "coinlist": [
             {
@@ -3045,7 +3045,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "本硬幣暴擊時造成的傷害+50%"
+                  "desc": "使本硬幣暴擊時造成的傷害+50%"
                 }
               ]
             }
@@ -3123,7 +3123,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "本硬幣暴擊時造成的傷害+30%"
+                  "desc": "使本硬幣暴擊時造成的傷害+30%"
                 }
               ]
             }
@@ -3145,7 +3145,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "本硬幣暴擊時造成的傷害+50%"
+                  "desc": "使本硬幣暴擊時造成的傷害+50%"
                 },
                 {
                   "desc": "[UnBrokenCoinOnSucceedAttack] 對目標額外造成本硬幣最終傷害量100%的斬擊傷害"

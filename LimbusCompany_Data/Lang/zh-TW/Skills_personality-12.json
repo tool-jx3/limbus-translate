@@ -1565,7 +1565,7 @@
                   "desc": "[OnSucceedAttack] 對目標施加 [BurstPoison]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 使自身獲得1層 [SnakeStance] </style>"
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] 使自身獲得1層 [SnakeStance]</style>"
                 }
               ]
             }
@@ -1639,7 +1639,7 @@
         {
           "level": 1,
           "name": "返蹴",
-          "desc": "[CanDuelGuard]\n[StartBattle] 下回合使自身獲得3層 [SnakeStance]",
+          "desc": "[CanDuelGuard]\n[StartBattle] 使自身在下回合獲得3層 [SnakeStance]",
           "coinlist": [
             {
               "coindescs": [
@@ -1653,7 +1653,7 @@
         {
           "level": 4,
           "name": "返蹴",
-          "desc": "[CanDuelGuard] \n[StartBattle] 下回合使自身獲得3層 [SnakeStance]\n<style=\"highlight\">[WhenUse] 若自身帶有的 [Breath] 強度不低於10級，則使硬幣威力+1</style>",
+          "desc": "[CanDuelGuard]\n[StartBattle] 使自身在下回合獲得3層 [SnakeStance]\n<style=\"highlight\">[WhenUse] 若自身的 [Breath] 強度不低於10級，則使硬幣威力+1</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3009,7 +3009,7 @@
                   "desc": "[OnSucceedAttack] 使目標 [Switch_Vibration] 為 [VibrationIgnition]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並減少1回 [Vibration]"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回"
                 }
               ]
             }
@@ -3050,7 +3050,7 @@
                   "desc": "[OnSucceedAttack] 使目標 [Switch_Vibration] 為 [VibrationIgnition]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並減少1回 [Vibration]"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回"
                 }
               ]
             }
@@ -3186,7 +3186,7 @@
                   "desc": "[OnSucceedAttack] 使目標 [Switch_Vibration] 為 [VibrationIgnition]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並減少1回 [Vibration]"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回"
                 },
                 {
                   "desc": "[OnSucceedAttack] 觸發目標的 [Combustion]，並使其減少1回 [Combustion]"
@@ -3243,7 +3243,7 @@
                   "desc": "[OnSucceedAttack] 使目標 [Switch_Vibration] 為 [VibrationIgnition]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並減少1回 [Vibration]"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回"
                 },
                 {
                   "desc": "[OnSucceedAttack] 觸發目標的 [Combustion]，並使其減少1回 [Combustion]<style=\"highlight\"></style>"

@@ -75,7 +75,7 @@
     {
       "id": 817003,
       "name": "捕……",
-      "desc": "擊殺敵方單位時，使自身本體與部位恢復200點體力，並在下回合使自身獲得1層 [Agility]、3層 [DefenseUp] 與2層 [AttackUp]。",
+      "desc": "擊殺敵方單位時，使自身本體與部位恢復200點體力。\n下回合使自身獲得1層 [Agility]、3層 [DefenseUp] 與2層 [AttackUp]。",
       "summary": ""
     },
     {

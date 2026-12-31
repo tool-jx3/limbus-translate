@@ -62,7 +62,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加6級 [Combustion] 強度，與4回 [Combustion]"
+                  "desc": "[OnSucceedAttack] 使目標增加6級 [Combustion] 強度與4回 [Combustion]"
                 },
                 {
                   "desc": "[OnSucceedAttack] 下回合對目標施加2層 [CrimsonResistDown]"
@@ -241,7 +241,7 @@
         {
           "level": 1,
           "name": "緊緊蜷縮",
-          "desc": "[StartBattle] 使自身獲得3層 [SelfCharge]\n[WhenUse] 若自身帶有的 [SelfCharge] 不少於5層，則使本技能的基礎威力+2\n[DefeatDuel] 消耗自身帶有的1層 [SelfCharge]",
+          "desc": "[StartBattle] 使自身獲得3層 [SelfCharge]\n[WhenUse] 若自身帶有的 [SelfCharge] 不低於5層，則使本技能的基礎威力+2\n[DefeatDuel] 消耗自身帶有的1層 [SelfCharge]",
           "coinlist": [
             {
               "coindescs": [
@@ -528,7 +528,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "本技能暴擊時造成的傷害+30%"
+                  "desc": "使本硬幣暴擊時造成的傷害+30%"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使自身獲得2級 [Breath] 強度"
@@ -590,7 +590,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "本技能暴擊時造成的傷害+100%"
+                  "desc": "使本硬幣暴擊時造成的傷害+100%"
                 },
                 {
                   "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>消耗目標所有 [PhantomIncision]</u></b></mark></color>，並對各個目標造成其體力上限(消耗的層數)%的體力傷害"
@@ -680,7 +680,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "本技能暴擊時造成的傷害+100%"
+                  "desc": "使本硬幣暴擊時造成的傷害+100%"
                 },
                 {
                   "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>消耗目標所有 [PhantomIncision]</u></b></mark></color>，並對各個目標造成其體力上限(消耗的層數)%的體力傷害"

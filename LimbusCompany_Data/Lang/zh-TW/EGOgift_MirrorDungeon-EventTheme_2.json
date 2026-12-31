@@ -747,7 +747,7 @@
       "simpleDesc": [
         {
           "abilityID": 9790,
-          "simpleDesc": "拚點威力增加"
+          "simpleDesc": "拚點威力提升 "
         },
         {
           "abilityID": 97901,
@@ -762,7 +762,7 @@
       "simpleDesc": [
         {
           "abilityID": 9791,
-          "simpleDesc": "獲得迅捷"
+          "simpleDesc": "獲得迅捷 "
         },
         {
           "abilityID": 97911,
@@ -808,7 +808,7 @@
         },
         {
           "abilityID": 97932,
-          "simpleDesc": "拚點威力增加"
+          "simpleDesc": "拚點威力提升 "
         },
         {
           "abilityID": 97933,
@@ -834,11 +834,11 @@
       "simpleDesc": [
         {
           "abilityID": 2080,
-          "simpleDesc": "獲得色慾威力提升"
+          "simpleDesc": "獲得色慾威力提升 "
         },
         {
           "abilityID": 20801,
-          "simpleDesc": "獲得色慾威力提升與斬擊威力提升"
+          "simpleDesc": "獲得色慾威力提升與斬擊威力提升 "
         }
       ]
     },
@@ -849,7 +849,7 @@
       "simpleDesc": [
         {
           "abilityID": 2081,
-          "simpleDesc": "獲得色慾威力提升與斬擊威力提升"
+          "simpleDesc": "獲得色慾威力提升與斬擊威力提升 "
         },
         {
           "abilityID": 20811,

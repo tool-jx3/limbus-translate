@@ -41,7 +41,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加8級 [Laceration] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使自身恢復造成傷害量50%的體力"
+                  "desc": "[OnSucceedAttack] 使自身恢復本硬幣傷害量50%的體力"
                 }
               ]
             }

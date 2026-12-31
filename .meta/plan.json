@@ -1,7 +1,7 @@
 {
   "raw_tag": "raw-20261231",
   "prev_raw_tag": "raw-20261224",
-  "rules_commit": "3543b7c59c3f5fcd7dbf4f56a4247852619bb6da",
+  "rules_commit": "365ca8d95b2f02166c88903220d78bcfe1a9372d",
   "changes": {
     "unchanged": 283849,
     "moved": 0,
@@ -23,65 +23,8 @@
   "reused": 0,
   "number_patched": 0,
   "adjustments": {
-    "applied": 2943,
-    "moved": [
-      {
-        "from": "LimtochessUI.json|/dataList/1012/content",
-        "to": "LimtochessUI.json|/dataList/966/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/263/content",
-        "to": "LimtochessUI.json|/dataList/224/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/504/content",
-        "to": "LimtochessUI.json|/dataList/458/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/550/content",
-        "to": "LimtochessUI.json|/dataList/504/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/560/content",
-        "to": "LimtochessUI.json|/dataList/514/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/562/content",
-        "to": "LimtochessUI.json|/dataList/516/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/593/content",
-        "to": "LimtochessUI.json|/dataList/547/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/695/content",
-        "to": "LimtochessUI.json|/dataList/649/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/938/content",
-        "to": "LimtochessUI.json|/dataList/937/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/955/content",
-        "to": "LimtochessUI.json|/dataList/908/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/956/content",
-        "to": "LimtochessUI.json|/dataList/909/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/965/content",
-        "to": "LimtochessUI.json|/dataList/918/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/966/content",
-        "to": "LimtochessUI.json|/dataList/919/content"
-      },
-      {
-        "from": "LimtochessUI.json|/dataList/976/content",
-        "to": "LimtochessUI.json|/dataList/929/content"
-      }
-    ],
+    "applied": 3715,
+    "moved": [],
     "expired": []
   },
   "requeue_applied": [],

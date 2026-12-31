@@ -507,13 +507,13 @@
                   "desc": "[OnSucceedAttack] 使目標增加3回 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回"
                 }
               ]
             }
@@ -1284,7 +1284,7 @@
                   "desc": "<color=#ff6000><mark=#ff000040><b><u>拚點失敗</u></b></mark></color>時，使本硬幣<color=#ff6000><mark=#ff000040><b><u>只會攻擊主要目標</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] 對目標施加9層 [RestrainingNailThirdPhase]</u></b></mark></color>"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標 [VibrationExplosion] 2次，並使其減少2回 [Vibration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標 [VibrationExplosion] 2次，並使其 [Vibration] 回數減少2回"
                 }
               ]
             }

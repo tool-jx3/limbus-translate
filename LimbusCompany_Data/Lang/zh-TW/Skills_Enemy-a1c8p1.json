@@ -956,7 +956,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "若目標自身帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+20%)"
+                  "desc": "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+20%)"
                 }
               ]
             }
@@ -1056,7 +1056,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "若目標自身帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+20%)"
+                  "desc": "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+20%)"
                 }
               ]
             }
@@ -1152,7 +1152,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "若目標自身帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+20%)"
+                  "desc": "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+20%)"
                 }
               ]
             },
@@ -1188,7 +1188,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "若目標自身帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+2%(最多+50%)"
+                  "desc": "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+2%(最多+50%)"
                 }
               ]
             }
@@ -1331,7 +1331,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "若目標自身帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+20%)"
+                  "desc": "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+20%)"
                 },
                 {
                   "desc": "[OnSucceedAttack] 若自身帶有的 [SipOfAlcohol] 不低於3層，則重複使用本硬幣1次(每個技能最多1次)"
@@ -1382,10 +1382,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "若目標帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，則使本硬幣造成傷害+1%(最多+100%)"
+                  "desc": "目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+100%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使自身獲得5層 [SipOfAlcohol] "
+                  "desc": "[OnSucceedAttack] 使自身獲得5層 [SipOfAlcohol]"
                 }
               ]
             }

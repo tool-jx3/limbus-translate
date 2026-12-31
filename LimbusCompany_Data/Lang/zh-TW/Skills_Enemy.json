@@ -1578,7 +1578,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "壓制目標",
+          "name": "目標失能",
           "desc": "",
           "coinlist": [
             {
@@ -1624,7 +1624,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 下回合對目標施加1回震顫 "
+                  "desc": "[OnSucceedAttack] 下回合使目標增加1回震顫 "
                 }
               ]
             }
@@ -2036,7 +2036,7 @@
         {
           "level": 1,
           "name": "集結",
-          "desc": "[WinDuel] 下回合隨機使2名友方單位獲得1層狂信 ",
+          "desc": "[WinDuel] 下回合使隨機2名友方單位獲得1層狂信 ",
           "coinlist": [
             {
               "coindescs": [
@@ -2595,7 +2595,7 @@
         {
           "level": 1,
           "name": "嘰嘰嘰嘰",
-          "desc": "若自身在上回合未受到傷害，則使本技能的硬幣威力+1",
+          "desc": "若上回合自身未受到傷害，則使本技能的硬幣威力+1",
           "coinlist": [
             {
               "coindescs": [

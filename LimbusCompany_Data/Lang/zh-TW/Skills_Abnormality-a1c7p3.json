@@ -397,7 +397,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "刺穿",
+          "name": "釘刺",
           "desc": "",
           "coinlist": [
             {
@@ -1682,7 +1682,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標陷入混亂並在下回合對其施加 [Penetration] "
+                  "desc": "[OnSucceedAttack] 使目標陷入混亂並在下回合對其施加 [Penetration]"
                 },
                 {
                   "desc": "[EndCoin] 使目標的 [Laceration] 強度減少25級，使自身增加相應的 [Laceration] 強度並獲得相應層數的 [BloodDinner]"
@@ -1801,7 +1801,7 @@
         {
           "level": 1,
           "name": "嘰",
-          "desc": "[WhenUse] 若自身的速度值高於目標，則使本技能的硬幣威力+1(速度值每相差2點，使本技能的硬幣威力+1；最多+3)",
+          "desc": "[WhenUse] 若自身的速度值高於攻擊者，則使本技能的硬幣威力+1(速度值每相差2點，使本技能的硬幣威力+1。最多+3)",
           "coinlist": [
             {
               "coindescs": [

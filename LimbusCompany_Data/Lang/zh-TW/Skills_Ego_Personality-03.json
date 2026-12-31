@@ -453,7 +453,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "每有100層 [BloodDinner_Common_Accumulation]，使本硬幣造成的傷害+<style=\"highlight\">10</style>%(最多<style=\"highlight\">+50</style>%)"
+                  "desc": "每有100層 [BloodDinner_Common_Accumulation]，則使本硬幣造成的傷害+<style=\"highlight\">10</style>%(最多+<style=\"highlight\">50</style>%)"
                 },
                 {
                   "desc": "[WinDuelAttack] 根據最大色慾完全共鳴數，相應對目標施加 [ThirstyRose] (最多<style=\"highlight\">4</style>層)"

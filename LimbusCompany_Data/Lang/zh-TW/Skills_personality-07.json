@@ -497,7 +497,7 @@
         {
           "level": 1,
           "name": "光電標記",
-          "desc": "[WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限2×(10-現存 [Charge] 回數)%的體力並使自身的 [Charge] 回數變為10回\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力+1",
+          "desc": "[WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限(2×(10-現存 [Charge] 回數))%的體力並使自身的 [Charge] 回數變為10回\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力+1",
           "coinlist": [
             {},
             {},

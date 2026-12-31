@@ -630,7 +630,7 @@
                   "desc": "[WinDuelAttack] 使目標增加5級 [Vibration] 強度與3回 [Vibration]"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 使目標 [VibrationExplosion] 2次，並使其 [Vibration] 回數減少2回"
+                  "desc": "[CriticalOnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"
                 }
               ]
             }

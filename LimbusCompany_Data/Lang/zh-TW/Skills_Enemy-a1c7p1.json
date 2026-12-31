@@ -412,7 +412,7 @@
         {
           "level": 1,
           "name": "你就像只過街老鼠！",
-          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能硬幣威力+1\n[WhenUse] 自身每帶有1層 [BloodScissor]，使本技能拚點威力+1(最多+3)\n自身每帶有1層 [HardenedBlood]，使本技能造成的傷害+7%(最多+35%)\n[EndSkill] 消耗所有 [HardenedBlood]",
+          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能的硬幣威力+1\n[WhenUse] 自身每帶有1層 [BloodScissor]，使本技能拚點威力+1(最多+3)\n自身每帶有1層 [HardenedBlood]，使本技能造成的傷害+7%(最多+35%)\n[EndSkill] 消耗所有 [HardenedBlood]",
           "coinlist": [
             {
               "coindescs": [

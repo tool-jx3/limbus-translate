@@ -101,7 +101,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "預備架式",
+          "name": "準備動作",
           "desc": "[WhenUse] 下回合使自身獲得3層 [Agility]",
           "coinlist": [
             {
@@ -216,7 +216,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "預備架式",
+          "name": "準備動作",
           "desc": "[WhenUse] 下回合使自身獲得3層 [Agility]",
           "coinlist": [
             {
@@ -236,7 +236,7 @@
         {
           "level": 1,
           "name": "問",
-          "desc": "[WhenUse] 若目標帶有的 [Burst] 強度不低於5，則使本技能的硬幣威力+1",
+          "desc": "[WhenUse] 若目標的 [Burst] 強度不低於5級，則使本技能的硬幣威力+1",
           "coinlist": [
             {
               "coindescs": [
@@ -255,7 +255,7 @@
         {
           "level": 1,
           "name": "答",
-          "desc": "[WhenUse] 若目標帶有的 [Burst] 強度不低於5，則使本技能的硬幣威力+1",
+          "desc": "[WhenUse] 若目標的 [Burst] 強度不低於5級，則使本技能的硬幣威力+1",
           "coinlist": [
             {
               "coindescs": [
@@ -501,7 +501,7 @@
         {
           "level": 1,
           "name": "鐫刻",
-          "desc": "[WhenUse] 若目標帶有的 [Burst] 強度不低於5級，則使本技能的硬幣威力+1",
+          "desc": "[WhenUse] 若目標的 [Burst] 強度不低於5級，則使本技能的硬幣威力+1",
           "coinlist": [
             {
               "coindescs": [
@@ -1574,7 +1574,7 @@
         {
           "level": 1,
           "name": "充刀流 - 斬流",
-          "desc": "[WhenUse] 使自身增加5回 [Charge]",
+          "desc": "[WhenUse] 使自身獲得5回 [Charge]",
           "coinlist": [
             {
               "coindescs": [
@@ -1702,7 +1702,7 @@
         {
           "level": 1,
           "name": "充拳流 - 匯流",
-          "desc": "[WhenUse] 使自身增加5回 [Charge]",
+          "desc": "[WhenUse] 使自身獲得5回 [Charge]",
           "coinlist": [
             {
               "coindescs": [

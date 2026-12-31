@@ -254,7 +254,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使自身增加1級 [Breath] 強度並獲得1回 [Breath]"
+                  "desc": "[OnSucceedAttack] 使自身獲得1級 [Breath] 強度與1回 [Breath]"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度"

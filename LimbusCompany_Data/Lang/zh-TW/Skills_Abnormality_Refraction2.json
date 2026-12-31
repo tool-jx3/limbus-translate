@@ -125,7 +125,7 @@
         {
           "level": 1,
           "name": "等待",
-          "desc": "[StartBattle] 全體敵方單位失去20點理智值",
+          "desc": "[StartBattle] 使全體敵方單位失去20點理智值",
           "coinlist": [
             {
               "coindescs": [
@@ -1439,7 +1439,7 @@
                   "desc": "[OnSucceedAttack] 若自身的 [Breath] 強度不低於5級，則使目標混亂閾值前移本硬幣傷害量的50%"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使所有部位獲得4回 [Breath] 並增加8級 [Breath] 強度"
+                  "desc": "[OnSucceedAttack] 使所有部位獲得8級 [Breath] 強度與4回 [Breath]"
                 }
               ]
             }

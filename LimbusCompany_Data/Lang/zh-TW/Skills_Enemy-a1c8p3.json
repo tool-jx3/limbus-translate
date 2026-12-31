@@ -109,7 +109,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "穿刺傷口",
+          "name": "撕裂傷口",
           "desc": "",
           "coinlist": [
             {
@@ -161,7 +161,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "撕裂血肉",
+          "name": "撕扯血肉",
           "desc": "[WhenUse] 若目標帶有的 [Laceration] 強度不低於3級，則使本技能的拚點威力+1",
           "coinlist": [
             {

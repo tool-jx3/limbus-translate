@@ -54,7 +54,7 @@
     },
     {
       "id": "GiveBuffOnRSOnNewFloorTheme",
-      "description": "<color=#f8c200>選擇未被記錄的主題卡包時，在該卡包的遭遇戰中獲得{2}層{1}(僅限階層{4}及其以下)</color>"
+      "description": "<color=#f8c200>選擇未被記錄的主題卡包時(階層{4}及其以下)，在該卡包的遭遇戰中獲得{2}層{1}</color>"
     },
     {
       "id": "GiveBuffOnRSOnThemePackUnlockCount",
@@ -118,7 +118,7 @@
     },
     {
       "id": "ADDITIONAL_PERSONALITY_LEVEL_ON_ENTER_6TH_FLOOR",
-      "description": "<color=#f8c200>進入第6層時，使所有罪人的人格等級 +{0}</color>"
+      "description": "<color=#f8c200>進入第6層時，人格等級 +{0}</color>"
     },
     {
       "id": "MaxSpeedUpAdder",

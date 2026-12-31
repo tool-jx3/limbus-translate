@@ -30,7 +30,7 @@
     },
     {
       "id": "Name",
-      "content": "名字"
+      "content": "名稱"
     },
     {
       "id": "LastLoginDay",
@@ -102,7 +102,7 @@
     },
     {
       "id": "SendSendFriend_4",
-      "content": "該玩家的好友列表已滿。"
+      "content": "對方的好友列表已滿。"
     },
     {
       "id": "SendSendFriend_5",

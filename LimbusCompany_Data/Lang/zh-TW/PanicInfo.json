@@ -16,7 +16,7 @@
       "id": 1003,
       "panicName": "無措",
       "lowMoraleDescription": "回合開始時，對自身施加2層<sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">虛弱</color></link></u>。",
-      "panicDescription": "一回合內無法行動。"
+      "panicDescription": "一回合內無法行動"
     },
     {
       "id": 1004,
@@ -76,7 +76,7 @@
       "id": 9999,
       "panicName": "恐慌",
       "lowMoraleDescription": "",
-      "panicDescription": "一回合內無法行動。"
+      "panicDescription": "一回合內無法行動"
     },
     {
       "id": 1013,
@@ -112,7 +112,7 @@
       "id": 9994,
       "panicName": "愛與憎惡",
       "lowMoraleDescription": "",
-      "panicDescription": "一回合內無法行動。"
+      "panicDescription": "一回合內無法行動"
     },
     {
       "id": 1065,

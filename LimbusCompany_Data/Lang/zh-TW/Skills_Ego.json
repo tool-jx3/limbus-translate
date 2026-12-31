@@ -3647,7 +3647,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加6級燒傷 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 根據目標帶有的燒傷 強度 ，相應增加震顫 強度"
+                  "desc": "[OnSucceedAttack] 根據目標帶有的燒傷 強度，相應增加震顫 強度"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]。[VibrationExplosion] 時，使目標的震顫 回數減少3回。若目標因 [VibrationExplosion] 而陷入混亂，則隨機對5名單位施加2回燒傷 "
@@ -3668,7 +3668,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加10級燒傷 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 根據目標帶有的燒傷 強度 ，相應增加震顫 強度"
+                  "desc": "[OnSucceedAttack] 根據目標帶有的燒傷 強度，相應增加震顫 強度"
                 },
                 {
                   "desc": "[OnSucceedAttack] 隨機使5名單位增加2級燒傷 強度"
@@ -3692,7 +3692,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加12級燒傷 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 根據目標帶有的燒傷 強度 ，相應增加震顫 強度"
+                  "desc": "[OnSucceedAttack] 根據目標帶有的燒傷 強度，相應增加震顫 強度"
                 },
                 {
                   "desc": "[OnSucceedAttack] 隨機使5名單位增加3級燒傷 強度"

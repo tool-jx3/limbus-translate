@@ -90,7 +90,7 @@
     },
     {
       "id": "GetConfirmedEgogift",
-      "content": "<color=#ebcaa2>獲得E.G.O飾品 {reward}！</color>"
+      "content": "<color=#ebcaa2>獲得E.G.O飾品{reward}！</color>"
     },
     {
       "id": "GetConfirmedStackableEgogift",

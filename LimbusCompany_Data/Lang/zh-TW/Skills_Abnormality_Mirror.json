@@ -1510,7 +1510,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使自身的本體恢復3點體力"
+                  "desc": "[OnSucceedAttack] 使本體恢復3點體力"
                 }
               ]
             },
@@ -1551,7 +1551,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使自身的本體恢復10點體力"
+                  "desc": "[OnSucceedAttack] 使本體恢復10點體力"
                 },
                 {
                   "desc": "[OnSucceedAttack] 下回合使目標增加5級流血 強度"
@@ -1593,7 +1593,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "壓倒",
+          "name": "釘刺",
           "desc": "",
           "coinlist": [
             {
@@ -1654,7 +1654,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "滿溢而出的哀傷",
+          "name": "溢出的哀傷",
           "desc": "[DefeatDuel] 使自身獲得1層尚未釋懷的哀傷 ",
           "coinlist": [
             {

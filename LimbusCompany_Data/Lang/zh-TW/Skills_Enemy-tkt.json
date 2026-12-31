@@ -290,7 +290,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若自身的 [Vibration] 回數不低於10回，則使目標 [VibrationExplosion] 並使其減少1回 [Vibration]"
+                  "desc": "[OnSucceedAttack] 若自身的 [Vibration] 回數不低於10回，則使目標 [VibrationExplosion] 並使目標的 [Vibration] 回數減少1回"
                 },
                 {
                   "desc": "[OnSucceedAttack] 若目標的 [Vibration] 強度不低於15級，則使其 [VibrationExplosion] 並使其減少1回 [Vibration]"

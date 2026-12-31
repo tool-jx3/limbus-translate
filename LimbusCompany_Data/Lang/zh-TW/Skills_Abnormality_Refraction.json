@@ -245,7 +245,7 @@
         {
           "level": 1,
           "name": "請多多關照，親愛的鄰居",
-          "desc": "[CantDuel]\n指定被禁錮的單位",
+          "desc": "[CantDuel]\n攻擊被禁錮的目標",
           "coinlist": [
             {
               "coindescs": [
@@ -556,7 +556,7 @@
         {
           "level": 1,
           "name": "禪那",
-          "desc": "[WinDuel] 使自身的負面狀態減半",
+          "desc": "[WinDuel] 使自身帶有的負面效果減半",
           "coinlist": [
             {
               "coindescs": [
@@ -743,7 +743,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "快點快點～",
+          "name": "再迅速點～",
           "desc": "",
           "coinlist": [
             {

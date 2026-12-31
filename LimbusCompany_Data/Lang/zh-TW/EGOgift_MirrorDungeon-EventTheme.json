@@ -51,7 +51,7 @@
       "simpleDesc": [
         {
           "abilityID": 9705,
-          "simpleDesc": "額外受到(造成的傷害÷2)的固定傷害"
+          "simpleDesc": "使目標受到(造成的傷害÷2)的額外固定傷害"
         }
       ]
     },
@@ -163,11 +163,11 @@
       "simpleDesc": [
         {
           "abilityID": 9713,
-          "simpleDesc": "獲得1層斬擊威力提升"
+          "simpleDesc": "獲得1層斬擊威力提升 "
         },
         {
           "abilityID": 97131,
-          "simpleDesc": "獲得2層斬擊威力提升"
+          "simpleDesc": "獲得2層斬擊威力提升 "
         }
       ]
     },
@@ -283,7 +283,7 @@
     {
       "id": 9721,
       "name": "銀色的錶殼",
-      "desc": "增加 [Vibration] 強度、[Vibration] 回數或施加特殊震顫的攻擊技能(不包括E.G.O技能)對敵方單位造成的傷害+10%\n\n若該技能本回合首次使敵方單位 [VibrationExplosion] ，則下回合使其增加2回 [Vibration]  (每回合最多1次)",
+      "desc": "增加 [Vibration] 強度、[Vibration] 回數或施加特殊震顫的攻擊技能(不包括E.G.O技能)對敵方單位造成的傷害+10%\n\n若該技能本回合首次使敵方單位 [VibrationExplosion] ，則下回合使其增加2回 [Vibration] (每回合最多1次)",
       "simpleDesc": [
         {
           "abilityID": 9721,

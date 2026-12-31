@@ -165,7 +165,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "求索",
+          "name": "專注探究",
           "desc": "[WhenUse] 丟棄 自身所有行動槽中級別最高的1個技能\n[WhenUse] 下回合使本技能對應行動槽的挑釁值 +2",
           "coinlist": [
             {}
@@ -173,7 +173,7 @@
         },
         {
           "level": 4,
-          "name": "求索",
+          "name": "專注探究",
           "desc": "[WhenUse] 丟棄 自身所有行動槽中級別最高的1個技能\n[WhenUse] 下回合使本技能對應行動槽的挑釁值 +5",
           "coinlist": [
             {}
@@ -2244,7 +2244,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "精神鞭韃 -  「啊哈哈……我們變成聖誕煙火了」",
+          "name": "精神鞭撻 -  「啊哈哈……我們變成聖誕煙火了」",
           "desc": "自身每帶有1級 [Charge] 強度，則使本技能造成的傷害+5%(最多+20%)\n[WhenUse] 若自身帶有的 [Charge] 回數不低於5回且低於10回時：\n- 使自身獲得5級 [Sinking] 強度與5回 [Charge]\n- 使本技能的攻擊模式改變為 [CantIdentify]、[WideAreaRampage]，且攻擊容量+1\n- [BeforeUse] 若自身帶有的 [Charge] 強度不低於3級，則使上述效果的 [CantIdentify] 失效\n[WhenUse] 若自身帶有的 [Charge] 回數不低於10回時，則消耗自身所有 [Charge] 回數\n- 使本技能的硬幣威力+1\n- 本技能消耗的 [Charge] 回數超過10回時，則每超過1回時，使本技能造成的傷害+6%(最多+30%)",
           "coinlist": [
             {
@@ -2291,7 +2291,7 @@
         },
         {
           "level": 4,
-          "name": "精神鞭韃 -  「啊哈哈……我們變成聖誕煙火了」",
+          "name": "精神鞭撻 -  「啊哈哈……我們變成聖誕煙火了」",
           "desc": "自身每帶有1級 [Charge] 強度，則使本技能造成的傷害<style=\"highlight\">+10%(最多+40%)</style>\n[WhenUse] 若自身帶有的 [Charge] 回數不低於5回且低於10回時：\n- 使自身獲得5級 [Sinking] 強度與5回 [Charge]\n- 使本技能的攻擊模式改變為 [CantIdentify]、[WideAreaRampage]，且攻擊容量+1\n- [BeforeUse] 若自身帶有的 [Charge] 強度不低於3級，則使上述效果的 [CantIdentify] 失效\n[WhenUse] 若自身帶有的 [Charge] 回數不低於10回時，則消耗自身所有 [Charge] 回數\n- 使本技能的硬幣威力+<style=\"highlight\">2</style>\n- 本技能消耗的 [Charge] 回數超過10回時，則每超過1回時，使本技能造成的傷害<style=\"highlight\">+12%(最多+60%)</style>",
           "coinlist": [
             {

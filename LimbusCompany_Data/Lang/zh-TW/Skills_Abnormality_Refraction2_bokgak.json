@@ -309,7 +309,7 @@
                   "desc": "[OnSucceedAttack] 若自身的 [Breath] 強度不低於5級，則使目標混亂閾值前移本硬幣傷害量的50%"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使所有部位獲得4回 [Breath] 並增加8級 [Breath] 強度"
+                  "desc": "[OnSucceedAttack] 使所有部位獲得8級 [Breath] 強度與4回 [Breath]"
                 }
               ]
             }
@@ -467,7 +467,7 @@
         {
           "level": 1,
           "name": "等待",
-          "desc": "[StartBattle] 全體敵方單位失去20點理智值",
+          "desc": "[StartBattle] 使全體敵方單位失去20點理智值",
           "coinlist": [
             {
               "coindescs": [
@@ -824,7 +824,7 @@
         {
           "level": 1,
           "name": "撕咬",
-          "desc": "[StartBattle] 使自身獲得2層 [SelfCharge]\n[WhenUse] 若自身的 [SelfCharge] 層數不低於5層，則使本技能的基礎威力+2\n[DefeatDuel] 消耗自身1層 [SelfCharge]",
+          "desc": "[StartBattle] 使自身獲得2層 [SelfCharge]\n[WhenUse] 若自身帶有的 [SelfCharge] 層數不低於5層，則使本技能的基礎威力+2\n[DefeatDuel] 消耗自身帶有的1層 [SelfCharge]",
           "coinlist": [
             {
               "coindescs": [
@@ -843,7 +843,7 @@
         {
           "level": 1,
           "name": "尾針突刺",
-          "desc": "[StartBattle] 使自身獲得2層 [SelfCharge]\n[WhenUse] 若自身的 [SelfCharge] 層數不低於5層，則使本技能的硬幣威力+1\n[DefeatDuel] 消耗自身1層 [SelfCharge]",
+          "desc": "[StartBattle] 使自身獲得2層 [SelfCharge]\n[WhenUse] 若自身帶有的 [SelfCharge] 不低於5層，則使本技能的硬幣威力+1\n[DefeatDuel] 消耗自身帶有的1層 [SelfCharge]",
           "coinlist": [
             {
               "coindescs": [
@@ -869,7 +869,7 @@
         {
           "level": 1,
           "name": "緊緊蜷縮",
-          "desc": "[StartBattle] 使自身獲得3層 [SelfCharge]\n[WhenUse] 若自身的 [SelfCharge] 層數不低於5層，則使本技能的基礎威力+2\n[DefeatDuel] 消耗自身1層 [SelfCharge]",
+          "desc": "[StartBattle] 使自身獲得3層 [SelfCharge]\n[WhenUse] 若自身帶有的 [SelfCharge] 不低於5層，則使本技能的基礎威力+2\n[DefeatDuel] 消耗自身帶有的1層 [SelfCharge]",
           "coinlist": [
             {
               "coindescs": [
@@ -894,7 +894,7 @@
         {
           "level": 1,
           "name": "注入電流",
-          "desc": "[StartBattle] 使自身獲得1層 [SelfCharge]\n[WhenUse] 若自身帶有的 [SelfCharge] 不低於5層，則使本技能的硬幣威力+1\n若目標帶有 [Paralysis]，則使本技能造成的傷害+30%\n[DefeatDuel] 消耗自身2層 [SelfCharge]",
+          "desc": "[StartBattle] 使自身獲得1層 [SelfCharge]\n[WhenUse] 若自身帶有的 [SelfCharge] 不低於5層，則使本技能的硬幣威力+1\n若目標帶有 [Paralysis]，則使本技能造成的傷害+30%\n[DefeatDuel] 消耗自身帶有的2層 [SelfCharge]",
           "coinlist": [
             {
               "coindescs": [
@@ -920,7 +920,7 @@
         {
           "level": 1,
           "name": "電氣放電",
-          "desc": "[StartBattle] 使自身獲得1層 [SelfCharge]\n[WhenUse] 若自身帶有的 [SelfCharge] 不低於5層，則使本技能的硬幣威力+1\n若目標帶有 [Paralysis]，則使本技能造成的傷害+30%\n[DefeatDuel] 消耗自身3層 [SelfCharge]",
+          "desc": "[StartBattle] 使自身獲得1層 [SelfCharge]\n[WhenUse] 若自身帶有的 [SelfCharge] 不低於5層，則使本技能的硬幣威力+1\n若目標帶有 [Paralysis]，則使本技能造成的傷害+30%\n[DefeatDuel] 消耗自身帶有的3層 [SelfCharge]",
           "coinlist": [
             {
               "coindescs": [

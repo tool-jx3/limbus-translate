@@ -657,7 +657,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "蝍蛆煞",
+          "name": "蝍蛆殺",
           "abName": "百足使徒",
           "desc": "[EndSkill] 對目標施加層數等同於自身與主要目標的負面狀態數之和的 [CentipedePoison] (最多5層)",
           "coinlist": [
@@ -682,7 +682,7 @@
         },
         {
           "level": 3,
-          "name": "蝍蛆煞",
+          "name": "蝍蛆殺",
           "abName": "百足使徒",
           "desc": "[EndSkill] 對目標施加層數等同於自身與主要目標的負面狀態數之和的 [CentipedePoison] (最多<style=\"highlight\">8</style>層)",
           "coinlist": [
@@ -707,7 +707,7 @@
         },
         {
           "level": 4,
-          "name": "蝍蛆煞",
+          "name": "蝍蛆殺",
           "abName": "百足使徒",
           "desc": "[EndSkill] 對目標施加層數等同於自身與主要目標的負面狀態數之和的 [CentipedePoison] (最多<style=\"highlight\">10</style>層)",
           "coinlist": [
@@ -737,7 +737,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "蝍蛆煞",
+          "name": "蝍蛆殺",
           "abName": "百足使徒",
           "desc": "[CantIdentify]\n隨機指定目標\n[EndSkill] 對目標施加層數等同於自身與主要目標的負面狀態數之和的 [CentipedePoison] (最多8層) ",
           "coinlist": [
@@ -762,7 +762,7 @@
         },
         {
           "level": 3,
-          "name": "蝍蛆煞",
+          "name": "蝍蛆殺",
           "abName": "百足使徒",
           "desc": "[CantIdentify]\n隨機指定目標\n[EndSkill] 對目標施加層數等同於自身與主要目標的負面狀態數之和的 [CentipedePoison] (最多<style=\"highlight\">10</style>層) ",
           "coinlist": [
@@ -787,7 +787,7 @@
         },
         {
           "level": 4,
-          "name": "蝍蛆煞",
+          "name": "蝍蛆殺",
           "abName": "百足使徒",
           "desc": "[CantIdentify]\n隨機指定目標\n[EndSkill] 對目標施加層數等同於自身與主要目標的負面狀態數之和的 [CentipedePoison] (最多10層<style=\"highlight\"></style>) ",
           "coinlist": [

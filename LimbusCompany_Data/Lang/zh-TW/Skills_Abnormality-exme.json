@@ -946,7 +946,7 @@
                   "desc": "[UnBrokenCoinOnSucceedAttack] 對目標造成本硬幣最終傷害量(目標的 [Laceration] 強度×10)%的色慾傷害(最多100%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 觸發目標的 [Laceration] 1次。並使目標減少1回 [Laceration] "
+                  "desc": "[OnSucceedAttack] 觸發目標帶有的 [Laceration] 1次；並使其減少1回 [Laceration]"
                 }
               ]
             }
@@ -1077,7 +1077,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 觸發目標的 [Laceration] 1次。並使目標減少1回 [Laceration] "
+                  "desc": "[OnSucceedAttack] 觸發目標帶有的 [Laceration] 1次；並使其減少1回 [Laceration]"
                 }
               ]
             },
@@ -1090,7 +1090,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 觸發目標的 [Laceration] 1次。並使目標減少1回 [Laceration] "
+                  "desc": "[OnSucceedAttack] 觸發目標帶有的 [Laceration] 1次；並使其減少1回 [Laceration]"
                 }
               ]
             },
@@ -1103,7 +1103,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加2級 [Laceration] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 觸發目標的 [Laceration] 1次。並使目標減少1回 [Laceration] "
+                  "desc": "[OnSucceedAttack] 觸發目標帶有的 [Laceration] 1次；並使其減少1回 [Laceration]"
                 }
               ]
             },

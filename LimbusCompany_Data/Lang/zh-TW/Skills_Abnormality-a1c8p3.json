@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "二連斬",
-          "desc": "若目標的 [Combustion] 與 [Vibration] 強度之和每有4級，則使本技能的最終威力+1(最多+2)",
+          "desc": "目標的 [Combustion] 與 [Vibration] 強度之和每有4級，則使本技能的最終威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [
@@ -219,7 +219,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "消耗自身所有的 [BulletPropellant]"
+                  "desc": "消耗所有 [BulletPropellant]"
                 },
                 {
                   "desc": "[OnSucceedAttack] 根據消耗的 [BulletPropellant] 發數，使目標增加相應的 [Combustion] 與 [Vibration] 強度以及相應回數的 [Combustion] 與 [Vibration]"
@@ -453,7 +453,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 造成10點理智值傷害"
+                  "desc": "[OnSucceedAttack] 對目標造成10點理智傷害"
                 }
               ]
             },
@@ -783,7 +783,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "近身格鬥",
+          "name": "近身戰",
           "desc": "[DuelCounter]",
           "coinlist": [
             {

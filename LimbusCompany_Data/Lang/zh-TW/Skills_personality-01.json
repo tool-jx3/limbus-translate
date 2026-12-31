@@ -3197,7 +3197,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "迴避",
+          "name": "閃避",
           "desc": "[StartBattle] 使自身獲得1層 [DriftingDimensionYisang] 與1層 [FourDimensionYisang] (每回合最多1次)\n- 若自身的 [Charge] 強度不低於3級，則額外各獲得1層\n\n[StartBattle] 若自身的 [Charge] 回數低於7回，則消耗自身體力上限(不足的 [Charge] 回數)%的體力並使自身獲得 [Charge] 回數至7回 (該效果不會使自身體力降至0點；無條件捨去)\n\n[StartBattle] 若自身的 [Charge] 回數高於15回，則消耗超出的 [Charge] 回數(最多10回)並觸發以下效果\n- 使自身恢復(消耗的回數)%的體力\n- 下回合使自身獲得(消耗的回數/3)層 [Agility] (無條件捨去)",
           "coinlist": [
             {}
@@ -3205,7 +3205,7 @@
         },
         {
           "level": 4,
-          "name": "迴避",
+          "name": "閃避",
           "desc": "<style=\"highlight\">[StartBattle] 使自身獲得層數等同於自身 [Charge] 強度的 [ChargeForceField] (每回合最多1次，最多5層)</style>\n[StartBattle] 使自身獲得1層 [DriftingDimensionYisang] 與1層 [FourDimensionYisang] (每回合最多1次)\n- 若自身的 [Charge] 強度不低於3級，則額外各獲得1層\n\n[StartBattle] 若自身的 [Charge] 回數低於7回，則消耗自身體力上限(不足的 [Charge] 回數)%的體力並使自身獲得 [Charge] 回數至7回 (該效果不會使自身體力降至0點；無條件捨去)\n\n[StartBattle] 若自身的 [Charge] 回數高於15回，則消耗超出的 [Charge] 回數(最多10回)並觸發以下效果\n- 使自身恢復(消耗的回數)%的體力\n- 下回合使自身獲得(消耗的回數/3)層 [Agility] (無條件捨去)",
           "coinlist": [
             {}

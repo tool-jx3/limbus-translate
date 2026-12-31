@@ -82,7 +82,7 @@
     },
     {
       "id": "dungeon_shop_change_formation_title",
-      "content": "拾起在碎屑中發現的鏡子碎片。"
+      "content": "撿起在碎屑中看到的鏡子碎片。"
     },
     {
       "id": "dungeon_shop_change_formation_desc",
@@ -370,7 +370,7 @@
     },
     {
       "id": "lack_of_point_for_shop",
-      "content": "經費\n不足"
+      "content": "經費不足"
     },
     {
       "id": "mirrordungeon_select_less_character_at_start",
@@ -582,7 +582,7 @@
     },
     {
       "id": "mirror_dungeon_3_buffs_title_18",
-      "content": "體力訓練"
+      "content": "體力鍛鍊"
     },
     {
       "id": "md3_buffs_summaryDesc_101",

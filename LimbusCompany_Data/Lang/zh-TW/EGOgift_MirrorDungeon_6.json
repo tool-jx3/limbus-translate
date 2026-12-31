@@ -22,7 +22,7 @@
         },
         {
           "abilityID": 980001,
-          "simpleDesc": "獲得攻擊等級提升"
+          "simpleDesc": "獲得攻擊等級提升 "
         }
       ]
     },
@@ -33,7 +33,7 @@
       "simpleDesc": [
         {
           "abilityID": 9801,
-          "simpleDesc": "獲得防禦等級提升"
+          "simpleDesc": "獲得防禦等級提升 "
         }
       ]
     },

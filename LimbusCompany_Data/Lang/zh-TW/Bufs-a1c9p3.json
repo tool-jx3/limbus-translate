@@ -726,21 +726,21 @@
     },
     {
       "id": "UnlockBuff_Rien1",
-      "name": "解放 - I",
+      "name": "解放 - Ⅰ",
       "desc": "- 攻擊等級+1、防禦等級+1\n- 戰鬥結束時，恢復10點理智值",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "UnlockBuff_Rien2",
-      "name": "解放 - II",
+      "name": "解放 - Ⅱ",
       "desc": "- 攻擊等級+2、防禦等級+2\n- 戰鬥結束時，恢復20點理智值",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "UnlockBuff_Rien3",
-      "name": "解放 - III",
+      "name": "解放 - Ⅲ",
       "desc": "- 攻擊等級+3、防禦等級+3\n- 戰鬥結束時，恢復30點理智值",
       "summary": "",
       "undefined": "-"

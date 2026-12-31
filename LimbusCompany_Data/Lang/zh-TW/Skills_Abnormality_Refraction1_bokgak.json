@@ -18,7 +18,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 對目標施加5級 [Burst] 強度"
+                  "desc": "[OnSucceedAttack] 使目標增加5級 [Burst] 強度"
                 }
               ]
             }
@@ -31,7 +31,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "連續防禦",
+          "name": "連續招架",
           "desc": "[WhenUse] 使自身獲得1層 [Protection]"
         }
       ]
@@ -2215,7 +2215,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "壓制目標",
+          "name": "目標失能",
           "desc": "[WhenUse] 若目標帶有的 [Vibration] 強度不低於3級，則使本技能的硬幣威力+1",
           "coinlist": [
             {
@@ -2243,7 +2243,7 @@
         {
           "level": 1,
           "name": "啟用HP彈",
-          "desc": "[WhenUse] 使自身恢復20點體力值",
+          "desc": "[WhenUse] 使自身恢復20點體力",
           "coinlist": [
             {}
           ]
@@ -2256,7 +2256,7 @@
         {
           "level": 1,
           "name": "鎮壓",
-          "desc": "[WhenUse] 若目標帶有的 [Vibration] 強度不低於4級，則使本技能的基礎威力+2",
+          "desc": "[WhenUse] 若目標的 [Vibration] 強度不低於4級，則使本技能的基礎威力+2",
           "coinlist": [
             {
               "coindescs": [
@@ -2275,7 +2275,7 @@
         {
           "level": 1,
           "name": "啟用HP彈",
-          "desc": "[WhenUse] 使自身恢復20點體力值",
+          "desc": "[WhenUse] 使自身恢復20點體力",
           "coinlist": [
             {}
           ]
@@ -2320,7 +2320,7 @@
         {
           "level": 1,
           "name": "禁止入內",
-          "desc": "[WhenUse] 若目標帶有的 [Burst] 強度不低於4級，則使本技能的基礎威力+2",
+          "desc": "[WhenUse] 若目標的 [Burst] 強度不低於4級，則使本技能的基礎威力+2",
           "coinlist": [
             {
               "coindescs": [
@@ -2365,7 +2365,7 @@
         {
           "level": 1,
           "name": "禁止通行",
-          "desc": "[WhenUse] 目標每帶有3級 [Burst] 強度，則使本技能的硬幣威力+1(最多+2)\n[DefeatDuel] 使自身恢復10點體力值",
+          "desc": "[WhenUse] 目標每帶有3級 [Burst] 強度，則使本技能的硬幣威力+1(最多+2)\n[DefeatDuel] 使自身恢復10點體力",
           "coinlist": [
             {
               "coindescs": [
@@ -2394,7 +2394,7 @@
         {
           "level": 1,
           "name": "發現可疑目標",
-          "desc": "[WhenUse] 若目標帶有的 [Burst] 強度不低於3級，則使本技能的基礎威力+2",
+          "desc": "[WhenUse] 若目標的 [Burst] 強度不低於3級，則使本技能的基礎威力+2",
           "coinlist": [
             {
               "coindescs": [
@@ -2413,7 +2413,7 @@
         {
           "level": 1,
           "name": "制服",
-          "desc": "[WhenUse] 若目標帶有的 [Burst] 強度不低於3級，則使本技能的基礎威力+2",
+          "desc": "[WhenUse] 若目標的 [Burst] 強度不低於3級，則使本技能的基礎威力+2",
           "coinlist": [
             {
               "coindescs": [
@@ -2470,7 +2470,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "若第2枚硬幣朝向正面，則造成的傷害+10%"
+                  "desc": "若第2枚硬幣的朝向為正面，則使本硬幣造成的傷害+10%"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標增加2級 [Burst] 強度"
@@ -2483,7 +2483,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "若第2枚與第3枚硬幣都朝向正面，則造成的傷害+30%"
+                  "desc": "若第2和第3枚硬幣的朝向為正面，則使本硬幣造成的傷害+30%"
                 },
                 {
                   "desc": "[OnSucceedAttack] 對目標造成(目標帶有的 [Burst] 強度× [Burst] 回數)點的體力傷害，並消耗目標帶有的 [Burst]"
@@ -3284,7 +3284,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "純粹的血肉",
+          "name": "純粹的肉塊",
           "desc": "[StartBattle] 使自身所有部位獲得1層 [Protection]",
           "coinlist": [
             {}
@@ -3556,7 +3556,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "脈衝轟炸",
+          "name": "血肉翻湧",
           "desc": "",
           "coinlist": [
             {

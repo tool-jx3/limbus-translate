@@ -11,7 +11,7 @@
         },
         {
           "abilityID": 20361,
-          "simpleDesc": "下回合施加2回 [Vibration]"
+          "simpleDesc": "下回合增加2回 [Vibration]"
         }
       ]
     },
@@ -26,7 +26,7 @@
         },
         {
           "abilityID": 20371,
-          "simpleDesc": "下回合增加3級 [Vibration] 強度並施加2回 [Vibration]"
+          "simpleDesc": "下回合增加3級 [Vibration] 強度與2回 [Vibration]"
         }
       ]
     },
@@ -82,15 +82,15 @@
       "simpleDesc": [
         {
           "abilityID": 2041,
-          "simpleDesc": "增加2級 [Vibration] 強度並施加2回 [Vibration] "
+          "simpleDesc": "增加2級 [Vibration] 強度與2回 [Vibration]"
         },
         {
           "abilityID": 20411,
-          "simpleDesc": "增加3級 [Vibration] 強度並施加3回 [Vibration] "
+          "simpleDesc": "增加3級 [Vibration] 強度與3回 [Vibration]"
         },
         {
           "abilityID": 20412,
-          "simpleDesc": "拚點威力+2，造成的傷害+20%"
+          "simpleDesc": "拚點威力+2、造成的傷害+20%"
         }
       ]
     },
@@ -139,7 +139,7 @@
         },
         {
           "abilityID": 20441,
-          "simpleDesc": "造成的傷害+(目標的 [Vibration] 強度)%，造成傷害時施加2層 [DefenseDown] "
+          "simpleDesc": "造成的傷害+(目標的 [Vibration] 強度)%，造成傷害時施加2層 [DefenseDown]"
         },
         {
           "abilityID": 20442,
@@ -158,11 +158,11 @@
         },
         {
           "abilityID": 20451,
-          "simpleDesc": "3技能的硬幣威力+2，造成的傷害+(25+目標的 [Vibration] 強度與 [Vibration] 回數之和)%"
+          "simpleDesc": "3技能的硬幣威力+2、造成的傷害+(25+(目標的 [Vibration] 強度與 [Vibration] 回數之和))%"
         },
         {
           "abilityID": 20452,
-          "simpleDesc": "施加3回 [Vibration] "
+          "simpleDesc": "對自身施加3回 [Vibration] "
         }
       ]
     },
@@ -177,11 +177,11 @@
         },
         {
           "abilityID": 20461,
-          "simpleDesc": "拚點威力+2，造成的傷害+(目標的 [Vibration] 強度)%"
+          "simpleDesc": "拚點威力+2、造成的傷害+(目標的 [Vibration] 強度)%"
         },
         {
           "abilityID": 20462,
-          "simpleDesc": "獲得 [AttackUp] "
+          "simpleDesc": "獲得 [AttackUp]"
         }
       ]
     }

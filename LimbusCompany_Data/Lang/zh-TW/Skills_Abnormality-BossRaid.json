@@ -89,7 +89,7 @@
         {
           "level": 1,
           "name": "注意背後！",
-          "desc": "若目標的理智值低於0點，則使本技能硬幣威力+3",
+          "desc": "若目標的理智值低於0點，則使本技能的硬幣威力+3",
           "coinlist": [
             {
               "coindescs": [
@@ -104,7 +104,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標減少20點理智值"
+                  "desc": "[OnSucceedAttack] 使目標失去20點理智值"
                 }
               ]
             }
@@ -174,14 +174,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 本回合與下回合中對目標施加1層 [Vulnerable]"
+                  "desc": "[OnSucceedAttack] 本回合與下回合中，對目標施加1層 [Vulnerable]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 本回合與下回合中對目標施加1層 [Vulnerable]"
+                  "desc": "[OnSucceedAttack] 本回合與下回合中，對目標施加1層 [Vulnerable]"
                 }
               ]
             },
@@ -777,7 +777,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加3級 [Combustion] 強度與2回 [Combustion]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標 [VibrationExplosion] 2次，並使其減少2回 [Vibration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目標 [VibrationExplosion] 2次，並使其 [Vibration] 回數減少2回"
                 }
               ]
             }

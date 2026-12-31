@@ -464,7 +464,7 @@
         {
           "level": 1,
           "name": "屠戮 - 肋骨",
-          "desc": "[WhenUse] 若目標帶有的 [Laceration] 強度不低於6級，則使本技能的硬幣威力+1",
+          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於6級，則使本技能的硬幣威力+1",
           "coinlist": [
             {
               "coindescs": [
@@ -493,7 +493,7 @@
         {
           "level": 1,
           "name": "旋轉粉碎",
-          "desc": "[WhenUse] 若目標帶有的 [Laceration] 強度不低於6級，則使本技能的硬幣威力+1",
+          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於6級，則使本技能的硬幣威力+1",
           "coinlist": [
             {
               "coindescs": [

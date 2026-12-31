@@ -793,7 +793,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加2回 [SinkingWhite] (亡蝶)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回"
                 }
               ]
             }
@@ -1015,7 +1015,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加5級 [Vibration] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回"
                 }
               ]
             }

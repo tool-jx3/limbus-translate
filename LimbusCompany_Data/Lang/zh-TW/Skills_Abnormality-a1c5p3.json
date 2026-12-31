@@ -40,7 +40,7 @@
                   "desc": "[OnSucceedAttack] 下回合對目標施加1層暴怒易損 "
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若目標帶有 [Combustion]，則使其增加4級燒傷強度"
+                  "desc": "[OnSucceedAttack] 若目標帶有 [Combustion]，則使其增加4級燒傷 強度"
                 }
               ]
             },
@@ -230,7 +230,7 @@
         {
           "level": 1,
           "name": "腐蝕黏液",
-          "desc": "[StartBattle] 消耗1層綠色黏液",
+          "desc": "[StartBattle] 消耗1層綠色黏液 ",
           "coinlist": [
             {
               "coindescs": [

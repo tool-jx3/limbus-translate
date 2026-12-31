@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "慢著！",
-          "desc": "若本技能被丟棄 ，則對自身施加3回震顫 ",
+          "desc": "若本技能被丟棄，則對自身施加3回震顫 ",
           "coinlist": [
             {
               "coindescs": [
@@ -1810,7 +1810,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "預備徵收",
+          "name": "徵收準備",
           "desc": "[WhenUse] 對自身施加1回 [Vibration]",
           "coinlist": [
             {
@@ -1831,7 +1831,7 @@
         },
         {
           "level": 2,
-          "name": "預備徵收",
+          "name": "徵收準備",
           "desc": "[WhenUse] 對自身施加<style=\"highlight\">2</style>回 [Vibration]\n<style=\"highlight\">[WhenUse] 若目標的 [Vibration] 強度不低於6級，則使本技能的硬幣威力+1</style>",
           "coinlist": [
             {
@@ -1852,7 +1852,7 @@
         },
         {
           "level": 4,
-          "name": "預備徵收",
+          "name": "徵收準備",
           "desc": "[WhenUse] 對自身施加<style=\"highlight\">3</style>回 [Vibration]\n[WhenUse] 若目標的 [Vibration] 強度不低於6級，則使本技能的硬幣威力+1",
           "coinlist": [
             {
@@ -2354,7 +2354,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加2級 [Sinking] 強度<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "<style=\"highlight\">[OnSucceedAttack] 若目標帶有理智值，使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回\n若目標帶有的理智值低於0點，則對目標施加1層 [AzureTakeDamageUp] (每回合最多1次)</style>"
@@ -3046,7 +3046,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加4級 [Laceration] 強度"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 對目標造成本硬幣最終傷害量(目標的 [Combustion] 強度與 [Laceration] 強度之和)%的斬擊傷害(最多50%)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 對目標造成本硬幣最終傷害量((目標的 [Combustion] 強度與 [Laceration] 強度之和)×2)%的斬擊傷害(最多50%)</style>"
                 }
               ]
             },

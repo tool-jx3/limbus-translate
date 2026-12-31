@@ -1979,7 +1979,7 @@
         {
           "level": 1,
           "name": "痛毆",
-          "desc": "[WhenUse] 恢復自身5點理智值",
+          "desc": "[WhenUse] 使自身恢復5點理智值",
           "coinlist": [
             {
               "coindescs": [
@@ -2178,7 +2178,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">2回</style> [Laceration]"
+                  "desc": "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>回 [Laceration]"
                 }
               ]
             },

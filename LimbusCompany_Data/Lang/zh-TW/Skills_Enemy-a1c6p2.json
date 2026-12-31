@@ -953,14 +953,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若目標帶有 [AttackDown]，則對目標追加本硬幣傷害量20%的打擊傷害"
+                  "desc": "[OnSucceedAttack] 若目標帶有 [AttackDown]，則對目標造成本硬幣傷害量20%的打擊傷害"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若目標帶有 [AttackDown]，則對目標追加本硬幣傷害量20%的打擊傷害"
+                  "desc": "[OnSucceedAttack] 若目標帶有 [AttackDown]，則對目標造成本硬幣傷害量20%的打擊傷害"
                 }
               ]
             }

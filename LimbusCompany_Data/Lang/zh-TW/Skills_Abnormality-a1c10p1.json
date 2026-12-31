@@ -1399,14 +1399,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加3級震顫強度"
+                  "desc": "[OnSucceedAttack] 使目標增加3級震顫 強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加3回震顫"
+                  "desc": "[OnSucceedAttack] 使目標增加3回震顫 "
                 }
               ]
             },

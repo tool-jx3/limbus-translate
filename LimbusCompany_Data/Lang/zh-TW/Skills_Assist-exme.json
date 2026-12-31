@@ -277,7 +277,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "使本技能暴擊時造成的傷害+40%"
+                  "desc": "使本硬幣暴擊時造成的傷害+40%"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標增加3回 [Laceration]"

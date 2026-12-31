@@ -308,7 +308,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加等同於其 [Burst] 強度的 [Laceration] 強度"
+                  "desc": "[OnSucceedAttack] 根據目標帶有的 [Burst] 強度，使其增加相應的 [Laceration] 強度"
                 }
               ]
             }

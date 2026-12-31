@@ -363,7 +363,7 @@
         {
           "level": 1,
           "name": "移……除……",
-          "desc": "[WhenUse] 若目標的 [Burst] 強度不低於3，則使本技能的基礎威力+1",
+          "desc": "[WhenUse] 若目標的 [Burst] 強度不低於3級，則使本技能的基礎威力+1",
           "coinlist": [
             {
               "coindescs": [
@@ -1488,7 +1488,7 @@
         {
           "level": 1,
           "name": "掃除時間！",
-          "desc": "[WhenUse] 若目標的理智值不高於10點，則對其施加2層 [AttackDown] \n[WinDuel] 對目標施加1層 [Vulnerable]",
+          "desc": "[WhenUse] 若目標的理智值不高於10點，則對其施加2層 [AttackDown]\n[WinDuel] 對目標施加1層 [Vulnerable]",
           "coinlist": [
             {
               "coindescs": [

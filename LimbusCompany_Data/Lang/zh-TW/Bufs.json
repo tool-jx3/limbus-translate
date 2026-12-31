@@ -956,7 +956,7 @@
       "id": "AttackLevelAdder",
       "name": "攻擊等級+",
       "desc": "本回合內攻擊等級 +{0}",
-      "summary": "攻擊等級 +{0} "
+      "summary": "攻擊等級 +{0}"
     },
     {
       "id": "Thirst",
@@ -1046,7 +1046,7 @@
       "id": "Tipsiness",
       "name": "醉意",
       "desc": "拚點威力-{0}(最多5層)",
-      "summary": "拚點威力減少等同於本效果層數的數值。"
+      "summary": "拚點威力減少等同於本效果層數的數值"
     },
     {
       "id": "Predation",

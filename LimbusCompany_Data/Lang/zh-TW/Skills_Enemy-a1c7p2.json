@@ -798,7 +798,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 根據自身帶有的 [HardenedBlood] 層數，額外使目標增加 [Laceration] 強度與 [Burst] 強度"
+                  "desc": "[OnSucceedAttack] 根據自身帶有的 [HardenedBlood] 層數，使目標增加相應的 [Laceration] 強度與 [Burst] 強度"
                 }
               ]
             },
@@ -895,7 +895,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 根據自身帶有的 [HardenedBlood] 層數，額外使目標增加 [Laceration] 強度與 [Burst] 強度"
+                  "desc": "[OnSucceedAttack] 根據自身帶有的 [HardenedBlood] 層數，使目標增加相應的 [Laceration] 強度與 [Burst] 強度"
                 }
               ]
             },

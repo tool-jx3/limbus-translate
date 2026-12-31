@@ -655,7 +655,7 @@
         {
           "level": 1,
           "name": "可不能讓老么獨攬所有的風采啊！",
-          "desc": "[CanDuelGuard]\n[SupportProtect] 專用技能\n[WinDuel] 使全體友方單位恢復4點理智值(包含自己)\n- 若該單位隸屬於LCD，則改為恢復8點理智值",
+          "desc": "[CanDuelGuard]\n[SupportProtect] 專用技能\n[WinDuel] 使全體友方單位恢復4點理智值(包含自身)\n- 若該單位隸屬於LCD，則改為恢復8點理智值",
           "coinlist": [
             {
               "coindescs": [
@@ -732,7 +732,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "著火",
+          "name": "點火",
           "desc": "[WhenUse] 若目標帶有的負面效果至少有3種，則使本技能的基礎威力+1\n[WhenUse] (自身的 [Combustion] 強度+目標的 [Combustion] 強度)，每有6級，則使本技能的硬幣威力+1 (最多+2)\n[WhenUse] 對自身施加1回 [Combustion]",
           "coinlist": [
             {
@@ -820,7 +820,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使自身增加2級 [Combustion] 強度"
+                  "desc": "[OnSucceedAttack] 使自身獲得2級 [Combustion] 強度"
                 }
               ]
             }
@@ -1321,7 +1321,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "縱向斬擊",
+          "name": "縱斬",
           "desc": "[WhenUse] 自身的速度值不低於6點時，使本技能造成的傷害+20%\n[WhenUse] 使自身獲得4級 [Breath] 強度與2回 [Breath]",
           "coinlist": [
             {

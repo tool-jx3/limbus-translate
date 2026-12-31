@@ -1137,7 +1137,7 @@
                   "desc": "消耗1發 [Bullet]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使自身增加<style=\"highlight\">2</style>級 [Breath] 強度"
+                  "desc": "[OnSucceedAttack] 使自身獲得<style=\"highlight\">2</style>級 [Breath] 強度"
                 }
               ]
             },
@@ -1147,7 +1147,7 @@
                   "desc": "消耗1發 [Bullet]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使自身增加<style=\"highlight\">2</style>級 [Breath] 強度"
+                  "desc": "[OnSucceedAttack] 使自身獲得<style=\"highlight\">2</style>級 [Breath] 強度"
                 }
               ]
             }
@@ -1812,7 +1812,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "精神鞭韃",
+          "name": "精神鞭撻",
           "desc": "[WhenUse] 若自身的 [Charge] 回數在5～9回之間\n- 使自身增加15級 [Sinking] 強度，並使自身的 [Charge] 回數增加至10回\n- 此技能變更為 [CantIdentify]，且獲得 [WideAreaRampage]，使本技能攻擊容量 +1\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力 +1",
           "coinlist": [
             {
@@ -1847,7 +1847,7 @@
         },
         {
           "level": 2,
-          "name": "精神鞭韃",
+          "name": "精神鞭撻",
           "desc": "<style=\"highlight\">自身每帶有1級 [Charge] 強度，則使本技能造成的傷害+2%(最多+10%)</style>\n[WhenUse] 若自身的 [Charge] 回數在5～9回之間\n- 使自身增加15級 [Sinking] 強度，並使自身的 [Charge] 回數增加至10回\n- 此技能變更為 [CantIdentify]，且獲得 [WideAreaRampage]，使本技能攻擊容量 +1\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力 +1",
           "coinlist": [
             {
@@ -1894,7 +1894,7 @@
         },
         {
           "level": 4,
-          "name": "精神鞭韃",
+          "name": "精神鞭撻",
           "desc": "自身每帶有1級 [Charge] 強度，則使本技能造成的傷害<style=\"highlight\">+4%</style>(最多<style=\"highlight\">+20%</style>)\n[WhenUse] 若自身的 [Charge] 回數在5～9回之間\n- 使自身增加<style=\"highlight\">10</style>級 [Sinking] 強度，並使自身的 [Charge] 回數增加至10回\n- 此技能變更為 [CantIdentify]，且獲得 [WideAreaRampage]，使本技能攻擊容量+1\n<style=\"highlight\">- [BeforeUse] 自身的 [Charge] 強度不低於5級時，本技能不再變更為 [CantIdentify]</style>\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力<style=\"highlight\">+2</style>\n<style=\"highlight\">[BeforeAttack] 如果 [Charge] 回數不低於8回，則消耗8回 [Charge]，使本技能傷害 +40%</style>",
           "coinlist": [
             {

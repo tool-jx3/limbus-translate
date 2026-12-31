@@ -25,7 +25,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "刻骨銘心之痛",
+          "name": "銘刻痛苦",
           "desc": "優先指定 [MiddleFingerBook] 層數最高的目標\n[WhenUse] 若目標的 [MiddleFingerBook] 層數不低於3層，則使本技能中的所有硬幣轉換為 [SuperCoin]",
           "coinlist": [
             {

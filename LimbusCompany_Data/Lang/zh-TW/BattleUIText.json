@@ -206,7 +206,7 @@
     },
     {
       "id": "ab_event_need",
-      "content": "需要"
+      "content": "需求"
     },
     {
       "id": "ab_battle_resume",
@@ -246,7 +246,7 @@
     },
     {
       "id": "dungeon_encounter_save",
-      "content": "檢查點"
+      "content": "存檔點"
     },
     {
       "id": "dungeon_encounter_boss",
@@ -574,7 +574,7 @@
     },
     {
       "id": "EGOSelectUI_DetailInfo",
-      "content": "更多情報"
+      "content": "詳情"
     },
     {
       "id": "ab_part_destroyable",

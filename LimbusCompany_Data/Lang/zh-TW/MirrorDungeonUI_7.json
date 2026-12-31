@@ -110,7 +110,7 @@
     },
     {
       "id": "mirror_dungeon_cannot_combine",
-      "content": "不可合成"
+      "content": "無法合成"
     },
     {
       "id": "mirror_dungeon_will_be_uncombineable",
@@ -218,7 +218,7 @@
     },
     {
       "id": "mirror_dungeon_ego_gift_list_popup_theme_ego_gift_pool_scroll_tag_rate_up",
-      "content": "出現機率上升"
+      "content": "出現機率提升"
     },
     {
       "id": "mirror_dungeon_ego_gift_list_popup_theme_ego_gift_pool_scroll_tag_appearable",

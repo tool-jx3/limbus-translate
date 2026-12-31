@@ -62,7 +62,7 @@
     },
     {
       "id": "mainui_stageinfo_resistinfo",
-      "content": "攻擊抗性"
+      "content": "抗性情報"
     },
     {
       "id": "mainui_stageinfo_enterbutton",
@@ -430,7 +430,7 @@
     },
     {
       "id": "mainui_support_passive",
-      "content": "支援被動技能"
+      "content": "支援被動"
     },
     {
       "id": "mainui_synchronization",
@@ -806,7 +806,7 @@
     },
     {
       "id": "mainui_not_acquisition",
-      "content": "未擁有"
+      "content": "未獲得"
     },
     {
       "id": "mainui_no_record",
@@ -858,7 +858,7 @@
     },
     {
       "id": "gacha_category",
-      "content": "類型"
+      "content": "提取類型"
     },
     {
       "id": "gacha_time",

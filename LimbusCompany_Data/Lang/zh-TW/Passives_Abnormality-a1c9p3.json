@@ -24,7 +24,7 @@
     {
       "id": 133104,
       "name": "畢生之作：緹比雅",
-      "desc": "回合結束時，若自身帶有206層的 [HumanBoneTheRings] 以及5層的 [HumanBloodTheRings]，則消耗所有層數並使自身獲得1層 [MineTheRings]\n\n回合開始時，若自身帶有 [MineTheRings]，則本回合將發動強力攻擊\n\n<color=#ff6000><mark=#ff000040><b><u>自身準備使用強力攻擊時，每被技能攻擊一次，則對自身施加1層 [PlusCoinValueDown] 以及1層 [ResultReduction]</u></b></mark></color>(每個技能最多1次；每回合最多3次)",
+      "desc": "回合結束時，若自身的 [HumanBoneTheRings] 層數為206層且自身的 [HumanBloodTheRings] 為5層，則將其全部消耗並使自身獲得1層 [MineTheRings]\n\n回合開始時，若自身帶有 [MineTheRings]，則本回合使用強力攻擊\n\n使用強力攻擊前，<color=#ff6000><mark=#ff000040><b><u>自身受到攻擊技能傷害時，對自身施加1層 [PlusCoinValueDown] 與1層 [ResultReduction]</u></b></mark></color>(每個技能最多1次，每回合最多3次)",
       "flavor": "傾注自己所有的肉體反覆雕琢而成的傑作：緹比雅"
     },
     {
@@ -91,7 +91,7 @@
     {
       "id": 133606,
       "name": "在大師的面前以作品來證明自己的實力",
-      "desc": "環指 父輩進入戰場時，若自身的理智值低於20點，則使其恢復至20點"
+      "desc": "環指 父輩登場時，若自身的理智值低於20點，則使其變為20點"
     },
     {
       "id": 132701,
@@ -116,7 +116,7 @@
     },
     {
       "id": 132704,
-      "name": "怨恨",
+      "name": "仇怨",
       "desc": "每當自身被2個技能攻擊時，使自身獲得1層 [ResentmentSpider] 並使自身減少1層 [DaughterEducationSpider] (受擊次數將累積計算)\n\n若自身的 [ResentmentSpider] 層數為最大值，則使用強力攻擊\n\n回合結束時，若自身的現存體力低於80%、60%、40%，則使自身的 [ResentmentSpider] 層數變為最大值",
       "summary": "",
       "undefined": "-"
@@ -161,14 +161,14 @@
     {
       "id": 132804,
       "name": "中指說過絕對會以牙還牙的吧",
-      "desc": "每當自身被2個技能攻擊時，使自身獲得1層 [ResentmentSpiderDaughter] 並使自身減少1層 [GotACompliment] (受擊次數將累積計算)\n\n若自身的 [ResentmentSpiderDaughter] 層數為最大值，則使用強力攻擊\n\n回合結束時，若自身的現存體力低於80%、60%、40%，則使自身的 [ResentmentSpiderDaughter] 層數變為最大值",
+      "desc": "每當自身被技能攻擊2次時，使自身獲得1層 [ResentmentSpiderDaughter]，並使自身的 [GotACompliment] 減少1層(受擊次數將累積計算)\n\n若自身的 [ResentmentSpiderDaughter] 層數為最大值，則使用強力攻擊\n\n回合結束時，若自身的現存體力低於80%、60%、40%，則使自身的 [ResentmentSpiderDaughter] 層數變為最大值",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": 134201,
       "name": "這樣做就好了吧，把拔！",
-      "desc": "關卡開始時，使自身獲得 [HeatingWireOffSpider]\n\n回合開始時，若自身 [GotACompliment] 的層數不低於3層，則本回合內使自身獲得 [HeatingWireOnSpider]；使自身施加 [Laceration] 的攻擊技能額外施加 [Combustion]\n\n回合結束時，若自身 [GotACompliment] 的層數少於3，則使自身的 [HeatingWireOnSpider] 效果改為 [HeatingWireOffSpider]",
+      "desc": "關卡開始時，使自身帶有 [HeatingWireOffSpider]\n\n回合開始時，若自身的 [GotACompliment] 層數不低於3層，則本回合使自身獲得 [HeatingWireOnSpider] 且使自身施加 [Laceration] 的技能額外施加 [Combustion]\n\n回合結束時，若自身 [GotACompliment] 的層數低於3層，則使自身的 [HeatingWireOnSpider] 轉變為 [HeatingWireOffSpider]",
       "summary": "",
       "undefined": "-"
     },
@@ -233,7 +233,7 @@
     },
     {
       "id": 131408,
-      "name": "超載",
+      "name": "過載",
       "desc": "滿足以下條件時，則自身的 [FutureEyeOn] 層數減少\n- 若自身未獲得 [LookingFuture]，則每次拚點時，使自身減少1層 [FutureEyeOn]\n- 自身受到單方面攻擊時，使自身減少1層 [FutureEyeOn]\n- 拚點失敗時，使自身減少3層 [FutureEyeOn]",
       "summary": "",
       "undefined": "-",
@@ -242,7 +242,7 @@
     {
       "id": 131405,
       "name": "巴勒莫之劍",
-      "desc": "主要目標每帶有1級燒傷強度，使自身對其護盾造成的傷害+15%(最多+300%)\n使用技能時，若目標使用的攻擊技能為斬擊或突刺技能，則使自身的拚點威力+1\n若自身的技能效果觸發 [VibrationExplosion]，則下回合使自身獲得2層 [AttackDmgUp] (每回合最多3次)\n若自身的技能效果觸發暴擊，使自身恢復5點理智值",
+      "desc": "主要目標每帶有1級燒傷 強度，使自身對護盾造成的傷害+15%(最多+300%)\n使用技能時，若目標的攻擊技能為斬擊技能或突刺技能，則使自身的拚點威力+1\n自身的技能效果觸發 [VibrationExplosion] 時，下回合使自身獲得2層 [AttackDmgUp] (每回合最多3次)\n自身的技能效果觸發暴擊時，使自身恢復5點理智值",
       "summary": "",
       "undefined": "-"
     },
@@ -392,7 +392,7 @@
     {
       "id": 133802,
       "name": "為繼承星之名的修行",
-      "desc": "攻擊技能結束時，對所有目標造成(暴擊命中的硬幣數×10)點的斬擊傷害(本效果造成的傷害不會使目標陷入混亂)"
+      "desc": "攻擊技能結束時，對各個攻擊對象造成(造成暴擊的斬擊硬幣數量×10)點斬擊傷害(此被動造成的傷害無法使目標陷入混亂)"
     },
     {
       "id": 133803,
@@ -452,7 +452,7 @@
     },
     {
       "id": 134702,
-      "name": "神諭終端 [商神杖] ",
+      "name": "神諭終端 [商神杖]",
       "desc": "<color=#ff6000><mark=#ff000040><b><u>自身每枚硬幣的武器均會隨機決定且帶有特殊效果</u></b></mark></color>\n- [RienWeapon01Hatchet]\n- [RienWeapon02Stiletto]\n- [RienWeapon03Greatsword]\n- [RienWeapon04Rapier]\n- [RienWeapon05Sledgehammer]\n- [RienWeapon06Ultragreatsword]\n- [RienWeapon07Lance]\n- [RienWeapon08Chain]\n- [RienWeapon09Scythe]\n\n使用攻擊技能時，使自身獲得1層 [StackRienSpecialSkill] (最多9層)\n- 每個技能僅可獲得1次 (從相同技能獲得的層數無法高於2層)\n\n<color=#ff6000><mark=#ff000040><b><u>回合開始時，若自身帶有的 [StackRienSpecialSkill] 層數為9層，則使用強力技能</u></b></mark></color>\n- 首次使用強力技能後，攻擊結束時使自身獲得 [Shin_Rien]\n- 重置每種技能是否已獲得 [StackRienSpecialSkill] 的紀錄\n- 自身最小與最大速度值+25\n- 回合結束時，下回合對自身施加1層 [Vulnerable] 與2層 [ResultReduction]\n\n第5回合開始時，若自身的 [StackRienSpecialSkill] 層數低於9層，則強制增加至9層並對自身施加(增加的層數×5)層 [KarmaOfIndexRien]\n- 此後，每4回合觸發一次該效果",
       "flavor": "終端裡收納著運用類似奇點，可以改變形狀與質量如同金屬的液體。\n這種液體會根據終端所接收的指令變換姿態，配合殺害目標的情報與限制時間來轉換武器。\n某一日，我配發到過於短小的匕首，本來想等待它轉變成其他武器，結果直到殺害期限逼近都仍未出現像樣的武器。最終，等到最後出現的是叉子，所以不得不用那把叉子殺害目標。"
     },

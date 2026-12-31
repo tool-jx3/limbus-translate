@@ -41,7 +41,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "懷疑猜忌",
+          "name": "猜忌",
           "coinlist": [
             {},
             {}
@@ -470,7 +470,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使自身的本體恢復3點體力"
+                  "desc": "[OnSucceedAttack] 使本體恢復3點體力"
                 }
               ]
             },
@@ -511,7 +511,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使自身的本體恢復10點體力"
+                  "desc": "[OnSucceedAttack] 使本體恢復10點體力"
                 },
                 {
                   "desc": "[OnSucceedAttack] 下回合使目標增加5級流血 強度"
@@ -2306,7 +2306,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "揮臂橫掃",
+          "name": "橫掃",
           "desc": "[WhenUse] 下回合使自身獲得1層強壯 ",
           "coinlist": [
             {
@@ -2400,7 +2400,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標失去5點理智值"
+                  "desc": "[OnSucceedAttack] 對目標造成5點理智傷害"
                 }
               ]
             }
@@ -2822,7 +2822,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "壓倒",
+          "name": "釘刺",
           "desc": "",
           "coinlist": [
             {
@@ -2883,7 +2883,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "滿溢而出的哀傷",
+          "name": "溢出的哀傷",
           "desc": "[DefeatDuel] 使自身獲得1層尚未釋懷的哀傷 ",
           "coinlist": [
             {
@@ -3342,7 +3342,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加5級沉淪 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] 每把舊傘使本技能造成的傷害+15%"
+                  "desc": "[OnSucceedAttackHead] 每把舊傘使本硬幣造成的傷害+15%"
                 }
               ]
             }
@@ -4081,14 +4081,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 對目標施加1層開花"
+                  "desc": "[OnSucceedAttack] 對目標施加1層開花 "
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 對目標施加1層開花"
+                  "desc": "[OnSucceedAttack] 對目標施加1層開花 "
                 }
               ]
             }
@@ -4146,7 +4146,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加10級破裂 強度 "
+                  "desc": "[OnSucceedAttack] 使目標增加10級破裂 強度"
                 }
               ]
             }

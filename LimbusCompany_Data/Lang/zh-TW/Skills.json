@@ -332,7 +332,7 @@
         {
           "level": 2,
           "name": "格擋回擊",
-          "desc": "[WinDuel] 下回合對目標施加3層 麻痺",
+          "desc": "[WinDuel] 下回合對目標施加3層麻痺 ",
           "keywords": [
             "Paralysis"
           ],
@@ -1318,7 +1318,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 下回合使自身增加2級呼吸法 強度"
+                  "desc": "[OnSucceedAttack] 下回合使自身獲得2級呼吸法 強度"
                 }
               ]
             }
@@ -1393,7 +1393,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 下回合使自身增加2級呼吸法 強度"
+                  "desc": "[OnSucceedAttack] 下回合使自身獲得2級呼吸法 強度"
                 }
               ]
             },
@@ -1467,7 +1467,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 下回合使自身增加2級呼吸法 強度"
+                  "desc": "[OnSucceedAttack] 下回合使自身獲得2級呼吸法 強度"
                 }
               ]
             }
@@ -1544,7 +1544,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 下回合使自身增加2級呼吸法 強度"
+                  "desc": "[OnSucceedAttack] 下回合使自身獲得2級呼吸法 強度"
                 }
               ]
             },
@@ -3501,7 +3501,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標震顫引爆 ；對目標施加1層打擊易損 "
+                  "desc": "[OnSucceedAttack] 使目標震顫引爆，並對目標施加1層打擊易損 "
                 }
               ]
             }
@@ -4647,7 +4647,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 對目標施加2層破綻"
+                  "desc": "[OnSucceedAttack] 對目標施加2層破綻 "
                 }
               ]
             }

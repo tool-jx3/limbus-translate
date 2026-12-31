@@ -570,7 +570,7 @@
         {
           "level": 1,
           "name": "咕咕",
-          "desc": "[OnSucceedEvade] 使目標理智值-15點",
+          "desc": "[OnSucceedEvade] 使目標失去15點理智值",
           "coinlist": [
             {}
           ]
@@ -634,7 +634,7 @@
         {
           "level": 1,
           "name": "嘰咕！",
-          "desc": "[OnSucceedEvade] 使目標理智值-15點",
+          "desc": "[OnSucceedEvade] 使目標失去15點理智值",
           "coinlist": [
             {}
           ]
@@ -698,7 +698,7 @@
         {
           "level": 1,
           "name": "嘰！",
-          "desc": "[OnSucceedEvade] 使目標理智值-15點",
+          "desc": "[OnSucceedEvade] 使目標失去15點理智值",
           "coinlist": [
             {}
           ]
@@ -711,7 +711,7 @@
         {
           "level": 1,
           "name": "嗚咽拍擊",
-          "desc": "[WhenUse] 使目標理智值-15點",
+          "desc": "[WhenUse] 使目標失去15點理智值",
           "coinlist": [
             {
               "coindescs": [

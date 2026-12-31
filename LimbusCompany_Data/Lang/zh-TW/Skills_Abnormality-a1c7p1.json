@@ -120,7 +120,7 @@
                   "desc": "[CriticalOnSucceedAttack] 使本硬幣暴擊時造成的傷害+100%"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 目標每帶有1級 [Burst] 強度，使本技能造成的傷害+5%(最多+50%)"
+                  "desc": "[OnSucceedAttack] 目標每帶有1級 [Burst] 強度，使本硬幣造成的傷害+5%(最多+50%)"
                 }
               ]
             }

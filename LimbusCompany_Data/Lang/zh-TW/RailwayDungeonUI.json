@@ -10,7 +10,7 @@
     },
     {
       "id": "final_accumulated_turn",
-      "content": "總計回合數"
+      "content": "最終累計回合"
     },
     {
       "id": "reward_after_clear",
@@ -86,7 +86,7 @@
     },
     {
       "id": "railway_dungeon_detailed_info",
-      "content": "詳細情報"
+      "content": "詳細資訊"
     },
     {
       "id": "railway_dungeon_1_banner_reward_condition_1",

@@ -616,7 +616,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使自身獲得1回 [Breath] </style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使自身獲得1回 [Breath]</style>"
                 }
               ]
             },
@@ -687,7 +687,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使自身獲得1回 [Breath] </style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使自身獲得1回 [Breath]</style>"
                 }
               ]
             },
@@ -716,7 +716,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "使本硬幣暴擊時造成的傷害+(自身的 [Breath] 強度與 [Breath] 回數之和)%(最多<style=\"highlight\">+40%</style>)"
+                  "desc": "使本硬幣暴擊時造成的傷害+(自身的 [Breath] 強度與 [Breath] 回數之和)%(最多+<style=\"highlight\">40%</style>)"
                 }
               ]
             }

@@ -336,7 +336,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 對目標施加3級 [Combustion] 強度"
+                  "desc": "[OnSucceedAttack] 使目標增加3級 [Combustion] 強度"
                 }
               ]
             },
@@ -638,7 +638,7 @@
                   "desc": "本硬幣僅對主要目標造成傷害。若本技能為 [WideAreaRampage] 技能，則不觸發此效果"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加2回破裂"
+                  "desc": "[OnSucceedAttack] 使目標增加2回破裂 "
                 }
               ]
             }
@@ -657,14 +657,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加2級破裂強度"
+                  "desc": "[OnSucceedAttack] 使目標增加2級破裂 強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加2級破裂強度"
+                  "desc": "[OnSucceedAttack] 使目標增加2級破裂 強度"
                 }
               ]
             }

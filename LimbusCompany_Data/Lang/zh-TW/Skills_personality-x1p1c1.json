@@ -455,7 +455,7 @@
         {
           "level": 1,
           "name": "不可思議ㄋ～",
-          "desc": "若自身在上回合未受到傷害，則使本技能的硬幣威力+1",
+          "desc": "若上回合自身未受到傷害，則使本技能的硬幣威力+1",
           "coinlist": [
             {
               "coindescs": [
@@ -569,7 +569,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] 使下一枚硬幣威力+2"
+                  "desc": "[OnSucceedAttackHead] 使本技能下一枚硬幣的威力+2"
                 }
               ]
             },

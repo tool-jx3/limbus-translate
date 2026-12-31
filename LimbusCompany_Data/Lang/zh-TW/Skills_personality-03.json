@@ -2749,7 +2749,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加1級 [Sinking]</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加1級 [Sinking] 強度</style>"
                 }
               ]
             },
@@ -2866,7 +2866,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "因指令恩賜所織之布",
+          "name": "指令所賜、以指令織成之布",
           "desc": "自身每到達1階段的 [UnlockBuff_Base]，則使本技能的最終威力+1(最多+3)\n[StartBattle] 使自身獲得等同於自身體力上限10%的護盾值(每回合最多1次)\n- 自身每帶有5層 [KarmaOfIndexAlly]，則使獲得的護盾值-1%；帶有50層或以上的 [KarmaOfIndexAlly] 時，則不會獲得護盾\n[WhenUse] 使自身獲得2回 [Breath]\n[EndBattle] 若自身沒有 [UnlockBuff_Base]，則使自身獲得 [UnlockBuffAlly_1] (每回合最多1次)\n- 將自身帶有的 [BlessingOfIndexPrescriptAlly] 變更為3層\n- 透過該效果獲得的 [BlessingOfIndexPrescriptAlly] 每有1層，則在下回合對自身施加5層的 [KarmaOfIndexAlly]",
           "coinlist": [
             {
@@ -2888,7 +2888,7 @@
         },
         {
           "level": 4,
-          "name": "因指令恩賜所織之布",
+          "name": "指令所賜、以指令織成之布",
           "desc": "自身的 [UnlockBuff_Base] 每有1階段，則使本技能的最終威力+1、<style=\"highlight\">造成的傷害+15%</style>(各最多+3、<style=\"highlight\">+45%</style>)\n[StartBattle] 使自身獲得等同於自身體力上限<style=\"highlight\">15%</style>的護盾值(每回合最多1次)\n- 自身每帶有5層 [KarmaOfIndexAlly]，則使本效果獲得的護盾值減少<style=\"highlight\">1.5%</style>；若 [KarmaOfIndexAlly] 不低於50層，則不會獲得護盾\n[WhenUse] 使自身獲得2回 [Breath]\n[EndBattle] 若自身沒有 [UnlockBuff_Base]，則使自身獲得 [UnlockBuffAlly_1] (每回合最多1次)\n- 將自身的 [BlessingOfIndexPrescriptAlly] 變更為3層\n- 每增加1層 [BlessingOfIndexPrescriptAlly]，則在下回合開始時使自身獲得5層 [KarmaOfIndexAlly]",
           "coinlist": [
             {
@@ -2901,7 +2901,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加1級 [Sinking]</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 使目標增加1級 [Sinking] 強度</style>"
                 }
               ]
             },

@@ -277,7 +277,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 對目標造成等同於其 [Burst] 強度的暴食傷害，並使其 [Burst] 回數減少1回(最多30)"
+                  "desc": "[OnSucceedAttack] 對目標造成等同於其 [Burst] 強度的暴食傷害，並使其 [Burst] 回數減少1回(最多30點)"
                 }
               ]
             }
@@ -438,7 +438,7 @@
         {
           "level": 1,
           "name": "引發騷亂",
-          "desc": "[WhenUse] 若目標帶有的 [Burst] 強度不低於4級，則使本技能的基礎威力+1",
+          "desc": "[WhenUse] 若目標的 [Burst] 強度不低於4級，則使本技能的基礎威力+1",
           "coinlist": [
             {
               "coindescs": [
@@ -533,7 +533,7 @@
         {
           "level": 1,
           "name": "引發騷亂",
-          "desc": "[WhenUse] 若目標帶有的 [Burst] 強度不低於4級，則使本技能的硬幣威力+1",
+          "desc": "[WhenUse] 若目標的 [Burst] 強度不低於4級，則使本技能的硬幣威力+1",
           "coinlist": [
             {},
             {
@@ -616,7 +616,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加2級 [Burst] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 對目標施加10層 [OminousTalisman] "
+                  "desc": "[OnSucceedAttack] 對目標施加10層 [OminousTalisman]"
                 }
               ]
             }
@@ -638,7 +638,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加3級 [Burst] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 對目標施加10層 [OminousTalisman] "
+                  "desc": "[OnSucceedAttack] 對目標施加10層 [OminousTalisman]"
                 }
               ]
             },
@@ -702,7 +702,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加3級 [Burst] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 對目標施加10層 [OminousTalisman] "
+                  "desc": "[OnSucceedAttack] 對目標施加10層 [OminousTalisman]"
                 }
               ]
             }
@@ -724,14 +724,14 @@
                   "desc": "[OnSucceedAttack] 使目標增加4級 [Burst] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 對目標施加10層 [OminousTalisman] "
+                  "desc": "[OnSucceedAttack] 對目標施加10層 [OminousTalisman]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 消耗目標3層 [OminousTalisman]"
+                  "desc": "[OnSucceedAttack] 使目標消耗3層 [OminousTalisman]"
                 }
               ]
             }
@@ -753,7 +753,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加2級 [Burst] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 對目標施加10層 [OminousTalisman] "
+                  "desc": "[OnSucceedAttack] 對目標施加10層 [OminousTalisman]"
                 }
               ]
             },
