@@ -499,6 +499,50 @@
   zh: 儘管他戴著面具，但他那隱藏著的目光……
   reason: 規則建議：同一句統一譯法；錯字，面具用「戴」
   rule: one-off
+- key: AbnormalityGuides.json|/dataList/30/storyList/2/story
+  raw: raw-20261231
+  kr_sha: 462c4d2350237dd242bdee308e64c1bb11eaea571fe7056de035e3cb6563cf75
+  zh: |-
+    我……
+    我仍然對克羅默深感畏懼。
+    光是迎著她的臉我就面部抽搐，她的刀讓我不寒而慄。
+    她那雙充斥著瘋狂的眼睛讓我不斷回想起聖誕夜發生的慘劇，看到她詭異的笑容我還是會瑟瑟發抖。
+    但……
+    但我不會再害怕了。
+    現在就算聽到那口哨聲，我也能挺身面對了。
+    因為她幹的那些勾當實在太過醜惡，我也沒有臉去面對被她殺死的罪人們。
+    我已經和那時候大不相同了。
+    我經歷了很多死亡，也親手了結了很多生命。
+    現在，我也能那樣瘋狂了。
+    所以，我一定……
+    我一定要用木樁狠狠洞穿她的胸膛，一遍又一遍地將她洞穿。
+    →這樣的心態很好，我很喜歡。
+    →儘管你願意直面戰鬥的心態令人敬佩，但這份紀錄是用於記載你觀察得出的客觀結果，而非個人主觀的決心表達。
+    →抱歉……我下次會改正的。
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；拿掉 KR 沒有的「若放那惡鬼安然離開」「自離開克羅默以後」，其餘照多數那版
+  rule: one-off
+- key: AbnormalityGuides.json|/dataList/70/storyList/2/story
+  raw: raw-20261231
+  kr_sha: 462c4d2350237dd242bdee308e64c1bb11eaea571fe7056de035e3cb6563cf75
+  zh: |-
+    我……
+    我仍然對克羅默深感畏懼。
+    光是迎著她的臉我就面部抽搐，她的刀讓我不寒而慄。
+    她那雙充斥著瘋狂的眼睛讓我不斷回想起聖誕夜發生的慘劇，看到她詭異的笑容我還是會瑟瑟發抖。
+    但……
+    但我不會再害怕了。
+    現在就算聽到那口哨聲，我也能挺身面對了。
+    因為她幹的那些勾當實在太過醜惡，我也沒有臉去面對被她殺死的罪人們。
+    我已經和那時候大不相同了。
+    我經歷了很多死亡，也親手了結了很多生命。
+    現在，我也能那樣瘋狂了。
+    所以，我一定……
+    我一定要用木樁狠狠洞穿她的胸膛，一遍又一遍地將她洞穿。
+    →這樣的心態很好，我很喜歡。
+    →儘管你願意直面戰鬥的心態令人敬佩，但這份紀錄是用於記載你觀察得出的客觀結果，而非個人主觀的決心表達。
+    →抱歉……我下次會改正的。
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；拿掉 KR 沒有的「若放那惡鬼安然離開」「自離開克羅默以後」，其餘照多數那版
+  rule: one-off
 - key: AbnormalityGuides_Mirror.json|/dataList/0/storyList/2/story
   raw: raw-20261231
   kr_sha: 462c4d2350237dd242bdee308e64c1bb11eaea571fe7056de035e3cb6563cf75
@@ -509,9 +553,9 @@
     她那雙充斥著瘋狂的眼睛讓我不斷回想起聖誕夜發生的慘劇，看到她詭異的笑容我還是會瑟瑟發抖。
     但……
     但我不會再害怕了。
-    我的意志現在能夠抵抗她的口哨聲了。
-    她的惡行太過骯髒，我絕不會再袖手旁觀；若放那惡鬼安然離開，我也無顏面對被她殺死的罪人們。
-    自離開克羅默以後，我已經改變了許多。
+    現在就算聽到那口哨聲，我也能挺身面對了。
+    因為她幹的那些勾當實在太過醜惡，我也沒有臉去面對被她殺死的罪人們。
+    我已經和那時候大不相同了。
     我經歷了很多死亡，也親手了結了很多生命。
     現在，我也能那樣瘋狂了。
     所以，我一定……
@@ -519,7 +563,7 @@
     →這樣的心態很好，我很喜歡。
     →儘管你願意直面戰鬥的心態令人敬佩，但這份紀錄是用於記載你觀察得出的客觀結果，而非個人主觀的決心表達。
     →抱歉……我下次會改正的。
-  reason: 規則建議：同一句統一譯法；少數那邊語句不通（「她的臉使我的恐懼令我顯於表面」）
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；拿掉 KR 沒有的「若放那惡鬼安然離開」「自離開克羅默以後」，其餘照多數那版
   rule: one-off
 - key: AbnormalityGuides.json|/dataList/60/storyList/2/story
   raw: raw-20261231
@@ -551,18 +595,44 @@
     哇啊，我可不願想像那畫面！
   reason: 規則建議：同一句統一譯法；少數那邊意思相反：「不是在說格雷格」寫成「你不算，我親愛的格雷格」
   rule: one-off
+- key: AbnormalityGuides.json|/dataList/30/storyList/1/story
+  raw: raw-20261231
+  kr_sha: 0bb3e42edf46f8e69a46665c6a4d0e85aac1b886efbdfbf2caeae03208517c38
+  zh: |-
+    那個混蛋終究還是開始殺我們的罪人了！
+    那個該死的傢伙把後排的各位全都殺光了……
+    她一直吹著那該死的口哨……也朝我走了過來……
+    我什麼都做不了……只要一聽到那個聲音，身體就會僵住……
+    我只能眼睜睜看著其他人倒在克羅默的刀下……
+    我恨不得馬上砸碎她的腦袋……但我完全無法動彈。
+    我到底該怎麼做才好……經理？
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；多數那版「理智告訴我我現在極想碾碎」是誤譯，KR 是「恨不得馬上」；照 KR 重寫
+  rule: one-off
+- key: AbnormalityGuides.json|/dataList/70/storyList/1/story
+  raw: raw-20261231
+  kr_sha: 0bb3e42edf46f8e69a46665c6a4d0e85aac1b886efbdfbf2caeae03208517c38
+  zh: |-
+    那個混蛋終究還是開始殺我們的罪人了！
+    那個該死的傢伙把後排的各位全都殺光了……
+    她一直吹著那該死的口哨……也朝我走了過來……
+    我什麼都做不了……只要一聽到那個聲音，身體就會僵住……
+    我只能眼睜睜看著其他人倒在克羅默的刀下……
+    我恨不得馬上砸碎她的腦袋……但我完全無法動彈。
+    我到底該怎麼做才好……經理？
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；多數那版「理智告訴我我現在極想碾碎」是誤譯，KR 是「恨不得馬上」；照 KR 重寫
+  rule: one-off
 - key: AbnormalityGuides_Mirror.json|/dataList/0/storyList/1/story
   raw: raw-20261231
   kr_sha: 0bb3e42edf46f8e69a46665c6a4d0e85aac1b886efbdfbf2caeae03208517c38
   zh: |-
-    那個混蛋，她殺了我們的罪人們！
-    她已經殺穿了後排……
-    現在她又吹著那可惡的口哨……向我走來……
-    我什麼都做不了……那聲音讓我直僵在原地……
-    我只能眼睜睜看著克羅默屠殺其他夥伴……
-    理智告訴我我現在極想碾碎她的頭顱……但我的身體完全無法動彈。
-    我到底該怎麼做……你能告訴我嗎，經理？
-  reason: 規則建議：同一句統一譯法；兩種意思相同，採多數
+    那個混蛋終究還是開始殺我們的罪人了！
+    那個該死的傢伙把後排的各位全都殺光了……
+    她一直吹著那該死的口哨……也朝我走了過來……
+    我什麼都做不了……只要一聽到那個聲音，身體就會僵住……
+    我只能眼睜睜看著其他人倒在克羅默的刀下……
+    我恨不得馬上砸碎她的腦袋……但我完全無法動彈。
+    我到底該怎麼做才好……經理？
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；多數那版「理智告訴我我現在極想碾碎」是誤譯，KR 是「恨不得馬上」；照 KR 重寫
   rule: one-off
 - key: Skills_Enemy-a1c7p1.json|/dataList/16/levelList/0/desc
   raw: raw-20261231
@@ -607,8 +677,20 @@
 - key: Skills_Abnormality-a1c971.json|/dataList/24/levelList/0/coinlist/0/coindescs/3/desc
   raw: raw-20261231
   kr_sha: 723142be1d6eda8fe91f1482c03dd31d0569f84b3b79da4cb1e1cec98c2b3322
-  zh: '[CriticalOnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 減少2回'
-  reason: 規則建議：同一句統一譯法；意思相同，採多數
+  zh: '[CriticalOnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回'
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；補上漏掉的「回數」
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/5/levelList/0/coinlist/3/coindescs/3/desc
+  raw: raw-20261231
+  kr_sha: 723142be1d6eda8fe91f1482c03dd31d0569f84b3b79da4cb1e1cec98c2b3322
+  zh: '[CriticalOnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回'
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；補上漏掉的「回數」
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/6/levelList/0/coinlist/4/coindescs/3/desc
+  raw: raw-20261231
+  kr_sha: 723142be1d6eda8fe91f1482c03dd31d0569f84b3b79da4cb1e1cec98c2b3322
+  zh: '[CriticalOnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回'
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；補上漏掉的「回數」
   rule: one-off
 - key: DungeonNode1-2.json|/dataList/0/stageList/24/desc
   raw: raw-20261231
@@ -1008,17 +1090,29 @@
     ……就連這個動作都慢吞吞的，但罪人們似乎早已習慣，沒有一個人抱怨，靜靜地等候著，最後目送那人離去。
   reason: 規則建議：同一句統一譯法；另一種把「何必做到那樣」寫成「沒什麼好緊張的」
   rule: one-off
+- key: ActionEvents.json|/dataList/36/desc
+  raw: raw-20261231
+  kr_sha: 6e4362b68fdd3b78d3d78778dd90569c7bfb2f337b1278ae918ff4bcf9f55847
+  zh: |-
+    幾個人擋住了前進的路線。
+    他們坐在桌前，互相大聲爭吵著。
+    「看看這豐沛的肉汁！順著往下流，把肉的紋理襯托得更加分明……這才叫炸雞啊！」
+    「錯了。這種找不到一絲油膩的清爽滋味，這才是真正的炸雞。」
+    兩人同時看向這邊，開口問道。
+    「那邊的你！說說看，哪一種比較好吃！」
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR 是「육즙」肉汁、「이게 참 치킨이지」這才是真正的炸雞；原譯照 EN 寫成「多肉的一塊」「雞肉存在的意義」
+  rule: one-off
 - key: ActionEvents_Mirror4.json|/dataList/0/desc
   raw: raw-20261231
   kr_sha: 6e4362b68fdd3b78d3d78778dd90569c7bfb2f337b1278ae918ff4bcf9f55847
   zh: |-
     幾個人擋住了前進的路線。
     他們坐在桌前，互相大聲爭吵著。
-    「看這多肉的一塊！豐富的汁水正在順著那些甘美肉質的纖維流淌……這就是雞肉存在的意義！」
-    「大錯特錯。這一塊有著純淨的口味，沒有一點油脂會玷汙你的舌尖。這才是真正的好貨。」
-    兩個人同時轉身看了過來。
-    「嘿，那邊的！告訴我們哪個更好！」
-  reason: 規則建議：同一句統一譯法；另一種「看向了過來」不通
+    「看看這豐沛的肉汁！順著往下流，把肉的紋理襯托得更加分明……這才叫炸雞啊！」
+    「錯了。這種找不到一絲油膩的清爽滋味，這才是真正的炸雞。」
+    兩人同時看向這邊，開口問道。
+    「那邊的你！說說看，哪一種比較好吃！」
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR 是「육즙」肉汁、「이게 참 치킨이지」這才是真正的炸雞；原譯照 EN 寫成「多肉的一塊」「雞肉存在的意義」
   rule: one-off
 - key: Passives_Abnormality-a1c8p3.json|/dataList/5/desc
   raw: raw-20261231
@@ -1094,6 +1188,21 @@
     [WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力+1
   reason: 規則建議：同一句統一譯法；有外層括號，算式的範圍才清楚
   rule: one-off
+- key: AbEvents_Mirror4.json|/dataList/6/failureDesc/0
+  raw: raw-20261231
+  kr_sha: b68337532ad835ae13688219d4f5d950cb09d0aae7a9953c8862e935ab5685eb
+  zh: |-
+    「說的不錯。」
+
+    兩人微微點頭。
+
+    「不過，你看起來可沒有足以說出這種豁達話語的能力啊。」
+
+    兩人只是尷尬地笑了笑，背過身去走遠了。
+
+    被留下的罪人{0}似乎有些受傷，微微垂下頭。
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR 是「看起來沒有能說出那種話的能力」，原譯「還沒達到…境界」不準
+  rule: one-off
 - key: AbEvents_Ycgd.json|/dataList/5/failureDesc/0
   raw: raw-20261231
   kr_sha: b68337532ad835ae13688219d4f5d950cb09d0aae7a9953c8862e935ab5685eb
@@ -1102,12 +1211,12 @@
 
     兩人微微點頭。
 
-    「但是，你似乎還沒達到能說出如此豁達之辭的境界。」
+    「不過，你看起來可沒有足以說出這種豁達話語的能力啊。」
 
     兩人只是尷尬地笑了笑，背過身去走遠了。
 
     被留下的罪人{0}似乎有些受傷，微微垂下頭。
-  reason: 規則建議：同一句統一譯法；意思相同，語句較順
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR 是「看起來沒有能說出那種話的能力」，原譯「還沒達到…境界」不準
   rule: one-off
 - key: Skills_Abnormality_Refraction2_bokgak.json|/dataList/36/levelList/0/desc
   raw: raw-20261231
@@ -1464,14 +1573,14 @@
 - key: Passives_Abnormality-a1c9p1.json|/dataList/14/desc
   raw: raw-20261231
   kr_sha: 3330fad8e2f9b16f23af6ceac6292ad565c96aa3e6ed886b7ebb5eb743f24143
-  zh: 攻擊技能結束時，對各個攻擊對象造成(造成暴擊的斬擊硬幣數量×10)的斬擊傷害 (此被動造成的傷害無法使目標陷入混亂)
-  reason: 規則建議：同一句統一譯法；KR 是「攻擊技能結束時」
+  zh: 攻擊技能結束時，對各個攻擊對象造成(造成暴擊的斬擊硬幣數量×10)點斬擊傷害(此被動造成的傷害無法使目標陷入混亂)
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；補上漏掉的「點」；開頭照 KR 寫「攻擊技能結束時」
   rule: one-off
 - key: Passives_Abnormality-a1c9p3.json|/dataList/62/desc
   raw: raw-20261231
   kr_sha: 3330fad8e2f9b16f23af6ceac6292ad565c96aa3e6ed886b7ebb5eb743f24143
-  zh: 攻擊技能結束時，對各個攻擊對象造成(造成暴擊的斬擊硬幣數量×10)的斬擊傷害 (此被動造成的傷害無法使目標陷入混亂)
-  reason: 規則建議：同一句統一譯法；另一種漏了「斬擊」硬幣的限定，也把「各個對象」寫成「所有目標」；開頭改「攻擊技能結束時」（KR 공격 스킬 종료시）
+  zh: 攻擊技能結束時，對各個攻擊對象造成(造成暴擊的斬擊硬幣數量×10)點斬擊傷害(此被動造成的傷害無法使目標陷入混亂)
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；補上漏掉的「點」；開頭照 KR 寫「攻擊技能結束時」
   rule: one-off
 - key: EGOgift_StoryDungeon-tkt.json|/dataList/9/simpleDesc/1/simpleDesc
   raw: raw-20261231
@@ -1878,18 +1987,44 @@
     我感覺它看起來並沒有很強。嗯，我想如果真的戰鬥過之後應該能更了解吧。
   reason: 規則建議：同一句統一譯法；少數那邊譯錯三處（偷看、長槳、膠帶）
   rule: one-off
+- key: AbnormalityGuides.json|/dataList/30/storyList/0/story
+  raw: raw-20261231
+  kr_sha: 4df73f85a1b33ba33c1ae8b874b2fcd9baa137bffbc5b94d3692a5a44e24f7ad
+  zh: |-
+    我真的不太想寫這種東西……
+    但如果非寫不可的話……我會寫的。
+    我沒有和克羅默交過手，也不太清楚N公司是怎麼戰鬥的……但她好像練過劍術，因為她總是隨身帶著一把劍。
+    她的樣貌……和那時候相比沒有太大的變化，只是又長高了一點……
+    還有，那令人頭暈目眩的笑聲……
+    嗚，我可以只寫到這裡嗎？
+    →這段紀錄沒什麼用處。
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；多數那版「發聾振聵的笑聲」用錯成語，「持續轟鳴、令人顛倒錯亂」是 KR 沒有的；照 KR 重寫
+  rule: one-off
+- key: AbnormalityGuides.json|/dataList/70/storyList/0/story
+  raw: raw-20261231
+  kr_sha: 4df73f85a1b33ba33c1ae8b874b2fcd9baa137bffbc5b94d3692a5a44e24f7ad
+  zh: |-
+    我真的不太想寫這種東西……
+    但如果非寫不可的話……我會寫的。
+    我沒有和克羅默交過手，也不太清楚N公司是怎麼戰鬥的……但她好像練過劍術，因為她總是隨身帶著一把劍。
+    她的樣貌……和那時候相比沒有太大的變化，只是又長高了一點……
+    還有，那令人頭暈目眩的笑聲……
+    嗚，我可以只寫到這裡嗎？
+    →這段紀錄沒什麼用處。
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；多數那版「發聾振聵的笑聲」用錯成語，「持續轟鳴、令人顛倒錯亂」是 KR 沒有的；照 KR 重寫
+  rule: one-off
 - key: AbnormalityGuides_Mirror.json|/dataList/0/storyList/0/story
   raw: raw-20261231
   kr_sha: 4df73f85a1b33ba33c1ae8b874b2fcd9baa137bffbc5b94d3692a5a44e24f7ad
   zh: |-
-    我真的不喜歡寫這些紀錄……
-    但如果這是要求的話……我會寫的。
-    我此前從未與克羅默交過手，也沒見過N公司士兵戰鬥的樣子……不過據我所知，她總是隨身帶著一把劍，大概會點劍術。
-    至於她的樣貌……和我印象中沒太大區別，只是現在更高了些……
-    還有她那發聾振聵的笑聲，持續轟鳴、令人顛倒錯亂……
-    嗚，我能先到此為止嗎？
+    我真的不太想寫這種東西……
+    但如果非寫不可的話……我會寫的。
+    我沒有和克羅默交過手，也不太清楚N公司是怎麼戰鬥的……但她好像練過劍術，因為她總是隨身帶著一把劍。
+    她的樣貌……和那時候相比沒有太大的變化，只是又長高了一點……
+    還有，那令人頭暈目眩的笑聲……
+    嗚，我可以只寫到這裡嗎？
     →這段紀錄沒什麼用處。
-  reason: 規則建議：同一句統一譯法；意思相同，採多數
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；多數那版「發聾振聵的笑聲」用錯成語，「持續轟鳴、令人顛倒錯亂」是 KR 沒有的；照 KR 重寫
   rule: one-off
 - key: Skills_Abnormality-BossRaid.json|/dataList/31/levelList/0/coinlist/2/coindescs/2/desc
   raw: raw-20261231
@@ -3227,23 +3362,35 @@
   zh: 第2賽季 追憶期間內，以巡迴數5以上，總計回合數200以下通關2號線時獲得
   reason: 規則建議：同一句統一譯法；採多數；只差語序與用字（「總計回合數200以下」「不少於…不多於」），取多數的簡潔寫法
   rule: one-off
-- key: Skills_Abnormality-BossRaid.json|/dataList/40/levelList/0/coinlist/2/coindescs/1/desc
+- key: Skills_Enemy-a1c8p1.json|/dataList/38/levelList/0/coinlist/2/coindescs/0/desc
   raw: raw-20261231
   kr_sha: 4810f61f7d691c8b34bedd5348a47524bbe4032b191fcd3b87e6183fb4a19236
-  zh: 若目標自身帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+20%)
-  reason: 規則建議：同一句統一譯法；採多數；兩種措辭相同意思，少數少了「若」「自身帶有的」及「造成的」，採多數
+  zh: 目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+20%)
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；「若目標帶有的…每有1點」語句不通，詞彙表寫「造成的傷害」
   rule: one-off
-- key: Skills_Abnormality-cultivation-re.json|/dataList/11/levelList/0/coinlist/2/coindescs/0/desc
+- key: Skills_Enemy-a1c8p1.json|/dataList/42/levelList/0/coinlist/2/coindescs/0/desc
   raw: raw-20261231
   kr_sha: 4810f61f7d691c8b34bedd5348a47524bbe4032b191fcd3b87e6183fb4a19236
-  zh: 若目標自身帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+20%)
-  reason: 規則建議：同一句統一譯法；採多數；兩種措辭相同意思，少數少了「若」「自身帶有的」及「造成的」，採多數
+  zh: 目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+20%)
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；「若目標帶有的…每有1點」語句不通，詞彙表寫「造成的傷害」
   rule: one-off
-- key: Skills_Abnormality-cultivation.json|/dataList/11/levelList/0/coinlist/2/coindescs/0/desc
+- key: Skills_Enemy-a1c8p1.json|/dataList/46/levelList/0/coinlist/1/coindescs/1/desc
   raw: raw-20261231
   kr_sha: 4810f61f7d691c8b34bedd5348a47524bbe4032b191fcd3b87e6183fb4a19236
-  zh: 若目標自身帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成傷害+1%(最多+20%)
-  reason: 規則建議：同一句統一譯法；採多數；兩種措辭相同意思，少數少了「若」「自身帶有的」及「造成的」，採多數
+  zh: 目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+20%)
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；「若目標帶有的…每有1點」語句不通，詞彙表寫「造成的傷害」
+  rule: one-off
+- key: Skills_Enemy-a1c8p1.json|/dataList/47/levelList/0/coinlist/1/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: a5130087968b59d320bf868ced6c3f7d95f6003a634e85ee12fe4f7d305accd7
+  zh: 目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+2%(最多+50%)
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；「若目標帶有的…每有1點」語句不通，詞彙表寫「造成的傷害」
+  rule: one-off
+- key: Skills_Enemy-a1c8p1.json|/dataList/52/levelList/0/coinlist/2/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: 4810f61f7d691c8b34bedd5348a47524bbe4032b191fcd3b87e6183fb4a19236
+  zh: 目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+20%)
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；「若目標帶有的…每有1點」語句不通，詞彙表寫「造成的傷害」
   rule: one-off
 - key: Skills_personality-05.json|/dataList/14/levelList/0/coinlist/1/coindescs/0/desc
   raw: raw-20261231
@@ -3539,11 +3686,23 @@
   zh: 增加3級 [Burst] 強度並施加3回 [Burst]
   reason: 規則建議：同一句統一譯法；採多數；[ID] 在句尾，不加尾端空格；多數如此
   rule: one-off
-- key: Skills_Abnormality.json|/dataList/131/levelList/0/desc
+- key: Skills_Abnormality_Mirror7-extreme.json|/dataList/24/levelList/0/desc
   raw: raw-20261231
   kr_sha: 6e557eb0ebe71c11611b25262570a6e827a62bf1700db91c9ed20745ad60b5e0
-  zh: '[OnSucceedEvade] 使目標理智值-15點'
-  reason: 規則建議：同一句統一譯法；採多數
+  zh: '[OnSucceedEvade] 使目標失去15點理智值'
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；全庫寫「失去N點理智值」（約 390 句），只有這幾句寫「理智值-15點」
+  rule: one-off
+- key: Skills_Abnormality_Mirror7-extreme.json|/dataList/27/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 6e557eb0ebe71c11611b25262570a6e827a62bf1700db91c9ed20745ad60b5e0
+  zh: '[OnSucceedEvade] 使目標失去15點理智值'
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；全庫寫「失去N點理智值」（約 390 句），只有這幾句寫「理智值-15點」
+  rule: one-off
+- key: Skills_Abnormality_Mirror7-extreme.json|/dataList/30/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 6e557eb0ebe71c11611b25262570a6e827a62bf1700db91c9ed20745ad60b5e0
+  zh: '[OnSucceedEvade] 使目標失去15點理智值'
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；全庫寫「失去N點理智值」（約 390 句），只有這幾句寫「理智值-15點」
   rule: one-off
 - key: Skills_Abnormality.json|/dataList/205/levelList/0/coinlist/1/coindescs/0/desc
   raw: raw-20261231
@@ -3704,8 +3863,44 @@
 - key: Egos.json|/dataList/92/name
   raw: raw-20261231
   kr_sha: 505ed8f1ac1409330cd97b636888a588f153a798ceb3d8eb0e1499accbab4af5
-  zh: 蝍蛆煞
-  reason: 規則建議：同一句統一譯法；採多數；KR『즉저살 [蝍蛆殺]』，6 筆寫「蝍蛆煞」，E.G.O 名稱 Egos.json 誤作「蜈蚣煞」（蝍蛆即蜈蚣的古稱，但名稱應與技能一致）
+  zh: 蝍蛆殺
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR 與 JP 的漢字都是「蝍蛆殺」，原譯寫「煞」；E.G.O 名稱與技能一致
+  rule: one-off
+- key: Skills_Ego_Personality-08.json|/dataList/8/levelList/0/name
+  raw: raw-20261231
+  kr_sha: 505ed8f1ac1409330cd97b636888a588f153a798ceb3d8eb0e1499accbab4af5
+  zh: 蝍蛆殺
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR 與 JP 的漢字都是「蝍蛆殺」，原譯寫「煞」；E.G.O 名稱與技能一致
+  rule: one-off
+- key: Skills_Ego_Personality-08.json|/dataList/8/levelList/1/name
+  raw: raw-20261231
+  kr_sha: 505ed8f1ac1409330cd97b636888a588f153a798ceb3d8eb0e1499accbab4af5
+  zh: 蝍蛆殺
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR 與 JP 的漢字都是「蝍蛆殺」，原譯寫「煞」；E.G.O 名稱與技能一致
+  rule: one-off
+- key: Skills_Ego_Personality-08.json|/dataList/8/levelList/2/name
+  raw: raw-20261231
+  kr_sha: 505ed8f1ac1409330cd97b636888a588f153a798ceb3d8eb0e1499accbab4af5
+  zh: 蝍蛆殺
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR 與 JP 的漢字都是「蝍蛆殺」，原譯寫「煞」；E.G.O 名稱與技能一致
+  rule: one-off
+- key: Skills_Ego_Personality-08.json|/dataList/9/levelList/0/name
+  raw: raw-20261231
+  kr_sha: 505ed8f1ac1409330cd97b636888a588f153a798ceb3d8eb0e1499accbab4af5
+  zh: 蝍蛆殺
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR 與 JP 的漢字都是「蝍蛆殺」，原譯寫「煞」；E.G.O 名稱與技能一致
+  rule: one-off
+- key: Skills_Ego_Personality-08.json|/dataList/9/levelList/1/name
+  raw: raw-20261231
+  kr_sha: 505ed8f1ac1409330cd97b636888a588f153a798ceb3d8eb0e1499accbab4af5
+  zh: 蝍蛆殺
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR 與 JP 的漢字都是「蝍蛆殺」，原譯寫「煞」；E.G.O 名稱與技能一致
+  rule: one-off
+- key: Skills_Ego_Personality-08.json|/dataList/9/levelList/2/name
+  raw: raw-20261231
+  kr_sha: 505ed8f1ac1409330cd97b636888a588f153a798ceb3d8eb0e1499accbab4af5
+  zh: 蝍蛆殺
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR 與 JP 的漢字都是「蝍蛆殺」，原譯寫「煞」；E.G.O 名稱與技能一致
   rule: one-off
 - key: StoryData/P11008.json|/dataList/50/teller
   raw: raw-20261231
@@ -4088,20 +4283,38 @@
 - key: Skills_Abnormality-cultivation-re.json|/dataList/12/levelList/0/coinlist/0/coindescs/0/desc
   raw: raw-20261231
   kr_sha: d3137f28ae0cdb03df240cbc257c0fca7062ac9a0d5ae3655754189622321620
-  zh: 若目標帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，則使本硬幣造成傷害+1%(最多+100%)
-  reason: 規則建議：同一句統一譯法；只差「使」前有無「則」，採多數
+  zh: 目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+100%)
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；「若目標帶有的…每有1點」語句不通，詞彙表寫「造成的傷害」
   rule: one-off
 - key: Skills_Abnormality-cultivation-re.json|/dataList/15/levelList/0/coinlist/0/coindescs/1/desc
   raw: raw-20261231
   kr_sha: d3137f28ae0cdb03df240cbc257c0fca7062ac9a0d5ae3655754189622321620
-  zh: 若目標帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，則使本硬幣造成傷害+1%(最多+100%)
-  reason: 規則建議：同一句統一譯法；只差「使」前有無「則」，採多數
+  zh: 目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+100%)
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；「若目標帶有的…每有1點」語句不通，詞彙表寫「造成的傷害」
   rule: one-off
 - key: Skills_Abnormality-cultivation.json|/dataList/12/levelList/0/coinlist/0/coindescs/0/desc
   raw: raw-20261231
   kr_sha: d3137f28ae0cdb03df240cbc257c0fca7062ac9a0d5ae3655754189622321620
-  zh: 若目標帶有的 [Laceration] 強度與 [Laceration] 回數之和每有1點，則使本硬幣造成傷害+1%(最多+100%)
-  reason: 規則建議：同一句統一譯法；只差「使」前有無「則」，採多數
+  zh: 目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+100%)
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；「若目標帶有的…每有1點」語句不通，詞彙表寫「造成的傷害」
+  rule: one-off
+- key: Skills_Abnormality-cultivation.json|/dataList/15/levelList/0/coinlist/0/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: d3137f28ae0cdb03df240cbc257c0fca7062ac9a0d5ae3655754189622321620
+  zh: 目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+100%)
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；「若目標帶有的…每有1點」語句不通，詞彙表寫「造成的傷害」
+  rule: one-off
+- key: Skills_Abnormality-cultivation.json|/dataList/18/levelList/0/coinlist/0/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: d3137f28ae0cdb03df240cbc257c0fca7062ac9a0d5ae3655754189622321620
+  zh: 目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+100%)
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；「若目標帶有的…每有1點」語句不通，詞彙表寫「造成的傷害」
+  rule: one-off
+- key: Skills_Enemy-a1c8p1.json|/dataList/54/levelList/0/coinlist/0/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: d3137f28ae0cdb03df240cbc257c0fca7062ac9a0d5ae3655754189622321620
+  zh: 目標的 [Laceration] 強度與 [Laceration] 回數之和每有1點，使本硬幣造成的傷害+1%(最多+100%)
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；「若目標帶有的…每有1點」語句不通，詞彙表寫「造成的傷害」
   rule: one-off
 - key: StoryData/S806B.json|/dataList/195/content
   raw: raw-20261231
@@ -4586,11 +4799,11 @@
   zh: 黑色帳簿 選項 - 拯救平民。
   reason: 規則建議：同一句統一譯法；KR「검은 장부 선택지」詞間有空格，譯文照 KR 空一格
   rule: one-off
-- key: Skills_Abnormality_Refraction.json|/dataList/0/levelList/0/desc
+- key: Skills_Abnormality_Mirror7-extreme.json|/dataList/31/levelList/0/desc
   raw: raw-20261231
   kr_sha: b52e0fa4ffee3c258f8ea427fc7c410c96e8da41b9bac3c3de0855e493b60c74
-  zh: '[WhenUse] 使目標理智值-15點'
-  reason: 規則建議：同一句統一譯法；與另外三處同句的寫法一致
+  zh: '[WhenUse] 使目標失去15點理智值'
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；全庫寫「失去N點理智值」（約 390 句），只有這幾句寫「理智值-15點」
   rule: one-off
 - key: BattleKeywords_Mirror3.json|/dataList/34/desc
   raw: raw-20261231
@@ -4625,14 +4838,26 @@
 - key: Skills_personality-02.json|/dataList/40/levelList/0/name
   raw: raw-20261231
   kr_sha: 98c493ba540e828fff2c8405edea5c101f3911cdc3c55d22d31b6a95b6076837
-  zh: 因指令恩賜所織之布
-  reason: 規則建議：同一句統一譯法；另一種漏了「賜予」
+  zh: 指令所賜、以指令織成之布
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR『지령이 하사한 지령으로 만들어진 천』是「由指令所賜、用指令織成」，原譯只寫了一半
   rule: one-off
 - key: Skills_personality-02.json|/dataList/40/levelList/1/name
   raw: raw-20261231
   kr_sha: 98c493ba540e828fff2c8405edea5c101f3911cdc3c55d22d31b6a95b6076837
-  zh: 因指令恩賜所織之布
-  reason: 規則建議：同一句統一譯法；另一種漏了「賜予」
+  zh: 指令所賜、以指令織成之布
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR『지령이 하사한 지령으로 만들어진 천』是「由指令所賜、用指令織成」，原譯只寫了一半
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/43/levelList/0/name
+  raw: raw-20261231
+  kr_sha: 98c493ba540e828fff2c8405edea5c101f3911cdc3c55d22d31b6a95b6076837
+  zh: 指令所賜、以指令織成之布
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR『지령이 하사한 지령으로 만들어진 천』是「由指令所賜、用指令織成」，原譯只寫了一半
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/43/levelList/1/name
+  raw: raw-20261231
+  kr_sha: 98c493ba540e828fff2c8405edea5c101f3911cdc3c55d22d31b6a95b6076837
+  zh: 指令所賜、以指令織成之布
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；KR『지령이 하사한 지령으로 만들어진 천』是「由指令所賜、用指令織成」，原譯只寫了一半
   rule: one-off
 - key: BattleKeywords_Mirror3.json|/dataList/28/desc
   raw: raw-20261231
