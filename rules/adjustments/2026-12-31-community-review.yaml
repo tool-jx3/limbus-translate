@@ -13,7 +13,7 @@
 - key: StoryData/S951B.json|/dataList/58/content
   raw: raw-20261231
   kr_sha: b3d8ac62d2dc9a4684a2ec789e72cd8bdf1a672a05b2babb8c6cd19c9bead8ca
-  zh: 我只有痛苦。除此之外……
+  zh: 我唯有痛苦。除此之外……
   reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「그 외에는」是「除此之外」，譯文寫成「而我……」
   rule: one-off
 - key: StoryData/S912B.json|/dataList/145/content
