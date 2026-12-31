@@ -131,7 +131,7 @@
     {
       "id": 132505,
       "name": "抹殺態勢",
-      "desc": "當韋斯帕進入戰場時：\n- 若自身的 [UnlockBuff_Base] 低於2階段，則使自身獲得 [UnlockBuff_3] 後，將自身的理智值恢復至45點並解除自身的混亂\n- 使自身獲得1層 [Blandishment_Shin_Enemy]，並且使自身獲得等於自身體力上限50%的護盾值(該護盾將維持至戰鬥結束或遭到消除殆盡為止)\n- 被動技能「解放[TabExplain]」將不再消耗自身帶有的 [PressureOfPrescript]\n- 將 [PressureOfPrescript] 強化至 [PressureOfPrescript_2nd] 並將效果層數增加到最大值\n- 回合開始時，使自身獲得1層 [PressureOfPrescript_2nd]\n- 本場戰鬥自身理智值不會再降低至0以下\n\n自身的體力值降低至20%或以下時，使自身獲得最大層數的 [PressureOfPrescript_2nd]",
+      "desc": "當韋斯帕進入戰場時：\n- 於特定回合登場時，若自身的 [UnlockBuff_Base] 低於2階段，則使自身獲得 [UnlockBuff_3] 後，將自身的理智值恢復至45點並解除自身的混亂\n- 使自身獲得1層 [Blandishment_Shin_Enemy]，並且使自身獲得等於自身體力上限50%的護盾值(該護盾將維持至戰鬥結束或遭到消除殆盡為止)\n- 被動技能「解放[TabExplain]」將不再消耗自身帶有的 [PressureOfPrescript]\n- 將 [PressureOfPrescript] 強化至 [PressureOfPrescript_2nd] 並將效果層數增加到最大值\n- 回合開始時，使自身獲得1層 [PressureOfPrescript_2nd]\n- 本場戰鬥自身理智值不會再降低至0以下\n\n自身的體力值降低至20%或以下時，使自身獲得最大層數的 [PressureOfPrescript_2nd]",
       "summary": "",
       "undefined": "-",
       "flavor": "「危、危險的人……可能無法完成指令也、也說不定。」"

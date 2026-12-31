@@ -45,7 +45,7 @@
     {
       "id": 133109,
       "name": "跑來跑去的觀眾請坐下好好欣賞吧",
-      "desc": "回合結束時，對速度值最高的罪人與支援單位施加 [RedemptionTheRings]"
+      "desc": "回合結束時，下回合對速度值最高的罪人與支援單位施加 [RedemptionTheRings]"
     },
     {
       "id": 133201,
@@ -154,7 +154,7 @@
     {
       "id": 132803,
       "name": "誇一句綺羅就飛上天",
-      "desc": "拚點勝利時，使自身獲得1層 [GotACompliment]\n\n技能命中時，使自身獲得1層 [GotACompliment] (每個技能最多1次，被破壞的硬幣不會觸發該效果)\n\n本回合中第一個使用的技能拚點勝利時，則額外獲得1層，則額外獲得1層 [GotACompliment] 且該技能的硬幣威力+1",
+      "desc": "拚點勝利時，使自身獲得1層 [GotACompliment]\n\n技能命中時，使自身獲得1層 [GotACompliment] (每個技能最多1次，被破壞的硬幣不會觸發該效果)\n\n本回合中第一個使用的技能拚點勝利時，則額外獲得1層 [GotACompliment] 且該技能的硬幣威力+1",
       "summary": "",
       "undefined": "-"
     },

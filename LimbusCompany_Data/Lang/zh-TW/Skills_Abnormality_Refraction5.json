@@ -132,7 +132,7 @@
         {
           "level": 1,
           "name": "指定目標射擊",
-          "desc": "指定帶有 [FellBulletMark] 的目標\n自身每帶有5級 [Breath] 強度，則使本技能的硬幣威力+1(最多+2)\n自身每帶有3回 [Breath]，則使本技能的基礎威力+1(最多+3)\n[WhenUse] 若目標未帶有 [FellBulletMark]，則對自身施加1層 [Paralysis] 與3層 [Vulnerable]\n[EndSkill] 若擊殺目標，則使自身增加10級 [Breath] 強度並使全體敵方單位失去15點理智值",
+          "desc": "指定帶有 [FellBulletMark] 的目標\n自身每帶有5級 [Breath] 強度，則使本技能的硬幣威力+1(最多+2)\n自身每帶有3回 [Breath]，則使本技能的基礎威力+1(最多+3)\n[WhenUse] 若主要目標未帶有 [FellBulletMark]，則對自身施加1層 [Paralysis] 與3層 [Vulnerable]\n[EndSkill] 若擊殺目標，則使自身增加10級 [Breath] 強度並使全體敵方單位失去15點理智值",
           "coinlist": [
             {
               "coindescs": [

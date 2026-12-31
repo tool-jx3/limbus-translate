@@ -431,7 +431,7 @@
         {
           "level": 1,
           "name": "毋須插手",
-          "desc": "[WhenUse] 若目標的 [Burst] 回數不低於4，則使本技能的硬幣威力+1(最多+3)\n[WinDuel] 使目標增加2回 [Burst]",
+          "desc": "[WhenUse] 目標每帶有4級 [Burst] 強度，則使本技能的硬幣威力+1(最多+3)\n[WinDuel] 使目標增加2回 [Burst]",
           "coinlist": [
             {
               "coindescs": [
@@ -733,7 +733,7 @@
         {
           "level": 1,
           "name": "雷霆萬鈞 - 波",
-          "desc": "優先指定帶有咒殺種類最多的目標\n[WhenUse] 目標每帶有2級 [Burst] 強度，則使本技能的硬幣威力+1(最多+4)",
+          "desc": "優先指定帶有咒殺種類最多的目標\n[WhenUse] 主要目標每帶有2級 [Burst] 強度，則使本技能的硬幣威力+1(最多+4)",
           "coinlist": [
             {
               "coindescs": [
@@ -1176,7 +1176,7 @@
         {
           "level": 1,
           "name": "符靈術 - 咒殺人偶",
-          "desc": "[WhenUse] 若目標的 [Burst] 強度不低於4級，則使本技能的最終威力+1(最多+4)",
+          "desc": "[WhenUse] 目標每帶有4級 [Burst] 強度，則使本技能的最終威力+1(最多+4)",
           "coinlist": [
             {
               "coindescs": [

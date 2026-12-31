@@ -324,7 +324,7 @@
                   "desc": "[OnStartCoin] 使自身本體失去現存體力值30%的體力(該效果無法使自身陷入混亂；無條件捨去)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加5級 [Laceration] 強度"
+                  "desc": "[OnSucceedAttack] 使自身增加5級 [Laceration] 強度"
                 },
                 {
                   "desc": "[OnSucceedAttack] 下回合對目標施加2層 [Desire]"

@@ -1804,7 +1804,7 @@
         {
           "level": 3,
           "name": "劍之所向",
-          "desc": "若目標的 [Combustion] 強度不低於6級，則使本技能的硬幣威力+1\n目標每帶有6級 [Combustion] 強度，使本技能造成的傷害+10%(最多+30%)\n[EndSkill] 使理智值最低的1名友方單位恢復10點理智值\n- 若擊殺目標，或目標的 [Combustion] 強度不低於10級，則額外使1名友方單位恢復理智值",
+          "desc": "若目標的 [Combustion] 強度不低於6級，則使本技能的硬幣威力+1\n目標每帶有6級 [Combustion] 強度，使本技能造成的傷害+10%(最多+30%)\n[EndSkill] 使除自身以外理智值最低的1名友方單位恢復10點理智值\n- 若擊殺目標，或目標的 [Combustion] 強度不低於10級，則額外使1名友方單位恢復理智值",
           "coinlist": [
             {
               "coindescs": [
@@ -1842,7 +1842,7 @@
         {
           "level": 4,
           "name": "劍之所向",
-          "desc": "目標<style=\"highlight\">每帶有</style>6級 [Combustion] 強度，使本技能的硬幣威力+1<style=\"highlight\">(最多+2)</style>\n目標每帶有6級 [Combustion] 強度，使本技能造成的傷害+10%(最多+30%)\n[EndSkill] 使理智值最低的1名友方單位恢復<style=\"highlight\">15</style>點理智值\n- 若擊殺目標，或目標的 [Combustion] 強度不低於10級，則額外使1名友方單位恢復理智值",
+          "desc": "目標<style=\"highlight\">每帶有</style>6級 [Combustion] 強度，使本技能的硬幣威力+1<style=\"highlight\">(最多+2)</style>\n目標每帶有6級 [Combustion] 強度，使本技能造成的傷害+10%(最多+30%)\n[EndSkill] 使除自身以外理智值最低的1名友方單位恢復<style=\"highlight\">15</style>點理智值\n- 若擊殺目標，或目標的 [Combustion] 強度不低於10級，則額外使1名友方單位恢復理智值",
           "coinlist": [
             {
               "coindescs": [
@@ -1954,7 +1954,7 @@
                   "desc": "[OnSucceedAttack] 使自身獲得1回 [Breath]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttackHead] 使目標增加1級 [Laceration] 強度</style>"
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttackHead] 使目標增加1回 [Laceration]</style>"
                 },
                 {
                   "desc": "<style=\"highlight\">[CriticalOnSucceedAttackHead] 使自身獲得1層 [BoseProjektil]</style>"
@@ -2384,7 +2384,7 @@
                   "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 若目標帶有咒殺，則對其施加1層 [ConcussionYisang]</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 若目標未帶有咒殺，則對其施加1層 [ConcussionYisang]</style>"
                 }
               ]
             }
@@ -2895,7 +2895,7 @@
         {
           "level": 3,
           "name": "Furioso-Replica",
-          "desc": "[WideAreaRampage]\n儀錶盤上僅可存在1個本技能\n若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能造成的傷害+10%\n本技能的硬幣威力不會改變；本技能的最終硬幣威力每增加1，則使本技能的最終威力+5(本技能不會受到 [Paralysis] 影響)\n若自身的 [Breath] 強度與目標的 [Sinking] 強度之和不低於6級，則使本技能的最終威力+1\n[StartBattle]\n- 使本技能的所有硬幣轉變為 [SuperCoin]\n- 令本技能命中時使目標增加1級 [Sinking] 強度或使自身增加1級 [Breath] 強度\n- 本回合自身不會獲得 [StackYisangSpecialSkill]\n[WhenUse]\n- 使本技能的拚點威力+3\n- 使自身增加3級 [Breath] 強度與3回 [Breath]\n[EndSkill]\n- 下回合使本技能命中的全體目標增加5級 [Combustion] 強度並對其施加3層 [Binding] 與3層 [Vulnerable]\n- 消耗所有 [StackYisangSpecialSkill]",
+          "desc": "[WideAreaRampage]\n儀錶盤上僅可存在1個本技能\n若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能造成的傷害+10%\n本技能的硬幣威力不會改變；本技能的最終硬幣威力每增加1，則使本技能的最終威力+5(本技能不會受到 [Paralysis] 影響)\n若自身的 [Breath] 強度與主要目標的 [Sinking] 強度之和不低於6級，則使本技能的最終威力+1\n[StartBattle]\n- 使本技能的所有硬幣轉變為 [SuperCoin]\n- 令本技能命中時使目標增加1級 [Sinking] 強度或使自身增加1級 [Breath] 強度\n- 本回合自身不會獲得 [StackYisangSpecialSkill]\n[WhenUse]\n- 使本技能的拚點威力+3\n- 使自身增加3級 [Breath] 強度與3回 [Breath]\n[EndSkill]\n- 下回合使本技能命中的全體目標增加5級 [Combustion] 強度並對其施加3層 [Binding] 與3層 [Vulnerable]\n- 消耗所有 [StackYisangSpecialSkill]",
           "coinlist": [
             {},
             {},
@@ -2920,7 +2920,7 @@
         {
           "level": 4,
           "name": "Furioso-Replica",
-          "desc": "[WideAreaRampage]\n儀錶盤上僅可存在1個本技能\n若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能造成的傷害+10%\n本技能的硬幣威力不會改變；本技能的最終硬幣威力每增加1，則使本技能的最終威力+5，<style=\"highlight\">造成的傷害+25%</style>(本技能不會受到 [Paralysis] 影響)\n自身的 [Breath] 強度與目標的 [Sinking] 強度之和<style=\"highlight\">每有6級，使本技能的最終威力+1(最多+2)</style>\n[StartBattle]\n- 使本技能的所有硬幣轉變為 [SuperCoin]\n- 令本技能命中時使目標增加1級 [Sinking] 強度或使自身增加1級 [Breath] 強度\n- 本回合自身不會獲得 [StackYisangSpecialSkill]\n[WhenUse]\n- 使本技能的拚點威力+3\n- 使自身增加3級 [Breath] 強度與3回 [Breath]\n[EndSkill]\n- 下回合使本技能命中的全體目標增加5級 [Combustion] 強度並對其施加3層 [Binding] 與3層 [Vulnerable]\n- 消耗所有 [StackYisangSpecialSkill]",
+          "desc": "[WideAreaRampage]\n儀錶盤上僅可存在1個本技能\n若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能造成的傷害+10%\n本技能的硬幣威力不會改變；本技能的最終硬幣威力每增加1，則使本技能的最終威力+5，<style=\"highlight\">造成的傷害+25%</style>(本技能不會受到 [Paralysis] 影響)\n自身的 [Breath] 強度與主要目標的 [Sinking] 強度之和<style=\"highlight\">每有6級，使本技能的最終威力+1(最多+2)</style>\n[StartBattle]\n- 使本技能的所有硬幣轉變為 [SuperCoin]\n- 令本技能命中時使目標增加1級 [Sinking] 強度或使自身增加1級 [Breath] 強度\n- 本回合自身不會獲得 [StackYisangSpecialSkill]\n[WhenUse]\n- 使本技能的拚點威力+3\n- 使自身增加3級 [Breath] 強度與3回 [Breath]\n[EndSkill]\n- 下回合使本技能命中的全體目標增加5級 [Combustion] 強度並對其施加3層 [Binding] 與3層 [Vulnerable]\n- 消耗所有 [StackYisangSpecialSkill]",
           "coinlist": [
             {},
             {},

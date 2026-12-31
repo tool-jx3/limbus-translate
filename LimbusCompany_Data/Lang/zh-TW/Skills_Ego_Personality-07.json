@@ -773,7 +773,7 @@
           "level": 4,
           "name": "移居申請",
           "abName": "Kqe-1j-23",
-          "desc": "[CantIdentify]\n優先指定體力值最高的單位\n<style=\"highlight\">目標每帶有6級 [Combustion] 強度，則使本技能的硬幣威力+1</style>\n[BeforeAttack] 若自身帶有的 [Charge] 回數少於10回，則扣除自身體力上限10%的體力，並使自身獲得10回 [Charge]\n(該效果不會使本單位陷入混亂或陣亡)\n[BeforeAttack] 使自身獲得(最高共鳴數+<style=\"highlight\">3</style>)回的 [Charge] (最多<style=\"highlight\">10回</style>)\n- 若嫉妒共鳴不低於5級，則直接獲得<style=\"highlight\">10回</style> [Charge]\n[BeforeAttack] 消耗自身帶有的所有 [Charge] 回數，每消耗1回 [Charge] ，則使本技能造成的傷害+3%(最多<style=\"highlight\">+60%</style>)",
+          "desc": "[CantIdentify]\n優先指定體力值最高的單位\n<style=\"highlight\">主要目標每帶有6級 [Combustion] 強度，則使本技能的硬幣威力+1(最多+3)</style>\n[BeforeAttack] 若自身帶有的 [Charge] 回數少於10回，則扣除自身體力上限10%的體力，並使自身獲得10回 [Charge]\n(該效果不會使本單位陷入混亂或陣亡)\n[BeforeAttack] 使自身獲得(最高共鳴數+<style=\"highlight\">3</style>)回的 [Charge] (最多<style=\"highlight\">10回</style>)\n- 若嫉妒共鳴不低於5級，則直接獲得<style=\"highlight\">10回</style> [Charge]\n[BeforeAttack] 消耗自身帶有的所有 [Charge] 回數，每消耗1回 [Charge] ，則使本技能造成的傷害+3%(最多<style=\"highlight\">+60%</style>)",
           "coinlist": [
             {
               "coindescs": [

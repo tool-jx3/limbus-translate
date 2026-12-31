@@ -8,7 +8,7 @@
     {
       "id": "OnWinDuelAsParryingCountMultiplyAndPlusPercentWithMax",
       "add": "拚點勝利時，根據拚點次數依比例增加\n<size=95%>(增加量的基礎值為{0}，首次拚點之後每次拚點增加{1}%，最多{2}%)</size>",
-      "min": "拚點勝利時，根據拚點次數依比例減少\n<size=95%>(增加量的基礎值為{0}，首次拚點之後每次拚點減少{1}%，最多{2}%)</size>"
+      "min": "拚點勝利時，根據拚點次數依比例減少\n<size=95%>(減少量的基礎值為{0}，從第2次拚點起每次拚點增加{1}%，最多{2}%)</size>"
     },
     {
       "id": "OnKillEnemyAsLevelRatioMultiply",

@@ -269,7 +269,7 @@
     {
       "key": "I990806",
       "displayName": "按鈕",
-      "statText": "在象徵界觸發「是這樣喔」的<color=#F8C200>額外攻擊</color>時，投射物+1\n\n在陰影界的戰鬥中擊殺敵方單位時，使被擊殺的友方單位<color=#00ff9c>恢復</color>15點<color=#00ff9c>體力</color>與10點理智值",
+      "statText": "在象徵界觸發「是這樣喔」的<color=#F8C200>額外攻擊</color>時，投射物+1\n\n在陰影界的戰鬥中擊殺敵方單位時，使擊殺敵方的該友方單位<color=#00ff9c>恢復</color>15點<color=#00ff9c>體力</color>與10點理智值",
       "description": "異鄉人打算殺了我喔。明明可以透過對話解決，卻還是要殺了我喔！"
     },
     {

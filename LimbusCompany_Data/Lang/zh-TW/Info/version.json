@@ -1,8 +1,8 @@
 {
   "raw_tag": "raw-20261231",
   "raw_token": "l20261231_y2ARPX1Ea7VxunTJnILX",
-  "rules_commit": "c201ef9b0ba750c6c436c7a744626a10f5dfd392",
-  "built_at": "2026-12-31T04:45:58Z",
+  "rules_commit": "e9ca8fdbd05c80cc509ad47b03f2a5ca5f8c3e90",
+  "built_at": "2026-12-31T06:20:09Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",

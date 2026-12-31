@@ -762,7 +762,7 @@
         {
           "level": 1,
           "name": "E.G.O紅艷煞 展開",
-          "desc": "[WhenUse] 若目標帶有的負面效果至少有3種，則使本技能的基礎威力+1\n[WhenUse] (自身的 [Combustion] 強度+目標的 [Combustion] 強度)，每有6級，則使本技能的硬幣威力+1 (最多+2)\n[WhenUse] 對自身施加3回 [Combustion]\n[BeforeAttack] 若自身帶有的 [Combustion] 強度至少有5級，則使本技能的攻擊容量+1",
+          "desc": "[WhenUse] 若目標帶有的負面效果至少有3種，則使本技能的基礎威力+1\n[WhenUse] (自身的 [Combustion] 強度+主要目標的 [Combustion] 強度)，每有6級，則使本技能的硬幣威力+1 (最多+2)\n[WhenUse] 對自身施加3回 [Combustion]\n[BeforeAttack] 若自身帶有的 [Combustion] 強度至少有5級，則使本技能的攻擊容量+1",
           "coinlist": [
             {
               "coindescs": [
@@ -820,7 +820,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加2級 [Combustion] 強度"
+                  "desc": "[OnSucceedAttack] 使自身增加2級 [Combustion] 強度"
                 }
               ]
             }
@@ -1106,7 +1106,7 @@
         {
           "level": 1,
           "name": "閉嘴",
-          "desc": "目標的 [Combustion] 與 [Laceration] 強度之和每有6級，使本技能的硬幣威力+1 (最多+4)\n[WhenUse] 若自身的理智值不低於0點，則生成2望\n- 基礎威力+2，造成的傷害+60%\n[EndSkill] 若本技能生成了望，則使自身失去3點理智值",
+          "desc": "目標的 [Combustion] 與 [Laceration] 強度之和每有6級，使本技能的硬幣威力+1 (最多+4)\n[WhenUse] 若自身的理智值不低於0點，則生成2望\n- 硬幣威力+2，造成的傷害+60%\n[EndSkill] 若本技能生成了望，則使自身失去3點理智值",
           "coinlist": [
             {
               "coindescs": [

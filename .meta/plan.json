@@ -1,7 +1,7 @@
 {
   "raw_tag": "raw-20261231",
   "prev_raw_tag": "raw-20261224",
-  "rules_commit": "c201ef9b0ba750c6c436c7a744626a10f5dfd392",
+  "rules_commit": "e9ca8fdbd05c80cc509ad47b03f2a5ca5f8c3e90",
   "changes": {
     "unchanged": 283849,
     "moved": 0,
@@ -23,7 +23,7 @@
   "reused": 0,
   "number_patched": 0,
   "adjustments": {
-    "applied": 627,
+    "applied": 988,
     "moved": [
       {
         "from": "LimtochessUI.json|/dataList/1012/content",

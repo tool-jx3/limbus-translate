@@ -1112,7 +1112,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若未觸發本技能使最後一枚硬幣的最終威力增加的效果，則下回合使自身獲得1層 [Agility]"
+                  "desc": "[OnSucceedAttack] 若未觸發本技能使最後一枚硬幣威力增加的效果，則下回合使自身獲得1層 [Agility]"
                 }
               ]
             }
@@ -1140,7 +1140,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若未觸發本技能使最後一枚硬幣的最終威力增加的效果，則下回合使自身獲得2層 [Agility]"
+                  "desc": "[OnSucceedAttack] 若未觸發本技能使最後一枚硬幣威力增加的效果，則下回合使自身獲得2層 [Agility]"
                 }
               ]
             }

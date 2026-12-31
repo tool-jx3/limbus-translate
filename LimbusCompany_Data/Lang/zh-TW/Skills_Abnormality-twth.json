@@ -249,7 +249,7 @@
         {
           "level": 1,
           "name": "靈感的戰慄",
-          "desc": "可無視速度值與本技能拚點\n[WhenUse] 目標<color=#ff6000><mark=#ff000040><b><u>每帶有1種負面狀態</u></b></mark></color>，使本技能的最終威力+1、造成的傷害+10%(分別最多+6、+60%)\n[WinDuel]\n- 目標<color=#ff6000><mark=#ff000040><b><u>每帶有1種負面狀態</u></b></mark></color>，使本技能對其造成的傷害+10%(最多+60%，每名目標分別判定)\n[DefeatDuel]\n- 使本技能造成的傷害-75%\n- 使本技能施加的 [BearClawWound] 與 [EagleClawWound] 層數減少至1/3(無條件進位)\n- 使本技能造成的傷害不會使目標陷入混亂，且命中時不會觸發目標的 [Sinking]",
+          "desc": "可無視速度值與本技能拚點\n[WhenUse] 主要目標<color=#ff6000><mark=#ff000040><b><u>每帶有1種負面狀態</u></b></mark></color>，使本技能的最終威力+1、造成的傷害+10%(分別最多+6、+60%)\n[WinDuel]\n- 目標<color=#ff6000><mark=#ff000040><b><u>每帶有1種負面狀態</u></b></mark></color>，使本技能對其造成的傷害+10%(最多+60%，每名目標分別判定)\n[DefeatDuel]\n- 使本技能造成的傷害-75%\n- 使本技能施加的 [BearClawWound] 與 [EagleClawWound] 層數減少至1/3(無條件進位)\n- 使本技能造成的傷害不會使目標陷入混亂，且命中時不會觸發目標的 [Sinking]",
           "coinlist": [
             {
               "coindescs": [
@@ -373,7 +373,7 @@
         {
           "level": 1,
           "name": "靈感的戰慄",
-          "desc": "可無視速度值與本技能拚點\n[WhenUse] 目標<color=#ff6000><mark=#ff000040><b><u>每帶有1種負面狀態</u></b></mark></color>，使本技能的最終威力+1、造成的傷害+10%(分別最多+6、+60%)\n[WinDuel]\n- 目標<color=#ff6000><mark=#ff000040><b><u>每帶有1種負面狀態</u></b></mark></color>，使本技能對其造成的傷害+10%(最多+60%，每名目標分別判定)\n[DefeatDuel]\n- 使本技能造成的傷害-75%\n- 使本技能施加的 [BearClawWound] 與 [EagleClawWound] 層數減少至1/3(無條件進位)\n- 使本技能造成的傷害不會使目標陷入混亂，且命中時不會觸發目標的 [Sinking]",
+          "desc": "可無視速度值與本技能拚點\n[WhenUse] 主要目標<color=#ff6000><mark=#ff000040><b><u>每帶有1種負面狀態</u></b></mark></color>，使本技能的最終威力+1、造成的傷害+10%(分別最多+6、+60%)\n[WinDuel]\n- 目標<color=#ff6000><mark=#ff000040><b><u>每帶有1種負面狀態</u></b></mark></color>，使本技能對其造成的傷害+10%(最多+60%，每名目標分別判定)\n[DefeatDuel]\n- 使本技能造成的傷害-75%\n- 使本技能施加的 [BearClawWound] 與 [EagleClawWound] 層數減少至1/3(無條件進位)\n- 使本技能造成的傷害不會使目標陷入混亂，且命中時不會觸發目標的 [Sinking]",
           "coinlist": [
             {
               "coindescs": [

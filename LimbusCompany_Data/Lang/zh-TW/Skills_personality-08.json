@@ -321,7 +321,7 @@
         {
           "level": 2,
           "name": "追蹤到底！",
-          "desc": "[WhenUse] 以(最大共鳴數×15%)的機率，命令儀錶盤上位於自身右側的1名友方單位進行 [CoverAttack]。\n- 若最大共鳴數不低於4，則使該友方單位獲得1層傷害強化 \n- 若傲慢完全共鳴數不低於4，則使該友方單位獲得1層傲慢威力提升 ",
+          "desc": "[WhenUse] 以(最大共鳴數×15%)的機率，命令儀錶盤上位於自身右側的1名友方單位進行 [CoverAttack]。\n- 若最大完全共鳴數不低於4，則使該友方單位獲得1層傷害強化 \n- 若傲慢完全共鳴數不低於4，則使該友方單位獲得1層傲慢威力提升 ",
           "coinlist": [
             {},
             {
@@ -343,7 +343,7 @@
         {
           "level": 4,
           "name": "追蹤到底！",
-          "desc": "[StartBattle] 使儀錶盤自身上位於自身兩側的2名友方單位獲得3層攻擊等級提升 \n[WhenUse] 以(最大共鳴數×20%)的機率，命令儀錶盤上位於自身右側的1名友方單位進行 [CoverAttack]。\n- 若最大共鳴數不低於4，則使該友方單位獲得2層傷害強化 \n- 若傲慢完全共鳴數不低於4，則使該友方單位獲得2層傲慢威力提升 ",
+          "desc": "[StartBattle] 使儀錶盤自身上位於自身兩側的2名友方單位獲得3層攻擊等級提升 \n[WhenUse] 以(最大共鳴數×20%)的機率，命令儀錶盤上位於自身右側的1名友方單位進行 [CoverAttack]。\n- 若最大完全共鳴數不低於4，則使該友方單位獲得2層傷害強化 \n- 若傲慢完全共鳴數不低於4，則使該友方單位獲得2層傲慢威力提升 ",
           "coinlist": [
             {},
             {
@@ -1472,7 +1472,7 @@
         {
           "level": 3,
           "name": "赤春",
-          "desc": "[BeforeAttack] 若主要目標帶有的負面狀態不少於6種，則使本技能的攻擊容量+1\n[WhenUse] 主要目標每帶有3種負面狀態，則使本技能的硬幣威力+2(最多+4)\n[WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有7，則使本技能的硬幣威力+1(最多+3)\n[WinDuel] 使自身增加4級 [Breath] 強度",
+          "desc": "[BeforeAttack] 若主要目標帶有的負面狀態不少於6種，則使本技能的攻擊容量+1\n[WhenUse] 主要目標每帶有3種負面狀態，則使本技能的硬幣威力+2(最多+4)\n[WhenUse] 主要目標的 [Burst] 強度與 [Burst] 回數之和每有7，則使本技能的硬幣威力+1(最多+3)\n[WinDuel] 使自身增加4級 [Breath] 強度",
           "coinlist": [
             {
               "coindescs": [
@@ -1504,7 +1504,7 @@
         {
           "level": 4,
           "name": "赤春",
-          "desc": "[BeforeAttack] 若主要目標帶有的負面狀態不少於5種，則使本技能的攻擊容量+1\n<style=\"highlight\">[BeforeAttack] 若自身的 [StartXichun] 層數不低於3層，則使本技能的攻擊容量+1</style>\n[WhenUse] 主要目標每帶有3種負面狀態，則使本技能的硬幣威力+2(最多+<style=\"highlight\">6</style>)\n[WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有7點，則使本技能的硬幣威力+1(最多+<style=\"highlight\">5</style>)\n[WinDuel] 使自身增加4級 [Breath] 強度",
+          "desc": "[BeforeAttack] 若主要目標帶有的負面狀態不少於5種，則使本技能的攻擊容量+1\n<style=\"highlight\">[BeforeAttack] 若自身的 [StartXichun] 層數不低於3層，則使本技能的攻擊容量+1</style>\n[WhenUse] 主要目標每帶有3種負面狀態，則使本技能的硬幣威力+2(最多+<style=\"highlight\">6</style>)\n[WhenUse] 主要目標的 [Burst] 強度與 [Burst] 回數之和每有7點，則使本技能的硬幣威力+1(最多+<style=\"highlight\">5</style>)\n[WinDuel] 使自身增加4級 [Breath] 強度",
           "coinlist": [
             {
               "coindescs": [
@@ -1905,7 +1905,7 @@
         {
           "level": 4,
           "name": "洗混花札",
-          "desc": "[DuelCounter]\n[StartBattle] [Discard] 自身所有行動槽中級別最低的2個技能(每回合最多1次)\n[StartBattle] 若本技能使用時位於儀表盤最左側，下回合使自身帶有的花札變更為與自身基礎攻擊技能相應的花色(每回合最多1次；不會與原有的牌堆相同)\n<style=\"highlight\">[StartBattle] 以50%的機率使自身獲得1級 [HanafudaCombo] 強度(每回合最多1次)</style>\n<style=\"highlight\">[WhenUse] 自身每帶有2級 [HanafudaCombo] 強度，使本技能硬幣威力+1(最多+2)</style>",
+          "desc": "[DuelCounter]\n[StartBattle] [Discard] 自身所有行動槽中級別最低的2個技能(每回合最多1次)\n[StartBattle] 若本技能使用時位於儀表盤最左側，下回合使自身帶有的花札變更為與自身基礎攻擊技能相應的隨機花色(每回合最多1次；不會與原有的牌堆相同)\n<style=\"highlight\">[StartBattle] 以50%的機率使自身獲得1級 [HanafudaCombo] 強度(每回合最多1次)</style>\n<style=\"highlight\">[WhenUse] 自身每帶有2級 [HanafudaCombo] 強度，使本技能硬幣威力+1(最多+2)</style>",
           "coinlist": [
             {
               "coindescs": [

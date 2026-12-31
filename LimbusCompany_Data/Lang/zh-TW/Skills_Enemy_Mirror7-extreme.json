@@ -613,7 +613,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若目標帶有的 [Sinking] 強度不少於10級，則下回合使其增加5級 [Sinking] 強度"
+                  "desc": "[OnSucceedAttack] 若目標帶有的 [Sinking] 強度不少於10級，則使其增加5級 [Sinking] 強度"
                 }
               ]
             }

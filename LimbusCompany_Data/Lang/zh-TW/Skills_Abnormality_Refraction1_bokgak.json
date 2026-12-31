@@ -773,7 +773,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 根據目標帶有的 [Sinking] 強度，對其追加造成相應的固定傷害"
+                  "desc": "[OnSucceedAttack] 根據目標帶有的 [Sinking] 強度，對其追加造成相應的體力傷害"
                 }
               ]
             },
@@ -806,7 +806,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 根據目標帶有的 [Sinking] 強度，對其追加造成相應的固定傷害"
+                  "desc": "[OnSucceedAttack] 根據目標帶有的 [Sinking] 強度，對其追加造成相應的體力傷害"
                 }
               ]
             },
@@ -2188,21 +2188,21 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加2回 [Vibration]"
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加2回 [Vibration]"
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加2回 [Vibration]"
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度"
                 }
               ]
             }

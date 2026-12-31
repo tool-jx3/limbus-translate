@@ -298,7 +298,7 @@
         {
           "level": 1,
           "name": "6475384",
-          "desc": "若自身帶有的 [Breath] 強度不低於7級，則使本技能的硬幣傷害+1\n[DefeatDuel] \n- 使本技能造成的傷害-80%\n- 本技能造成的傷害不會使目標陷入混亂",
+          "desc": "若自身帶有的 [Breath] 強度不低於7級，則使本技能的硬幣威力+1\n[DefeatDuel] \n- 使本技能造成的傷害-80%\n- 本技能造成的傷害不會使目標陷入混亂",
           "coinlist": [
             {
               "coindescs": [
@@ -987,7 +987,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] 下回合對主要目標施加2層 [Vulnerable]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 對主要目標施加2層 [Vulnerable]"
                 }
               ]
             },
@@ -1157,7 +1157,7 @@
         {
           "level": 1,
           "name": "這個我吃了！",
-          "desc": "優先指定帶有 [TipsinessRail] 的目標\n若目標未帶有 [TipsinessRail]，則使本技能的拚點威力+8\n[WhenUse] 若目標未帶有 [TipsinessRail]，則使本技能造成的傷害+200%\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+          "desc": "優先指定未帶有 [TipsinessRail] 的目標\n若目標未帶有 [TipsinessRail]，則使本技能的拚點威力+8\n[WhenUse] 若目標未帶有 [TipsinessRail]，則使本技能造成的傷害+200%\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
           "coinlist": [
             {
               "coindescs": [

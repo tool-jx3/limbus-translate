@@ -1578,7 +1578,7 @@
         {
           "level": 1,
           "name": "享樂（la jouissance）",
-          "desc": "可無視速度值與本技能拚點\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>戰場上每有1名丹紅派 上級スタッフ存活，則使自身恢復15點理智值並使本技能的拚點威力+2</u></b></mark></color>\n[WhenUse] 若所有的丹紅派 上級スタッフ<color=#ff6000><mark=#ff000040><b><u>全數處於陣亡狀態</u></b></mark></color>，則使本技能的拚點威力-3\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>對自身施加1層 [BuffetDream]</u></b></mark></color>，並使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂\n[EndSkill] 使主要目標的 [BuffetScruple] 變為 [BuffetResolve]",
+          "desc": "可無視速度值與本技能拚點\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>戰場上每有1名丹紅派 上級工作人員存活，則使自身恢復15點理智值並使本技能的拚點威力+2</u></b></mark></color>\n[WhenUse] 若所有的丹紅派 上級工作人員<color=#ff6000><mark=#ff000040><b><u>全數處於陣亡狀態</u></b></mark></color>，則使本技能的拚點威力-3\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>對自身施加1層 [BuffetDream]</u></b></mark></color>，並使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂\n[EndSkill] 使主要目標的 [BuffetScruple] 變為 [BuffetResolve]",
           "coinlist": [
             {
               "coindescs": [

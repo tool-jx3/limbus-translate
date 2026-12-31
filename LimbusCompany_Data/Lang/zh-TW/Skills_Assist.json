@@ -292,7 +292,7 @@
                   "desc": "[OnSucceedAttack] 使自身增加等同於目標 [Burst] 強度與 [Combustion] 強度之和的 [Breath] 強度(最多+10級)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使自身獲得回數等同於目標 [Burst] 強度與 [Combustion] 強度之和的 [Breath] (最多5回)"
+                  "desc": "[OnSucceedAttack] 使自身獲得回數等同於目標 [Burst] 回數與 [Combustion] 回數之和的 [Breath] (最多5回)"
                 }
               ]
             },
@@ -354,7 +354,7 @@
                   "desc": "[OnSucceedAttack] 使自身增加等同於目標 [Burst] 強度與 [Combustion] 強度之和的 [Breath] 強度(最多+10級)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使自身獲得回數等同於目標 [Burst] 強度與 [Combustion] 強度之和的 [Breath] (最多5回)"
+                  "desc": "[OnSucceedAttack] 使自身獲得回數等同於目標 [Burst] 回數與 [Combustion] 回數之和的 [Breath] (最多5回)"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] 對目標施加2層 [Vulnerable]"
@@ -419,7 +419,7 @@
                   "desc": "[OnSucceedAttack] 使自身增加等同於目標 [Burst] 強度與 [Combustion] 強度之和的 [Breath] 強度(最多+10級)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使自身獲得回數等同於目標 [Burst] 強度與 [Combustion] 強度之和的 [Breath] (最多5回)"
+                  "desc": "[OnSucceedAttack] 使自身獲得回數等同於目標 [Burst] 回數與 [Combustion] 回數之和的 [Breath] (最多5回)"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] 對目標施加2層 [Vulnerable]"
@@ -637,12 +637,12 @@
         {
           "level": 3,
           "name": "秀回",
-          "desc": "[WhenUse] 目標每帶有2種負面狀態，則使本技能的基礎威力+2(最多+10)\n[OnSucceedEvade] 下回合使自身增加3級 [Breath] 強度。(每回合最多2次)"
+          "desc": "[WhenUse] 目標每帶有2種負面狀態，則使本技能的基礎威力+2(最多+10)\n[OnSucceedEvade] 下回合使自身增加3級 [Breath] 強度。(每個技能最多2次)"
         },
         {
           "level": 4,
           "name": "秀回流還",
-          "desc": "[WhenUse] 目標每帶有2種負面狀態，則使本技能的基礎威力+2(最多+10)\n[OnSucceedEvade] 下回合使自身增加3級 [Breath] 強度。(每回合最多2次)\n[OnSucceedEvade] 使用赤斬(每回合最多1次)。"
+          "desc": "[WhenUse] 目標每帶有2種負面狀態，則使本技能的基礎威力+2(最多+10)\n[OnSucceedEvade] 下回合使自身增加3級 [Breath] 強度。(每個技能最多2次)\n[OnSucceedEvade] 使用赤斬(每回合最多1次)。"
         }
       ]
     }

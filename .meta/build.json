@@ -1,8 +1,8 @@
 {
   "raw_tag": "raw-20261231",
   "raw_token": "l20261231_y2ARPX1Ea7VxunTJnILX",
-  "rules_commit": "c201ef9b0ba750c6c436c7a744626a10f5dfd392",
-  "built_at": "2026-12-31T04:45:58Z",
+  "rules_commit": "e9ca8fdbd05c80cc509ad47b03f2a5ca5f8c3e90",
+  "built_at": "2026-12-31T06:20:09Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
@@ -10,15 +10,15 @@
   },
   "notes_seen": 1440,
   "zips": {
-    "zh-TW_complete_raw-20261231.zip": "b38c3ca0123002b26dc8e170622132ca7b7379beccf0fbc0d6ad4542fea3f4a2",
-    "zh-TW_text_raw-20261231.zip": "5ca3f09b3d1febc862d567dab748d26443437c176acb35b2adf0789a0350e37d"
+    "zh-TW_complete_raw-20261231.zip": "9d868133b2336e1d0d3cd623e984d3965d0565cb8b60ba9c85154b93b401e944",
+    "zh-TW_text_raw-20261231.zip": "d1abf5adad63f40b548be041bbd549f5e9a84ea38b2198e8d6af46f60cc93a81"
   },
   "report": {
     "origins": {
       "claude": 24248,
       "copy": 94977,
-      "human": 644,
-      "paratranz": 164027
+      "human": 1005,
+      "paratranz": 163666
     },
     "pending": 0,
     "needs_review": 0,
@@ -30,19 +30,19 @@
       "ascii-ellipsis": 13,
       "bracket-text": 4,
       "bullet-count": 2,
-      "cross-group": 258,
+      "cross-group": 255,
       "curly-quotes": 4,
       "forbidden-term": 3,
       "halfwidth-punct": 9,
-      "kana": 7,
-      "keyword-link": 64,
+      "kana": 6,
+      "keyword-link": 62,
       "length-ratio": 2,
       "level-diff": 61,
       "newline-space": 9,
-      "number-mismatch": 2,
+      "number-mismatch": 1,
       "page-count": 5,
       "shared-line": 10,
-      "term-missing": 812,
+      "term-missing": 740,
       "threshold-mismatch": 3
     },
     "missing_glyphs": [],
@@ -114,7 +114,6 @@
         "BattleKeywords-a1c9p3.json|/dataList/126/name",
         "Bufs-a1c9p3.json|/dataList/125/name",
         "Bufs-a1c9p3.json|/dataList/126/name",
-        "Skills_Abnormality-a1c10p3.json|/dataList/55/levelList/0/desc",
         "TutorialRenewalDesc.json|/dataList/70/content"
       ],
       "keyword-link": [
@@ -157,7 +156,6 @@
         "Personalities.json|/dataList/57/title"
       ],
       "number-mismatch": [
-        "Bufs-exme.json|/dataList/24/desc",
         "EGOgift_a1c8p2.json|/dataList/13/simpleDesc/1/simpleDesc"
       ],
       "page-count": [
@@ -216,24 +214,6 @@
           2
         ],
         "units": 184
-      },
-      {
-        "family": "enemy",
-        "field": "desc",
-        "kr": "[OnSucceedAttack] [Vibration] 2 부여",
-        "zh": [
-          "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度",
-          "[OnSucceedAttack] 使目標增加2回 [Vibration]"
-        ],
-        "keys": [
-          "Skills_Abnormality-BossRaid.json|/dataList/28/levelList/0/coinlist/0/coindescs/0/desc",
-          "Skills_Abnormality_Refraction1_bokgak.json|/dataList/96/levelList/0/coinlist/0/coindescs/0/desc"
-        ],
-        "counts": [
-          53,
-          3
-        ],
-        "units": 56
       },
       {
         "family": "ally",
@@ -367,17 +347,14 @@
         "kr": "[OnSucceedAttack] [Laceration] 횟수 <style=\"highlight\">2</style> 증가",
         "zh": [
           "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>回 [Laceration]",
-          "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>級 [Laceration] 強度",
           "[OnSucceedAttack] 使目標增加<style=\"highlight\">2回</style> [Laceration]"
         ],
         "keys": [
           "Skills_Ego_Personality-09.json|/dataList/11/levelList/2/coinlist/1/coindescs/2/desc",
-          "Skills_personality-02.json|/dataList/33/levelList/1/coinlist/1/coindescs/0/desc",
           "Skills_personality-08.json|/dataList/32/levelList/1/coinlist/1/coindescs/0/desc"
         ],
         "counts": [
-          9,
-          1,
+          10,
           1
         ],
         "units": 11
@@ -573,6 +550,24 @@
           1
         ],
         "units": 9
+      },
+      {
+        "family": "abnormality",
+        "field": "story",
+        "kr": "어떻게 싸워야 할지 알 것 같네요.\n쓰러진 깡통들에게 가까이 갔더니, 안에서 기계가 이것저것 고치는 소리가 났었어요.\n아마도… 자동으로 몸을 수복 하는 장치가 안에 달려있는 것 같아요.\n그런데, 그 장치에 한계가 있는 건지 다섯 번 이상은 수리 되지 않았어요.\n문제는 되살아 날 때 마다 점점 강해진다는 건데…\n아무래도 자동으로 수복 하지 못하게 처리하는 방법을 찾아야 할 것 같아요. 그때까진 다섯 번이나 버티는 수 밖엔 없겠지만…\n아, 그런데.\n대체 안에 들어있는 ‘인간’은 어떻게 수복 되고 있는 걸까요?\n→ 환상체에게 물리적 의심을 가지지 마세요.",
+        "zh": [
+          "我想我知道該如何戰鬥了。\n當我靠近那些暈過去的罐頭人時，裡面響起了機器運作修復東西的聲音。\n也許……它們體內裝有自動修復身體的裝置。\n但是，那裝置似乎有限制，無法修復五次以上。\n問題是它們每次復活之後都會變得比之前更強……\n我們最好找到讓它們停止自動修復的方法。在那之前，我們就不得不堅持五回了……\n啊，不過。\n那裡面人類的部分是如何被修復的呢？\n→ 不要對異想體產生物理上的懷疑。",
+          "我想我明白了什麼。\n當我靠近那些暈過去的罐頭人時，我聽到了機器運作的聲音。聽上去就好像內部構造正在被修復。\n如果非要我猜的話……它們體內應該是裝有什麼自動修復設備。\n但是，那設備似乎最多只能修復五處受損點。\n問題是，每次它們被修好之後，都會變得比之前更強……\n我們應該找個方法完全解決它們，並讓那修復機器停下來。在那之前，我們不得不承受住他們的五次自我修復。\n噢，對了，\n你覺得那裡面人類的部分要怎麼修復？\n→不要懷疑異想體的身體構造。"
+        ],
+        "keys": [
+          "AbnormalityGuides.json|/dataList/12/storyList/2/story",
+          "AbnormalityGuides.json|/dataList/60/storyList/2/story"
+        ],
+        "counts": [
+          8,
+          1
+        ],
+        "units": 9
       }
     ],
     "notes": [],
@@ -580,8 +575,8 @@
     "shown": {
       "claude": 24248,
       "copy": 94977,
-      "human": 644,
-      "paratranz": 164027
+      "human": 1005,
+      "paratranz": 163666
     },
     "misaligned": [
       {
@@ -741,24 +736,6 @@
       "units": 184
     },
     {
-      "family": "enemy",
-      "field": "desc",
-      "kr": "[OnSucceedAttack] [Vibration] 2 부여",
-      "zh": [
-        "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度",
-        "[OnSucceedAttack] 使目標增加2回 [Vibration]"
-      ],
-      "keys": [
-        "Skills_Abnormality-BossRaid.json|/dataList/28/levelList/0/coinlist/0/coindescs/0/desc",
-        "Skills_Abnormality_Refraction1_bokgak.json|/dataList/96/levelList/0/coinlist/0/coindescs/0/desc"
-      ],
-      "counts": [
-        53,
-        3
-      ],
-      "units": 56
-    },
-    {
       "family": "ally",
       "field": "name",
       "kr": "회피",
@@ -890,17 +867,14 @@
       "kr": "[OnSucceedAttack] [Laceration] 횟수 <style=\"highlight\">2</style> 증가",
       "zh": [
         "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>回 [Laceration]",
-        "[OnSucceedAttack] 使目標增加<style=\"highlight\">2</style>級 [Laceration] 強度",
         "[OnSucceedAttack] 使目標增加<style=\"highlight\">2回</style> [Laceration]"
       ],
       "keys": [
         "Skills_Ego_Personality-09.json|/dataList/11/levelList/2/coinlist/1/coindescs/2/desc",
-        "Skills_personality-02.json|/dataList/33/levelList/1/coinlist/1/coindescs/0/desc",
         "Skills_personality-08.json|/dataList/32/levelList/1/coinlist/1/coindescs/0/desc"
       ],
       "counts": [
-        9,
-        1,
+        10,
         1
       ],
       "units": 11
@@ -2473,7 +2447,7 @@
       "field": "desc",
       "kr": "[OnSucceedAttack] [Combustion] 2 얻음",
       "zh": [
-        "[OnSucceedAttack] 使目標增加2級 [Combustion] 強度",
+        "[OnSucceedAttack] 使自身增加2級 [Combustion] 強度",
         "[OnSucceedAttack] 使自身獲得2級 [Combustion] 強度"
       ],
       "keys": [
@@ -4235,7 +4209,7 @@
       "kr": "[OnSucceedAttack] [Laceration] 5 얻음",
       "zh": [
         "[OnSucceedAttack] 對自身施加5級 [Laceration] 強度",
-        "[OnSucceedAttack] 使目標增加5級 [Laceration] 強度"
+        "[OnSucceedAttack] 使自身增加5級 [Laceration] 強度"
       ],
       "keys": [
         "Skills_Enemy-a1c9p1.json|/dataList/2/levelList/0/coinlist/2/coindescs/2/desc",
@@ -4352,24 +4326,6 @@
       "counts": [
         2,
         1
-      ],
-      "units": 3
-    },
-    {
-      "family": "enemy",
-      "field": "desc",
-      "kr": "[WhenUse] 다음 턴에 사냥감의 징표 1 부여",
-      "zh": [
-        "[WhenUse] 對目標施加1層獵物標記 ",
-        "[WhenUse] 下回合對目標施加1層獵物標記 "
-      ],
-      "keys": [
-        "Skills_Abnormality-a1c5p3.json|/dataList/67/levelList/0/desc",
-        "Skills_Abnormality-a1c5p3.json|/dataList/68/levelList/0/desc"
-      ],
-      "counts": [
-        1,
-        2
       ],
       "units": 3
     },
@@ -4615,7 +4571,7 @@
       "field": "content",
       "kr": "- ‘사영전투][투전영사’는 <color=#ff0000>고난이도 콘텐츠</color>로,\n인격과 E.G.O를 권장 사양에 맞추어 <color=#ff0000>충분히 성장시킨 후 도전</color>하는 것을 권장드립니다.\n(※ 지원 인격은 사용할 수 없습니다.)\n\n- 보스 전투마다 특별한 효과가 반영됩니다.\n사영 효과는 모든 난이도, <color=#f8c200>고난은 Hard 난이도</color>에서만 적용됩니다.\n\n- 전투에서는 최대 <color=#f8c200>3개의 편성</color>을 순차적으로 사용할 수 있습니다.\n단, 이전 편성에 포함된 인격은 이후 편성에서 다시 사용할 수 없습니다.\n\n- 편성 하나당 최대 <color=#f8c200>12턴</color> 동안 전투를 진행할 수 있습니다.\n전투 진행 중 12턴이 넘거나 전투 종료를 선택하면\n보스의 페이즈와 체력, 정신력, 남은 E.G.O 자원이 저장되고\n다음 편성으로 이어서 진행할 수 있습니다.\n(※ 보스의 패턴, 보스 이외 적들의 체력과 정신력, 적들이 보유한 효과는 저장되지 않습니다.)\n\n- 두 번째 편성부터는 입장할 때 누적 턴수에 비례하여\n<color=#f8c200>시작 정신력이 증가</color>합니다 (※ 턴당 5).\n\n빼기 코인을 사용하는 인격의 경우에는 시작 정신력이 음수 값으로 적용됩니다 (※ 턴당 -5, 최소 -25).",
       "zh": [
-        "映射戰鬥][鬥戰射映是<color=#ff0000>高難度的遊戲內容</color>，\n請配合推薦事項<color=#ff0000>充分提升人格與E.G.O後再進行挑戰</color>。\n（※無法使用助戰人格。）\n\n- 每場BOSS戰皆會套用特殊效果。\n映射效果適用於所有難度，<color=#f8c200>苦難僅適用於困難難度</color>。\n\n- 整個戰鬥流程中，最多可依序使用<color=#f8c200>3個編隊</color>。\n但編入前一場戰鬥編隊的人格，不得再編入後續的隊伍。\n\n- 每個編成最多可進行<color=#f8c200>12回合</color>戰鬥。\n當戰鬥進行超過12回合或選擇戰鬥結束時，\n可保存BOSS當前階段、體力、能力提升、剩餘的罪孽碎片，\n由下個編成繼承並接續戰鬥。\n（※不會保存BOSS的模式、BOSS以外的敵方體力及理智值、敵方持有的效果。）\n\n- 從第二個編隊開始，依入場時累積的回合數依比例\n<color=#f8c200>增加初始理智值</color>。（※每回合增加5點）\n\n對於使用減算硬幣的人格，初始理智值將會以負數適用。（※每回合減少5點，最低-25點）",
+        "映射戰鬥][鬥戰射映是<color=#ff0000>高難度的遊戲內容</color>，\n請配合推薦事項<color=#ff0000>充分提升人格與E.G.O後再進行挑戰</color>。\n（※無法使用助戰人格。）\n\n- 每場BOSS戰皆會套用特殊效果。\n映射效果適用於所有難度，<color=#f8c200>苦難僅適用於困難難度</color>。\n\n- 整個戰鬥流程中，最多可依序使用<color=#f8c200>3個編隊</color>。\n但編入前一場戰鬥編隊的人格，不得再編入後續的隊伍。\n\n- 每個編成最多可進行<color=#f8c200>12回合</color>戰鬥。\n當戰鬥進行超過12回合或選擇戰鬥結束時，\n可保存BOSS當前階段、體力、理智值、剩餘的罪孽碎片，\n由下個編成繼承並接續戰鬥。\n（※不會保存BOSS的模式、BOSS以外的敵方體力及理智值、敵方持有的效果。）\n\n- 從第二個編隊開始，依入場時累積的回合數依比例\n<color=#f8c200>增加初始理智值</color>。（※每回合增加5點）\n\n對於使用減算硬幣的人格，初始理智值將會以負數適用。（※每回合減少5點，最低-25點）",
         "由於映射戰鬥][鬥戰射映是<color=#ff0000>高難度的遊戲內容</color>，\n請配合推薦事項<color=#ff0000>充分提升人格與E.G.O後再進行挑戰</color>。\n（※無法使用助戰人格。）\n\n- 每場BOSS戰皆會套用特殊效果。\n映射效果適用於所有難度，<color=#f8c200>苦難僅適用於困難難度</color>。\n\n- 整個戰鬥流程中，最多可依序使用<color=#f8c200>3個編隊</color>。\n但編入前一場戰鬥編隊的人格，不得再編入後續的隊伍。\n\n- 每個編成最多可進行<color=#f8c200>12回合</color>戰鬥。\n當戰鬥進行超過12回合或選擇戰鬥結束時，\n可保存BOSS當前階段、攻擊模式、部分持有效果、體力、理智值、剩餘的罪孽碎片，\n並繼承至下個編隊接續戰鬥。\n（※ BOSS的攻擊模式、BOSS以外的敵方單位體力、理智值、持有的效果狀態將不會被保存。）\n\n- 從第二個編隊開始，依入場時累積的回合數依比例\n<color=#f8c200>增加初始理智值</color>。（※每回合增加5點）\n\n對於使用減算硬幣的人格，初始理智值將會以負數適用。（※每回合減少5點，最低-25點）"
       ],
       "keys": [
@@ -5990,7 +5946,7 @@
       "kr": "[OnSucceedAttackHead] 다음 코인 위력 +2",
       "zh": [
         "[OnSucceedAttackHead] 使本技能下一枚硬幣的威力+2",
-        "[OnSucceedAttackHead] 下回合使本技能硬幣威力+2"
+        "[OnSucceedAttackHead] 使下一枚硬幣威力+2"
       ],
       "keys": [
         "Skills.json|/dataList/77/levelList/0/coinlist/0/coindescs/0/desc",
@@ -6331,8 +6287,8 @@
       "field": "desc",
       "kr": "[CantDuel][CantChangeTarget]\n대상의 피해를 자신이 받음. 다음 턴에 흐트러짐.\n[AaCePcBa]이 없는 무작위 적에게 다음 턴에 표식 부여.\n[EndBattle] 모든 촛불 체력 최대치까지 회복",
       "zh": [
-        "[CantDuel] [CantChangeTarget]\n代替目標承受傷害，下回合使自身陷入混亂。\n隨機對未帶有 [AaCePcBa] 的1名敵方單位施加標識 。\n[EndBattle] 使所有蠟燭恢復全部體力",
-        "[CantDuel] [CantChangeTarget]\n代替目標承受傷害，下回合使自身陷入混亂\n隨機對未帶有 [AaCePcBa] 的1名敵方單位施加標識 \n[EndBattle] 使所有蠟燭恢復全部體力"
+        "[CantDuel] [CantChangeTarget]\n代替目標承受傷害，下回合使自身陷入混亂。\n下回合隨機對未帶有 [AaCePcBa] 的1名敵方單位施加標識 。\n[EndBattle] 使所有蠟燭恢復全部體力",
+        "[CantDuel] [CantChangeTarget]\n代替目標承受傷害，下回合使自身陷入混亂\n下回合隨機對未帶有 [AaCePcBa] 的1名敵方單位施加標識 \n[EndBattle] 使所有蠟燭恢復全部體力"
       ],
       "keys": [
         "Skills_Abnormality-a1c5p3.json|/dataList/3/levelList/0/desc",
@@ -6391,24 +6347,6 @@
       "keys": [
         "Skills_Abnormality-a1c9p2.json|/dataList/2/levelList/0/coinlist/1/coindescs/1/desc",
         "Skills_Abnormality_Refraction3.json|/dataList/10/levelList/0/coinlist/1/coindescs/0/desc"
-      ],
-      "counts": [
-        1,
-        1
-      ],
-      "units": 2
-    },
-    {
-      "family": "enemy",
-      "field": "desc",
-      "kr": "[OnSucceedAttack] [Laceration] 횟수 3, [Burst] 횟수 3 증가",
-      "zh": [
-        "[OnSucceedAttack] 使目標增加3回 [Laceration] 與3回 [Burst]",
-        "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度與3回 [Burst]"
-      ],
-      "keys": [
-        "Skills_Abnormality-a1c8p3.json|/dataList/31/levelList/0/coinlist/0/coindescs/0/desc",
-        "Skills_Abnormality_Mirror6.json|/dataList/28/levelList/0/coinlist/0/coindescs/0/desc"
       ],
       "counts": [
         1,

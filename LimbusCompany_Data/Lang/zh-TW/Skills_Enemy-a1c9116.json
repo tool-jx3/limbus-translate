@@ -842,7 +842,7 @@
         {
           "level": 1,
           "name": "你們都是復仇目標！",
-          "desc": "目標每帶有2層 [MiddleFingerBook]，使本技能造成的傷害+10%(最多+50%)\n[BeforeAttack] 若現存體力不高於40%，則使本技能的攻擊容量+1\n[WhenUse] 若目標帶有 [MiddleFingerBook]，則使本技能中的所有硬幣轉換為 [SuperCoin]\n[WhenUse] 每有3名敵方單位帶有 [MiddleFingerBook]，使本技能的硬幣威力+1(最多+2)\n[WhenUse] 目標每帶有2層 [MiddleFingerBook]，使本技能的拚點威力+1(最多+5)\n[EndSkill] 若擊殺帶有 [MiddleFingerBook] 的目標，則下回合使自身獲得1層 [PlusCoinValueUp] (每回合最多2次)\n[EndSkill] 解除全體受到攻擊的目標的 [MiddleFingerBook]",
+          "desc": "目標每帶有2層 [MiddleFingerBook]，使本技能造成的傷害+10%(最多+50%)\n[BeforeAttack] 若現存體力不高於40%，則使本技能的攻擊容量+1\n[WhenUse] 若主要目標帶有 [MiddleFingerBook]，則使本技能中的所有硬幣轉換為 [SuperCoin]\n[WhenUse] 每有3名敵方單位帶有 [MiddleFingerBook]，使本技能的硬幣威力+1(最多+2)\n[WhenUse] 主要目標每帶有2層 [MiddleFingerBook]，使本技能的拚點威力+1(最多+5)\n[EndSkill] 若擊殺帶有 [MiddleFingerBook] 的目標，則下回合使自身獲得1層 [PlusCoinValueUp] (每回合最多2次)\n[EndSkill] 解除全體受到攻擊的目標的 [MiddleFingerBook]",
           "coinlist": [
             {
               "coindescs": [

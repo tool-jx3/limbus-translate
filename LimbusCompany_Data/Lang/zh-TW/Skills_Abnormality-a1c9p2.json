@@ -359,7 +359,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] 下回合對主要目標施加2層 [Vulnerable]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 對主要目標施加2層 [Vulnerable]"
                 }
               ]
             },
@@ -902,7 +902,7 @@
         {
           "level": 1,
           "name": "代行：銘刻",
-          "desc": "自身帶有的 [Breath] 強度與目標帶有的 [Sinking] 強度之和每有6級，則使本技能的最終威力+1(最多+2)\n[StartBattle]<color=#ff6000><mark=#ff000040><b><u>若自身帶有 [PressureOfPrescript]，或目標帶有 [IndexPrescriptTargetToPersonality]</u></b></mark></color>，則使本技能的所有硬幣轉化為 [SuperCoin]\n[WhenUse]<color=#ff6000><mark=#ff000040><b><u>若目標帶有 [IndexPrescriptTargetToPersonality]，則使本技能造成的傷害+50%</u></b></mark></color>\n[WhenUse] 使自身獲得3級 [Breath] 強度，與3回 [Breath]\n[DefeatDuel] 使本技能造成的傷害-80%；本技能命中目標時不會使其陷入混亂，也不會觸發其帶有的 [Sinking]\n[EndSkill] 使自身失去6點理智值",
+          "desc": "自身帶有的 [Breath] 強度與目標帶有的 [Sinking] 強度之和每有6級，則使本技能的硬幣威力+1(最多+2)\n[StartBattle]<color=#ff6000><mark=#ff000040><b><u>若自身帶有 [PressureOfPrescript]，或目標帶有 [IndexPrescriptTargetToPersonality]</u></b></mark></color>，則使本技能的所有硬幣轉化為 [SuperCoin]\n[WhenUse]<color=#ff6000><mark=#ff000040><b><u>若目標帶有 [IndexPrescriptTargetToPersonality]，則使本技能造成的傷害+50%</u></b></mark></color>\n[WhenUse] 使自身獲得3級 [Breath] 強度，與3回 [Breath]\n[DefeatDuel] 使本技能造成的傷害-80%；本技能命中目標時不會使其陷入混亂，也不會觸發其帶有的 [Sinking]\n[EndSkill] 使自身失去6點理智值",
           "coinlist": [
             {
               "coindescs": [

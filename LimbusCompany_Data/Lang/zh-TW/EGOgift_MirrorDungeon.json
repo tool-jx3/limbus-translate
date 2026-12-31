@@ -1668,7 +1668,7 @@
     {
       "id": 9062,
       "name": "簡歷",
-      "desc": "回合結束時， [Charge] 與特殊充能回數之和不低於7回的友方單位在下回合獲得1層 [Agility] 。\n\n若該友方單位擁有憂鬱攻擊技能，則改為獲得2層 [Agility] 與1層 [ResultEnhancement] 。",
+      "desc": "回合結束時， [Charge] 與特殊充能回數之和不低於7回的友方單位在下回合獲得1層 [Agility] 。\n\n若該友方單位擁有憂鬱攻擊技能，則改為下回合獲得2層 [Agility] 與1層 [ResultEnhancement] 。",
       "simpleDesc": [
         {
           "abilityID": 9062,
@@ -1698,7 +1698,7 @@
     {
       "id": 29062,
       "name": "簡歷++",
-      "desc": "回合結束時， [Charge] 與特殊充能回數之和不低於7回的友方單位在下回合<style=\"upgradeHighlight\">獲得3層 [Agility] 。</style>\n\n若該友方單位擁有憂鬱攻擊技能，則改為<style=\"upgradeHighlight\">獲得4層 [Agility] </style>與1層 [ResultEnhancement] 。",
+      "desc": "回合結束時， [Charge] 與特殊充能回數之和不低於7回的友方單位在下回合<style=\"upgradeHighlight\">獲得3層 [Agility] 。</style>\n\n若該友方單位擁有憂鬱攻擊技能，則改為下回合<style=\"upgradeHighlight\">獲得4層 [Agility] </style>與1層 [ResultEnhancement] 。",
       "simpleDesc": [
         {
           "abilityID": 29062,
@@ -2434,7 +2434,7 @@
         },
         {
           "abilityID": 90903,
-          "simpleDesc": "將陣亡敵方單位的 [Laceration] 強度施加給全體敵方單位"
+          "simpleDesc": "將陣亡敵方單位剩餘的 [Laceration] 強度隨機分配給全體敵方單位"
         }
       ]
     },
@@ -2646,7 +2646,7 @@
     {
       "id": 9098,
       "name": "福袋",
-      "desc": "回合開始時，若擁有增加 [Breath] 強度或 [Breath] 回數的攻擊技能的友方單位不低於5名，則在本場戰鬥期間觸發該效果(不包括E.G.O技能、不包括待命人員)\n\n隨機1名戰鬥開始時帶有 [Breath] 的友方單位透過技能對敵方單位造成暴擊時，下回合開始時使全體友方單位增加7級 [Breath] 強度並獲得7回 [Breath]。(每回合最多1次)\n\n使擁有增加 [Breath] 強度或獲得 [Breath] 回數的技能(不包括E.G.O技能)的友方單位3技能的最終威力+3，硬幣威力+(12 ÷ 硬幣數)，造成的傷害 +(50 ÷ 硬幣數)%。\n- 若是減算硬幣技能：則不獲得硬幣威力，改為獲得基礎威力 +(12 ÷ 硬幣數量) (至少+1；無條件捨去)\n\n戰鬥開始時，隨機使1名友方單位增加3級 [Breath] 強度(優先選取擁有增加 [Breath] 強度或獲得 [Breath] 回數的攻擊技能的友方單位)。優先選取擁有憂鬱攻擊技能的友方單位，且該情況下改為使其增加3級 [Breath] 強度並獲得2回 [Breath]。",
+      "desc": "回合開始時，若擁有增加 [Breath] 強度或 [Breath] 回數的攻擊技能的友方單位不低於5名，則在本場戰鬥期間觸發該效果(不包括E.G.O技能、不包括待命人員)\n\n隨機1名戰鬥開始時帶有 [Breath] 的友方單位透過技能對敵方單位造成暴擊時，下回合開始時使全體友方單位增加7級 [Breath] 強度並獲得7回 [Breath]。(每回合最多1次)\n\n使擁有增加 [Breath] 強度或獲得 [Breath] 回數的技能(不包括E.G.O技能)的友方單位3技能的最終威力+3，硬幣威力+(12 ÷ 硬幣數)，造成的傷害 +(50 ÷ 硬幣數)%。\n- 若是減算硬幣技能：則不獲得硬幣威力，改為獲得最終威力 +(12 ÷ 硬幣數量) (至少+1；無條件捨去)\n\n戰鬥開始時，隨機使1名友方單位增加3級 [Breath] 強度(優先選取擁有增加 [Breath] 強度或獲得 [Breath] 回數的攻擊技能的友方單位)。優先選取擁有憂鬱攻擊技能的友方單位，且該情況下改為使其增加3級 [Breath] 強度並獲得2回 [Breath]。",
       "simpleDesc": [
         {
           "abilityID": 9098,
@@ -2654,7 +2654,7 @@
         },
         {
           "abilityID": 90981,
-          "simpleDesc": "最終威力 +3，硬幣/基礎威力增加，造成的傷害 +(50 ÷ 硬幣數)%"
+          "simpleDesc": "最終威力 +3，硬幣/最終威力增加，造成的傷害 +(50 ÷ 硬幣數)%"
         },
         {
           "abilityID": 90982,
@@ -2983,7 +2983,7 @@
       "simpleDesc": [
         {
           "abilityID": 9110,
-          "simpleDesc": "若符合條件，則隨機對1名敵方單位造成怠惰傷害"
+          "simpleDesc": "若符合條件，則下回合隨機對1名敵方單位造成怠惰傷害"
         }
       ]
     },
@@ -2994,7 +2994,7 @@
       "simpleDesc": [
         {
           "abilityID": 19110,
-          "simpleDesc": "若符合條件，則隨機對1名敵方單位造成怠惰傷害"
+          "simpleDesc": "若符合條件，則下回合隨機對1名敵方單位造成怠惰傷害"
         }
       ]
     },
@@ -3005,7 +3005,7 @@
       "simpleDesc": [
         {
           "abilityID": 29110,
-          "simpleDesc": "若符合條件，則隨機對1名敵方單位造成怠惰傷害"
+          "simpleDesc": "若符合條件，則下回合隨機對1名敵方單位造成怠惰傷害"
         }
       ]
     },
@@ -3106,7 +3106,7 @@
       "simpleDesc": [
         {
           "abilityID": 9114,
-          "simpleDesc": "若符合條件，則隨機使其他敵方單位增加 [Vibration] 強度1/3的 [Vibration] 強度"
+          "simpleDesc": "若符合條件，則下回合將等同於目標 [Vibration] 強度1/3的 [Vibration] 強度隨機分配給其他敵方單位"
         },
         {
           "abilityID": 91141,
@@ -3665,7 +3665,7 @@
         },
         {
           "abilityID": 91351,
-          "simpleDesc": "造成的傷害+25%或硬幣/基礎威力威力額外增加"
+          "simpleDesc": "造成的傷害+25%或硬幣/基礎威力額外增加"
         }
       ]
     },
@@ -4086,7 +4086,7 @@
     {
       "id": 9148,
       "name": "作祟",
-      "desc": "[第6順位友方單位專屬]\n\n打擊技能拚點勝利時，下回合使自身獲得1層 [Agility] (每回合最多2次)。\n\n回合結束時，若本回合自身沒有對敵方單位造成傷害，則改為下回合使自身獲得3層 [Agility] 。",
+      "desc": "[第6順位友方單位專屬]\n\n打擊技能拚點勝利時，下回合使自身獲得1層 [Agility] (最多2次)。\n\n回合結束時，若本回合自身沒有對敵方單位造成傷害，則改為下回合使自身獲得3層 [Agility] 。",
       "simpleDesc": [
         {
           "abilityID": 9148,
@@ -4101,7 +4101,7 @@
     {
       "id": 19148,
       "name": "作祟+",
-      "desc": "[第6順位友方單位專屬]\n\n<style=\"upgradeHighlight\">使用</style>打擊技能時，下回合使自身獲得1層 [Agility] (每回合最多2次)。\n\n回合結束時，若本回合自身沒有對敵方單位造成傷害，則改為下回合使自身獲得3層 [Agility] 。",
+      "desc": "[第6順位友方單位專屬]\n\n<style=\"upgradeHighlight\">使用</style>打擊技能時，下回合使自身獲得1層 [Agility] (最多2次)。\n\n回合結束時，若本回合自身沒有對敵方單位造成傷害，則改為下回合使自身獲得3層 [Agility] 。",
       "simpleDesc": [
         {
           "abilityID": 19148,
@@ -4116,7 +4116,7 @@
     {
       "id": 29148,
       "name": "作祟++",
-      "desc": "[<style=\"upgradeHighlight\">第4</style>、第6順位友方單位專屬]\n\n使用打擊技能時，下回合使自身獲得1層 [Agility] 與<style=\"upgradeHighlight\">1層 [HitDamageUp] </style>(每回合最多2次)。\n\n回合結束時，若本回合自身沒有對敵方單位造成傷害，則改為下回合使自身獲得3層 [Agility] 與<style=\"upgradeHighlight\">2層 [HitDamageUp]。</style>",
+      "desc": "[<style=\"upgradeHighlight\">第4</style>、第6順位友方單位專屬]\n\n使用打擊技能時，下回合使自身獲得1層 [Agility] 與<style=\"upgradeHighlight\">1層 [HitDamageUp] </style>(最多2次)。\n\n回合結束時，若本回合自身沒有對敵方單位造成傷害，則改為下回合使自身獲得3層 [Agility] 與<style=\"upgradeHighlight\">2層 [HitDamageUp]。</style>",
       "simpleDesc": [
         {
           "abilityID": 29148,
@@ -4749,7 +4749,7 @@
     {
       "id": 29195,
       "name": "雲紋鶴頸瓶++",
-      "desc": "斬擊1技能的拚點威力+1，命中時對目標施加2層攻擊等級降低 。\n- 對於屬於黑雲會的友方單位，該效果同樣適用於所有<style=\"upgradeHighlight\">基礎攻擊技能</style>\n\n回合開始時，使屬於黑雲會的友方單位獲得1層威力提升 ，基礎攻擊技能命中並增加流血 強度或施加流血 層數時，使自身增加<style=\"upgradeHighlight\">1～2</style>級呼吸法 強度(每回合每名友方單位最多<style=\"upgradeHighlight\">8</style>次)。",
+      "desc": "斬擊1技能的拚點威力+1，命中時對目標施加2層攻擊等級降低 。\n- 對於屬於黑雲會的友方單位，該效果同樣適用於所有<style=\"upgradeHighlight\">基礎攻擊技能</style>\n\n回合開始時，使屬於黑雲會的友方單位獲得1層威力提升 ，基礎攻擊技能命中並增加流血 強度或施加流血 層數時，使自身增加<style=\"upgradeHighlight\">1～2</style>級呼吸法 強度(每回合每名友方單位最多<style=\"upgradeHighlight\">8</style>級)。",
       "simpleDesc": [
         {
           "abilityID": 29195,

@@ -2118,7 +2118,7 @@
         {
           "level": 1,
           "name": "零距離注視",
-          "desc": "[WhenUse] 下回合對目標施加1層 [Binding]",
+          "desc": "[WhenUse] 下回合對自身施加1層 [Binding]",
           "coinlist": [
             {
               "coindescs": [
@@ -3141,7 +3141,7 @@
         {
           "level": 3,
           "name": "黎明時分",
-          "desc": "本技能的攻擊容量高於攻擊目標數時，每高於1點，使本技能造成的傷害+50%(若是集中遭遇戰，則改為以部位判定)\n[WhenUse] 下回合使除自身以外的2名友方單位獲得2層 [Protection]\n(優先使未帶有 [Protection] 且屬於黎明事務所[TabExplain]的友方單位獲得。每回合最多1次)\n[WhenUse] 若自身的 [Combustion] 強度不低於15級，則使本技能的硬幣威力+1\n[EndSkill] 觸發以下效果\n- 下回合使全體友方單位獲得3層 [DawnLight]\n- 消耗自身最多15級 [Combustion] 強度並使自身恢復體力上限(15+消耗的 [Combustion] 強度)%的體力\n- 消耗所有 [StigmaWorkshopHandStep1]",
+          "desc": "本技能的攻擊容量高於攻擊目標數時，每高於1點，使本技能造成的傷害+50%(若是集中遭遇戰，則改為以部位判定)\n[WhenUse] 下回合隨機使除自身以外的2名友方單位獲得2層 [Protection]\n(優先使未帶有 [Protection] 且屬於黎明事務所[TabExplain]的友方單位獲得。每回合最多1次)\n[WhenUse] 若自身的 [Combustion] 強度不低於15級，則使本技能的硬幣威力+1\n[EndSkill] 觸發以下效果\n- 下回合使全體友方單位獲得3層 [DawnLight]\n- 消耗自身最多15級 [Combustion] 強度並使自身恢復體力上限(15+消耗的 [Combustion] 強度)%的體力\n- 消耗所有 [StigmaWorkshopHandStep1]",
           "flavor": "煙霾戰爭中眾多激烈戰場之一。那裡某個決戰兵器殘留的一對翅膀連同空間一起熔解，宣告黎明終結的技術。\n\n「哈……差點就沒命了……」\n「喂。你能幫我……解決掉……那個怪物嗎？」",
           "coinlist": [
             {
@@ -3198,7 +3198,7 @@
         {
           "level": 4,
           "name": "黎明時分",
-          "desc": "本技能的攻擊容量高於攻擊目標數時，每高於1點，使本技能造成的傷害<style=\"highlight\">+75%</style>(若是集中遭遇戰，則改為以部位判定)\n[WhenUse] 下回合使除自身以外的2名友方單位獲得2層 [Protection]\n(優先使未帶有 [Protection] 且屬於黎明事務所[TabExplain]的友方單位獲得。每回合最多1次)\n[WhenUse] 若自身的 [Combustion] 強度不低於15級，則使本技能的硬幣威力+1\n<style=\"highlight\">[WhenUse] 主要目標的 [Combustion] 強度與 [Vibration] 強度之和每有6級，則使本技能的硬幣威力+1(最多+2)</style>\n[EndSkill] 觸發以下效果\n- 下回合使全體友方單位獲得3層 [DawnLight]\n- 消耗自身最多15級 [Combustion] 強度並使自身恢復體力上限(15+消耗的 [Combustion] 強度)%的體力\n- 消耗所有 [StigmaWorkshopHandStep1]",
+          "desc": "本技能的攻擊容量高於攻擊目標數時，每高於1點，使本技能造成的傷害<style=\"highlight\">+75%</style>(若是集中遭遇戰，則改為以部位判定)\n[WhenUse] 下回合隨機使除自身以外的2名友方單位獲得2層 [Protection]\n(優先使未帶有 [Protection] 且屬於黎明事務所[TabExplain]的友方單位獲得。每回合最多1次)\n[WhenUse] 若自身的 [Combustion] 強度不低於15級，則使本技能的硬幣威力+1\n<style=\"highlight\">[WhenUse] 主要目標的 [Combustion] 強度與 [Vibration] 強度之和每有6級，則使本技能的硬幣威力+1(最多+2)</style>\n[EndSkill] 觸發以下效果\n- 下回合使全體友方單位獲得3層 [DawnLight]\n- 消耗自身最多15級 [Combustion] 強度並使自身恢復體力上限(15+消耗的 [Combustion] 強度)%的體力\n- 消耗所有 [StigmaWorkshopHandStep1]",
           "flavor": "煙霾戰爭中眾多激烈戰場之一。那裡某個決戰兵器殘留的一對翅膀連同空間一起熔解，宣告黎明終結的技術。\n\n「哈……差點就沒命了……」\n「喂。你能幫我……解決掉……那個怪物嗎？」",
           "coinlist": [
             {

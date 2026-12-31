@@ -569,7 +569,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] 下回合使本技能硬幣威力+2"
+                  "desc": "[OnSucceedAttackHead] 使下一枚硬幣威力+2"
                 }
               ]
             },

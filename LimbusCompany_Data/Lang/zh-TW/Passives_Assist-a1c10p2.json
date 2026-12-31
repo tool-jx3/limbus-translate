@@ -30,7 +30,7 @@
       "id": 40004105,
       "name": "無法自制的身體",
       "desc": "若自身帶有 [GourmandiseAlly]，則觸發以下效果\n- 恢復等同於造成傷害量20%的體力\n- 使用技能時，對自身施加3回 [Laceration]\n- 技能命中時，使自身增加1級 [Laceration] 強度",
-      "summary": "施加1級 [Laceration] 強度",
+      "summary": "使自身增加1級 [Laceration] 強度",
       "flavor": "手臂與腿，一切都很陌生，但從體內開始的微弱鼓動，卻漸漸只想瘋狂地脈動起來。"
     },
     {

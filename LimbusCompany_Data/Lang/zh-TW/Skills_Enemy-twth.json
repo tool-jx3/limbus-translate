@@ -601,7 +601,7 @@
         {
           "level": 1,
           "name": "執行指令",
-          "desc": "若目標帶有 [IndexPrescriptTargetToPersonality]，則使本技能的拚點威力+2、造成的傷害+25%\n自身的 [Breath] 強度與目標的 [Sinking] 強度之和每有6級，則使本技能的最終威力+1(最多+3)\n[WhenUse] 若自身的 [BlessingOfIndexPrescriptEnemy] 層數不低於3層，則使本技能的硬幣威力+1\n[WhenUse] 若目標帶有 [IndexPrescriptTargetToPersonality] 或自身的 [BlessingOfIndexPrescriptEnemy] 層數不低於6層，則使本技能的最後一枚硬幣轉變為 [SuperCoin]\n[WhenUse] 使自身增加4級 [Breath] 強度與3回 [Breath]\n[DefeatDuel]\n- 本技能造成的傷害無法使目標陷入混亂，並且命中時不會觸發目標帶有的 [Sinking]",
+          "desc": "若目標帶有 [IndexPrescriptTargetToPersonality]，則使本技能的拚點威力+2、造成的傷害+25%\n自身的 [Breath] 強度與目標的 [Sinking] 強度之和每有6級，則使本技能的最終威力+1(最多+3)\n[WhenUse] 若自身的 [BlessingOfIndexPrescriptEnemy] 層數不低於3層，則使本技能的硬幣威力+1\n[WhenUse] 若目標帶有 [IndexPrescriptTargetToPersonality] 或自身的 [BlessingOfIndexPrescriptEnemy] 層數不低於6層，則使本技能的所有硬幣轉變為 [SuperCoin]\n[WhenUse] 使自身增加4級 [Breath] 強度與3回 [Breath]\n[DefeatDuel]\n- 本技能造成的傷害無法使目標陷入混亂，並且命中時不會觸發目標帶有的 [Sinking]",
           "coinlist": [
             {
               "coindescs": [
@@ -696,7 +696,7 @@
         {
           "level": 1,
           "name": "執行指令",
-          "desc": "若目標帶有 [IndexPrescriptTargetToPersonality]，則使本技能的拚點威力+2、造成的傷害+25%\n自身的 [Breath] 強度與目標的 [Sinking] 強度之和每有6級，則使本技能的最終威力+1(最多+3)\n[WhenUse] 若自身的 [BlessingOfIndexPrescriptEnemy] 層數不低於3層，則使本技能的硬幣威力+1\n[WhenUse] 若目標帶有 [IndexPrescriptTargetToPersonality] 或自身的 [BlessingOfIndexPrescriptEnemy] 層數不低於6層，則使本技能的最後一枚硬幣轉變為 [SuperCoin]\n[WhenUse] 使自身增加3級 [Breath] 強度與4回 [Breath]\n[DefeatDuel]\n- 本技能造成的傷害無法使目標陷入混亂，並且命中時不會觸發目標帶有的 [Sinking]",
+          "desc": "若目標帶有 [IndexPrescriptTargetToPersonality]，則使本技能的拚點威力+2、造成的傷害+25%\n自身的 [Breath] 強度與目標的 [Sinking] 強度之和每有6級，則使本技能的最終威力+1(最多+3)\n[WhenUse] 若自身的 [BlessingOfIndexPrescriptEnemy] 層數不低於3層，則使本技能的硬幣威力+1\n[WhenUse] 若目標帶有 [IndexPrescriptTargetToPersonality] 或自身的 [BlessingOfIndexPrescriptEnemy] 層數不低於6層，則使本技能的所有硬幣轉變為 [SuperCoin]\n[WhenUse] 使自身增加3級 [Breath] 強度與4回 [Breath]\n[DefeatDuel]\n- 本技能造成的傷害無法使目標陷入混亂，並且命中時不會觸發目標帶有的 [Sinking]",
           "coinlist": [
             {
               "coindescs": [

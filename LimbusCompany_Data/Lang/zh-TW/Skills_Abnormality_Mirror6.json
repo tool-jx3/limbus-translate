@@ -863,7 +863,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度與3回 [Burst]"
+                  "desc": "[OnSucceedAttack] 使目標增加3回 [Laceration] 與3回 [Burst]"
                 }
               ]
             },
@@ -1502,7 +1502,7 @@
         {
           "level": 1,
           "name": "遊戲到此為止",
-          "desc": "[StartBattle] 使全體友方單位的理智值恢復10點\n[EndBattle] 若有陷入恐慌的友方單位，則下回合開始時解除其恐慌並使其的理智值恢復為0點\n[EndBattle] 使全體友方單位獲得1層 [HitResultUp]",
+          "desc": "[StartBattle] 使全體友方單位的理智值恢復10點\n[EndBattle] 若有陷入恐慌的友方單位，則下回合開始時解除其恐慌並使其的理智值恢復為0點\n[EndBattle] 下回合使全體友方單位獲得1層 [HitResultUp]",
           "coinlist": [
             {
               "coindescs": [

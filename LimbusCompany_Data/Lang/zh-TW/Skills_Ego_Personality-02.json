@@ -989,7 +989,7 @@
           "level": 1,
           "name": "紅艷煞",
           "abName": "紅焰蛾",
-          "desc": "[CantIdentify]\n隨機指定目標\n[BeforeAttack] 所有攻擊目標以及自身帶有的 [Combustion] 強度之和每有10級，將使本技能的最終威力 +1 (最多+2)\n[EndSkill] 對自身施加10級 [Combustion] 強度與1回 [Combustion]\n[EndSkill] 若自身帶有的 [Combustion] 強度至少25級，則下回合使自身獲得2層 [CrimsonDamageUp] (每回合最多1次)\n[EndSkill] 當自身體力值不滿50%時，自身每帶有10級 [Combustion] 強度，使自身恢復5點理智值 (最多10點)",
+          "desc": "[CantIdentify]\n隨機指定目標\n[BeforeAttack] 所有攻擊目標以及自身帶有的 [Combustion] 強度之和每有10級，將使本技能的最終威力 +1 (最多+2)\n[EndSkill] 對自身施加10級 [Combustion] 強度與1回 [Combustion]\n[EndSkill] 若自身帶有的 [Combustion] 強度至少25級，則下回合使自身獲得2層 [CrimsonDamageUp] (每回合最多1次)\n[EndSkill] 若自身已失去的體力不低於50%，自身每帶有10級 [Combustion] 強度，使自身恢復5點理智值 (最多10點)",
           "coinlist": [
             {
               "coindescs": [
@@ -1018,7 +1018,7 @@
           "level": 3,
           "name": "紅艷煞",
           "abName": "紅焰蛾",
-          "desc": "[CantIdentify]\n隨機指定目標\n[BeforeAttack] 所有攻擊目標以及自身帶有的 [Combustion] 強度之和每有10級，將使本技能的最終威力 +1 (最多+2)\n[EndSkill] 對自身施加10級 [Combustion] 強度與1回 [Combustion]\n[EndSkill] 若自身帶有的 [Combustion] 強度至少25級，則下回合使自身獲得2層 [CrimsonDamageUp] (每回合最多1次)\n[EndSkill] 當自身體力值不滿50%時，自身每帶有10級 [Combustion] 強度，使自身恢復5點理智值 (最多10點)",
+          "desc": "[CantIdentify]\n隨機指定目標\n[BeforeAttack] 所有攻擊目標以及自身帶有的 [Combustion] 強度之和每有10級，將使本技能的最終威力 +1 (最多+2)\n[EndSkill] 對自身施加10級 [Combustion] 強度與1回 [Combustion]\n[EndSkill] 若自身帶有的 [Combustion] 強度至少25級，則下回合使自身獲得2層 [CrimsonDamageUp] (每回合最多1次)\n[EndSkill] 若自身已失去的體力不低於50%，自身每帶有10級 [Combustion] 強度，使自身恢復5點理智值 (最多10點)",
           "coinlist": [
             {
               "coindescs": [
@@ -1050,7 +1050,7 @@
           "level": 4,
           "name": "紅艷煞",
           "abName": "紅焰蛾",
-          "desc": "[CantIdentify]\n隨機指定目標\n[BeforeAttack] 所有攻擊目標以及自身帶有的 [Combustion] 強度之和每有10級，將使本技能的最終威力 +1 (最多+2)\n[EndSkill] 對自身施加10級 [Combustion] 強度與1回 [Combustion]\n[EndSkill] 若自身帶有的 [Combustion] 強度至少25級，則下回合使自身獲得2層 [CrimsonDamageUp] (每回合最多1次)\n[EndSkill] 當自身體力值不滿50%時，自身每帶有10級 [Combustion] 強度，使自身恢復5點理智值 (<style=\"highlight\">最多15點</style>)",
+          "desc": "[CantIdentify]\n隨機指定目標\n[BeforeAttack] 所有攻擊目標以及自身帶有的 [Combustion] 強度之和每有10級，將使本技能的最終威力 +1 (最多+2)\n[EndSkill] 對自身施加10級 [Combustion] 強度與1回 [Combustion]\n[EndSkill] 若自身帶有的 [Combustion] 強度至少25級，則下回合使自身獲得2層 [CrimsonDamageUp] (每回合最多1次)\n[EndSkill] 若自身已失去的體力不低於50%，自身每帶有10級 [Combustion] 強度，使自身恢復5點理智值 (<style=\"highlight\">最多15點</style>)",
           "coinlist": [
             {
               "coindescs": [

@@ -501,7 +501,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 下回合隨機使除自身以外的1名友方單位獲得2層強壯 "
+                  "desc": "[OnSucceedAttack] 下回合隨機使1名友方單位獲得2層傷害強化 "
                 }
               ]
             }

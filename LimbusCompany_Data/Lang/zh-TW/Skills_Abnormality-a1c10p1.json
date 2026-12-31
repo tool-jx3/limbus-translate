@@ -64,7 +64,7 @@
         {
           "level": 1,
           "name": "這是無法試穿的商品，客人。",
-          "desc": "[CantChangeTarget]\n若目標<color=#ff6000><mark=#ff000040><b><u>裝備了守備技能，則取消本效果</u></b></mark></color>\n[WhenUse] 自身每帶有1級 [ChargeNoir] 強度，則使本技能造成的傷害+10%(最多+50%)",
+          "desc": "[CantChangeTarget]\n若目標<color=#ff6000><mark=#ff000040><b><u>裝備了守備技能，則取消本技能</u></b></mark></color>\n[WhenUse] 自身每帶有1級 [ChargeNoir] 強度，則使本技能造成的傷害+10%(最多+50%)",
           "coinlist": [
             {
               "coindescs": [
@@ -301,7 +301,7 @@
                   "desc": "[UnBrokenCoinOnSucceedAttack] 使自身恢復等同於本硬幣最終傷害量的體力(每個技能最多100點)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 消耗自身的3回 [ChargeRouge] 並重復使用本硬幣(最多3次)"
+                  "desc": "[OnSucceedAttack] 消耗自身的3回 [ChargeRouge] 並重複使用本硬幣(最多3次)"
                 },
                 {
                   "desc": "[ReUseOnSucceedAttack] 觸發目標的 [Laceration]，並使其減少1回 [Laceration]"
@@ -2203,7 +2203,7 @@
         {
           "level": 1,
           "name": "我……想……要",
-          "desc": "若自身帶有的 [Laceration] 強度不低於6級，則使本技能的硬幣傷害+1\n[WhenUse] 主要目標每帶有4級 [Laceration] 強度，則使本技能的最終威力+2(最多+4)\n[DefeatDuel] 使自身減少2回 [ChargeRouge]\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+          "desc": "若自身帶有的 [Laceration] 強度不低於6級，則使本技能的硬幣威力+1\n[WhenUse] 主要目標每帶有4級 [Laceration] 強度，則使本技能的最終威力+2(最多+4)\n[DefeatDuel] 使自身減少2回 [ChargeRouge]\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
           "coinlist": [
             {
               "coindescs": [

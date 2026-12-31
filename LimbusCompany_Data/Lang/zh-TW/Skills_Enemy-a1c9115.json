@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "斬絕蒼空",
-          "desc": "[StartBattle] 若目標的 [Laceration] 強度不低於5級，則使本技能的攻擊容量+1\n[StartBattle] 若本回合自身使用的攻擊技能不低於4個，則使本技能的最終威力+5\n[WinDuel] 使全體友方單位恢復15點理智值\n若目標的 [Laceration] 強度不低於7級，則使本技能造成的傷害+30%",
+          "desc": "[StartBattle] 若主要目標的 [Laceration] 強度不低於5級，則使本技能的攻擊容量+1\n[StartBattle] 若本回合自身使用的攻擊技能不低於4個，則使本技能的最終威力+5\n[WinDuel] 使全體友方單位恢復15點理智值\n若目標的 [Laceration] 強度不低於7級，則使本技能造成的傷害+30%",
           "coinlist": [
             {
               "coindescs": [

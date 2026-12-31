@@ -188,7 +188,7 @@
     {
       "id": 960201,
       "name": "精靈酒",
-      "desc": "若體力為0點，則下回合隨機對3名人格施加5層 [TipsinessRail]，且對其餘人格在下回合施加5層 [ParryingResultDown]\n\n回合結束時，若擊殺了精靈酒，則下回合使紳士精靈的本體體力恢復10%，並使其獲得2層 [Enhancement]、2層 [Agility] 與2層 [Protection]"
+      "desc": "若體力為0點，則下回合隨機對3名人格施加5層 [TipsinessRail]，且對其餘人格在下回合施加5層 [ParryingResultDown]\n\n回合結束時，精靈酒消失，並於下回合使紳士精靈的本體體力恢復10%，並使其獲得2層 [Enhancement]、2層 [Agility] 與2層 [Protection]"
     },
     {
       "id": 960301,
@@ -338,7 +338,7 @@
     {
       "id": 961704,
       "name": "刺眼的嫉妒",
-      "desc": "若自身處於 [EnhanceRose]，則回合開始時，自身透過技能效果獲得的 [Charge] 強度額外+1級\n若自身處於 [EnhanceRose]，則自身陣亡時，使全體敵方單位獲得4回 [Charge]"
+      "desc": "若自身處於 [EnhanceRose]，則回合開始時，自身透過技能效果施加的 [Charge] 回數額外+1回\n若自身處於 [EnhanceRose]，則自身陣亡時，使全體敵方單位獲得4回 [Charge]"
     }
   ]
 }

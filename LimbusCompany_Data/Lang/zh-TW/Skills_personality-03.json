@@ -1874,7 +1874,7 @@
         {
           "level": 2,
           "name": "奉主管老爺之命登場！",
-          "desc": "<style=\"highlight\">[WhenUse] 消耗自身的5回 [ThePowerOfLoveAndHate]，使本技能拚點威力+1</style>\n[WhenUse] 使自身獲得<style=\"highlight\">3</style>回 [ThePowerOfLoveAndHate]",
+          "desc": "<style=\"highlight\">[WhenUse] 消耗自身的5回 [ThePowerOfLoveAndHate]，使本技能硬幣威力+1</style>\n[WhenUse] 使自身獲得<style=\"highlight\">3</style>回 [ThePowerOfLoveAndHate]",
           "coinlist": [
             {
               "coindescs": [
@@ -1898,7 +1898,7 @@
         {
           "level": 4,
           "name": "奉主管老爺之命登場！",
-          "desc": "[WhenUse] 消耗自身的5回 [ThePowerOfLoveAndHate]，使本技能拚點威力+1\n<style=\"highlight\">[WhenUse] 自身每帶有2級 [ThePowerOfLoveAndHate] 強度，則使本技能的硬幣威力+1 (最多+2)</style>\n[WhenUse] 使自身獲得3回 [ThePowerOfLoveAndHate]",
+          "desc": "[WhenUse] 消耗自身的5回 [ThePowerOfLoveAndHate]，使本技能硬幣威力+1\n<style=\"highlight\">[WhenUse] 自身每帶有2級 [ThePowerOfLoveAndHate] 強度，則使本技能的硬幣威力+1 (最多+2)</style>\n[WhenUse] 使自身獲得3回 [ThePowerOfLoveAndHate]",
           "coinlist": [
             {
               "coindescs": [
@@ -3190,7 +3190,7 @@
         {
           "level": 1,
           "name": "強制解放",
-          "desc": "[DuelCounter]\n[WhenUse] 使自身獲得3回 [Breath]\n[EndBattle] 當自身的 [UnlockBuff_Base] 階段低於3階，則發動以下效果(每回合最多1次)：\n- 若自身帶有 [UnlockBuff_Base]，則使自身獲得1個階段\n- 自身帶有的 [BlessingOfIndexPrescriptAlly] 低於6 / 9層時，將其增加至6 / 9層\n- 透過該方式獲得的 [BlessingOfIndexPrescriptAlly] 每有1層，則在下回合對自身施加5層的 [KarmaOfIndexAlly]",
+          "desc": "[DuelCounter]\n[WhenUse] 使自身獲得3級 [Breath] 強度\n[EndBattle] 當自身的 [UnlockBuff_Base] 階段低於3階，則發動以下效果(每回合最多1次)：\n- 若自身帶有 [UnlockBuff_Base]，則使自身獲得1個階段\n- 自身帶有的 [BlessingOfIndexPrescriptAlly] 低於6 / 9層時，將其增加至6 / 9層\n- 透過該方式獲得的 [BlessingOfIndexPrescriptAlly] 每有1層，則在下回合開始時對自身施加5層的 [KarmaOfIndexAlly]",
           "coinlist": [
             {},
             {
@@ -3212,7 +3212,7 @@
         {
           "level": 4,
           "name": "強制解放",
-          "desc": "[DuelCounter]\n<style=\"highlight\">自身每帶有1階段的 [UnlockBuff_Base]，則使本技能的最終威力+1(最多+3)</style>\n[WhenUse] 使自身獲得3回 [Breath]\n[EndBattle] 當自身的 [UnlockBuff_Base] 階段低於3階，則發動以下效果(每回合最多1次)：\n- 若自身帶有 [UnlockBuff_Base]，則使自身獲得1個階段\n- 自身帶有的 [BlessingOfIndexPrescriptAlly] 低於6 / 9層時，將其增加至6 / 9層\n- 透過該方式獲得的 [BlessingOfIndexPrescriptAlly] 每有1層，則在下回合對自身施加5層的 [KarmaOfIndexAlly]",
+          "desc": "[DuelCounter]\n<style=\"highlight\">自身每帶有1階段的 [UnlockBuff_Base]，則使本技能的最終威力+1(最多+3)</style>\n[WhenUse] 使自身獲得3級 [Breath] 強度\n[EndBattle] 當自身的 [UnlockBuff_Base] 階段低於3階，則發動以下效果(每回合最多1次)：\n- 若自身帶有 [UnlockBuff_Base]，則使自身獲得1個階段\n- 自身帶有的 [BlessingOfIndexPrescriptAlly] 低於6 / 9層時，將其增加至6 / 9層\n- 透過該方式獲得的 [BlessingOfIndexPrescriptAlly] 每有1層，則在下回合開始時對自身施加5層的 [KarmaOfIndexAlly]",
           "coinlist": [
             {},
             {

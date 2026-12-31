@@ -28,7 +28,7 @@
     {
       "id": 1020301,
       "name": "覺悟",
-      "desc": "回合開始時，若自身的呼吸法 回數不低於4回，則使自身獲得2層迅捷 。"
+      "desc": "下回合開始時，若自身的呼吸法 回數不低於4回，則使自身獲得2層迅捷 。"
     },
     {
       "id": 1030101,
@@ -573,7 +573,7 @@
     {
       "id": 1070501,
       "name": "淚雨",
-      "desc": "戰鬥開始時，消耗1層沉淪 ，並根據沉淪 強度失去相應的理智值\n受到攻擊前，根據自身帶有的沉淪 強度，獲得相應層數的守護 。(每回合最多獲得5層)\n受到攻擊時，下回合獲得1層打擊傷害強化 。(每回合最多獲得3層)"
+      "desc": "戰鬥開始時，消耗1回沉淪 ，並根據沉淪 強度失去相應的理智值\n受到攻擊前，根據自身帶有的沉淪 強度，獲得相應層數的守護 。(每回合最多獲得5層)\n受到攻擊時，下回合獲得1層打擊傷害強化 。(每回合最多獲得3層)"
     },
     {
       "id": 1070521,
@@ -1154,7 +1154,7 @@
     {
       "id": 1050802,
       "name": "追慕",
-      "desc": "若不低於3名屬於劍契組成員的友方單位陣亡\n- 透過自身的技能或硬幣效果使自身增加呼吸法 強度或回數時，使自身額外增加1級呼吸法 強度並使自身獲得1回呼吸法 \n- 若不低於5名屬於劍契組成員的友方單位陣亡，則改為額外增加2級呼吸法 強度並獲得2回呼吸法 \n- 戰鬥開始時，使自身獲得 [SwordPlayOfTheHomeland]"
+      "desc": "若除自身以外不低於3名屬於劍契組成員的友方單位陣亡\n- 透過自身的技能或硬幣效果使自身增加呼吸法 強度或回數時，使自身額外增加1級呼吸法 強度並使自身獲得1回呼吸法 \n- 若不低於5名屬於劍契組成員的友方單位陣亡，則改為額外增加2級呼吸法 強度並獲得2回呼吸法 \n- 戰鬥開始時，使自身獲得 [SwordPlayOfTheHomeland]"
     },
     {
       "id": 1090801,
@@ -1290,7 +1290,7 @@
     {
       "id": 1120901,
       "name": "無盡噩夢",
-      "desc": "- 戰鬥開始時，自身的理智值與上回合開始時每相差5點，使自身獲得1層 [AttackDmgUp] 並對自身施加1層 [Vulnerable] (每回合最多3次)\n- 目標每帶有1級 [Sinking] 強度，對其造成的傷害+1%(最多+20%)",
+      "desc": "- 戰鬥開始時，自身的理智值與上回合開始時每相差5點，使自身獲得1層 [AttackDmgUp] 並對自身施加1層 [Vulnerable] (最多3層)\n- 目標每帶有1級 [Sinking] 強度，對其造成的傷害+1%(最多+20%)",
       "summary": ""
     },
     {
@@ -1614,7 +1614,7 @@
     {
       "id": 1041011,
       "name": "蜘蛛頭 / 骷髏頭",
-      "desc": "使用獲得 [RedEyeFirst] 的硬幣攻擊敵方單位時\n- 造成的傷害+(自身的 [RedEyeFirst] 層數/2)%\n<style=\"highlight\">- 若自身的速度值高於目標3點及以上，則使造成的傷害額外+(自身的 [RedEyeFirst] 層數/2)%</style>\n- 若目標帶有 [Laceration]，則使自身獲得1層 [RedEyeFirst] (每回合最多3層)\n\n使用獲得 [PenanceFirst] 的硬幣攻擊敵方單位時\n- 造成的傷害+(自身的 [PenanceFirst] 層數/2)%\n<style=\"highlight\">- 若目標的理智值低於自身，則使造成的傷害額外+(自身的 [PenanceFirst] 層數/2)%(沒有理智值的目標視作理智值為0點)</style>\n- 若自身的理智值不低於20點，則使自身獲得1層 [PenanceFirst] (每回合最多3層)\n\n<style=\"highlight\">受到敵方單位攻擊時，使自身獲得1層 [PenanceFirst] (每回合最多3層)</style>",
+      "desc": "使用獲得 [RedEyeFirst] 的硬幣攻擊敵方單位時\n- 造成的傷害+(自身的 [RedEyeFirst] 層數/2)%\n<style=\"highlight\">- 若自身的速度值高於目標3點及以上，則使造成的傷害額外+(自身的 [RedEyeFirst] 層數/2)%</style>\n- 若目標帶有 [Laceration]，則使自身獲得1層 [RedEyeFirst] (每回合最多3層)\n\n使用獲得 [PenanceFirst] 的硬幣攻擊敵方單位時\n- 造成的傷害+(自身的 [PenanceFirst] 層數/2)%\n<style=\"highlight\">- 若目標的理智值低於自身，則使造成的傷害額外+(自身的 [PenanceFirst] 層數/2)%(沒有理智值的目標視作理智值為0點)</style>\n- 若自身的理智值不低於20點，則使自身獲得1層 [PenanceFirst] (每回合最多3層)\n\n<style=\"highlight\">受到敵方單位攻擊時，使自身獲得1層 [PenanceFirst] (最多3層)</style>",
       "summary": "獲得赤瞳 的硬幣造成的傷害增加。若目標帶有流血 ，則使自身獲得1層赤瞳 \n獲得懺悔 的硬幣造成的傷害增加。若自身的理智值不低於20點，則使自身獲得1層懺悔 \n受到敵方單位攻擊時，使自身獲得1層懺悔 (最多3層)"
     },
     {
@@ -1938,7 +1938,7 @@
     {
       "id": 1021121,
       "name": "餘熱",
-      "desc": "理智值最低的1名友方單位透過基礎攻擊技能的命中時效果增加 [Combustion] 強度時，使其額外增加2級 [Combustion] 強度(每回合最多3次)\n- 若該友方單位攻擊的目標的 [Combustion] 強度不低於30級，則改為施加1回 [Combustion] (每回合最多3次)"
+      "desc": "理智值最低的1名友方單位透過基礎攻擊技能的命中時效果增加 [Combustion] 強度時，使其額外增加2級 [Combustion] 強度(最多3次)\n- 若該友方單位攻擊的目標的 [Combustion] 強度不低於30級，則改為施加1回 [Combustion] (最多3次)"
     },
     {
       "id": 1071201,
@@ -2088,12 +2088,12 @@
     {
       "id": 1061201,
       "name": "腦波充能收束鹿角",
-      "desc": "本場戰鬥中，每當自身累計消耗10回 [Charge] 時，使自身增加1級 [Charge] 強度\n\n帶有2級以上 [Charge] 強度時：\n- 使基礎攻擊技能的 [Sinking] 施加量+1(使目標增加 [Sinking] 回數，或對自身施加 [Sinking] 時不適用)\n- 基礎攻擊技能造成的傷害+( [Charge] 強度×3)%(最大15%)"
+      "desc": "本場戰鬥中，每當自身累計消耗10回 [Charge] 時，使自身增加1級 [Charge] 強度\n\n帶有2級以上 [Charge] 強度時：\n- 使基礎攻擊技能的 [Sinking] 施加量+1(僅使目標增加 [Sinking] 回數，或對自身施加 [Sinking] 時不適用)\n- 基礎攻擊技能造成的傷害+( [Charge] 強度×3)%(最大15%)"
     },
     {
       "id": 1061211,
       "name": "腦波充能收束鹿角",
-      "desc": "本場戰鬥中，每當自身累計消耗10回 [Charge] 時，使自身增加1級 [Charge] 強度\n\n帶有2級以上 [Charge] 強度時：\n<style=\"highlight\">- 每帶有2級 [Charge] 強度，則使基礎攻擊技能的 [Sinking] 施加量+1(最多+2，使目標增加 [Sinking] 回數，或對自身施加 [Sinking] 時不適用)</style>\n- 基礎攻擊技能造成的傷害+( [Charge] 強度×<style=\"highlight\">5</style>)%(最大<style=\"highlight\">25%</style>)"
+      "desc": "本場戰鬥中，每當自身累計消耗10回 [Charge] 時，使自身增加1級 [Charge] 強度\n\n帶有2級以上 [Charge] 強度時：\n<style=\"highlight\">- 每帶有2級 [Charge] 強度，則使基礎攻擊技能的 [Sinking] 施加量+1(最多+2，僅使目標增加 [Sinking] 回數，或對自身施加 [Sinking] 時不適用)</style>\n- 基礎攻擊技能造成的傷害+( [Charge] 強度×<style=\"highlight\">5</style>)%(最大<style=\"highlight\">25%</style>)"
     },
     {
       "id": 1061221,
@@ -2417,7 +2417,7 @@
     {
       "id": 1071311,
       "name": "清理堵塞用裝甲",
-      "desc": "- 若自身於戰鬥開始時體力值低於50%，則獲得( [Charge] 強度×5)點護盾(最多25點)\n- 在自身遭受攻擊前，獲得與自身的 [Charge] 回數相應的護盾(最多5點，每回合最多3次)\n- 自身使用技能所獲得的 [Charge] 回數將使自身擁有的 [Charge] 回數超出最大值時，每超出1回 [Charge] 使該技能造成的傷害+3%(最多+15%)"
+      "desc": "- 若自身於戰鬥開始時體力值低於50%，則獲得( [Charge] 強度×5)點護盾(最多25點)\n- 在自身遭受攻擊前，獲得與自身的 [Charge] 強度相應的護盾(最多5點，每回合最多3次)\n- 自身使用技能所獲得的 [Charge] 回數將使自身擁有的 [Charge] 回數超出最大值時，每超出1回 [Charge] 使該技能造成的傷害+3%(最多+15%)"
     },
     {
       "id": 1071321,
@@ -2494,7 +2494,7 @@
     {
       "id": 1121321,
       "name": "瞄準破綻",
-      "desc": "使速度值最高的1名友方單位使用基礎攻擊技能時，若該友方單位的速度值高於攻擊目標，則每相差3點速度值，對敵方施加1層 [Disarming] (每回合最多2層)",
+      "desc": "使速度值最高的1名友方單位使用基礎攻擊技能時，若該友方單位的速度值高於主要目標，則每相差3點速度值，對其施加1層 [Disarming] (每回合最多2層)",
       "summary": "施加 [Disarming]",
       "undefined": "-"
     },
@@ -2513,7 +2513,7 @@
     {
       "id": 1071403,
       "name": "炎鳥不死戰",
-      "desc": "本場戰鬥中，自身受到將體力降至0點的傷害時，無視該傷害；且本回合自身的體力不會低於1點。\n觸發後，於下回合開始時，使自身恢復(20+自身帶有的 [Combustion] )%的體力值，並解除自身帶有的 [Combustion] (最多恢復49%；每場戰鬥最多觸發1次)",
+      "desc": "本場戰鬥中，自身受到將體力降至0點的傷害時，無視該傷害；且本回合自身的體力不會低於1點。\n觸發後，於下回合開始時，使自身恢復體力上限(20+自身帶有的 [Combustion] )%的體力，並解除自身帶有的 [Combustion] (最多恢復49%；每場戰鬥最多觸發1次)",
       "summary": "不死發動"
     },
     {
@@ -2601,14 +2601,14 @@
     {
       "id": 1111421,
       "name": "鷹眼",
-      "desc": "戰鬥開始時，使1名現存體力比例最低的友方單位獲得1層 [Protection]",
+      "desc": "戰鬥開始時，下回合使1名現存體力比例最低的友方單位獲得1層 [Protection]",
       "summary": "獲得守護"
     },
     {
       "id": 1021402,
       "name": "由紙片傳達的指令",
       "desc": "回合開始時\n- 根據自身帶有的 [BlessingOfIndexPrescriptAlly] 層數，使自身獲得 [IndexPrescriptFaust_0] / [IndexPrescriptFaust_1] / [IndexPrescriptFaust_2] / [IndexPrescriptFaust_3]\n- 對隨機1名敵方單位施加 [IndexPrescriptTargetToEnemy] (集中遭遇戰時，則改為隨機部位)\n- 使自身行動槽中的基礎攻擊技能獲得 [IndexPrescriptTargetMarkToEnemy] (每格最多1個；最多2個技能)\n．自身帶有至少6層 [BlessingOfIndexPrescriptAlly] 時，則使上列效果優先指定3技能\n- 當自身處於陷入混亂、無法行動[TabExplain]、陷入恐慌或E.G.O侵蝕狀態時，使上述所有效果以及 [IndexPrescript_Base] 達成判定失效",
-      "summary": "獲得指令\n對隨機敵方目標施加指令對象\n使自身的基礎攻擊技能獲得指令之印"
+      "summary": "獲得指令\n對隨機敵方目標施加指令對象\n隨機使自身的基礎攻擊技能獲得指令之印"
     },
     {
       "id": 1021403,
@@ -2625,14 +2625,14 @@
     {
       "id": 1021421,
       "name": "遵循指令的引導……",
-      "desc": "效果將對編入順序最靠前的人格生效\n- 若有隸屬於食指的人格，則優先指定該人格\n\n戰鬥開始時，若自身位於儀表盤最左側的技能與友方單位指定了同一名敵方單位的行動槽，則每有1名除了自身以外的友方單位指定了相同行動槽時，使該技能造成的傷害+5%\n(最多+15%；當使用的技能為基礎攻擊技能時，則該效果將適用於自身與該名友方單位)",
+      "desc": "效果將對編入順序最靠前的人格生效\n- 若有隸屬於食指的人格，則優先指定該人格\n\n戰鬥開始時，若自身位於儀表盤最左側的技能與友方單位指定了同一名敵方單位的行動槽，則每有1名除了自身以外的友方單位指定了相同行動槽時，使該技能造成的傷害+5%\n(最多+15%；僅在自身與該友方單位皆以基礎攻擊技能指定主要目標時適用)",
       "summary": "根據自身以外指定本行動槽為目標的單位數量，增加造成的傷害量"
     },
     {
       "id": 1031402,
       "name": "由終端傳達的指令",
       "desc": "回合開始時：\n- 根據自身的 [UnlockBuff_Base] 階段，使自身獲得 [IndexPrescriptDon_0] / [IndexPrescriptDon_1] / [IndexPrescriptDon_2] / [IndexPrescriptDon_3]\n- 對隨機1名敵方單位施加 [IndexPrescriptTargetToEnemy] (集中遭遇戰時，則改為隨機部位)\n- 使自身行動槽中的基礎攻擊技能獲得 [IndexPrescriptTargetMarkToEnemy] (每格最多1個；最多2個技能)\n．自身至少處在 [UnlockBuffAlly_2] 或以上的階段，則使上列效果優先指定3技能\n- 當自身處於陷入混亂、無法行動[TabExplain]、陷入恐慌或E.G.O侵蝕狀態時，使上述所有效果以及 [IndexPrescript_Base_2nd] 達成判定失效\n\n回合開始時，若自身帶有 [UnlockBuffAlly_3]，則使自身獲得 [Blandishment_Shin]",
-      "summary": "獲得指令\n對隨機敵方目標施加指令對象\n使自身的基礎攻擊技能獲得指令之印"
+      "summary": "獲得指令\n對隨機敵方目標施加指令對象\n隨機使自身的基礎攻擊技能獲得指令之印"
     },
     {
       "id": 1031403,
@@ -2654,7 +2654,7 @@
     {
       "id": 1031421,
       "name": "這也是魔法的嗶嗶大人的恩惠",
-      "desc": "戰鬥開始時，使理智值最低的1名友方單位恢復15點理智值。\n- 該效果會優先指定使用加算硬幣的人格\n- 若該友方單位隸屬於食指，則額外使該名友方獲得1層 [AttackDmgUp]\n- 該效果對處在E.G.O侵蝕、陷入恐慌等狀態而無法恢復理智值的友方生效"
+      "desc": "戰鬥開始時，使理智值最低的1名友方單位恢復15點理智值。\n- 該效果會優先指定使用加算硬幣的人格\n- 若該友方單位隸屬於食指，則額外使該名友方獲得1層 [AttackDmgUp]\n- 該效果對因處在E.G.O侵蝕、陷入恐慌等狀態而無法恢復理智值的單位不生效"
     },
     {
       "id": 1081401,
@@ -2690,12 +2690,12 @@
     {
       "id": 1121401,
       "name": "如燈之目",
-      "desc": "戰鬥開始時，使自身獲得1層 [LanternGregBigBird]\n\n戰鬥開始時，若有敵方單位帶有 [DelusionGregBigBird]，則使自身恢復3點理智值\n\n回合結束時，使編入順序最早且符合以下條件的1名友方單位獲得 [ObedienceGregBigBird]\n- 自身除外的\n- 已帶有 [ObedienceGregBigBird] 的友方單位\n- 因陷入恐慌或侵蝕而無法恢復理智值的友方單位"
+      "desc": "戰鬥開始時，使自身獲得1層 [LanternGregBigBird]\n\n戰鬥開始時，若有敵方單位帶有 [DelusionGregBigBird]，則使自身恢復3點理智值\n\n回合結束時，使不符合以下條件的友方單位中編入順序最早的1名於下回合獲得 [ObedienceGregBigBird]\n- 自身\n- 已帶有 [ObedienceGregBigBird] 的友方單位\n- 因陷入恐慌、侵蝕等而無法恢復理智值的友方單位"
     },
     {
       "id": 1121411,
       "name": "如燈之目",
-      "desc": "戰鬥開始時，<style=\"highlight\">憂鬱共鳴數每有2</style>，則使自身獲得1層 [LanternGregBigBird] <style=\"highlight\">(最多3層)</style>\n\n戰鬥開始時，若有敵方單位帶有 [DelusionGregBigBird]，則使自身恢復<style=\"highlight\">5</style>點理智值\n\n回合結束時，使編入順序最早且符合以下條件的1名友方單位獲得 [ObedienceGregBigBird]\n- 自身除外的\n- 已帶有 [ObedienceGregBigBird] 的友方單位\n- 因陷入恐慌或侵蝕而無法恢復理智值的友方單位"
+      "desc": "戰鬥開始時，<style=\"highlight\">憂鬱共鳴數每有2</style>，則使自身獲得1層 [LanternGregBigBird] <style=\"highlight\">(最多3層)</style>\n\n戰鬥開始時，若有敵方單位帶有 [DelusionGregBigBird]，則使自身恢復<style=\"highlight\">5</style>點理智值\n\n回合結束時，使不符合以下條件的友方單位中編入順序最早的1名於下回合獲得 [ObedienceGregBigBird]\n- 自身\n- 已帶有 [ObedienceGregBigBird] 的友方單位\n- 因陷入恐慌、侵蝕等而無法恢復理智值的友方單位"
     },
     {
       "id": 1121421,
@@ -2732,7 +2732,7 @@
     {
       "id": 1011504,
       "name": "食指父輩",
-      "desc": "自身首次於關卡登場時，使自身獲得 [BurningWoundYisangMask]\n- 自身在關卡中首次陷入混亂時若帶有此效果，則下回合解除自身混亂(強制混亂除外)，並將 [BurningWoundYisangMask] 效果改變為 [BurningWoundYisang]\n\n當自身與食指 代行者 - <noparse>綻放</noparse>E.G.O::代行 唐吉訶德同時處在戰場上時，使唐吉軻德獲得 [SatisfyingEsteemNeeds]",
+      "desc": "自身首次於關卡登場時，使自身獲得 [BurningWoundYisangMask]\n- 自身在關卡中首次陷入混亂時若帶有此效果，則回合結束時解除自身混亂(強制混亂除外)，並將 [BurningWoundYisangMask] 效果改變為 [BurningWoundYisang]\n\n當自身與食指 代行者 - <noparse>綻放</noparse>E.G.O::代行 唐吉訶德同時處在戰場上時，使唐吉訶德獲得 [SatisfyingEsteemNeeds]",
       "summary": ""
     },
     {
@@ -2976,7 +2976,7 @@
     {
       "id": 1041504,
       "name": "時空殘影分裂",
-      "desc": "回合開始時，隨機對1名敵方單位施加 [SojiRyoshuEchoFuture] (若是集中遭遇戰，則對本體施加)\n- 每有3名屬於蜘蛛巢的友方人格陣亡，額外對1名敵方單位施加 [SojiRyoshuEchoFuture] (最多3名)\n- 戰鬥開始時，若自身基礎攻擊技能的主要目標帶有 [SojiRyoshuEchoFuture]，則在使用該技能前使用「必然殺」進行單方面攻擊(每回合最多1次)\n- 對帶有 [SojiRyoshuEchoFuture] 的單位使用基礎攻擊技能時\n．使該技能的所有硬幣轉變為 [SuperCoin]，並使該技能的最終威力+1\n．使自身獲得1層 [SojiRyoshuEchoPast] (每回合最多1次)",
+      "desc": "回合開始時，隨機對1名敵方單位施加 [SojiRyoshuEchoFuture] (若是集中遭遇戰，則對本體施加)\n- 每有3名屬於蜘蛛巢的友方人格陣亡，額外隨機對1名敵方單位施加 [SojiRyoshuEchoFuture] (最多3名)\n- 戰鬥開始時，若自身基礎攻擊技能的主要目標帶有 [SojiRyoshuEchoFuture]，則在使用該技能前使用「必然殺」進行單方面攻擊(每回合最多1次)\n- 對帶有 [SojiRyoshuEchoFuture] 的單位使用基礎攻擊技能時\n．使該技能的所有硬幣轉變為 [SuperCoin]，並使該技能的最終威力+1\n．使自身獲得1層 [SojiRyoshuEchoPast] (每回合最多1次)",
       "summary": "",
       "flavor": "「被分裂的永無止盡。被分開而去面對裂開的未來。並在那個未來之中，再度揮斬。」\n「竟然能那樣一邊分裂，一邊堅守住自我，不得不說你的毅力確實很了不起啊。」"
     },
@@ -3137,7 +3137,7 @@
     {
       "id": 1091603,
       "name": "波納堤利家之恥",
-      "desc": "自身每消耗1發 [AccelBullet]，使自身獲得2級 [Breath] 強度與2回 [Breath]\n擲出消耗 [AccelBullet] 的硬幣時，即使自身消耗了所有 [AccelBullet]，也不會因自身彈藥耗盡而取消攻擊\n\n自身被視為施加 [Combustion] 與 [Vibration] 的人格\n\n回合開始時，若自身的行動槽中存在技能「處分」，則對上回合自身最後攻擊的敵方單位施加 [TeachersPreyRodion] (若是集中遭遇戰，則改為以部位判定)\n- 若沒有目標，則對現存體力最低的敵方單位施加 [TeachersPreyRodion]"
+      "desc": "自身每消耗1發 [AccelBullet]，使自身獲得2級 [Breath] 強度與2回 [Breath]\n擲出消耗 [AccelBullet] 的硬幣時，即使自身消耗了所有 [AccelBullet]，也不會因自身彈藥耗盡而取消攻擊\n\n自身僅被視為施加 [Combustion] 與 [Vibration] 的人格\n\n回合開始時，若自身的行動槽中存在技能「處分」，則對上回合自身最後攻擊的敵方單位施加 [TeachersPreyRodion] (若是集中遭遇戰，則改為以部位判定)\n- 若沒有目標，則對現存體力最低的敵方單位施加 [TeachersPreyRodion]"
     },
     {
       "id": 1091604,
@@ -3391,7 +3391,7 @@
     {
       "id": 1101611,
       "name": "眾生之權能（les pouvoirs de la vie）",
-      "desc": "屬於丹紅派的友方單位因傷害陷入混亂時，使該友方單位使用「存有之匱乏（le manque-à-être）」(每回合最多1次，不包含強制混亂)\n\n若自身未帶有 [TransformSinclair]，\n- 不屬於丹紅派的友方單位因傷害陷入混亂時，使該友方單位使用「存有之匱乏（le manque-à-être）」(每回合最多1次，不包含強制混亂)\n\n若自身帶有 [TransformSinclair]，\n- 使自身以外屬於丹紅派的友方人格受到體力減少至0點的傷害時，體力不會降至1點以下，並使其恢復其體力上限50%的體力(無條件進位，每名人格每場戰鬥最多1次)"
+      "desc": "屬於丹紅派的友方單位因傷害陷入混亂時，使該友方單位使用「存有之匱乏（le manque-à-être）」(每回合最多1次，不包含強制混亂)\n\n若自身未帶有 [TransformSinclair]，\n- 不屬於丹紅派的友方單位因傷害陷入混亂時，使該友方單位使用「存有之匱乏（le manque-à-être）」(每場戰鬥最多1次，不包含強制混亂)\n\n若自身帶有 [TransformSinclair]，\n- 使自身以外屬於丹紅派的友方人格受到體力減少至0點的傷害時，體力不會降至1點以下，並使其恢復其體力上限50%的體力(無條件進位，每名人格每場戰鬥最多1次)"
     },
     {
       "id": 1101621,

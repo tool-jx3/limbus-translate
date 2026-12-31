@@ -1968,7 +1968,7 @@
                   "desc": "[OnSucceedAttack] 對目標施加2層 [ParadeConcentration]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] 本技能造成的傷害每使1名敵方陷入混亂、破壞部位或擊殺目標，使自身獲得1層 [BloodArmorMeursault] (最多3層)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 本技能造成的傷害每使1名敵方陷入混亂、破壞部位或擊殺目標，下回合使自身獲得1層 [BloodArmorMeursault] (最多3層)"
                 }
               ]
             }
@@ -2018,10 +2018,10 @@
                   "desc": "[OnSucceedAttack] 對目標施加2層 [ParadeConcentration]"
                 },
                 {
-                  "desc": "<style=\"highlight\">- 若自身帶有的 [FocusOnActing] 不少於2層，則對1名目標施加2層 [ParadeConcentration] (每回合最多1次)</style>"
+                  "desc": "<style=\"highlight\">- 若自身帶有的 [FocusOnActing] 不少於2層，則額外對1名目標施加2層 [ParadeConcentration] (每回合最多1次)</style>"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] 本技能造成的傷害每使1名敵方陷入混亂、破壞部位或擊殺目標，使自身獲得1層 [BloodArmorMeursault] (最多3層)<style=\"highlight\"></style>"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 本技能造成的傷害每使1名敵方陷入混亂、破壞部位或擊殺目標，下回合使自身獲得1層 [BloodArmorMeursault] (最多3層)<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -2231,7 +2231,7 @@
         {
           "level": 3,
           "name": "臨床實驗 - 粉塵灼燒",
-          "desc": "目標每帶有5層 [MeursaultBeeSpore]，使本技能造成的傷害+5%(最多+15%)\n[WhenUse] 目標的 [Combustion] 強度與 [Laceration] 強度之和每有6級，使本技能的硬幣威力+1(最多+2)\n[EndSkill] 使自身 [MeursaultSporeBulletReloading]",
+          "desc": "目標每帶有5層 [MeursaultBeeSpore]，使本技能造成的傷害+5%(最多+15%)\n[WhenUse] 主要目標的 [Combustion] 強度與 [Laceration] 強度之和每有6級，使本技能的硬幣威力+1(最多+2)\n[EndSkill] 使自身 [MeursaultSporeBulletReloading]",
           "coinlist": [
             {
               "coindescs": [
@@ -2297,7 +2297,7 @@
         {
           "level": 4,
           "name": "臨床實驗 - 粉塵灼燒",
-          "desc": "<style=\"highlight\">當本技能的攻擊容量高於攻擊目標數時，每高於1點，則使本技能造成的傷害+50%(若是集中遭遇戰，則以部位判定)</style>\n目標每帶有5層 [MeursaultBeeSpore]，使本技能造成的傷害<style=\"highlight\">+10%(最多+30%)</style>\n<style=\"highlight\">[BeforeUse] 若自身的 [MeursaultSporeBulletLong] 數量不高於2發，則消耗6點理智值並使自身獲得3發 [MeursaultSporeBulletLong]</style>\n[WhenUse] 目標的 [Combustion] 強度與 [Laceration] 強度之和每有6級，則使本技能的硬幣威力+1<style=\"highlight\">(最多+3)\n[WhenUse] 若自身帶有 [MeursaultWorkerBee]，則使本技能的拚點威力+1\n[WhenUse] 從本技能的第3枚硬幣起，使(自身的 [MeursaultWorkerBee] 層數)枚硬幣轉變為 [SuperCoin]\n[WhenUse] 若自身的 [MeursaultWorkerBee] 層數為3層，則使本技能的攻擊容量+1</style>\n[EndSkill] 使自身 [MeursaultSporeBulletReloading]",
+          "desc": "<style=\"highlight\">當本技能的攻擊容量高於攻擊目標數時，每高於1點，則使本技能造成的傷害+50%(若是集中遭遇戰，則以部位判定)</style>\n目標每帶有5層 [MeursaultBeeSpore]，使本技能造成的傷害<style=\"highlight\">+10%(最多+30%)</style>\n<style=\"highlight\">[BeforeUse] 若自身的 [MeursaultSporeBulletLong] 數量不高於2發，則消耗6點理智值並使自身獲得3發 [MeursaultSporeBulletLong]</style>\n[WhenUse] 主要目標的 [Combustion] 強度與 [Laceration] 強度之和每有6級，則使本技能的硬幣威力+1<style=\"highlight\">(最多+3)\n[WhenUse] 若自身帶有 [MeursaultWorkerBee]，則使本技能的拚點威力+1\n[WhenUse] 從本技能的第3枚硬幣起，使(自身的 [MeursaultWorkerBee] 層數)枚硬幣轉變為 [SuperCoin]\n[WhenUse] 若自身的 [MeursaultWorkerBee] 層數為3層，則使本技能的攻擊容量+1</style>\n[EndSkill] 使自身 [MeursaultSporeBulletReloading]",
           "coinlist": [
             {
               "coindescs": [

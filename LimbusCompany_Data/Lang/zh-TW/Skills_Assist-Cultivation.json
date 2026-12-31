@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "赤斬",
-          "desc": "[WhenUse] 目標每帶有3回 [Burst]，則使本技能的基礎威力+1(最多+2)",
+          "desc": "[WhenUse] 目標每帶有3級 [Burst] 強度，則使本技能的基礎威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [

@@ -2698,7 +2698,7 @@
         {
           "level": 3,
           "name": "將你膚下那脈動的紅色顏料揮灑開來吧",
-          "desc": "[WideAreaRampage]\n若目標帶有 [IntenseColorsRodion]，則使本技能造成的傷害+40%\n[WhenUse] 主要目標的 [Laceration] 強度與 [Sinking] 強度之和每有4級，則使本技能的最終威力+1(最多+2)",
+          "desc": "[WideAreaRampage]\n若目標帶有 [IntenseColorsRodion]，則使本技能造成的傷害+40%\n[WhenUse] 主要目標的 [Laceration] 強度與 [Sinking] 強度之和每有4級，則使本技能的硬幣威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [
@@ -2760,7 +2760,7 @@
         {
           "level": 4,
           "name": "將你膚下那脈動的紅色顏料揮灑開來吧",
-          "desc": "[WideAreaRampage]\n<style=\"highlight\">目標每帶有1種負面狀態，則使本技能造成的傷害+15%(最多+90%)</style>\n若目標帶有 [IntenseColorsRodion]，則使本技能造成的傷害+40%\n[WhenUse] 主要目標的 [Laceration] 強度與 [Sinking] 強度之和每有4級，則使本技能的最終威力+1(最多+2)",
+          "desc": "[WideAreaRampage]\n<style=\"highlight\">目標每帶有1種負面狀態，則使本技能造成的傷害+15%(最多+90%)</style>\n若目標帶有 [IntenseColorsRodion]，則使本技能造成的傷害+40%\n[WhenUse] 主要目標的 [Laceration] 強度與 [Sinking] 強度之和每有4級，則使本技能的硬幣威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [
@@ -3728,7 +3728,7 @@
         {
           "level": 3,
           "name": "斜裁",
-          "desc": "自身每帶有1層 [NoirScissorCut]，則使本技能造成的傷害+15%(最多+30%)\n\n[StartBattle] 使自身與除自身以外編入順序最早的1名友方單位(帶有 [NoirScissorShield] 的友方單位優先)、現存體力比率最低的1名友方單位皆獲得自身體力上限5%的護盾(最少1點，每回合最多1次)\n\n[WhenUse] 若目標的 [Vibration] 強度不低於6級，則使本技能的硬幣威力+1\n[WhenUse] 自身每帶有3級 [ChargeKhakiAlly] 強度，則使本技能的最終威力+1(最多+2)\n[WhenUse] 消耗自身5回 [ChargeKhakiAlly] 並使本技能的最終威力+2\n\n[EndSkill] 使自身獲得5回 [ChargeKhakiAlly]",
+          "desc": "自身每帶有1層 [NoirScissorCut]，則使本技能造成的傷害+15%(最多+30%)\n\n[StartBattle] 使除自身以外編入順序最早的1名友方單位(充能人格優先)、現存體力比率最低的1名友方單位皆獲得1層 [NoirScissorShield] 與自身體力上限5%的護盾(最少1點，每回合最多1次)\n\n[WhenUse] 若目標的 [Vibration] 強度不低於6級，則使本技能的硬幣威力+1\n[WhenUse] 自身每帶有3級 [ChargeKhakiAlly] 強度，則使本技能的最終威力+1(最多+2)\n[WhenUse] 消耗自身5回 [ChargeKhakiAlly] 並使本技能的最終威力+2\n\n[EndSkill] 使自身獲得5回 [ChargeKhakiAlly]",
           "coinlist": [
             {
               "coindescs": [
@@ -3765,7 +3765,7 @@
         {
           "level": 4,
           "name": "斜裁",
-          "desc": "自身每帶有1層 [NoirScissorCut]，則使本技能造成的傷害<style=\"highlight\">+30%(最多+60%)</style>\n\n[StartBattle] 使自身與除自身以外編入順序最早的1名友方單位(帶有 [NoirScissorShield] 的友方單位優先)、現存體力比率最低的1名友方單位皆獲得自身體力上限<style=\"highlight\">10%</style>的護盾(最少1點，每回合最多1次)\n\n<style=\"highlight\">[WhenUse] 目標每帶有6級 [Vibration] 強度，則使本技能的硬幣威力+1(最多+2)</style>\n[WhenUse] 自身每帶有3級 [ChargeKhakiAlly] 強度，則使本技能的最終威力+1(最多+2)\n[WhenUse] 消耗自身5回 [ChargeKhakiAlly] 並使本技能的最終威力+2\n\n[EndSkill] 使自身獲得5回 [ChargeKhakiAlly]",
+          "desc": "自身每帶有1層 [NoirScissorCut]，則使本技能造成的傷害<style=\"highlight\">+30%(最多+60%)</style>\n\n[StartBattle] 使自身與除自身以外編入順序最早的1名友方單位(充能人格優先)、現存體力比率最低的1名友方單位皆獲得1層 [NoirScissorShield] 與自身體力上限<style=\"highlight\">10%</style>的護盾(最少1點，每回合最多1次)\n\n<style=\"highlight\">[WhenUse] 目標每帶有6級 [Vibration] 強度，則使本技能的硬幣威力+1(最多+2)</style>\n[WhenUse] 自身每帶有3級 [ChargeKhakiAlly] 強度，則使本技能的最終威力+1(最多+2)\n[WhenUse] 消耗自身5回 [ChargeKhakiAlly] 並使本技能的最終威力+2\n\n[EndSkill] 使自身獲得5回 [ChargeKhakiAlly]",
           "coinlist": [
             {
               "coindescs": [

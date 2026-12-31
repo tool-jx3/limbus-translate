@@ -344,7 +344,7 @@
         {
           "level": 1,
           "name": "悲傷的擁抱",
-          "desc": "[CantChangeTarget]\n指定上回合與「表達愛意」拚點的目標\n對該目標造成的傷害固定為0點\n[StartBattle] 下回合對自身施加2層 [Vulnerable]\n[EndBattle] 使自身陷入混亂",
+          "desc": "[CantChangeTarget]\n指定上回合與「表達愛意」拚點的目標\n對該目標造成的傷害固定為0點\n[StartBattle] 對自身施加2層 [Vulnerable]，持續至下回合\n[EndBattle] 使自身陷入混亂",
           "coinlist": [
             {
               "coindescs": [

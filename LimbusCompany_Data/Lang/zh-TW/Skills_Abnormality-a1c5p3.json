@@ -96,7 +96,7 @@
         {
           "level": 1,
           "name": "6章5節",
-          "desc": "[CantDuel] [CantChangeTarget]\n代替目標承受傷害，下回合使自身陷入混亂。\n隨機對未帶有 [AaCePcBa] 的1名敵方單位施加標識 。\n[EndBattle] 使所有蠟燭恢復全部體力",
+          "desc": "[CantDuel] [CantChangeTarget]\n代替目標承受傷害，下回合使自身陷入混亂。\n下回合隨機對未帶有 [AaCePcBa] 的1名敵方單位施加標識 。\n[EndBattle] 使所有蠟燭恢復全部體力",
           "coinlist": [
             {
               "coindescs": [
@@ -1740,7 +1740,7 @@
         {
           "level": 1,
           "name": "掩蓋恐懼",
-          "desc": "[WhenUse] 對目標施加1層獵物標記 ",
+          "desc": "[WhenUse] 下回合對目標施加1層獵物標記 ",
           "coinlist": [
             {
               "coindescs": [

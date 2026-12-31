@@ -11,7 +11,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度\n- 若指定友方單位，則改為下回合使其獲得3層 [AttackUp]"
+                  "desc": "[OnSucceedAttack] 使目標增加3級 [Laceration] 強度\n- 若指定友方單位，則改為使其獲得3層 [AttackUp]，持續至下回合"
                 }
               ]
             }
@@ -30,7 +30,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加3回 [Laceration]\n- 若指定友方單位，則改為下回合使其獲得3層 [DefenseUp]  "
+                  "desc": "[OnSucceedAttack] 使目標增加3回 [Laceration]\n- 若指定友方單位，則改為使其獲得3層 [DefenseUp]，持續至下回合  "
                 }
               ]
             }

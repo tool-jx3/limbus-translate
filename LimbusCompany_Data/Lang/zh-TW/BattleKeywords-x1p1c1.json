@@ -16,14 +16,14 @@
       "id": "Yummy_Lowmorale",
       "name": "美味提升",
       "desc": "- 士氣低落\n- 回合開始時，對自身施加1層易損。",
-      "summary": "施加易損",
+      "summary": "對自身施加易損",
       "undefined": "-"
     },
     {
       "id": "Yummy_Panic",
       "name": "美味提升",
       "desc": "- 陷入恐慌\n- 回合開始時，對自身施加2層易損。",
-      "summary": "施加易損",
+      "summary": "對自身施加易損",
       "undefined": "-"
     }
   ]

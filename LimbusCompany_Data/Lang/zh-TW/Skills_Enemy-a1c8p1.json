@@ -415,7 +415,7 @@
         {
           "level": 1,
           "name": "撕扯",
-          "desc": "[WhenUse] 自身每失去20%的體力，則使本技能的基礎威力+1(最多+4)\n[WhenUse] 若目標的 [Burst] 強度不低於6級，則使本技能的硬幣威力+1(最多+2)",
+          "desc": "[WhenUse] 自身每失去20%的體力，則使本技能的基礎威力+1(最多+4)\n[WhenUse] 目標每帶有6級 [Burst] 強度，則使本技能的硬幣威力+1(最多+2)",
           "coinlist": [
             {},
             {
@@ -535,7 +535,7 @@
         {
           "level": 1,
           "name": "糾纏不放",
-          "desc": "[WhenUse] 自身每失去20%的體力，則使本技能的基礎威力+1(最多+4)\n[WhenUse] 若目標的 [Burst] 強度不低於6級，則使本技能的硬幣威力+1(最多+2)",
+          "desc": "[WhenUse] 自身每失去20%的體力，則使本技能的基礎威力+1(最多+4)\n[WhenUse] 目標每帶有6級 [Burst] 強度，則使本技能的硬幣威力+1(最多+2)",
           "coinlist": [
             {},
             {
@@ -655,7 +655,7 @@
         {
           "level": 1,
           "name": "深掘血肉",
-          "desc": "[WhenUse] 自身每失去20%的體力，則使本技能的基礎威力+1(最多+4)\n[WhenUse] 若目標的 [Burst] 強度不低於6級，則使本技能的硬幣威力+1(最多+2)",
+          "desc": "[WhenUse] 自身每失去20%的體力，則使本技能的基礎威力+1(最多+4)\n[WhenUse] 目標每帶有6級 [Burst] 強度，則使本技能的硬幣威力+1(最多+2)",
           "coinlist": [
             {},
             {
@@ -937,7 +937,7 @@
         {
           "level": 1,
           "name": "破像處決",
-          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能的硬幣威力+1(最多+2)",
+          "desc": "[WhenUse] 目標每帶有5級 [Laceration] 強度，則使本技能的硬幣威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [
@@ -1037,7 +1037,7 @@
         {
           "level": 1,
           "name": "破傷處理",
-          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能的硬幣威力+1(最多+2)",
+          "desc": "[WhenUse] 目標每帶有5級 [Laceration] 強度，則使本技能的硬幣威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [
@@ -1137,7 +1137,7 @@
         {
           "level": 1,
           "name": "斬浪",
-          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能的硬幣威力+1(最多+2)",
+          "desc": "[WhenUse] 目標每帶有5級 [Laceration] 強度，則使本技能的硬幣威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [
@@ -1250,7 +1250,7 @@
         {
           "level": 1,
           "name": "嚥口酒",
-          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能的基礎威力+1(最多+2)\n[WhenUse] 使自身獲得1層 [SipOfAlcohol]",
+          "desc": "[WhenUse] 目標每帶有5級 [Laceration] 強度，則使本技能的基礎威力+1(最多+2)\n[WhenUse] 使自身獲得1層 [SipOfAlcohol]",
           "coinlist": [
             {
               "coindescs": [
@@ -1276,7 +1276,7 @@
         {
           "level": 1,
           "name": "落酒",
-          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能的基礎威力+1(最多+2)\n\n[DefeatDuel] 使自身消耗3層 [SipOfAlcohol]",
+          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能的硬幣威力+1\n\n[DefeatDuel] 使自身消耗3層 [SipOfAlcohol]",
           "coinlist": [
             {
               "coindescs": [
@@ -1312,7 +1312,7 @@
         {
           "level": 1,
           "name": "醉",
-          "desc": "[WhenUse] 若目標的 [Laceration] 強度不低於5級，則使本技能的基礎威力+1(最多+2)\n[WhenUse] 若自身帶有 [SipOfAlcohol] 且不低於3層，則使本技能全部的硬幣轉變為 [SuperCoin]",
+          "desc": "[WhenUse] 目標每帶有5級 [Laceration] 強度，則使本技能的硬幣威力+1(最多+2)\n[WhenUse] 若自身帶有 [SipOfAlcohol] 且不低於3層，則使本技能全部的硬幣轉變為 [SuperCoin]",
           "coinlist": [
             {
               "coindescs": [

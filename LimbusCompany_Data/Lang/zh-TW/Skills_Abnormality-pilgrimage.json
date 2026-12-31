@@ -698,7 +698,7 @@
         {
           "level": 1,
           "name": "在他們堅信的善意失去價值前。",
-          "desc": "優先指定 [NervousImpairment] 層數最高的目標\n主要目標每帶有3層 [NervousImpairment]，則使本技能的基礎威力+1(最多+9)\n可無視速度值與本技能拚點\n[DefeatDuel] \n- 對自身施加3層 [ResultReduction] 與3層 [Paralysis]\n- 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂\n- 使本技能施加的 [NervousImpairment] 層數減半，且不會增加 [Sinking] 強度與 [Sinking] 回數\n- 使自身因本技能獲得的 [AbyssalVitality] 層數減半\n[EndSkill]\n- 使自身獲得100層 [AbyssalVitality]\n- 使自身獲得等同於自身體力上限20%的護盾\n- 結束本回合\n[EndBattle] 下回合開始時，在全體戰場生成 [NetherseaBrandUnit]",
+          "desc": "優先指定 [NervousImpairment] 層數最高的目標\n主要目標每帶有3層 [NervousImpairment]，則使本技能的基礎威力+1(最多+9)\n可無視速度值與本技能拚點\n[DefeatDuel] \n- 對自身施加3層 [ResultReduction] 與3層 [Paralysis]\n- 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂\n- 使本技能施加的 [NervousImpairment] 層數減半，且不會增加 [Sinking] 強度與 [Sinking] 回數\n- 使自身因本技能獲得的 [AbyssalVitality] 層數與護盾減半\n[EndSkill]\n- 使自身獲得100層 [AbyssalVitality]\n- 使自身獲得等同於自身體力上限20%的護盾\n- 結束本回合\n[EndBattle] 下回合開始時，在全體戰場生成 [NetherseaBrandUnit]",
           "coinlist": [
             {
               "coindescs": [

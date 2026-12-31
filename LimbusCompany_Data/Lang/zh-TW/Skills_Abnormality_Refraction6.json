@@ -479,10 +479,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>本硬幣造成的傷害 +(自身的 [Breath] 回數 × 2)%</u></b></mark></color> (最多+100%)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>本硬幣造成的傷害 +(自身的 [Breath] 強度 × 2)%</u></b></mark></color> (最多+100%)"
                 },
                 {
-                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若自身體力低於33%</u></b></mark></color>，則使<color=#ff6000><mark=#ff000040><b><u>本硬幣造成的傷害 +(自身的 [Breath] 回數 × 2)%</u></b></mark></color> (最多+50%)"
+                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>若自身體力低於33%</u></b></mark></color>，則使<color=#ff6000><mark=#ff000040><b><u>本硬幣造成的傷害 +(自身的 [Breath] 強度)%</u></b></mark></color> (最多+50%)"
                 }
               ]
             }
@@ -1215,7 +1215,7 @@
         {
           "level": 1,
           "name": "Furioso-Replica",
-          "desc": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>本技能不會觸發目標的守備技能</u></b></mark></color>\n可無視速度值與本技能拚點\n[WhenUse]\n- 使自身獲得3級 [Breath] 強度與3回 [Breath]\n- 拚點威力+5 (<color=#ff6000><mark=#ff000040><b><u>自身每帶有8層 [KarmaOfIndexRien]，則使獲得的拚點威力-1，最低+0</u></b></mark></color>)\n[WhenUse] 自身的理智值不低於0點時，生成1望\n- 造成的傷害+20%；最終威力+3\n[WinDuel]\n- 使自身獲得3級 [Breath] 強度與3回 [Breath]\n- 攻擊結束後，對所有被命中的目標施加3級 [Laceration] 強度、1層 [Binding] 以及1層 [Vulnerable]\n[DefeatDuel]\n- 對自身施加4層 [AttackDmgDown] 與9層 [Paralysis]\n- 本技能造成的傷害無法使目標陷入混亂，並且命中時不會觸發目標帶有的 [Sinking]\n[EndSkill] 若本技能生成了望，則使自身失去20點理智值\n[EndSkill] 結束本回合",
+          "desc": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>本技能不會觸發目標的守備技能</u></b></mark></color>\n可無視速度值與本技能拚點\n[WhenUse]\n- 使自身獲得3級 [Breath] 強度與3回 [Breath]\n- 拚點威力+5 (<color=#ff6000><mark=#ff000040><b><u>自身每帶有8層 [KarmaOfIndexRien]，則使獲得的拚點威力-1，最低+0</u></b></mark></color>)\n[WhenUse] 自身的理智值不低於0點時，生成1望\n- 造成的傷害+20%；最終威力+3\n[WinDuel]\n- 使自身獲得3級 [Breath] 強度與3回 [Breath]\n- 攻擊結束後，下回合對所有被命中的目標施加3級 [Laceration] 強度、1層 [Binding] 以及1層 [Vulnerable]\n[DefeatDuel]\n- 對自身施加4層 [AttackDmgDown] 與9層 [Paralysis]\n- 本技能造成的傷害無法使目標陷入混亂，並且命中時不會觸發目標帶有的 [Sinking]\n[EndSkill] 若本技能生成了望，則使自身失去20點理智值\n[EndSkill] 結束本回合",
           "coinlist": [
             {
               "coindescs": [
@@ -1385,7 +1385,7 @@
         {
           "level": 1,
           "name": "Furioso [Crescendo]",
-          "desc": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>本技能不會觸發目標的守備技能</u></b></mark></color>\n可無視速度值與本技能拚點\n[WhenUse]\n- 使自身獲得6級 [Breath] 強度與6回 [Breath]\n- 拚點威力+10 (<color=#ff6000><mark=#ff000040><b><u>自身每帶有8層 [KarmaOfIndexRien_2Phase]，則使獲得的拚點威力-1</u></b></mark></color>)\n[WhenUse] 自身的理智值不低於0點時，生成2望\n- 造成的傷害+40%；最終威力+5\n[WinDuel]\n- 攻擊結束後，對所有被命中的目標施加4級 [Laceration] 強度、2層 [Binding] 以及2層 [Vulnerable]\n[DefeatDuel]\n- 對自身施加6層 [AttackDmgDown] 與9層 [Paralysis]\n- 本技能造成的傷害無法使目標陷入混亂，並且命中時不會觸發目標帶有的 [Sinking]\n[EndSkill] 若本技能生成了望，則使自身失去25點理智值\n[EndSkill] 結束本回合",
+          "desc": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>本技能不會觸發目標的守備技能</u></b></mark></color>\n可無視速度值與本技能拚點\n[WhenUse]\n- 使自身獲得6級 [Breath] 強度與6回 [Breath]\n- 拚點威力+10 (<color=#ff6000><mark=#ff000040><b><u>自身每帶有8層 [KarmaOfIndexRien_2Phase]，則使獲得的拚點威力-1</u></b></mark></color>)\n[WhenUse] 自身的理智值不低於0點時，生成2望\n- 造成的傷害+40%；最終威力+5\n[WinDuel]\n- 攻擊結束後，下回合對所有被命中的目標施加4級 [Laceration] 強度、2層 [Binding] 以及2層 [Vulnerable]\n[DefeatDuel]\n- 對自身施加6層 [AttackDmgDown] 與9層 [Paralysis]\n- 本技能造成的傷害無法使目標陷入混亂，並且命中時不會觸發目標帶有的 [Sinking]\n[EndSkill] 若本技能生成了望，則使自身失去25點理智值\n[EndSkill] 結束本回合",
           "coinlist": [
             {
               "coindescs": [
@@ -1417,7 +1417,7 @@
         {
           "level": 1,
           "name": "Furioso [Lacrimosa-Crescendo]",
-          "desc": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>本技能不會觸發目標的守備技能</u></b></mark></color>\n可無視速度值與本技能拚點\n[WhenUse]\n- 使自身獲得9級 [Breath] 強度與9回 [Breath]\n- 拚點威力+15 (自身每帶有8層 [KarmaOfIndexRien_2Phase]，則使獲得的拚點威力-1)\n[WhenUse] 自身的理智值不低於0點時，生成3望\n- 造成的傷害+60%；最終威力+8\n[WinDuel]\n- 攻擊結束後，對所有被命中的目標施加5級 [Laceration] 強度、3層 [Binding] 以及3層 [Vulnerable]\n[DefeatDuel]\n- 對自身施加8層 [AttackDmgDown] 與9層 [Paralysis]\n- 本技能造成的傷害無法使目標陷入混亂，並且命中時不會觸發目標帶有的 [Sinking]\n[EndSkill] 若本技能生成了望，則使自身失去30點理智值\n[EndSkill] 結束本回合",
+          "desc": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>本技能不會觸發目標的守備技能</u></b></mark></color>\n可無視速度值與本技能拚點\n[WhenUse]\n- 使自身獲得9級 [Breath] 強度與9回 [Breath]\n- 拚點威力+15 (自身每帶有8層 [KarmaOfIndexRien_2Phase]，則使獲得的拚點威力-1)\n[WhenUse] 自身的理智值不低於0點時，生成3望\n- 造成的傷害+60%；最終威力+8\n[WinDuel]\n- 攻擊結束後，下回合對所有被命中的目標施加5級 [Laceration] 強度、3層 [Binding] 以及3層 [Vulnerable]\n[DefeatDuel]\n- 對自身施加8層 [AttackDmgDown] 與9層 [Paralysis]\n- 本技能造成的傷害無法使目標陷入混亂，並且命中時不會觸發目標帶有的 [Sinking]\n[EndSkill] 若本技能生成了望，則使自身失去30點理智值\n[EndSkill] 結束本回合",
           "coinlist": [
             {
               "coindescs": [

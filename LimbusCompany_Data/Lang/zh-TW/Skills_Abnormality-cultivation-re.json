@@ -336,7 +336,7 @@
         {
           "level": 1,
           "name": "前旋斬",
-          "desc": "[WhenUse] 使目標增加5級 [Laceration] 強度，並使本技能的硬幣威力+1(最多+2)\n[WhenUse] 使自身獲得1層 [SipOfAlcoholJin]",
+          "desc": "[WhenUse] 目標每帶有5級 [Laceration] 強度，則使本技能的硬幣威力+1(最多+2)\n[WhenUse] 使自身獲得1層 [SipOfAlcoholJin]",
           "coinlist": [
             {
               "coindescs": [
@@ -362,7 +362,7 @@
         {
           "level": 1,
           "name": "咽道酒",
-          "desc": "[WhenUse] 使目標增加5級 [Laceration] 強度，並使本技能的硬幣威力+1(最多+2)\n[WhenUse] 使自身獲得1層 [SipOfAlcoholJin]",
+          "desc": "[WhenUse] 目標每帶有5級 [Laceration] 強度，則使本技能的硬幣威力+1(最多+2)\n[WhenUse] 使自身獲得1層 [SipOfAlcoholJin]",
           "coinlist": [
             {
               "coindescs": [

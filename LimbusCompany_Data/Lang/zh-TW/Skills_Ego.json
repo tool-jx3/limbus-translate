@@ -3987,7 +3987,7 @@
           "level": 1,
           "name": "AEDD",
           "abName": "電擊蜈蚣",
-          "desc": "[CantIdentify]\n優先指定帶有充能 的單位\n[BeforeAttack] 使自身獲得5回充能 ",
+          "desc": "[CantIdentify]\n隨機優先指定1名帶有充能 的單位\n[BeforeAttack] 使自身獲得5回充能 ",
           "coinlist": [
             {
               "coindescs": [
@@ -4002,7 +4002,7 @@
           "level": 3,
           "name": "AEDD",
           "abName": "電擊蜈蚣",
-          "desc": "[CantIdentify]\n優先指定帶有充能 的單位\n[BeforeAttack] 使自身獲得7回充能 ",
+          "desc": "[CantIdentify]\n隨機優先指定1名帶有充能 的單位\n[BeforeAttack] 使自身獲得7回充能 ",
           "coinlist": [
             {
               "coindescs": [
@@ -4017,7 +4017,7 @@
           "level": 4,
           "name": "AEDD",
           "abName": "電擊蜈蚣",
-          "desc": "[CantIdentify]\n優先指定帶有充能 的單位\n[BeforeAttack] 使自身獲得10回充能 ",
+          "desc": "[CantIdentify]\n隨機優先指定1名帶有充能 的單位\n[BeforeAttack] 使自身獲得10回充能 ",
           "coinlist": [
             {
               "coindescs": [

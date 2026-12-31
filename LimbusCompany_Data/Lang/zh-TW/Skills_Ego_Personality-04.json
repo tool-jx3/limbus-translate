@@ -657,7 +657,7 @@
                   "desc": "本硬幣暴擊時造成的傷害+30%<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnStartCoin] 所有目標帶有的 [Combustion] 強度與 [Laceration] 強度之和每有10級，使本硬幣造成的傷害+1%(最多<style=\"highlight\">+50</style>)"
+                  "desc": "[OnStartCoin] 所有目標帶有的 [Combustion] 強度與 [Laceration] 強度之和每有10級，使本硬幣造成的傷害+1%(最多<style=\"highlight\">+50%</style>)"
                 },
                 {
                   "desc": "[OnStartCoin] 所有目標帶有的 [Combustion] 回數與 [Laceration] 回數之和每有10級，則使本硬幣的硬幣威力+1(最多<style=\"highlight\">+5</style>)"
@@ -812,7 +812,7 @@
                   "desc": "本硬幣暴擊時造成的傷害+30%<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnStartCoin] 所有目標帶有的 [Combustion] 強度與 [Laceration] 強度之和每有10級，使本硬幣造成的傷害+1%(最多<style=\"highlight\">+50</style>)"
+                  "desc": "[OnStartCoin] 所有目標帶有的 [Combustion] 強度與 [Laceration] 強度之和每有10級，使本硬幣造成的傷害+1%(最多<style=\"highlight\">+50%</style>)"
                 },
                 {
                   "desc": "<style=\"highlight\">[OnStartCoin] 所有目標帶有的 [Combustion] 回數與 [Laceration] 回數之和每有10級，則使本硬幣的最終威力+1(最多+5)</style>"
