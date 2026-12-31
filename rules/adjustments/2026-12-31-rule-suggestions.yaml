@@ -692,18 +692,6 @@
   zh: '[CriticalOnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回'
   reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；補上漏掉的「回數」
   rule: one-off
-- key: DungeonNode1-2.json|/dataList/0/stageList/24/desc
-  raw: raw-20261231
-  kr_sha: b3f9ca21d2b8fbcd9164fb8ffe409b8f805a70a926b81c502cd1b5538e188c30
-  zh: 在經過貨櫃時，周圍空氣變得更加寒涼。大塊的冰塊提示著我們已經即將抵達旅途的終點。
-  reason: 規則建議：同一句統一譯法；採多數；「愈發」與「更加」同義，單位數 6 對 2，統一成多數
-  rule: one-off
-- key: DungeonNode1-2.json|/dataList/0/stageList/25/desc
-  raw: raw-20261231
-  kr_sha: b3f9ca21d2b8fbcd9164fb8ffe409b8f805a70a926b81c502cd1b5538e188c30
-  zh: 在經過貨櫃時，周圍空氣變得更加寒涼。大塊的冰塊提示著我們已經即將抵達旅途的終點。
-  reason: 規則建議：同一句統一譯法；採多數；「愈發」與「更加」同義，單位數 6 對 2，統一成多數
-  rule: one-off
 - key: Skills_personality-08.json|/dataList/32/levelList/1/coinlist/1/coindescs/0/desc
   raw: raw-20261231
   kr_sha: 514b05a660b58748cb367e0c3f780cb590af345060c572d20748ad2d2b67e277
@@ -3920,12 +3908,6 @@
   zh: 獸鬃侵蝕者
   reason: 規則建議：同一句統一譯法；採多數；名稱『짐승 갈기 침식자』，多數寫「獸鬃侵蝕者」，另一種冗長
   rule: one-off
-- key: DungeonNode1-3.json|/dataList/0/stageList/21/title
-  raw: raw-20261231
-  kr_sha: 52d76a0f1916d37935d0eaa1f37d471261adadfbf4fa4462b3c46dc76539f1b2
-  zh: 地下教堂 走廊
-  reason: 規則建議：同一句統一譯法；採多數；迷宮區域名也寫「地下教堂」
-  rule: one-off
 - key: GachaTitle.json|/dataList/119/content
   raw: raw-20261231
   kr_sha: 79f5d08933a37cafbe541c968f48b55c0171f6f945d9f49c3ecc10ee5df3ce6f
@@ -5524,4 +5506,88 @@
   kr_sha: 861b60d11baa294bd9c004577cb33cf03445162643cb093c6a21ffb84d85725a
   zh: 〜
   reason: 規則建議：同一句統一譯法；指引（keywords.md）：這個狀態名稱照 KR 寫「〜」（U+301C），寫成「～」會讓技能說明裡的「1～2層」變成關鍵字連結
+  rule: one-off
+- key: DungeonArea1-3.json|/dataList/14/content
+  raw: raw-20261231
+  kr_sha: 52d76a0f1916d37935d0eaa1f37d471261adadfbf4fa4462b3c46dc76539f1b2
+  zh: 地下禮拜堂 走廊
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇改「禮拜堂」；KR 예배당、JP 礼拝堂，同一個迷宮的其他站名也寫「禮拜堂」
+  rule: one-off
+- key: DungeonArea1-3.json|/dataList/19/content
+  raw: raw-20261231
+  kr_sha: 6fd3702252495aacf9e7b8f8011d93b295e409377b09b2ba8735c968599b2657
+  zh: 地下禮拜堂
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇改「禮拜堂」；KR 예배당、JP 礼拝堂，同一個迷宮的其他站名也寫「禮拜堂」
+  rule: one-off
+- key: DungeonArea1-3.json|/dataList/21/content
+  raw: raw-20261231
+  kr_sha: ad741987a228a2275f5e68bd7a813a0b2a5d7be0186f3c8d486483447a989d28
+  zh: 禮拜堂入口
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇改「禮拜堂」；KR 예배당、JP 礼拝堂，同一個迷宮的其他站名也寫「禮拜堂」
+  rule: one-off
+- key: DungeonNode1-2.json|/dataList/0/stageList/24/desc
+  raw: raw-20261231
+  kr_sha: b3f9ca21d2b8fbcd9164fb8ffe409b8f805a70a926b81c502cd1b5538e188c30
+  zh: 穿過貨櫃那一層往下走，迎面而來的是一股寒涼的空氣。隨處可見的冰塊，暗示著終點已經不遠了。
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇照 KR 補完整；原譯漏了「穿過那層往下走」，「大塊的」「旅途的」是 KR 沒有的
+  rule: one-off
+- key: DungeonNode1-2.json|/dataList/0/stageList/25/desc
+  raw: raw-20261231
+  kr_sha: b3f9ca21d2b8fbcd9164fb8ffe409b8f805a70a926b81c502cd1b5538e188c30
+  zh: 穿過貨櫃那一層往下走，迎面而來的是一股寒涼的空氣。隨處可見的冰塊，暗示著終點已經不遠了。
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇照 KR 補完整；原譯漏了「穿過那層往下走」，「大塊的」「旅途的」是 KR 沒有的
+  rule: one-off
+- key: DungeonNode1-2.json|/dataList/0/stageList/26/desc
+  raw: raw-20261231
+  kr_sha: b3f9ca21d2b8fbcd9164fb8ffe409b8f805a70a926b81c502cd1b5538e188c30
+  zh: 穿過貨櫃那一層往下走，迎面而來的是一股寒涼的空氣。隨處可見的冰塊，暗示著終點已經不遠了。
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇照 KR 補完整；原譯漏了「穿過那層往下走」，「大塊的」「旅途的」是 KR 沒有的
+  rule: one-off
+- key: DungeonNode1-2.json|/dataList/0/stageList/27/desc
+  raw: raw-20261231
+  kr_sha: b3f9ca21d2b8fbcd9164fb8ffe409b8f805a70a926b81c502cd1b5538e188c30
+  zh: 穿過貨櫃那一層往下走，迎面而來的是一股寒涼的空氣。隨處可見的冰塊，暗示著終點已經不遠了。
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇照 KR 補完整；原譯漏了「穿過那層往下走」，「大塊的」「旅途的」是 KR 沒有的
+  rule: one-off
+- key: DungeonNode1-2.json|/dataList/0/stageList/28/desc
+  raw: raw-20261231
+  kr_sha: b3f9ca21d2b8fbcd9164fb8ffe409b8f805a70a926b81c502cd1b5538e188c30
+  zh: 穿過貨櫃那一層往下走，迎面而來的是一股寒涼的空氣。隨處可見的冰塊，暗示著終點已經不遠了。
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇照 KR 補完整；原譯漏了「穿過那層往下走」，「大塊的」「旅途的」是 KR 沒有的
+  rule: one-off
+- key: DungeonNode1-2.json|/dataList/0/stageList/29/desc
+  raw: raw-20261231
+  kr_sha: b3f9ca21d2b8fbcd9164fb8ffe409b8f805a70a926b81c502cd1b5538e188c30
+  zh: 穿過貨櫃那一層往下走，迎面而來的是一股寒涼的空氣。隨處可見的冰塊，暗示著終點已經不遠了。
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇照 KR 補完整；原譯漏了「穿過那層往下走」，「大塊的」「旅途的」是 KR 沒有的
+  rule: one-off
+- key: DungeonNode1-2.json|/dataList/0/stageList/30/desc
+  raw: raw-20261231
+  kr_sha: b3f9ca21d2b8fbcd9164fb8ffe409b8f805a70a926b81c502cd1b5538e188c30
+  zh: 穿過貨櫃那一層往下走，迎面而來的是一股寒涼的空氣。隨處可見的冰塊，暗示著終點已經不遠了。
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇照 KR 補完整；原譯漏了「穿過那層往下走」，「大塊的」「旅途的」是 KR 沒有的
+  rule: one-off
+- key: DungeonNode1-2.json|/dataList/0/stageList/31/desc
+  raw: raw-20261231
+  kr_sha: b3f9ca21d2b8fbcd9164fb8ffe409b8f805a70a926b81c502cd1b5538e188c30
+  zh: 穿過貨櫃那一層往下走，迎面而來的是一股寒涼的空氣。隨處可見的冰塊，暗示著終點已經不遠了。
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇照 KR 補完整；原譯漏了「穿過那層往下走」，「大塊的」「旅途的」是 KR 沒有的
+  rule: one-off
+- key: DungeonNode1-3.json|/dataList/0/stageList/18/title
+  raw: raw-20261231
+  kr_sha: 52d76a0f1916d37935d0eaa1f37d471261adadfbf4fa4462b3c46dc76539f1b2
+  zh: 地下禮拜堂 走廊
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇改「禮拜堂」；KR 예배당、JP 礼拝堂，同一個迷宮的其他站名也寫「禮拜堂」
+  rule: one-off
+- key: DungeonNode1-3.json|/dataList/0/stageList/19/title
+  raw: raw-20261231
+  kr_sha: 52d76a0f1916d37935d0eaa1f37d471261adadfbf4fa4462b3c46dc76539f1b2
+  zh: 地下禮拜堂 走廊
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇改「禮拜堂」；KR 예배당、JP 礼拝堂，同一個迷宮的其他站名也寫「禮拜堂」
+  rule: one-off
+- key: DungeonNode1-3.json|/dataList/0/stageList/52/title
+  raw: raw-20261231
+  kr_sha: fce41fca70921e81c090eb9b577b9e98984804209dfec35ca37b6f75f10114fd
+  zh: 地下禮拜堂 入口
+  reason: 規則建議：同一句統一譯法；對照 MEOWPHISTO 後修正；ph 選擇改「禮拜堂」；KR 예배당、JP 礼拝堂，同一個迷宮的其他站名也寫「禮拜堂」
   rule: one-off
