@@ -1,8 +1,8 @@
 {
   "raw_tag": "raw-20261231",
   "raw_token": "l20261231_y2ARPX1Ea7VxunTJnILX",
-  "rules_commit": "8ccaac248bb1f7e5f4cd29d2b629b441cab6ca11",
-  "built_at": "2026-12-31T07:50:59Z",
+  "rules_commit": "77790020ba6a7db95849580d2a6932b193b4f583",
+  "built_at": "2026-12-31T08:30:20Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
@@ -10,15 +10,15 @@
   },
   "notes_seen": 1440,
   "zips": {
-    "zh-TW_complete_raw-20261231.zip": "301f6f023697e50409f14fd178ca34e919862b8d79265d89cd7fa0d889909569",
-    "zh-TW_text_raw-20261231.zip": "183bc4ec0d081b73753cf82476ac9fbac9b833da7f445c281a89ab74569d95b3"
+    "zh-TW_complete_raw-20261231.zip": "34d4b94a5c559461fb1768184fafaf793d55ca08d6403ec8cce7e09e1fa34efe",
+    "zh-TW_text_raw-20261231.zip": "6e8cd3e2a7f021180ce05cd3c669b6c31f66bb1e840609af54e5b6d5d32a555f"
   },
   "report": {
     "origins": {
-      "claude": 24247,
+      "claude": 24245,
       "copy": 94977,
-      "human": 2920,
-      "paratranz": 161752
+      "human": 2926,
+      "paratranz": 161748
     },
     "pending": 0,
     "needs_review": 0,
@@ -572,10 +572,10 @@
     "notes": [],
     "new_translated": 22,
     "shown": {
-      "claude": 24247,
+      "claude": 24245,
       "copy": 94977,
-      "human": 2920,
-      "paratranz": 161752
+      "human": 2926,
+      "paratranz": 161748
     },
     "misaligned": [
       {

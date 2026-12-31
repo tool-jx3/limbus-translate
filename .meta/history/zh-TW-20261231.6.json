@@ -1,0 +1,175 @@
+{
+  "tag": "zh-TW-20261231.6",
+  "prev_tag": "zh-TW-20261231.5",
+  "released_at": "2026-12-31T08:31:17Z",
+  "prev_released_at": "2026-12-31T07:51:45Z",
+  "raw_tag": "raw-20261231",
+  "prev_raw_tag": "raw-20261231",
+  "rules_commit": "77790020ba6a7db95849580d2a6932b193b4f583",
+  "prev_rules_commit": "8ccaac248bb1f7e5f4cd29d2b629b441cab6ca11",
+  "counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 7
+  },
+  "copy_counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 0
+  },
+  "other_files": [],
+  "entries": [
+    {
+      "file": "StoryData/E020X.json",
+      "field": "content",
+      "ptr": "/dataList/44/content",
+      "kind": "zh-changed",
+      "new_kr": "알. 못.",
+      "old_zh": "懂．自．懂。",
+      "new_zh": "無．知。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-ryoshu-almot.yaml",
+          "reason": "「알못」是「什麼都不懂的人」，「懂．自．懂」意思相反；取「一無所知」的「無．知」，與 ES130B「藝．無．知」同字"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/E030X.json",
+      "field": "content",
+      "ptr": "/dataList/94/content",
+      "kind": "zh-changed",
+      "new_kr": "복도. 알. 못아.",
+      "old_zh": "走廊，懂．自．懂。",
+      "new_zh": "走廊，無．知。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-ryoshu-almot.yaml",
+          "reason": "「알못」是「什麼都不懂的人」，「懂．自．懂」意思相反；取「一無所知」的「無．知」，與 ES130B「藝．無．知」同字"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/E912B.json",
+      "field": "content",
+      "ptr": "/dataList/39/content",
+      "kind": "zh-changed",
+      "new_kr": "알.못.",
+      "old_zh": "懂．自．懂。",
+      "new_zh": "無．知。",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-ryoshu-almot.yaml",
+          "reason": "「알못」是「什麼都不懂的人」，「懂．自．懂」意思相反；取「一無所知」的「無．知」，與 ES130B「藝．無．知」同字"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10410.json",
+      "field": "content",
+      "ptr": "/dataList/56/content",
+      "kind": "zh-changed",
+      "new_kr": "알.못.",
+      "old_zh": "懂．自．懂。",
+      "new_zh": "無．知。",
+      "old_origin": "claude",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-ryoshu-almot.yaml",
+          "reason": "「알못」是「什麼都不懂的人」，「懂．自．懂」意思相反；取「一無所知」的「無．知」，與 ES130B「藝．無．知」同字"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S524B.json",
+      "field": "content",
+      "ptr": "/dataList/66/content",
+      "kind": "zh-changed",
+      "new_kr": "알. 못.",
+      "old_zh": "懂．自．懂。",
+      "new_zh": "無．知。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-ryoshu-almot.yaml",
+          "reason": "「알못」是「什麼都不懂的人」，「懂．自．懂」意思相反；取「一無所知」的「無．知」，與 ES130B「藝．無．知」同字"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S524B.json",
+      "field": "content",
+      "ptr": "/dataList/70/content",
+      "kind": "zh-changed",
+      "new_kr": "어이가 없군. 이렇게 알. 못. 들이 많나?",
+      "old_zh": "荒唐。為什麼這麼多想著懂．自．懂的人。",
+      "new_zh": "荒唐。無．知的人有這麼多嗎？",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-ryoshu-almot.yaml",
+          "reason": "「알못」是「什麼都不懂的人」，「懂．自．懂」意思相反；取「一無所知」的「無．知」，與 ES130B「藝．無．知」同字"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S828B.json",
+      "field": "content",
+      "ptr": "/dataList/31/content",
+      "kind": "zh-changed",
+      "new_kr": "알. 못. 역시 솔다토 따위는 제 분수도 파악하지 못하는군. 네 놈 혀가 백 가닥이라도 모자라다.",
+      "old_zh": "懂．自．懂，區區士兵的你也搞不清自己的地位。就算有一百條舌頭也不夠用。",
+      "new_zh": "無．知，區區士兵的你也搞不清自己的地位。就算有一百條舌頭也不夠用。",
+      "old_origin": "human",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check-full.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「백 가닥」是一百條舌頭，譯文寫成「數百條」"
+        }
+      ]
+    }
+  ],
+  "causes_version": 1,
+  "rules": {
+    "adjustment:2026-12-31-ryoshu-almot.yaml": {
+      "kind": "adjustment",
+      "id": "2026-12-31-ryoshu-almot.yaml",
+      "path": "rules/adjustments/2026-12-31-ryoshu-almot.yaml",
+      "title": "2026-12-31-ryoshu-almot.yaml",
+      "commit": "77790020ba6a7db95849580d2a6932b193b4f583"
+    },
+    "adjustment:2026-12-31-story-check-full.yaml": {
+      "kind": "adjustment",
+      "id": "2026-12-31-story-check-full.yaml",
+      "path": "rules/adjustments/2026-12-31-story-check-full.yaml",
+      "title": "2026-12-31-story-check-full.yaml",
+      "commit": "77790020ba6a7db95849580d2a6932b193b4f583"
+    }
+  }
+}
