@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 34556,
+ "stop_reason": "end_turn",
+ "session_id": "358ebbdc-a746-4c2a-ad5f-fafaf3dbbfe7",
+ "total_cost_usd": 0.189242,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23527,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3568,
+  "output_tokens_details": {
+   "thinking_tokens": 2589
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23527
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3568,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23527,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23527,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3568,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23527,
+   "webSearchRequests": 0,
+   "costUSD": 0.189242,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2589,
+   "cacheCreationEphemeral5mInputTokens": 23527,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 1, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「상성」指戰鬥上的相剋，說自己對上黑兔子很吃虧，譯文「合不來」變成彼此處不好\", \"fix\": \"妳也知道，黑兔子妳和俺相剋得很，對俺太不利了。\"}, {\"n\": 9, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「아직 감이 죽지는 않았는지」是說自己的手感還沒生疏，譯文「打鐵要趁熱」是把握時機的意思，與原文無關\", \"fix\": \"俺也懂點竅門……要試試不。看來手感還沒生疏，俺也能搞出一輪望吧。\"}, {\"n\": 13, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是推測子路與衛的交情至少比不上她與我們的交情，譯文寫成衛和我們的關係尚淺，比較的對象錯了\", \"fix\": \"她和衛又如何呢？雖然不清楚，但至少交情應該比和我們的還淺。\"}, {\"n\": 40, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是推測衛若死去，我們將會自責、怨恨與後悔，譯文寫成過去已經發生的事\", \"fix\": \"我們會自責、會痛恨自己懦弱的實力，也會感到後悔吧。\"}, {\"n\": 44, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「되고 싶어 했던」是曾想成為同伴的人，譯文寫成「即將成為同伴」，漏掉了對方的意願\", \"fix\": \"但我看過太多次曾是同伴、差點成為同伴，或是曾想成為同伴的人們死去了。\"}, {\"n\": 64, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是驚訝子路挨了這刀竟然沒有斷成兩半，譯文寫成這下也會裂成兩半，意思相反\", \"fix\": \"哎呀……即使沒瞄準腦子，這樣居然也沒裂成兩半啊。\"}, {\"n\": 67, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是反問來肯定「頂多就是沒死的程度吧」，譯文「不是就這點程度吧」讀起來變成否定只有這種程度\", \"fix\": \"只是沒死而已……也就這點程度吧？\"}, {\"n\": 127, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說個人直播本來就已經開著，譯文寫成這次將會開啟直播，已發生變成未發生\", \"fix\": \"我建議您暫時停止錄影。反正我的個人直播已經開著，如需確認，可以觀看那邊的影像。\"}]",
+ "ttft_ms": 27059,
+ "type": "result",
+ "duration_ms": 34634,
+ "uuid": "75b5c909-dd2a-4e37-89a3-0cde34b93994",
+ "ttft_stream_ms": 1459,
+ "time_to_request_ms": 77,
+ "first_content_frame_ms": 1459,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

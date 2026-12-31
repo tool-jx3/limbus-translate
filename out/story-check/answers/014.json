@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30651,
+ "stop_reason": "end_turn",
+ "session_id": "d4c3877a-8419-4723-9192-bcfb08fd7b86",
+ "total_cost_usd": 0.17688199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21479,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3462,
+  "output_tokens_details": {
+   "thinking_tokens": 2463
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21479
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3462,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21479,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21479,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3462,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21479,
+   "webSearchRequests": 0,
+   "costUSD": 0.17688199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2463,
+   "cacheCreationEphemeral5mInputTokens": 21479,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 90, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是浮士德向通話對象報告格里高爾已擊潰敵人，譯文寫成格里高爾傳來報告\", \"fix\": \"在此報告，負責貼身保護的格里高爾先生已經成功擊潰敵對勢力。\"}, {\"n\": 93, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是浮士德直接向羅佳與希斯克利夫傳達狀況並請兩人繼續追蹤（下一句羅佳即回應），譯文寫成請第三者代為傳話給他們\", \"fix\": \"向羅佳小姐、希斯克利夫先生傳達。貼身保護方面發生狀況。請兩位繼續追蹤有無其他敵對勢力增援。\"}, {\"n\": 113, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是客戶那邊已經碰上敵對勢力，譯文把遭遇敵人的一方寫成「我們」\", \"fix\": \"客戶那邊已經遭遇敵對勢力。那你所說的可以判斷為外部敵對勢力……\"}, {\"n\": 119, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說會動用三個科，是因為可能發生相應規模的事件，譯文寫成這次委託值得如此，少了「會出事」的意思，也接不上後面的舉例\", \"fix\": \"既然4、5、6科集體出動，也就說明有可能發生相應規模的事件。應該是這樣。\"}, {\"n\": 146, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說到了這個地步，消息已經傳遍都市各處，譯文寫成這樣的事情在都市到處都有\", \"fix\": \"副會長，到了這個地步，消息已經傳遍都市各處了。黑雲會也不是只有一兩個組員。\"}, {\"n\": 147, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說到處都打聽不到圖書館的半點消息，所以傳聞可能不是真的，譯文寫成只要聽到「圖」字，傳聞就可能是真的，意思完全相反\", \"fix\": \"不管在哪裡都連圖書館的「圖」字都沒聽到，這麼看來，傳聞也有可能不是真的……\"}, {\"n\": 149, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說她不是會不留任何消息就死去的人，若不是刻意藏匿就不可能這樣消失，譯文漏掉「不是會這樣死去的人」的判斷，又把「藏匿」譯成「失蹤」，推論不通\", \"fix\": \"那位大人不是會不留下任何消息就死在某處的人……如果不是刻意藏匿起來的話，想必也不可能像一縷煙一樣就消失了。\"}]",
+ "ttft_ms": 23058,
+ "type": "result",
+ "duration_ms": 30783,
+ "uuid": "423985a7-2f7a-48ca-9343-4b30bee42a56",
+ "ttft_stream_ms": 1418,
+ "time_to_request_ms": 131,
+ "first_content_frame_ms": 1418,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

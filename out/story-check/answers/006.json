@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26999,
+ "stop_reason": "end_turn",
+ "session_id": "b175d9a8-1f24-4876-9eab-9390542b247f",
+ "total_cost_usd": 0.191627,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25132,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3286,
+  "output_tokens_details": {
+   "thinking_tokens": 2770
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25132
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3286,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25132,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25132,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3286,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25132,
+   "webSearchRequests": 0,
+   "costUSD": 0.191627,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2770,
+   "cacheCreationEphemeral5mInputTokens": 25132,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 59, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「열 살 남짓」是十歲左右、剛過十歲，譯文「十幾歲」會讓人以為是十多歲的少年\", \"fix\": \"當時我也才十歲出頭，所以也不太清楚……\"}, {\"n\": 67, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是祈願這次實驗也能成功、好讓鴻園眾人更接近永生，實驗尚未有結果，譯文寫成已經成功並已邁進一步\", \"fix\": \"一如既往……願這次的實驗也能……成功……讓鴻園全體生命……離永恆的……生命更進一步……\"}, {\"n\": 72, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「황금」在此與白芍藥並列為藥材，指的是黃芩（JP 亦作黄芩），譯文誤作金屬的黃金\", \"fix\": \"嗯。在其中加入屬金的黃芩或白芍藥，可以使材料的氣性相生調和。\"}, {\"n\": 105, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說「在限定時間結束時才決定名次」這件事是第二輪的核心，譯文把「게」誤解為物品，變成決定名次的物品才是核心，與後文躲到最後的策略接不上\", \"fix\": \"在規定時間結束時決定名次，是第二輪家主選拔的核心……\"}]",
+ "ttft_ms": 23747,
+ "type": "result",
+ "duration_ms": 27052,
+ "uuid": "50e508dd-43df-4c45-9364-a787e05cb427",
+ "ttft_stream_ms": 1628,
+ "time_to_request_ms": 53,
+ "first_content_frame_ms": 1628,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

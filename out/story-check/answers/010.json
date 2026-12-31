@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 45033,
+ "stop_reason": "end_turn",
+ "session_id": "9c97e664-24b6-430c-a636-de2eceb0520c",
+ "total_cost_usd": 0.209237,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22302,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4874,
+  "output_tokens_details": {
+   "thinking_tokens": 3538
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22302
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4874,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22302,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22302,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4874,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22302,
+   "webSearchRequests": 0,
+   "costUSD": 0.209237,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3538,
+   "cacheCreationEphemeral5mInputTokens": 22302,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 27, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是最後還有一樣「需要的東西」（即下文的那塊碎片），譯文寫成還要「做最後一件事」，與後面的「那塊碎片」接不上\", \"fix\": \"沒錯！為此，我們還需要最後一樣東西。\"}, {\"n\": 64, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「목숨을 구걸하는 호소」是哀求饒命，譯文寫成「愛惜生命」，失去乞求活命的意思\", \"fix\": \"哼，意料之中。你是在乞求饒命嗎？\"}, {\"n\": 71, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是承接上句的目的「為了讓大家都能得到所追求的東西」，譯文寫成「正因如此才都能如願以償」，把目的變成了已成立的結果\", \"fix\": \"為了讓……每個人都能如願以償。\"}, {\"n\": 86, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「별」是前文要但丁尋找的那一顆真理之星，譯文寫成複數的「群星」\", \"fix\": \"當你重新睜眼時，那顆遙不可及的星星……\"}, {\"n\": 105, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是他們收留了逃跑般離開後四處飄蕩的我，「但」是轉接下一句的配不上，譯文把轉折放在「逃跑似的離開」與「收留」之間，像是我逃離了他們卻仍被收留\", \"fix\": \"雖然他們收留了逃跑似的離開後，像後巷裡被遺棄的破傘一樣飄蕩的我……\"}, {\"n\": 110, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「本來可以不必死的那些傢伙」，實際上他們已經死了，譯文寫成「那群沒死的傢伙」，變成是和倖存者一起喝酒\", \"fix\": \"我現在就能和那群本來不必死的傢伙一起在後巷的酒館裡盡情嬉笑了吧。\"}, {\"n\": 111, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是下定決心要破壞之後「回去」，譯文漏掉了「回去」，而後文還會提到堂堂正正地回去\", \"fix\": \"於是我這次才真正的下定決心，要將這一切都盡可能地全部破壞掉再回去。\"}, {\"n\": 116, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是它或許是某人的朋友，而且被趕走並拋棄了，譯文寫成它是「被某個朋友」趕走並拋棄，把朋友變成了施加者\", \"fix\": \"也許，就和那天的我一樣……它也是某個人那被趕走並拋棄的朋友。\"}, {\"n\": 118, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「버릴 수 있었어」是已經做到了，譯文寫成「我感覺能」，變成尚未發生的預感\", \"fix\": \"我得以將那些守著該死技術的混帳全都收拾掉，讓他們永遠地閉上嘴、再也看不到明天的太陽。\"}, {\"n\": 143, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是格里高爾總對我們說那都是往事而輕描淡寫地帶過，且為了殺人而走到極端的是都市，譯文寫成我們把往事翻頁般繼續過活，又寫成是人被逼至極限\", \"fix\": \"……雖然他總是對我們說那些都是過往雲煙，若無其事地一語帶過，然而格里高爾卻曾身處在為了殺人而走到極限中的極限的，那都市的現場之中。\"}]",
+ "ttft_ms": 34158,
+ "type": "result",
+ "duration_ms": 45097,
+ "uuid": "a2198831-a886-4894-9b20-697a706bce51",
+ "ttft_stream_ms": 1999,
+ "time_to_request_ms": 63,
+ "first_content_frame_ms": 1999,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

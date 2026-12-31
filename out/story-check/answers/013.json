@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20467,
+ "stop_reason": "end_turn",
+ "session_id": "6cc5fde3-bbd2-468f-8d17-99fc1795b5ba",
+ "total_cost_usd": 0.16229700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23054,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2339,
+  "output_tokens_details": {
+   "thinking_tokens": 1892
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23054
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2339,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23054,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23054,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2339,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23054,
+   "webSearchRequests": 0,
+   "costUSD": 0.16229700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1892,
+   "cacheCreationEphemeral5mInputTokens": 23054,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 37, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是說次元之門與某個從未觀測過的遙遠地方「相連」，譯文寫成門本身「來自」那個地方\", \"fix\": \"那扇次元之門似乎連接著我們從未觀測過的遙遠彼方。所以，恐怕……\"}, {\"n\": 79, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是以實瑪利說自己這方沒辦法就這樣走過去不管，因為對方是出來後遇到的第一個人，譯文卻寫成對方想逃跑\", \"fix\": \"要我們就這樣走掉也不行，我們有許多事情想問妳呢……畢竟妳是我們出來後第一個遇到的人。\"}, {\"n\": 96, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是原本認為這裡不是大湖，但看到眼前怪物令人聯想到鯨的模樣後不敢確定了，譯文寫成原本猜這裡是大湖，肯定與否定顛倒，也把眼前所見寫成回想鯨的景象\", \"fix\": \"我本以為這裡不會是大湖……但看到那令人想起「鯨」的模樣，我就沒這麼確定了。\"}]",
+ "ttft_ms": 17600,
+ "type": "result",
+ "duration_ms": 20527,
+ "uuid": "985ea960-83c5-4603-822c-2d4fb91fab4d",
+ "ttft_stream_ms": 1682,
+ "time_to_request_ms": 60,
+ "first_content_frame_ms": 1682,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

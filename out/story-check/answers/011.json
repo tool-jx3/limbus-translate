@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21144,
+ "stop_reason": "end_turn",
+ "session_id": "61f32ff8-884d-439e-8846-3ef04dc81944",
+ "total_cost_usd": 0.172092,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24029,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2585,
+  "output_tokens_details": {
+   "thinking_tokens": 2165
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24029
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2585,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24029,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24029,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2585,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24029,
+   "webSearchRequests": 0,
+   "costUSD": 0.172092,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2165,
+   "cacheCreationEphemeral5mInputTokens": 24029,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 8, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「빼곡히 놓여있는」是實驗管擺得密密麻麻，ZH 誤寫成空間狹窄，也漏掉了數量眾多的意思\", \"fix\": \"來歷不明的實驗管密密麻麻地擺放著。未曾見過的人們於其中一動不動地躺著。\"}, {\"n\": 67, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 後半句是旁白自己推測「大概只有W公司的高層才能知道」，ZH 多了「肯定會認為」，變成是孩子們這麼認為\", \"fix\": \"但是身為員工的孩子不可能知道準確的原因吧。大概只有W公司的高層才能知曉。\"}, {\"n\": 117, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「뒤를 돌아보며」是回過頭看向身後的隊員下令，ZH「背過身」變成背對著他們，方向相反\", \"fix\": \"雖然另一個孩子煩躁的低語伴隨著香菸的煙霧傳了過來，但孩子無視了，回過頭對他們下了命令。\"}]",
+ "ttft_ms": 18533,
+ "type": "result",
+ "duration_ms": 21196,
+ "uuid": "72793131-50dc-46cc-8c5e-8c87085785fc",
+ "ttft_stream_ms": 1753,
+ "time_to_request_ms": 51,
+ "first_content_frame_ms": 1753,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 7020,
+ "stop_reason": "end_turn",
+ "session_id": "06f8e895-e184-4f5e-9bed-134532efd220",
+ "total_cost_usd": 0.033557,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 3986,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 669,
+  "output_tokens_details": {
+   "thinking_tokens": 507
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 3986
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 669,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 3986,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 3986,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 669,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 3986,
+   "webSearchRequests": 0,
+   "costUSD": 0.033557,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 507,
+   "cacheCreationEphemeral5mInputTokens": 3986,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 12, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是說仇甫之所以在最後階段還加入九人會，最大的原因是受李箱影響；譯文把「加入」寫成讓步的背景，變成泛指仇甫這個人受李箱影響最大，失去了加入原因的因果關係\", \"fix\": \"仇甫雖然是最後才加入九人會，但他會加入，我想也是受你的影響最大。\"}]",
+ "ttft_ms": 6143,
+ "type": "result",
+ "duration_ms": 7072,
+ "uuid": "58956203-3afe-4a78-834e-1121ed807668",
+ "ttft_stream_ms": 1143,
+ "time_to_request_ms": 52,
+ "first_content_frame_ms": 1144,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

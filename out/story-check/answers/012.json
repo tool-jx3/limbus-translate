@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20122,
+ "stop_reason": "end_turn",
+ "session_id": "7c5fed80-660a-47d6-8c5d-79af38eef5c1",
+ "total_cost_usd": 0.14866200000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20007,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2419,
+  "output_tokens_details": {
+   "thinking_tokens": 1837
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20007
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2419,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20007,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20007,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2419,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20007,
+   "webSearchRequests": 0,
+   "costUSD": 0.14866200000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1837,
+   "cacheCreationEphemeral5mInputTokens": 20007,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 3, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「태워 가며, 베어 가며, 사라져가며」承接「스스로를」，是燃燒、斬切自身而逐漸消逝，譯文寫成「斬殺一切」，把斬的對象從自己變成了他物\", \"fix\": \"燃燒自我，斬切自我，直到消逝所綻放的那一點光芒，究竟有多麼美麗。\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說這隻未知的異想體青藍無邊，且讓人無止盡地被它吸引，譯文只剩顏色深不見底，漏掉「被吸引」與「未知」\", \"fix\": \"那隻未知的異想體，身上的青藍色無邊無際，令人不知盡頭地被其吸引。\"}, {\"n\": 128, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「조금 멍하긴 해도」是回答身體狀況，指現在頭腦還有點昏沉，譯文寫成剛才發呆了一下\", \"fix\": \"<雖然頭還有點昏沉，但我沒事。話說……伊比利亞？>\"}, {\"n\": 138, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是一看到倒在海岸邊的但丁，就立刻認出他是罪人們在找的人，譯文寫成靠這句話才找到、一眼就找到人，且漏掉倒在海岸邊\", \"fix\": \"多虧了這句話，我一看到倒在海岸邊的但丁經理……就立刻認出您是他們在尋找的人。\"}]",
+ "ttft_ms": 16375,
+ "type": "result",
+ "duration_ms": 20177,
+ "uuid": "ab7bcc61-0cc3-41cb-8935-e59af803c385",
+ "ttft_stream_ms": 1607,
+ "time_to_request_ms": 55,
+ "first_content_frame_ms": 1607,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

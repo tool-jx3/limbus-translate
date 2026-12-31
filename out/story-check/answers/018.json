@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 31594,
+ "stop_reason": "end_turn",
+ "session_id": "cb1a21f5-0ece-41ea-b0d5-d94ada05b534",
+ "total_cost_usd": 0.172602,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 19647,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3706,
+  "output_tokens_details": {
+   "thinking_tokens": 3048
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 19647
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3706,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 19647,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 19647,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3706,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 19647,
+   "webSearchRequests": 0,
+   "costUSD": 0.172602,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3048,
+   "cacheCreationEphemeral5mInputTokens": 19647,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 6, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「아무 연고도 없이」是指自己沒有任何人脈關係，譯文誤解成辦公室裡全是陌生人\", \"fix\": \"即使熬夜完成了那些大家都不想做的工作，想要在沒有任何人脈的情況下獲得辦公室的認可還是很難的。\"}, {\"n\": 32, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「둘러멨다」是把倒下的罪人扛到肩上搬運，譯文寫成只是扶起\", \"fix\": \"這麼說著，尤莉摘下了防毒面具，一臉淡然地逐個扛起倒地的罪人們。\"}, {\"n\": 43, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說對方似乎並沒有特別要求他回答，譯文寫成自己沒有義務回覆\", \"fix\": \"我不認為你有特別要求我回答。\"}, {\"n\": 61, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說光看著這孩子就覺得故事已經滿滿的了，所以其他的下次再談，譯文寫成足以說明全部問題\", \"fix\": \"現在，光是看著這個孩子乾嚼止痛藥的樣子，就覺得故事已經滿滿的了。\"}, {\"n\": 130, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 承接上句的「博士」，說博士是我們邊獄島的一員，譯文把主詞換成了「我們」\", \"fix\": \"是我們「邊獄島」的一員。\"}, {\"n\": 144, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「머리가」是但丁說自己的頭不對勁，譯文寫成對別人說「你是」\", \"fix\": \"<頭、我的頭……>\"}]",
+ "ttft_ms": 27827,
+ "type": "result",
+ "duration_ms": 31648,
+ "uuid": "68271089-ee0e-4c8e-a3fe-d79bca6829a6",
+ "ttft_stream_ms": 1207,
+ "time_to_request_ms": 53,
+ "first_content_frame_ms": 1207,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

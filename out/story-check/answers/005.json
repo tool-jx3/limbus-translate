@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 23312,
+ "stop_reason": "end_turn",
+ "session_id": "f943dab9-2d89-4889-9c57-70a6b150b849",
+ "total_cost_usd": 0.175417,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23718,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2829,
+  "output_tokens_details": {
+   "thinking_tokens": 2351
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23718
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2829,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23718,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23718,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2829,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23718,
+   "webSearchRequests": 0,
+   "costUSD": 0.175417,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2351,
+   "cacheCreationEphemeral5mInputTokens": 23718,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 35, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「자릿세」是幫派向地盤內的人收的場地費、保護費，ZH 譯成「過路費」，與後文另指的「통행세」（過路費）混為一談\", \"fix\": \"又是因為保護費啊，地盤啊之類的事情爭起來了吧。\"}, {\"n\": 115, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「아마도」是良秀自己的推測（大概會直接進行），ZH 寫成「他說會」，變成旁白者親口說過\", \"fix\": \"大概會直．進。\"}, {\"n\": 116, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是推測旁白者（若還在）本來應該會親自出來主持，ZH 寫成他現在要進場，且把主持活動說成參與拍攝\", \"fix\": \"……好像是說他本來應該會直接進場主持。\"}, {\"n\": 142, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是王把空虛傳給了家人們，ZH 的「返還於己身的王」讀起來像王把空虛還給自己，承受的對象不對\", \"fix\": \"所以家人們等待著。等待著那將空虛感傳給了他們的王，等待著那位創造者再次獨愛著家族的時刻。\"}]",
+ "ttft_ms": 19932,
+ "type": "result",
+ "duration_ms": 23386,
+ "uuid": "1cafbb57-aa28-429c-b35e-0a0ea33947fd",
+ "ttft_stream_ms": 1287,
+ "time_to_request_ms": 74,
+ "first_content_frame_ms": 1287,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25892,
+ "stop_reason": "end_turn",
+ "session_id": "61a1d436-a192-450e-842e-0b2544f96c5a",
+ "total_cost_usd": 0.178492,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25297,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2588,
+  "output_tokens_details": {
+   "thinking_tokens": 2068
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25297
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2588,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25297,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25297,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2588,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25297,
+   "webSearchRequests": 0,
+   "costUSD": 0.178492,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2068,
+   "cacheCreationEphemeral5mInputTokens": 25297,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 29, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「샤프」是自動鉛筆，下屬把 Gesellschaft 聽錯，問要不要自己去拿來給她；ZH 譯成「轉動軸」，還把「我拿來給您」寫成「您要帶上」\", \"fix\": \"自、自動鉛筆？要我幫您拿自動鉛筆過來嗎？\"}, {\"n\": 58, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是感嘆戰鬥結束得比想像中無趣、平淡，ZH 卻寫成催促別想這種事、趕緊結束\", \"fix\": \"結束得比想像中還沒意思啊。\"}, {\"n\": 79, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「저 사람」單指原本在村裡的邁爾斯一人，ZH 寫成「這些村民」，變成泛指多名村民\", \"fix\": \"哈……你們剛剛才吃這麼多苦頭，竟然還敢相信那個村民的話？\"}, {\"n\": 125, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「오리지늄 기술」是指源石科技、工程技術，ZH 的「源石技藝」在該世界觀中是指施放法術的能力，是另一個概念\", \"fix\": \"因為和一般的源石技術完全不同，現在應該沒有能夠進行維修的技術人員了。這種情況下……\"}]",
+ "ttft_ms": 21731,
+ "type": "result",
+ "duration_ms": 25955,
+ "uuid": "83bd79d4-da11-4b2e-8601-d4c3d5d04b22",
+ "ttft_stream_ms": 1771,
+ "time_to_request_ms": 63,
+ "first_content_frame_ms": 1771,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29894,
+ "stop_reason": "end_turn",
+ "session_id": "ee2f83b1-e7bd-4488-813f-961b320ef332",
+ "total_cost_usd": 0.188337,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23838,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3445,
+  "output_tokens_details": {
+   "thinking_tokens": 2266
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23838
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3445,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23838,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23838,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3445,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23838,
+   "webSearchRequests": 0,
+   "costUSD": 0.188337,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2266,
+   "cacheCreationEphemeral5mInputTokens": 23838,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 23, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是同伴們偷偷瞄孩子的臉色，譯文寫成等待孩子表態\", \"fix\": \"面對著如果超過事務所的預算，代表就必須自掏腰包的事實，同伴們偷偷瞄著孩子的臉色。\"}, {\"n\": 44, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「쉼 없이」是不停地連續扣扳機，譯文寫成立刻扣下扳機，變成只開一槍\", \"fix\": \"突入煙氣中的瞬間，孩子就不停地扣動扳機。\"}, {\"n\": 45, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 是那些射擊大部分都打偏了，譯文把「대부분」誤作推測的「大約」，並寫成只有一槍\", \"fix\": \"那些射擊大部分都打偏了，但孩子的目的並不是直接放倒信徒。\"}, {\"n\": 48, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 是呼叫聲還沒結束槍聲就響了，譯文寫成呼聲結束後不久才響，時間先後顛倒\", \"fix\": \"對講機傳來的呼聲還未結束，就響起一聲短促的槍響。\"}, {\"n\": 49, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「현란하게」是修飾信徒令人眼花撩亂的動作，譯文改成修飾子彈華麗地粉碎腦袋\", \"fix\": \"順應指示發射的同伴的子彈，粉碎了動作令人眼花撩亂的信徒的腦袋。\"}, {\"n\": 56, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「총기」是泛指槍枝，譯文寫成重型武器，限制的對象錯了\", \"fix\": \"非常熟悉被首腦定為禁忌的關於槍械的限制的孩子，最大限度地利用著這個情報。\"}, {\"n\": 121, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是巴士附近不速之客的聲音很多，譯文寫成只有幾個\", \"fix\": \"……我已經聽到有很多不速之客在巴士附近。\"}, {\"n\": 140, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是問眼前的神父有沒有讓哥哥聯想到家裡的黑獸，譯文寫成問他還記不記得黑獸\", \"fix\": \"他早就痛苦得瘋掉了吧。有沒有讓你想起我們家的那些黑獸，哥哥？\"}, {\"n\": 141, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是賈惜春用自己的下巴指向悽慘倒地的神父，譯文寫成她指著神父的下巴\", \"fix\": \"賈惜春用下巴指了指悽慘地倒在地上的神父，用輕蔑的語氣說道。\"}, {\"n\": 144, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「어느 날부터」是從某一天起，譯文寫成特定的「那天」，但前文並沒有提到是哪天\", \"fix\": \"從某天開始，一位叫羅倫佐的血魔來訪了很多次。起初他樂觀積極到不需要我多說什麼。\"}]",
+ "ttft_ms": 21356,
+ "type": "result",
+ "duration_ms": 29971,
+ "uuid": "d7145d80-7562-4b8c-bbb9-8bb1df76170b",
+ "ttft_stream_ms": 1298,
+ "time_to_request_ms": 77,
+ "first_content_frame_ms": 1298,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

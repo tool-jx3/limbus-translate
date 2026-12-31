@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 37763,
+ "stop_reason": "end_turn",
+ "session_id": "06454d63-95ed-435e-96a8-2f8deadd8b4c",
+ "total_cost_usd": 0.225093,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 27097,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 4480,
+  "output_tokens_details": {
+   "thinking_tokens": 3386
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 27097
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4480,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 27097,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 27097,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4480,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 27097,
+   "webSearchRequests": 0,
+   "costUSD": 0.225093,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3386,
+   "cacheCreationEphemeral5mInputTokens": 27097,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 1, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是稱讚對方沒有被混亂嚇倒、一路跟來盡了職責，譯文寫成勸對方「無需膽怯」\", \"fix\": \"你未因混亂感到膽怯，從鐵檻寺便踉踉蹌蹌地跟在我們後頭，履行了自己的職責，那本紀錄就名為《正承錄》吧。\"}, {\"n\": 3, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是「因為這是對鴻園有益的事，所以赦免無禮」，譯文把既定的理由寫成「若有益」的假設條件\", \"fix\": \"此事對鴻園有益，其中些許的無禮我便赦免，然而我仍好奇記於其中的內容。\"}, {\"n\": 21, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「為鴻園立下大功者，將獲得不死之法而登仙」的許諾，譯文把功勞寫成威望，又寫成已經登仙的人\", \"fix\": \"為鴻園立下大功之人，將獲傳不死之法，登仙至高遠之處。\"}, {\"n\": 96, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說「今後那也會是天空」，譯文漏掉「今後也」，變成只在說現在\", \"fix\": \"對我而言，那也是天空。那麼今後這也仍會是天空。\"}, {\"n\": 98, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「눈높이에 맞춰」是配合對方的理解程度來說明，譯文寫成從對方的視角來看，與後面的「在我眼裡」矛盾\", \"fix\": \"用妳能理解的方式來說……是啊，賈藍隊在我眼裡也並非守護鴻園的盾。\"}, {\"n\": 107, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「머리를 조아린」是叩首伏地表示恭順，譯文的「垂頭喪氣」是沮喪失意的意思\", \"fix\": \"鴻園的新主人，俯視著俯首叩頭的他們。\"}, {\"n\": 120, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「붉은 이슬」是紅色的露水，呼應君主之名「紅露」，譯文誤作「紅霜」\", \"fix\": \"縱使鮮血橫飛，鴻園的黎明仍結著紅露。\"}, {\"n\": 122, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 的「해가 바뀌고 달이 지는 동안」是年歲更替、歲月流逝的長時間，譯文的「日夜之間」變成短短一日夜\", \"fix\": \"歲月更迭之間，大觀園的名門一個接著一個消失……\"}, {\"n\": 137, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是已經把所學好好運用過了，譯文寫成已具備隨心所欲運用所學的能力\", \"fix\": \"過往所學已善加運用，該起身學習新知了。\"}]",
+ "ttft_ms": 30196,
+ "type": "result",
+ "duration_ms": 37809,
+ "uuid": "946eee08-c96b-448d-92b2-892b0b55562e",
+ "ttft_stream_ms": 1668,
+ "time_to_request_ms": 47,
+ "first_content_frame_ms": 1668,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

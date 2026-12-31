@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 34487,
+ "stop_reason": "end_turn",
+ "session_id": "7c161a75-738f-49e4-80de-904f9a96af3d",
+ "total_cost_usd": 0.184133,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21149,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 3919,
+  "output_tokens_details": {
+   "thinking_tokens": 3123
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21149
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3919,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 21149,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21149,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3919,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 21149,
+   "webSearchRequests": 0,
+   "costUSD": 0.184133,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3123,
+   "cacheCreationEphemeral5mInputTokens": 21149,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 3, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「한참을 기다리지」是就這樣等上好一段時間，譯文「暫時等待」變成只等一下子\", \"fix\": \"那種時刻……我只能等上好一陣子。\"}, {\"n\": 41, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「대옥 호위 말고도」是指除了黛玉的護衛以外，還有己方五人消失，譯文「除了侍衛黛玉」變成護衛黛玉這件事或黛玉本人是侍衛\", \"fix\": \"那時候除了黛玉的侍衛，我們另外的五個人也同樣消失了……\"}, {\"n\": 70, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是羅佳吞著口水、好不容易才否認了被金錢束縛的關係，譯文寫成強忍著吞口水、好像想否定些什麼，把已做到的否認變成不確定的意圖\", \"fix\": \"看著羅佳吞了一大口口水，好不容易才否認的樣子，看起來有點可憐……\"}, {\"n\": 93, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「그전의 너」是指說那句話之前的寶玉，譯文「那時的你」變成說話當時，與前一句笑得眼睛發光的描述矛盾\", \"fix\": \"在那之前的你總是陰氣沉沉、無精打采……但是，那句話真的令我很開心。\"}, {\"n\": 111, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的重點是如何與有力的候選人聯手並籌劃策略，譯文寫成有力的候選人之間該如何合作，且把「책략을 꾸미다」（籌劃策略）誤作「對症下藥」\", \"fix\": \"這次家主爭奪的重點便是該如何與有力的候選人聯手合作、籌劃策略。\"}, {\"n\": 150, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「꿈도 꿀 수 없는」是凡人連作夢都不可能企及，譯文「作夢也沒想到吧」變成對方沒有料到\", \"fix\": \"像汝等這般的凡夫俗子，可是連作夢都無法奢望的……\"}]",
+ "ttft_ms": 29426,
+ "type": "result",
+ "duration_ms": 35319,
+ "uuid": "c4dfe36f-0542-46d8-abe3-72c3e4126338",
+ "ttft_stream_ms": 1963,
+ "time_to_request_ms": 832,
+ "first_content_frame_ms": 1963,
+ "queued_turn_count": 0,
+ "result_index": 0
+}
