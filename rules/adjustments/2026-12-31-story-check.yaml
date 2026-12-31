@@ -1,0 +1,684 @@
+- key: StoryData/S833I5.json|/dataList/8/content
+  raw: raw-20261231
+  kr_sha: 863d112d324ccc65387585824df516d707d2ca88194c0677c5586f5acc440ed1
+  zh: 變成怨恨我、嫉妒我、想要剷除其他企圖成為家主之人的存在吧。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「想成為家主的」是修飾被剷除的其他人，譯文寫成惜春自己抱有想成為家主的心
+  rule: one-off
+- key: StoryData/S833I5.json|/dataList/25/content
+  raw: raw-20261231
+  kr_sha: 81061e612308963e278277865d72be7732dd5cc749e237897d4966cfccd3be4c
+  zh: 那既累贅，又是我承受不起的東西。因此我一笑帶過。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「과분」是指超出自己所應得、承受不起，譯文寫成「多餘」，變成嫌它沒有必要
+  rule: one-off
+- key: StoryData/S833I5.json|/dataList/28/content
+  raw: raw-20261231
+  kr_sha: 691334d925db525d81d09b5b546fc183c7916c4171f5f6fe1d72c1442361d8ba
+  zh: 明明前一刻還覺得喜歡……卻又變得無比不想看見。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是黛玉自己看到那微笑時原本喜歡，隨後又變得無比不想看見，譯文把「喜歡」寫成微笑本身是「高興的表情」
+  rule: one-off
+- key: StoryData/S833I5.json|/dataList/35/content
+  raw: raw-20261231
+  kr_sha: 4c254ee4f361559367eb131f3f8e31099a1c871014c817d195023b036efb9718
+  zh: 因此我所能展現給她看的，僅僅是……
+  reason: 比對 KR 找出的舊譯錯誤：KR 是「我所能展現給她看的，就只有……」，譯文寫成別人把事物展示在我眼前，施受顛倒
+  rule: one-off
+- key: StoryData/P10613.json|/dataList/18/content
+  raw: raw-20261231
+  kr_sha: c68ffe35ede8b30923322ee86401986f79f70e1b447201ec5cbda53f3225ebbd
+  zh: 你未因混亂感到膽怯，從鐵檻寺便踉踉蹌蹌地跟在我們後頭，履行了自己的職責，那本紀錄就名為《正承錄》吧。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是稱讚對方沒有被混亂嚇倒、一路跟來盡了職責，譯文寫成勸對方「無需膽怯」
+  rule: one-off
+- key: StoryData/P10613.json|/dataList/121/content
+  raw: raw-20261231
+  kr_sha: 038d00c6b41996afc7ac727209d392b41d5579f04bddd10673456f58c85acb2a
+  zh: 用妳能理解的方式來說……是啊，賈藍隊在我眼裡也並非守護鴻園的盾。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「눈높이에 맞춰」是配合對方的理解程度來說明，譯文寫成從對方的視角來看，與後面的「在我眼裡」矛盾
+  rule: one-off
+- key: StoryData/P10613.json|/dataList/146/content
+  raw: raw-20261231
+  kr_sha: 5fe202cbfde05e080921c346fbd5e14c35c45db6cde8b7066a98ef9e3e3432d0
+  zh: 縱使鮮血橫飛，鴻園的黎明仍結著紅露。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「붉은 이슬」是紅色的露水，呼應君主之名「紅露」，譯文誤作「紅霜」
+  rule: one-off
+- key: StoryData/P10613.json|/dataList/148/content
+  raw: raw-20261231
+  kr_sha: a868cfbf7cf56a5f8b81ea357161ea07ae9ea72a2defd4a419b56b511d41e023
+  zh: 歲月更迭之間，大觀園的名門一個接著一個消失……
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「해가 바뀌고 달이 지는 동안」是年歲更替、歲月流逝的長時間，譯文的「日夜之間」變成短短一日夜
+  rule: one-off
+- key: StoryData/8D204B.json|/dataList/43/content
+  raw: raw-20261231
+  kr_sha: 1c90275124f4e56bfeb56d390ad444e1a3bb9b449d2cc6c0cfafb354ae7e1fe2
+  zh: 看著羅佳吞了一大口口水，好不容易才否認的樣子，看起來有點可憐……
+  reason: 比對 KR 找出的舊譯錯誤：KR 是羅佳吞著口水、好不容易才否認了被金錢束縛的關係，譯文寫成強忍著吞口水、好像想否定些什麼，把已做到的否認變成不確定的意圖
+  rule: one-off
+- key: StoryData/8D204B.json|/dataList/88/content
+  raw: raw-20261231
+  kr_sha: e15d62cf53775a1d97524b1fd5f13b31472344b9814b7b045d177110187a6bd1
+  zh: 這次家主爭奪的重點便是該如何與有力的候選人聯手合作、籌劃策略。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的重點是如何與有力的候選人聯手並籌劃策略，譯文寫成有力的候選人之間該如何合作，且把「책략을 꾸미다」（籌劃策略）誤作「對症下藥」
+  rule: one-off
+- key: StoryData/8D104A.json|/dataList/47/content
+  raw: raw-20261231
+  kr_sha: 92350d30a5e6c4e06de138aba6021c929ae219deed8e792cdd1aa252c2e27ebe
+  zh: 一如既往……願這次的實驗也能……成功……讓鴻園全體生命……離永恆的……生命更進一步……
+  reason: 比對 KR 找出的舊譯錯誤：KR 是祈願這次實驗也能成功、好讓鴻園眾人更接近永生，實驗尚未有結果，譯文寫成已經成功並已邁進一步
+  rule: one-off
+- key: StoryData/8D104A.json|/dataList/86/content
+  raw: raw-20261231
+  kr_sha: 3a3f03f65a4bb915da63f3b2c6887492b197990d8ce37fddf31cf896982660e0
+  zh: 在規定時間結束時決定名次，是第二輪家主選拔的核心……
+  reason: 比對 KR 找出的舊譯錯誤：KR 是說「在限定時間結束時才決定名次」這件事是第二輪的核心，譯文把「게」誤解為物品，變成決定名次的物品才是核心，與後文躲到最後的策略接不上
+  rule: one-off
+- key: StoryData/S530B.json|/dataList/42/content
+  raw: raw-20261231
+  kr_sha: 28c903ed2401724f999924a5ad79de14d4d212f2b5e2e47b5d20b1e18299dd40
+  zh: 魚叉無情地飛向這裡，彷彿就算射中人也毫不在乎，我們只得慌忙躲避。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是魚叉毫不留情地射來，彷彿射中人也無所謂，譯文寫成我們忙著躲避而顧不上有沒有撞到人
+  rule: one-off
+- key: StoryData/S830B.json|/dataList/77/content
+  raw: raw-20261231
+  kr_sha: 06cf4a126b1c3141803d2ca857c9b9b6e931caf445df8dc78c979f89330cd9f4
+  zh: 俺也懂點竅門……要試試不。看來手感還沒生疏，俺也能搞出一輪望吧。
+  reason: 比對 KR 找出的舊譯錯誤：KR「아직 감이 죽지는 않았는지」是說自己的手感還沒生疏，譯文「打鐵要趁熱」是把握時機的意思，與原文無關
+  rule: one-off
+- key: StoryData/S830B.json|/dataList/82/content
+  raw: raw-20261231
+  kr_sha: 87d3fdd2f9604255ae98271dd7e9049e3f3e39695fb0042818a227c02114530f
+  zh: 她和衛又如何呢？雖然不清楚，但至少交情應該比和我們的還淺。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是推測子路與衛的交情至少比不上她與我們的交情，譯文寫成衛和我們的關係尚淺，比較的對象錯了
+  rule: one-off
+- key: StoryData/S830B.json|/dataList/113/content
+  raw: raw-20261231
+  kr_sha: e3a97e4ef7a24ee493e78598ab7cf8cdf44edbfa1cf4e7f9c905d3615b4c7dc6
+  zh: 我們會自責、會痛恨自己懦弱的實力，也會感到後悔吧。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是推測衛若死去，我們將會自責、怨恨與後悔，譯文寫成過去已經發生的事
+  rule: one-off
+- key: StoryData/S830B.json|/dataList/143/content
+  raw: raw-20261231
+  kr_sha: 2de4f3352709c024bda1c9625445972ebbab05925035ca814471d0499068e045
+  zh: 哎呀……即使沒瞄準腦子，這樣居然也沒裂成兩半啊。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是驚訝子路挨了這刀竟然沒有斷成兩半，譯文寫成這下也會裂成兩半，意思相反
+  rule: one-off
+- key: StoryData/P10210.json|/dataList/34/content
+  raw: raw-20261231
+  kr_sha: abc4eef4ef73cd0d7b0370c5880901ea7199c3004e83056478c08f28802ba88e
+  zh: 自、自動鉛筆？要我幫您拿過來嗎？
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「샤프」是自動鉛筆，下屬把 Gesellschaft 聽錯，問要不要自己去拿來給她；ZH 譯成「轉動軸」，還把「我拿來給您」寫成「您要帶上」
+  rule: one-off
+- key: StoryData/P10210.json|/dataList/63/content
+  raw: raw-20261231
+  kr_sha: 15485e072f48fdfc86a39bad4742b38492b858640efbd1fd7d557f27ba8abfa2
+  zh: 結束得比想像中還沒意思啊。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是感嘆戰鬥結束得比想像中無趣、平淡，ZH 卻寫成催促別想這種事、趕緊結束
+  rule: one-off
+- key: StoryData/P10705.json|/dataList/14/content
+  raw: raw-20261231
+  kr_sha: c7701841d9716ce3f327ac57252a84dd0d09942a14e7a76f715143df9e36580a
+  zh: 我現在就能和那群本來不必死的傢伙一起在後巷的酒館裡盡情嬉笑了吧。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是「本來可以不必死的那些傢伙」，實際上他們已經死了，譯文寫成「那群沒死的傢伙」，變成是和倖存者一起喝酒
+  rule: one-off
+- key: StoryData/P10705.json|/dataList/20/content
+  raw: raw-20261231
+  kr_sha: e33eab4bc3d36e534dc4be47221963eb80ae5a3cc13c75af16976b033db7ef79
+  zh: 也許，就和那天的我一樣……它也是某個人那被趕走並拋棄的朋友。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是它或許是某人的朋友，而且被趕走並拋棄了，譯文寫成它是「被某個朋友」趕走並拋棄，把朋友變成了施加者
+  rule: one-off
+- key: StoryData/ES040A.json|/dataList/11/content
+  raw: raw-20261231
+  kr_sha: 7ecaacf1ea7ccd3b97193c57d788ddee208c90e5256d601d4ccd5da529dbf68c
+  zh: ……雖然他總是說那些都是陳年往事，若無其事地一語帶過，然而格里高爾確實曾站在為了殺人而走到極端中的極端的，都市的現場之上。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是格里高爾總對我們說那都是往事而輕描淡寫地帶過，且為了殺人而走到極端的是都市，譯文寫成我們把往事翻頁般繼續過活，又寫成是人被逼至極限
+  rule: one-off
+- key: StoryData/PC01B.json|/dataList/162/content
+  raw: raw-20261231
+  kr_sha: cb813691c2b10587321f9560177d55554e613b598afdf9198708f47d4e4e200f
+  zh: 我本以為這裡不會是大湖……但看到那令人想起「鯨」的模樣，我就沒這麼確定了。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是原本認為這裡不是大湖，但看到眼前怪物令人聯想到鯨的模樣後不敢確定了，譯文寫成原本猜這裡是大湖，肯定與否定顛倒，也把眼前所見寫成回想鯨的景象
+  rule: one-off
+- key: StoryData/P10205.json|/dataList/4/content
+  raw: raw-20261231
+  kr_sha: 47ccb24d6742f312786dbcd2e5b420e8f3068117ea3ba73dc02addd796e39326
+  zh: 向羅佳小姐、希斯克利夫先生傳達。貼身保護方面發生狀況。請兩位繼續追蹤有無其他敵對勢力增援。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是浮士德直接向羅佳與希斯克利夫傳達狀況並請兩人繼續追蹤（下一句羅佳即回應），譯文寫成請第三者代為傳話給他們
+  rule: one-off
+- key: StoryData/P10811.json|/dataList/11/content
+  raw: raw-20261231
+  kr_sha: bb062e72d64b6af532a5ce2ec5035ccbc87e004c86ce9911bbba71080e257cde
+  zh: 副會長，到了這個地步，消息已經傳遍都市各處了。黑雲會也不是只有一兩個組員。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是說到了這個地步，消息已經傳遍都市各處，譯文寫成這樣的事情在都市到處都有
+  rule: one-off
+- key: StoryData/P10811.json|/dataList/12/content
+  raw: raw-20261231
+  kr_sha: e63d1b7db0c84123f18cf29959bfb96ffcf8b8db913a3cb8a8162fb2ea5290de
+  zh: 不管在哪裡都連圖書館的「圖」字都沒聽到，這麼看來，傳聞也有可能不是真的……
+  reason: 比對 KR 找出的舊譯錯誤：KR 是說到處都打聽不到圖書館的半點消息，所以傳聞可能不是真的，譯文寫成只要聽到「圖」字，傳聞就可能是真的，意思完全相反
+  rule: one-off
+- key: StoryData/P10811.json|/dataList/14/content
+  raw: raw-20261231
+  kr_sha: 7d2ceb90399008929fb6100a1a221a468f5b1ad7339c0fb24f62b35050c475ef
+  zh: 那位大人不是會不留下任何消息就死在某處的人……如果不是刻意藏匿起來的話，想必也不可能像一縷煙一樣就消失了。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是說她不是會不留任何消息就死去的人，若不是刻意藏匿就不可能這樣消失，譯文漏掉「不是會這樣死去的人」的判斷，又把「藏匿」譯成「失蹤」，推論不通
+  rule: one-off
+- key: StoryData/P10811.json|/dataList/17/content
+  raw: raw-20261231
+  kr_sha: c3a6a2c8f42a4b079e12fa11abc8e2a463c1ec420ee9403f8f77899230c5ad40
+  zh: 副會長……我明白您才剛與她交杯結義不久所以會這麼說，但幹我們這一行的，像這樣消失不是什麼稀罕事情。
+  reason: 比對 KR 找出的舊譯錯誤：KR「술잔을 나누신 지 얼마 되지 않아」指剛與前副會長行過交杯結義之禮不久，譯文寫成剛喝完酒，變成像是酒後才這麼說
+  rule: one-off
+- key: StoryData/P10811.json|/dataList/27/content
+  raw: raw-20261231
+  kr_sha: 5537d012bad2afce4fa5989b2d322359d1ba73cf04c40f58734a1280317700a8
+  zh: 但實際收下這把刀後，在一無所知的狀態下只能感受到沉重的責任感。
+  reason: 比對 KR 找出的舊譯錯誤：KR「쥐뿔도 모르는 상태에선」是說自己對職務一無所知，所以只感到沉重的責任，譯文誤成「不知為何」
+  rule: one-off
+- key: StoryData/P10811.json|/dataList/40/content
+  raw: raw-20261231
+  kr_sha: 2325b92717d5be08c7142b8b25cffbdd8a1bc5895377b8bcbfb9b710d4200665
+  zh: 如今你倒是越來越放肆，都敢爬到我頭上來了呢。這可不是開玩笑的時候。
+  reason: 比對 KR 找出的舊譯錯誤：KR「기어오르고 자빠졌네」是罵對方沒大沒小、蹬鼻子上臉，「자빠졌네」只是粗俗的輔助語，譯文誤成擅自突圍並倒下
+  rule: one-off
+- key: StoryData/P10811.json|/dataList/48/content
+  raw: raw-20261231
+  kr_sha: 94fbe83b339dadd783fe8e18a29c8700fd6d3bbf58aa1b3676676131f17c1c95
+  zh: 他們只憑兩三個人就殺出了這條通往對方幫派代表的路，我可得好好回報這份功勞。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是以實瑪利心想，部下僅憑兩三人就殺出通往對方代表的路，自己該回報這份功勞，譯文寫成要敵人為此付出代價
+  rule: one-off
+- key: StoryData/S625B.json|/dataList/2/content
+  raw: raw-20261231
+  kr_sha: b65d7826eeb8a70d1e55e73d646a2858f428c495146b03816d0da58c3ef92fba
+  zh: 有東西正在從關著人的實驗管裡爬出來……！
+  reason: 比對 KR 找出的舊譯錯誤：KR 是有東西（下一句提到的罪種）從關著人的實驗管裡爬出來，「사람들이 갇혀 있는」只是修飾實驗管，譯文寫成被關的人爬出來
+  rule: one-off
+- key: StoryData/P10611.json|/dataList/41/content
+  raw: raw-20261231
+  kr_sha: 349629cccb03109a0df0d895a8afda3b2db82599cc4de10626ca57a7769415b2
+  zh: 突入煙氣中的瞬間，孩子就不停地扣動扳機。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「쉼 없이」是不停地連續扣扳機，譯文寫成立刻扣下扳機，變成只開一槍
+  rule: one-off
+- key: StoryData/P10611.json|/dataList/42/content
+  raw: raw-20261231
+  kr_sha: 72f6a98c6faf2fd8d6ccd46f90b2feaab3a050057620722cd45fd153e8056f7f
+  zh: 那些射擊大部分都打偏了，但孩子的目的並不是直接放倒信徒。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是那些射擊大部分都打偏了，譯文把「대부분」誤作推測的「大約」，並寫成只有一槍
+  rule: one-off
+- key: StoryData/P10611.json|/dataList/45/content
+  raw: raw-20261231
+  kr_sha: 24042e0f9d9e21cd60396386bc85edd336a19e6e50ca37c7d434f4874a3174e9
+  zh: 對講機傳來的呼聲還未結束，就響起一聲短促的槍響。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是呼叫聲還沒結束槍聲就響了，譯文寫成呼聲結束後不久才響，時間先後顛倒
+  rule: one-off
+- key: StoryData/P10611.json|/dataList/53/content
+  raw: raw-20261231
+  kr_sha: 70b686c60b2633f30f785fc5bccc7f02e430fa2637ba6730fb4cb7c4e41e1767
+  zh: 非常熟悉被首腦定為禁忌的關於槍械的限制的孩子，最大限度地利用著這個情報。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「총기」是泛指槍枝，譯文寫成重型武器，限制的對象錯了
+  rule: one-off
+- key: StoryData/S725B.json|/dataList/19/content
+  raw: raw-20261231
+  kr_sha: 96c71d401caad3fe3976de13414cc6a710d368c75c2cc249c3f3293193d54c20
+  zh: 賈惜春用下巴指了指悽慘地倒在地上的神父，用輕蔑的語氣說道。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是賈惜春用自己的下巴指向悽慘倒地的神父，譯文寫成她指著神父的下巴
+  rule: one-off
+- key: StoryData/S725B.json|/dataList/107/content
+  raw: raw-20261231
+  kr_sha: 3af2e7018d7f48d0d92dd732b7454f1b2771e35e0a1c9eb10b113e25f9ca3581
+  zh: 然而，每一場決鬥，無論多麼偉大或渺小，總會伴隨著條件。這場偉大的決鬥當然也不例外。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「조건」是決鬥雙方約定的條件（下文即提出應戰就給予最渴望之物的約定），譯文誤作要付出的「代價」
+  rule: one-off
+- key: StoryData/E506A.json|/dataList/15/content
+  raw: raw-20261231
+  kr_sha: 6235d504ab97a78f44a3c7cef1c31cf41fdbfb90dbf0afe85ca208c749093e4a
+  zh: 如果是用人來製作禮物，是不是說希斯克利夫先生和唐吉訶德小姐……也會被……做成禮物？
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「선물이 되는 건가요」是問兩人是否也會變成禮物，尚未發生，譯文寫成已經被做成了禮物
+  rule: one-off
+- key: StoryData/E506A.json|/dataList/16/content
+  raw: raw-20261231
+  kr_sha: 9ea8aaefe756875d2b8312b596838ff16e668062848d2b27930144714b31a7c2
+  zh: <……說起來有聽到小矮人們在談論材料什麼什麼的……？>
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「재료」是材料，暗示小矮人把人當成製作禮物的材料，譯文誤作「成分」
+  rule: one-off
+- key: StoryData/1D203B.json|/dataList/56/content
+  raw: raw-20261231
+  kr_sha: 2d4c6911c1e1a371270b6e8c5aeb21b538c9de4561c4a0d999d684b54d0886eb
+  zh: 即使熬夜完成了那些大家都不想做的工作，想要在沒有任何人脈的情況下獲得辦公室的認可還是很難的。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「아무 연고도 없이」是指自己沒有任何人脈關係，譯文誤解成辦公室裡全是陌生人
+  rule: one-off
+- key: StoryData/E000X.json|/dataList/39/content
+  raw: raw-20261231
+  kr_sha: 003b061b015b13b73d331ecf5bcce5335aa61243f0eb9c63080494263f02f43b
+  zh: 是我們「邊獄島」的一員。
+  reason: 比對 KR 找出的舊譯錯誤：KR 承接上句的「博士」，說博士是我們邊獄島的一員，譯文把主詞換成了「我們」
+  rule: one-off
+- key: StoryData/E000X.json|/dataList/55/content
+  raw: raw-20261231
+  kr_sha: ef7973dd95fc6daa539fe4a8eca959275630965c972d4ad65b39f127c5b28e7a
+  zh: <頭、我的頭……>
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「머리가」是但丁說自己的頭不對勁，譯文寫成對別人說「你是」
+  rule: one-off
+- key: StoryData/E000X.json|/dataList/62/content
+  raw: raw-20261231
+  kr_sha: c0aa3b646382524d8fe035422c553a39ae2d5bf415cf8752ed386fed15daf771
+  zh: 再……再這樣下去……
+  reason: 比對 KR 找出的舊譯錯誤：KR「이대로 가면」是「再這樣下去」，譯文當成速度，寫成「以這個速度」
+  rule: one-off
+- key: StoryData/8D107A.json|/dataList/6/content
+  raw: raw-20261231
+  kr_sha: 33b32a0c882d291a87201f17d19e8d924b715ef875ad000c080495578f305e52
+  zh: 一生只是旁觀的你……是不會懂得我們一生都必須背負的那場戰鬥的……
+  reason: 比對 KR 找出的舊譯錯誤：KR 是「我們一生都不得不背負的那場戰鬥」，戰鬥是被背負的對象，譯文寫成必須背負一生才去戰鬥
+  rule: one-off
+- key: StoryData/P11202.json|/dataList/21/content
+  raw: raw-20261231
+  kr_sha: ec89376ce679e6f00c3e92e11be037721c1b71982d3cf84082c26b67ce815b97
+  zh: 那孩子從口袋裡掏出一根略微有些彎曲的香菸叼入嘴中，把拳頭對在了菸頭上。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「담배」是從口袋拿出的一根有點皺的香菸，譯文寫成「菸頭」，會讓人以為是抽剩的菸蒂
+  rule: one-off
+- key: StoryData/E602A.json|/dataList/11/content
+  raw: raw-20261231
+  kr_sha: 3aa2fbf7a019fc4f9071baf1b5fde7751f9bf67276e49713eecacec06ffdd130
+  zh: 明明直到幾天前，和嚮導之間好像都還是一片和諧的氛圍……可現在卻覺得那是很遙遠的事了。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是說幾天前和嚮導之間似乎還有過和睦的氣氛（已發生的事），譯文寫成當時覺得這種氣氛「能維持下去」的預期
+  rule: one-off
+- key: StoryData/S833I5.json|/dataList/24/content
+  raw: raw-20261231
+  kr_sha: 09eb98306381d6f26ea98c6d8e37eefa0eb5b3b49060bc589ade8e33ab4f3dc9
+  zh: 但寶釵姊姊所說的那份名為期待的感情，對我而言只是過於沉重的裝飾品罷了。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是「期待這種感情」，期待就是那份感情，譯文用「與」拆成期待和另一份感情兩件事
+  rule: one-off
+- key: StoryData/P10613.json|/dataList/20/content
+  raw: raw-20261231
+  kr_sha: 264c10e76256dccb929a997f238b1486f9dcbdc720607d2b311a561f00eefbc1
+  zh: 此事對鴻園有益，其中些許的無禮我便赦免，然而我仍好奇記於其中的內容。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是「因為這是對鴻園有益的事，所以赦免無禮」，譯文把既定的理由寫成「若有益」的假設條件
+  rule: one-off
+- key: StoryData/P10613.json|/dataList/39/content
+  raw: raw-20261231
+  kr_sha: cb8d826556a0f6226f96eed6a0670b4d9c5636043b818ecabbe6fecd1618725f
+  zh: 為鴻園立下大功之人，將獲傳不死之法，登仙至高遠之處。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是「為鴻園立下大功者，將獲得不死之法而登仙」的許諾，譯文把功勞寫成威望，又寫成已經登仙的人
+  rule: one-off
+- key: StoryData/P10613.json|/dataList/118/content
+  raw: raw-20261231
+  kr_sha: 8f3ef3ea28be1823c2b3cd852e0508a8c2005291b1332585cb1f6d57265e3230
+  zh: 對我而言，那也是天空。那麼今後這也仍會是天空。
+  reason: 比對 KR 找出的舊譯錯誤：KR 說「今後那也會是天空」，譯文漏掉「今後也」，變成只在說現在
+  rule: one-off
+- key: StoryData/P10613.json|/dataList/130/content
+  raw: raw-20261231
+  kr_sha: 81e4ff0b8df7def3aa9ff1ea4fedae12306a1be07d5adf034ab4d3d3e7394740
+  zh: 鴻園的新主人，俯視著俯首叩頭的他們。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「머리를 조아린」是叩首伏地表示恭順，譯文的「垂頭喪氣」是沮喪失意的意思
+  rule: one-off
+- key: StoryData/P10613.json|/dataList/166/content
+  raw: raw-20261231
+  kr_sha: 708b37f928acd785209ee35786fd3b928eabd2453d339fbe1471b98b0e23c965
+  zh: 過往所學已善加運用，該起身學習新知了。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是已經把所學好好運用過了，譯文寫成已具備隨心所欲運用所學的能力
+  rule: one-off
+- key: StoryData/S941A.json|/dataList/13/content
+  raw: raw-20261231
+  kr_sha: 8d965f796c122edb4fe7641f2fd2de7d87546e67ffa44f852efeb7c08bc6db67
+  zh: 那種時刻……我只能等上好一陣子。
+  reason: 比對 KR 找出的舊譯錯誤：KR「한참을 기다리지」是就這樣等上好一段時間，譯文「暫時等待」變成只等一下子
+  rule: one-off
+- key: StoryData/8D204B.json|/dataList/11/content
+  raw: raw-20261231
+  kr_sha: 1107007724933a6854d5b4f5d60867a55e41ace1ee633803a89b25a61b13d1bd
+  zh: 那時候除了黛玉的侍衛，我們另外的五個人也同樣消失了……
+  reason: 比對 KR 找出的舊譯錯誤：KR「대옥 호위 말고도」是指除了黛玉的護衛以外，還有己方五人消失，譯文「除了侍衛黛玉」變成護衛黛玉這件事或黛玉本人是侍衛
+  rule: one-off
+- key: StoryData/8D204B.json|/dataList/69/content
+  raw: raw-20261231
+  kr_sha: c1d11e080ccbd6096f61ddbd9d0fe5d3781787f81576f1a1f0eb978168c224af
+  zh: 在那之前的你總是陰氣沉沉、無精打采……但是，那句話真的令我很開心。
+  reason: 比對 KR 找出的舊譯錯誤：KR「그전의 너」是指說那句話之前的寶玉，譯文「那時的你」變成說話當時，與前一句笑得眼睛發光的描述矛盾
+  rule: one-off
+- key: StoryData/8D204B.json|/dataList/128/content
+  raw: raw-20261231
+  kr_sha: 4046651311ac0d8d4b83cb9b62aae6d9b62ffcf92a0d371327a9ec107433fbef
+  zh: 像汝等這般的凡夫俗子，可是連作夢都無法奢望的……
+  reason: 比對 KR 找出的舊譯錯誤：KR「꿈도 꿀 수 없는」是凡人連作夢都不可能企及，譯文「作夢也沒想到吧」變成對方沒有料到
+  rule: one-off
+- key: StoryData/P10604.json|/dataList/8/content
+  raw: raw-20261231
+  kr_sha: 06732c83b51c6101c0d7ce53e63ffb7f94165b0b912cbb2cab63374737bc416c
+  zh: 鄰座的男子像是被茶嗆到了，小聲咳嗽了兩下。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是「鄰座的男子」（옆 자리의 남자），指李箱；譯文寫成「孩子」，而本段的「孩子」專指鴻璐，會混淆人物
+  rule: one-off
+- key: StoryData/P10604.json|/dataList/22/content
+  raw: raw-20261231
+  kr_sha: 690c457106bb6a0e8d2a353220780cf46ac53e9f6361c1f0a28236c83d2b0368
+  zh: 孩子輕盈的語氣被白髮之人無情地打斷。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是「白髮之人」（하얀 머리칼을 한 자），指浮士德，並未稱她為孩子；譯文寫成「白髮的孩子」，與專指鴻璐的「孩子」混淆
+  rule: one-off
+- key: StoryData/S501B.json|/dataList/47/content
+  raw: raw-20261231
+  kr_sha: 2effaecd0dd9a8255c294607b0aee28df76b734fcd24339f1d4f8edd30c61d90
+  zh: 摳摳，摳摳。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的 후비적 후비적 是挖耳朵或挖鼻孔的動作，表示沒在認真聽；譯文寫成睡著打呼的「呼嚕」
+  rule: one-off
+- key: StoryData/E511B.json|/dataList/13/content
+  raw: raw-20261231
+  kr_sha: 82b3cecbb904d1f0c2078db779c7bd6c55f525a7ebe5748c120a605fc9416b77
+  zh: 又是因為保護費啊，地盤啊之類的事情爭起來了吧。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「자릿세」是幫派向地盤內的人收的場地費、保護費，ZH 譯成「過路費」，與後文另指的「통행세」（過路費）混為一談
+  rule: one-off
+- key: StoryData/S723B.json|/dataList/5/content
+  raw: raw-20261231
+  kr_sha: 22034ac7051ce535d5540303e4c7ecf6ca74da24c0a21b6a96c58cf6eee210e9
+  zh: 大概會直．進。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「아마도」是良秀自己的推測（大概會直接進行），ZH 寫成「他說會」，變成旁白者親口說過
+  rule: one-off
+- key: StoryData/S723B.json|/dataList/6/content
+  raw: raw-20261231
+  kr_sha: 581754764bc902757e9bdde0e35f6ab01ebde52d15f755db51f153531e487386
+  zh: ……好像是說他本來應該會直接進場主持。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是推測旁白者（若還在）本來應該會親自出來主持，ZH 寫成他現在要進場，且把主持活動說成參與拍攝
+  rule: one-off
+- key: StoryData/S723B.json|/dataList/32/content
+  raw: raw-20261231
+  kr_sha: 5ef0da9e968e7272b57b212f9d12de5e3b98fcb36031ea4203285b9903674231
+  zh: 所以家人們等待著。等待著那將空虛感傳給了他們的王，等待著那位創造者再次獨愛著家族的時刻。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是王把空虛傳給了家人們，ZH 的「返還於己身的王」讀起來像王把空虛還給自己，承受的對象不對
+  rule: one-off
+- key: StoryData/8D104A.json|/dataList/37/content
+  raw: raw-20261231
+  kr_sha: be9d75c50859890031633540b9952304280be8d58726a0e6425104974d30bc34
+  zh: 當時我也才十歲出頭，所以也不太清楚……
+  reason: 比對 KR 找出的舊譯錯誤：KR「열 살 남짓」是十歲左右、剛過十歲，譯文「十幾歲」會讓人以為是十多歲的少年
+  rule: one-off
+- key: StoryData/S530B.json|/dataList/51/content
+  raw: raw-20261231
+  kr_sha: 1527272d5e909b2ebefb01535af70b015fcad2bfcb01902499895cd35840a61b
+  zh: 就算他們不停地向這邊發射魚叉，也不可能把船拉到我們這裡……所以在此期間……那個什麼來著……
+  reason: 比對 KR 找出的舊譯錯誤：KR 句尾的「뭐냐」是希斯克利夫一時想不出該怎麼說的填補語，譯文誤作在問「他們要做什麼」
+  rule: one-off
+- key: StoryData/S620B.json|/dataList/8/content
+  raw: raw-20261231
+  kr_sha: 324d050f18f5a3abc864dd4b0a19cedfaf6b690f5be0468f9303965e6f840e57
+  zh: 是的，從在外面看到的宅邸外觀來推斷，這座宅邸早已脫離了合乎邏輯的構造。
+  reason: 比對 KR 找出的舊譯錯誤：KR 只說從外面看到的宅邸外觀來推斷，沒有提到地圖，譯文多出了與「實際地圖」比較
+  rule: one-off
+- key: StoryData/S830B.json|/dataList/23/content
+  raw: raw-20261231
+  kr_sha: 2ce6bdaeef0888734d88118ae032fc8ec039e47ac10496552e8a89a35acf3793
+  zh: ……雖然衣服上沾了不少血，但恐怕不是子路自身的血。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是衣服上沾了不少血，譯文的「有些血跡」把份量說少了
+  rule: one-off
+- key: StoryData/S830B.json|/dataList/26/content
+  raw: raw-20261231
+  kr_sha: 95e9407523079d84597adbdfb22d41a2643433411cd9bbb79103b70fa5cc4d10
+  zh: 該死，都不知道有這條路，讓我繞了好一大圈啊。這裡就沒個地圖嗎？一把年紀了還差點迷路……
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「미아 될 뻔했시야」是差點迷路，譯文寫成真的迷路了
+  rule: one-off
+- key: StoryData/S830B.json|/dataList/69/content
+  raw: raw-20261231
+  kr_sha: b497b9a692b870d01542105946437ebf7922118b3dba08d67b963997d517c4a1
+  zh: 妳也知道，黑兔子妳和俺相剋得很，對俺太不利了。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「상성」指戰鬥上的相剋，說自己對上黑兔子很吃虧，譯文「合不來」變成彼此處不好
+  rule: one-off
+- key: StoryData/S830B.json|/dataList/117/content
+  raw: raw-20261231
+  kr_sha: 8e987fe9dfd25d76b572c81019befa42202acbc867df20caa388ddd3c8c12657
+  zh: 但我看過太多次曾是同伴、差點成為同伴，或是曾想成為同伴的人們死去了。
+  reason: 比對 KR 找出的舊譯錯誤：KR「되고 싶어 했던」是曾想成為同伴的人，譯文寫成「即將成為同伴」，漏掉了對方的意願
+  rule: one-off
+- key: StoryData/S830B.json|/dataList/146/content
+  raw: raw-20261231
+  kr_sha: d471b9fc864406734ab77c5dbf14c6068af73e8b969dd1d6370bf74bb87d984a
+  zh: 只是沒死而已……也就這點程度吧？
+  reason: 比對 KR 找出的舊譯錯誤：KR 是反問來肯定「頂多就是沒死的程度吧」，譯文「不是就這點程度吧」讀起來變成否定只有這種程度
+  rule: one-off
+- key: StoryData/P10511.json|/dataList/37/content
+  raw: raw-20261231
+  kr_sha: dd2d02b5af26108a1d0fe82404eda3d3a3e736be735c0c65dd536b2f295d33de
+  zh: 我建議您暫時停止錄影。反正我的個人直播已經開著，如需確認，可以觀看那邊的影像。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是說個人直播本來就已經開著，譯文寫成這次將會開啟直播，已發生變成未發生
+  rule: one-off
+- key: StoryData/PC08B.json|/dataList/15/content
+  raw: raw-20261231
+  kr_sha: b81abb6495244f33948e191176698aaf6f36e23694ba9342f90ef43d853327e4
+  zh: 哈……你們剛剛才吃這麼多苦頭，竟然還敢相信那個村民的話？
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「저 사람」單指原本在村裡的邁爾斯一人，ZH 寫成「這些村民」，變成泛指多名村民
+  rule: one-off
+- key: StoryData/PC08B.json|/dataList/63/content
+  raw: raw-20261231
+  kr_sha: f608cb14976df2b93cf2a60acda7772da30e6495af6ca0fdf2899d0a42bb421c
+  zh: 因為和一般的源石技術完全不同，現在應該沒有能夠進行維修的技術人員了。這種情況下……
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「오리지늄 기술」是指源石科技、工程技術，ZH 的「源石技藝」在該世界觀中是指施放法術的能力，是另一個概念
+  rule: one-off
+- key: StoryData/5D302B.json|/dataList/16/content
+  raw: raw-20261231
+  kr_sha: e20b098a298104329f6cb121436c8a2d4840dcdd80c47e4e9c85abba4189d4e5
+  zh: 沒錯！為此，我們還需要最後一樣東西。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是最後還有一樣「需要的東西」（即下文的那塊碎片），譯文寫成還要「做最後一件事」，與後面的「那塊碎片」接不上
+  rule: one-off
+- key: StoryData/5D302B.json|/dataList/53/content
+  raw: raw-20261231
+  kr_sha: 15e08d8281c3501200235552515db32ed52c6e0f3cd09c22ab739434dbc1a596
+  zh: 哼，意料之中。你是在乞求饒命嗎？
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「목숨을 구걸하는 호소」是哀求饒命，譯文寫成「愛惜生命」，失去乞求活命的意思
+  rule: one-off
+- key: StoryData/5D302B.json|/dataList/61/content
+  raw: raw-20261231
+  kr_sha: 6058b519ee5bf699ba14674f477792975597210c19908ad8e46542d820c45d6c
+  zh: 為了讓……每個人都能如願以償。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是承接上句的目的「為了讓大家都能得到所追求的東西」，譯文寫成「正因如此才都能如願以償」，把目的變成了已成立的結果
+  rule: one-off
+- key: StoryData/P10705.json|/dataList/9/content
+  raw: raw-20261231
+  kr_sha: fd4fa0f22cdf37b166f6baab6db3c825982e9b776a88399f74073fdb34980af1
+  zh: 雖然他們收留了逃跑似的離開後，像後巷裡被遺棄的破傘一樣飄蕩的我……
+  reason: 比對 KR 找出的舊譯錯誤：KR 是他們收留了逃跑般離開後四處飄蕩的我，「但」是轉接下一句的配不上，譯文把轉折放在「逃跑似的離開」與「收留」之間，像是我逃離了他們卻仍被收留
+  rule: one-off
+- key: StoryData/P10705.json|/dataList/15/content
+  raw: raw-20261231
+  kr_sha: 3cfb795be84af15b3aa89e6f7762c3e06c2c146a5f9c6f6dab5b132f63cae13c
+  zh: 於是我這次才真正的下定決心，要將這一切都盡可能地全部破壞掉再回去。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是下定決心要破壞之後「回去」，譯文漏掉了「回去」，而後文還會提到堂堂正正地回去
+  rule: one-off
+- key: StoryData/P10705.json|/dataList/22/content
+  raw: raw-20261231
+  kr_sha: aa2999a9aee7ced9920ad46ab73ec3150d11e3f5cfc2280a3677fdca3d1d1e72
+  zh: 我得以將那些守著該死技術的混帳全都收拾掉，讓他們永遠地閉上嘴、再也看不到明天的太陽。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「버릴 수 있었어」是已經做到了，譯文寫成「我感覺能」，變成尚未發生的預感
+  rule: one-off
+- key: StoryData/S624B.json|/dataList/6/content
+  raw: raw-20261231
+  kr_sha: a1bb8150059fdd935bb1b5a98fc09664c0943d01236c292c9e9bfdcc496b40f1
+  zh: 來歷不明的實驗管密密麻麻地擺放著。未曾見過的人們於其中一動不動地躺著。
+  reason: 比對 KR 找出的舊譯錯誤：KR「빼곡히 놓여있는」是實驗管擺得密密麻麻，ZH 誤寫成空間狹窄，也漏掉了數量眾多的意思
+  rule: one-off
+- key: StoryData/P11110.json|/dataList/28/content
+  raw: raw-20261231
+  kr_sha: e45af1e846975b25fcb1257942445bb5574b498d549b44608cf9ee624cfb14aa
+  zh: 但是身為員工的孩子不可能知道準確的原因吧。大概只有W公司的高層才能知曉。
+  reason: 比對 KR 找出的舊譯錯誤：KR 後半句是旁白自己推測「大概只有W公司的高層才能知道」，ZH 多了「肯定會認為」，變成是孩子們這麼認為
+  rule: one-off
+- key: StoryData/P11110.json|/dataList/79/content
+  raw: raw-20261231
+  kr_sha: 1397b5ccd79760e0414c90a2b5867e19972839ef6bea983983a0f3f0eea9cee8
+  zh: 雖然另一個孩子煩躁的低語伴隨著香菸的煙霧傳了過來，但孩子無視了，回過頭對他們下了命令。
+  reason: 比對 KR 找出的舊譯錯誤：KR「뒤를 돌아보며」是回過頭看向身後的隊員下令，ZH「背過身」變成背對著他們，方向相反
+  rule: one-off
+- key: StoryData/S949A.json|/dataList/26/content
+  raw: raw-20261231
+  kr_sha: a429eef28ff0a4478132ecf872485e7b09f597b37e1c6270c471883b482e113d
+  zh: 燃燒自我，斬切自我，直到消逝所綻放的那一點光芒，究竟有多麼美麗。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「태워 가며, 베어 가며, 사라져가며」承接「스스로를」，是燃燒、斬切自身而逐漸消逝，譯文寫成「斬殺一切」，把斬的對象從自己變成了他物
+  rule: one-off
+- key: StoryData/PC01B.json|/dataList/9/content
+  raw: raw-20261231
+  kr_sha: 0580329c1683e224765e45738c3bf91ca97d5c04baa5d0d0c7d2455475834e6a
+  zh: 那隻未知的異想體青藍無邊，讓人不知盡頭地被它吸引。
+  reason: 比對 KR 找出的舊譯錯誤：KR 說這隻未知的異想體青藍無邊，且讓人無止盡地被它吸引，譯文只剩顏色深不見底，漏掉「被吸引」與「未知」
+  rule: one-off
+- key: StoryData/PC01B.json|/dataList/38/content
+  raw: raw-20261231
+  kr_sha: 9394d790bf1e9cc79fbf33fedd0aabc046a5ae975fea1e25c40514dd125dddf4
+  zh: <雖然頭還有點昏沉，但我沒事。話說……伊比利亞？>
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「조금 멍하긴 해도」是回答身體狀況，指現在頭腦還有點昏沉，譯文寫成剛才發呆了一下
+  rule: one-off
+- key: StoryData/PC01B.json|/dataList/49/content
+  raw: raw-20261231
+  kr_sha: 5b69af9eb715efbac2ab7d5a63a99e5b92bb9ea566d01ab5a59bdcdaf0a9ede0
+  zh: 多虧了這句話，我一看到倒在海岸邊的但丁經理……就立刻認出您是他們在尋找的人。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是一看到倒在海岸邊的但丁，就立刻認出他是罪人們在找的人，譯文寫成靠這句話才找到、一眼就找到人，且漏掉倒在海岸邊
+  rule: one-off
+- key: StoryData/PC01B.json|/dataList/100/content
+  raw: raw-20261231
+  kr_sha: 25792c31d03ce361846f1ccb3fa7ce9e03fd9e4e960a6c03beab08b727787eff
+  zh: 那扇次元之門似乎連接著我們從未觀測過的遙遠彼方。所以，恐怕……
+  reason: 比對 KR 找出的舊譯錯誤：KR 是說次元之門與某個從未觀測過的遙遠地方「相連」，譯文寫成門本身「來自」那個地方
+  rule: one-off
+- key: StoryData/PC01B.json|/dataList/144/content
+  raw: raw-20261231
+  kr_sha: 35dcd9c6cf286248d4d5d3c2d7c58a19301750837aeadc6fbef3630e610f8e5e
+  zh: 就這樣錯過也不是辦法，我們有許多事情想問妳呢……畢竟妳是我們出來後第一個遇到的人。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是以實瑪利說自己這方沒辦法就這樣走過去不管，因為對方是出來後遇到的第一個人，譯文卻寫成對方想逃跑
+  rule: one-off
+- key: StoryData/P10205.json|/dataList/1/content
+  raw: raw-20261231
+  kr_sha: c59bbdee9a20b767076516009cd2b154cb342d8e88fb40de5e30202498988970
+  zh: 在此報告，負責貼身保護的格里高爾先生已經成功擊潰敵對勢力。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是浮士德向通話對象報告格里高爾已擊潰敵人，譯文寫成格里高爾傳來報告
+  rule: one-off
+- key: StoryData/P10205.json|/dataList/25/content
+  raw: raw-20261231
+  kr_sha: 6fc6af4ced113647b39597e2f1e1a7a8dd2ea3cc7a59f71705d02013636189da
+  zh: 客戶那邊已經遭遇敵對勢力。那你所說的可以判斷為外部敵對勢力……
+  reason: 比對 KR 找出的舊譯錯誤：KR 是客戶那邊已經碰上敵對勢力，譯文把遭遇敵人的一方寫成「我們」
+  rule: one-off
+- key: StoryData/P10205.json|/dataList/31/content
+  raw: raw-20261231
+  kr_sha: 7c45dbde447c3fa1b2999eafb104992bf097f20d73022277c457be405f3e279d
+  zh: 既然4、5、6科集體出動，也就說明有可能發生相應規模的事件。應該是這樣。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是說會動用三個科，是因為可能發生相應規模的事件，譯文寫成這次委託值得如此，少了「會出事」的意思，也接不上後面的舉例
+  rule: one-off
+- key: StoryData/P10811.json|/dataList/22/content
+  raw: raw-20261231
+  kr_sha: 5541a2a16d9d242189ba8b39d223c54d04c6d84e0720518fa8e0089909184b74
+  zh: ……恕我先行告退。
+  reason: 比對 KR 找出的舊譯錯誤：KR「실례하겠습니다」在此是部下結束談話、告退離開的話，譯文「恕我冒昧」變成為言語唐突致歉
+  rule: one-off
+- key: StoryData/P11109.json|/dataList/12/content
+  raw: raw-20261231
+  kr_sha: e95b1b8d00482935ddc7f9f968991e8c72c9b1874515c321d8b898fbed8251f8
+  zh: 這時，野獸派的成員悄悄向孩子拋出了疑問。
+  reason: 比對 KR 找出的舊譯錯誤：KR「슬며시」是悄悄地、不著痕跡地，譯文寫成「突然」
+  rule: one-off
+- key: StoryData/P10611.json|/dataList/20/content
+  raw: raw-20261231
+  kr_sha: a29f42b5e10217488f3bd947eb406fe434e5413e13bab82a38b8ed444001d3fa
+  zh: 面對著如果超過事務所的預算，代表就必須自掏腰包的事實，同伴們偷偷瞄著孩子的臉色。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是同伴們偷偷瞄孩子的臉色，譯文寫成等待孩子表態
+  rule: one-off
+- key: StoryData/P10611.json|/dataList/46/content
+  raw: raw-20261231
+  kr_sha: 6c25f9d6b507e1829c5492df419e7c42fdacce6f7fedce3c64ea008ce9f7fd48
+  zh: 順應指示發射的同伴的子彈，粉碎了動作令人眼花撩亂的信徒的腦袋。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「현란하게」是修飾信徒令人眼花撩亂的動作，譯文改成修飾子彈華麗地粉碎腦袋
+  rule: one-off
+- key: StoryData/S302B.json|/dataList/26/content
+  raw: raw-20261231
+  kr_sha: f6fd4cfcce15442c95290c22e39f9b3a9270b3c6682509a95d474c86088d1d6c
+  zh: ……我已經聽到有很多不速之客在巴士附近。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是巴士附近不速之客的聲音很多，譯文寫成只有幾個
+  rule: one-off
+- key: StoryData/S725B.json|/dataList/17/content
+  raw: raw-20261231
+  kr_sha: dba212f153888a73ddbaca09c03e06b5dd470d682f9f64ca16a55b3b231c2e80
+  zh: 他早就痛苦得瘋掉了吧。有沒有讓你想起我們家的那些黑獸，哥哥？
+  reason: 比對 KR 找出的舊譯錯誤：KR 是問眼前的神父有沒有讓哥哥聯想到家裡的黑獸，譯文寫成問他還記不記得黑獸
+  rule: one-off
+- key: StoryData/S725B.json|/dataList/22/content
+  raw: raw-20261231
+  kr_sha: 905443fbc1821458920778d63b42d57421716713a98a37890e94aba73cf9f309
+  zh: 從某天開始，一位叫羅倫佐的血魔來訪了很多次。起初他樂觀積極到不需要我多說什麼。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「어느 날부터」是從某一天起，譯文寫成特定的「那天」，但前文並沒有提到是哪天
+  rule: one-off
+- key: StoryData/S725B.json|/dataList/33/content
+  raw: raw-20261231
+  kr_sha: 617d9c3f5fa9e6e457cb075e7d5daa3b81226fb51ecdbd81e079af9a96c2100b
+  zh: 是在他的頭支離破碎，即將被埋在這裡之前。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「묻히기 직전」是即將被埋之前，譯文寫成被埋的時候，時間點不符
+  rule: one-off
+- key: StoryData/S725B.json|/dataList/60/content
+  raw: raw-20261231
+  kr_sha: 73ecdab4a0b974a43167f39978ee1eab867302dbc61eb7d4efea7f797f370672
+  zh: 我策劃這險惡詭計，為的……
+  reason: 比對 KR 找出的舊譯錯誤：KR 是說自己耍弄詭計是為了誰（下文接「只為你一人」），譯文寫成對方是促使他策劃詭計的人
+  rule: one-off
+- key: StoryData/1D203B.json|/dataList/46/content
+  raw: raw-20261231
+  kr_sha: 37f2e3c8128a7b26139d23f645313a53e6910f179a876c202236d23294f8eb10
+  zh: 尤莉癱坐在地上，用手接著不斷流出的鼻血。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「손으로 받고 있었다」是用手接著不斷湧出的鼻血，譯文寫成用手堵住了鼻血
+  rule: one-off
+- key: StoryData/1D203B.json|/dataList/84/content
+  raw: raw-20261231
+  kr_sha: 7d4f301ddb4ab1734634e7485a3d75a446a861ef43feeb79657032b9c6e504aa
+  zh: 這麼說著，尤莉摘下了防毒面具，一臉淡然地逐個扛起倒地的罪人們。
+  reason: 比對 KR 找出的舊譯錯誤：KR 的「둘러멨다」是把倒下的罪人扛到肩上搬運，譯文寫成只是扶起
+  rule: one-off
+- key: StoryData/P10503.json|/dataList/9/content
+  raw: raw-20261231
+  kr_sha: fc88aa02b7e49a56995e570a0ff9c341b6cec4857537ffb29339211ba3dbfb3d
+  zh: 我不認為你有特別要求我回答。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是說對方似乎並沒有特別要求他回答，譯文寫成自己沒有義務回覆
+  rule: one-off
+- key: StoryData/P10802.json|/dataList/12/content
+  raw: raw-20261231
+  kr_sha: 98f9f55f9a8e68d487dde02e1526412030fc307aa4ec9a84c42cd00f31009a31
+  zh: 現在，光是看著這個孩子乾嚼止痛藥的樣子，就覺得故事已經滿滿的了。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是說光看著這孩子就覺得故事已經滿滿的了，所以其他的下次再談，譯文寫成足以說明全部問題
+  rule: one-off
+- key: StoryData/E000X.json|/dataList/70/content
+  raw: raw-20261231
+  kr_sha: de9acd1f4fdc62fd9b079bda8afbc4f5f1c9d7279e25de247186aca9e3c8f934
+  zh: 這是什麼意思，經理？你為什麼要逃跑？
+  reason: 比對 KR 找出的舊譯錯誤：KR 是問已經在逃的但丁「為什麼要逃」，譯文變成質疑他是否打算逃跑
+  rule: one-off
+- key: StoryData/E000X.json|/dataList/81/content
+  raw: raw-20261231
+  kr_sha: 06c3d201ec7f8a4bd72d44b9894efec00b8782698c460918a46347a7701ace8d
+  zh: 所以別在那裡打滾了……
+  reason: 比對 KR 找出的舊譯錯誤：KR「나뒹굴지 말고」是叫他別在那裡打滾、癱倒，譯文寫成別添麻煩
+  rule: one-off
+- key: StoryData/E000X.json|/dataList/86/content
+  raw: raw-20261231
+  kr_sha: 2a2816135b879f0d618c02ff4dfb9b3925b3f2de4b5fa41a9ff3b1c4f7cafe89
+  zh: 但看來現在不適合跟正煩躁地擦去手上油汙的他進行談話。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是他正煩躁地擦掉手上的油汙，所以不適合搭話，譯文只剩手上沾滿油汙，漏掉煩躁擦拭的動作與不宜搭話的原因
+  rule: one-off
+- key: StoryData/8D107A.json|/dataList/2/content
+  raw: raw-20261231
+  kr_sha: e290f0d5b7b914b35b500f96d4e680145f699e3a5282666e32a8e50718b3ffab
+  zh: 如果就這樣什麼作用都沒發揮就被淘汰了的話……就算回去了也可能馬上就會死……
+  reason: 比對 KR 找出的舊譯錯誤：KR「죽을지도 몰라」是「說不定會死」的推測，譯文寫成必定會死
+  rule: one-off
+- key: StoryData/4D301B.json|/dataList/14/content
+  raw: raw-20261231
+  kr_sha: d7745b6d4177ee53f90bbde472ce765ef4634404d338b419638181e47ef1b570
+  zh: 仇甫雖然是最後才加入九人會，但他會加入，我想也是受你的影響最大。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是說仇甫之所以在最後階段還加入九人會，最大的原因是受李箱影響；譯文把「加入」寫成讓步的背景，變成泛指仇甫這個人受李箱影響最大，失去了加入原因的因果關係
+  rule: one-off
+- key: StoryData/P10712.json|/dataList/96/content
+  raw: raw-20261231
+  kr_sha: 2325b92717d5be08c7142b8b25cffbdd8a1bc5895377b8bcbfb9b710d4200665
+  zh: 如今你倒是越來越放肆，都敢爬到我頭上來了呢。這可不是開玩笑的時候。
+  reason: 比對 KR 找出的舊譯錯誤：KR「기어오르고 자빠졌네」是罵對方沒大沒小、蹬鼻子上臉，「자빠졌네」只是粗俗的輔助語，譯文誤成擅自突圍並倒下
+  rule: one-off
+- key: StoryData/S830B.json|/dataList/168/content
+  raw: raw-20261231
+  kr_sha: 6764df8dd34a2e4ff5424b691eca44e248f151dd3182ae4b119c7d5ff18dd266
+  zh: 怎樣……放馬過來試試。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是叫對方儘管攻過來，譯文寫成「準備好囉」
+  rule: one-off
+- key: StoryData/S9991B.json|/dataList/10/content
+  raw: raw-20261231
+  kr_sha: ab0b194400a5800174143c684c3410094961cabf8712c1800c4e74d255ac751f
+  zh: 全新的季度不會到來，過往的季度也不會被捨棄。
+  reason: 比對 KR 找出的舊譯錯誤：KR 是過去的季節不會被丟棄，譯文寫成無法捨棄
+  rule: one-off
