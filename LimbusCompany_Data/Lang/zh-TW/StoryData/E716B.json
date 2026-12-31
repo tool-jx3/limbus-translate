@@ -75,7 +75,7 @@
     {
       "id": 14,
       "model": "뒤틀린호엔하임",
-      "content": "<color=#ffffa1>那麼，這人帶著什麼表情來著。</color>"
+      "content": "<color=#ffffa1>那麼，這人長什麼樣子來著。</color>"
     },
     {
       "id": 15,
@@ -280,7 +280,7 @@
     {
       "id": 55,
       "model": "뒤틀린호엔하임",
-      "content": "<color=#ffffa1>對啊，承認吧。那時候的我有些無聊。</color>"
+      "content": "<color=#ffffa1>對，我承認。那時候的我有些無聊。</color>"
     },
     {
       "id": 56,
@@ -306,7 +306,7 @@
     {
       "id": 60,
       "model": "뒤틀린호엔하임",
-      "content": "<color=#ffffa1>或許，真正加害於他們的人是我吧。</color>"
+      "content": "<color=#ffffa1>或許，他們真正想加害的人是我吧。</color>"
     }
   ]
 }

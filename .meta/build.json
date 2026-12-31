@@ -1,8 +1,8 @@
 {
   "raw_tag": "raw-20261231",
   "raw_token": "l20261231_y2ARPX1Ea7VxunTJnILX",
-  "rules_commit": "388edb5162c88b1c756f22d0a6088f4c0868ac9a",
-  "built_at": "2026-12-31T06:46:52Z",
+  "rules_commit": "8ccaac248bb1f7e5f4cd29d2b629b441cab6ca11",
+  "built_at": "2026-12-31T07:50:59Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
@@ -10,15 +10,15 @@
   },
   "notes_seen": 1440,
   "zips": {
-    "zh-TW_complete_raw-20261231.zip": "57e5eb7db3cb07d94e5b8b1b104be18aa76746167e3c87f5a1c6a11906d8974d",
-    "zh-TW_text_raw-20261231.zip": "0bc8279537bc9982e9c3849f591f4afb65785f47842ed6654be5121341e82a3a"
+    "zh-TW_complete_raw-20261231.zip": "301f6f023697e50409f14fd178ca34e919862b8d79265d89cd7fa0d889909569",
+    "zh-TW_text_raw-20261231.zip": "183bc4ec0d081b73753cf82476ac9fbac9b833da7f445c281a89ab74569d95b3"
   },
   "report": {
     "origins": {
-      "claude": 24248,
+      "claude": 24247,
       "copy": 94977,
-      "human": 1119,
-      "paratranz": 163552
+      "human": 2920,
+      "paratranz": 161752
     },
     "pending": 0,
     "needs_review": 0,
@@ -27,12 +27,12 @@
     "unaligned": 0,
     "field_rule_override": 0,
     "warnings": {
-      "ascii-ellipsis": 13,
+      "ascii-ellipsis": 12,
       "bracket-text": 4,
       "bullet-count": 2,
       "cross-group": 255,
       "curly-quotes": 4,
-      "forbidden-term": 3,
+      "forbidden-term": 2,
       "halfwidth-punct": 9,
       "kana": 6,
       "keyword-link": 62,
@@ -42,7 +42,7 @@
       "number-mismatch": 1,
       "page-count": 5,
       "shared-line": 10,
-      "term-missing": 740,
+      "term-missing": 733,
       "threshold-mismatch": 3
     },
     "missing_glyphs": [],
@@ -94,8 +94,7 @@
       ],
       "forbidden-term": [
         "StoryData/5D101B.json|/dataList/44/content",
-        "StoryData/E723B.json|/dataList/63/content",
-        "StoryData/S937B.json|/dataList/35/content"
+        "StoryData/E723B.json|/dataList/63/content"
       ],
       "halfwidth-punct": [
         "AbEventsResultLog-a1c7p3.json|/dataList/1/content",
@@ -573,10 +572,10 @@
     "notes": [],
     "new_translated": 22,
     "shown": {
-      "claude": 24248,
+      "claude": 24247,
       "copy": 94977,
-      "human": 1119,
-      "paratranz": 163552
+      "human": 2920,
+      "paratranz": 161752
     },
     "misaligned": [
       {
@@ -10247,8 +10246,8 @@
       "field": "content",
       "kr": "이렇게 제 몫을 하는 사내가 되어 무탈한 모습으로 돌아오니, 그것만으로도 더 이상 바랄 게 없습니다…",
       "zh": [
-        "能好好地完成使命並平安地回來，光是這樣我就別無所求了……",
-        "能好好地完成使命並平安地回來，光是這樣，我就別無所求了……"
+        "能成為獨當一面的男子漢並平安地回來，光是這樣我就別無所求了……",
+        "能成為獨當一面的男子漢並平安地回來，光是這樣，我就別無所求了……"
       ],
       "keys": [
         "StoryData/S801B.json|/dataList/29/content",
