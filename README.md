@@ -229,7 +229,7 @@ git worktree add .work/raw raw
 git worktree add .work/tw tw
 ```
 
-之後 `bin/lct search`、`bin/lct pending --count`、`bin/lct build` 等指令（`bin/lct help` 列出全部，都支援 `--json`）就能在本機執行。`.work/`、`bin/`、`out/` 不進版控。
+之後 `bin/lct search`、`bin/lct pending --count`、`bin/lct build` 等指令（`bin/lct help` 列出全部，都支援 `--json`）就能在本機執行。`bin/lct search --full` 另列每個單位的官方 JP、EN 與譯者的 note。`.work/`、`bin/`、`out/` 不進版控。
 
 - 提交前執行 `go vet ./... && go test ./...`；動到 `site/` 時另外執行 `cd site && npm ci && npm run typecheck && npm test && npm run build`（Node 版本見 `site/.nvmrc`）。
 - 看某個單位單獨送翻會得到什麼批次（族群、指引、詞彙、上下文、待譯原因）以及它現有的譯文在送出檢查下的結果：`bin/lct batch preview <key>`（加 `--json` 輸出 `batch`、`state`、`pending`、`record`、`notes`、`check`）。唯讀，不寫租約、嘗試次數或紀錄；`copy` 紀錄與不在 KR 的 key 會回報錯誤（exit 1）。

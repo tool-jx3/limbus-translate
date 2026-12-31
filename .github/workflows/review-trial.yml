@@ -102,7 +102,7 @@ jobs:
           status=0
           claude -p "/review-ci" --output-format stream-json --verbose \
             --model "$LCT_MODEL" --effort "$LCT_EFFORT" --max-turns 150 --max-budget-usd "$MAX_USD" \
-            --allowedTools "Bash(bin/lct review*),Bash(bin/lct search *),Bash(bin/lct adjust add *),Bash(bin/lct adjust tidy*),Bash(bin/lct requeue --to-file *),Bash(bin/lct fields learn*),Bash(bin/lct rules lint*),Read(./**),Edit(./guides/**),Edit(./docs/guides-evidence/**),Edit(./glossary/**),Edit(./rules/**),Edit(./work/**)" \
+            --allowedTools "Bash(bin/lct review*),Bash(bin/lct search *),Bash(bin/lct glossary evidence*),Bash(bin/lct adjust add *),Bash(bin/lct adjust tidy*),Bash(bin/lct requeue --to-file *),Bash(bin/lct fields learn*),Bash(bin/lct rules lint*),Read(./**),Edit(./guides/**),Edit(./docs/guides-evidence/**),Edit(./glossary/**),Edit(./rules/**),Edit(./work/**)" \
             --disallowedTools "Read(./.git/**)" \
             > out/review-log/stream.jsonl 2> out/review-log/stderr.txt || status=$?
           if [ "$status" -ne 0 ]; then
@@ -127,7 +127,7 @@ jobs:
           outcome=$(head -n 1 work/review-ci/outcome.txt 2>/dev/null | tr -d '\r' | cut -c1-300) || outcome=
           branch="review-trial/$RAW_TAG-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
           message=work/review-ci/message.md
-          run_facts=$(jq -rR 'fromjson? | select(.type == "result") | "結束方式 \(.subtype)、\(.num_turns) 個回合、\((.duration_ms // 0) / 60000 | floor) 分鐘、US$\((.total_cost_usd // 0) * 100 | round / 100)、被權限擋下 \(.permission_denials // [] | length) 次"' out/review-log/stream.jsonl | tail -n 1) || run_facts=
+          run_facts=$(jq -rR 'fromjson? | select(.type == "result") | "結束方式 \(.subtype)、\(.num_turns) 個回合、\((.duration_ms // 0) / 1000 | round) 秒、US$\((.total_cost_usd // 0) * 100 | round / 100)、被權限擋下 \(.permission_denials // [] | length) 次"' out/review-log/stream.jsonl | tail -n 1) || run_facts=
           {
             echo "審核試跑：$RAW_TAG"
             echo

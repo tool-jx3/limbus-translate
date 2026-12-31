@@ -9,7 +9,9 @@ import (
 	"slices"
 	"strings"
 
+	"github.com/tool-jx3/limbus-translate/internal/align"
 	"github.com/tool-jx3/limbus-translate/internal/batch"
+	"github.com/tool-jx3/limbus-translate/internal/build"
 	"github.com/tool-jx3/limbus-translate/internal/cli"
 	"github.com/tool-jx3/limbus-translate/internal/config"
 	"github.com/tool-jx3/limbus-translate/internal/pack"
@@ -26,7 +28,8 @@ func init() {
 	cli.Register(cli.Command{
 		Name: "search",
 		Usage: "find units in the current KR and their translations; all conditions must hold: " +
-			"[--key K]... [--text RE] [--speaker S] [--file GLOB]... [--origin O]... [--limit N] (default 200)",
+			"[--key K]... [--text RE] [--speaker S] [--file GLOB]... [--origin O]... [--limit N] (default 200); " +
+			"--full adds the official JP and EN of each unit and the translator's note",
 		Run: runSearch,
 	})
 }
@@ -43,10 +46,16 @@ type searchHit struct {
 	KR      string `json:"kr"`
 	ZH      string `json:"zh"`
 	Origin  string `json:"origin"`
+	// JP and EN are the official texts aligned to the unit and Note is what
+	// the translator noted on the current KR text; only with --full, and left
+	// out when there is none.
+	JP   string `json:"jp,omitempty"`
+	EN   string `json:"en,omitempty"`
+	Note string `json:"note,omitempty"`
 }
 
 // searchText is what "search" prints as text: a block of three lines for each
-// unit, and a note when the limit cut the list.
+// unit (more with --full), and a note when the limit cut the list.
 type searchText struct {
 	hits      []searchHit
 	limit     int
@@ -60,6 +69,11 @@ func (r searchText) String() string {
 	var b strings.Builder
 	for _, h := range r.hits {
 		fmt.Fprintf(&b, "%s\tspeaker=%s\torigin=%s\n  kr: %s\n  zh: %s\n", h.Key, h.Speaker, h.Origin, oneLine(h.KR), oneLine(h.ZH))
+		for _, extra := range [][2]string{{"jp", h.JP}, {"en", h.EN}, {"note", h.Note}} {
+			if extra[1] != "" {
+				fmt.Fprintf(&b, "  %s: %s\n", extra[0], oneLine(extra[1]))
+			}
+		}
 	}
 	fmt.Fprintf(&b, "%d units", len(r.hits))
 	if r.truncated {
@@ -94,6 +108,7 @@ func runSearch(ctx *cli.Context, args []string) error {
 	flags.Var(&files, "file", "a pack file name or a glob such as StoryData/S1* or BgmLyrics/** (repeatable: any of them)")
 	flags.Var(&origins, "origin", "only units whose record has this origin: paratranz, claude, human, copy or fallback (repeatable: any of them; default: every unit but the copies, which are identifiers and texts that are the same in every language, unless the unit is named with --key; a unit without a record has no origin)")
 	limit := flags.Int("limit", defaultSearchLimit, "the most units to return")
+	full := flags.Bool("full", false, "also give the official JP and EN text aligned to each unit and the translator's note on it")
 	if err := flags.Parse(args); err != nil {
 		return cli.UserError("search: " + err.Error())
 	}
@@ -175,10 +190,56 @@ func runSearch(ctx *cli.Context, args []string) error {
 	if truncated {
 		hits = hits[:*limit]
 	}
+	if *full {
+		if err := addReferences(hits, set, st); err != nil {
+			return err
+		}
+	}
 	if ctx.JSON {
 		return ctx.Emit(hits)
 	}
 	return ctx.Emit(searchText{hits: hits, limit: *limit, truncated: truncated})
+}
+
+// addReferences fills in the JP, EN and Note of hits. Units of one file are
+// together in hits, and the alignment runs once per file.
+func addReferences(hits []searchHit, set pack.Set, st *store.Store) error {
+	notes, err := st.LoadNotes()
+	if err != nil {
+		return err
+	}
+	byKey := map[string][]store.Note{}
+	for _, n := range notes {
+		byKey[n.Key] = append(byKey[n.Key], n)
+	}
+	var aligner *align.FileAligner
+	aligned := "" // the file of aligner
+	for i := range hits {
+		h := &hits[i]
+		file, pointer, err := units.SplitKey(h.Key)
+		if err != nil {
+			return err
+		}
+		if aligner == nil || file != aligned {
+			doc, err := set.KR.Doc(file)
+			if err != nil {
+				return fmt.Errorf("search: %w", err)
+			}
+			aligner, aligned = align.NewFileAligner(file, doc, set.EN, set.JP), file
+		}
+		en, jp, err := aligner.Get(pointer)
+		if err != nil {
+			return fmt.Errorf("search: %w", err)
+		}
+		if en != nil {
+			h.EN = en.Value
+		}
+		if jp != nil {
+			h.JP = jp.Value
+		}
+		h.Note = build.NoteText(byKey[h.Key], h.KR)
+	}
+	return nil
 }
 
 // searchUnits returns the units of kr that meet q, at most n of them, in the

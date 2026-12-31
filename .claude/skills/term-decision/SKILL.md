@@ -39,7 +39,7 @@ allowed-tools:
 2. 逐個處理候選（一頁最多 50 個）。每個先收集事實，再給人看：
    - `kr`、現行譯名 `zh`、`source`（`keyword` 是戰鬥關鍵字與 BUFF，`speaker` 是角色與 NPC 名稱）
    - 用法：執行 `bin/lct search --json --text RE --limit 20`，`RE` 是 `kr` 跳脫正規表示式特殊字元後的樣子（說話者另可用 `--speaker`）。看它在幾個單位出現、現行譯文怎麼用這個詞，是否有不同譯法。結果的筆數剛好等於 `--limit` 時可能被截斷了（JSON 不另外標示），說明這是前幾筆
-   - 暫定詞：看每種譯法在登記的單位怎麼用（`bin/lct search --json --key K`），衝突的譯法並列給人看，請人選一個
+   - 暫定詞：看每種譯法在登記的單位怎麼用（`bin/lct search --json --full --key K`），衝突的譯法並列給人看，請人選一個
    - `term` 候選另外給人看詞條的 `notes`、`category` 與 `files`：用 Read 讀 `glossary/terms.yaml`（約千行，讀一次就好）找到該條。同一個 `kr` 可有多個條目（`files` 不同），都要看
 3. 人對每個詞決定一種，並依決定寫入。今天的日期用 `YYYY-MM-DD`：
    - 暫定詞確認：在 `glossary/terms.yaml` 新增一條，`kr` 寫該 KR，`zh` 用人選的譯法（可以改，不必照暫定的），`status: approved`，並附 `evidence`、`category` 依人的意思。詞彙表一有這個 KR，暫定詞就不再生效也不再列出，不必另外確認。改譯法時與下面「改譯法」相同，處理舊譯文（見第 4 步）
