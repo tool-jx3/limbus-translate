@@ -1,0 +1,2201 @@
+{
+  "tag": "zh-TW-20261231.4",
+  "prev_tag": "zh-TW-20261231.3",
+  "released_at": "2026-12-31T06:47:35Z",
+  "prev_released_at": "2026-12-31T06:20:58Z",
+  "raw_tag": "raw-20261231",
+  "prev_raw_tag": "raw-20261231",
+  "rules_commit": "388edb5162c88b1c756f22d0a6088f4c0868ac9a",
+  "prev_rules_commit": "e9ca8fdbd05c80cc509ad47b03f2a5ca5f8c3e90",
+  "counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 114
+  },
+  "copy_counts": {
+    "new": 0,
+    "kr_changed": 0,
+    "deleted": 0,
+    "zh_changed": 0
+  },
+  "other_files": [],
+  "entries": [
+    {
+      "file": "StoryData/1D203B.json",
+      "field": "content",
+      "ptr": "/dataList/46/content",
+      "kind": "zh-changed",
+      "new_kr": "유리는 주저앉은 채로 쏟아지는 코피를 손으로 받고 있었다.",
+      "old_zh": "尤莉癱坐在地上，用手堵住了流出的鼻血。",
+      "new_zh": "尤莉癱坐在地上，用手接著不斷流出的鼻血。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「손으로 받고 있었다」是用手接著不斷湧出的鼻血，譯文寫成用手堵住了鼻血"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/1D203B.json",
+      "field": "content",
+      "ptr": "/dataList/56/content",
+      "kind": "zh-changed",
+      "new_kr": "밤낮없이 궂은 일을 도맡아보았자, 아무 연고도 없이 사무실에 인정받는 게 쉬운 일이 아니란 것쯤은.",
+      "old_zh": "即使熬夜完成了那些大家都不想做的工作，想要在一個全是陌生人的辦公室裡獲得認可還是很難的。",
+      "new_zh": "即使熬夜完成了那些大家都不想做的工作，想要在沒有任何人脈的情況下獲得辦公室的認可還是很難的。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「아무 연고도 없이」是指自己沒有任何人脈關係，譯文誤解成辦公室裡全是陌生人"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/1D203B.json",
+      "field": "content",
+      "ptr": "/dataList/84/content",
+      "kind": "zh-changed",
+      "new_kr": "그렇게 말한 유리는 방독면을 벗고, 담담한 표정으로 쓰러진 수감자들을 하나씩 둘러멨다.",
+      "old_zh": "這麼說著，尤莉摘下了防毒面具，一臉淡然地逐個扶起倒地的罪人們。",
+      "new_zh": "這麼說著，尤莉摘下了防毒面具，一臉淡然地逐個扛起倒地的罪人們。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「둘러멨다」是把倒下的罪人扛到肩上搬運，譯文寫成只是扶起"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/4D301B.json",
+      "field": "content",
+      "ptr": "/dataList/14/content",
+      "kind": "zh-changed",
+      "new_kr": "구보가 막바지에나마 구인회에 합류한 것도, 네 영향이 제일 클걸.",
+      "old_zh": "仇甫雖然是最後加入九人會的，我卻覺得他受你影響最大。",
+      "new_zh": "仇甫雖然是最後才加入九人會，但他會加入，我想也是受你的影響最大。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是說仇甫之所以在最後階段還加入九人會，最大的原因是受李箱影響；譯文把「加入」寫成讓步的背景，變成泛指仇甫這個人受李箱影響最大，失去了加入原因的因果關係"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/5D302B.json",
+      "field": "content",
+      "ptr": "/dataList/16/content",
+      "kind": "zh-changed",
+      "new_kr": "맞아! 그러기 위해서는 마지막으로 필요한 것이 있다.",
+      "old_zh": "沒錯！為此，我們還要做最後一件事。",
+      "new_zh": "沒錯！為此，我們還需要最後一樣東西。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是最後還有一樣「需要的東西」（即下文的那塊碎片），譯文寫成還要「做最後一件事」，與後面的「那塊碎片」接不上"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/5D302B.json",
+      "field": "content",
+      "ptr": "/dataList/53/content",
+      "kind": "zh-changed",
+      "new_kr": "흥, 뻔하겠지. 목숨을 구걸하는 호소인가?",
+      "old_zh": "哼，意料之中。你是在愛惜生命嗎？",
+      "new_zh": "哼，意料之中。你是在乞求饒命嗎？",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「목숨을 구걸하는 호소」是哀求饒命，譯文寫成「愛惜生命」，失去乞求活命的意思"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/5D302B.json",
+      "field": "content",
+      "ptr": "/dataList/61/content",
+      "kind": "zh-changed",
+      "new_kr": "모두가… 목적하는 바를 얻을 수 있게.",
+      "old_zh": "正因如此……每個人才都能如願以償。",
+      "new_zh": "為了讓……每個人都能如願以償。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是承接上句的目的「為了讓大家都能得到所追求的東西」，譯文寫成「正因如此才都能如願以償」，把目的變成了已成立的結果"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D104A.json",
+      "field": "content",
+      "ptr": "/dataList/37/content",
+      "kind": "zh-changed",
+      "new_kr": "저도 열 살 남짓했던 나이였기에 또렷하진 않지만…",
+      "old_zh": "當時我也才十幾歲，所以也不太清楚……",
+      "new_zh": "當時我也才十歲出頭，所以也不太清楚……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「열 살 남짓」是十歲左右、剛過十歲，譯文「十幾歲」會讓人以為是十多歲的少年"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D104A.json",
+      "field": "content",
+      "ptr": "/dataList/47/content",
+      "kind": "zh-changed",
+      "new_kr": "언제나 그랬듯… 이번의 실험도… 성공하여… 홍원의 모두가… 영원한… 삶에 가까워질 수 있도록…",
+      "old_zh": "一如既往……這次的實驗也……成功了……鴻園全體生命……又離永恆……邁進了一步……",
+      "new_zh": "一如既往……願這次的實驗也能……成功……讓鴻園全體生命……離永恆的……生命更進一步……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是祈願這次實驗也能成功、好讓鴻園眾人更接近永生，實驗尚未有結果，譯文寫成已經成功並已邁進一步"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D104A.json",
+      "field": "content",
+      "ptr": "/dataList/86/content",
+      "kind": "zh-changed",
+      "new_kr": "제한 시간이 끝났을 때 순위를 결정짓는 게 이 가주 선발 2차전의 핵심이니…",
+      "old_zh": "規定時間結束時，決定名次的物品，是第二輪家主選拔的核心……",
+      "new_zh": "在規定時間結束時決定名次，是第二輪家主選拔的核心……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是說「在限定時間結束時才決定名次」這件事是第二輪的核心，譯文把「게」誤解為物品，變成決定名次的物品才是核心，與後文躲到最後的策略接不上"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D107A.json",
+      "field": "content",
+      "ptr": "/dataList/2/content",
+      "kind": "zh-changed",
+      "new_kr": "이대로 아무 역할도 못 하고 탈락하면… 돌아가서도 곧바로 죽을지도 몰라…",
+      "old_zh": "如果就這樣什麼作用都沒發揮就被淘汰了的話……就算回去了也馬上就會死了……",
+      "new_zh": "如果就這樣什麼作用都沒發揮就被淘汰了的話……就算回去了也可能馬上就會死……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「죽을지도 몰라」是「說不定會死」的推測，譯文寫成必定會死"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D107A.json",
+      "field": "content",
+      "ptr": "/dataList/6/content",
+      "kind": "zh-changed",
+      "new_kr": "평생을 구경만 해온 너는… 우리가 평생 짊어져야 했던 그 싸움을…",
+      "old_zh": "一生只是旁觀的你……是不懂得我們必須背負一生才戰鬥的……",
+      "new_zh": "一生只是旁觀的你……是不會懂得我們一生都必須背負的那場戰鬥的……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是「我們一生都不得不背負的那場戰鬥」，戰鬥是被背負的對象，譯文寫成必須背負一生才去戰鬥"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D204B.json",
+      "field": "content",
+      "ptr": "/dataList/11/content",
+      "kind": "zh-changed",
+      "new_kr": "아까라면 대옥 호위 말고도 저희 쪽 다섯이 사라져 버린 뎁쇼…",
+      "old_zh": "那時候除了侍衛黛玉，我們另外的五個人也同樣消失了……",
+      "new_zh": "那時候除了黛玉的侍衛，我們另外的五個人也同樣消失了……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「대옥 호위 말고도」是指除了黛玉的護衛以外，還有己方五人消失，譯文「除了侍衛黛玉」變成護衛黛玉這件事或黛玉本人是侍衛"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D204B.json",
+      "field": "content",
+      "ptr": "/dataList/43/content",
+      "kind": "zh-changed",
+      "new_kr": "침을 꿀꺽 삼키며 간신히 부인해내는 로쟈의 모습이 조금 애처로워 보인다…",
+      "old_zh": "看著羅佳強忍著吞下口水的樣子，好像是想否定些什麼，看起來有點可憐……",
+      "new_zh": "看著羅佳吞了一大口口水，好不容易才否認的樣子，看起來有點可憐……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是羅佳吞著口水、好不容易才否認了被金錢束縛的關係，譯文寫成強忍著吞口水、好像想否定些什麼，把已做到的否認變成不確定的意圖"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D204B.json",
+      "field": "content",
+      "ptr": "/dataList/69/content",
+      "kind": "zh-changed",
+      "new_kr": "그전의 너는 우중충하고 맥아리 하나 없어 보였는데… 나, 이상하게 그 말이 참 듣기가 좋았지 뭐야.",
+      "old_zh": "那時的你總是陰氣沉沉、無精打采……但是，那句話真的令我很開心。",
+      "new_zh": "在那之前的你總是陰氣沉沉、無精打采……但是，那句話真的令我很開心。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「그전의 너」是指說那句話之前的寶玉，譯文「那時的你」變成說話當時，與前一句笑得眼睛發光的描述矛盾"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D204B.json",
+      "field": "content",
+      "ptr": "/dataList/88/content",
+      "kind": "zh-changed",
+      "new_kr": "이번 가주 대전의 핵심은 힘 있는 후보자와 어떻게 손을 잡고 책략을 꾸미느냐 였습니다.",
+      "old_zh": "這次家主爭奪的重點便是有力的候選人，該如何聯手合作、對症下藥。",
+      "new_zh": "這次家主爭奪的重點便是該如何與有力的候選人聯手合作、籌劃策略。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的重點是如何與有力的候選人聯手並籌劃策略，譯文寫成有力的候選人之間該如何合作，且把「책략을 꾸미다」（籌劃策略）誤作「對症下藥」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/8D204B.json",
+      "field": "content",
+      "ptr": "/dataList/128/content",
+      "kind": "zh-changed",
+      "new_kr": "너희같이 평범한 인간 따위는 꿈도 꿀 수 없는…",
+      "old_zh": "像汝等這般的凡夫俗子，作夢也沒想到吧……",
+      "new_zh": "像汝等這般的凡夫俗子，可是連作夢都無法奢望的……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「꿈도 꿀 수 없는」是凡人連作夢都不可能企及，譯文「作夢也沒想到吧」變成對方沒有料到"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/E000X.json",
+      "field": "content",
+      "ptr": "/dataList/39/content",
+      "kind": "zh-changed",
+      "new_kr": "우리 ‘림버스 아일랜드’의 일원이지.",
+      "old_zh": "我們是「邊獄島」的一員。",
+      "new_zh": "是我們「邊獄島」的一員。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 承接上句的「博士」，說博士是我們邊獄島的一員，譯文把主詞換成了「我們」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/E000X.json",
+      "field": "content",
+      "ptr": "/dataList/55/content",
+      "kind": "zh-changed",
+      "new_kr": "<머, 머리가…>",
+      "old_zh": "<你、你是……>",
+      "new_zh": "<頭、我的頭……>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「머리가」是但丁說自己的頭不對勁，譯文寫成對別人說「你是」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/E000X.json",
+      "field": "content",
+      "ptr": "/dataList/62/content",
+      "kind": "zh-changed",
+      "new_kr": "이, 이대로가면…",
+      "old_zh": "以……以這個速度……",
+      "new_zh": "再……再這樣下去……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「이대로 가면」是「再這樣下去」，譯文當成速度，寫成「以這個速度」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/E000X.json",
+      "field": "content",
+      "ptr": "/dataList/70/content",
+      "kind": "zh-changed",
+      "new_kr": "무슨 의미지, 관리자? 왜 도망가는 거지?",
+      "old_zh": "這是什麼意思，經理？難道你打算逃跑嗎？",
+      "new_zh": "這是什麼意思，經理？你為什麼要逃跑？",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是問已經在逃的但丁「為什麼要逃」，譯文變成質疑他是否打算逃跑"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/E000X.json",
+      "field": "content",
+      "ptr": "/dataList/81/content",
+      "kind": "zh-changed",
+      "new_kr": "거기서 나뒹굴지 말고…",
+      "old_zh": "所以別在這添麻煩……",
+      "new_zh": "所以別在那裡打滾了……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「나뒹굴지 말고」是叫他別在那裡打滾、癱倒，譯文寫成別添麻煩"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/E000X.json",
+      "field": "content",
+      "ptr": "/dataList/86/content",
+      "kind": "zh-changed",
+      "new_kr": "손에 묻은 기름 때를 신경질 적으로 닦아내고 있는 그에게, 말을 걸기 좋아보이진 않았다.",
+      "old_zh": "但看來現在不適合跟手上沾滿油汙的他進行談話。",
+      "new_zh": "但看來現在不適合跟正煩躁地擦去手上油汙的他進行談話。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是他正煩躁地擦掉手上的油汙，所以不適合搭話，譯文只剩手上沾滿油汙，漏掉煩躁擦拭的動作與不宜搭話的原因"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/E506A.json",
+      "field": "content",
+      "ptr": "/dataList/15/content",
+      "kind": "zh-changed",
+      "new_kr": "사람으로 선물을 만드는 거라면, 히스클리프 씨와 돈키호테 씨도… 선물이… 되는 건가요?",
+      "old_zh": "如果是用人來製作禮物，是不是說希斯克利夫先生和唐吉訶德小姐……也被……做成了禮物？",
+      "new_zh": "如果是用人來製作禮物，是不是說希斯克利夫先生和唐吉訶德小姐……也會被……做成禮物？",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「선물이 되는 건가요」是問兩人是否也會變成禮物，尚未發生，譯文寫成已經被做成了禮物"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/E506A.json",
+      "field": "content",
+      "ptr": "/dataList/16/content",
+      "kind": "zh-changed",
+      "new_kr": "<…그러고 보니 노움들이 재료 어쩌고, 했던 것 같은데…?>",
+      "old_zh": "<……說起來有聽到小矮人們在談論成分什麼什麼的……？>",
+      "new_zh": "<……說起來有聽到小矮人們在談論材料什麼什麼的……？>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「재료」是材料，暗示小矮人把人當成製作禮物的材料，譯文誤作「成分」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/E511B.json",
+      "field": "content",
+      "ptr": "/dataList/13/content",
+      "kind": "zh-changed",
+      "new_kr": "또 자릿세니, 자기들 영역이니 하며 실랑이인 거겠지.",
+      "old_zh": "又是因為過路費啊，地盤啊之類的事情爭起來了吧。",
+      "new_zh": "又是因為保護費啊，地盤啊之類的事情爭起來了吧。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「자릿세」是幫派向地盤內的人收的場地費、保護費，ZH 譯成「過路費」，與後文另指的「통행세」（過路費）混為一談"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/E602A.json",
+      "field": "content",
+      "ptr": "/dataList/11/content",
+      "kind": "zh-changed",
+      "new_kr": "며칠 전까지만 해도 길잡이 씨와 훈훈했던 분위기를 가졌던 것 같았는데… 벌써 엄청 오래전 일 같네.",
+      "old_zh": "明明幾天前還覺得和嚮導之間和諧的氛圍能維持下去……可現在卻覺得那是很遙遠的事了。",
+      "new_zh": "明明直到幾天前，和嚮導之間好像都還是一片和諧的氛圍……可現在卻覺得那是很遙遠的事了。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是說幾天前和嚮導之間似乎還有過和睦的氣氛（已發生的事），譯文寫成當時覺得這種氣氛「能維持下去」的預期"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/ES040A.json",
+      "field": "content",
+      "ptr": "/dataList/11/content",
+      "kind": "zh-changed",
+      "new_kr": "…우리에게는 다 옛날이야기라며 아무렇지 않게 넘어가곤 했었지만, 그레고르는 사람을 죽이기 위해서 극단의 극단까지 치달은 도시의 현장 위에 서 있었다.",
+      "old_zh": "……對我們來說，那些已經是過往雲煙，如同翻頁般繼續過活。然而格里高爾卻身處在為了殺戮而將人逼至極限中的極限，那都市的現場之中。",
+      "new_zh": "……雖然他總是說那些都是陳年往事，若無其事地一語帶過，然而格里高爾確實曾站在為了殺人而走到極端中的極端的，都市的現場之上。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是格里高爾總對我們說那都是往事而輕描淡寫地帶過，且為了殺人而走到極端的是都市，譯文寫成我們把往事翻頁般繼續過活，又寫成是人被逼至極限"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10205.json",
+      "field": "content",
+      "ptr": "/dataList/1/content",
+      "kind": "zh-changed",
+      "new_kr": "밀착 경호를 담당 중인 그레고르 씨가 성공적으로 적대 세력을 격파했음을 보고드립니다.",
+      "old_zh": "負責貼身保護的格里高爾先生傳來報告，已經成功擊潰敵對勢力。",
+      "new_zh": "在此報告，負責貼身保護的格里高爾先生已經成功擊潰敵對勢力。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是浮士德向通話對象報告格里高爾已擊潰敵人，譯文寫成格里高爾傳來報告"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10205.json",
+      "field": "content",
+      "ptr": "/dataList/4/content",
+      "kind": "zh-changed",
+      "new_kr": "로쟈, 히스클리프 씨에게 전달해 드립니다. 밀착 경호 쪽에서 상황 발생. 추가적인 적대 세력의 증원이 없는지 계속 추적 부탁드려요.",
+      "old_zh": "請向羅佳小姐、希斯克利夫先生傳話。貼身保護方面發生狀況。請他們繼續追蹤有無其他敵對勢力增援。",
+      "new_zh": "向羅佳小姐、希斯克利夫先生傳達。貼身保護方面發生狀況。請兩位繼續追蹤有無其他敵對勢力增援。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是浮士德直接向羅佳與希斯克利夫傳達狀況並請兩人繼續追蹤（下一句羅佳即回應），譯文寫成請第三者代為傳話給他們"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10205.json",
+      "field": "content",
+      "ptr": "/dataList/25/content",
+      "kind": "zh-changed",
+      "new_kr": "이미 고객님 쪽에서 적대 세력을 마주쳤습니다. 말씀하신 쪽은 외부 적대 세력으로 평가되는데…",
+      "old_zh": "我們已經遭遇與客戶相敵對的勢力。那你所說的可以判斷為外部勢力……",
+      "new_zh": "客戶那邊已經遭遇敵對勢力。那你所說的可以判斷為外部敵對勢力……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是客戶那邊已經碰上敵對勢力，譯文把遭遇敵人的一方寫成「我們」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10205.json",
+      "field": "content",
+      "ptr": "/dataList/31/content",
+      "kind": "zh-changed",
+      "new_kr": "4, 5, 6과를 전부 쓰게 된 건 그만한 일이 벌어질 만하니까. 일 겁니다.",
+      "old_zh": "既然4、5、6科集體出動，也就說明本次委託值得如此。對吧。",
+      "new_zh": "既然4、5、6科集體出動，也就說明有可能發生相應規模的事件。應該是這樣。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是說會動用三個科，是因為可能發生相應規模的事件，譯文寫成這次委託值得如此，少了「會出事」的意思，也接不上後面的舉例"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10210.json",
+      "field": "content",
+      "ptr": "/dataList/34/content",
+      "kind": "zh-changed",
+      "new_kr": "샤, 샤프요? 샤프 가져다드릴까요?",
+      "old_zh": "轉、轉動軸？有必要的話您要帶上嗎？",
+      "new_zh": "自、自動鉛筆？要我幫您拿過來嗎？",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「샤프」是自動鉛筆，下屬把 Gesellschaft 聽錯，問要不要自己去拿來給她；ZH 譯成「轉動軸」，還把「我拿來給您」寫成「您要帶上」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10210.json",
+      "field": "content",
+      "ptr": "/dataList/63/content",
+      "kind": "zh-changed",
+      "new_kr": "생각보다 시시하게 끝났네.",
+      "old_zh": "比起考慮這種事情，趕緊結束吧。",
+      "new_zh": "結束得比想像中還沒意思啊。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是感嘆戰鬥結束得比想像中無趣、平淡，ZH 卻寫成催促別想這種事、趕緊結束"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10503.json",
+      "field": "content",
+      "ptr": "/dataList/9/content",
+      "kind": "zh-changed",
+      "new_kr": "특별히 내게 대답을 요구하진 않았던 것 같은데.",
+      "old_zh": "我不認為自己有義務回覆。",
+      "new_zh": "我不認為你有特別要求我回答。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是說對方似乎並沒有特別要求他回答，譯文寫成自己沒有義務回覆"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10511.json",
+      "field": "content",
+      "ptr": "/dataList/37/content",
+      "kind": "zh-changed",
+      "new_kr": "녹화는 그만두시는 걸 추천드립니다. 어차피, 제 개인 방송이 켜져있으니 확인이 필요하시다면 그쪽을 봐주시죠.",
+      "old_zh": "我建議您暫時停止錄影。這次我會開啟個人直播，如需確認，可以觀看那邊的影像。",
+      "new_zh": "我建議您暫時停止錄影。反正我的個人直播已經開著，如需確認，可以觀看那邊的影像。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是說個人直播本來就已經開著，譯文寫成這次將會開啟直播，已發生變成未發生"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10604.json",
+      "field": "content",
+      "ptr": "/dataList/8/content",
+      "kind": "zh-changed",
+      "new_kr": "찻잔을 기울이던 옆 자리의 남자는 사레가 들린듯 잔기침을 두어번 했어.",
+      "old_zh": "鄰座的孩子像是被茶嗆到了，小聲咳嗽了兩下。",
+      "new_zh": "鄰座的男子像是被茶嗆到了，小聲咳嗽了兩下。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是「鄰座的男子」（옆 자리의 남자），指李箱；譯文寫成「孩子」，而本段的「孩子」專指鴻璐，會混淆人物"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10604.json",
+      "field": "content",
+      "ptr": "/dataList/22/content",
+      "kind": "zh-changed",
+      "new_kr": "아이의 능글맞은 말투를, 하얀 머리칼을 한 자가 차갑게 잘라냈어.",
+      "old_zh": "孩子輕盈的語氣被白髮的孩子無情地打斷。",
+      "new_zh": "孩子輕盈的語氣被白髮之人無情地打斷。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是「白髮之人」（하얀 머리칼을 한 자），指浮士德，並未稱她為孩子；譯文寫成「白髮的孩子」，與專指鴻璐的「孩子」混淆"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10611.json",
+      "field": "content",
+      "ptr": "/dataList/20/content",
+      "kind": "zh-changed",
+      "new_kr": "사무소 예산을 넘어, 대표의 사비까지 써야 한다는 사실에 동료들은 힐끗 아이의 눈치를 살폈어.",
+      "old_zh": "面對著如果超過事務所的預算，代表就必須自掏腰包的事實，同伴們等待著孩子表態。",
+      "new_zh": "面對著如果超過事務所的預算，代表就必須自掏腰包的事實，同伴們偷偷瞄著孩子的臉色。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是同伴們偷偷瞄孩子的臉色，譯文寫成等待孩子表態"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10611.json",
+      "field": "content",
+      "ptr": "/dataList/41/content",
+      "kind": "zh-changed",
+      "new_kr": "연기 속으로 단숨에 파고드는 순간, 아이는 쉼 없이 방아쇠를 당겼어.",
+      "old_zh": "突入煙氣中的瞬間，孩子就立刻扣下了扳機。",
+      "new_zh": "突入煙氣中的瞬間，孩子就不停地扣動扳機。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「쉼 없이」是不停地連續扣扳機，譯文寫成立刻扣下扳機，變成只開一槍"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10611.json",
+      "field": "content",
+      "ptr": "/dataList/42/content",
+      "kind": "zh-changed",
+      "new_kr": "그 총격은 대부분 빗나갔지만, 아이가 노리는 건 직접 신도들을 처리하는 게 아니야.",
+      "old_zh": "那一槍大約是打偏了，但孩子的目的並不是直接放倒信徒。",
+      "new_zh": "那些射擊大部分都打偏了，但孩子的目的並不是直接放倒信徒。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是那些射擊大部分都打偏了，譯文把「대부분」誤作推測的「大約」，並寫成只有一槍"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10611.json",
+      "field": "content",
+      "ptr": "/dataList/45/content",
+      "kind": "zh-changed",
+      "new_kr": "송신기를 통해 전해진 부름이 채 끝나기도 전에 짧은 총성이 울리고.",
+      "old_zh": "對講機的呼聲結束不久，就傳來一聲短促的槍響。",
+      "new_zh": "對講機傳來的呼聲還未結束，就響起一聲短促的槍響。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是呼叫聲還沒結束槍聲就響了，譯文寫成呼聲結束後不久才響，時間先後顛倒"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10611.json",
+      "field": "content",
+      "ptr": "/dataList/46/content",
+      "kind": "zh-changed",
+      "new_kr": "지시에 따라 발사된 동료의 탄환은 현란하게 움직이던 신도의 뇌를 터트렸어.",
+      "old_zh": "順應指示發射的同伴的子彈，華麗地粉碎了行動捉摸不定的信徒的腦袋。",
+      "new_zh": "順應指示發射的同伴的子彈，粉碎了動作令人眼花撩亂的信徒的腦袋。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「현란하게」是修飾信徒令人眼花撩亂的動作，譯文改成修飾子彈華麗地粉碎腦袋"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10611.json",
+      "field": "content",
+      "ptr": "/dataList/53/content",
+      "kind": "zh-changed",
+      "new_kr": "머리가 금기로 지정한 총기의 제한에 대해 잘 아는 아이는, 그 정보를 한껏 활용하고 있어.",
+      "old_zh": "非常熟悉被首腦定為禁忌的關於重型武器的限制的孩子，最大限度地利用著這個情報。",
+      "new_zh": "非常熟悉被首腦定為禁忌的關於槍械的限制的孩子，最大限度地利用著這個情報。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「총기」是泛指槍枝，譯文寫成重型武器，限制的對象錯了"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10613.json",
+      "field": "content",
+      "ptr": "/dataList/18/content",
+      "kind": "zh-changed",
+      "new_kr": "혼란에 겁먹지 아니하고, 철함사에서부터 뒤를 졸졸 따라와 제 일을 다했으니, 그 기록의 이름은 정승록(正承錄)으로 하지.",
+      "old_zh": "無需為混亂感到膽怯，你從鐵檻寺便踉踉蹌蹌地跟在我們後頭，履行自己的職責，那本紀錄就名為《正承錄》吧。",
+      "new_zh": "你未因混亂感到膽怯，從鐵檻寺便踉踉蹌蹌地跟在我們後頭，履行了自己的職責，那本紀錄就名為《正承錄》吧。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是稱讚對方沒有被混亂嚇倒、一路跟來盡了職責，譯文寫成勸對方「無需膽怯」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10613.json",
+      "field": "content",
+      "ptr": "/dataList/20/content",
+      "kind": "zh-changed",
+      "new_kr": "홍원에 도움이 될 일이니 무례는 용서하나, 그 내용이 궁금하군.",
+      "old_zh": "若對鴻園整體有益，其中些許的無理我將赦免，然而我仍好奇記於其中的內容。",
+      "new_zh": "此事對鴻園有益，其中些許的無禮我便赦免，然而我仍好奇記於其中的內容。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是「因為這是對鴻園有益的事，所以赦免無禮」，譯文把既定的理由寫成「若有益」的假設條件"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10613.json",
+      "field": "content",
+      "ptr": "/dataList/39/content",
+      "kind": "zh-changed",
+      "new_kr": "홍원에 큰 공을 쌓은 자는 불사의 법을 얻어 드높은 곳으로 등선하리라.",
+      "old_zh": "鴻園內立下威望、被傳授不死之法而登仙之人。",
+      "new_zh": "為鴻園立下大功之人，將獲傳不死之法，登仙至高遠之處。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是「為鴻園立下大功者，將獲得不死之法而登仙」的許諾，譯文把功勞寫成威望，又寫成已經登仙的人"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10613.json",
+      "field": "content",
+      "ptr": "/dataList/118/content",
+      "kind": "zh-changed",
+      "new_kr": "내게도 저것은 하늘로 보이니, 앞으로도 저것은 하늘일 것이다.",
+      "old_zh": "對我而言，那也是天空。那麼這便是天空。",
+      "new_zh": "對我而言，那也是天空。那麼今後這也仍會是天空。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 說「今後那也會是天空」，譯文漏掉「今後也」，變成只在說現在"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10613.json",
+      "field": "content",
+      "ptr": "/dataList/121/content",
+      "kind": "zh-changed",
+      "new_kr": "네 눈높이에 맞춰 말하자면… 그래, 내가 보기에 가람대는 홍원을 지키는 방패가 아니더군.",
+      "old_zh": "以妳的視角來說……是啊，賈藍隊在我眼裡也並非守護鴻園的盾。",
+      "new_zh": "用妳能理解的方式來說……是啊，賈藍隊在我眼裡也並非守護鴻園的盾。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「눈높이에 맞춰」是配合對方的理解程度來說明，譯文寫成從對方的視角來看，與後面的「在我眼裡」矛盾"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10613.json",
+      "field": "content",
+      "ptr": "/dataList/130/content",
+      "kind": "zh-changed",
+      "new_kr": "홍원의 새 주인은 머리를 조아린 그들을 굽어보았다.",
+      "old_zh": "鴻園的新主人，俯視著垂頭喪氣的他們。",
+      "new_zh": "鴻園的新主人，俯視著俯首叩頭的他們。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「머리를 조아린」是叩首伏地表示恭順，譯文的「垂頭喪氣」是沮喪失意的意思"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10613.json",
+      "field": "content",
+      "ptr": "/dataList/146/content",
+      "kind": "zh-changed",
+      "new_kr": "이미 수많은 피가 흘렀음에도 동이 튼 홍원의 땅엔 늘 붉은 이슬이 맺혔다.",
+      "old_zh": "縱使鮮血橫飛，鴻園的黎明仍結著紅霜。",
+      "new_zh": "縱使鮮血橫飛，鴻園的黎明仍結著紅露。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「붉은 이슬」是紅色的露水，呼應君主之名「紅露」，譯文誤作「紅霜」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10613.json",
+      "field": "content",
+      "ptr": "/dataList/148/content",
+      "kind": "zh-changed",
+      "new_kr": "해가 바뀌고 달이 지는 동안, 대관원의 명패는 하나둘 사라졌고…",
+      "old_zh": "日夜之間，大觀園的名門一個接著一個消失……",
+      "new_zh": "歲月更迭之間，大觀園的名門一個接著一個消失……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「해가 바뀌고 달이 지는 동안」是年歲更替、歲月流逝的長時間，譯文的「日夜之間」變成短短一日夜"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10613.json",
+      "field": "content",
+      "ptr": "/dataList/166/content",
+      "kind": "zh-changed",
+      "new_kr": "익힌 배움을 잘 써먹었으니, 이제 새로운 배움을 청해봐야겠군.",
+      "old_zh": "已能將所學隨心所欲，該起身學習新知了。",
+      "new_zh": "過往所學已善加運用，該起身學習新知了。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是已經把所學好好運用過了，譯文寫成已具備隨心所欲運用所學的能力"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10705.json",
+      "field": "content",
+      "ptr": "/dataList/9/content",
+      "kind": "zh-changed",
+      "new_kr": "도망치듯 떠나와서 뒷골목에 버려진 우산 같이 떠다니던 나를 받아주었지만…",
+      "old_zh": "雖然我像逃跑似的離開了，但他們還是收留了像後巷裡被遺棄的破傘一樣飄蕩的我……",
+      "new_zh": "雖然他們收留了逃跑似的離開後，像後巷裡被遺棄的破傘一樣飄蕩的我……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是他們收留了逃跑般離開後四處飄蕩的我，「但」是轉接下一句的配不上，譯文把轉折放在「逃跑似的離開」與「收留」之間，像是我逃離了他們卻仍被收留"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10705.json",
+      "field": "content",
+      "ptr": "/dataList/14/content",
+      "kind": "zh-changed",
+      "new_kr": "지금쯤 죽지 않을 수 있었을 놈들과 뒷골목 주점에서 한껏 웃으며 노닥거릴 수 있었겠지.",
+      "old_zh": "我現在就能和那群沒死的傢伙一起在後巷的酒館裡盡情嬉笑了吧。",
+      "new_zh": "我現在就能和那群本來不必死的傢伙一起在後巷的酒館裡盡情嬉笑了吧。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是「本來可以不必死的那些傢伙」，實際上他們已經死了，譯文寫成「那群沒死的傢伙」，變成是和倖存者一起喝酒"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10705.json",
+      "field": "content",
+      "ptr": "/dataList/15/content",
+      "kind": "zh-changed",
+      "new_kr": "그래서 나는 이번에야말로 확실히, 그리고 진심을 다해 부수고 돌아가기로 마음먹었다.",
+      "old_zh": "於是我這次才真正的下定決心，要將這一切都盡可能地全部破壞掉。",
+      "new_zh": "於是我這次才真正的下定決心，要將這一切都盡可能地全部破壞掉再回去。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是下定決心要破壞之後「回去」，譯文漏掉了「回去」，而後文還會提到堂堂正正地回去"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10705.json",
+      "field": "content",
+      "ptr": "/dataList/20/content",
+      "kind": "zh-changed",
+      "new_kr": "어쩌면 이것도, 어느 날의 나처럼… 내쫓겨지고 버려진 누군가의 친구일지도 모르잖아.",
+      "old_zh": "也許，就和那天的我一樣……它也是被某個朋友趕走並拋棄了。",
+      "new_zh": "也許，就和那天的我一樣……它也是某個人那被趕走並拋棄的朋友。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是它或許是某人的朋友，而且被趕走並拋棄了，譯文寫成它是「被某個朋友」趕走並拋棄，把朋友變成了施加者"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10705.json",
+      "field": "content",
+      "ptr": "/dataList/22/content",
+      "kind": "zh-changed",
+      "new_kr": "빌어먹을 기술을 지키려는 놈들을 해치우고, 다시는 세상 밖으로 나오지 않게 전부 담가 버릴 수 있었어.",
+      "old_zh": "我感覺能將那些守著該死技術的混帳全都收拾掉，讓他們永遠地閉上嘴、再也看不到明天的太陽。",
+      "new_zh": "我得以將那些守著該死技術的混帳全都收拾掉，讓他們永遠地閉上嘴、再也看不到明天的太陽。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「버릴 수 있었어」是已經做到了，譯文寫成「我感覺能」，變成尚未發生的預感"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10712.json",
+      "field": "content",
+      "ptr": "/dataList/96/content",
+      "kind": "zh-changed",
+      "new_kr": "이젠 멋대로 기어오르고 자빠졌네요. 상황이 농담 따먹을 모양새는 아닌데.",
+      "old_zh": "如今你擅自突圍倒下了呢。這可不是開玩笑的時候。",
+      "new_zh": "如今你倒是越來越放肆，都敢爬到我頭上來了呢。這可不是開玩笑的時候。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「기어오르고 자빠졌네」是罵對方沒大沒小、蹬鼻子上臉，「자빠졌네」只是粗俗的輔助語，譯文誤成擅自突圍並倒下"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10802.json",
+      "field": "content",
+      "ptr": "/dataList/12/content",
+      "kind": "zh-changed",
+      "new_kr": "지금은, 물 없이 진통제를 씹어 넘기는 이 아이를 보는 것만으로도 이야기가 가득 찬 기분이니까.",
+      "old_zh": "現在，光是看著這個孩子乾嚼止痛藥的樣子，就足以說明全部問題了。",
+      "new_zh": "現在，光是看著這個孩子乾嚼止痛藥的樣子，就覺得故事已經滿滿的了。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是說光看著這孩子就覺得故事已經滿滿的了，所以其他的下次再談，譯文寫成足以說明全部問題"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10811.json",
+      "field": "content",
+      "ptr": "/dataList/11/content",
+      "kind": "zh-changed",
+      "new_kr": "부조장, 이 정도면 도시 곳곳에 얘기가 퍼졌습니다. 흑운회 식구들이 뭐 한두 명인 것도 아니고요.",
+      "old_zh": "副會長，這樣的事情在都市到處都有。黑雲會也不是只有一兩個組員。",
+      "new_zh": "副會長，到了這個地步，消息已經傳遍都市各處了。黑雲會也不是只有一兩個組員。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是說到了這個地步，消息已經傳遍都市各處，譯文寫成這樣的事情在都市到處都有"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10811.json",
+      "field": "content",
+      "ptr": "/dataList/12/content",
+      "kind": "zh-changed",
+      "new_kr": "어디서도 도서관의 도자도 들려오지 않는 걸 보면, 소문이 진짜가 아닐지도 모릅니다…",
+      "old_zh": "不管從誰的口中，哪怕只是聽到圖書館的「圖」字，那他說的傳聞也有可能是真實發生的事……",
+      "new_zh": "不管在哪裡都連圖書館的「圖」字都沒聽到，這麼看來，傳聞也有可能不是真的……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是說到處都打聽不到圖書館的半點消息，所以傳聞可能不是真的，譯文寫成只要聽到「圖」字，傳聞就可能是真的，意思完全相反"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10811.json",
+      "field": "content",
+      "ptr": "/dataList/14/content",
+      "kind": "zh-changed",
+      "new_kr": "어디서 아무런 소식도 남기지 않고 돌아가실 위인은 되질 않으신데… 잠적이 아니라면 이렇게 연기처럼 사라질 순 없지 않나요.",
+      "old_zh": "那位大人沒有留下任何痕跡就消失了……如果不是失蹤的話，想必也不可能像一縷煙一樣就消失了。",
+      "new_zh": "那位大人不是會不留下任何消息就死在某處的人……如果不是刻意藏匿起來的話，想必也不可能像一縷煙一樣就消失了。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是說她不是會不留任何消息就死去的人，若不是刻意藏匿就不可能這樣消失，譯文漏掉「不是會這樣死去的人」的判斷，又把「藏匿」譯成「失蹤」，推論不通"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10811.json",
+      "field": "content",
+      "ptr": "/dataList/17/content",
+      "kind": "zh-changed",
+      "new_kr": "부조장… 술잔을 나누신 지 얼마 되지 않아 그러시는 건 압니다만, 이 바닥에서 이렇게 사라지는 일이 드문 것도 아니잖습니까.",
+      "old_zh": "副會長……我明白您剛喝完酒所以會這麼說，但幹我們這一行的，像這樣消失不是什麼稀罕事情。",
+      "new_zh": "副會長……我明白您才剛與她交杯結義不久所以會這麼說，但幹我們這一行的，像這樣消失不是什麼稀罕事情。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「술잔을 나누신 지 얼마 되지 않아」指剛與前副會長行過交杯結義之禮不久，譯文寫成剛喝完酒，變成像是酒後才這麼說"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10811.json",
+      "field": "content",
+      "ptr": "/dataList/22/content",
+      "kind": "zh-changed",
+      "new_kr": "…실례하겠습니다.",
+      "old_zh": "……恕我冒昧。",
+      "new_zh": "……恕我先行告退。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「실례하겠습니다」在此是部下結束談話、告退離開的話，譯文「恕我冒昧」變成為言語唐突致歉"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10811.json",
+      "field": "content",
+      "ptr": "/dataList/27/content",
+      "kind": "zh-changed",
+      "new_kr": "막상 받아보니 쥐뿔도 모르는 상태에선 무거운 책임감밖에 느껴지질 않네.",
+      "old_zh": "但實際收下這把刀後，不知為何只能感受到沉重的責任感。",
+      "new_zh": "但實際收下這把刀後，在一無所知的狀態下只能感受到沉重的責任感。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「쥐뿔도 모르는 상태에선」是說自己對職務一無所知，所以只感到沉重的責任，譯文誤成「不知為何」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10811.json",
+      "field": "content",
+      "ptr": "/dataList/40/content",
+      "kind": "zh-changed",
+      "new_kr": "이젠 멋대로 기어오르고 자빠졌네요. 상황이 농담 따먹을 모양새는 아닌데.",
+      "old_zh": "如今你擅自突圍倒下了呢。這可不是開玩笑的時候。",
+      "new_zh": "如今你倒是越來越放肆，都敢爬到我頭上來了呢。這可不是開玩笑的時候。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「기어오르고 자빠졌네」是罵對方沒大沒小、蹬鼻子上臉，「자빠졌네」只是粗俗的輔助語，譯文誤成擅自突圍並倒下"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P10811.json",
+      "field": "content",
+      "ptr": "/dataList/48/content",
+      "kind": "zh-changed",
+      "new_kr": "두 세 명으로 저쪽 조직 대표까지 길을 뚫은 값은 치러줘야지.",
+      "old_zh": "有兩三個人為了殺出這條通往你們幫派代表的路豁出了性命，你們可得為此付出代價。",
+      "new_zh": "他們只憑兩三個人就殺出了這條通往對方幫派代表的路，我可得好好回報這份功勞。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是以實瑪利心想，部下僅憑兩三人就殺出通往對方代表的路，自己該回報這份功勞，譯文寫成要敵人為此付出代價"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P11109.json",
+      "field": "content",
+      "ptr": "/dataList/12/content",
+      "kind": "zh-changed",
+      "new_kr": "그러던 중 아이에게 야수파의 조직원이 슬며시 의문을 던졌어.",
+      "old_zh": "這時，野獸派的成員突然向孩子拋出了疑問。",
+      "new_zh": "這時，野獸派的成員悄悄向孩子拋出了疑問。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「슬며시」是悄悄地、不著痕跡地，譯文寫成「突然」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P11110.json",
+      "field": "content",
+      "ptr": "/dataList/28/content",
+      "kind": "zh-changed",
+      "new_kr": "하지만 직원인 아이들은 정확한 이유를 알 수 없을 거야. 아마 W사의 높으신 분들 정도만이 알 수 있을 테고.",
+      "old_zh": "但是身為員工的孩子不可能知道準確的原因吧。肯定會認為只有W公司的高層才能知曉。",
+      "new_zh": "但是身為員工的孩子不可能知道準確的原因吧。大概只有W公司的高層才能知曉。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 後半句是旁白自己推測「大概只有W公司的高層才能知道」，ZH 多了「肯定會認為」，變成是孩子們這麼認為"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P11110.json",
+      "field": "content",
+      "ptr": "/dataList/79/content",
+      "kind": "zh-changed",
+      "new_kr": "담배 연기와 함께 짜증 섞인 중얼거림이 날아왔지만, 아이는 무시하듯, 뒤를 돌아보며 명령을 내렸어. ",
+      "old_zh": "雖然另一個孩子煩躁的低語伴隨著香菸的煙霧傳了過來，但孩子無視了，背過身對他們下了命令。",
+      "new_zh": "雖然另一個孩子煩躁的低語伴隨著香菸的煙霧傳了過來，但孩子無視了，回過頭對他們下了命令。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「뒤를 돌아보며」是回過頭看向身後的隊員下令，ZH「背過身」變成背對著他們，方向相反"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/P11202.json",
+      "field": "content",
+      "ptr": "/dataList/21/content",
+      "kind": "zh-changed",
+      "new_kr": "아이는 주머니에서 꺼낸 조금 구겨진 담배를 하나 꺼내물곤, 주먹을 담배 끝으로 갖다 댔어.",
+      "old_zh": "那孩子從口袋裡掏出略微有些彎曲的菸頭叼入嘴中，把拳頭對在了菸頭上。",
+      "new_zh": "那孩子從口袋裡掏出一根略微有些彎曲的香菸叼入嘴中，把拳頭對在了菸頭上。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「담배」是從口袋拿出的一根有點皺的香菸，譯文寫成「菸頭」，會讓人以為是抽剩的菸蒂"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/PC01B.json",
+      "field": "content",
+      "ptr": "/dataList/9/content",
+      "kind": "zh-changed",
+      "new_kr": "한없이 푸르고, 끝 모르게 이끌리던 미지의 환상체.",
+      "old_zh": "那隻異想體，身上的青藍色深不見底。",
+      "new_zh": "那隻未知的異想體青藍無邊，讓人不知盡頭地被它吸引。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 說這隻未知的異想體青藍無邊，且讓人無止盡地被它吸引，譯文只剩顏色深不見底，漏掉「被吸引」與「未知」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/PC01B.json",
+      "field": "content",
+      "ptr": "/dataList/38/content",
+      "kind": "zh-changed",
+      "new_kr": "<조금 멍하긴 해도 괜찮아. 그런데… 이베리아?>",
+      "old_zh": "<雖然發呆了一下，但我沒事。話說……伊比利亞？>",
+      "new_zh": "<雖然頭還有點昏沉，但我沒事。話說……伊比利亞？>",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「조금 멍하긴 해도」是回答身體狀況，指現在頭腦還有點昏沉，譯文寫成剛才發呆了一下"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/PC01B.json",
+      "field": "content",
+      "ptr": "/dataList/49/content",
+      "kind": "zh-changed",
+      "new_kr": "덕분에 해안가에 쓰러진 단테 씨를 보자마자… 그분들이 찾는 사람이라는 걸 단번에 알 수 있었어요.",
+      "old_zh": "多虧了這句話，我才能找到但丁經理……我一眼就找到了他們在尋找的人。",
+      "new_zh": "多虧了這句話，我一看到倒在海岸邊的但丁經理……就立刻認出您是他們在尋找的人。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是一看到倒在海岸邊的但丁，就立刻認出他是罪人們在找的人，譯文寫成靠這句話才找到、一眼就找到人，且漏掉倒在海岸邊"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/PC01B.json",
+      "field": "content",
+      "ptr": "/dataList/100/content",
+      "kind": "zh-changed",
+      "new_kr": "그 차원문은 아주 먼 곳. 저희가 관측한 적 없는 어딘가와 연결되어 있다고 해요. 그러니 아마도…",
+      "old_zh": "那扇次元之門似乎來自我們從未觀測過的遙遠彼方。所以，恐怕……",
+      "new_zh": "那扇次元之門似乎連接著我們從未觀測過的遙遠彼方。所以，恐怕……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是說次元之門與某個從未觀測過的遙遠地方「相連」，譯文寫成門本身「來自」那個地方"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/PC01B.json",
+      "field": "content",
+      "ptr": "/dataList/144/content",
+      "kind": "zh-changed",
+      "new_kr": "이대로 지나치기엔 저희가 밖에 나와서 사람을 본 게 그쪽이 처음이라… 물어보고 싶은 게 꽤 많거든요.",
+      "old_zh": "就算妳想跑，我們也有許多事情想問妳呢……畢竟妳是我們出來後第一個遇到的人。",
+      "new_zh": "就這樣錯過也不是辦法，我們有許多事情想問妳呢……畢竟妳是我們出來後第一個遇到的人。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是以實瑪利說自己這方沒辦法就這樣走過去不管，因為對方是出來後遇到的第一個人，譯文卻寫成對方想逃跑"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/PC01B.json",
+      "field": "content",
+      "ptr": "/dataList/162/content",
+      "kind": "zh-changed",
+      "new_kr": "대호수가 아닐 거라 생각했는데… 고래가 떠오르는 저 모습을 보니 확신이 서질 않네요.",
+      "old_zh": "我本想說這裡會不會是大湖……但想到那頭「鯨」的景象，我就沒這麼確定了。",
+      "new_zh": "我本以為這裡不會是大湖……但看到那令人想起「鯨」的模樣，我就沒這麼確定了。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是原本認為這裡不是大湖，但看到眼前怪物令人聯想到鯨的模樣後不敢確定了，譯文寫成原本猜這裡是大湖，肯定與否定顛倒，也把眼前所見寫成回想鯨的景象"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/PC08B.json",
+      "field": "content",
+      "ptr": "/dataList/15/content",
+      "kind": "zh-changed",
+      "new_kr": "하… 너희는 그렇게 당하고도 마을에 있던 저 사람 말을 믿어?",
+      "old_zh": "哈……你們剛剛才吃這麼多苦頭，竟然還敢相信這些村民的話？",
+      "new_zh": "哈……你們剛剛才吃這麼多苦頭，竟然還敢相信那個村民的話？",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「저 사람」單指原本在村裡的邁爾斯一人，ZH 寫成「這些村民」，變成泛指多名村民"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/PC08B.json",
+      "field": "content",
+      "ptr": "/dataList/63/content",
+      "kind": "zh-changed",
+      "new_kr": "일반적인 오리지늄 기술과는 완전히 동떨어져 있어서 남아있는 기술자가 없을 거야. 그 경우에는…",
+      "old_zh": "因為和一般的源石技藝完全不同，現在應該沒有能夠進行維修的技術人員了。這種情況下……",
+      "new_zh": "因為和一般的源石技術完全不同，現在應該沒有能夠進行維修的技術人員了。這種情況下……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「오리지늄 기술」是指源石科技、工程技術，ZH 的「源石技藝」在該世界觀中是指施放法術的能力，是另一個概念"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S302B.json",
+      "field": "content",
+      "ptr": "/dataList/26/content",
+      "kind": "zh-changed",
+      "new_kr": "…버스 근처에 불청객의 소리가 많다.",
+      "old_zh": "……我已經聽到有幾個不速之客包圍了巴士。",
+      "new_zh": "……我已經聽到有很多不速之客在巴士附近。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是巴士附近不速之客的聲音很多，譯文寫成只有幾個"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S501B.json",
+      "field": "content",
+      "ptr": "/dataList/47/content",
+      "kind": "zh-changed",
+      "new_kr": "후비적 후비적.",
+      "old_zh": "呼嚕，呼嚕。",
+      "new_zh": "摳摳，摳摳。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的 후비적 후비적 是挖耳朵或挖鼻孔的動作，表示沒在認真聽；譯文寫成睡著打呼的「呼嚕」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S530B.json",
+      "field": "content",
+      "ptr": "/dataList/42/content",
+      "kind": "zh-changed",
+      "new_kr": "사람이 맞게 되더라도 전혀 상관없다는 듯, 무자비하게 날아오르는 작살에 모두가 정신없이 피하기만 했다.",
+      "old_zh": "魚叉無情地飛向這裡，我們只得慌忙躲避，連撞沒撞到人都顧不上了。",
+      "new_zh": "魚叉無情地飛向這裡，彷彿就算射中人也毫不在乎，我們只得慌忙躲避。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是魚叉毫不留情地射來，彷彿射中人也無所謂，譯文寫成我們忙著躲避而顧不上有沒有撞到人"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S530B.json",
+      "field": "content",
+      "ptr": "/dataList/51/content",
+      "kind": "zh-changed",
+      "new_kr": "뭐, 작살을 실컷 박는다고 해도 이 너머까지 배를 직접 끌고 오진 못하니까… 그 사이에… 뭐냐.",
+      "old_zh": "就算他們不停地向這邊發射魚叉，也不可能把船拉到我們這裡……所以在此期間……他們要做什……",
+      "new_zh": "就算他們不停地向這邊發射魚叉，也不可能把船拉到我們這裡……所以在此期間……那個什麼來著……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 句尾的「뭐냐」是希斯克利夫一時想不出該怎麼說的填補語，譯文誤作在問「他們要做什麼」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S620B.json",
+      "field": "content",
+      "ptr": "/dataList/8/content",
+      "kind": "zh-changed",
+      "new_kr": "네, 밖에서 보았던 저택의 외관으로 미루어 보아, 논리적인 구조는 이미 한참 전에 벗어났습니다.",
+      "old_zh": "是的，從外觀和實際地圖比較而言，這座宅邸早已脫離了原本的理論構造而存在。",
+      "new_zh": "是的，從在外面看到的宅邸外觀來推斷，這座宅邸早已脫離了合乎邏輯的構造。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 只說從外面看到的宅邸外觀來推斷，沒有提到地圖，譯文多出了與「實際地圖」比較"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S624B.json",
+      "field": "content",
+      "ptr": "/dataList/6/content",
+      "kind": "zh-changed",
+      "new_kr": "빼곡히 놓여있는 정체불명의 실험관들. 그 안에는 처음 보는 사람들이 미동도 없이 누워있었다.",
+      "old_zh": "狹窄的空間中放置著來歷不明的實驗管。未曾見過的人們於其中一動不動地躺著。",
+      "new_zh": "來歷不明的實驗管密密麻麻地擺放著。未曾見過的人們於其中一動不動地躺著。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「빼곡히 놓여있는」是實驗管擺得密密麻麻，ZH 誤寫成空間狹窄，也漏掉了數量眾多的意思"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S625B.json",
+      "field": "content",
+      "ptr": "/dataList/2/content",
+      "kind": "zh-changed",
+      "new_kr": "사람들이 갇혀 있는 실험관에서 기어 나오고 있어요…!",
+      "old_zh": "那些人正在從關著他們的實驗管裡爬出來……！",
+      "new_zh": "有東西正在從關著人的實驗管裡爬出來……！",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是有東西（下一句提到的罪種）從關著人的實驗管裡爬出來，「사람들이 갇혀 있는」只是修飾實驗管，譯文寫成被關的人爬出來"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S723B.json",
+      "field": "content",
+      "ptr": "/dataList/5/content",
+      "kind": "zh-changed",
+      "new_kr": "아마도 직. 진.\r",
+      "old_zh": "他說會直．進。",
+      "new_zh": "大概會直．進。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「아마도」是良秀自己的推測（大概會直接進行），ZH 寫成「他說會」，變成旁白者親口說過"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S723B.json",
+      "field": "content",
+      "ptr": "/dataList/6/content",
+      "kind": "zh-changed",
+      "new_kr": "…직접 나와서 진행했을 거 같다고 하시네요.\r",
+      "old_zh": "……好像是說他要直接進場參與拍攝。",
+      "new_zh": "……好像是說他本來應該會直接進場主持。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是推測旁白者（若還在）本來應該會親自出來主持，ZH 寫成他現在要進場，且把主持活動說成參與拍攝"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S723B.json",
+      "field": "content",
+      "ptr": "/dataList/32/content",
+      "kind": "zh-changed",
+      "new_kr": "그래서 가족들은 기다렸습니다. 자신들에게 공허함을 되물려준 왕이, 창조자가 다시 자신들만을 사랑해줄 것을.",
+      "old_zh": "所以家人們等待著。等待著那將空虛感返還於己身的王，等待著那位創造者再次獨愛著家族的時刻。",
+      "new_zh": "所以家人們等待著。等待著那將空虛感傳給了他們的王，等待著那位創造者再次獨愛著家族的時刻。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是王把空虛傳給了家人們，ZH 的「返還於己身的王」讀起來像王把空虛還給自己，承受的對象不對"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S725B.json",
+      "field": "content",
+      "ptr": "/dataList/17/content",
+      "kind": "zh-changed",
+      "new_kr": "이미 고통으로 한참 전에 미친 거겠지. 우리 집안의 흑수들이 생각나지 않아, 오빠?",
+      "old_zh": "他早就痛苦得瘋掉了吧。還記得我們家的那些黑獸嗎，哥哥？",
+      "new_zh": "他早就痛苦得瘋掉了吧。有沒有讓你想起我們家的那些黑獸，哥哥？",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是問眼前的神父有沒有讓哥哥聯想到家裡的黑獸，譯文寫成問他還記不記得黑獸"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S725B.json",
+      "field": "content",
+      "ptr": "/dataList/19/content",
+      "kind": "zh-changed",
+      "new_kr": "가시춘이 처참하게 쓰러져 있는 신부를 턱으로 가리키더니 경멸 어린 어조로 말했다. ",
+      "old_zh": "賈惜春一邊指著被她無情地放倒的神父的下巴，一邊用輕蔑的語氣說道。",
+      "new_zh": "賈惜春用下巴指了指悽慘地倒在地上的神父，用輕蔑的語氣說道。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是賈惜春用自己的下巴指向悽慘倒地的神父，譯文寫成她指著神父的下巴"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S725B.json",
+      "field": "content",
+      "ptr": "/dataList/22/content",
+      "kind": "zh-changed",
+      "new_kr": "어느 날부터, 로렌소라는 혈귀가 이곳을 계속 방문했습니다. 처음에는 상담이 필요 없을 정도로 긍정적인 마음을 가지고 있었죠.\r",
+      "old_zh": "從那天開始，那位叫羅倫佐的血魔來訪了很多次。起初他樂觀積極到不需要我多說什麼。",
+      "new_zh": "從某天開始，一位叫羅倫佐的血魔來訪了很多次。起初他樂觀積極到不需要我多說什麼。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「어느 날부터」是從某一天起，譯文寫成特定的「那天」，但前文並沒有提到是哪天"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S725B.json",
+      "field": "content",
+      "ptr": "/dataList/33/content",
+      "kind": "zh-changed",
+      "new_kr": "머리가 터진 채, 이곳 아래에 묻히기 직전이었습니다. \r",
+      "old_zh": "是在他的頭支離破碎，被埋在這裡的時候。",
+      "new_zh": "是在他的頭支離破碎，即將被埋在這裡之前。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「묻히기 직전」是即將被埋之前，譯文寫成被埋的時候，時間點不符"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S725B.json",
+      "field": "content",
+      "ptr": "/dataList/60/content",
+      "kind": "zh-changed",
+      "new_kr": "제가 간악한 술수를 부리려는 건…\r",
+      "old_zh": "使我策劃這險惡詭計的人……",
+      "new_zh": "我策劃這險惡詭計，為的……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是說自己耍弄詭計是為了誰（下文接「只為你一人」），譯文寫成對方是促使他策劃詭計的人"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S725B.json",
+      "field": "content",
+      "ptr": "/dataList/107/content",
+      "kind": "zh-changed",
+      "new_kr": "모든 결투에는 응당 조건이란 게 있는 법이죠. 이 대단한 결투도 예외는 아니었을 겁니다.",
+      "old_zh": "然而，每一場決鬥，無論多麼偉大或渺小，總會伴隨著代價。這場偉大的決鬥當然也不例外。",
+      "new_zh": "然而，每一場決鬥，無論多麼偉大或渺小，總會伴隨著條件。這場偉大的決鬥當然也不例外。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「조건」是決鬥雙方約定的條件（下文即提出應戰就給予最渴望之物的約定），譯文誤作要付出的「代價」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S830B.json",
+      "field": "content",
+      "ptr": "/dataList/23/content",
+      "kind": "zh-changed",
+      "new_kr": "…옷에는 적지 않은 피가 묻어 있었지만, 짐작하건대 자로의 피는 아닌 것 같았다.",
+      "old_zh": "……雖然衣服上有些血跡，但恐怕不是子路自身的血。",
+      "new_zh": "……雖然衣服上沾了不少血，但恐怕不是子路自身的血。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是衣服上沾了不少血，譯文的「有些血跡」把份量說少了"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S830B.json",
+      "field": "content",
+      "ptr": "/dataList/26/content",
+      "kind": "zh-changed",
+      "new_kr": "옘병, 이런 길이 있는 줄도 모르고 먼 길로 뺑 돌아부렀네. 여기는 지도도 읍써? 나이 묵을만치 묵고 미아 될 뻔했시야…",
+      "old_zh": "該死，都不知道有這條路，讓我繞了好一大圈啊。這裡就沒個地圖嗎？真沒想到一把年紀了還能迷路……",
+      "new_zh": "該死，都不知道有這條路，讓我繞了好一大圈啊。這裡就沒個地圖嗎？一把年紀了還差點迷路……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「미아 될 뻔했시야」是差點迷路，譯文寫成真的迷路了"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S830B.json",
+      "field": "content",
+      "ptr": "/dataList/69/content",
+      "kind": "zh-changed",
+      "new_kr": "알다시피 검은 토끼 너랑 나는 상성이 겁나 안 좋아서 말이제잉.",
+      "old_zh": "妳也知道，黑兔子和俺們合不來。",
+      "new_zh": "妳也知道，黑兔子妳和俺相剋得很，對俺太不利了。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「상성」指戰鬥上的相剋，說自己對上黑兔子很吃虧，譯文「合不來」變成彼此處不好"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S830B.json",
+      "field": "content",
+      "ptr": "/dataList/77/content",
+      "kind": "zh-changed",
+      "new_kr": "내가 여즉 그 요령을 터득하고 있응께… 함 보자고. 그랴도 아직 감이 죽지는 않았는지 망 하나 정도는 감을 수 있시야.",
+      "old_zh": "俺也懂點竅門……要試試不。打鐵要趁熱，俺也能搞出一輪望吧。",
+      "new_zh": "俺也懂點竅門……要試試不。看來手感還沒生疏，俺也能搞出一輪望吧。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「아직 감이 죽지는 않았는지」是說自己的手感還沒生疏，譯文「打鐵要趁熱」是把握時機的意思，與原文無關"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S830B.json",
+      "field": "content",
+      "ptr": "/dataList/82/content",
+      "kind": "zh-changed",
+      "new_kr": "웨이와는 또 어떨까? 잘은 알 수 없지만, 적어도 우리만 못할 테지.",
+      "old_zh": "衛又如何呢？雖然不清楚，但他和我們的關係也尚淺。",
+      "new_zh": "她和衛又如何呢？雖然不清楚，但至少交情應該比和我們的還淺。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是推測子路與衛的交情至少比不上她與我們的交情，譯文寫成衛和我們的關係尚淺，比較的對象錯了"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S830B.json",
+      "field": "content",
+      "ptr": "/dataList/113/content",
+      "kind": "zh-changed",
+      "new_kr": "자책도 할 것이고, 우리들의 나약한 실력에 대해 원망과 후회도 할 것이다.",
+      "old_zh": "我們曾自責過、痛恨過自己懦弱的實力，也曾經後悔過。",
+      "new_zh": "我們會自責、會痛恨自己懦弱的實力，也會感到後悔吧。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是推測衛若死去，我們將會自責、怨恨與後悔，譯文寫成過去已經發生的事"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S830B.json",
+      "field": "content",
+      "ptr": "/dataList/117/content",
+      "kind": "zh-changed",
+      "new_kr": "눈앞에서 동료였던, 될 뻔했던, 되고 싶어 했던 자들의 죽음을 수차례 보아왔다.",
+      "old_zh": "但我看過太多次曾是同伴、沒能成為同伴，或是即將成為同伴的人們死去了。",
+      "new_zh": "但我看過太多次曾是同伴、差點成為同伴，或是曾想成為同伴的人們死去了。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「되고 싶어 했던」是曾想成為同伴的人，譯文寫成「即將成為同伴」，漏掉了對方的意願"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S830B.json",
+      "field": "content",
+      "ptr": "/dataList/143/content",
+      "kind": "zh-changed",
+      "new_kr": "아따… 아무리 대갈통을 안 노렸어도 이거이 두 동강이 안 나야.",
+      "old_zh": "哎呀……即使沒瞄準腦子，這下也會裂成兩半吧。",
+      "new_zh": "哎呀……即使沒瞄準腦子，這樣居然也沒裂成兩半啊。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是驚訝子路挨了這刀竟然沒有斷成兩半，譯文寫成這下也會裂成兩半，意思相反"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S830B.json",
+      "field": "content",
+      "ptr": "/dataList/146/content",
+      "kind": "zh-changed",
+      "new_kr": "죽지는 않았다… 고 정도 아니겄는가?",
+      "old_zh": "倒也沒死……不是就這點程度吧？",
+      "new_zh": "只是沒死而已……也就這點程度吧？",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是反問來肯定「頂多就是沒死的程度吧」，譯文「不是就這點程度吧」讀起來變成否定只有這種程度"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S830B.json",
+      "field": "content",
+      "ptr": "/dataList/168/content",
+      "kind": "zh-changed",
+      "new_kr": "어디… 한 번 와보소.",
+      "old_zh": "怎樣……準備好囉。",
+      "new_zh": "怎樣……放馬過來試試。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是叫對方儘管攻過來，譯文寫成「準備好囉」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S833I5.json",
+      "field": "content",
+      "ptr": "/dataList/8/content",
+      "kind": "zh-changed",
+      "new_kr": "저를 원망하고 시기하고 가주가 되려는 다른 이들을 없애려 하겠죠.",
+      "old_zh": "變成怨恨我、嫉妒我、抱有想成為家主的心進而剷除其他人的存在吧。",
+      "new_zh": "變成怨恨我、嫉妒我、想要剷除其他企圖成為家主之人的存在吧。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「想成為家主的」是修飾被剷除的其他人，譯文寫成惜春自己抱有想成為家主的心"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S833I5.json",
+      "field": "content",
+      "ptr": "/dataList/24/content",
+      "kind": "zh-changed",
+      "new_kr": "하지만 보차 누나가 말하는 그 기대라는 감정은 제게는 무거운 장신구 같은 거였어요.",
+      "old_zh": "但寶釵姊姊所說的期待與那份感情，對我而言只是過於沉重的裝飾品罷了。",
+      "new_zh": "但寶釵姊姊所說的那份名為期待的感情，對我而言只是過於沉重的裝飾品罷了。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是「期待這種感情」，期待就是那份感情，譯文用「與」拆成期待和另一份感情兩件事"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S833I5.json",
+      "field": "content",
+      "ptr": "/dataList/25/content",
+      "kind": "zh-changed",
+      "new_kr": "거추장스럽고 과분했죠. 그래서 웃었답니다.",
+      "old_zh": "那只是麻煩且多餘的包袱。因此我一笑帶過。",
+      "new_zh": "那既累贅，又是我承受不起的東西。因此我一笑帶過。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「과분」是指超出自己所應得、承受不起，譯文寫成「多餘」，變成嫌它沒有必要"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S833I5.json",
+      "field": "content",
+      "ptr": "/dataList/28/content",
+      "kind": "zh-changed",
+      "new_kr": "좋다가도… 한없이 보기 싫어져요.",
+      "old_zh": "明明是高興的表情……卻再也不想看見了。",
+      "new_zh": "明明前一刻還覺得喜歡……卻又變得無比不想看見。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是黛玉自己看到那微笑時原本喜歡，隨後又變得無比不想看見，譯文把「喜歡」寫成微笑本身是「高興的表情」"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S833I5.json",
+      "field": "content",
+      "ptr": "/dataList/35/content",
+      "kind": "zh-changed",
+      "new_kr": "그래서 제가 보여줄 수 있는 건 그저…",
+      "old_zh": "因此我對於那些被展示在我眼前的事物，僅僅……",
+      "new_zh": "因此我所能展現給她看的，僅僅是……",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是「我所能展現給她看的，就只有……」，譯文寫成別人把事物展示在我眼前，施受顛倒"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S941A.json",
+      "field": "content",
+      "ptr": "/dataList/13/content",
+      "kind": "zh-changed",
+      "new_kr": "그럴 때는 그냥… 한참을 기다리지.",
+      "old_zh": "那種時刻……我只能暫時等待。",
+      "new_zh": "那種時刻……我只能等上好一陣子。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR「한참을 기다리지」是就這樣等上好一段時間，譯文「暫時等待」變成只等一下子"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S949A.json",
+      "field": "content",
+      "ptr": "/dataList/26/content",
+      "kind": "zh-changed",
+      "new_kr": "스스로를 태워 가며, 베어 가며, 사라져가며 내는 한 점의 빛이 얼마나 아름다운지.",
+      "old_zh": "燃燒自我，斬殺一切，直到消逝所綻放的那一點光芒，究竟有多麼美麗。",
+      "new_zh": "燃燒自我，斬切自我，直到消逝所綻放的那一點光芒，究竟有多麼美麗。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 的「태워 가며, 베어 가며, 사라져가며」承接「스스로를」，是燃燒、斬切自身而逐漸消逝，譯文寫成「斬殺一切」，把斬的對象從自己變成了他物"
+        }
+      ]
+    },
+    {
+      "file": "StoryData/S9991B.json",
+      "field": "content",
+      "ptr": "/dataList/10/content",
+      "kind": "zh-changed",
+      "new_kr": "새 계절은 오지 않으며 지난 계절은 버려지지 않지.",
+      "old_zh": "全新的季度不會到來，過往的季度也無法捨棄。",
+      "new_zh": "全新的季度不會到來，過往的季度也不會被捨棄。",
+      "old_origin": "paratranz",
+      "new_origin": "human",
+      "cause": "adjustment",
+      "causes": [
+        {
+          "kind": "adjustment",
+          "id": "2026-12-31-story-check.yaml",
+          "reason": "比對 KR 找出的舊譯錯誤：KR 是過去的季節不會被丟棄，譯文寫成無法捨棄"
+        }
+      ]
+    }
+  ],
+  "causes_version": 1,
+  "rules": {
+    "adjustment:2026-12-31-story-check.yaml": {
+      "kind": "adjustment",
+      "id": "2026-12-31-story-check.yaml",
+      "path": "rules/adjustments/2026-12-31-story-check.yaml",
+      "title": "2026-12-31-story-check.yaml",
+      "commit": "388edb5162c88b1c756f22d0a6088f4c0868ac9a"
+    }
+  }
+}
