@@ -148,7 +148,7 @@
         {
           "level": 1,
           "name": "破壞轎子",
-          "desc": "[WhenUse] 若目標的 [Laceration] 回數不低於3回，則使本技能的拚點威力+1\n[WhenUse] 若目標的 [Vibration] 回數不低於6回，則使本技能的硬幣威力+1",
+          "desc": "[WhenUse] 若目標的 [Laceration] 回數不低於3回，則使本技能的拚點威力+1\n[WhenUse] 若目標的 [Vibration] 回數不低於4回，則使本技能的硬幣威力+1",
           "coinlist": [
             {
               "coindescs": [

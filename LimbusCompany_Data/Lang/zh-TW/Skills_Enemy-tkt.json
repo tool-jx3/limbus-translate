@@ -777,7 +777,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 消耗自身的2回 [Vibration] 並在下回合對目標施加2層 [ParryingResultDown]"
+                  "desc": "[OnSucceedAttack] 消耗自身的2回 [Vibration] 並在下回合對目標施加1層 [ParryingResultDown]"
                 }
               ]
             }

@@ -105,7 +105,7 @@
         {
           "level": 1,
           "name": "生命切割",
-          "desc": "目標每帶有6級 [Sinking] 強度，則使本技能的最終威力+1\n[StartBattle] 若現存體力不高於50%，則使本技能的所有硬幣變更為 [SuperCoin]",
+          "desc": "目標每帶有6級 [Sinking] 強度，則使本技能的最終威力+1(最多+3)\n[StartBattle] 若現存體力不高於50%，則使本技能的所有硬幣變更為 [SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -140,7 +140,7 @@
         {
           "level": 1,
           "name": "狂亂",
-          "desc": "目標每帶有6級 [Sinking] 強度，則使本技能的最終威力+1\n[StartBattle] 若現存體力不高於50%，則使本技能的所有硬幣變更為 [SuperCoin]",
+          "desc": "目標每帶有6級 [Sinking] 強度，則使本技能的最終威力+1(最多+3)\n[StartBattle] 若現存體力不高於50%，則使本技能的所有硬幣變更為 [SuperCoin]",
           "coinlist": [
             {
               "coindescs": [

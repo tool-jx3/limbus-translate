@@ -2655,7 +2655,7 @@
         {
           "level": 4,
           "name": "準備展覽",
-          "desc": "[CanDuelGuard]\n[IronMaidenPersonality] 專用技能\n[WinDuel] 使攻擊者增加1回 [Laceration] (每回合最多2次)\n[WinDuel] 對攻擊者造成<style=\"highlight\">(其 [Laceration] 強度×2)</style>的突刺傷害(最多<style=\"highlight\">30</style>點)",
+          "desc": "[CanDuelGuard]\n[IronMaidenPersonality] 專用技能\n[WinDuel] 使攻擊者增加2回 [Laceration] (每回合最多2次)\n[WinDuel] 對攻擊者造成<style=\"highlight\">(其 [Laceration] 強度×2)</style>的突刺傷害(最多<style=\"highlight\">30</style>點)",
           "coinlist": [
             {
               "coindescs": [

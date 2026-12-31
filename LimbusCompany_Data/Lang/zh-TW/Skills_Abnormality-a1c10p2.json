@@ -1021,7 +1021,7 @@
         {
           "level": 1,
           "name": "被釘刺穿吧",
-          "desc": "[WhenUse] 自身每帶有1級 [ChargeNoir] 強度，則使本技能的硬幣威力+1(最多+3)",
+          "desc": "[WhenUse] 自身每帶有3級 [ChargeNoir] 強度，則使本技能的硬幣威力+1(最多+3)",
           "flavor": "釘是為了被鎚釘入而生。鎚所釘入之物便是釘。",
           "coinlist": [
             {
@@ -1109,7 +1109,7 @@
         {
           "level": 1,
           "name": "猛力敲打",
-          "desc": "[WhenUse] 自身每帶有1級 [ChargeNoir] 強度，則使本技能的硬幣威力+1(最多+3)",
+          "desc": "[WhenUse] 自身每帶有3級 [ChargeNoir] 強度，則使本技能的硬幣威力+1(最多+3)",
           "coinlist": [
             {
               "coindescs": [

@@ -507,7 +507,7 @@
         {
           "level": 1,
           "name": "阿拉斯工坊 - 加速鐵拳！",
-          "desc": "自身的速度值高於6點時，使本技能造成的傷害+50%\n[WhenUse] 下回合使自身獲得3層 [Agility]",
+          "desc": "自身的速度值不低於6點時，使本技能造成的傷害+50%\n[WhenUse] 下回合使自身獲得3層 [Agility]",
           "coinlist": [
             {
               "coindescs": [
@@ -544,7 +544,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加6級 [Vibration] 強度"
                 },
                 {
-                  "desc": "- 自身的速度值高於6點時，額外使目標增加2級 [Vibration] 強度"
+                  "desc": "- 自身的速度值不低於6點時，額外使目標增加2級 [Vibration] 強度"
                 }
               ]
             },
@@ -674,7 +674,7 @@
         {
           "level": 1,
           "name": "尤里亞工坊 - 總攻擊模式，Mk.17！",
-          "desc": "目標每帶有1種負面效果，則使本技能造成的傷害+50% (最多+100%)\n[WhenUse] 若目標帶有的 [Vibration] 強度高於6級，則使本技能的基礎威力+3\n[WhenUse] 若自身的理智值不低於0點，則生成1望\n- 基礎威力+2，造成的傷害+20%\n[EndSkill] 若本技能生成了望，則使自身失去10點理智值",
+          "desc": "目標每帶有1種負面效果，則使本技能造成的傷害+50% (最多+100%)\n[WhenUse] 若目標帶有的 [Vibration] 強度不低於6級，則使本技能的基礎威力+3\n[WhenUse] 若自身的理智值不低於0點，則生成1望\n- 基礎威力+2，造成的傷害+20%\n[EndSkill] 若本技能生成了望，則使自身失去10點理智值",
           "flavor": "手工特製黃金獵犬專用斧",
           "coinlist": [
             {
@@ -943,7 +943,7 @@
         {
           "level": 1,
           "name": "予被燈誘惑之人救贖",
-          "desc": "直到單方面攻擊結束前，自身不會受到體力值傷害；且無法被施加負面效果\n若目標的速度值高於自身，則每相差2點，使本技能的硬幣威力+1 (最多+6)\n- 自身的速度值為1時，則改為直接使硬幣威力+6\n若目標帶有 [DelusionHohenheimBigBird]，則直到攻擊結束前，使目標的突刺抗性+0.5\n[EndSkill] 將目標帶有的 [DelusionHohenheimBigBird] 解除",
+          "desc": "直到單方面攻擊結束前，自身不會受到體力值傷害；且無法被施加負面效果\n若目標的速度值高於自身，則每相差1點，使本技能的硬幣威力+1 (最多+6)\n- 自身的速度值為1時，則改為直接使硬幣威力+6\n若目標帶有 [DelusionHohenheimBigBird]，則直到攻擊結束前，使目標的突刺抗性+0.5\n[EndSkill] 將目標帶有的 [DelusionHohenheimBigBird] 解除",
           "coinlist": [
             {
               "coindescs": [
@@ -1322,7 +1322,7 @@
         {
           "level": 1,
           "name": "縱向斬擊",
-          "desc": "[WhenUse] 自身的速度值高於6點時，使本技能造成的傷害+20%\n[WhenUse] 使自身獲得4級 [Breath] 強度與2回 [Breath]",
+          "desc": "[WhenUse] 自身的速度值不低於6點時，使本技能造成的傷害+20%\n[WhenUse] 使自身獲得4級 [Breath] 強度與2回 [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -1351,7 +1351,7 @@
         {
           "level": 1,
           "name": "連續斬擊",
-          "desc": "[WhenUse] 自身的速度值高於6點時，使本技能造成的傷害+30%\n[WhenUse] 使自身獲得1級 [Breath] 強度與3回 [Breath]\n[WinDuel] 使本技能造成的傷害+30%",
+          "desc": "[WhenUse] 自身的速度值不低於6點時，使本技能造成的傷害+30%\n[WhenUse] 使自身獲得1級 [Breath] 強度與3回 [Breath]\n[WinDuel] 使本技能造成的傷害+30%",
           "coinlist": [
             {
               "coindescs": [
@@ -1380,7 +1380,7 @@
         {
           "level": 1,
           "name": "塹壕戰特化交戰槍術",
-          "desc": "[WhenUse] 自身的速度值高於7點時，使本技能造成的傷害+40%\n[WhenUse] 使自身獲得4回 [Breath]\n[WinDuel] 使自身獲得1層 [Enhancement]",
+          "desc": "[WhenUse] 自身的速度值不低於7點時，使本技能造成的傷害+40%\n[WhenUse] 使自身獲得4回 [Breath]\n[WinDuel] 使自身獲得1層 [Enhancement]",
           "coinlist": [
             {
               "coindescs": [
@@ -1469,7 +1469,7 @@
         {
           "level": 1,
           "name": "揮散煙霾",
-          "desc": "[CantDuel]\n優先指定體力上限最低的敵人\n本技能不會觸發守備技能\n[BeforeAttack] 使本技能的攻擊容量+(所有敵方單位的行動槽總數)\n[WhenUse] 自身的速度值高於4點時，使本技能造成的傷害+50%",
+          "desc": "[CantDuel]\n優先指定體力上限最低的敵人\n本技能不會觸發守備技能\n[BeforeAttack] 使本技能的攻擊容量+(所有敵方單位的行動槽總數)\n[WhenUse] 自身的速度值不低於4點時，使本技能造成的傷害+50%",
           "coinlist": [
             {
               "coindescs": [

@@ -1209,7 +1209,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 若本技能使用時消耗了15回 [Charge]，則使目標增加2級 [Burst] 強度"
+                  "desc": "[OnSucceedAttack] 若本技能使用時消耗了15回 [Charge]，則使目標增加3級 [Burst] 強度"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使自身獲得(5-自身的 [Charge] 強度)回 [Charge] (最少0層)"
@@ -2357,7 +2357,7 @@
                   "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 若目標帶有理智值，使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回\n若目標帶有的理智值低於0點，則對目標施加1層 [AzureTakeDamageUp]</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 若目標帶有理智值，使目標 [VibrationExplosion]，並使其 [Vibration] 回數減少1回\n若目標帶有的理智值低於0點，則對目標施加1層 [AzureTakeDamageUp] (每回合最多1次)</style>"
                 }
               ]
             }
@@ -2385,7 +2385,7 @@
         {
           "level": 4,
           "name": "整備",
-          "desc": "當自身帶有護盾值時遭到攻擊命中，則使攻擊者增加3級 [Sinking] 強度(每回合最多3次)\n<style=\"highlight\">[WhenUse] 若自身帶有 [TheUdjatOutis]，則使自身獲得1層 [Protection]</style>\n[WhenUse] 自身每帶有1層 [Protection]，則使自身獲得與自身最大體力值5%等量的護盾值(最多15%；每回合最多1次)",
+          "desc": "當自身帶有護盾值時遭到攻擊命中，則使攻擊者增加3級 [Sinking] 強度(每回合最多3次)\n<style=\"highlight\">[WhenUse] 若自身帶有 [TheUdjatOutis]，則使自身獲得1層 [Protection] (每回合最多1次)</style>\n[WhenUse] 自身每帶有1層 [Protection]，則使自身獲得與自身最大體力值5%等量的護盾值(最多15%；每回合最多1次)",
           "coinlist": [
             {
               "coindescs": [
@@ -3059,7 +3059,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加2回 [Laceration]"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] 對目標造成本硬幣最終傷害量(目標的 [Combustion] 強度與 [Laceration] 強度之和)%的斬擊傷害(最多25%)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] 對目標造成本硬幣最終傷害量((目標的 [Combustion] 強度與 [Laceration] 強度之和)×2)%的斬擊傷害(最多50%)</style>"
                 }
               ]
             },

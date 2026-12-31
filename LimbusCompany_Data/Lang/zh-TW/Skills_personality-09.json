@@ -1448,7 +1448,7 @@
         {
           "level": 4,
           "name": "蛇之牙",
-          "desc": "<style=\"highlight\">[WhenUse] 若自身帶有的 [Breath] 強度與目標帶有的 [Burst] 強度之和每有10級，則使本技能的硬幣威力+1(最多+2)</style>\n[WinDuel] 使目標增加2回 [Burst]\n[WinDuel] 使自身獲得1回 [Breath]",
+          "desc": "<style=\"highlight\">[WhenUse] 若自身帶有的 [Breath] 強度與目標帶有的 [Burst] 強度之和每有10級，則使本技能的硬幣威力+1(最多+2)</style>\n[WinDuel] 使目標增加2回 [Burst]\n[WinDuel] 使自身獲得2回 [Breath]",
           "coinlist": [
             {
               "coindescs": [

@@ -2782,7 +2782,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使自身獲得1回 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] 使自身獲得<style=\"highlight\">2</style>回 [Breath]"
                 },
                 {
                   "desc": "[UnBrokenCoinOnSucceedAttack] 使目標增加1回 [Sinking]<style=\"highlight\"></style>"

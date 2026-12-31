@@ -1745,7 +1745,7 @@
         {
           "level": 1,
           "name": "隔絕之壁",
-          "desc": "每有1朵玫瑰存活，則使本技能的基礎威力+2\n[EndBattle] 若沒有玫瑰存活，則下回合對自身施加2層 [Vulnerable]",
+          "desc": "每有1朵玫瑰存活，則使本技能的基礎威力+3\n[EndBattle] 若沒有玫瑰存活，則下回合對自身施加2層 [Vulnerable]",
           "coinlist": [
             {
               "coindescs": [

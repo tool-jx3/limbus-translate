@@ -67,7 +67,7 @@
     {
       "id": 40000901,
       "name": "蜜黃蜂槍(命名者：以斯拉)",
-      "desc": "戰鬥開始時，使自身獲得 [YellowHarpoon]\n\n回合開始時，若自身的理智值高於0點且中指 父輩帶有2層 [ReinforcedTattooSpider] 時，使自身獲得 [YellowHarpoonSin]\n\n當自身的理智值低於0點時，則使自身失去 [YellowHarpoonSin]",
+      "desc": "戰鬥開始時，使自身獲得 [YellowHarpoon]\n\n回合開始時，若自身的理智值不低於0點且中指 父輩帶有2層 [ReinforcedTattooSpider] 時，使自身獲得 [YellowHarpoonSin]\n\n當自身的理智值低於0點時，則使自身失去 [YellowHarpoonSin]",
       "flavor": "<color=#fde55d>「不是，聽我說！老么你真的很會用那把刺槍！\n那把刺槍可是超級特別的喔！你還一直盯著黃色！\n所以蜜黃蜂槍最適合你了吧！！！」</color>"
     },
     {
@@ -118,7 +118,7 @@
     {
       "id": 40001201,
       "name": "猩紅凝視",
-      "desc": "回合結束時，下回合對現存體力高於50%的敵方單位施加3層 [Binding]。\n<color=#ff6000><mark=#ff000040><b><u>對即將對自身使用攻擊技能的敵人施加1層 [Reduction]</u></b></mark></color>"
+      "desc": "回合結束時，下回合對現存體力不低於50%的敵方單位施加3層 [Binding]。\n<color=#ff6000><mark=#ff000040><b><u>對即將對自身使用攻擊技能的敵人施加1層 [Reduction]</u></b></mark></color>"
     },
     {
       "id": 40001202,
@@ -228,7 +228,7 @@
     {
       "id": 40001503,
       "name": "支離滅裂",
-      "desc": "攻擊命中時，對目標施加1層 [CutoffRyoshu]\n- 回合開始時，自身每帶有10層 [CutbondRyoshu]，使自身施加的 [CutoffRyoshu] 層數+1(最多+4)\n\n受到攻擊時，使自身受到的傷害減少(自身帶有的 [CutbondRyoshu] 層數 + 目標帶有的 [CutoffRyoshu] 層數)%\n\n當自身完成攻擊時，若有敵方單位帶有100層 [CutoffRyoshu]，則對其使用強力技能",
+      "desc": "攻擊命中時，對目標施加1層 [CutoffRyoshu]\n- 回合開始時，自身每帶有10層 [CutbondRyoshu]，使自身施加的 [CutoffRyoshu] 層數+1(最多+4)\n\n受到攻擊時，使自身受到的傷害減少(自身帶有的 [CutbondRyoshu] 層數 + 目標帶有的 [CutoffRyoshu] 層數)%(最多90%)\n\n當自身完成攻擊時，若有敵方單位帶有100層 [CutoffRyoshu]，則對其使用強力技能",
       "flavor": "「雖然無法殺死那些父輩們，但至少可以暫時牽制或壓制住他們吧。」\n\n「然後。」\n\n「離開這裡。」\n\n「變得更強再回來此處。」\n\n「無論是拉攏比我更強的人成為同伴，或是提升實力，必須準備好足以確實消滅父輩們的手段。」"
     }
   ]

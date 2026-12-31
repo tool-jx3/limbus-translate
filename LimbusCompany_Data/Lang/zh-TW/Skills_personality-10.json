@@ -2337,7 +2337,7 @@
         {
           "level": 1,
           "name": "守",
-          "desc": "[CanDuelGuard]\n回合開始時，若自身帶有的 [Breath] 強度高於25級，則改為使用「回」\n\n[StartBattle] 使自身獲得6級 [Breath] 強度 (每回合最多1次)\n[StartBattle] 使自身獲得1回 [Breath] (每回合最多1次)",
+          "desc": "[CanDuelGuard]\n回合開始時，若自身帶有的 [Breath] 強度不低於25級，則改為使用「回」\n\n[StartBattle] 使自身獲得6級 [Breath] 強度 (每回合最多1次)\n[StartBattle] 使自身獲得1回 [Breath] (每回合最多1次)",
           "coinlist": [
             {
               "coindescs": [

@@ -1743,7 +1743,7 @@
         {
           "level": 4,
           "name": "重鑄的義務",
-          "desc": "[WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner] 使自身與另一名最大體力值最高的友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次；不包含已帶有最大效果層數的友方)\n- 優先指定隸屬為<拉．曼查領>和<血魔>(高等眷屬) 的友方單位\n- 若該效果指定的友方單位隸屬為<拉．曼查領>，則使自身與友方額外獲得1層 [BloodArmorMeursault]\n- 若本技能未能消耗 [BloodDinner]，則使自身獲得10級 [Laceration] 強度\n[WhenUse] 指定的敵方目標每帶有4級 [Laceration] 強度，則使本技能的硬幣威力 +1 (最多+2)\n<style=\"highlight\">[WhenUse] 指定的敵方目標每帶有3回 [Laceration]，使本技能的最終威力 +1</style>\n<style=\"highlight\">[WhenUse] 根據自身擁有的 [BloodArmorMeursault]，每1層使本技能造成的傷害 +10%</style>",
+          "desc": "[WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner] 使自身與另一名最大體力值最高的友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次；不包含已帶有最大效果層數的友方)\n- 優先指定隸屬為<拉．曼查領>和<血魔>(高等眷屬) 的友方單位\n- 若該效果指定的友方單位隸屬為<拉．曼查領>，則使自身與友方額外獲得1層 [BloodArmorMeursault]\n- 若本技能未能消耗 [BloodDinner]，則使自身獲得10級 [Laceration] 強度\n[WhenUse] 指定的敵方目標每帶有4級 [Laceration] 強度，則使本技能的硬幣威力 +1 (最多+2)\n<style=\"highlight\">[WhenUse] 指定的敵方目標每帶有3回 [Laceration]，使本技能的最終威力 +1 (最多+2)</style>\n<style=\"highlight\">[WhenUse] 根據自身擁有的 [BloodArmorMeursault]，每1層使本技能造成的傷害 +10% (最多+30%)</style>",
           "coinlist": [
             {
               "coindescs": [

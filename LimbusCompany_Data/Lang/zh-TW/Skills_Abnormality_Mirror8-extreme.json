@@ -1200,7 +1200,7 @@
                   "desc": "<color=#ff6000><mark=#ff000040><b><u>拚點失敗</u></b></mark></color>時，使本硬幣<color=#ff6000><mark=#ff000040><b><u>只會攻擊主要目標</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] 對目標施加9層 [RestrainingNailSecondPhase]</u></b></mark></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若目標為主要目標，則對其施加5層 [BlackStigmata]"
+                  "desc": "[OnSucceedAttack] 若目標為主要目標，則對其施加3層 [BlackStigmata]"
                 }
               ]
             }

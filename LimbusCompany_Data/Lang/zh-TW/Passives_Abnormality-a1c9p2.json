@@ -24,7 +24,7 @@
     {
       "id": 132208,
       "name": "地慧星刀 拔刀",
-      "desc": "每4回合將使用強力的攻擊行動模式\n- 若自身帶有的 [PhantomIncisionTotal] 層數高於50層，則強化上述的行動模式，使其更加致命",
+      "desc": "每4回合將使用強力的攻擊行動模式\n- 若自身帶有的 [PhantomIncisionTotal] 層數不低於50層，則強化上述的行動模式，使其更加致命",
       "summary": "",
       "undefined": "-",
       "flavor": "「……令人厭倦，如烙印般的劍。」"
@@ -124,7 +124,7 @@
     {
       "id": 132504,
       "name": "綻放E.G.O::代行",
-      "desc": "若自身於回合開始時帶有 [UnlockBuff_Base] 且自身理智值高於25點：\n則消耗自身15點理智值，使自身進入綻放[TabExplain]E.G.O::代行狀態，並解除自身的混亂\n- 使自身獲得 [Blandishment_Enemy] 並且改變自身的抗性\n- 若自身的理智值不高於0，則於回合開始時解除綻放[TabExplain]E.G.O::代行狀態",
+      "desc": "若自身於回合開始時帶有 [UnlockBuff_Base] 且自身理智值不低於25點：\n則消耗自身15點理智值，使自身進入綻放[TabExplain]E.G.O::代行狀態，並解除自身的混亂\n- 使自身獲得 [Blandishment_Enemy] 並且改變自身的抗性\n- 若自身的理智值不高於0，則於回合開始時解除綻放[TabExplain]E.G.O::代行狀態",
       "summary": "",
       "undefined": "-"
     },

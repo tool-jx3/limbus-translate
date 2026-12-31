@@ -387,7 +387,7 @@
         {
           "level": 1,
           "name": "固定拍攝對象",
-          "desc": "若目標的 [Laceration] 強度與 [Vibration] 強度之和不低於6級，則使本技能的硬幣威力+1\n[WhenUse] 若自身的速度值高於目標，則使本技能全部的硬幣轉變為 [SuperCoin]",
+          "desc": "若目標的 [Laceration] 強度與 [Vibration] 強度之和每有6級，則使本技能的硬幣威力+1(最多+2)\n[WhenUse] 若自身的速度值高於目標，則使本技能全部的硬幣轉變為 [SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -528,7 +528,7 @@
         {
           "level": 1,
           "name": "固定焦點",
-          "desc": "若目標的 [Laceration] 強度與 [Vibration] 強度之和不低於6級，則使本技能的硬幣威力+1\n[WhenUse] 若自身的速度值高於目標，則使本技能全部的硬幣轉變為 [SuperCoin]",
+          "desc": "若目標的 [Laceration] 強度與 [Vibration] 強度之和每有6級，則使本技能的硬幣威力+1(最多+2)\n[WhenUse] 若自身的速度值高於目標，則使本技能全部的硬幣轉變為 [SuperCoin]",
           "coinlist": [
             {
               "coindescs": [

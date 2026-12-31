@@ -3185,7 +3185,7 @@
         },
         {
           "abilityID": 91191,
-          "simpleDesc": "使目標增加2級 [Burst] 強度與2回 [Burst] "
+          "simpleDesc": "使目標增加3級 [Burst] 強度與2回 [Burst] "
         }
       ]
     },
@@ -3449,7 +3449,7 @@
       "simpleDesc": [
         {
           "abilityID": 19128,
-          "simpleDesc": "使速度值最高的1名友方單位增加5級 [Breath] 強度並使其獲得4回 [Breath] "
+          "simpleDesc": "使速度值最高的1名友方單位增加4級 [Breath] 強度並使其獲得4回 [Breath] "
         }
       ]
     },
@@ -3460,7 +3460,7 @@
       "simpleDesc": [
         {
           "abilityID": 29128,
-          "simpleDesc": "使速度值最高的1名友方單位增加5級 [Breath] 強度並使其獲得4回 [Breath] "
+          "simpleDesc": "使速度值最高的1名友方單位增加4級 [Breath] 強度並使其獲得4回 [Breath] "
         }
       ]
     },

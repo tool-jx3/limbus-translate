@@ -16,7 +16,7 @@
       "id": 1094,
       "panicName": "情報執念",
       "lowMoraleDescription": "- 與帶有 [TakePicture] 的目標拚點時，使自身的基礎威力 +1，且造成的傷害 +10%\n- 回合開始時，對自身施加1層 [Vulnerable]",
-      "panicDescription": "- 與帶有 [TakePicture] 的目標拚點時，使自身的基礎威力 +1，且造成的傷害 +0%\n- 回合開始時，對自身施加2層 [Vulnerable]"
+      "panicDescription": "- 與帶有 [TakePicture] 的目標拚點時，使自身的基礎威力 +1，且造成的傷害 +20%\n- 回合開始時，對自身施加2層 [Vulnerable]"
     },
     {
       "id": 1095,

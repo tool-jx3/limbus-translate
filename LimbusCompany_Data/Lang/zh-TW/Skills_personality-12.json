@@ -1398,7 +1398,7 @@
         {
           "level": 1,
           "name": "蛇之牙",
-          "desc": "[WhenUse] 使自身獲得2回 [Breath]",
+          "desc": "[WhenUse] 使自身獲得1回 [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -1968,7 +1968,7 @@
         {
           "level": 2,
           "name": "慈悲",
-          "desc": "[CantDuel]\n本技能不會觸發目標的守備技能；使用本技能不會獲得罪孽碎片\n目標(若為異想體，則以本體為準)每失去最大體力值的20%，則使本技能硬幣威力+1(最多+2)\n目標(若為異想體，則以本體為準)帶有的體力少於最大值的20%，則使本技能造成的傷害+80%",
+          "desc": "[CantDuel]\n本技能不會觸發目標的守備技能；使用本技能不會獲得罪孽碎片\n目標(若為異想體，則以本體為準)每失去最大體力值的20%，則使本技能硬幣威力+1(最多+2)\n目標(若為異想體，則以本體為準)帶有的體力不高於最大值的20%，則使本技能造成的傷害+80%",
           "coinlist": [
             {
               "coindescs": [
@@ -2007,7 +2007,7 @@
         {
           "level": 3,
           "name": "夜錐",
-          "desc": "自身每帶有1層 [Agility] 以及目標每帶有1層 [Binding]，則使本技能造成的傷害+10%(最多+40%)\n若目標(若為異想體，則以本體為準)帶有的體力少於最大值的20%，則使本技能造成的傷害+50%\n[WhenUse] 目標帶有的 [Laceration]、[Vibration] 強度之和每有4級，則使本技能硬幣威力+1(最多+2)\n[WinDuel] 使目標 [VibrationExplosion]",
+          "desc": "自身每帶有1層 [Agility] 以及目標每帶有1層 [Binding]，則使本技能造成的傷害+10%(最多+40%)\n若目標(若為異想體，則以本體為準)帶有的體力不高於最大值的20%，則使本技能造成的傷害+50%\n[WhenUse] 目標帶有的 [Laceration]、[Vibration] 強度之和每有4級，則使本技能硬幣威力+1(最多+2)\n[WinDuel] 使目標 [VibrationExplosion]",
           "coinlist": [
             {
               "coindescs": [
@@ -2379,7 +2379,7 @@
                   "summary": "使本硬幣造成的傷害+60%"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若目標帶有 [DelusionGregBigBird]，則額外造成與本硬幣最終傷害量60%等量的憂鬱傷害",
+                  "desc": "[OnSucceedAttack] 若目標帶有 [DelusionGregBigBird]，則額外造成與本硬幣最終傷害量80%等量的憂鬱傷害",
                   "summary": "[OnSucceedAttack] 追加造成本硬幣最終傷害80%的憂鬱傷害"
                 }
               ]

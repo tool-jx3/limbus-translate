@@ -1,8 +1,8 @@
 {
   "raw_tag": "raw-20261231",
   "raw_token": "l20261231_y2ARPX1Ea7VxunTJnILX",
-  "rules_commit": "d31222d42f681a22ad961bd7c73c459fec57fa27",
-  "built_at": "2026-12-31T03:50:17Z",
+  "rules_commit": "c201ef9b0ba750c6c436c7a744626a10f5dfd392",
+  "built_at": "2026-12-31T04:45:58Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
@@ -10,15 +10,15 @@
   },
   "notes_seen": 1440,
   "zips": {
-    "zh-TW_complete_raw-20261231.zip": "c1349057eb555aedaef2a789cc3f6c669bcc1f699ec7e10ab11b46a6f02a2673",
-    "zh-TW_text_raw-20261231.zip": "5d017229d60a684d1c29c29d76080e0587c2a3eced711bb52a5323d478cdf12d"
+    "zh-TW_complete_raw-20261231.zip": "b38c3ca0123002b26dc8e170622132ca7b7379beccf0fbc0d6ad4542fea3f4a2",
+    "zh-TW_text_raw-20261231.zip": "5ca3f09b3d1febc862d567dab748d26443437c176acb35b2adf0789a0350e37d"
   },
   "report": {
     "origins": {
       "claude": 24248,
       "copy": 94977,
-      "human": 525,
-      "paratranz": 164146
+      "human": 644,
+      "paratranz": 164027
     },
     "pending": 0,
     "needs_review": 0,
@@ -30,7 +30,7 @@
       "ascii-ellipsis": 13,
       "bracket-text": 4,
       "bullet-count": 2,
-      "cross-group": 262,
+      "cross-group": 258,
       "curly-quotes": 4,
       "forbidden-term": 3,
       "halfwidth-punct": 9,
@@ -39,9 +39,11 @@
       "length-ratio": 2,
       "level-diff": 61,
       "newline-space": 9,
+      "number-mismatch": 2,
       "page-count": 5,
       "shared-line": 10,
-      "term-missing": 813
+      "term-missing": 812,
+      "threshold-mismatch": 3
     },
     "missing_glyphs": [],
     "copied": [
@@ -154,6 +156,10 @@
         "Personalities.json|/dataList/29/title",
         "Personalities.json|/dataList/57/title"
       ],
+      "number-mismatch": [
+        "Bufs-exme.json|/dataList/24/desc",
+        "EGOgift_a1c8p2.json|/dataList/13/simpleDesc/1/simpleDesc"
+      ],
       "page-count": [
         "AbEvents_Mirror.json|/dataList/50/successDesc/0",
         "AbEvents_Mirror.json|/dataList/52/successDesc/0",
@@ -184,6 +190,11 @@
         "AbEvents-walpu4.json|/dataList/0/failureDesc/0",
         "AbEvents-walpu4.json|/dataList/0/successDesc/0",
         "AbEvents.json|/dataList/0/behaveDesc"
+      ],
+      "threshold-mismatch": [
+        "BattleKeywords.json|/dataList/379/desc",
+        "Bufs.json|/dataList/455/desc",
+        "Passives_Abnormality_Refraction5.json|/dataList/20/desc"
       ]
     },
     "new_warnings": {},
@@ -569,8 +580,8 @@
     "shown": {
       "claude": 24248,
       "copy": 94977,
-      "human": 525,
-      "paratranz": 164146
+      "human": 644,
+      "paratranz": 164027
     },
     "misaligned": [
       {
@@ -2580,24 +2591,6 @@
       "counts": [
         2,
         3
-      ],
-      "units": 5
-    },
-    {
-      "family": "enemy",
-      "field": "desc",
-      "kr": "[OnSucceedAttack] [Combustion] 3 부여, [Combustion] 횟수 3 증가",
-      "zh": [
-        "[OnSucceedAttack] 使目標增加3級 [Combustion] 強度與3回 [Combustion]",
-        "[OnSucceedAttack] 使目標增加3級 [Combustion] 強度與2回 [Combustion]"
-      ],
-      "keys": [
-        "Skills_Abnormality-BossRaid.json|/dataList/32/levelList/0/coinlist/2/coindescs/3/desc",
-        "Skills_Abnormality-a1c9p3.json|/dataList/2/levelList/0/coinlist/0/coindescs/0/desc"
-      ],
-      "counts": [
-        4,
-        1
       ],
       "units": 5
     },
@@ -4690,24 +4683,6 @@
       "units": 3
     },
     {
-      "family": "keywords",
-      "field": "summary",
-      "kr": "수치가 9이상이라면, 턴 시작 시 속박 5 얻음.\n12이상이라면, 턴 시작 시 공격 위력 감소 5 얻음.",
-      "zh": [
-        "若層數不低於9層，則在回合開始時對自身施加5層束縛 。\n若層數不低於12層，則在回合開始時對自身施加5層虛弱 。",
-        "若層數高於9層，則在回合開始時對自身施加5層束縛 。\n若層數高於12層，則在回合開始時對自身施加5層虛弱 。"
-      ],
-      "keys": [
-        "BattleKeywords.json|/dataList/155/summary",
-        "BattleKeywords_Refraction2.json|/dataList/10/summary"
-      ],
-      "counts": [
-        1,
-        2
-      ],
-      "units": 3
-    },
-    {
       "family": "mirror",
       "field": "content",
       "kr": "시작 버프",
@@ -5871,7 +5846,7 @@
       "kr": "<style=\"highlight\">[OnSucceedAttack] 이 코인 최종 피해량의 (대상의 [Combustion]과 [Laceration]의 합 x 2)%만큼 참격 피해 (최대 50%)</style>",
       "zh": [
         "<style=\"highlight\">[OnSucceedAttack] 對目標造成本硬幣最終傷害量(目標的 [Combustion] 強度與 [Laceration] 強度之和)%的斬擊傷害(最多50%)</style>",
-        "<style=\"highlight\">[OnSucceedAttack] 對目標造成本硬幣最終傷害量(目標的 [Combustion] 強度與 [Laceration] 強度之和)%的斬擊傷害(最多25%)</style>"
+        "<style=\"highlight\">[OnSucceedAttack] 對目標造成本硬幣最終傷害量((目標的 [Combustion] 強度與 [Laceration] 強度之和)×2)%的斬擊傷害(最多50%)</style>"
       ],
       "keys": [
         "Skills_personality-11.json|/dataList/46/levelList/1/coinlist/2/coindescs/2/desc",
@@ -6048,24 +6023,6 @@
     {
       "family": "ally",
       "field": "desc",
-      "kr": "[OnSucceedAttack] 자신의 [Breath] 횟수 <style=\"highlight\">2</style> 증가",
-      "zh": [
-        "[OnSucceedAttack] 使自身獲得1回 [Breath]<style=\"highlight\"></style>",
-        "[OnSucceedAttack] 使自身獲得<style=\"highlight\">2</style>回 [Breath]"
-      ],
-      "keys": [
-        "Skills_personality-01.json|/dataList/42/levelList/2/coinlist/2/coindescs/0/desc",
-        "Skills_personality-06.json|/dataList/52/levelList/1/coinlist/0/coindescs/0/desc"
-      ],
-      "counts": [
-        1,
-        1
-      ],
-      "units": 2
-    },
-    {
-      "family": "ally",
-      "field": "desc",
       "kr": "[OnSucceedAttack] 진동 폭발. 타격 취약 1 부여",
       "zh": [
         "[OnSucceedAttack] 使目標震顫引爆 ；對目標施加1層打擊易損 ",
@@ -6092,24 +6049,6 @@
       "keys": [
         "Skills_personality-02.json|/dataList/17/levelList/0/desc",
         "Skills_personality-07.json|/dataList/9/levelList/0/desc"
-      ],
-      "counts": [
-        1,
-        1
-      ],
-      "units": 2
-    },
-    {
-      "family": "ally",
-      "field": "desc",
-      "kr": "[WhenUse] 자신의 [Breath] 횟수 1 증가",
-      "zh": [
-        "[WhenUse] 使自身獲得1回 [Breath]",
-        "[WhenUse] 使自身獲得2回 [Breath]"
-      ],
-      "keys": [
-        "Skills_personality-09.json|/dataList/22/levelList/0/desc",
-        "Skills_personality-12.json|/dataList/24/levelList/0/desc"
       ],
       "counts": [
         1,
@@ -8337,7 +8276,7 @@
       "kr": "[Burst] 위력 3, [Burst] 횟수 2 부여",
       "zh": [
         "增加3級 [Burst] 強度並施加2回 [Burst] ",
-        "使目標增加2級 [Burst] 強度與2回 [Burst] "
+        "使目標增加3級 [Burst] 強度與2回 [Burst] "
       ],
       "keys": [
         "EGOgift_MirrorDungeon.json|/dataList/44/simpleDesc/1/simpleDesc",

@@ -165,7 +165,7 @@
     {
       "id": 9239,
       "name": "桃色花束",
-      "desc": "使用突刺技能命中敵方目標時，下回合獲得1層 [Agility] 與1層 [PenetrateDamageUp] (每人每回合最多2次)\n- 若該技能擊殺了敵方目標，則下回合額外獲得1層 [Agility] 與2層 [PenetrateDamageUp] (每人每回合最多1次)\n\n使用增加 [Sinking] 強度、[Sinking] 回數或特殊沉淪的技能命中敵方目標時，對其施加2層 [PinkPetals]\n- 該敵方目標每帶有5級 [Sinking]，則額外施加1層 [PinkPetals] (最多4層)\n- 若該敵方單位至少帶有10層 [PinkPetals]，則命中時使其增加3級 [Vibration] 強度(每回合最多3次)\n\n回合結束時，下回合對帶有 [Sinking] 與 [Vibration] 強度之和不低於5的敵方單位(異想體則改為部位)施加2層 [Binding] 以及3層 [DefenseDown]\n- 若該敵方單位帶有的 [Sinking] 強度與 [Vibration] 強度之和不低於10級，則改為施加2層 [Binding]、1層 [Paralysis] 以及4層 [DefenseDown]\n\n回合結束時，若全體敵方單位均帶有 [PinkPetals] 層數，則下回合使所有友方單位獲得1層 [Enhancement]",
+      "desc": "使用突刺技能命中敵方目標時，下回合獲得1層 [Agility] 與1層 [PenetrateDamageUp] (每人每回合最多2次)\n- 若該技能擊殺了敵方目標，則下回合額外獲得1層 [Agility] 與2層 [PenetrateDamageUp] (每人每回合最多1次)\n\n使用增加 [Sinking] 強度、[Sinking] 回數或特殊沉淪的技能命中敵方目標時，對其施加2層 [PinkPetals]\n- 該敵方目標每帶有5級 [Sinking]，則額外施加1層 [PinkPetals] (最多4層)\n- 若該敵方單位至少帶有10層 [PinkPetals]，則命中時使其增加2級 [Vibration] 強度(每回合最多3次)\n\n回合結束時，下回合對帶有 [Sinking] 與 [Vibration] 強度之和不低於5的敵方單位(異想體則改為部位)施加2層 [Binding] 以及3層 [DefenseDown]\n- 若該敵方單位帶有的 [Sinking] 強度與 [Vibration] 強度之和不低於10級，則改為施加2層 [Binding]、1層 [Paralysis] 以及4層 [DefenseDown]\n\n回合結束時，若全體敵方單位均帶有 [PinkPetals] 層數，則下回合使所有友方單位獲得1層 [Enhancement]",
       "simpleDesc": [
         {
           "abilityID": 9239,

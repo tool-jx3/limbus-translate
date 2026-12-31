@@ -2148,7 +2148,7 @@
                   "desc": "[OnSucceedAttack] 對目標與自身施加2級 [Combustion] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] 若自身的現存體力值高於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害"
+                  "desc": "[OnSucceedAttackHead] 若自身的現存體力值不低於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害"
                 }
               ]
             },
@@ -2158,7 +2158,7 @@
                   "desc": "[OnSucceedAttack] 對目標與自身施加2級 [Combustion] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] 若自身的現存體力值高於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害"
+                  "desc": "[OnSucceedAttackHead] 若自身的現存體力值不低於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害"
                 }
               ]
             },
@@ -2168,7 +2168,7 @@
                   "desc": "[OnSucceedAttack] 對目標與自身施加2級 [Combustion] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] 若自身的現存體力值高於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害"
+                  "desc": "[OnSucceedAttackHead] 若自身的現存體力值不低於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害"
                 }
               ]
             },
@@ -2192,7 +2192,7 @@
                   "desc": "[OnSucceedAttack] 對目標與自身施加2級 [Combustion] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] 若自身的現存體力值高於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害"
+                  "desc": "[OnSucceedAttackHead] 若自身的現存體力值不低於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害"
                 }
               ]
             },
@@ -2202,7 +2202,7 @@
                   "desc": "[OnSucceedAttack] 對目標與自身施加2級 [Combustion] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] 若自身的現存體力值高於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害"
+                  "desc": "[OnSucceedAttackHead] 若自身的現存體力值不低於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害"
                 }
               ]
             },
@@ -2212,7 +2212,7 @@
                   "desc": "[OnSucceedAttack] 對目標與自身施加2級 [Combustion] 強度"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] 若自身的現存體力值高於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害"
+                  "desc": "[OnSucceedAttackHead] 若自身的現存體力值不低於體力上限的50%，則根據自身帶有的 [Combustion] 強度使自身受到 [Combustion] 傷害"
                 }
               ]
             },
@@ -2697,7 +2697,7 @@
         {
           "level": 4,
           "name": "全員，處刑！！",
-          "desc": "本技能不會因外部效果而重複使用\n自身每失去1%的體力，使本技能造成的傷害+1%\n主要目標的 [Combustion] 強度與 [Laceration] 強度之和每有4級，使本技能的最終威力+1(最多+5)\n[StartBattle] 使本技能增加(最大共鳴數)級攻擊等級(最多+6)\n[WhenUse] 若主要目標帶有 [RetaliationBook]，使本技能的最終威力+3\n[WhenUse] 若自身的 [VengeanceBookHeathcliff] 層數不低於20層，則使本技能的攻擊容量+1\n[WhenUse] 本技能的攻擊容量高於攻擊目標數時，每高於1點，使本技能造成的傷害+60%(若為集中遭遇戰，則改為以部位判定)\n[EnemyKill] 本技能每擊殺1名敵方單位，隨機獲得1個持有量最少的罪孽碎片(最多4個)\n[EndSkill] 消耗自身15層 [MiddleFingerTattooID]",
+          "desc": "本技能不會因外部效果而重複使用\n自身每失去1%的體力，使本技能造成的傷害+1%(最多+30%)\n主要目標的 [Combustion] 強度與 [Laceration] 強度之和每有4級，使本技能的最終威力+1(最多+5)\n[StartBattle] 使本技能增加(最大共鳴數)級攻擊等級(最多+6)\n[WhenUse] 若主要目標帶有 [RetaliationBook]，使本技能的最終威力+3\n[WhenUse] 若自身的 [VengeanceBookHeathcliff] 層數不低於20層，則使本技能的攻擊容量+1\n[WhenUse] 本技能的攻擊容量高於攻擊目標數時，每高於1點，使本技能造成的傷害+60%(若為集中遭遇戰，則改為以部位判定)\n[EnemyKill] 本技能每擊殺1名敵方單位，隨機獲得1個持有量最少的罪孽碎片(最多4個)\n[EndSkill] 消耗自身15層 [MiddleFingerTattooID]",
           "coinlist": [
             {
               "coindescs": [
@@ -3052,7 +3052,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加3級 [Combustion] 強度與2回 [Combustion]"
+                  "desc": "[OnSucceedAttack] 使目標增加3級 [Combustion] 強度與3回 [Combustion]"
                 }
               ]
             },

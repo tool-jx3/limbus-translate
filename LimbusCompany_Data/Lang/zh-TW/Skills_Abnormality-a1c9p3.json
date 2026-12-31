@@ -84,7 +84,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加3級 [Combustion] 強度與2回 [Combustion]"
+                  "desc": "[OnSucceedAttack] 使目標增加3級 [Combustion] 強度與3回 [Combustion]"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標增加3級 [Vibration] 強度與3回 [Vibration]"
@@ -2893,7 +2893,7 @@
         {
           "level": 1,
           "name": "代行：抹殺 - 本望",
-          "desc": "[WhenUse]<color=#ff6000><mark=#ff000040><b><u>若自身的理智值高於0點，則生成1望</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>本技能造成的傷害+20%，最終威力+2，硬幣威力+2</u></b></mark></color>\n[EndSkill] 使自身失去15點理智值\n[EndSkill] 若本技能生成了望，則使自身失去20點理智值\n[EndSkill] 解除自身帶有的 [PressureOfPrescript]",
+          "desc": "[WhenUse]<color=#ff6000><mark=#ff000040><b><u>若自身的理智值不低於0點，則生成1望</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>本技能造成的傷害+20%，最終威力+2，硬幣威力+2</u></b></mark></color>\n[EndSkill] 使自身失去15點理智值\n[EndSkill] 若本技能生成了望，則使自身失去20點理智值\n[EndSkill] 解除自身帶有的 [PressureOfPrescript]",
           "coinlist": [
             {
               "coindescs": [
