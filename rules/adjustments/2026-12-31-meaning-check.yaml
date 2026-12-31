@@ -1,0 +1,689 @@
+- key: Skills_Ego_Personality-07.json|/dataList/9/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 9ab1f264dc1e8b3b8dc7fdba6c393b95f0992e03c2c10357ec70defdc9adc486
+  zh: |-
+    [CantIdentify]
+    優先指定體力值最高的單位
+    <style="highlight">主要目標每帶有6級 [Combustion] 強度，則使本技能的硬幣威力+1(最多+3)</style>
+    [BeforeAttack] 若自身帶有的 [Charge] 回數少於10回，則扣除自身體力上限10%的體力，並使自身獲得10回 [Charge]
+    (該效果不會使本單位陷入混亂或陣亡)
+    [BeforeAttack] 使自身獲得(最高共鳴數+<style="highlight">3</style>)回的 [Charge] (最多<style="highlight">10回</style>)
+    - 若嫉妒共鳴不低於5級，則直接獲得<style="highlight">10回</style> [Charge]
+    [BeforeAttack] 消耗自身帶有的所有 [Charge] 回數，每消耗1回 [Charge] ，則使本技能造成的傷害+3%(最多<style="highlight">+60%</style>)
+  reason: 比對 KR 找出的舊譯錯誤：漏掉硬幣威力的上限(最多+3)；메인 타겟 是主要目標
+  rule: one-off
+- key: Skills_personality-05.json|/dataList/30/levelList/0/coinlist/3/coindescs/2/desc
+  raw: raw-20261231
+  kr_sha: 1218ead4bb5fc08da9a223f4ec3fe628cbd3dc92b56277aff4ed1762d4a353e1
+  zh: '[UnBrokenCoinOnSucceedAttack] 本技能造成的傷害每使1名敵方陷入混亂、破壞部位或擊殺目標，下回合使自身獲得1層 [BloodArmorMeursault] (最多3層)'
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Skills_personality-05.json|/dataList/30/levelList/1/coinlist/3/coindescs/3/desc
+  raw: raw-20261231
+  kr_sha: f3d960c51fefacb621de69fe1165e7859f9c1d0eaffc08c0920352e4ded05943
+  zh: '[UnBrokenCoinOnSucceedAttack] 本技能造成的傷害每使1名敵方陷入混亂、破壞部位或擊殺目標，下回合使自身獲得1層 [BloodArmorMeursault] (最多3層)<style="highlight"></style>'
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: EGOgift_lcbcheckup-re.json|/dataList/4/desc
+  raw: raw-20261231
+  kr_sha: a5aa7d95356b65913d2243d80a304c4f1a54b57ea5f3c4406aefa24a99baa5b0
+  zh: |-
+    [第1、第2、第3順位友方單位專屬]
+
+    使用增加 [Burst] 強度或 [Burst] 回數的攻擊技能拚點勝利時，使目標增加5級 [Burst] 強度和3回 [Burst] (每名人格每回合最多1次)
+
+    與速度值低於自身的敵方單位拚點時，使該技能的最終威力+1、造成的傷害+25%
+
+    當與帶有 [AttackUp] 的敵方單位拚點勝利時，下回合使自身獲得3層 [AttackUp] 並對該敵方單位施加3層 [AttackDown] (每名人格每回合最多3次)
+
+    使用1技能、2技能以及3技能時，觸發以下效果(每種技能最多1次)
+    - 使用該技能的人格在本場戰鬥期間，回合開始時獲得1層 [Agility] 和1層 [SkillPowerUp] (最多累計3次)
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: EGOgift_MirrorDungeon-EventTheme_2.json|/dataList/24/desc
+  raw: raw-20261231
+  kr_sha: 02c976d908955ec9ab6a5ad1f6d95d1f7b7c7e96d3f6a7f42d4bce416de2e19c
+  zh: |-
+    友方單位技能命中時，使目標增加1級某1種隨機效果的強度，該效果可能為 [Combustion]、[Laceration]、[Vibration]、[Burst] 或 [Sinking] (每回合最多3次)
+
+    友方單位擊殺敵方單位時，下回合隨機使1名友方單位獲得1回／1層某1種隨機效果，該效果可能為 [Breath]、[Charge]、[Agility]、[AttackUp] 或 [DefenseUp] (每回合最多3次)
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Passives_Abnormality_Refraction3.json|/dataList/2/desc
+  raw: raw-20261231
+  kr_sha: 09b14ada00df5541b8e7d39e9e9bb4692b7ce5713d930e2a248b0e2e52c96cc0
+  zh: 回合結束時，下回合對帶有棉花 的全體敵方單位施加1層 [Binding]
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/13/levelList/0/coinlist/0/coindescs/3/desc
+  raw: raw-20261231
+  kr_sha: abe1b2d4eb4a3e9607129f8503a8b2c0d7498a8b66227fe12551ae829a75618c
+  zh: '- 若目標為友方單位，則上述效果改為使目標獲得6層 [AttackUp]，持續至下回合'
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「持續至下回合」（다음 턴까지）
+  rule: one-off
+- key: Skills_Abnormality_Mirror7.json|/dataList/28/levelList/0/coinlist/0/coindescs/3/desc
+  raw: raw-20261231
+  kr_sha: abe1b2d4eb4a3e9607129f8503a8b2c0d7498a8b66227fe12551ae829a75618c
+  zh: '- 若目標為友方單位，則上述效果改為使目標獲得6層 [AttackUp]，持續至下回合'
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「持續至下回合」（다음 턴까지）
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/97/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 457230b20c329b5a096eb6a353c34deb8a6843c5e75bfef8b31fe327b828b89f
+  zh: |-
+    [WideAreaRampage]
+    <color=#ff6000><mark=#ff000040><b><u>本技能不會觸發目標的守備技能</u></b></mark></color>
+    可無視速度值與本技能拚點
+    [WhenUse]
+    - 使自身獲得3級 [Breath] 強度與3回 [Breath]
+    - 使本技能的拚點威力+5(<color=#ff6000><mark=#ff000040><b><u>自身每帶有10層 [KarmaOfIndexRien]，則使增加的拚點威力-1，最低+0</u></b></mark></color>)
+    [WhenUse] 自身的理智值不低於0點時，則生成1望
+    - 使本技能造成的傷害+40%、最終威力+4
+    [WinDuel]
+    - 使自身獲得3級 [Breath] 強度與3回 [Breath]
+    - 攻擊結束後，下回合對攻擊命中的所有目標施加3級 [Laceration] 強度、1層 [Binding] 以及1層 [Vulnerable]
+    [DefeatDuel]
+    - 對自身施加4層 [AttackDmgDown] 與9層 [Paralysis]
+    - 本技能造成的傷害不會使目標陷入混亂，且命中時不會觸發目標帶有的 [Sinking]
+    [EndSkill] 若本技能生成了望，則使自身失去20點理智值
+    [EndSkill] 結束本回合
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/108/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 701a190604eaf495313493c679f4a0f0edad11b5a697274ceae90b17e571b795
+  zh: |-
+    [WideAreaRampage]
+    <color=#ff6000><mark=#ff000040><b><u>本技能不會觸發目標的守備技能</u></b></mark></color>
+    可無視速度值與本技能拚點
+    [WhenUse]
+    - 使自身獲得6級 [Breath] 強度與6回 [Breath]
+    - 使本技能的拚點威力+10 (<color=#ff6000><mark=#ff000040><b><u>自身每帶有20層 [KarmaOfIndexRien_2Phase]，則使增加的拚點威力-1</u></b></mark></color>)
+    [WhenUse] 自身的理智值不低於0點時，則生成2望
+    - 使本技能造成的傷害+70%、最終威力+6
+    [WinDuel]
+    - 攻擊結束後，下回合對攻擊命中的所有目標施加4級 [Laceration] 強度、2層 [Binding] 以及2層 [Vulnerable]
+    [DefeatDuel]
+    - 對自身施加6層 [AttackDmgDown] 與9層 [Paralysis]
+    - 本技能造成的傷害不會使目標陷入混亂，且命中時不會觸發目標帶有的 [Sinking]
+    [EndSkill] 若本技能生成了望，則使自身失去25點理智值
+    [EndSkill] 結束本回合
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Passives_Abnormality-a1c9p3.json|/dataList/8/desc
+  raw: raw-20261231
+  kr_sha: 26129751aacf7169a729c22ae54e9fd2381a1b0e0704e710c5806cf346e349f6
+  zh: 回合結束時，下回合對速度值最高的罪人與支援單位施加 [RedemptionTheRings]
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Passives_Abnormality-mr7.json|/dataList/37/desc
+  raw: raw-20261231
+  kr_sha: d672598a2fdc07a12babc4a8d6e67ffd811218cd57a03d5d5b0fe5bf53d54ef7
+  zh: 回合結束時，下回合對速度值最高的罪人施加 [RedemptionTheRings]
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Skills_Abnormality-a1c5p3.json|/dataList/67/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: cc4534a578239c7e9c01cb93e83c3f42faf761185e70c49e655ed1ee359507c7
+  zh: '[WhenUse] 下回合對目標施加1層獵物標記 '
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Skills_personality-01.json|/dataList/30/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: c8406494a0a8d9b053d69d786f15d6624d988829a5a8bad8ad00abc05c3d6817
+  zh: |-
+    若目標的 [Combustion] 強度不低於6級，則使本技能的硬幣威力+1
+    目標每帶有6級 [Combustion] 強度，使本技能造成的傷害+10%(最多+30%)
+    [EndSkill] 使除自身以外理智值最低的1名友方單位恢復10點理智值
+    - 若擊殺目標，或目標的 [Combustion] 強度不低於10級，則額外使1名友方單位恢復理智值
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「自身除外」
+  rule: one-off
+- key: Skills_personality-01.json|/dataList/30/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 1f99776bba923f53fdfdec145ec9edbf2686eba309597b1f6020b784d2884c10
+  zh: |-
+    目標<style="highlight">每帶有</style>6級 [Combustion] 強度，使本技能的硬幣威力+1<style="highlight">(最多+2)</style>
+    目標每帶有6級 [Combustion] 強度，使本技能造成的傷害+10%(最多+30%)
+    [EndSkill] 使除自身以外理智值最低的1名友方單位恢復<style="highlight">15</style>點理智值
+    - 若擊殺目標，或目標的 [Combustion] 強度不低於10級，則額外使1名友方單位恢復理智值
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「自身除外」
+  rule: one-off
+- key: Passives_Abnormality.json|/dataList/16/desc
+  raw: raw-20261231
+  kr_sha: 6e242f2c672a36b76022e42038e7bd6286ff07acd367e37ffe8a7ed722f1f74f
+  zh: 軀幹被破壞後，從下回合起對所有部位施加2層虛弱 。
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Passives_Abnormality_Refraction4.json|/dataList/14/desc
+  raw: raw-20261231
+  kr_sha: 7bd81afaad325ebf9742cd6cbd49f713e7b689fc08a9b7842e80d868984ad3cc
+  zh: 受到攻擊時，下回合使攻擊者獲得1層 [AntiSheepGround] (每回合最多1次)
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: BattleKeywords.json|/dataList/111/desc
+  raw: raw-20261231
+  kr_sha: dbf51c7070ee387ee298a9f5afc9e4089189d8698476e79c9d29302182fe5b78
+  zh: 回合結束時，若本效果的層數不低於5層，則受到30點理智傷害，並於下回合施加2層易損 和10層束縛 ，隨後解除本效果。
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Passives.json|/dataList/5/desc
+  raw: raw-20261231
+  kr_sha: 122aca3e758c7233f0db195f357b7da585d06a6b6cfedefc79e8ef00a5dca31f
+  zh: 下回合開始時，若自身的呼吸法 回數不低於4回，則使自身獲得2層迅捷 。
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Passives.json|/dataList/228/desc
+  raw: raw-20261231
+  kr_sha: da0ba0a30a7d249530c0c9dbd1df1eaf94e5098a95f4bcb3836812c29a74ceb5
+  zh: "若除自身以外不低於3名屬於劍契組成員的友方單位陣亡\n- 透過自身的技能或硬幣效果使自身增加呼吸法 強度或回數時，使自身額外增加1級呼吸法 強度並使自身獲得1回呼吸法 \n- 若不低於5名屬於劍契組成員的友方單位陣亡，則改為額外增加2級呼吸法 強度並獲得2回呼吸法 \n- 戰鬥開始時，使自身獲得 [SwordPlayOfTheHomeland]"
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「自身除外」
+  rule: one-off
+- key: Passives.json|/dataList/486/desc
+  raw: raw-20261231
+  kr_sha: 1b869e986639dcfa169806db6d444c316672d45ee3ea13a095090237717520d5
+  zh: 戰鬥開始時，下回合使1名現存體力比例最低的友方單位獲得1層 [Protection]
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Passives.json|/dataList/502/desc
+  raw: raw-20261231
+  kr_sha: 24db58baaab61ec3aa98cf79cc0e43f80de15bc801ada421706cc0b1d8e364f7
+  zh: |-
+    戰鬥開始時，使自身獲得1層 [LanternGregBigBird]
+
+    戰鬥開始時，若有敵方單位帶有 [DelusionGregBigBird]，則使自身恢復3點理智值
+
+    回合結束時，使不符合以下條件的友方單位中編入順序最早的1名於下回合獲得 [ObedienceGregBigBird]
+    - 自身
+    - 已帶有 [ObedienceGregBigBird] 的友方單位
+    - 因陷入恐慌、侵蝕等而無法恢復理智值的友方單位
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」；排除條件寫成符合條件，意思相反
+  rule: one-off
+- key: Passives.json|/dataList/503/desc
+  raw: raw-20261231
+  kr_sha: 0935ebfb161300054fe5d471ba22d0e1e1a9dd74e55162a55eb8928df0263ae1
+  zh: |-
+    戰鬥開始時，<style="highlight">憂鬱共鳴數每有2</style>，則使自身獲得1層 [LanternGregBigBird] <style="highlight">(最多3層)</style>
+
+    戰鬥開始時，若有敵方單位帶有 [DelusionGregBigBird]，則使自身恢復<style="highlight">5</style>點理智值
+
+    回合結束時，使不符合以下條件的友方單位中編入順序最早的1名於下回合獲得 [ObedienceGregBigBird]
+    - 自身
+    - 已帶有 [ObedienceGregBigBird] 的友方單位
+    - 因陷入恐慌、侵蝕等而無法恢復理智值的友方單位
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」；排除條件寫成符合條件，意思相反
+  rule: one-off
+- key: Skills_Abnormality_Mirror7.json|/dataList/21/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 1e0ec3ff778fbcf536429ef03caecd5959753d87d718c9d2ed5a84601552e1a0
+  zh: |-
+    [WideAreaRampage]
+    <color=#ff6000><mark=#ff000040><b><u>本技能不會觸發目標的守備技能</u></b></mark></color>
+    可無視速度值與本技能拚點
+    [WhenUse]
+    - 使自身獲得3級 [Breath] 強度與3回 [Breath]
+    - 使本技能的拚點威力+5 (<color=#ff6000><mark=#ff000040><b><u>自身每帶有5層 [KarmaOfIndexRien]，則使增加的拚點威力-1，最低+0</u></b></mark></color>)
+    [WhenUse] 自身的理智值不低於0點時，則生成1望
+    - 使本技能造成的傷害+20%、最終威力+3
+    [WinDuel]
+    - 使自身獲得3級 [Breath] 強度與3回 [Breath]
+    - 攻擊結束後，下回合對攻擊命中的所有目標施加3級 [Laceration] 強度、1層 [Binding] 以及1層 [Vulnerable]
+    [DefeatDuel]
+    - 使本技能造成的最終傷害-80%
+    - 本技能造成的傷害不會使目標陷入混亂，且命中時不會觸發目標帶有的 [Sinking]
+    [EndSkill] 若本技能生成了望，則使自身失去20點理智值
+    [EndSkill] 結束本回合
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Skills_Abnormality_Mirror7.json|/dataList/22/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 447cae7d9bc3984530ccce12f8a15a0b18e41080c6af0ee564222bab728bbadf
+  zh: |-
+    [WideAreaRampage]
+    <color=#ff6000><mark=#ff000040><b><u>本技能不會觸發目標的守備技能</u></b></mark></color>
+    可無視速度值與本技能拚點
+    [WhenUse]
+    - 使自身獲得6級 [Breath] 強度與6回 [Breath]
+    - 使本技能的拚點威力+10 (<color=#ff6000><mark=#ff000040><b><u>自身每帶有5層 [KarmaOfIndexRien_2Phase]，則使增加的拚點威力-1</u></b></mark></color>)
+    [WhenUse] 自身的理智值不低於0點時，則生成2望
+    - 使本技能造成的傷害+40%、最終威力+5
+    [WinDuel]
+    - 攻擊結束後，下回合對攻擊命中的所有目標施加4級 [Laceration] 強度、2層 [Binding] 以及2層 [Vulnerable]
+    [DefeatDuel]
+    - 使本技能造成的最終傷害-80%
+    - 本技能造成的傷害不會使目標陷入混亂，且命中時不會觸發目標帶有的 [Sinking]
+    [EndSkill] 若本技能生成了望，則使自身失去25點理智值
+    [EndSkill] 結束本回合
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: EGOgift_MirrorDungeon.json|/dataList/216/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: aab6d9471fd27bfb93cf4b57f35f1c110ab6b9aa686d39fd6ec022b545b5c3a4
+  zh: 若符合條件，則下回合隨機對1名敵方單位造成怠惰傷害
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: EGOgift_MirrorDungeon.json|/dataList/217/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: aab6d9471fd27bfb93cf4b57f35f1c110ab6b9aa686d39fd6ec022b545b5c3a4
+  zh: 若符合條件，則下回合隨機對1名敵方單位造成怠惰傷害
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: EGOgift_MirrorDungeon.json|/dataList/218/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: aab6d9471fd27bfb93cf4b57f35f1c110ab6b9aa686d39fd6ec022b545b5c3a4
+  zh: 若符合條件，則下回合隨機對1名敵方單位造成怠惰傷害
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: EGOgift_MirrorDungeon.json|/dataList/225/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: 0dc29a82017369715ea4181e0c5909fc3226290e5a15fbe41f583e33ca24b015
+  zh: 若符合條件，則下回合將等同於目標 [Vibration] 強度1/3的 [Vibration] 強度隨機分配給其他敵方單位
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」；KR 是把目標震顫強度的 1/3 分配給其他隨機敵人
+  rule: one-off
+- key: Bufs.json|/dataList/117/desc
+  raw: raw-20261231
+  kr_sha: 9260a378b293ee567dcab4f014dd2b8a823def53f5b73ce095866fd4c1bf2265
+  zh: 回合結束時，若本效果的層數不低於5層，則受到30點理智傷害，並於下回合施加2層易損 與10層束縛 ，隨後解除本效果。
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: EGOgift_MirrorDungeon-StoryTheme.json|/dataList/0/desc
+  raw: raw-20261231
+  kr_sha: b70b1ac4c213b0a5d81c1548ae54212555affda5e9103ac34bcc49233cbb83dd
+  zh: |-
+    關卡的首個回合開始時，使全體敵方單位增加2級 [Burst] 強度與2回 [Burst]
+
+    3回合內，回合結束時，下回合對全體敵方單位施加2層 [Binding]
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Skills_Abnormality_Refraction6.json|/dataList/39/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: c9e07b2b8790fc57e97936d865a59a068fc43f153a048747adb20c53d29a1358
+  zh: |-
+    [WideAreaRampage]
+    <color=#ff6000><mark=#ff000040><b><u>本技能不會觸發目標的守備技能</u></b></mark></color>
+    可無視速度值與本技能拚點
+    [WhenUse]
+    - 使自身獲得3級 [Breath] 強度與3回 [Breath]
+    - 拚點威力+5 (<color=#ff6000><mark=#ff000040><b><u>自身每帶有8層 [KarmaOfIndexRien]，則使獲得的拚點威力-1，最低+0</u></b></mark></color>)
+    [WhenUse] 自身的理智值不低於0點時，生成1望
+    - 造成的傷害+20%；最終威力+3
+    [WinDuel]
+    - 使自身獲得3級 [Breath] 強度與3回 [Breath]
+    - 攻擊結束後，下回合對所有被命中的目標施加3級 [Laceration] 強度、1層 [Binding] 以及1層 [Vulnerable]
+    [DefeatDuel]
+    - 對自身施加4層 [AttackDmgDown] 與9層 [Paralysis]
+    - 本技能造成的傷害無法使目標陷入混亂，並且命中時不會觸發目標帶有的 [Sinking]
+    [EndSkill] 若本技能生成了望，則使自身失去20點理智值
+    [EndSkill] 結束本回合
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Skills_Abnormality_Refraction6.json|/dataList/43/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 58f43f7ba70dbbf2a4fdb6d467d7e1c33e0bd2dd8dbcef93b97789024103d60b
+  zh: |-
+    [WideAreaRampage]
+    <color=#ff6000><mark=#ff000040><b><u>本技能不會觸發目標的守備技能</u></b></mark></color>
+    可無視速度值與本技能拚點
+    [WhenUse]
+    - 使自身獲得6級 [Breath] 強度與6回 [Breath]
+    - 拚點威力+10 (<color=#ff6000><mark=#ff000040><b><u>自身每帶有8層 [KarmaOfIndexRien_2Phase]，則使獲得的拚點威力-1</u></b></mark></color>)
+    [WhenUse] 自身的理智值不低於0點時，生成2望
+    - 造成的傷害+40%；最終威力+5
+    [WinDuel]
+    - 攻擊結束後，下回合對所有被命中的目標施加4級 [Laceration] 強度、2層 [Binding] 以及2層 [Vulnerable]
+    [DefeatDuel]
+    - 對自身施加6層 [AttackDmgDown] 與9層 [Paralysis]
+    - 本技能造成的傷害無法使目標陷入混亂，並且命中時不會觸發目標帶有的 [Sinking]
+    [EndSkill] 若本技能生成了望，則使自身失去25點理智值
+    [EndSkill] 結束本回合
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Skills_Abnormality_Refraction6.json|/dataList/44/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: f8c42ae7a007bd47e54e7ec39edc236d5be83b7adc4e5d2a5a49894cf338d71d
+  zh: |-
+    [WideAreaRampage]
+    <color=#ff6000><mark=#ff000040><b><u>本技能不會觸發目標的守備技能</u></b></mark></color>
+    可無視速度值與本技能拚點
+    [WhenUse]
+    - 使自身獲得9級 [Breath] 強度與9回 [Breath]
+    - 拚點威力+15 (自身每帶有8層 [KarmaOfIndexRien_2Phase]，則使獲得的拚點威力-1)
+    [WhenUse] 自身的理智值不低於0點時，生成3望
+    - 造成的傷害+60%；最終威力+8
+    [WinDuel]
+    - 攻擊結束後，下回合對所有被命中的目標施加5級 [Laceration] 強度、3層 [Binding] 以及3層 [Vulnerable]
+    [DefeatDuel]
+    - 對自身施加8層 [AttackDmgDown] 與9層 [Paralysis]
+    - 本技能造成的傷害無法使目標陷入混亂，並且命中時不會觸發目標帶有的 [Sinking]
+    [EndSkill] 若本技能生成了望，則使自身失去30點理智值
+    [EndSkill] 結束本回合
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「下回合」
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/7/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 7d391993162facb028e25dfc77432a4bb0f5a1c4c92b33698e37c45300eacb77
+  zh: |-
+    若成功躲避了一個技能的所有硬幣，則自身將使用技能「肢解兔軀」對攻擊者施展單方面攻擊
+    [WhenUse] <color=#ff6000><mark=#ff000040><b><u>自身每帶有2層 [FutureEyeOn]，則使本技能的基礎威力+1</u></b></mark></color>
+    [WhenUse] [FullReload] (每回合最多1次)
+    [OnSucceedEvade] 使自身獲得3級 [Breath] 強度 (每回合最多2次)
+    [OnSucceedEvade] 使自身恢復2點理智值 (每回合最多5次)
+    [OnDefeatEvade] 使自身失去5點理智值
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_personality-02.json|/dataList/33/levelList/0/coinlist/1/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 0f011c499cb16d0effeb4a951fd1210042cc3292b264efb69c8dbbe0acad139b
+  zh: '[CriticalOnSucceedAttack] 使目標增加1回 [Laceration]'
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_personality-02.json|/dataList/33/levelList/1/coinlist/1/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 0f011c499cb16d0effeb4a951fd1210042cc3292b264efb69c8dbbe0acad139b
+  zh: '[CriticalOnSucceedAttack] 使目標增加1回 [Laceration]'
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_personality-02.json|/dataList/33/levelList/1/coinlist/1/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: 514b05a660b58748cb367e0c3f780cb590af345060c572d20748ad2d2b67e277
+  zh: '[OnSucceedAttack] 使目標增加<style="highlight">2</style>回 [Laceration]'
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_Abnormality_Mirror6.json|/dataList/28/levelList/0/coinlist/0/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: 798b4182ca85353613f8bfecbb78cadc3a0360c4f52c4366f8654f0da490039b
+  zh: '[OnSucceedAttack] 使目標增加3回 [Laceration] 與3回 [Burst]'
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_personality-01.json|/dataList/32/levelList/1/coinlist/0/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 741e7746f94e04664507f9cfeb073d05b42866f83f3121f1defbacc2c99732ba
+  zh: <style="highlight">[CriticalOnSucceedAttackHead] 使目標增加1回 [Laceration]</style>
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/47/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: cd220b7e91cf00fc3e01ed13ca7929a0c1d8b3c3d520fe9416ffaf3fbd3e6e91
+  zh: |-
+    [DuelCounter]
+    [WhenUse] 使自身獲得3級 [Breath] 強度
+    [EndBattle] 當自身的 [UnlockBuff_Base] 階段低於3階，則發動以下效果(每回合最多1次)：
+    - 若自身帶有 [UnlockBuff_Base]，則使自身獲得1個階段
+    - 自身帶有的 [BlessingOfIndexPrescriptAlly] 低於6 / 9層時，將其增加至6 / 9層
+    - 透過該方式獲得的 [BlessingOfIndexPrescriptAlly] 每有1層，則在下回合開始時對自身施加5層的 [KarmaOfIndexAlly]
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/47/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 6dc181d69fb5a19c5f4cfb9dca8286ae9439e9b2396f0e6be3f2b5b4d17295cb
+  zh: |-
+    [DuelCounter]
+    <style="highlight">自身每帶有1階段的 [UnlockBuff_Base]，則使本技能的最終威力+1(最多+3)</style>
+    [WhenUse] 使自身獲得3級 [Breath] 強度
+    [EndBattle] 當自身的 [UnlockBuff_Base] 階段低於3階，則發動以下效果(每回合最多1次)：
+    - 若自身帶有 [UnlockBuff_Base]，則使自身獲得1個階段
+    - 自身帶有的 [BlessingOfIndexPrescriptAlly] 低於6 / 9層時，將其增加至6 / 9層
+    - 透過該方式獲得的 [BlessingOfIndexPrescriptAlly] 每有1層，則在下回合開始時對自身施加5層的 [KarmaOfIndexAlly]
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_Assist-Cultivation.json|/dataList/0/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: e1603c9d47f33e2a9e39b9f32b9a4241c3539442ee50bedaf7c4f8fdb33414ac
+  zh: '[WhenUse] 目標每帶有3級 [Burst] 強度，則使本技能的基礎威力+1(最多+2)'
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_Abnormality_Mirror7.json|/dataList/35/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: a236facac7f0aecd9497d480dcecd47a0dba9b390964f90b94ee6d43d0f12ea1
+  zh: |-
+    若成功躲避了一個技能的所有硬幣，則自身將使用技能「肢解兔軀」對攻擊者施展單方面攻擊
+    [WhenUse] <color=#ff6000><mark=#ff000040><b><u>自身每帶有3層 [FutureEyeOn]，則使本技能的基礎威力+1</u></b></mark></color>
+    [WhenUse] [FullReload] (每回合最多1次)
+    [OnSucceedEvade] 使自身獲得3級 [Breath] 強度 (每回合最多2次)
+    [OnDefeatEvade] 使自身失去5點理智值
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_Abnormality_Mirror7-extreme.json|/dataList/9/levelList/0/coinlist/0/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: a94629141bd9e43f77118c7ad88c15fdf2b8bb9306a2df5f3013edea8bc914dd
+  zh: '[OnSucceedAttack] 若目標帶有 [Laceration]，則使其增加5級 [Combustion] 強度'
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_Abnormality_Mirror7-extreme.json|/dataList/11/levelList/0/coinlist/0/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: a94629141bd9e43f77118c7ad88c15fdf2b8bb9306a2df5f3013edea8bc914dd
+  zh: '[OnSucceedAttack] 若目標帶有 [Laceration]，則使其增加5級 [Combustion] 強度'
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_Abnormality_Refraction1_bokgak.json|/dataList/96/levelList/0/coinlist/0/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830
+  zh: '[OnSucceedAttack] 使目標增加2級 [Vibration] 強度'
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_Abnormality_Refraction1_bokgak.json|/dataList/96/levelList/0/coinlist/1/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830
+  zh: '[OnSucceedAttack] 使目標增加2級 [Vibration] 強度'
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: Skills_Abnormality_Refraction1_bokgak.json|/dataList/96/levelList/0/coinlist/2/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830
+  zh: '[OnSucceedAttack] 使目標增加2級 [Vibration] 強度'
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  rule: one-off
+- key: EGOgift_MirrorDungeon-EventTheme_2.json|/dataList/50/desc
+  raw: raw-20261231
+  kr_sha: a0633d440e5b6f6003bcc1353fbd076c05f856e35bb805ebdc72ce34e23b31dc
+  zh: '若自身的速度值高於目標，則使自身技能增加破裂強度或破裂回數時，額外增加(速度值之差÷3)級破裂強度或回數(最多3) '
+  reason: 比對 KR 找出的舊譯錯誤：漏掉上限
+  rule: one-off
+- key: Skills_personality-06.json|/dataList/48/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: e475556fb5c11e27622712856d6c790cac209472c48628523a6d2099b76a430f
+  zh: |-
+    [WhenUse] 自身帶有的 [Breath] 強度與目標帶有的 [Laceration] 強度之和每有6級，則使本技能的硬幣威力+1(最多+2)
+    [WhenUse] 若目標帶有 [TiedRopeHonglu]，則使本技能的最終威力+1
+    [WhenUse] 使自身獲得2回 [Breath]
+  reason: 比對 KR 找出的舊譯錯誤：KR 是合計每 6 級 +1、最多 +2，舊譯寫成「不低於 6 級 +1」
+  rule: one-off
+- key: AbnormalityGuides_Mirror.json|/dataList/8/storyList/2/story
+  raw: raw-20261231
+  kr_sha: ec1cffdc0890db2fcf16eb2801d03717a3836f92cea3cf2350253f3ab4499e43
+  zh: |-
+    它時不時會弄出來的那種巨大的四葉草……樹？之類的東西。
+
+    仔細想想，在那底下好像幾乎沒淋到雨。而且……總覺得它是故意製造出那種情況的。
+
+    戰鬥中，它像撐傘一樣單手拿著的四葉草有時會破掉，那時它的反應看起來相當不高興。動作似乎也……漸漸變遲鈍了。
+
+    「失了風味」……？它好像是這麼說的。還用很嚇人的眼神瞪著我們。
+
+    那場雨或許不只是讓人心情變差，而是真的會影響戰鬥本身。
+
+    啊。
+
+    這麼說來，它弄出那種四葉草樹……是為了不讓我們淋到有不良影響的雨，好讓自己在啃食血肉時得到更多好處吧？
+
+    為了……吃得更美味。
+
+    唉，我果然還是覺得，精靈這個名字對那種東西來說太奢侈了。
+  reason: 比對 KR 找出的舊譯錯誤：多處與 KR 不符（例：瞪視寫成熱切的目光）
+  rule: one-off
+- key: AbnormalityGuides_Refraction2.json|/dataList/4/storyList/2/story
+  raw: raw-20261231
+  kr_sha: ec1cffdc0890db2fcf16eb2801d03717a3836f92cea3cf2350253f3ab4499e43
+  zh: |-
+    它時不時會弄出來的那種巨大的四葉草……樹？之類的東西。
+
+    仔細想想，在那底下好像幾乎沒淋到雨。而且……總覺得它是故意製造出那種情況的。
+
+    戰鬥中，它像撐傘一樣單手拿著的四葉草有時會破掉，那時它的反應看起來相當不高興。動作似乎也……漸漸變遲鈍了。
+
+    「失了風味」……？它好像是這麼說的。還用很嚇人的眼神瞪著我們。
+
+    那場雨或許不只是讓人心情變差，而是真的會影響戰鬥本身。
+
+    啊。
+
+    這麼說來，它弄出那種四葉草樹……是為了不讓我們淋到有不良影響的雨，好讓自己在啃食血肉時得到更多好處吧？
+
+    為了……吃得更美味。
+
+    唉，我果然還是覺得，精靈這個名字對那種東西來說太奢侈了。
+  reason: 比對 KR 找出的舊譯錯誤：多處與 KR 不符（例：瞪視寫成熱切的目光）
+  rule: one-off
+- key: AbnormalityGuides.json|/dataList/99/storyList/2/story
+  raw: raw-20261231
+  kr_sha: ec1cffdc0890db2fcf16eb2801d03717a3836f92cea3cf2350253f3ab4499e43
+  zh: |-
+    它時不時會弄出來的那種巨大的四葉草……樹？之類的東西。
+
+    仔細想想，在那底下好像幾乎沒淋到雨。而且……總覺得它是故意製造出那種情況的。
+
+    戰鬥中，它像撐傘一樣單手拿著的四葉草有時會破掉，那時它的反應看起來相當不高興。動作似乎也……漸漸變遲鈍了。
+
+    「失了風味」……？它好像是這麼說的。還用很嚇人的眼神瞪著我們。
+
+    那場雨或許不只是讓人心情變差，而是真的會影響戰鬥本身。
+
+    啊。
+
+    這麼說來，它弄出那種四葉草樹……是為了不讓我們淋到有不良影響的雨，好讓自己在啃食血肉時得到更多好處吧？
+
+    為了……吃得更美味。
+
+    唉，我果然還是覺得，精靈這個名字對那種東西來說太奢侈了。
+  reason: 比對 KR 找出的舊譯錯誤：多處與 KR 不符（例：瞪視寫成熱切的目光）
+  rule: one-off
+- key: Passives_Assist-Cultivation.json|/dataList/7/name
+  raw: raw-20261231
+  kr_sha: e72aa6625934823cde7f8716d2b32d76e424fa880eba0419d53e1c7aba1de50b
+  zh: 戰俘拷問技術
+  reason: 比對 KR 找出的舊譯錯誤：戰俘（포로）誤作專業（프로）
+  rule: one-off
+- key: AbnormalityGuides.json|/dataList/25/storyList/1/story
+  raw: raw-20261231
+  kr_sha: 863f0d7e7aeaab5ab503a7a8de04b977c3e6dc2195202e2b11f06fae3caca2e0
+  zh: |-
+    白頭髮的傢伙老是在那囉哩囉唆，但我想怎麼寫就怎麼寫。今天跟那幫混蛋幹了一架，本來就夠不爽了。
+    那些骨碌碌轉的眼珠子……啊，先說好，那些玩意兒不是黏土。
+    是肌肉……那肯定是肌肉。跟以前撕開那些雜碎時的手感一模一樣。
+    那些肌肉黏在那幫傢伙的手腳上，裝得好像是自己的身體一樣。那幫傢伙原本的眼珠動也不動，只有黏在手臂上的眼睛在那骨碌碌地轉。
+    所以打起來有點吃力。本來得看著眼珠預判對方的動作，但那玩意兒長在手臂上，實在很難習慣。算了，反正挨一下就揮三下回去，也就完事了。
+    還有……那些玩意兒好像有感情。每次挨打，肌肉都會發抖，眼睛也會瞇起來……看起來是火大了？
+    總之，就是一鍋可笑的大雜燴。
+    → 可．燴是什麼味道？味道很藝術嗎？勾起我的興趣了。
+    → 那只是後巷裡很常見的說法……意思是很荒唐。
+    → 我知道。玩笑。
+  reason: 比對 KR 找出的舊譯錯誤：多處與 KR 不符（依 EN 譯，情緒寫成疼痛）
+  rule: one-off
+- key: AbnormalityGuides.json|/dataList/27/storyList/1/story
+  raw: raw-20261231
+  kr_sha: 863f0d7e7aeaab5ab503a7a8de04b977c3e6dc2195202e2b11f06fae3caca2e0
+  zh: |-
+    白頭髮的傢伙老是在那囉哩囉唆，但我想怎麼寫就怎麼寫。今天跟那幫混蛋幹了一架，本來就夠不爽了。
+    那些骨碌碌轉的眼珠子……啊，先說好，那些玩意兒不是黏土。
+    是肌肉……那肯定是肌肉。跟以前撕開那些雜碎時的手感一模一樣。
+    那些肌肉黏在那幫傢伙的手腳上，裝得好像是自己的身體一樣。那幫傢伙原本的眼珠動也不動，只有黏在手臂上的眼睛在那骨碌碌地轉。
+    所以打起來有點吃力。本來得看著眼珠預判對方的動作，但那玩意兒長在手臂上，實在很難習慣。算了，反正挨一下就揮三下回去，也就完事了。
+    還有……那些玩意兒好像有感情。每次挨打，肌肉都會發抖，眼睛也會瞇起來……看起來是火大了？
+    總之，就是一鍋可笑的大雜燴。
+    → 可．燴是什麼味道？味道很藝術嗎？勾起我的興趣了。
+    → 那只是後巷裡很常見的說法……意思是很荒唐。
+    → 我知道。玩笑。
+  reason: 比對 KR 找出的舊譯錯誤：多處與 KR 不符（依 EN 譯，情緒寫成疼痛）
+  rule: one-off
+- key: AbnormalityGuides.json|/dataList/75/storyList/1/story
+  raw: raw-20261231
+  kr_sha: 863f0d7e7aeaab5ab503a7a8de04b977c3e6dc2195202e2b11f06fae3caca2e0
+  zh: |-
+    白頭髮的傢伙老是在那囉哩囉唆，但我想怎麼寫就怎麼寫。今天跟那幫混蛋幹了一架，本來就夠不爽了。
+    那些骨碌碌轉的眼珠子……啊，先說好，那些玩意兒不是黏土。
+    是肌肉……那肯定是肌肉。跟以前撕開那些雜碎時的手感一模一樣。
+    那些肌肉黏在那幫傢伙的手腳上，裝得好像是自己的身體一樣。那幫傢伙原本的眼珠動也不動，只有黏在手臂上的眼睛在那骨碌碌地轉。
+    所以打起來有點吃力。本來得看著眼珠預判對方的動作，但那玩意兒長在手臂上，實在很難習慣。算了，反正挨一下就揮三下回去，也就完事了。
+    還有……那些玩意兒好像有感情。每次挨打，肌肉都會發抖，眼睛也會瞇起來……看起來是火大了？
+    總之，就是一鍋可笑的大雜燴。
+    → 可．燴是什麼味道？味道很藝術嗎？勾起我的興趣了。
+    → 那只是後巷裡很常見的說法……意思是很荒唐。
+    → 我知道。玩笑。
+  reason: 比對 KR 找出的舊譯錯誤：多處與 KR 不符（依 EN 譯，情緒寫成疼痛）
+  rule: one-off
+- key: AbnormalityGuides.json|/dataList/81/storyList/1/story
+  raw: raw-20261231
+  kr_sha: 863f0d7e7aeaab5ab503a7a8de04b977c3e6dc2195202e2b11f06fae3caca2e0
+  zh: |-
+    白頭髮的傢伙老是在那囉哩囉唆，但我想怎麼寫就怎麼寫。今天跟那幫混蛋幹了一架，本來就夠不爽了。
+    那些骨碌碌轉的眼珠子……啊，先說好，那些玩意兒不是黏土。
+    是肌肉……那肯定是肌肉。跟以前撕開那些雜碎時的手感一模一樣。
+    那些肌肉黏在那幫傢伙的手腳上，裝得好像是自己的身體一樣。那幫傢伙原本的眼珠動也不動，只有黏在手臂上的眼睛在那骨碌碌地轉。
+    所以打起來有點吃力。本來得看著眼珠預判對方的動作，但那玩意兒長在手臂上，實在很難習慣。算了，反正挨一下就揮三下回去，也就完事了。
+    還有……那些玩意兒好像有感情。每次挨打，肌肉都會發抖，眼睛也會瞇起來……看起來是火大了？
+    總之，就是一鍋可笑的大雜燴。
+    → 可．燴是什麼味道？味道很藝術嗎？勾起我的興趣了。
+    → 那只是後巷裡很常見的說法……意思是很荒唐。
+    → 我知道。玩笑。
+  reason: 比對 KR 找出的舊譯錯誤：多處與 KR 不符（依 EN 譯，情緒寫成疼痛）
+  rule: one-off
+- key: AbnormalityGuides.json|/dataList/87/storyList/0/story
+  raw: raw-20261231
+  kr_sha: 066476f1810f56597261f8fada4c154fd0232caa1e7aca1c0d43020c19bf063d
+  zh: |-
+    依執行經理的吩咐，進行事後報告。
+    今日17點20分左右，我們首次遭遇該實體。從浮士德的報告來看，它與先前所稱的異想體不同，應是所謂的「扭曲」。
+    因此，我原打算禁止交戰並觀察事態發展，但該實體持續表現出好戰的態勢，不得已只能與之交戰。
+    在交戰中能感受到的是，該實體扮演著某種指揮官的角色。
+    它不斷驅使與雞……相似的東西向我們撲來。
+    據推測，那些東西是從它背上揹著的筐子一般的東西裡產生的。
+    在後勤上，切斷補給線被稱為致勝的原則。
+    懇請您在今後的戰鬥中，考慮下達此一方向的戰鬥指示。
+    感謝您。
+    → 根本就是副官嘛，副官……
+    → 這似乎是一份有效率的文件。浮士德很滿意。
+  reason: 比對 KR 找出的舊譯錯誤：17時20分寫成22點40分
+  rule: one-off
+- key: AbnormalityGuides.json|/dataList/88/storyList/0/story
+  raw: raw-20261231
+  kr_sha: 066476f1810f56597261f8fada4c154fd0232caa1e7aca1c0d43020c19bf063d
+  zh: |-
+    依執行經理的吩咐，進行事後報告。
+    今日17點20分左右，我們首次遭遇該實體。從浮士德的報告來看，它與先前所稱的異想體不同，應是所謂的「扭曲」。
+    因此，我原打算禁止交戰並觀察事態發展，但該實體持續表現出好戰的態勢，不得已只能與之交戰。
+    在交戰中能感受到的是，該實體扮演著某種指揮官的角色。
+    它不斷驅使與雞……相似的東西向我們撲來。
+    據推測，那些東西是從它背上揹著的筐子一般的東西裡產生的。
+    在後勤上，切斷補給線被稱為致勝的原則。
+    懇請您在今後的戰鬥中，考慮下達此一方向的戰鬥指示。
+    感謝您。
+    → 根本就是副官嘛，副官……
+    → 這似乎是一份有效率的文件。浮士德很滿意。
+  reason: 比對 KR 找出的舊譯錯誤：17時20分寫成22點40分
+  rule: one-off
+- key: RPGSystem/rpg-loc-item-common-a1c10p1.json|/dataList/47/statText
+  raw: raw-20261231
+  kr_sha: b63ed3efc31f3cf7df951ff8f4a90ff4ca3c85fa7d2147d322bf66bd912ae7cc
+  zh: |-
+    在象徵界觸發「是這樣喔」的<color=#F8C200>額外攻擊</color>時，投射物+1
+
+    在陰影界的戰鬥中擊殺敵方單位時，使擊殺敵方的該友方單位<color=#00ff9c>恢復</color>15點<color=#00ff9c>體力</color>與10點理智值
+  reason: 比對 KR 找出的舊譯錯誤：擊殺敵人的友方恢復，寫成被擊殺的友方恢復
+  rule: one-off
+- key: StoryData/S716B.json|/dataList/87/content
+  raw: raw-20261231
+  kr_sha: 6a7b7438e343d9b8f62ef29d7eec55a6c8dc5596131c28eafdaba6f3095b9a18
+  zh: 為了拯救受困於此的眾人，為了剷除汝這般的惡人，吾已將他們盡數擊潰！
+  reason: 比對 KR 找出的舊譯錯誤：漏掉「已將他們全部擊潰」
+  rule: one-off
+- key: StoryData/P10712.json|/dataList/75/content
+  raw: raw-20261231
+  kr_sha: b81220f08e685621a732ab5b46ad7748187bfc9936426fc012d0cf71a37b53a0
+  zh: 當然，哪怕失敗或者拒絕，也不會帶來什麼「正式的」不利後果……
+  reason: 比對 KR 找出的舊譯錯誤：「正式的」不利寫成「實質上」
+  rule: one-off
+- key: StoryData/P10713.json|/dataList/12/content
+  raw: raw-20261231
+  kr_sha: 7809c4dbdd2e1ec8e9144484dcd54dec606a6be926e3fd31e58416da860732e1
+  zh: 從上面的序號來看，似乎是冰霜工坊的手套中的特級品呢？
+  reason: 比對 KR 找出的舊譯錯誤：特級品寫成專利
+  rule: one-off
