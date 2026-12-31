@@ -8,6 +8,9 @@ describe('names', () => {
   it('names the name suggestion', () => {
     expect(suggestionKindName('name')).toBe('與既有譯名不同')
   })
+  it('names the number checks', () => {
+    for (const code of ['number-mismatch', 'threshold-mismatch']) expect(warningInfo(code, '').name).not.toBe(code)
+  })
   it('names every check of the game text', () => {
     const codes = ['keyword-link', 'bracket-text', 'page-count', 'level-diff', 'story-comment', 'stray-brace', 'regex-char',
       'literal-newline', 'reserved-value', 'newline-space', 'qmark-count', 'bullet-count', 'ruby-form', 'shared-line', 'cross-group']

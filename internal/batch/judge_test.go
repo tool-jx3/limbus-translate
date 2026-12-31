@@ -95,6 +95,47 @@ priority:
 	})
 }
 
+// A number that does not match KR rejects a new translation of a mechanic,
+// unless the note writes the KR numbers in question.
+func TestJudgeNumbers(t *testing.T) {
+	env := Env{Rules: testRules(t)}
+	judge := func(kr, zh, note string) Verdict {
+		return Judge(env, nil, "Passives.json", "/dataList/0/desc", kr, zh, note, "", "")
+	}
+	severity := func(t *testing.T, v Verdict, code string) validate.Severity {
+		t.Helper()
+		for _, is := range v.Issues {
+			if is.Code == code {
+				return is.Severity
+			}
+		}
+		t.Fatalf("issues = %+v, want %s", v.Issues, code)
+		return ""
+	}
+	for _, tc := range []struct {
+		name, kr, zh, note, code string
+		rejected                 bool
+	}{
+		{"another number", "피해량 +20%", "造成的傷害+10%", "", validate.CodeNumberMismatch, true},
+		{"the other side of a threshold", "수치가 15 이상이면", "層數高於15層時", "", validate.CodeThresholdMismatch, true},
+		{"the note writes the number", "피해량 +20%", "造成的傷害+10%", "KR 的 20 與 JP、EN 不同，照 10%", validate.CodeNumberMismatch, false},
+		{"the note writes another number", "피해량 +20%", "造成的傷害+10%", "照 EN 寫 10%", validate.CodeNumberMismatch, true},
+		{"a longer number in the note is not the number", "피해량 +20%", "造成的傷害+10%", "第 120 項", validate.CodeNumberMismatch, true},
+		{"the note writes one of two numbers", "피해량 +20%, 보호막 30", "造成的傷害+10%，護盾40", "20 照 EN 寫 10", validate.CodeNumberMismatch, true},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			v := judge(tc.kr, tc.zh, tc.note)
+			want := validate.SeverityWarn
+			if tc.rejected {
+				want = validate.SeverityHard
+			}
+			if v.Rejected != tc.rejected || severity(t, v, tc.code) != want {
+				t.Errorf("rejected = %v, issues = %+v; want rejected %v", v.Rejected, v.Issues, tc.rejected)
+			}
+		})
+	}
+}
+
 // Env.Scripts only saves work: a Judge with the cache gives the verdict of
 // one without, including for an entry whose rendering has kana (so that
 // ScriptRenderings is not empty) and with a provisional term in play.

@@ -46,6 +46,8 @@ allowed-tools:
 
 `term-differs` 退回：這次第一次登記的暫定詞與既有譯名或舊譯不同，用了這個寫法的單位都退回，`message` 列出舊譯的寫法與例句。指的是同一個東西就改用舊譯的寫法，並把那筆 `terms` 拿掉；語境真的不同才保留寫法，在 `note` 寫出 KR 原詞與理由。
 
+`number-mismatch`、`threshold-mismatch` 退回：說明文字的數字、上限、次數限制或條件邊界與 KR 不同，`message` 列出兩邊的差異，`numbers` 是有疑問的 KR 數字。逐一對照 KR 修正；確認譯文沒錯（只是換了說法）才保留，在 `note` 寫出 `numbers` 的每個數字與理由。
+
 `terms_differ` 是這樣收下（`note` 寫出了 KR 原詞）、與既有譯名或舊譯不同的暫定詞（`existing` 是名稱表的既有譯名，`old_units` 是 KR 含這個詞的舊譯單位數，`old_with` 是其中含暫定譯法的，`examples` 是舊譯例句）：已記下但沒有生效，之後的批次不會帶它。
 
 - **要修正的單位**是 `to_fix` 列出的 key；`rejected` 裡的其他單位不再處理（已用完嘗試次數，或不能重送）
