@@ -1,0 +1,110 @@
+name: story-check
+
+# Compares old story translations (origin paratranz) with KR, line by line, and
+# lists the lines whose meaning is wrong. It changes no translation: a person
+# starts it, reads the list and turns what is right in it into adjustments. The
+# list, the units that were read and what it cost go to a branch of their own,
+# story-check/<raw tag>-<run>; nothing reaches main, raw or tw.
+on:
+  workflow_dispatch:
+    inputs:
+      units:
+        description: 'How many old story lines to compare (whole files, until this many)'
+        type: string
+        default: '3000'
+      seed:
+        description: 'Seed of the draw: another one reads other files first'
+        type: string
+        default: '20261231'
+      max_usd:
+        description: 'Most US dollars the comparison may cost'
+        type: string
+        default: '7'
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    concurrency: { group: story-check, cancel-in-progress: false }
+    permissions: { contents: write }
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Fetch the raw and tw branches, add their worktrees
+        run: |
+          git fetch origin '+refs/heads/raw:refs/remotes/origin/raw' '+refs/heads/tw:refs/remotes/origin/tw'
+          git worktree add .work/raw raw
+          git worktree add .work/tw tw
+
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+
+      - name: List the story lines
+        run: |
+          go build -o bin/lct ./cmd/lct
+          mkdir -p work/story-check
+          bin/lct search --json --full --file 'StoryData/*' --limit 1000000 > work/story-check/units.json
+
+      # In a step of its own, as in pipeline.yml: npm runs install scripts, and
+      # the API key must not be in their environment.
+      - name: Install the claude CLI
+        run: npm install -g @anthropic-ai/claude-code@2.1.358
+
+      # Only this step has the API key, and it has no GitHub token. The model
+      # has no tools: it reads the lines it is given and answers. A call that
+      # fails leaves the others, and the next step publishes what there is.
+      - name: Compare the lines with KR
+        id: check
+        timeout-minutes: 120
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LCT_MODEL: ${{ vars.LCT_MODEL }}
+          LCT_EFFORT: ${{ vars.LCT_EFFORT || 'high' }}
+          UNITS: ${{ inputs.units }}
+          SEED: ${{ inputs.seed }}
+          MAX_USD: ${{ inputs.max_usd }}
+          DISABLE_AUTOUPDATER: '1'
+        run: |
+          if [ -z "$LCT_MODEL" ]; then
+            echo '::error::the variable LCT_MODEL is not set: there is no model to compare with'
+            exit 1
+          fi
+          python3 -I docs/research/scripts/story_check.py work/story-check/units.json out/story-check \
+            --units "$UNITS" --seed "$SEED" --max-usd "$MAX_USD"
+
+      # The branch has one commit without a parent, which holds only the result.
+      - name: Publish the list on a branch of its own
+        if: always() && steps.check.outcome != 'skipped' && steps.check.outcome != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -d out/story-check ] || exit 0
+          if grep -rqiE 'sk-ant-|gh[pousr]_[A-Za-z0-9]{20}|github_pat_|x-access-token' out/story-check; then
+            echo '::error::the result holds something that looks like a token: nothing is pushed'
+            exit 1
+          fi
+          raw_tag=$(jq -er .tag .work/raw/meta/source.json)
+          branch="story-check/$raw_tag-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --quiet --orphan "$branch"
+          git add --force out/story-check
+          git commit --quiet -m "劇情舊譯比對：$raw_tag"
+          gh auth setup-git
+          git push origin "HEAD:refs/heads/$branch"
+          {
+            echo "結果：分支 \`$branch\` 的 \`out/story-check/\`"
+            echo
+            echo '```json'
+            cat out/story-check/summary.json || echo '沒有 summary.json：比對中途中斷'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

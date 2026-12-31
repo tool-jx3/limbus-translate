@@ -188,7 +188,8 @@ jobs:
           } >> "$GITHUB_OUTPUT"
 
       # The version must know the model of LCT_MODEL: one it does not know gets a
-      # context window of 200K. review-trial.yml installs the same version.
+      # context window of 200K. review-trial.yml and
+      # story-check.yml install the same version.
       # The CLI is installed in a step of its own: npm runs the install scripts
       # of the package and of everything it needs, and the API key must not be
       # in their environment.
