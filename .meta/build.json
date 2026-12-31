@@ -1,20 +1,17 @@
 {
   "raw_tag": "raw-20261231",
   "raw_token": "l20261231_y2ARPX1Ea7VxunTJnILX",
-  "rules_commit": "9bac83dcb7b47772922e175cdaaaa4d697e0cdb2",
-  "built_at": "2026-12-25T08:41:32Z",
+  "rules_commit": "d31222d42f681a22ad961bd7c73c459fec57fa27",
+  "built_at": "2026-12-31T03:50:17Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
     "paratranz": "user-unknown-0711/ParatranzUploader@1793285016"
   },
-  "model": "claude-opus-5-6",
-  "cost_usd": 0.6164994000000001,
-  "stopped": "done",
   "notes_seen": 1440,
   "zips": {
-    "zh-TW_complete_raw-20261231.zip": "43b43fdd7ae8c0480c349889d9cef24388411fe6152afef4066421fb00c0d275",
-    "zh-TW_text_raw-20261231.zip": "df86bdc42e3d590e0661bedace123bce83034de8614048a032c96d8787101df6"
+    "zh-TW_complete_raw-20261231.zip": "c1349057eb555aedaef2a789cc3f6c669bcc1f699ec7e10ab11b46a6f02a2673",
+    "zh-TW_text_raw-20261231.zip": "5d017229d60a684d1c29c29d76080e0587c2a3eced711bb52a5323d478cdf12d"
   },
   "report": {
     "origins": {
@@ -567,43 +564,7 @@
         "units": 9
       }
     ],
-    "notes": [
-      {
-        "key": "AbnormalityGuideBookUI.json|/dataList/1/content",
-        "batch": "20261231T031646-ef33bc72",
-        "kr_sha": "f8152b235035198a49b4c419b309a16cb41263ab1292e6cefeaa2debac2abd26",
-        "model": "claude-opus-5-6",
-        "note": "일련번호：依既有譯文（劇情 E054X、StageNode91）寫「編號」，指異想體的分類編號（如 O-01-73）"
-      },
-      {
-        "key": "LimtochessUI.json|/dataList/404/content",
-        "batch": "20261231T031646-ef33bc72",
-        "kr_sha": "c8498e1058493e25a5e05e77c97fc81758ab138e4ad42fedf4d35babd72a4144",
-        "model": "claude-opus-5-6",
-        "note": "介面檔裡的戰鬥效果說明，括號依 base.md「括號依文本類型」用半形。KR 括號內省略主詞，JP 明寫是罪人，EN 寫 this unit；譯文同 KR 省略"
-      },
-      {
-        "key": "LimtochessUI.json|/dataList/1193/content",
-        "batch": "20261231T031646-ef33bc72",
-        "kr_sha": "fe31c1901a781ffcddf9cac4f426878f0318b9aca1ffacaa977b7c88fc2b2845",
-        "model": "claude-opus-5-6",
-        "note": "정책：比照同檔「방어 정책」→「防禦方針」"
-      },
-      {
-        "key": "LimtochessUI.json|/dataList/1194/content",
-        "batch": "20261231T031646-ef33bc72",
-        "kr_sha": "50db30bb25a6c83fdc3e2ec6292437eccb0ee310c261ea6c672a45067852e2af",
-        "model": "claude-opus-5-6",
-        "note": "新功能用語：자동 사용 → 自動使用"
-      },
-      {
-        "key": "LimtochessUI.json|/dataList/1197/content",
-        "batch": "20261231T031646-ef33bc72",
-        "kr_sha": "95d09476cfb135573eb1833cce0ebbd134f91fe4d0a9c191eccaa9de30bcd9d4",
-        "model": "claude-opus-5-6",
-        "note": "新功能用語：수동 사용 → 手動使用，與「自動使用」成對"
-      }
-    ],
+    "notes": [],
     "new_translated": 22,
     "shown": {
       "claude": 24248,
@@ -711,26 +672,7 @@
     "misaligned_files": 19,
     "name_diffs": [],
     "term_diffs": [],
-    "provisional_terms": [
-      {
-        "kr": "수동 사용",
-        "zh": "手動使用",
-        "key": "LimtochessUI.json|/dataList/1197/content",
-        "raw_tag": "raw-20261231",
-        "units": 2,
-        "with": 2,
-        "without": []
-      },
-      {
-        "kr": "자동 사용",
-        "zh": "自動使用",
-        "key": "LimtochessUI.json|/dataList/1194/content",
-        "raw_tag": "raw-20261231",
-        "units": 6,
-        "with": 6,
-        "without": []
-      }
-    ],
+    "provisional_terms": [],
     "kept_rewrites": [],
     "retranslated": [
       {

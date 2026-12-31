@@ -1,7 +1,7 @@
 {
   "raw_tag": "raw-20261231",
   "prev_raw_tag": "raw-20261224",
-  "rules_commit": "9bac83dcb7b47772922e175cdaaaa4d697e0cdb2",
+  "rules_commit": "d31222d42f681a22ad961bd7c73c459fec57fa27",
   "changes": {
     "unchanged": 283849,
     "moved": 0,
@@ -19,8 +19,8 @@
       "MirrorDungeonRentalName.json"
     ]
   },
-  "copy": 18,
-  "reused": 7,
+  "copy": 0,
+  "reused": 0,
   "number_patched": 0,
   "adjustments": {
     "applied": 508,
@@ -90,10 +90,10 @@
   "new_speakers": [],
   "field_changes": [],
   "new_files_default_family": [],
-  "pending": 22,
+  "pending": 0,
   "name_table": {
     "raw_tag": "raw-20261231",
-    "built": true,
+    "built": false,
     "names": 9100,
     "same_texts": 5614
   }
