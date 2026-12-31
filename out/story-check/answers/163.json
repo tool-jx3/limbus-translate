@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26952,
+ "stop_reason": "end_turn",
+ "session_id": "919245da-d0f7-4e1a-bd98-f3c44d67b648",
+ "total_cost_usd": 0.18604700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25084,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3019,
+  "output_tokens_details": {
+   "thinking_tokens": 2415
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25084
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3019,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25084,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25084,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3019,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25084,
+   "webSearchRequests": 0,
+   "costUSD": 0.18604700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2415,
+   "cacheCreationEphemeral5mInputTokens": 25084,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 102, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「누군가의 마음과 어긋났다」是指不合某人（父輩）的心意，譯文寫成「背叛了某人的心」，變成有背叛行為\", \"fix\": \"然而，那些東西很快就會只因一句『不合某人的心意』這種理由，被從我身邊奪走粉碎。不論是向我投來憐憫的人，抑或是我心生憐憫之物……只要父輩一個微不足道的心血來潮，全部都會被摧毀得一乾二淨。\"}, {\"n\": 106, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是明天的我已經把所有悲傷搶先奪走並揮霍殆盡，以此推測今天哭不出來的原因，譯文卻寫成明天的我被奪走悲傷，施受顛倒\", \"fix\": \"或許是因為明天的我，早已將所有的悲傷全都搶先奪走、揮霍殆盡了吧。\"}, {\"n\": 114, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說「我活在狹小的房間、活在蜘蛛巢，進到了這個金庫」，譯文憑空加上「過去」與「主動」，變成是往事且出於自願走進金庫\", \"fix\": \"毫無縫隙的黑暗。膨脹的寂靜。在這小小的金庫裡，已經長大成人的我，再也無法躲進去了。即使走到了外面，那狹小的房間裡也早就不存在我的容身之所。可即使如此，我依然在那狹小的房間裡苟活、在蜘蛛網裡苟活，進到了這狹小又黑暗的金庫裡。\"}]",
+ "ttft_ms": 22610,
+ "type": "result",
+ "duration_ms": 27011,
+ "uuid": "c661b702-4344-446f-8366-7b657c68812e",
+ "ttft_stream_ms": 1640,
+ "time_to_request_ms": 59,
+ "first_content_frame_ms": 1640,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

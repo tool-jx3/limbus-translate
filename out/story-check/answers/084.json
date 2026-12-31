@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 35010,
+ "stop_reason": "end_turn",
+ "session_id": "06811fb4-de4b-4127-bfe3-5e19fee1cb95",
+ "total_cost_usd": 0.193292,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24481,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3532,
+  "output_tokens_details": {
+   "thinking_tokens": 2632
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24481
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3532,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24481,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24481,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3532,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24481,
+   "webSearchRequests": 0,
+   "costUSD": 0.193292,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2632,
+   "cacheCreationEphemeral5mInputTokens": 24481,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 21, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「일을 줄 시간」是催對方該把工作交給自己了，譯文只說現在是工作時間，少了「給」的意思\", \"fix\": \"別看棒棒糖了。該給我工作了。\"}, {\"n\": 53, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是被打到凹陷變形的監視器整台掉下來，譯文寫成四分五裂的鏡頭，損壞狀態與物件都不符\", \"fix\": \"被砸癟的監視器咚的一聲落到了地上。\"}, {\"n\": 125, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「我認為導師的資質不是由那種東西決定的」，譯文的「我導師的資質」變成在講自己的導師\", \"fix\": \"不……那是……過於狹隘及扭曲的言論，奧提斯女士……我認為導師的資質，不該以此為標準來決定。\"}, {\"n\": 145, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「如果不睜眼看、只用聽的」，譯文改成「如果不是周遭那開膛破肚的景象」，增加了原文沒有的血腥場面描述，也漏掉只聽不看的條件\", \"fix\": \"如果不睜開眼睛、只聽聲音的話，這可能會被誤認為對剛從甜蜜夢鄉中醒來的人的親切問候。\"}, {\"n\": 146, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是在心跳過慢的時候進行處理會影響味道，譯文寫成處理結束時心跳過慢才會影響\", \"fix\": \"幸好你醒得及時。要是在你心跳過慢的時候進行處理的話，可是會影響味道的。\"}, {\"n\": 147, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是孩子輕聲笑著看向躺在地上的人，譯文把笑聲誤成嘎吱聲，還變成是躺著的人發出的\", \"fix\": \"那孩子輕輕笑出聲，看著躺在地板上的人。\"}, {\"n\": 149, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是叫那傢伙事先適度削弱對方的氣息，讓他沒力氣掙扎，譯文寫成把肉裡的水分榨乾，意思與程度都不符\", \"fix\": \"喂，不要亂動。嘖，我明明跟那傢伙講過，要先把氣息適度弄弱一點的。\"}]",
+ "ttft_ms": 27149,
+ "type": "result",
+ "duration_ms": 35043,
+ "uuid": "a2eed598-3c69-43ea-bc35-cb0d15c61913",
+ "ttft_stream_ms": 1209,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1209,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

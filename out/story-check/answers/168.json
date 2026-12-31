@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 43740,
+ "stop_reason": "end_turn",
+ "session_id": "4c39f3c8-7a20-4a18-9b19-3f3b2a717b83",
+ "total_cost_usd": 0.197357,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20302,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4780,
+  "output_tokens_details": {
+   "thinking_tokens": 3913
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20302
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4780,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20302,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20302,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4780,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20302,
+   "webSearchRequests": 0,
+   "costUSD": 0.197357,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3913,
+   "cacheCreationEphemeral5mInputTokens": 20302,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 10, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「해치우자」是趕快把眼前的敵人（海盜）解決掉，譯文寫成把隊員救出來\", \"fix\": \"<在被綁架的隊員受到更糟糕的對待之前，我們還是趕緊把他們解決掉吧……>\"}, {\"n\": 13, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是問對方現在是不是正在喝酒，譯文寫成剛才喝過酒\", \"fix\": \"那傢伙，現在是在喝酒嗎？\"}, {\"n\": 25, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「그거 알아?」是引出下文的「你知道嗎？」，譯文寫成對對方知情感到意外的「你知道啊？」\", \"fix\": \"哼……哈哈，你知道嗎？\"}, {\"n\": 29, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說醉成那樣還講話的人裡沒見過一個像樣的，譯文漏了「像樣的」，變成從沒見過喝醉還喋喋不休的人\", \"fix\": \"……喝得如此爛醉如泥還喋喋不休的人裡，我從沒見過一個像樣的。\"}, {\"n\": 37, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說要不是得接近門票（指人），譯文寫成為了打聽門票的事\", \"fix\": \"……要不是得接近門票，我也不會跑去抓那小鬼。\"}, {\"n\": 85, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是挨打後眼神才會恢復生氣（活力），譯文「目光才會生氣」漏了動詞，讀起來變成發怒\", \"fix\": \"就是得挨揍一頓，目光才會恢復點生氣。\"}, {\"n\": 87, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是斷言這傢伙不哭，譯文「不怎麼哭」變成只是很少哭\", \"fix\": \"這傢伙啊，是不會哭的。\"}, {\"n\": 119, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「샌님」是對文弱公子哥的戲稱，指襲人的主人，譯文誤看成「선생님」而寫成別的老師\", \"fix\": \"呼……這裡不能去的地方太多了。我從那個公子哥那借了一名隨從。\"}]",
+ "ttft_ms": 37787,
+ "type": "result",
+ "duration_ms": 43810,
+ "uuid": "1c7466bb-a2e0-4f08-9386-0637e848a35d",
+ "ttft_stream_ms": 1659,
+ "time_to_request_ms": 70,
+ "first_content_frame_ms": 1660,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

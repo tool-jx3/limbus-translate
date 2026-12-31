@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22752,
+ "stop_reason": "end_turn",
+ "session_id": "558960de-01ae-4070-a237-b1ac70f9c726",
+ "total_cost_usd": 0.163362,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23179,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2361,
+  "output_tokens_details": {
+   "thinking_tokens": 2217
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23179
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2361,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23179,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23179,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2361,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23179,
+   "webSearchRequests": 0,
+   "costUSD": 0.163362,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2217,
+   "cacheCreationEphemeral5mInputTokens": 23179,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 144, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「저 녀석에게」是指棉花會不斷黏到那傢伙（中指弟子）身上，譯文卻把「那傢伙」當成棉花本身，弄錯了被纏上的對象\", \"fix\": \"但是繼續堅持那個選項……棉花就會不斷纏到那傢伙身上。\"}]",
+ "ttft_ms": 22099,
+ "type": "result",
+ "duration_ms": 22798,
+ "uuid": "e36ada36-7602-4e8b-84be-dd8558ae8525",
+ "ttft_stream_ms": 1306,
+ "time_to_request_ms": 45,
+ "first_content_frame_ms": 1306,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

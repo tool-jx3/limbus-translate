@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30036,
+ "stop_reason": "end_turn",
+ "session_id": "d3bebd24-9e40-4dfe-a735-c6ac1a3d3053",
+ "total_cost_usd": 0.26726700000000003,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 40280,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3281,
+  "output_tokens_details": {
+   "thinking_tokens": 2589
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 40280
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3281,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 40280,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 40280,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3281,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 40280,
+   "webSearchRequests": 0,
+   "costUSD": 0.26726700000000003,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2589,
+   "cacheCreationEphemeral5mInputTokens": 40280,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 9, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「좋아하는 사람들」，指她喜歡的人們（複數），譯文寫成單一的「心上人」與「他」，變成只針對一個戀愛對象\", \"fix\": \"明明自己就對喜歡的人們藏著真心、什麼都不說……卻又總是對他們不理解我的心意而感到惱火。\"}, {\"n\": 28, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「너의 소망」，金枝實現的是但丁一個人的願望，譯文寫成「你們的願望」，對象錯了，也斷開了與後文「你的日記」的關聯\", \"fix\": \"至今為止，它不是一直在實現你的願望嗎？\"}, {\"n\": 81, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「기약 없는 시간 동안」是不知要耗到何時、沒有期限地對峙，譯文寫成「用所剩無幾的時間」，意思不同\", \"fix\": \"但若是為了知曉這一點，在這門前遙遙無期地僵持下去，或透過戰鬥消除隱患也很危險。\"}, {\"n\": 116, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「이것 저것 해봤지만」是已經試過各種其他遊戲，譯文寫成「也想嘗試別的遊戲」，把已做過的事變成還沒做的意願\", \"fix\": \"雖然我也試過不少別的遊戲，但這一款對我來說也是初次體驗，我很好奇。畢竟我也不太清楚……\"}, {\"n\": 138, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「힘만 빼놓지 말고」是追擊者要孩子別再白白消耗他的力氣，譯文讀起來是叫孩子別浪費自己的體力\", \"fix\": \"沒……沒地方跑了吧。哈，別再害老子白費力氣了……\"}]",
+ "ttft_ms": 24899,
+ "type": "result",
+ "duration_ms": 30086,
+ "uuid": "3f44999e-711c-41eb-bb2b-ecd458c53608",
+ "ttft_stream_ms": 1270,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 1270,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 23698,
+ "stop_reason": "end_turn",
+ "session_id": "3861cdda-17db-499d-81cd-1d13152ca60f",
+ "total_cost_usd": 0.16861700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22554,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2780,
+  "output_tokens_details": {
+   "thinking_tokens": 2214
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22554
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2780,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22554,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22554,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2780,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22554,
+   "webSearchRequests": 0,
+   "costUSD": 0.16861700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2214,
+   "cacheCreationEphemeral5mInputTokens": 22554,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 6, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「목을 베어냈다」是把頭砍下來，後文也寫到掉落的頭與身體重新接合，譯文卻寫成只割開喉嚨\", \"fix\": \"一瞬之間……斯卡蒂砍下了毫無抵抗的罪人們的頭顱。\"}, {\"n\": 15, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是比較，指此刻湧來的情緒比回溯斬首之痛時還要痛苦數倍，譯文寫成斬首的痛苦在回撥時轉化成數倍的痛苦情緒\", \"fix\": \"比起回溯刎首之痛時，還要痛苦數倍的情緒湧上心頭。\"}, {\"n\": 76, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「다리를 내주고 피하고」是犧牲一條腿來躲開致命攻擊，譯文誤成伸出腳走一步躲開\", \"fix\": \"不是……你！你怎麼老是覺得做不到？要是被異想體打爆腦袋那下次就犧牲一條腿來躲開，這樣多打個幾次不就好了嗎。啊？\"}, {\"n\": 113, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「與其說是不驚訝」，承接前句維吉里烏斯毫不驚訝，譯文漏掉否定，變成「比起驚訝」\", \"fix\": \"準確來說，與其說是不驚訝，他更像是露出了「該來的還是來了」的不悅之色。\"}]",
+ "ttft_ms": 20160,
+ "type": "result",
+ "duration_ms": 23756,
+ "uuid": "3daca126-3bae-4467-8c5d-f72e84345842",
+ "ttft_stream_ms": 1290,
+ "time_to_request_ms": 57,
+ "first_content_frame_ms": 1290,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

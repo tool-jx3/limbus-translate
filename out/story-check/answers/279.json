@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26281,
+ "stop_reason": "end_turn",
+ "session_id": "7407222c-91be-41c4-ad3c-c15743460638",
+ "total_cost_usd": 0.16544699999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21056,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2996,
+  "output_tokens_details": {
+   "thinking_tokens": 2372
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21056
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2996,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21056,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21056,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2996,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21056,
+   "webSearchRequests": 0,
+   "costUSD": 0.16544699999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2372,
+   "cacheCreationEphemeral5mInputTokens": 21056,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 10, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是推測巴士司機「不會有受傷的事」，譯文寫成陳述司機目前沒有受傷、很安全\", \"fix\": \"呼……巴．沒．事。畢竟巴士司機不會受傷。\"}, {\"n\": 48, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「숨만 고르고 있었어」是靜靜地調整呼吸，譯文寫成深嘆一口氣，還多了原文沒有的癱坐在地\", \"fix\": \"或許是他自知面對中指無能為力，所以只是靜靜地調整著呼吸。\"}, {\"n\": 114, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「숨을 몰아쉬었다」是負傷後急促地喘氣，譯文寫成深深吐了一口氣，變成放鬆的意思\", \"fix\": \"也許是體會到了某種類似的心情，她放下了警惕，坐在就近的椅子上，急促地喘著氣。\"}, {\"n\": 132, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「그러니」是「所以」，承接上句無力改變現實而得出離開的結論，譯文寫成轉折的「但是」\", \"fix\": \"所以……我們就如同憎恨寺廟的僧侶一樣，只剩下離開的選擇了。\"}, {\"n\": 140, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是聽說黑雲會的手「將無法觸及」那裡，譯文寫成黑雲會的勢力至今還未曾觸及\", \"fix\": \"嗯。我們是聽聞那裡是黑雲會的勢力無法觸及之處方才前去。\"}]",
+ "ttft_ms": 22355,
+ "type": "result",
+ "duration_ms": 26331,
+ "uuid": "a30bf31f-b997-4290-acac-71baeec7b91f",
+ "ttft_stream_ms": 1682,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 1682,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 18855,
+ "stop_reason": "end_turn",
+ "session_id": "5221f5c5-ea38-44e1-912b-982a7f95dda8",
+ "total_cost_usd": 0.162992,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23421,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2282,
+  "output_tokens_details": {
+   "thinking_tokens": 1906
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23421
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2282,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23421,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23421,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2282,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23421,
+   "webSearchRequests": 0,
+   "costUSD": 0.162992,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1906,
+   "cacheCreationEphemeral5mInputTokens": 23421,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 54, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「고조할아버지」是高祖父，譯文寫成低一輩的曾祖父；且「오래전에」說的是很久以前就入仙，譯文變成很久之前聽說\", \"fix\": \"我……記得那個人……是我聽說很久以前就已經得道成仙的，我的高祖父。\"}, {\"n\": 88, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「일탈」是脫離常軌的行為，呼應後句「我們絕不會做的舉動」，譯文寫成「奢華」\", \"fix\": \"冒險，正是無知之人專屬的最棒的脫軌之舉！看著汝等一次又一次地做出吾等不會做出的決定，實在是津津有味……\"}, {\"n\": 105, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「잊을 뻔했군」是差點忘記、實際上沒忘，譯文寫成已經忘了\", \"fix\": \"啊啊！寡人差點都忘了呢。\"}]",
+ "ttft_ms": 16321,
+ "type": "result",
+ "duration_ms": 18912,
+ "uuid": "07148525-cbc1-4545-8f21-66a84b7a4474",
+ "ttft_stream_ms": 1361,
+ "time_to_request_ms": 56,
+ "first_content_frame_ms": 1361,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30488,
+ "stop_reason": "end_turn",
+ "session_id": "b1aefd24-b4ad-4e6a-bcf0-7c2790237706",
+ "total_cost_usd": 0.188847,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22532,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3797,
+  "output_tokens_details": {
+   "thinking_tokens": 3005
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22532
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3797,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22532,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22532,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3797,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22532,
+   "webSearchRequests": 0,
+   "costUSD": 0.188847,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3005,
+   "cacheCreationEphemeral5mInputTokens": 22532,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 12, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說仇甫在末期還是加入九人會這件事，最主要是受李箱影響；譯文寫成「雖然最後才加入，卻受你影響最大」的轉折，丟掉了加入的原因\", \"fix\": \"仇甫之所以會在最後加入九人會，我想也是受你的影響最大。\"}, {\"n\": 56, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說這是「翼」的公開委託，以此作為可信的理由；譯文漏掉「翼」，只剩公開委託\", \"fix\": \"再怎麼說也是翼的公開委託。會有很多協會收尾人參加的，沒必要疑神疑鬼！\"}, {\"n\": 93, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「스위치를 내리자」是關掉點火開關，表示暫時停手聽情報；譯文「按下點火開關」變成啟動點火\", \"fix\": \"一關掉點火開關，血魔就拚命地吐露出情報。\"}, {\"n\": 98, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說這是自己在簡報裡也從沒聽過的情報，屬於過去的事實；譯文寫成推測他們絕對不會在簡報裡提到\", \"fix\": \"……嘛。看來能賣到相當高的價錢。這可是在簡報裡也沒聽過的情報。\"}, {\"n\": 142, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「부장」是部長，前後文也都譯為部長；譯文此處寫成科長，職位不符，像是另一個人\", \"fix\": \"那是孩子聞所未聞的，混雜著部長發自內心的憤怒的吼聲。\"}, {\"n\": 145, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「영차영차 하자고 하는 게」是用不像樣的話替大家打氣、鼓動他們一起加油；譯文「刺激他們」變成激怒或挑釁的意思\", \"fix\": \"吾也不想責備那些孩子們啊！你知道用那些空洞的說辭去給他們打氣是一件多讓人難受的事情嗎？！\"}]",
+ "ttft_ms": 24742,
+ "type": "result",
+ "duration_ms": 30540,
+ "uuid": "3e564b7f-6fd3-41ab-adc6-aa2da15f076b",
+ "ttft_stream_ms": 1559,
+ "time_to_request_ms": 52,
+ "first_content_frame_ms": 1559,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

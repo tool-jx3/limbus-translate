@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29202,
+ "stop_reason": "end_turn",
+ "session_id": "7215a9e2-4e84-419b-8326-106f8643d6f4",
+ "total_cost_usd": 0.180067,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22236,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3432,
+  "output_tokens_details": {
+   "thinking_tokens": 2500
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22236
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3432,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22236,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22236,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3432,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22236,
+   "webSearchRequests": 0,
+   "costUSD": 0.180067,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2500,
+   "cacheCreationEphemeral5mInputTokens": 22236,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 3, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「파우스트라도 그렇게 했을 겁니다」是假設，意為換作浮士德也會這麼做，譯文寫成浮士德實際上就是這麼做的\", \"fix\": \"沒錯。換作是浮士德也會這麼做的。做得非常好，法希雅。\"}, {\"n\": 38, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「저분」是單數，問的是眼前這一個人（史華정）是誰，下一句鴻璐也只回答一個人的名字，譯文寫成「那些人」\", \"fix\": \"鴻璐先生，那個人是？\"}, {\"n\": 99, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「듣기에나 좋은 말」是只有聽起來好聽的話，譯文寫成「刺耳的話」，意思相反\", \"fix\": \"嘖……淨說些好聽的話……\"}, {\"n\": 100, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「획득했어야만 했거늘」是本來必須活捉卻沒做到，譯文寫成本來有能力活捉\", \"fix\": \"這就是真正的仙皇蟲嗎……本來應該要活捉的。\"}, {\"n\": 115, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是若有人想改變鴻園，如今已有了能改變的機會，鴻園是被改變的對象，譯文寫成鴻園自己有心改變，也漏掉「機會」\", \"fix\": \"這樣一來……若想改變鴻園，就有能夠改變的機會了吧。\"}, {\"n\": 116, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「못 도와줄」是因為與世隔絕而沒有人能幫他們，譯文寫成誰也不會幫，把能力弄成意願\", \"fix\": \"如今裡面有什麼事……誰也不會知道。裡面的人們發生了什麼事，誰也沒辦法幫他們了吧。\"}, {\"n\": 121, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「나는 어떻게 되는 걸까」是問自己會變得怎麼樣、有什麼遭遇，譯文寫成問自己該做什麼\", \"fix\": \"從這裡出去後，我會怎麼樣呢？\"}, {\"n\": 124, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「앉아야 할 사람」是應該坐上家主之位的人，譯文寫成「能坐上」，把應當弄成能力\", \"fix\": \"真正應該坐上家主之位的人……\"}]",
+ "ttft_ms": 22530,
+ "type": "result",
+ "duration_ms": 29254,
+ "uuid": "896fbc73-f29f-4d9b-a560-0ad9c90bc537",
+ "ttft_stream_ms": 1411,
+ "time_to_request_ms": 52,
+ "first_content_frame_ms": 1411,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

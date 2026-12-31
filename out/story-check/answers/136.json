@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27837,
+ "stop_reason": "end_turn",
+ "session_id": "b500b600-f126-4a50-a3df-c5ba18b3adfe",
+ "total_cost_usd": 0.229767,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 32228,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3419,
+  "output_tokens_details": {
+   "thinking_tokens": 2941
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 32228
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3419,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 32228,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 32228,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3419,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 32228,
+   "webSearchRequests": 0,
+   "costUSD": 0.229767,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2941,
+   "cacheCreationEphemeral5mInputTokens": 32228,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 71, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「그게 아닌 자」承接上一句，指沒能得到立足之地的人，ZH 譯成「不認同之人」，變成意見不同的人\", \"fix\": \"♬即使有未能如此之人，那也無可奈何♬\"}, {\"n\": 73, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「다음 달」是下個月，指每月一次的下一個再積日，ZH 的「新月」會被理解成月相\", \"fix\": \"♬等待著下個月來到的同時，也得想想如何養活這具身軀♬\"}, {\"n\": 112, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是問「這個」看起來像不像正常的世家成員，用來說明為何不計入人數，ZH 寫成能不能稱得上是人\", \"fix\": \"難道說在您眼中「這個」看起來像是正常的世家成員嗎？\"}, {\"n\": 138, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 後半還有「몸 성히 다녀오심 됨다」，祝大家平安去回，ZH 只譯了不用擔心，漏掉這句送行的話\", \"fix\": \"啊！我在這裡還有事要處理！請不用擔心我，各位平安地去、平安地回來就好！\"}]",
+ "ttft_ms": 24516,
+ "type": "result",
+ "duration_ms": 27874,
+ "uuid": "f71ccb1e-3c9b-49e0-9274-3080c6148104",
+ "ttft_stream_ms": 1278,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1278,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

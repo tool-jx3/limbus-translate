@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27767,
+ "stop_reason": "end_turn",
+ "session_id": "c4b2ea67-0d6f-4f21-963d-69ac5c81c1d7",
+ "total_cost_usd": 0.17291299999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21149,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 3358,
+  "output_tokens_details": {
+   "thinking_tokens": 2589
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21149
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3358,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 21149,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21149,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3358,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 21149,
+   "webSearchRequests": 0,
+   "costUSD": 0.17291299999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2589,
+   "cacheCreationEphemeral5mInputTokens": 21149,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 3, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「한참을 기다리지」是等上好一段時間，譯文「暫時等待」變成只等一下，時間長短不符\", \"fix\": \"那種時刻……我只能等上好一陣子。\"}, {\"n\": 32, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「1등」明指目前第一名，譯文「名列前矛」只表示排名在前段\", \"fix\": \"現在位居第一的是賈氏家族的賈丘，勢如破竹地收集了其他候選人身上的銅錢。\"}, {\"n\": 41, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「대옥 호위」是黛玉的護衛，譯文「侍衛黛玉」的修飾關係顛倒，讀起來像黛玉本人是侍衛\", \"fix\": \"那時候除了黛玉的侍衛，我們另外的五個人也同樣消失了……\"}, {\"n\": 70, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是羅佳吞著口水、好不容易才否認了（受金錢束縛的關係），譯文寫成「好像是想否定些什麼」，變成還沒否認且內容不明\", \"fix\": \"看著羅佳吞了一大口口水，才勉強否認的樣子，看起來有點可憐……\"}, {\"n\": 111, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是重點在於如何與有力的候選人聯手並策劃計謀，譯文漏掉「與」，變成有力的候選人自己該如何聯手，且「책략을 꾸미다」是策劃計謀，並非「對症下藥」\", \"fix\": \"這次家主爭奪的重點便是該如何與有力的候選人聯手合作、策劃計謀。\"}, {\"n\": 150, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「꿈도 꿀 수 없는」是指凡人連作夢都不敢奢望的境界，譯文「作夢也沒想到吧」變成對方沒料到這件事\", \"fix\": \"像汝等這般的凡夫俗子，連作夢都無法奢望的……\"}]",
+ "ttft_ms": 22420,
+ "type": "result",
+ "duration_ms": 28068,
+ "uuid": "914659cd-5d88-43a8-a065-d521e8bfe5e4",
+ "ttft_stream_ms": 1538,
+ "time_to_request_ms": 300,
+ "first_content_frame_ms": 1538,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

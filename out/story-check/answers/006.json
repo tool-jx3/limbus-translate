@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27980,
+ "stop_reason": "end_turn",
+ "session_id": "f20f1c1e-4b20-489b-9a20-54a4a9eea0a3",
+ "total_cost_usd": 0.193367,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25132,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3373,
+  "output_tokens_details": {
+   "thinking_tokens": 2699
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25132
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3373,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25132,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25132,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3373,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25132,
+   "webSearchRequests": 0,
+   "costUSD": 0.193367,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2699,
+   "cacheCreationEphemeral5mInputTokens": 25132,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 24, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「마침 잘 되었군」是「那正好」，對他會被淘汰表示正合己意，譯文「說到這個」只成了轉換話題\", \"fix\": \"是嗎，那正好。淘汰者會被立刻處刑嗎？\"}, {\"n\": 67, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「성공하여…가까워질 수 있도록」是期許這次實驗也能成功、讓眾人得以接近永生，譯文寫成實驗已經成功、已經邁進一步\", \"fix\": \"一如既往……願這次的實驗也能……成功……讓鴻園全體……都能更接近……永恆的……生命……\"}, {\"n\": 72, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「황금」與紅花、何首烏、白芍藥並列，指的是藥材黃芩（JP 亦作黄芩），譯文誤作金屬的黃金\", \"fix\": \"嗯。在其中加入屬金的黃芩或白芍藥，可以使材料的氣性相生調和。\"}, {\"n\": 100, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「앞으로 계속 지켜봐야」是「今後要一直看下去」，譯文把「앞으로」誤作方位的「前方」，也漏了「一直」，沒有回應寶玉是否得一直同行的提問\", \"fix\": \"是啊，因為……這是你今後必須一直見證下去才能完成的絕景啊。\"}, {\"n\": 105, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「순위를 결정짓는 게」的「게」是「這件事」，指時間結束時才決定名次是本輪的核心，譯文誤作「決定名次的物品」是核心\", \"fix\": \"既然在規定時間結束時決定名次，是這第二輪家主選拔的核心……\"}]",
+ "ttft_ms": 23347,
+ "type": "result",
+ "duration_ms": 28043,
+ "uuid": "4cbf5729-0361-4b32-8d98-fc149746ca34",
+ "ttft_stream_ms": 1330,
+ "time_to_request_ms": 63,
+ "first_content_frame_ms": 1330,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

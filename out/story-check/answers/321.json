@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28672,
+ "stop_reason": "end_turn",
+ "session_id": "1c46b151-2055-4a57-85ae-8b3345dcdf6e",
+ "total_cost_usd": 0.183882,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22475,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3563,
+  "output_tokens_details": {
+   "thinking_tokens": 2422
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22475
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3563,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22475,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22475,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3563,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22475,
+   "webSearchRequests": 0,
+   "costUSD": 0.183882,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2422,
+   "cacheCreationEphemeral5mInputTokens": 22475,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 5, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說他的忍耐本身就是 LCB 終將碰上的大型炸彈「已點燃的引線」，是既成事實，譯文寫成總有一天「可能成為」引線，還變成炸彈與 LCB 對峙\", \"fix\": \"沒錯。並且那也正是LCB總有一天會面對的大型炸彈上，已被點燃的引線。\"}, {\"n\": 9, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「早知道是這種程度的危險要素，就算強制傳喚也會申請」，譯文寫成「掌握了這種危險要素」，漏掉對危險程度的低估\", \"fix\": \"只是時機正好而已。早晚都得透過相似的方式排除隱患的。如果我早知道是這種程度的危險要素，那麼就算是強制傳喚也會去申請。\"}, {\"n\": 13, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是轉折，眷屬雖已全數死亡，他（在這次失控中）卻仍聽到子嗣的聲音，譯文寫成在眷屬死亡的當下聽到聲音\", \"fix\": \"的確，在拉．曼查領一事中，家族中的所有眷屬都已迎來死亡，但你應當還是聽到了子嗣們的聲音吧。\"}, {\"n\": 17, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是霍恩海姆抱怨報告太籠統後，對方隊長才說出驚人的內容，譯文把抱怨寫成「本以為只是」，前因後果不見了\", \"fix\": \"我抱怨這是一份模稜兩可的報告後，那邊被叫做現場推理隊長的傢伙吐出來的內容又更是令人驚訝。\"}, {\"n\": 23, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是光看「乾渴」這個字眼，難以想像會發生這種程度的現象，譯文寫成用乾渴一詞不能引發現象，漏掉「想像」而意思不同\", \"fix\": \"僅僅從乾渴一詞，是很難想像會發生這等現象的。唯有這點是我的失誤。\"}, {\"n\": 83, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「그럴듯한 꼴」是良秀諷刺地稱讚融化後的模樣挺像樣，譯文誤作「像那樣」，失去評價的意思\", \"fix\": \"現在已經融化成挺像樣的模樣了。\"}, {\"n\": 134, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是名詞句，指先前那名清掃人員進去過的、藏在座椅後面的空間，譯文寫成清掃人員此刻進入了該空間\", \"fix\": \"清掃人員先前進入的，座椅後面隱藏的空間。\"}, {\"n\": 138, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是當時進到這裡的人現在不見了，譯文寫成從來沒有人進入過這裡，與前文他們親眼看到職員進去相矛盾\", \"fix\": \"就是這個地方。但進入過這裡的人卻不在，也就是說……\"}]",
+ "ttft_ms": 20237,
+ "type": "result",
+ "duration_ms": 28714,
+ "uuid": "e21f8758-d949-49af-9860-ae5b0d1758fb",
+ "ttft_stream_ms": 1281,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1281,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

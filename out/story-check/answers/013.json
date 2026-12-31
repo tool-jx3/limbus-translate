@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22815,
+ "stop_reason": "end_turn",
+ "session_id": "b09f16e2-1f25-4811-abb7-13fed488ae12",
+ "total_cost_usd": 0.172877,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23054,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2868,
+  "output_tokens_details": {
+   "thinking_tokens": 2272
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23054
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2868,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23054,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23054,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2868,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23054,
+   "webSearchRequests": 0,
+   "costUSD": 0.172877,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2272,
+   "cacheCreationEphemeral5mInputTokens": 23054,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 37, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是說次元之門「連接到」遙遠且從未觀測過的某處，譯文寫成門本身「來自」那裡\", \"fix\": \"那扇次元之門似乎連接著我們從未觀測過的遙遠彼方。所以，恐怕……\"}, {\"n\": 79, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是說「我們」沒辦法就這樣錯過對方，因為她是出來後遇到的第一個人，譯文寫成「就算妳想跑」，主詞與意思都變了\", \"fix\": \"我們可不能就這樣走掉，有許多事情想問妳呢……畢竟妳是我們出來後第一個遇到的人。\"}, {\"n\": 96, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是原本認為這裡「不是」大湖，看到眼前怪物令人聯想到鯨的模樣才不敢確定，譯文寫成原本猜這裡是大湖，肯定與否定相反，也把眼前怪物的模樣誤成回想鯨的景象\", \"fix\": \"我本以為這裡不是大湖……但看到那副令人聯想到「鯨」的模樣，我就沒這麼確定了。\"}, {\"n\": 135, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「很多人」死了，「大部分」指的是打不過怪物的人，譯文寫成「多數人都死了」，把死亡人數說成過半\", \"fix\": \"有的人試著抵抗，但大多根本不是它們的對手……許多人都死了。然後他們將屍體……都塞進了雪橇上的袋子裡。\"}]",
+ "ttft_ms": 18564,
+ "type": "result",
+ "duration_ms": 22878,
+ "uuid": "1c281a28-533e-4733-8589-54463d2a816c",
+ "ttft_stream_ms": 1639,
+ "time_to_request_ms": 62,
+ "first_content_frame_ms": 1639,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

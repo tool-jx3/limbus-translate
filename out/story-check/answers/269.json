@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 36188,
+ "stop_reason": "end_turn",
+ "session_id": "8f6ed652-31d1-41a2-bea9-1087df457df4",
+ "total_cost_usd": 0.195347,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24068,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3738,
+  "output_tokens_details": {
+   "thinking_tokens": 2793
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24068
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3738,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24068,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24068,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3738,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24068,
+   "webSearchRequests": 0,
+   "costUSD": 0.195347,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2793,
+   "cacheCreationEphemeral5mInputTokens": 24068,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 8, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"但丁問的是「沒有他們的情報嗎？」，KR 答「네」是「對，沒有」，ZH 寫成「有」，意思相反\", \"fix\": \"沒有。不過，即使不需要Gesellschaft的資訊，也能知道沒有和他們談判的餘地。\"}, {\"n\": 47, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是「因為孩子吃下的未丸帶有某郊區生物的特性」，ZH 的「孩子口中的未丸」會讀成孩子提到的未丸，也沒譯出說明怕冷原因的「때문」\", \"fix\": \"那是因為……孩子吃下的未丸，有著作為鴻園羊群起源的某個郊區的生物所擁有的特性。\"}, {\"n\": 65, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「기분이라는 게 있…」是說就算沒有實際效果，也還有心情上的問題，ZH 寫成「吾還是認為」，變成要提出看法\", \"fix\": \"嗚嗚……吾知道的……但總還有心情上的問……哈啾……\"}, {\"n\": 113, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「오고 있네」是主公之命正在逼近，與下一句越來越近相連，ZH 寫成已經下達完畢\", \"fix\": \"主公之命……正在逼近。\"}, {\"n\": 115, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「재갈을 쥔 자」是握著轡頭的人，ZH 寫成「之刃」，變成刀刃\", \"fix\": \"手握轡頭之人的命令下達的瞬間，羊群彷彿像是……感覺到有什麼在他們背後追著自己一般，被一股冰冷的感覺所俘虜著。\"}, {\"n\": 117, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是「只剩這兩個念頭時，才終於（비로소）能」粉碎一切前進，ZH 寫成「總是能」，且「時」誤作「是」，失去條件關係\", \"fix\": \"腦海裡僅剩這兩個想法時……羊群才終於能粉碎面前一切阻礙之物，向前邁進。\"}, {\"n\": 144, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是通往「其他部門」的內部電梯，ZH 漏掉「部門」，看不出電梯通往哪裡\", \"fix\": \"只不過……我剛才只是打開你們面前阻隔的一道門而已。與通往其他部門的內部電梯修復並沒有任何關係。\"}]",
+ "ttft_ms": 28966,
+ "type": "result",
+ "duration_ms": 36244,
+ "uuid": "1ad8c144-3c5a-43db-8196-150f1b213d91",
+ "ttft_stream_ms": 2106,
+ "time_to_request_ms": 55,
+ "first_content_frame_ms": 2106,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

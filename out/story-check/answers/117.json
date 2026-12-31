@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20558,
+ "stop_reason": "end_turn",
+ "session_id": "866ac32a-f96f-4b7d-a348-075164444234",
+ "total_cost_usd": 0.15374700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21080,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2405,
+  "output_tokens_details": {
+   "thinking_tokens": 1909
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21080
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2405,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21080,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21080,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2405,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21080,
+   "webSearchRequests": 0,
+   "costUSD": 0.15374700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1909,
+   "cacheCreationEphemeral5mInputTokens": 21080,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 29, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「把手臂往旁邊揮」，指手勢的方向，譯文寫成「一直揮動手臂」，漏掉方向又多出持續的意思\", \"fix\": \"欸！？手、手勢信號？把手臂往旁邊揮到底是什麼意思啊？\"}, {\"n\": 41, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「앓느니 죽지」是慣用語，指與其這樣受氣折騰不如自己來做，是說話者的無奈感嘆，譯文照字面譯成叫對方乾脆死在那邊\", \"fix\": \"……與其在這邊乾著急，還不如自己動手算了。\"}, {\"n\": 53, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「扭曲的人們」，指在場的多個扭曲，後文也逐一確認了好幾個，譯文寫成單一的「那個扭曲的人」\", \"fix\": \"那能幫忙看一下那些扭曲的人的臉和服裝嗎？\"}, {\"n\": 145, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是奧提斯的衣領摩擦而發出聲音，譯文寫成有個聲音從她的衣領上掠過，聲音的來源弄反了\", \"fix\": \"傳來了奧提斯衣領擦過的聲音。\"}]",
+ "ttft_ms": 16964,
+ "type": "result",
+ "duration_ms": 20614,
+ "uuid": "ad7f8d10-1d09-4927-850a-6039efeac196",
+ "ttft_stream_ms": 1106,
+ "time_to_request_ms": 55,
+ "first_content_frame_ms": 1106,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

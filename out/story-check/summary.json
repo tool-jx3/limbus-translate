@@ -1,0 +1,16 @@
+{
+ "seed": "20261231",
+ "files": 925,
+ "units": 51539,
+ "clear": 843,
+ "minor": 1054,
+ "cost_usd": 62.887,
+ "tokens": {
+  "input_tokens": 688,
+  "cache_creation_input_tokens": 8284781,
+  "cache_read_input_tokens": 406300,
+  "output_tokens": 1068952
+ },
+ "chunks": 344,
+ "failed": {}
+}

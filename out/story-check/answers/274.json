@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25047,
+ "stop_reason": "end_turn",
+ "session_id": "aa2824b5-f438-4006-9016-781c25dfd92c",
+ "total_cost_usd": 0.385082,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 65035,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2983,
+  "output_tokens_details": {
+   "thinking_tokens": 2549
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 65035
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2983,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 65035,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 65035,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2983,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 65035,
+   "webSearchRequests": 0,
+   "costUSD": 0.385082,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2549,
+   "cacheCreationEphemeral5mInputTokens": 65035,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 36, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是聲音從「裡面」（안에서）傳來，指門內的空間，譯文寫成「這裡」，地點不符\", \"fix\": \"<總覺得裡面有什麼聲音？>\"}, {\"n\": 40, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「裡面似乎是封閉空間，所以……」，是以推斷作為理由，譯文寫成「如果是」的假設條件\", \"fix\": \"停下。我們尚未確認作戰區域的危險程度。那之中似乎是封閉的空間，所以……\"}, {\"n\": 56, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「看來你會變成帥氣的懷錶」的推測，譯文寫成「但願」，變成說話者的願望\", \"fix\": \"嗚嗚……不過汝看來至少會變成一枚精緻的懷錶……\"}, {\"n\": 109, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「본인」是唐吉訶德的自稱，意思是「我也……！」，譯文寫成指對方的「汝」，人稱顛倒\", \"fix\": \"吾也……！\"}]",
+ "ttft_ms": 22243,
+ "type": "result",
+ "duration_ms": 25083,
+ "uuid": "c0bd09e2-41fd-4aa9-8531-62465bd310f4",
+ "ttft_stream_ms": 1445,
+ "time_to_request_ms": 35,
+ "first_content_frame_ms": 1445,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

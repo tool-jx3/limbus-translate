@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 17250,
+ "stop_reason": "end_turn",
+ "session_id": "bf6bf875-0869-40c6-8ac5-52202e185b3a",
+ "total_cost_usd": 0.130387,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 18012,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2004,
+  "output_tokens_details": {
+   "thinking_tokens": 1646
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 18012
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2004,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 18012,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 18012,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2004,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 18012,
+   "webSearchRequests": 0,
+   "costUSD": 0.130387,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1646,
+   "cacheCreationEphemeral5mInputTokens": 18012,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 59, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「아니 되어요」是「不行、萬萬不可」，寶釵在懇求別讓父母知道，譯文「不是的」變成否認對方的話\", \"fix\": \"……不、不行呀。元春姊姊。要是消息傳入我雙親的耳中……\"}, {\"n\": 94, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「비틀거리면서」是身體踉蹌、站不穩，譯文寫成手在顫抖\", \"fix\": \"格里高爾腳步踉蹌，像是慣性一樣地在口袋裡摸索著香菸，但很快就停下了。\"}, {\"n\": 142, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「통제」是控制、掌控，指從未脫離那個人的掌控，譯文寫成「計畫」\", \"fix\": \"不論是噩夢、還是道路……我從來沒有從那個人的掌控中逃脫成功過。 \"}]",
+ "ttft_ms": 15129,
+ "type": "result",
+ "duration_ms": 17286,
+ "uuid": "d177e521-e7b8-4b3a-98a1-d5fc94d8115f",
+ "ttft_stream_ms": 1217,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1217,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

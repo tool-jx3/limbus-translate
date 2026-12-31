@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26402,
+ "stop_reason": "end_turn",
+ "session_id": "82fb1a7a-a66f-4cb7-8c25-138149794922",
+ "total_cost_usd": 0.183522,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23075,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3395,
+  "output_tokens_details": {
+   "thinking_tokens": 2588
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23075
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3395,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23075,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23075,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3395,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23075,
+   "webSearchRequests": 0,
+   "costUSD": 0.183522,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2588,
+   "cacheCreationEphemeral5mInputTokens": 23075,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 16, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「너도 믿고 있고」是說以實瑪利自己也相信這個傳說，譯文寫成要希斯克利夫相信以實瑪利\", \"fix\": \"所以……現在妳打算讓我相信這個？而且妳自己也信。啊？\"}, {\"n\": 94, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「손을 까닥이며」是勾手示意敵人上前的挑釁動作，譯文「擺擺手」成了揮手拒絕或否定的動作\", \"fix\": \"那孩子勾勾手嘲弄道：\"}, {\"n\": 121, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是反面推論「若不是為了尋寶，你就不會在這裡殺死數十位血魔」，譯文漏掉「若非如此」的條件，變成單純確認對方殺了血魔\", \"fix\": \"若非如此，你……也不會在此殺死數十位血魔了。沒錯吧？\"}, {\"n\": 136, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「작은 가문, 세가들부터」是說從小家族與世家開始逐一被趕走，譯文把「세가」誤作「勢力的成員」，還寫成「上至」的範圍關係\", \"fix\": \"從較小的家族、世家開始，一個一個從位子上被趕下來……\"}, {\"n\": 144, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是反問「難道妳就不會像她一樣利用我們嗎」，屬於對未來的懷疑，譯文寫成賈惜春已經利用了他們的陳述\", \"fix\": \"但是，我該怎麼相信妳。妳難道就不會和她一樣，利用我們嗎。\"}, {\"n\": 146, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是早已掌握史家父母的所在位置，因無參與跡象而放著沒動他們，譯文把「위치」誤作「住宅區」，又把「가만히 둔」寫成抓到後釋放的「放了他們」\", \"fix\": \"其實我早就放出了黑獸，摸清了他們的所在位置。不過，沒有證據表明你的父母參與叛亂，所以我就沒有動他們。\"}]",
+ "ttft_ms": 21009,
+ "type": "result",
+ "duration_ms": 26439,
+ "uuid": "4000e65a-bd78-4f79-93f2-f01c5cee67f2",
+ "ttft_stream_ms": 1180,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1180,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

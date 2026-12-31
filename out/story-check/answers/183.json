@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29535,
+ "stop_reason": "end_turn",
+ "session_id": "c875189e-504d-4b70-bdf6-48b2d7547d86",
+ "total_cost_usd": 0.192502,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24147,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3576,
+  "output_tokens_details": {
+   "thinking_tokens": 2805
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24147
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3576,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24147,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24147,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3576,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24147,
+   "webSearchRequests": 0,
+   "costUSD": 0.192502,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2805,
+   "cacheCreationEphemeral5mInputTokens": 24147,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 29, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是附和鴻璐的推測「也有可能是那樣」，譯文寫成「說不定有用」，變成在評論某物有沒有用處\", \"fix\": \"說不定真是那樣……！\"}, {\"n\": 52, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是問偵探們是否已經把都市所有的巢都走過一遍才來的，譯文寫成接下來打算要去巡視\", \"fix\": \"難道偵探大人已經把都市所有的巢都巡視過一遍了？從A公司到Z公司的巢為止？\"}, {\"n\": 65, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是觀眾席空了一半左右，譯文寫成大半都空了\", \"fix\": \"許多觀眾逃之夭夭不見蹤影，觀眾席上約半數的位子都空了下來。\"}, {\"n\": 68, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是同一批人雖然還有一口氣，卻緊抱著自己帶來的物品逐漸死去，譯文拆成「尚存生機的人」與「漸漸斷氣的人」兩批\", \"fix\": \"還能看到一些人雖然尚存一息，卻緊緊抱著自己帶來的物品漸漸斷氣。\"}, {\"n\": 73, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是連同能除掉說謊者的寶物也一併帶來了，譯文寫成把說謊之人的寶物給葬送了，修飾與受詞關係顛倒\", \"fix\": \"不僅帶來了不老不死的線索，還帶來了能葬送說謊之人的寶物，這便是我的答案！\"}, {\"n\": 142, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是在幫派時期曾和拇指有過幾次牽扯，所以了解他們，譯文寫成只是聽說過\", \"fix\": \"嘁，我以前在幫派裡生活的時候也和拇指有過幾次牽扯，所以很清楚。而且中指那次是因為我真的不知道。還有就是那傢伙，大概是……\"}]",
+ "ttft_ms": 24344,
+ "type": "result",
+ "duration_ms": 29583,
+ "uuid": "c1beac42-15d8-4e35-a1c9-000997eea813",
+ "ttft_stream_ms": 1415,
+ "time_to_request_ms": 47,
+ "first_content_frame_ms": 1415,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

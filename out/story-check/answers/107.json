@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27092,
+ "stop_reason": "end_turn",
+ "session_id": "664a7559-ca2e-448b-ac2f-c44a04d71eaa",
+ "total_cost_usd": 0.36399200000000004,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 60469,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3070,
+  "output_tokens_details": {
+   "thinking_tokens": 2541
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 60469
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3070,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 60469,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 60469,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3070,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 60469,
+   "webSearchRequests": 0,
+   "costUSD": 0.36399200000000004,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2541,
+   "cacheCreationEphemeral5mInputTokens": 60469,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 32, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是先前隔著車窗只能隱約看見的煙，如今已濃濃籠罩整個小鎮；譯文把「隱約」改成修飾現在的景象，寫成此刻從車窗隱約看到小鎮被濃煙籠罩，失去前後對比\", \"fix\": \"先前從車窗向外望去只能隱約看到的煙，已經將整個小鎮濃濃籠罩。\"}, {\"n\": 89, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「어」是對「妳女兒？」的肯定回答（嗯、對），譯文「哦」是聽到消息時的應聲，沒有承認是女兒的意思\", \"fix\": \"……嗯。\"}, {\"n\": 97, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「합」是兵刃交鋒的回合，後文也接著說越是交鋒碰撞；譯文「發」成了子彈射擊的發數\", \"fix\": \"一合。兩合。三合。\"}, {\"n\": 141, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說希斯克利夫可能又想起了那時的事；譯文漏掉「想起」，還多出「上次在這裡」，誤指上次的事發生在這棟初次到訪的大樓\", \"fix\": \"不管是因為鴻璐的話……還是因為又想起了那時的事，希斯克利夫咬了咬牙。\"}]",
+ "ttft_ms": 23031,
+ "type": "result",
+ "duration_ms": 27126,
+ "uuid": "669260e2-0105-45e3-8e74-4434ee7c0004",
+ "ttft_stream_ms": 1272,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1272,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

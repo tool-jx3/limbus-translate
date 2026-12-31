@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 32173,
+ "stop_reason": "end_turn",
+ "session_id": "399e5a27-6527-4316-ba54-d1613f07539b",
+ "total_cost_usd": 0.20989699999999997,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25814,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4029,
+  "output_tokens_details": {
+   "thinking_tokens": 3127
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25814
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4029,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25814,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25814,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4029,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25814,
+   "webSearchRequests": 0,
+   "costUSD": 0.20989699999999997,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3127,
+   "cacheCreationEphemeral5mInputTokens": 25814,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 27, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「저자」是單數，指正在猛喝的羅佳一人，譯文寫成複數的「那些傢伙」\", \"fix\": \"並非如此，經理。那傢伙只是嘴饞而已。\"}, {\"n\": 33, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「입력기」是輸入器，把味覺輸入給配戴者，譯文寫成相反的「輸出器」\", \"fix\": \"哼，話說數年前，我曾出於興趣做了台味覺輸入器。\"}, {\"n\": 34, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「입력기」是輸入器，譯文寫成相反的「輸出器」\", \"fix\": \"味覺輸入器？\"}, {\"n\": 39, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 說把做好的東西丟進雜物箱的是「我的舊友們」，譯文寫成「我與舊友們」，把李箱自己也算了進去\", \"fix\": \"畢竟展示技術本身總是如此令人愉快。我的舊友們在朗術會結束後，也會將自己製造的東西隨手丟到雜物箱之中。\"}, {\"n\": 42, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是霍恩海姆敘述自己當時真的吐了（구토를 하고 말았지），譯文寫成「會讓人吐出來」的一般推論\", \"fix\": \"當時每次呼吸都會嘗到巴斯克起司蛋糕的味道。雖然是很迷人的甜點，但味覺不斷地傳輸，最終我還是吐了出來。\"}, {\"n\": 50, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「터벅터벅」是疲憊無力、拖著腳步慢慢走的樣子，下一句也說她看起來很累，譯文卻寫成「快步走來」\", \"fix\": \"隨著熟悉的綠燈與警報響起，直到剛才仍靠在牆邊一言不發、雙手抱胸的浮士德拖著沉重的步伐走來。\"}, {\"n\": 109, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說聚集的是「不尋常的（통상적이지 않은）」新友人，呼應前文「通常之物不適合我」，譯文漏掉了這個修飾\", \"fix\": \"十分符合「新九人會」這個名字，這裡聚集著和我剛領悟之嗜好相符的……不平凡的新友人們。\"}]",
+ "ttft_ms": 26063,
+ "type": "result",
+ "duration_ms": 32211,
+ "uuid": "754bf1c6-e9c1-47a9-9eb4-3699be78332a",
+ "ttft_stream_ms": 1466,
+ "time_to_request_ms": 38,
+ "first_content_frame_ms": 1466,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

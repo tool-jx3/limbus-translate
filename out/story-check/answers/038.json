@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 33583,
+ "stop_reason": "end_turn",
+ "session_id": "43e6eed1-c1ae-4c92-aaed-94518c0c9b5e",
+ "total_cost_usd": 0.310227,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 46436,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3890,
+  "output_tokens_details": {
+   "thinking_tokens": 2691
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 46436
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3890,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 46436,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 46436,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3890,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 46436,
+   "webSearchRequests": 0,
+   "costUSD": 0.310227,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2691,
+   "cacheCreationEphemeral5mInputTokens": 46436,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 23, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「다양한 만큼」是說正因為強化方法多樣，所以會依形態產生排斥或痛苦，譯文寫成「即使……也」的讓步關係\", \"fix\": \"不一定如此。正因為強化身體的方法有很多，所以會根據形態的不同產生各種排斥感和痛苦。\"}, {\"n\": 35, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「척추」是脊椎，譯文寫成脊髓\", \"fix\": \"5秒內大量出血。12cm以上的脊椎損傷。命中心臟動脈。破壞頭蓋骨。\"}, {\"n\": 37, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是說避免不必要的痛苦固然是一個理由，但真正原因不是怕大腦殘留會復活嗎，譯文把「고통도 고통이지만」直譯成「痛苦也是痛苦」，也漏掉詢問這麼做的原因\", \"fix\": \"不必要的痛苦固然是一回事，但其實是因為大腦要是不上不下地殘留下來，就會起死回生，很麻煩，才這麼做的吧？\"}, {\"n\": 62, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「대학원의 부름을 받다」是被研究所延攬，且是「不得已」，譯文誤成接到研究所打來的電話，並漏掉「어쩔 수 없이」\", \"fix\": \"我覺得那種說法，還不錯。很符合我四歲時的價值觀和思考方式。雖然我十一歲的時候寫的一篇有關原子的論文獲了獎，不得已只好接受研究所的延攬……\"}, {\"n\": 83, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「서운해할 만했어」是說惜春會感到難過、失望是情有可原，譯文寫成讓她孤單是無可奈何的事\", \"fix\": \"但是……這次的事……也難怪小惜春會覺得難過。\"}, {\"n\": 85, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「민망해질 뻔했다」是差點跟著尷尬起來，譯文寫成心情已經跟著變糟\", \"fix\": \"就是說啊，光只是在旁邊看著，連我都差點跟著尷尬了起來。\"}, {\"n\": 91, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是說那數十名家主候選人之中就算有誰死在路邊，也沒人會眨一下眼，譯文把死者寫成「小角色」，沒有表達出死的是候選人\", \"fix\": \"光是家主候選人就有幾十人，但就算他們之中有誰死在路邊，也沒人會眨一下眼吧。\"}, {\"n\": 125, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「확 구겨진」是表情一下子猛然皺起，譯文寫成「開始逐漸扭曲」，變化的速度相反\", \"fix\": \"怎麼回事……？感覺她的表情瞬間亮了一下，接著又猛然皺成一團……\"}, {\"n\": 128, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「아니, 아니요」是以實瑪利否定羅佳所說的難吃，譯文「不會吧」變成不敢置信的語氣\", \"fix\": \"不，不是的……\"}]",
+ "ttft_ms": 24199,
+ "type": "result",
+ "duration_ms": 33639,
+ "uuid": "3115eed4-5796-4ba4-81cf-3491cc343699",
+ "ttft_stream_ms": 1291,
+ "time_to_request_ms": 56,
+ "first_content_frame_ms": 1291,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

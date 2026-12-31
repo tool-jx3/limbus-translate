@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25491,
+ "stop_reason": "end_turn",
+ "session_id": "c3d9673b-9d9c-4b84-be4d-e83f80a41d06",
+ "total_cost_usd": 0.149907,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 18828,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2776,
+  "output_tokens_details": {
+   "thinking_tokens": 2178
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 18828
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2776,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 18828,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 18828,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2776,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 18828,
+   "webSearchRequests": 0,
+   "costUSD": 0.149907,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2178,
+   "cacheCreationEphemeral5mInputTokens": 18828,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 5, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「어버이」是親代，指身為父親的卡塞蒂自己，譯文寫成泛指親戚的「親族」，負責的人變得不明\", \"fix\": \"子嗣的醜態應由他的父親負責……\"}, {\"n\": 59, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是「因為曾說過遊樂園必須永遠是快樂的地方」，說的是場所該有的樣子，譯文寫成容不下不開心的人，也漏了「曾說過」的轉述與原因\", \"fix\": \"因為曾經說過，遊樂園必須永遠是個快樂的地方……\"}, {\"n\": 60, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是不斷重複「我們還是我們自己、還幸福時」的起始與終結，譯文漏了「我們還是我們」，並多出 KR 沒有的「註定」\", \"fix\": \"我們無休止地重複著……我們還是我們的時候，那幸福的起點與終點。\"}, {\"n\": 68, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 承接上句的「這些傢伙」，說的是那些獵人被仇恨吞沒，譯文把主詞擴大成全體人類\", \"fix\": \"他們被仇恨吞沒，不再追求更好的幸福。\"}, {\"n\": 115, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「손짓」是手部動作，指她在地圖上不停畫圈的手，譯文寫成揮舉手臂的「振臂」\", \"fix\": \"輕佻的笑聲，強迫性的手部動作。\"}]",
+ "ttft_ms": 20930,
+ "type": "result",
+ "duration_ms": 25540,
+ "uuid": "77c8e9c9-a81b-440f-96f4-54e67649a585",
+ "ttft_stream_ms": 1562,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 1562,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21128,
+ "stop_reason": "end_turn",
+ "session_id": "984e9cb2-05c7-45b9-92df-31c25b96a16f",
+ "total_cost_usd": 0.16289700000000001,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22114,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2604,
+  "output_tokens_details": {
+   "thinking_tokens": 2009
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22114
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2604,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22114,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22114,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2604,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22114,
+   "webSearchRequests": 0,
+   "costUSD": 0.16289700000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2009,
+   "cacheCreationEphemeral5mInputTokens": 22114,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 15, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說透過氣氛與至今的經驗反射性地察覺危險，譯文只說作出反射動作，漏掉了「察覺危險」這個重點\", \"fix\": \"雖說是憑直覺……但其實是透過周遭的空氣和一直以來的經驗，反射性地察覺到了危險啊。\"}, {\"n\": 27, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「지어진 만큼」是說正因為建於黃金時代，所以當時的宏偉完整保留至今，譯文寫成「即使」，把因果變成了讓步\", \"fix\": \"這座燈塔也被譽為守護伊比利亞的巨人。正因建造於黃金時代，當時的宏偉仍原原本本地保留至今。\"}, {\"n\": 83, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是斯卡蒂如跳舞般揮劍且腳步踉蹌（비틀거리는），譯文漏掉了踉蹌的樣子\", \"fix\": \"像跳舞一樣，揮舞刀刃、步履踉蹌的斯卡蒂。\"}, {\"n\": 111, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是感覺到能解析斯卡蒂這個存在的「記憶與情感的表象」，譯文只寫記憶，漏掉情感，且把斯卡蒂的名字漏字成「卡蒂」\", \"fix\": \"<我沒有看到斯卡蒂以外的一切。只是感覺到了……能夠解析斯卡蒂這個存在的記憶與情感的表象。>\"}]",
+ "ttft_ms": 17319,
+ "type": "result",
+ "duration_ms": 21170,
+ "uuid": "acb940e6-50bd-4347-a389-5e6940567e08",
+ "ttft_stream_ms": 1238,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1238,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

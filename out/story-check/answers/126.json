@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 18166,
+ "stop_reason": "end_turn",
+ "session_id": "1b5d3aa9-f918-406a-8a2b-ba2e9ae2a93f",
+ "total_cost_usd": 0.159967,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23388,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2139,
+  "output_tokens_details": {
+   "thinking_tokens": 1647
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23388
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2139,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23388,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23388,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2139,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23388,
+   "webSearchRequests": 0,
+   "costUSD": 0.159967,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1647,
+   "cacheCreationEphemeral5mInputTokens": 23388,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 6, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「될 수도 있겠죠」是說有可能淪為有名無實的家主，譯文寫成必然的結果\", \"fix\": \"在H公司，如果董事會一致通過倒閣，家主的部分權限會遭到限制。也有可能成為有名無實的家主。\"}, {\"n\": 19, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「떡하니 계시는데」是說惜春本人明明就在現場，譯文誤成她莊重地做了準備\", \"fix\": \"唐吉訶德小姐果然也這麼想吧？惜春小姐明明就好端端地在這裡，他們卻連話都不好好聽她說……\"}, {\"n\": 111, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「피나 흘리고 있을 거고」是說她現在大概正在路邊流血，譯文寫成已經橫死，程度過重\", \"fix\": \"哼……那個一心想當家主的小姑娘，現在可能連仙人們都還沒見到，正倒在路邊流血呢。\"}, {\"n\": 118, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「명분」是指行動的正當理由，譯文寫成「自報家門」，變成拒絕透露身分\", \"fix\": \"……哈。為什麼我們要向你們交代什麼名分啊？\"}]",
+ "ttft_ms": 15162,
+ "type": "result",
+ "duration_ms": 18212,
+ "uuid": "6d53a181-f07f-4933-baf0-3b3a9d679e3f",
+ "ttft_stream_ms": 1593,
+ "time_to_request_ms": 46,
+ "first_content_frame_ms": 1593,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30772,
+ "stop_reason": "end_turn",
+ "session_id": "19773e42-15e0-402a-b66a-d1250687b006",
+ "total_cost_usd": 0.189052,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22637,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3781,
+  "output_tokens_details": {
+   "thinking_tokens": 2932
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22637
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3781,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22637,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22637,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3781,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22637,
+   "webSearchRequests": 0,
+   "costUSD": 0.189052,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2932,
+   "cacheCreationEphemeral5mInputTokens": 22637,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 5, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是承接上句「在哪能見到」，說要遇到聖愚並不難，譯文寫成這個問題不難回答\", \"fix\": \"嘛……要遇到他們也不是什麼難事，恐怕是……\"}, {\"n\": 55, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說鴻璐看著我們時也有所感受，指一路以來的見聞，譯文多了「最初」，把時間限定在剛見面時\", \"fix\": \"當鴻璐先生望著我們之時，不也曾有所觸動嗎？\"}, {\"n\": 57, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「與那個笑容不同，冰之城既寂寞又冰冷」的對比，譯文寫成把笑容隱藏於表面之下\", \"fix\": \"寂寞。悔恨。期盼。與那個笑容截然不同，冰所構築成的城堡既寂寞又冰冷……\"}, {\"n\": 84, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「以為是終點而踏上的最後一個地點」，譯文漏掉「以為」，寫成真的踏上終點，還多了原文沒有的「因為」\", \"fix\": \"<曾以為是盡頭而踏上的終點……>\"}, {\"n\": 105, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「너뿐」是單數，指能拯救自己的只有鴻璐自己，譯文寫成複數的「你們」\", \"fix\": \"<但最終能拯救自己的……只有你自己。>\"}, {\"n\": 113, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 承接前句，說鴻璐眼中的世界會是比什麼都清澈的玉色，譯文寫成和人相比的「比任何人都純粹的玉」，變成在形容鴻璐本人\", \"fix\": \"<那世界會是比任何事物都還要更清澈的翡翠色吧。>\"}, {\"n\": 144, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是假設希斯克利夫沒離開的話，凱瑟琳肯定也會厭倦他的推測，譯文寫成她早已厭倦的既定事實\", \"fix\": \"即使你不這麼做……凱瑟琳也會先離開你的。因為她肯定會厭倦你！\"}]",
+ "ttft_ms": 25050,
+ "type": "result",
+ "duration_ms": 30810,
+ "uuid": "6195ea16-49e6-4fcf-97fb-1c84a4a9c754",
+ "ttft_stream_ms": 1583,
+ "time_to_request_ms": 38,
+ "first_content_frame_ms": 1583,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

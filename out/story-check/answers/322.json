@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25796,
+ "stop_reason": "end_turn",
+ "session_id": "81206103-5619-4484-9a60-6bb611933469",
+ "total_cost_usd": 0.172267,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22000,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3101,
+  "output_tokens_details": {
+   "thinking_tokens": 2426
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22000
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3101,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22000,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22000,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3101,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22000,
+   "webSearchRequests": 0,
+   "costUSD": 0.172267,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2426,
+   "cacheCreationEphemeral5mInputTokens": 22000,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 39, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「相信不確定性的、列車裡的浮士德」，譯文把「不確定性」變成列車的修飾語，讀成相信「具有不確定性的列車」上的浮士德\", \"fix\": \"就像列車上那位相信不確定性的浮士德一樣，同樣的信念在我心中燃起。\"}, {\"n\": 91, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「終於能把這片該死的土地全部燒掉」，表示可以做到，譯文寫成已經燒完，且「빌어먹을」是咒罵語「該死的」，不是「不祥」\", \"fix\": \"終於……能將這片該死的土地燒得一乾二淨了。\"}, {\"n\": 95, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 是討伐隊遠征總共一百三十一次，譯文寫成序數「第131次」\", \"fix\": \"131次討伐隊遠征。\"}, {\"n\": 97, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 的血袋數是三千四百四十四（3444），譯文寫成3449\", \"fix\": \"671名家人死亡、3444名血袋遭到焚燒。\"}, {\"n\": 104, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「夢的終點」，指夢到了尾聲，下一句還說留有幾分鐘，譯文寫成夢已經結束\", \"fix\": \"……夢的尾聲。\"}, {\"n\": 145, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「必定能增加家人」是所需空間的條件之一，與不易被發現並列，譯文寫成「必須擴大家族勢力」這項獨立的義務\", \"fix\": \"必定能讓家族壯大……同時又不會輕易被追蹤者發現，不受外界勢力影響的安全空間。\"}]",
+ "ttft_ms": 21551,
+ "type": "result",
+ "duration_ms": 25839,
+ "uuid": "a68995de-dd5a-4641-bd17-4e901ba9b11a",
+ "ttft_stream_ms": 1140,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1140,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

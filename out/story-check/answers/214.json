@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29187,
+ "stop_reason": "end_turn",
+ "session_id": "d20c2efc-e24d-4522-98eb-047fc42e2e49",
+ "total_cost_usd": 0.185522,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22199,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3714,
+  "output_tokens_details": {
+   "thinking_tokens": 3116
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22199
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3714,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22199,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22199,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3714,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22199,
+   "webSearchRequests": 0,
+   "costUSD": 0.185522,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3116,
+   "cacheCreationEphemeral5mInputTokens": 22199,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 35, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是敵意與善意都感覺不到，譯文寫成分辨不出是敵意還是善意\", \"fix\": \"那聲音無比平靜，既感覺不到敵意，也感覺不到善意。\"}, {\"n\": 38, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「감지조차 못한 눈」是連闔上都來不及的眼睛（감다），譯文誤作「感知」，寫成沒意識到死亡臨近的眼神\", \"fix\": \"那連闔上都來不及的雙眼以及從切斷的脖子上滴落的血液。\"}, {\"n\": 73, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「당신」是單數，只對突然現身的賈丘一人說，譯文寫成「你們」\", \"fix\": \"等、等等……你、你。像這樣突然冒出……\"}, {\"n\": 124, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「이미 늦은 날」是指去晚了、沒搶到公開委託的日子，譯文誤作天色已晚的時候\", \"fix\": \"在能接取到公開委託的那一天工作，在去晚了沒搶到的那一天喝酒。\"}, {\"n\": 131, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「운을 띄웠고」是朋友先起了話頭，且這與孩子一口咬餌同為委託上門的原因，譯文誤作朋友得到委託全靠運氣\", \"fix\": \"當然，這孩子的朋友先提起了這件事，而這孩子也一口咬住了那個餌，這也是原因之一……\"}]",
+ "ttft_ms": 24906,
+ "type": "result",
+ "duration_ms": 29220,
+ "uuid": "b988cdbf-3dc0-4c33-928c-e143f04b0539",
+ "ttft_stream_ms": 1330,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1330,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

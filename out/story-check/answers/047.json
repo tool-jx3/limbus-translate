@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 23379,
+ "stop_reason": "end_turn",
+ "session_id": "688c825c-ee6a-49b3-b9d4-cdc2732ab0a6",
+ "total_cost_usd": 0.16065200000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21089,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2748,
+  "output_tokens_details": {
+   "thinking_tokens": 2048
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21089
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2748,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21089,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21089,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2748,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21089,
+   "webSearchRequests": 0,
+   "costUSD": 0.16065200000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2048,
+   "cacheCreationEphemeral5mInputTokens": 21089,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 53, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 承接上句，說的是戰爭因人類不知滿足而如常理般到來，譯文寫成「他們的到來」，把主詞從戰爭換成了人或星雲\", \"fix\": \"人類無論何時都不會懂得什麼叫滿足。所以戰爭的到來自然也是順理成章。\"}, {\"n\": 75, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是回顧並說明「沒錯，就這樣，拉．曼查領……」，譯文寫成「是嗎，這樣的話」，變成聽到消息後的反問與假設\", \"fix\": \"沒錯，就這樣……拉．曼查領……\"}, {\"n\": 76, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是過去式，指拉．曼查領已經重新開門，譯文寫成「就能再一次打開」，變成尚未發生的可能\", \"fix\": \"再一次……打開了大門……\"}, {\"n\": 77, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是詢問這裡究竟發生了什麼事，譯文句尾加「嗎」，變成詢問有沒有發生事情\", \"fix\": \"這裡發生了什麼。\"}, {\"n\": 109, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 說在這種不明之處入睡的情況很少見，譯文寫成以前從來沒有過\", \"fix\": \"雖然是這樣沒錯，但以前很少在這種來歷不明的地方睡覺……\"}, {\"n\": 144, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是用敬語向經理邀功，說告知天花板可以躲藏的人是自己，請經理記住；譯文寫成「告訴你」「給我記住了」，變成對良秀喊話\", \"fix\": \"告訴她可以在天花板躲著觀察的，是我奧提斯！請您記住這一點，經理！\"}]",
+ "ttft_ms": 18882,
+ "type": "result",
+ "duration_ms": 23405,
+ "uuid": "6cc68015-31f5-4f30-bbe4-74d567081ab8",
+ "ttft_stream_ms": 1281,
+ "time_to_request_ms": 26,
+ "first_content_frame_ms": 1282,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

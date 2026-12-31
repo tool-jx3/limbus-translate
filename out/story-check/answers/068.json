@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21206,
+ "stop_reason": "end_turn",
+ "session_id": "bfa77066-c740-49c0-b9e2-aa9f974eba1d",
+ "total_cost_usd": 0.152072,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20961,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2351,
+  "output_tokens_details": {
+   "thinking_tokens": 1884
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20961
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2351,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20961,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20961,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2351,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20961,
+   "webSearchRequests": 0,
+   "costUSD": 0.152072,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1884,
+   "cacheCreationEphemeral5mInputTokens": 20961,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 7, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「也不是完全沒有過」，表示偶爾發生；譯文「不是很罕見」變成相當常見，程度不符\", \"fix\": \"倒也不是完全沒有過的事情。\"}, {\"n\": 71, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「가까이」是「靠近」，是後面「別靠近我」沒說完的前半；譯文「不對」成了否定對方說法的意思\", \"fix\": \"別靠……\"}, {\"n\": 95, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「할 수 있어」是說自己做得到，表示能力，並與下一句「但那個能變回來嗎」相對；譯文「那就做」只剩下意願\", \"fix\": \"如果你要我們拚上性命，揍到他清醒為止……我們做得到。\"}, {\"n\": 99, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「那不是像扭曲或E.G.O那樣新顯現的力量」，否定的是「新顯現的力量」；譯文卻肯定它是新發現的力量，意思相反，也把「顯現」誤作「發現」\", \"fix\": \"那不是像扭曲或是E.G.O那樣……新顯現的力量。\"}]",
+ "ttft_ms": 18009,
+ "type": "result",
+ "duration_ms": 21240,
+ "uuid": "ca54a42e-b8d1-46be-97d7-aee012defe54",
+ "ttft_stream_ms": 1609,
+ "time_to_request_ms": 33,
+ "first_content_frame_ms": 1609,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

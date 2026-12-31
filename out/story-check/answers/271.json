@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 36935,
+ "stop_reason": "end_turn",
+ "session_id": "350291d7-2410-4566-a914-4ee4276c3ae0",
+ "total_cost_usd": 0.241417,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 31550,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4171,
+  "output_tokens_details": {
+   "thinking_tokens": 3019
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 31550
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4171,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 31550,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 31550,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4171,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 31550,
+   "webSearchRequests": 0,
+   "costUSD": 0.241417,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3019,
+   "cacheCreationEphemeral5mInputTokens": 31550,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 29, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是確認對方「暫時不會離開」（但丁自己決定留下），譯文寫成「無法出發」，把意願變成沒有能力\", \"fix\": \"是這樣啊。不管怎樣，暫時是不會離開了呢。\"}, {\"n\": 41, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是孩子本能察覺到的內容，即「這個人是喜歡還是討厭自己」，譯文用「無論……還是……」寫成不論喜惡的讓步條件，與前句斷開\", \"fix\": \"這個人是喜愛自己，還是厭惡自己。\"}, {\"n\": 42, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 同樣是孩子察覺到的內容，即「對方想傷害還是想照顧自己」，譯文用「又無論」寫成讓步條件\", \"fix\": \"是想傷害自己，還是想照顧自己。\"}, {\"n\": 43, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只是陳述「父輩們養育了我」，譯文多了「依然」，變成不論喜惡或傷害與否仍養育了我的轉折\", \"fix\": \"父輩們養育了我。\"}, {\"n\": 91, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是瓦倫奇娜曾自信地說「已經把她揍到聽話為止」，是做過的事，譯文寫成「只要揍到聽話就好」的方法或主張\", \"fix\": \"妳之前不是很驕傲地說，已經把她揍到乖乖聽話為止了嗎？瓦倫奇娜。\"}, {\"n\": 111, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「규모 있는」是指銀行頗具規模，譯文寫成「還算有名」\", \"fix\": \"只知道他在一家頗具規模的銀行工作，除此之外一無所知。也沒有必要知道。\"}, {\"n\": 127, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「애정」在此是父輩對孩子的疼愛，中文「愛情」通常指男女之情，會讓人誤解兩人的關係\", \"fix\": \"那劍柄，是唯有那傢伙才能留下的純粹的愛。\"}, {\"n\": 130, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是讀到後面的書頁就想把書闔上（不讀後段），譯文寫成「途中好幾次想要闔上」，多了次數，也少了「後面的部分」\", \"fix\": \"儘管一到後面的書頁就想要闔上書本，對朗讀這件事卻未曾顯露一絲厭煩的聲音。\"}, {\"n\": 140, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「정작 꿰뚫고 나오진 못해」是說螺旋終究無法貫穿身體、從另一側穿出，「정작」是「實際上卻」，譯文誤作「無法刺穿關鍵處」\", \"fix\": \"不過即使繼續深入，卻終究無法貫穿而出。\\\\n越是靠近盡頭，螺旋的速度就會越緩慢……終究無法觸及另一側。\"}]",
+ "ttft_ms": 28587,
+ "type": "result",
+ "duration_ms": 36970,
+ "uuid": "b8794313-3994-4030-beda-ce5b7fd8155d",
+ "ttft_stream_ms": 1517,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1517,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 42021,
+ "stop_reason": "end_turn",
+ "session_id": "f5221a2b-3d63-4f8f-842e-14f143411e1c",
+ "total_cost_usd": 0.22469199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23693,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 5299,
+  "output_tokens_details": {
+   "thinking_tokens": 3895
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23693
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5299,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23693,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23693,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 5299,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23693,
+   "webSearchRequests": 0,
+   "costUSD": 0.22469199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3895,
+   "cacheCreationEphemeral5mInputTokens": 23693,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 19, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是後悔沒有一起去抓「那個會用什麼神秘的傢伙」，譯文把要抓的對象寫成「神備」這個東西，漏掉了使用者\", \"fix\": \"哈啊……媽的。早知道會這樣，當初去抓那個會用啥神秘還是啥鬼東西的傢伙時，我也該跟著去！\"}, {\"n\": 25, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是仙人說主公那邊由他去講，叫我們接下任務；譯文寫成他替我們說好話，好讓我們有任務可接\", \"fix\": \"他說主公那邊他會好好去說，叫我們接下任務。\"}, {\"n\": 26, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是反問「這本來不就是和卯共同執行的任務嗎」，譯文寫成「不是和卯共同執行吧」，肯定與否定相反\", \"fix\": \"……這次的任務本來不就是和卯共同執行的嗎？到底有什麼問題？\"}, {\"n\": 28, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「싸움판을 걷어차다」是自己把打架的機會往外推，譯文寫成破壞戰場\", \"fix\": \"妳就沒想過是你們自己把打架的機會給踢掉的嗎？\"}, {\"n\": 45, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是看了竹簡後發現「並不是送我們去（好地方）嘛」，譯文寫成期待會被送去好地方，意思相反\", \"fix\": \"……這不是沒把我們送去好地方嗎？\"}, {\"n\": 70, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說放棄了後巷深宵留下來，至少該有這種程度的飼料（獵物）才行，譯文寫成「這時候肯定要參加」\", \"fix\": \"對啊……嘖……我都放棄了後巷深宵，留在大觀園內，至少也該有這麼多飼料才行啊！\"}, {\"n\": 71, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是對敵人說自己身為筆頭一直把架讓給手下的雞們，憋得快死了；譯文把手下當成眼前的對象，還把「快憋死了」寫成叫對方去死\", \"fix\": \"就因為我好歹也是筆頭，得一直讓著底下那群小雞崽子……差點沒把我憋死啊，你們這群混帳！\"}, {\"n\": 100, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是因為一直沒有傷得半死不活回來的傢伙，藥房的丸藥才會過剩；譯文寫成正好有些受傷的傢伙，有無相反且因果消失\", \"fix\": \"平常都沒有傷得不上不下回來的傢伙，藥房裡的丸藥都多到用不完了。嘛……也算是剛好吧……\"}, {\"n\": 107, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是懷疑那些傳聞究竟是不是好的方面，譯文寫成想知道是什麼故事，少了對好壞的懷疑\", \"fix\": \"<真的會是好的故事嗎……>\"}, {\"n\": 114, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「헤집어 놓다」是把 U 公司某處攪得一團亂，譯文寫成自己忙得團團轉\", \"fix\": \"「你們這次也應該是漫無目的地亂跑，把U公司的某個地方攪得天翻地覆吧。」\"}, {\"n\": 149, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是要趕快從那位幹勁十足的朋友那裡取得情報，譯文寫成聽他的意見\", \"fix\": \"我們得快點從那位過於熱心的朋友那裡打聽情報才行，對吧？\"}]",
+ "ttft_ms": 31572,
+ "type": "result",
+ "duration_ms": 42058,
+ "uuid": "8f86ee22-e227-4ff8-a2a1-f088d99b29ce",
+ "ttft_stream_ms": 1720,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1720,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

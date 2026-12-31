@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 34907,
+ "stop_reason": "end_turn",
+ "session_id": "28ccff54-2520-4865-9ed1-ddceb4d8e63d",
+ "total_cost_usd": 0.191627,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21200,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4269,
+  "output_tokens_details": {
+   "thinking_tokens": 2668
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21200
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4269,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21200,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21200,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4269,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21200,
+   "webSearchRequests": 0,
+   "costUSD": 0.191627,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2668,
+   "cacheCreationEphemeral5mInputTokens": 21200,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 10, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「過去的大師」（已是前任），譯文漏掉「過去的」，寫成他如今仍是大師\", \"fix\": \"對孩子而言，極度渴望他人認可的時期早已遠去，如今他只不過是徹底瘋狂的昔日大師而已。\"}, {\"n\": 27, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「미끼를 자처해」是自願充當誘餌，譯文寫成自己跳進陷阱\", \"fix\": \"是啊。李箱死了。為了讓我活下去自願當誘餌死了。\"}, {\"n\": 34, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「항상」是總是、必定，譯文的「經常」變成只是頻率高\", \"fix\": \"死總是被賦予價值。\"}, {\"n\": 44, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是問對方「不打算馬上招人嗎」，譯文寫成「不能」立刻請人，把意向變成能力\", \"fix\": \"話說回來，不立刻請人嗎？\"}, {\"n\": 48, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「떠나려 했다」是當時打算離開，尚未成行，譯文寫成已經休假了\", \"fix\": \"所以我本來打算離開。\"}, {\"n\": 52, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「운치」是景致的韻味、情調，譯文寫成「有趣」\", \"fix\": \"談及U公司的大湖時，有人說過S公司的海岸也別有一番韻味。\"}, {\"n\": 56, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「언제나」是始終、總是，譯文的「經常」削弱了程度，也影響下一句「所以終究會想起」的推論\", \"fix\": \"人的一生，總是有他人的存在。\"}, {\"n\": 58, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是不知道會「看到什麼」而觸發回憶，譯文寫成不知道會「想起什麼」，與後半句必定想起死者相矛盾\", \"fix\": \"雖然不知道會看到什麼而想起來，反正一定是想起跟死去的人們有關的記憶吧。\"}, {\"n\": 60, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是「這樣不像你」，譯文把「像」誤寫成「想」，變成不想念你的意思\", \"fix\": \"這樣很不像你。倒不如……\"}, {\"n\": 62, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是從學步時起就決心克制不說這種過時的話，譯文寫成這種說法在學會控制時已經定形\", \"fix\": \"呼……這麼老一派的說法，我從蹣跚學步的時候就決定要克制不說了。想留下我的話，還是說些更能讓人信服的用詞吧。\"}, {\"n\": 70, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是質疑對方為何先想到要放我走，譯文用「被趕走」，讓思考的主體變得像是格里高爾自己\", \"fix\": \"而且，我不理解你為什麼要先從讓我走開始思考啊。應該還有其他的選項才對吧。\"}, {\"n\": 72, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是公司知道我「能夠」擺出兩個選項相逼，所以這招不會再奏效，譯文寫成只是知道我給了兩個選擇\", \"fix\": \"這家公司現在知道了，我是能夠向它們擺出兩個選擇的人。\"}, {\"n\": 95, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「석궁」是十字弓，譯文寫成「穹」，字義是天穹，不是武器\", \"fix\": \"還好有提前將外形變成十字弓啊。\"}, {\"n\": 99, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「가실 겁니까」是問是否真的要前往參加作戰，譯文的「離開」會讓人以為是要離職\", \"fix\": \"……所以，組長真的要去嗎？\"}, {\"n\": 109, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是對已逝的環作假設，說他原本或許真能成為那樣的人，譯文寫成他可能已經變成那樣\", \"fix\": \"也許，那孩子本來真的能成為那樣的人也說不定。\"}]",
+ "ttft_ms": 24035,
+ "type": "result",
+ "duration_ms": 34956,
+ "uuid": "638d8df9-ca08-4f93-901d-46a6c60ffbe8",
+ "ttft_stream_ms": 1541,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 1541,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

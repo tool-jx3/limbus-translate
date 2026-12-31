@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29831,
+ "stop_reason": "end_turn",
+ "session_id": "2634efb5-c7a6-49bc-a42c-e7932097d94c",
+ "total_cost_usd": 0.163467,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20060,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3146,
+  "output_tokens_details": {
+   "thinking_tokens": 2549
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20060
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3146,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20060,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20060,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3146,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20060,
+   "webSearchRequests": 0,
+   "costUSD": 0.163467,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2549,
+   "cacheCreationEphemeral5mInputTokens": 20060,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 24, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「如果有能反駁的話，我早就自己說了」，表示她無話可反駁；ZH 寫成需要反駁時自有辦法，意思相反\", \"fix\": \"如果有能反駁的話……我早就自己說了。\"}, {\"n\": 32, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 說雙方只是深度「稍有不同」（조금），ZH 寫成「高明得多」，程度相反\", \"fix\": \"只是在手段的深淺上，稍有不同罷了……不是嗎。\"}, {\"n\": 36, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「你們想怎麼做就怎麼做」，任由對方行動；ZH 寫成去完成「應盡之事」，變成要對方履行義務\", \"fix\": \"你們想做什麼，就儘管去做吧。\"}, {\"n\": 70, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是賈惜春像在執行下一步計畫般放慢腳步，走到我身旁；ZH 寫成她似乎在思考下一個計畫，才因此放慢腳步\", \"fix\": \"與鴻璐並肩交談的賈惜春像是要進行下一步計畫似的，慢慢放緩了腳步，來到我的身旁。\"}, {\"n\": 120, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的 자만 是自滿、自負，指他自以為能勝過前輩；ZH 的「急功近利」是急於求成，意思不同\", \"fix\": \"我以為能夠用前輩們都意想不到的方法解決，所以太自滿了！\"}]",
+ "ttft_ms": 24836,
+ "type": "result",
+ "duration_ms": 29865,
+ "uuid": "219834a6-56d2-4fe1-ba82-85feb3e774a9",
+ "ttft_stream_ms": 1207,
+ "time_to_request_ms": 33,
+ "first_content_frame_ms": 1207,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 37389,
+ "stop_reason": "end_turn",
+ "session_id": "1cba3fba-e30b-4570-afaf-e0bc2ad02029",
+ "total_cost_usd": 0.214112,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25861,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4228,
+  "output_tokens_details": {
+   "thinking_tokens": 3210
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25861
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4228,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25861,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25861,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4228,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25861,
+   "webSearchRequests": 0,
+   "costUSD": 0.214112,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3210,
+   "cacheCreationEphemeral5mInputTokens": 25861,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 11, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「기간을 어떻게 생각해도」是指不論怎麼估算時間長短，都不該有人存活，譯文寫成不論這段期間發生了什麼事\", \"fix\": \"……沒錯。不論怎麼估算這段時間，這裡就不該有活人生存。\"}, {\"n\": 33, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 此句與下一句相連，意思是她不像是邁爾斯所說的那種無情處決無辜者的審判官，譯文卻肯定她就是那個人\", \"fix\": \"那個人並不是邁爾斯小姐曾說的，無情地處決無辜人士的那種……\"}, {\"n\": 40, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「말을 따르자」是先照審判官的話做、服從她，譯文寫成先聽聽她要說什麼，也接不上下一句對爺爺和村民的擔心\", \"fix\": \"……我來解惑吧。所以先照審判官的話做吧。\"}, {\"n\": 81, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是冬柏在朗術會上展示的東西裡總是蘊含笑意，譯文寫成她臉上難掩喜悅，與前句臉上總有陰影、後句以技術代替笑容矛盾\", \"fix\": \"但她在朗術會上展示出的東西裡，似乎總是蘊含著笑意，看著也令人歡喜。\"}, {\"n\": 104, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是必須先把小提燈帶回收容單元再進行工作，譯文寫成為了把它帶回去而必須進行工作，目的與手段顛倒\", \"fix\": \"吾必須把小提燈再次帶回收容單元，然後進行工作。\"}, {\"n\": 107, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 用「나」並列兩種各自會察覺出逃的情況（確認收容單元空著，或某區域失蹤報告突然增加），譯文寫成兩件事同時發生\", \"fix\": \"吾注意到它出逃……是作為小提燈專屬職員的吾，確認到收容單元正空著的時候，或是突然有區域的職員失蹤報告增加了的時候。\"}, {\"n\": 140, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是但丁希望我方至少能與對方在同等條件下交手，譯文增添了「有個人」，變成期盼出現另一個與他實力相當的人\", \"fix\": \"要是……我們至少能和他站在同等的水準上交手的話……\"}, {\"n\": 149, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「물어보고 싶다」是想要問他的意願，譯文寫成不得不問的必要\", \"fix\": \"但我心裡想要向他提問。\"}]",
+ "ttft_ms": 29534,
+ "type": "result",
+ "duration_ms": 37443,
+ "uuid": "a6e46fe7-6975-43c6-a8d0-1a9b40efa72a",
+ "ttft_stream_ms": 1685,
+ "time_to_request_ms": 53,
+ "first_content_frame_ms": 1685,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24765,
+ "stop_reason": "end_turn",
+ "session_id": "30b0c148-3386-46c3-8b91-71add20490be",
+ "total_cost_usd": 0.153707,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21236,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2364,
+  "output_tokens_details": {
+   "thinking_tokens": 1805
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21236
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2364,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21236,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21236,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2364,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21236,
+   "webSearchRequests": 0,
+   "costUSD": 0.153707,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1805,
+   "cacheCreationEphemeral5mInputTokens": 21236,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 31, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「뽑혔지」是心臟被拔出、挖出，譯文寫成被刺穿\", \"fix\": \"他的心臟已經被挖出來了。\"}, {\"n\": 55, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「더 이상」是「再也（不）」的意思，譯文寫成「以上」，變成總結前文的用語\", \"fix\": \"我再也不想拋下朋友獨自前行了。\"}, {\"n\": 71, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說比起說詞反覆、變來變去要好，譯文寫成比事後抱怨要好\", \"fix\": \"不過，總比說詞反反覆覆、變來變去要好。\"}, {\"n\": 89, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「나아갈 수만 있다면」是只要能夠前進，講的是能否做到，譯文寫成那人願意前進，變成意願\", \"fix\": \"<只要能夠前進，我就會那麼做。>\"}, {\"n\": 99, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 被幫派搶走的是設置了時間金庫的倉庫，譯文寫成被搶走的是倉庫裡的時間金庫，也與後文詢問是否只取走金庫逃跑相矛盾\", \"fix\": \"三天前，在鐘錶工廠從事上級行政職的查理先生，他設置了時間金庫的倉庫被後巷的幫派搶走了。查理先生一天有34小時……\"}]",
+ "ttft_ms": 20006,
+ "type": "result",
+ "duration_ms": 24809,
+ "uuid": "ceebdc31-051c-42bb-bf3c-a3bc9732e8e7",
+ "ttft_stream_ms": 1478,
+ "time_to_request_ms": 43,
+ "first_content_frame_ms": 1478,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

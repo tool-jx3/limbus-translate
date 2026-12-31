@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25397,
+ "stop_reason": "end_turn",
+ "session_id": "71220172-65ea-4128-9aec-53229366b7ea",
+ "total_cost_usd": 0.174517,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23062,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2948,
+  "output_tokens_details": {
+   "thinking_tokens": 2187
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23062
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2948,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23062,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23062,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2948,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23062,
+   "webSearchRequests": 0,
+   "costUSD": 0.174517,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2187,
+   "cacheCreationEphemeral5mInputTokens": 23062,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 4, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「주었으니」是已經給高階會員玩家留下好印象，因此今後可能有委託；ZH 寫成「要是……的話」，把已發生的事變成假設\", \"fix\": \"既然已經讓高階會員的玩家留下了好印象，今後也可能會有機會接到委託……\"}, {\"n\": 17, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「쓰였나 보오」是推測這條走廊過去曾被當成收容單元使用；ZH 寫成「可以像收容單元一樣使用」，把過去的事實推測變成可能性\", \"fix\": \"考驗。是嗎。嗯，這裡不是異想體收容單元，雖然是走廊，但好像也曾被當成收容單元一樣使用。\"}, {\"n\": 29, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「더 조사할 생각인지」是旁白推測兩人似乎打算進一步調查，所以在交談；ZH 誤成兩人討論的內容是「是否要」調查\", \"fix\": \"其他罪人們聊著各自的感想很是喧鬧，但浮士德與李箱似乎打算再多調查些什麼，只是在互相交談著。\"}, {\"n\": 137, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「따뜻해져도 될지」是問什麼時候才「可以」暖和起來，帶有是否被允許的意思；ZH 寫成什麼時候「才會讓」自己暖和，變成單純的意願或時間問題\", \"fix\": \"什麼時候才可以讓自己暖和起來呢，在找到那個答案前，自己還會待在這裡。\"}, {\"n\": 149, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR「샌님 밑으로」是說混蛋不可能屈居書呆子（指索尼亞）之下；ZH 寫成向「別人」低頭，漏掉了對索尼亞的指稱與兩人的對比\", \"fix\": \"像我這樣的混蛋又怎麼會屈居在書呆子底下呢？啊哈哈！\"}]",
+ "ttft_ms": 20211,
+ "type": "result",
+ "duration_ms": 25471,
+ "uuid": "46c09dd4-449c-4b0f-9e11-14c484bb403e",
+ "ttft_stream_ms": 1341,
+ "time_to_request_ms": 73,
+ "first_content_frame_ms": 1342,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

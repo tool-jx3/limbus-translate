@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20537,
+ "stop_reason": "end_turn",
+ "session_id": "94d9aead-124b-41a8-a4b8-56fd699ca0f1",
+ "total_cost_usd": 0.160857,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22190,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2483,
+  "output_tokens_details": {
+   "thinking_tokens": 2035
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22190
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2483,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22190,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22190,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2483,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22190,
+   "webSearchRequests": 0,
+   "costUSD": 0.160857,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2035,
+   "cacheCreationEphemeral5mInputTokens": 22190,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 72, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是陳述痛楚無止境地持續下去，譯文寫成疑問「還要持續多久」\", \"fix\": \"這股生不如死的痛覺無止境地持續著。\"}, {\"n\": 134, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是工坊製的武具所釋放出的副產物，譯文讀起來成了工坊打造武器過程中的副產品\", \"fix\": \"那些火焰只不過是工坊製武器所釋放出的副產物，無法作為六協會的代表。\"}, {\"n\": 143, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說把昂貴武具、強化身體等一切都備齊不合自己的性子，譯文多出「不費吹灰之力就能擁有」的意思\", \"fix\": \"但像那樣把一切都準備齊全的方式並不合我的性子。\"}, {\"n\": 148, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「감각적인 연출」指火焰是很有感官效果的演出，譯文寫成情感意義的「感性」與「作品」\", \"fix\": \"烈焰自我的拳上燃起。這也是一種刺激感官的演出效果。\"}]",
+ "ttft_ms": 17223,
+ "type": "result",
+ "duration_ms": 20597,
+ "uuid": "3cd9bfa0-901d-40ef-8f31-00ef0325e277",
+ "ttft_stream_ms": 1273,
+ "time_to_request_ms": 59,
+ "first_content_frame_ms": 1273,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

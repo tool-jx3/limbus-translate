@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24636,
+ "stop_reason": "end_turn",
+ "session_id": "ec72effb-ae13-480a-b4d0-fa038c460491",
+ "total_cost_usd": 0.166482,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22111,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2784,
+  "output_tokens_details": {
+   "thinking_tokens": 2384
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22111
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2784,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22111,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22111,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2784,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22111,
+   "webSearchRequests": 0,
+   "costUSD": 0.166482,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2384,
+   "cacheCreationEphemeral5mInputTokens": 22111,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 67, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「만」修飾良秀，指只有良秀察覺並咋舌開口；譯文寫成「良秀只是咋舌說道」，「只」變成修飾動作，失去只有她察覺的意思\", \"fix\": \"我連暗殺者的腳步聲都沒能聽見，只有良秀咋舌說道。\"}, {\"n\": 70, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「내통」是暗中與敵方勾結，指施倫妮私通技術解放聯盟；譯文寫成「內鬨」，變成同事之間起內部衝突\", \"fix\": \"但丁經理，看到了吧？就算是同一家公司的同事之間也會發生私通外敵的事。\"}, {\"n\": 125, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「감상평」指羅佳說出的那句感想，旁白是在說她的評語很奇妙；譯文寫成「一股奇妙的感覺」，變成旁白在認同那種感覺本身\", \"fix\": \"真是奇妙的感想。\"}]",
+ "ttft_ms": 21972,
+ "type": "result",
+ "duration_ms": 24672,
+ "uuid": "0642ce62-6c46-433a-9b54-c30464bca1ff",
+ "ttft_stream_ms": 1279,
+ "time_to_request_ms": 35,
+ "first_content_frame_ms": 1279,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

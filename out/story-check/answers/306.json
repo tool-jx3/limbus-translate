@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 37133,
+ "stop_reason": "end_turn",
+ "session_id": "4f725166-def0-47e7-8376-89695ed6d9f6",
+ "total_cost_usd": 0.195032,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21205,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4438,
+  "output_tokens_details": {
+   "thinking_tokens": 3184
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21205
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4438,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21205,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21205,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4438,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21205,
+   "webSearchRequests": 0,
+   "costUSD": 0.195032,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3184,
+   "cacheCreationEphemeral5mInputTokens": 21205,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 1, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「툴툴대는」是發牢騷、抱怨，譯文寫成自言自語的「喃喃自語」\", \"fix\": \"滿腹牢騷的罪人、滿臉喜悅的罪人、沉默不語的罪人等等……\"}, {\"n\": 17, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說不能用刀背打球，譯文寫成用刀砍球\", \"fix\": \"<良秀，用刀背打球可不行啊……>\"}, {\"n\": 28, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說明球是因為沒瞄準才飛到那裡，譯文漏掉這個原因，只寫成正好飛到該處\", \"fix\": \"因為沒有瞄準，球飛去的地方，是前幾天看到的純淨沙灘的邊界。\"}, {\"n\": 37, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 明確說花了一個小時才找到球，譯文只寫「許久」，漏掉具體時間\", \"fix\": \"球……花了整整一個小時才找到的……\"}, {\"n\": 54, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說「扭曲」一詞指的可能就是他彆扭的腦袋，譯文寫成他的態度導致他變成扭曲，還把性格乖僻誤作說話「拐彎抹角」\", \"fix\": \"來個人把那頭套從那混蛋的頭上扯下來。所謂的扭曲，說不定指的就是他那彆扭的腦袋。\"}, {\"n\": 64, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「감각적」是訴諸感官、感受強烈的意思，譯文寫成「抽象」，意思幾乎相反\", \"fix\": \"由於店長之後的話太過於感性鮮明，所以我決定直接用描述當時的場景來代替說明。\"}, {\"n\": 73, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是店長「面前」出現了像是通往某處的門，譯文寫成在「旁邊」，並漏掉「通往某處」\", \"fix\": \"看！店長面前出現了一扇像是通往某處的門！\"}, {\"n\": 82, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是連第一步都還沒邁出的孩子不能叫他跑，譯文寫成在邁出第一步之後就要他跑，已發生與未發生顛倒\", \"fix\": \"要求一個連第一步都還沒邁出的孩子奔跑並不現實。\"}, {\"n\": 107, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「고정된 의뢰처」是固定的委託來源，譯文寫成固定工資\", \"fix\": \"他們讓我成為清掃人員，我也只覺得這僅僅代表著我多了個固定的委託方罷了。\"}, {\"n\": 108, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說身為翼，周遭自然有許多需要小心的事，譯文寫成有需要被清掃的東西\", \"fix\": \"我想著，這麼大的一家公司、一片翼，周遭肯定有不少需要小心的事情吧。\"}, {\"n\": 118, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「매너리즘」指創作落入窠臼、千篇一律，譯文寫成表示迷惘的「彷徨」\", \"fix\": \"我意識到，這也是我近期的作品落入窠臼的原因。\"}]",
+ "ttft_ms": 28762,
+ "type": "result",
+ "duration_ms": 37184,
+ "uuid": "ad6662ec-f2db-4445-b15c-d954be61cd48",
+ "ttft_stream_ms": 1354,
+ "time_to_request_ms": 51,
+ "first_content_frame_ms": 1354,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

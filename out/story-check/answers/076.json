@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 16432,
+ "stop_reason": "end_turn",
+ "session_id": "be447578-11b8-4e5b-aa28-f5c4a4c7a5c6",
+ "total_cost_usd": 0.144237,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20258,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2135,
+  "output_tokens_details": {
+   "thinking_tokens": 1697
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20258
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2135,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20258,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20258,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2135,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20258,
+   "webSearchRequests": 0,
+   "costUSD": 0.144237,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1697,
+   "cacheCreationEphemeral5mInputTokens": 20258,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 69, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「뜻대로 되지 않아」是事情不如己意，因而感到不安，譯文寫成「無法繼續思考」\", \"fix\": \"當你在拉．曼查領當中，因為事情不如己意而感到不安的時候。\"}, {\"n\": 109, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「의도적으로」修飾設施刻意激起興奮，譯文變成人們有意去搭乘\", \"fix\": \"因為他們會搭乘刻意提升興奮度的機械。\"}, {\"n\": 146, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說少爺不會知道兩位大人有多期盼這一天，譯文寫成少爺也心知肚明，意思相反\", \"fix\": \"不只是我們，孔祐晉大人和孔思晦大人也都期盼著這一天的到來，少爺您是不會明白他們有多期盼的。\"}, {\"n\": 148, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的主詞是「나」，賈環說的是自己很期待，譯文寫成「我們」\", \"fix\": \"但是，我很期待今天的發表會啊……\"}]",
+ "ttft_ms": 13723,
+ "type": "result",
+ "duration_ms": 16481,
+ "uuid": "268f1381-c19c-468f-9bb3-c8254ac70070",
+ "ttft_stream_ms": 1364,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 1364,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 31214,
+ "stop_reason": "end_turn",
+ "session_id": "50dd1582-08d6-4569-af43-e899c41400da",
+ "total_cost_usd": 0.18798199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22519,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3757,
+  "output_tokens_details": {
+   "thinking_tokens": 2851
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22519
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3757,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22519,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22519,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3757,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22519,
+   "webSearchRequests": 0,
+   "costUSD": 0.18798199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2851,
+   "cacheCreationEphemeral5mInputTokens": 22519,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 52, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「될 수 없다」是沒有能力成為英雄，譯文寫成不願意去當英雄，能力與意願弄反\", \"fix\": \"我們既不是收尾人，也無法成為英雄。\"}, {\"n\": 66, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「언제일지 모를」是不知何時會到來的未來，譯文寫成不知何處，時間誤作地點\", \"fix\": \"雖然浮士德意味深長的話語令我躊躇了一會，但比起不知何時的未來我更想解開當下的疑惑。\"}, {\"n\": 70, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「포함되고 싶지 않으니까요」是浮士德不想被算進多數之中，譯文寫成她不是多數的事實陳述，漏掉意願\", \"fix\": \"人才可能成為多數，但是浮士德並不想被包含在多數之中。\"}, {\"n\": 100, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「뒤져가고 있다」是員工正在陸續死去，譯文寫成已經全部死光\", \"fix\": \"不是，所以說你們那些了不起的員工一個個都快死光了啊？\"}, {\"n\": 108, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只是說初見不好、往後也顯然不會好的賈環走上了壇臺，譯文增加「即使如此……還是」的轉折，並把「分明」弱化成「大概」\", \"fix\": \"初次見面的印象完全稱不上好，未來顯然也不會轉好的賈環登上了壇臺。\"}, {\"n\": 130, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是 N 公司的故友走過來，李箱淡然地與他相對，譯文寫成李箱走向故友\", \"fix\": \"似乎是為了證明在LCE說過的，李箱他決定更加從容地思考，一臉淡然地面對著走近的N公司故友。\"}, {\"n\": 137, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 中說著虛無縹緲之詞的是被袒護的「你」（鴻璐），譯文寫成惜春用這種話來袒護他；「그 시절」是那段時光，也誤作「那天的事」\", \"fix\": \"是不知道你噁心的內在、只在乎你光鮮亮麗外表的薛家千金？還是……至今忘不了那段時光，袒護著滿口虛無縹緲之詞的你的惜春？\"}]",
+ "ttft_ms": 25154,
+ "type": "result",
+ "duration_ms": 31266,
+ "uuid": "db803547-7395-4d73-b756-084efb562f9f",
+ "ttft_stream_ms": 1343,
+ "time_to_request_ms": 52,
+ "first_content_frame_ms": 1343,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22698,
+ "stop_reason": "end_turn",
+ "session_id": "2bac10c2-ff5e-48f0-98bc-0f87fe8afab1",
+ "total_cost_usd": 0.16945200000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23013,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2707,
+  "output_tokens_details": {
+   "thinking_tokens": 2126
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23013
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2707,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23013,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23013,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2707,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23013,
+   "webSearchRequests": 0,
+   "costUSD": 0.16945200000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2126,
+   "cacheCreationEphemeral5mInputTokens": 23013,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 4, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「건너뛸」是跳過時間，譯文寫成「加速時間」，也和後文能加速恢復時間的黃金時間功能相矛盾\", \"fix\": \"那麼是注入了從哪裡抽來的時間？唔……嗯，這還算合理。畢竟如果是倒帶的方式，也不該像那樣復活。果然你實際上也不能倒回時間或者跳過時間。對吧？\"}, {\"n\": 24, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是假設說話者自己努力奔跑去幫偵探們抓聖愚，譯文把奔波的人寫成偵探們\", \"fix\": \"嘛，就算我努力四處奔波，幫助偵探們抓到聖愚好了。但那樣就能完全解決T公司的問題，並把這裡變成宜居之地嗎？反正抓不到主謀，他們又會再一次拓展開來。\"}, {\"n\": 105, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是感受會隨觀看者的心境而改變，譯文寫成取決於藝術在觀看者心中是怎樣的存在\", \"fix\": \"所有的藝術……都會隨著凝視它的人的心境，在感受上有所改變。\"}, {\"n\": 126, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只是感嘆這真是個卑鄙的威脅，沒有「又一個」的意思，譯文多出先前已有過威脅的含意\", \"fix\": \"<color=#ffef23>一個卑鄙的威脅嗎。</color>\"}]",
+ "ttft_ms": 18859,
+ "type": "result",
+ "duration_ms": 22749,
+ "uuid": "7f145ba9-6c10-4d14-bb99-c5d93de1ac5f",
+ "ttft_stream_ms": 1610,
+ "time_to_request_ms": 50,
+ "first_content_frame_ms": 1610,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

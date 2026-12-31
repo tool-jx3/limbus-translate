@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24186,
+ "stop_reason": "end_turn",
+ "session_id": "5565748e-c278-4bdb-9511-763d80cba910",
+ "total_cost_usd": 0.163777,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21654,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2763,
+  "output_tokens_details": {
+   "thinking_tokens": 2515
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21654
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2763,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21654,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21654,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2763,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21654,
+   "webSearchRequests": 0,
+   "costUSD": 0.163777,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2515,
+   "cacheCreationEphemeral5mInputTokens": 21654,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 35, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是記者一邊把孩子的話唰唰地抄寫下來一邊點頭，譯文漏掉抄寫的動作，只剩順著話點頭\", \"fix\": \"記者一邊唰唰地記下孩子的話，一邊點了點頭。\"}, {\"n\": 51, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「벗겨지지 않은」是指打鬥中帽子連掉都沒掉，用來形容動作精準從容，譯文寫成孩子沒有主動摘下帽子\", \"fix\": \"甚至連帽子都沒掉下來……就那麼……\"}]",
+ "ttft_ms": 23272,
+ "type": "result",
+ "duration_ms": 24238,
+ "uuid": "ff979827-a82b-4553-bae9-248480deba31",
+ "ttft_stream_ms": 1315,
+ "time_to_request_ms": 52,
+ "first_content_frame_ms": 1315,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

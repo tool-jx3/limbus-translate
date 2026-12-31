@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 19946,
+ "stop_reason": "end_turn",
+ "session_id": "cc0cd711-9f54-4198-b470-f6aa1ca72423",
+ "total_cost_usd": 0.157377,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21390,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2509,
+  "output_tokens_details": {
+   "thinking_tokens": 1893
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21390
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2509,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21390,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21390,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2509,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21390,
+   "webSearchRequests": 0,
+   "costUSD": 0.157377,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1893,
+   "cacheCreationEphemeral5mInputTokens": 21390,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 44, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「몇백 년 동안 사신 거나 다름없을 텐데요」是說算起來等於活了幾百年，譯文把「다름없다」（等同於）誤解成「沒什麼大變化」\", \"fix\": \"但是，這裡最年長的唐吉訶德小姐仍舊活力十足呢。仔細想想，她應該等於已經活了幾百年吧？\"}, {\"n\": 78, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「각자의 피로」是每個人各自的疲勞，譯文寫成「每次的疲勞」\", \"fix\": \"正如羅佳小姐所說，即使時間回溯，各自的疲勞仍舊會持續累積。\"}, {\"n\": 135, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「일사불란하지 못하고」是指無法整齊劃一、有條不紊地行動，譯文寫成意思不同的「並非腳踏實地」\", \"fix\": \"……正是因為缺乏凝聚力，所以你們才會每次都無法整齊劃一，而是慌裡慌張地對付敵人。\"}, {\"n\": 136, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「자기 자신이 으깨지는 한이 있더라도」是即使自己粉身碎骨也要衝出去，譯文只說「身處困境」，犧牲的程度明顯減弱\", \"fix\": \"如果上級有命令，就毫無怨言地去做500個伏地挺身，或者為了作戰，即使自己粉身碎骨，也會毫不猶豫地站出來嘗試帶領我方取得勝利的這種犧牲精神，在你們身上一點也看不到！\"}]",
+ "ttft_ms": 15997,
+ "type": "result",
+ "duration_ms": 19978,
+ "uuid": "996f66ed-e6e5-433b-9918-7098614dddd9",
+ "ttft_stream_ms": 1419,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1419,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

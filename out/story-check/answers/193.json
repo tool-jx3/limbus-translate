@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29328,
+ "stop_reason": "end_turn",
+ "session_id": "ecfc8cc1-dc2d-4468-8ace-1c4109fc6630",
+ "total_cost_usd": 0.186492,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24033,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3304,
+  "output_tokens_details": {
+   "thinking_tokens": 2395
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24033
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3304,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24033,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24033,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3304,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24033,
+   "webSearchRequests": 0,
+   "costUSD": 0.186492,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2395,
+   "cacheCreationEphemeral5mInputTokens": 24033,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 3, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「내기도 했다네」是已經打過賭，賭他會變成哪種罪種，下一句也接著說明各人賭了什麼；譯文寫成之後才會打賭\", \"fix\": \"要是那樣的話，這裡的員工會把我轉移到收容單元之類的地方。我們還打了賭，賭我會變成哪種罪種。\"}, {\"n\": 30, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「제압하고 돌아오게나」是要對方鎮壓後自己回來，譯文寫成把霍恩海姆帶回來\", \"fix\": \"希望你們能鎮壓我並平安歸來。\"}, {\"n\": 40, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是驚訝於真的就要這樣分別，譯文漏掉「헤어진다」（分別），變成在問是否只有這樣而已\", \"fix\": \"等等，真的就這樣道別了嗎？\"}, {\"n\": 45, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「꽤 떨리네요」是說話者馬爾騰自己緊張得發抖，譯文寫成霍恩海姆的身體在劇烈搖晃\", \"fix\": \"我確信他能變回來，但……還是挺緊張的呢。\"}, {\"n\": 49, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「쪽지」是紙條，後文也是接過一張紙來讀，譯文寫成筆記本\", \"fix\": \"<紙條？上面寫了什麼對我們有幫助的東西嗎？>\"}, {\"n\": 136, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「점조직」是指成員分散成小單位、彼此難以追查的組織型態，譯文寫成組不成幫派體系\", \"fix\": \"……不。就算跟你說的一樣規模並不大，但那也可能成為另一麻煩點。分散成小單位的組織……也就是說規模可能小到難以追蹤也說不定。\"}, {\"n\": 143, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「얼마를 원하냐」是問對方要多少錢，譯文寫成想要多少東西，與前後談贖金的內容不符\", \"fix\": \"<總之……我們需要問問他們想要多少錢。>\"}, {\"n\": 149, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「변명」是辯解、藉口，譯文寫成反駁\", \"fix\": \"我對你的藉口沒有興趣。\"}]",
+ "ttft_ms": 23000,
+ "type": "result",
+ "duration_ms": 29375,
+ "uuid": "73bbf7f3-6124-4377-83b8-fafc9ceb17d0",
+ "ttft_stream_ms": 1312,
+ "time_to_request_ms": 47,
+ "first_content_frame_ms": 1312,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

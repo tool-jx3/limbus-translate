@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 43105,
+ "stop_reason": "end_turn",
+ "session_id": "abd82b2b-e006-4c69-a51a-e713ec47fec3",
+ "total_cost_usd": 0.22192699999999999,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22832,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 5376,
+  "output_tokens_details": {
+   "thinking_tokens": 3828
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22832
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5376,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22832,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22832,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 5376,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22832,
+   "webSearchRequests": 0,
+   "costUSD": 0.22192699999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3828,
+   "cacheCreationEphemeral5mInputTokens": 22832,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 6, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「沒有停止揮舞武器」的乘客，譯文寫成「不去揮舞武器」，意思相反\", \"fix\": \"也有雖被狂氣所困，但卻不曾停止揮舞武器的乘客存在。\"}, {\"n\": 9, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是問對方上次是不是也說過同樣的話，譯文把說話的人寫成「我們」\", \"fix\": \"上次列車停駛的時候您不是也說過這句話嗎？\"}, {\"n\": 13, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是在問「難道是什麼聽都沒聽過的特殊類型嗎」，譯文把 이라도 當成讓步，寫成「就算是沒看過的特殊種也」\", \"fix\": \"……？怎樣。難不成是什麼沒看過的特殊種……\"}, {\"n\": 16, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「벌점 항목도 그렇고」是說扣分項目也是佐證，「어쩐지 빡세더라」是「難怪那麼難對付」，譯文寫成「倒是其次」和「感覺挺難對付的」，失去恍然大悟的因果\", \"fix\": \"扣分項目也是，從委託書上來看，他直到幾天前都還是2階收尾人啊？啊嗚……難怪那麼難對付。\"}, {\"n\": 33, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是頭等艙的費用「代替」情感與時間，成為 W 公司收取的最低利益，譯文寫成價格是用情感和時間換來的\", \"fix\": \"……頭等艙的價格，是W公司用來代替那些情感和時間所收取的最低限度的利益。\"}, {\"n\": 41, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「말을 말아야지」是「不跟你說了」，譯文「不做了」變成不幹活的意思\", \"fix\": \"……不跟你說了。我要撤退了，幫忙善後辛苦啦。\"}, {\"n\": 61, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「停駛」「出軌」代表1階收尾人級或更高的威脅，5級人員忙著支援這些列車，譯文寫成去支援1階收尾人\", \"fix\": \"他們忙著支援「停駛」或是「出軌」的列車——那意味著1階收尾人級，或是在那之上的威脅。\"}, {\"n\": 71, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是問「還沒下班嗎」，譯文寫成「不能下班嗎」，把未發生變成能力問題；신메뉴 是新菜單、新餐點，也不是「食譜」\", \"fix\": \"哎呀？您還沒下班嗎？我的話今天晚上想去吃火腿嘭嘭的新餐點……\"}, {\"n\": 90, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「이단의 머리인 자」是「身為異端之首的人」，指率領信眾的頭目，譯文寫成擁有異端的頭顱\", \"fix\": \"這位身為異端之首的閣下。\"}, {\"n\": 110, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「빠져나와야 할 놈은 너야」是回敬圭多要他們掙脫迷惑的話，說該掙脫出來的是你，譯文「該滾蛋」變成趕人走\", \"fix\": \"該掙脫出來的是你吧。面具混蛋。明明腦袋還好好地長在身上，怎麼會有這種想法？\"}, {\"n\": 127, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說對方假裝攔路、實為套話試探，譯文漏掉「試探」，看不出是什麼事沒被注意到\", \"fix\": \"你以為假裝攔路來套我們的話，我們就不會注意到嗎。一群小屁孩……\"}, {\"n\": 131, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 要對方放棄的是「讓沒資格的人當上家主」這個想法，譯文把「沒資格當家主的人」變成被勸說放棄的對象\", \"fix\": \"讓沒資格的人當上家主……放棄這種不切實際的想法吧。\"}]",
+ "ttft_ms": 31566,
+ "type": "result",
+ "duration_ms": 43139,
+ "uuid": "0f77d3d0-32a2-47ff-a9a6-6b665e55a236",
+ "ttft_stream_ms": 1700,
+ "time_to_request_ms": 33,
+ "first_content_frame_ms": 1700,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

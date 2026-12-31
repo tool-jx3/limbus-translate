@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 32019,
+ "stop_reason": "end_turn",
+ "session_id": "7c1a59ee-e0af-49fd-99af-9c8dc9000685",
+ "total_cost_usd": 0.282162,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 41443,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3735,
+  "output_tokens_details": {
+   "thinking_tokens": 3182
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 41443
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3735,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 41443,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 41443,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3735,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 41443,
+   "webSearchRequests": 0,
+   "costUSD": 0.282162,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3182,
+   "cacheCreationEphemeral5mInputTokens": 41443,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 16, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是旁白推測研究員「或許」暫時後悔了，譯文寫成確定的事實\", \"fix\": \"研究員或許一時有點後悔按下按鈕叫醒他。\"}, {\"n\": 20, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是鴻璐講自己的親身經驗（習慣之後也就適應了），譯文寫成「我猜你」，變成對對方的猜測\", \"fix\": \"嗯～習慣了之後，倒也就慢慢適應了。\"}, {\"n\": 42, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「빙글거리며」是笑咪咪地，後面只說拿起武器，譯文誤作揮舞、旋轉武器，也漏掉了笑容\", \"fix\": \"那孩子笑咪咪地拿起武器，衝向了敵人。\"}, {\"n\": 52, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「손님으로」是拿客人當皮納塔來開派對的威脅，譯文寫成為客人舉辦派對\", \"fix\": \"如果您一再破壞氣氛，我們可能會拿您來開一場皮納塔派對。\"}, {\"n\": 62, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「냉정했다」依後文他們毫不留情地否定唐吉訶德的舞蹈，是冷酷無情的意思，譯文選成沉著冷靜\", \"fix\": \"但他們比看上去要更無情。\"}]",
+ "ttft_ms": 28419,
+ "type": "result",
+ "duration_ms": 32063,
+ "uuid": "b3417545-a487-4838-bf37-836ae2115588",
+ "ttft_stream_ms": 1891,
+ "time_to_request_ms": 43,
+ "first_content_frame_ms": 1891,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

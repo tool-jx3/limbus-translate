@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 31792,
+ "stop_reason": "end_turn",
+ "session_id": "67b8f29a-0dce-457f-bcbd-3a017daf2879",
+ "total_cost_usd": 0.20927199999999999,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 27117,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3672,
+  "output_tokens_details": {
+   "thinking_tokens": 2648
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 27117
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3672,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 27117,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 27117,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3672,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 27117,
+   "webSearchRequests": 0,
+   "costUSD": 0.20927199999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2648,
+   "cacheCreationEphemeral5mInputTokens": 27117,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 6, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「約200年前」的血液，譯文寫成「兩百年以上」\", \"fix\": \"之前沒來得及說的，構成拉．曼查領的材料是人類的血液。大約是兩百年前的東西。\"}, {\"n\": 8, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「裡面只有血魔」這件事讓他滿意，譯文寫成只有血魔合他心意\", \"fix\": \"裡面只有血魔這一點倒是稍微合我心意……畢竟那些半吊子的傢伙很快就會接連倒下。\"}, {\"n\": 15, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「기약 없는」是不知何時才會結束，譯文「不定期……一段時間」成了時間不固定的短暫同居\", \"fix\": \"未能在退場音樂響起的半小時內及時離開拉．曼查領的人們……就會被困於拉．曼查領，直到下一輪討伐開始。這無異於與那群血魔遙遙無期地同居。\"}, {\"n\": 49, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是她沒有把話說死，表示她不打算刻意阻止，譯文漏掉「不阻止」，只說她是刻意的\", \"fix\": \"作為能夠宣言禁忌的人物，理應一開始就先警告一聲才對，但她沒有這麼做就說明她不打算刻意阻止。\"}, {\"n\": 55, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「떼거지」是指一大群人，譯文寫成「廢物」，多出原文沒有的辱罵\", \"fix\": \"比如我們的人和十多個人的一大群人混在一起之類的……\"}, {\"n\": 71, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「다소 힘들 수 있을」是可能有些吃力，譯文「十分費力」把程度說重了\", \"fix\": \"只憑Zwei協會與Cinq協會的各位，營救訪客怕是會有些費力。\"}, {\"n\": 75, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是「確認」特定訪客是否生存並「確保其人（帶回本人）」，譯文寫成確保其生存與保證人身安全\", \"fix\": \"好像多少有點誤會。我們的目標並不是救出所有的訪客。雖然因為保密而不能細說，但我們的委託人要求的，是確認某特定訪客是否生存以及將其本人帶回。\"}, {\"n\": 140, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「탄성」是恍然大悟時的輕聲驚呼，且寂靜持續「直到」此刻，譯文寫成嘆氣並漏掉「直到」\", \"fix\": \"直到以實瑪利好像是意識到了什麼，發出小聲驚呼。\"}]",
+ "ttft_ms": 24393,
+ "type": "result",
+ "duration_ms": 31827,
+ "uuid": "051dc778-5298-4740-bce6-7c376ff4f8c3",
+ "ttft_stream_ms": 1179,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1179,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

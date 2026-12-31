@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25296,
+ "stop_reason": "end_turn",
+ "session_id": "f976a10c-3804-4a99-ba70-6ed4c9f32f3e",
+ "total_cost_usd": 0.16170199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20779,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2878,
+  "output_tokens_details": {
+   "thinking_tokens": 2367
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20779
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2878,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20779,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20779,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2878,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20779,
+   "webSearchRequests": 0,
+   "costUSD": 0.16170199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2367,
+   "cacheCreationEphemeral5mInputTokens": 20779,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 27, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說事實不會因為觀測者沒有察覺就有所改變，譯文卻寫成觀測者沒意識到的話事實就不會成真，變成真假取決於觀測者\", \"fix\": \"畢竟就算觀測者沒能意識到這一點，事實也不會因此改變。\"}, {\"n\": 62, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"前一句向但丁問話的是維吉里烏斯（男性，33 句譯文也稱他為男人），譯文用「她」會讓人以為是在說浮士德\", \"fix\": \"我不是很明白他到底在說什麼，所以沒有回答他，而是看向了巴士的窗外。\"}, {\"n\": 100, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「자물쇠 매듭」是掛鎖結，譯文寫成另一種繩結「稱人結」\", \"fix\": \"為什麼這樣說呢，我明明將紙摺成掛鎖結再放進信箱裡的，但現在看卻發現它被摺歪了。\"}, {\"n\": 139, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「담뱃재」是菸灰，且是散落在碎裂的鬧鐘附近，譯文寫成一堆煙蒂\", \"fix\": \"那天，現場碎了一地的鬧鐘附近，散落著一些煙灰……\"}]",
+ "ttft_ms": 21737,
+ "type": "result",
+ "duration_ms": 25342,
+ "uuid": "40f16c42-4357-46d2-b5bd-d2b496de9570",
+ "ttft_stream_ms": 1233,
+ "time_to_request_ms": 46,
+ "first_content_frame_ms": 1233,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

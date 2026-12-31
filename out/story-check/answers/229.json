@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 19206,
+ "stop_reason": "end_turn",
+ "session_id": "7d8bd16e-2a9c-45c2-a17d-26c77e9e396e",
+ "total_cost_usd": 0.169682,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24195,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2423,
+  "output_tokens_details": {
+   "thinking_tokens": 1972
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24195
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2423,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24195,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24195,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2423,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24195,
+   "webSearchRequests": 0,
+   "costUSD": 0.169682,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1972,
+   "cacheCreationEphemeral5mInputTokens": 24195,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 73, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說反覆受傷再生，到了某個時間點之後就再也感覺不到任何痛苦，譯文寫成只要一小會痛苦就會消失\", \"fix\": \"很快都能恢復。很神奇吧？而且這樣下去，到了某個時間點之後，就再也感覺不到任何痛苦了。哈哈哈。\"}, {\"n\": 74, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是「我沒必要獨自為了治療什麼而辛苦或心痛」，指的是他研發治療技術的事，譯文把「무언가（某些東西）」寫成「過去」，變成治癒過去的創傷\", \"fix\": \"所以受傷也沒關係。我沒必要為了治療些什麼而獨自把自己搞得身心俱疲。那挺蠢的，對吧？\"}, {\"n\": 105, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「마음에 드는」是合自己心意、討人喜歡，譯文寫成「令人在意」，沒有表達出欣賞這位後輩的意思\", \"fix\": \"咳。難得來了一個合我心意的後輩，因而我多了幾分想要捉弄一下的想法。\"}]",
+ "ttft_ms": 16002,
+ "type": "result",
+ "duration_ms": 19263,
+ "uuid": "738a481c-9497-4655-b628-9bd692fb2d3e",
+ "ttft_stream_ms": 1325,
+ "time_to_request_ms": 56,
+ "first_content_frame_ms": 1325,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

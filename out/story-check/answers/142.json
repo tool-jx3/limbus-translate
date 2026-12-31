@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 35726,
+ "stop_reason": "end_turn",
+ "session_id": "28c0a3c9-ca8e-45c3-9d60-119488a196e7",
+ "total_cost_usd": 0.19762200000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24299,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3794,
+  "output_tokens_details": {
+   "thinking_tokens": 2960
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24299
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3794,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24299,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24299,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3794,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24299,
+   "webSearchRequests": 0,
+   "costUSD": 0.19762200000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2960,
+   "cacheCreationEphemeral5mInputTokens": 24299,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 28, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「심어야만 하지 않겠니?」是反問，表示自己理當親手去做，譯文寫成不確定是否必須這麼做的疑問\", \"fix\": \"不……但是……現在我才終於了解自己。所以我不是更應該親手鋪土、播種嗎？\"}, {\"n\": 94, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「까지」是指在對付醉掌之夜客之外，還要連同湧來的黑獸巳一起應付才太過吃力，譯文寫成黑獸巳本身太過棘手\", \"fix\": \"連源源不斷湧來的黑獸巳也要一併對付，對我們來說太過棘手。\"}, {\"n\": 106, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「뭐하는 거야」是質問對方在做什麼（剛弄塌屋頂堵住了門），譯文寫成在說什麼\", \"fix\": \"你到底在做什麼？為什麼……\"}, {\"n\": 108, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是他曾以組織中第一劍鬼的身分活著，譯文寫成為了追求第一劍鬼的稱號而活\", \"fix\": \"很久很久以前……有一人在知名的組織中作為第一劍鬼而活，甚至獲得了東部十劍的虛名。\"}, {\"n\": 114, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「의심」是對前面深信不疑的「鴻園必將沒落」第一次起了懷疑，譯文寫成自己感到迷茫\", \"fix\": \"我第一次產生了懷疑。\"}, {\"n\": 124, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「살려둬서야」是指留刺客活命，意在要對方殺了自己，譯文寫成把刺客放走\", \"fix\": \"讓企圖傷害鴻園家主的惡毒刺客活下去的話，家主的面子該往哪擺。\"}, {\"n\": 126, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「보기 좋구나」是稱讚惜春放空之後的樣子看起來好多了，譯文寫成眼前的視野變得清晰\", \"fix\": \"嗯，像這樣心無雜念後，看起來就順眼多了啊。\"}]",
+ "ttft_ms": 29954,
+ "type": "result",
+ "duration_ms": 35758,
+ "uuid": "5bc99e9e-3b90-412a-a351-fc5d3ea07acb",
+ "ttft_stream_ms": 1795,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1795,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

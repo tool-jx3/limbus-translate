@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30387,
+ "stop_reason": "end_turn",
+ "session_id": "68fdff14-ae6c-4ed2-aa7d-600a304aa714",
+ "total_cost_usd": 0.184897,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21746,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3796,
+  "output_tokens_details": {
+   "thinking_tokens": 2557
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21746
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3796,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21746,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21746,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3796,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21746,
+   "webSearchRequests": 0,
+   "costUSD": 0.184897,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2557,
+   "cacheCreationEphemeral5mInputTokens": 21746,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 1, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是問對方「難道不知道嗎」，譯文寫成「已經知道了嗎」，意思相反，也接不上下一句\", \"fix\": \"嗯。難道您不知道嗎？\"},\n{\"n\": 6, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是既沒有意願接觸 Gesellschaft，也沒有意願學習，譯文寫成已經連接了 Gesellschaft\", \"fix\": \"這也是為何我無意連接Gesellschaft，也無心學習。\"},\n{\"n\": 12, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是鴻璐自己有一定要問對方的事，譯文寫成他這裡有對方想知道的事\", \"fix\": \"嗯～我有件無論如何都想問妳的事，這樣讓我很困擾呢？\"},\n{\"n\": 17, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是反問「我拖延時間又能做什麼」，否認在爭取時間，譯文寫成近乎承認的「如果我說是呢」\", \"fix\": \"哈哈……我爭取時間又能做什麼呢。\"},\n{\"n\": 45, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是主公為了因應家主審查而準備了遠大的計畫，譯文把目的與計畫拆成並列的兩件事\", \"fix\": \"我早知道主公的行為怪異。也知道主公為了因應家主審查，準備了龐大的計畫一事。\"},\n{\"n\": 47, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「마음에도 없으신」是主公對薛家千金並無情意，譯文誤作形容千金「天真」\", \"fix\": \"魅惑自己並無情意的薛家千金，讓她將眾多機密脫口而出一事。\"},\n{\"n\": 56, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「과분한 물건」是超出其身分、配不上的物品，譯文的「身外之物」指財物名利等外在之物，意思不同\", \"fix\": \"剛才從這位的話中聽到了，有幾名不義之徒帶著與自身不相稱的物品正朝向鴻園呢。\"},\n{\"n\": 84, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是對方表明意思後自己才能安心「加入」，譯文漏掉加入九人會，只剩下安心\", \"fix\": \"……你難道看不出來，只有你表明心意之後我才能安心加入嗎？\"},\n{\"n\": 87, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「그」是單數，承接下文指仇甫一人，譯文寫成「他們」\", \"fix\": \"你說得對。只要他下定決心去做，這件事就一定會實現。\"},\n{\"n\": 104, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「불온」是圖謀不軌、具顛覆性，不是「不穩定」，且「未經許可」修飾的是組織，譯文改成修飾創造技術\", \"fix\": \"我們是來收繳未經許可的非法組織九人會所創造的技術的。\"},\n{\"n\": 139, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「彷彿聽見」口哨聲的錯覺，譯文寫成確實聽到了\", \"fix\": \"我彷彿聽到了後方隨風而來的，克羅默那恐怖的口哨聲。\"}]",
+ "ttft_ms": 21844,
+ "type": "result",
+ "duration_ms": 30427,
+ "uuid": "b07e256b-cc33-45bd-a463-b44b61886cf8",
+ "ttft_stream_ms": 1294,
+ "time_to_request_ms": 39,
+ "first_content_frame_ms": 1294,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

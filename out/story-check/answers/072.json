@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 33860,
+ "stop_reason": "end_turn",
+ "session_id": "0e7a4aa4-5a7f-4975-92f8-58f0505a1e85",
+ "total_cost_usd": 0.190342,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21151,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4217,
+  "output_tokens_details": {
+   "thinking_tokens": 2890
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21151
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4217,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21151,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21151,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4217,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21151,
+   "webSearchRequests": 0,
+   "costUSD": 0.190342,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2890,
+   "cacheCreationEphemeral5mInputTokens": 21151,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 53, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 指定用滾鹽水燙「14 秒」，譯文漏掉了指令中的時間條件\", \"fix\": \"【用煮沸的鹽水川燙自己的聲帶14秒，當作晚餐的配菜吃下去。】\"}, {\"n\": 65, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是對方「無法」調降或完全阻隔她的存取權限，譯文寫成只是「沒有」這麼做，能力變成了意願\", \"fix\": \"即使如此，之所以無法調降或完全阻隔我的存取權限，是因為我是遵從指令的浮士德。\"}, {\"n\": 80, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「好像知道這次指令該怎麼執行了」，譯文寫成「不明白」，肯定與否定相反\", \"fix\": \"嗯……我似乎明白這次的指令該怎麼執行了。\"}, {\"n\": 85, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「三層以上（含三層）的建築物屋頂」，譯文「比三層樓高」排除了三層樓，也漏掉屋頂\", \"fix\": \"【爬到三層樓以上的建築物屋頂，看著下方並揮手一分鐘。】\"}, {\"n\": 89, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「아래로 내릴 수 있다」是指布料再增加一次，斗篷就夠長、可以往下垂放，譯文「卸下」變成脫掉或除去\", \"fix\": \"恭喜妳。再收到一次的話，就可以往下垂放了吧？\"}, {\"n\": 101, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是命令對方「當鬼，然後回家」，譯文寫成「如果當鬼就回家」的條件句\", \"fix\": \"【開始和三名以上的人類玩捉迷藏，然後當鬼並回家。】\"}, {\"n\": 109, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是指令內容「變得直觀易懂」，譯文寫成「直觀上產生變化的內容」，沒有說出內容變得好懂這個線索\", \"fix\": \"改變過後紙片的質感。變得直觀易懂的內容。以及像給出寬限似的，沒有限制的期限。\"}, {\"n\": 114, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是被指示「製作」假指令並分發給修行者，譯文漏掉製作，看不出假指令是他自己做的\", \"fix\": \"我被告知要製作假的指令並分發給修行者們……看、看這個……\"}, {\"n\": 132, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「훌쩍이면서」是抽著鼻子啜泣，譯文「擤著鼻子」是把鼻涕擤出來，看不出店主在難過\", \"fix\": \"啊，只不過……客棧的店主抽著鼻子啜泣，然後開口道。\"}, {\"n\": 133, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「알짱거렸다」是在軍官附近晃來晃去，譯文「躡手躡腳」變成偷偷摸摸地行動\", \"fix\": \"店主的兒子，最近受了重傷。巡邏中的軍官用「在附近晃來晃去」這種理由而執行鞭刑……但找不到治癒傷口的藥。\"}, {\"n\": 146, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是慶幸「還好我們有幫忙」，譯文「幫上大忙了」變成在說幫助很大，意思不同\", \"fix\": \"還好有幫他們……\"}]",
+ "ttft_ms": 24422,
+ "type": "result",
+ "duration_ms": 33905,
+ "uuid": "4dc55833-0262-4efe-acd9-3dca73d782fa",
+ "ttft_stream_ms": 1282,
+ "time_to_request_ms": 44,
+ "first_content_frame_ms": 1282,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

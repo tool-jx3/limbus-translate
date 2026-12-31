@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22328,
+ "stop_reason": "end_turn",
+ "session_id": "d0297963-8936-4371-a7c2-6f41fce25e53",
+ "total_cost_usd": 0.16389700000000001,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22930,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2450,
+  "output_tokens_details": {
+   "thinking_tokens": 2013
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22930
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2450,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22930,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22930,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2450,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22930,
+   "webSearchRequests": 0,
+   "costUSD": 0.16389700000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2013,
+   "cacheCreationEphemeral5mInputTokens": 22930,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 4, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是「只是照心中所想老實地回答，唐吉訶德聽了便閉上眼」，譯文把「老實回答」寫成「迅速地行動」，也漏了她是聽到回答後才閉眼\", \"fix\": \"我只是照腦海中所浮現的想法老實地回答，唐吉訶德聽了便閉上了雙眼。\"}, {\"n\": 73, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說來的可能不是老鼠洞般的小事務所收尾人，而是有一定知名度的協會收尾人，譯文把「規模極小」寫成「徒有虛名」，又把「可能」寫成確定的事\", \"fix\": \"……這次到來的可能不是小得像老鼠洞的事務所收尾人，而是有一定知名度的協會所屬收尾人們。\"}, {\"n\": 112, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「흰소리」是指唐吉訶德在說大話、胡言亂語，譯文寫成她「引起騷動」\", \"fix\": \"在我離開檢查站，本想對滿口胡話的唐吉訶德說些什麼的時候……\"}]",
+ "ttft_ms": 19470,
+ "type": "result",
+ "duration_ms": 22360,
+ "uuid": "5ed38ba1-3726-4403-908c-1c12646333c3",
+ "ttft_stream_ms": 1219,
+ "time_to_request_ms": 31,
+ "first_content_frame_ms": 1220,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

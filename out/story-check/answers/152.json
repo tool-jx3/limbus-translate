@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 17263,
+ "stop_reason": "end_turn",
+ "session_id": "014a5ce3-d3ae-4ed4-b465-82901a98350a",
+ "total_cost_usd": 0.184957,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 28998,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 1986,
+  "output_tokens_details": {
+   "thinking_tokens": 1702
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 28998
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1986,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 28998,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 28998,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 1986,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 28998,
+   "webSearchRequests": 0,
+   "costUSD": 0.184957,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1702,
+   "cacheCreationEphemeral5mInputTokens": 28998,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 29, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「당신」是對 Sephirah 本人的敬稱反身代詞，意思是那位 Sephirah 自己必須始終優秀，心性才不會扭曲；ZH 誤作 Sephirah 對「你」提出的要求，還多出「說」\", \"fix\": \"負責她部門的Sephirah，是一位唯有自己始終保持優秀，心性才不會發生扭曲的人……\"}, {\"n\": 91, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說強烈感覺到「不會再有之後」，即這就是最後一戰；ZH 寫成「別無選擇」，意思不同\", \"fix\": \"是，我強烈地感覺到，這之後不會再有下一次了。\"}]",
+ "ttft_ms": 15381,
+ "type": "result",
+ "duration_ms": 17295,
+ "uuid": "bafbf733-85db-41ba-8697-63f7adf5d1de",
+ "ttft_stream_ms": 1620,
+ "time_to_request_ms": 31,
+ "first_content_frame_ms": 1620,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

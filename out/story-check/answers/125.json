@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 33186,
+ "stop_reason": "end_turn",
+ "session_id": "77683f64-f22c-45f4-9592-20eb5f4eacd8",
+ "total_cost_usd": 0.202142,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25815,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3641,
+  "output_tokens_details": {
+   "thinking_tokens": 2667
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25815
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3641,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25815,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25815,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3641,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25815,
+   "webSearchRequests": 0,
+   "costUSD": 0.202142,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2667,
+   "cacheCreationEphemeral5mInputTokens": 25815,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 26, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「보안」在此指保密與資訊管控（下一句對方隨即聯想到保密協議），譯文寫成注重「安全方面的問題」，會被理解成重視人身或行車安全\", \"fix\": \"其次，W公司相較於其他翼來說更注重保密方面的問題。\"}, {\"n\": 43, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 前半句是母親在制止自己的孩子「喂，妳太纏人的話……」，後半句才向唐吉訶德道歉，譯文把前半句也寫成對唐吉訶德的致歉\", \"fix\": \"孩子，別這樣一直纏著人家……真的，對不起。我的孩子她……\"}, {\"n\": 46, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「같은 바닥 처지끼리」是指大家都在同一行混飯吃，即同業，譯文寫成「立場一致」，變成雙方主張或立場相同\", \"fix\": \"這說的什麼話？既然我們都是同行，就沒必要說場面話了吧。\"}, {\"n\": 59, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"這句引用第 46 句的「같은 바닥 처지끼리」，意思是同業之間，浮士德是對被視為同行表示遺憾，譯文寫成「立場一致」，意思不同\", \"fix\": \"……「我們都是同行」。這種說法可真令人遺憾。\"}, {\"n\": 64, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「휘적거리던 팔」是一直在揮動的手臂，譯文寫成「懸著的手臂」，動作不符\", \"fix\": \"聽到這個問題，薩莎揮動著的手臂都停了下來，她像是在苦思冥想著或是回憶些什麼……過了一會兒，她開口了。\"}, {\"n\": 65, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「온통」修飾「붉은색」，是說怪物全身都是紅的，譯文寫成到處都是紅色的怪物，變成在說怪物的分布\", \"fix\": \"……嗯，怎麼說呢？雖說那些怪物全身上下都是紅色的……眼睛的顏色很重要嗎？\"}, {\"n\": 139, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「특이점 연계 사업」是鴻園與奇點相關聯的事業（業務），譯文寫成「合作企業」，變成在問合作公司的淨收入\", \"fix\": \"在這30年間，鴻園的奇點相關事業的季度淨收入和下年度的財務負債預估，以及近五年登記的丸的製作方式……關於這些的數量。\"}]",
+ "ttft_ms": 25903,
+ "type": "result",
+ "duration_ms": 33232,
+ "uuid": "01f9c421-c022-4a3c-bd8a-68f75a07a34a",
+ "ttft_stream_ms": 1901,
+ "time_to_request_ms": 45,
+ "first_content_frame_ms": 1901,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

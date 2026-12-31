@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 36583,
+ "stop_reason": "end_turn",
+ "session_id": "781c03bb-d8e6-46e0-abb1-0c60448c4f86",
+ "total_cost_usd": 0.19691699999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23450,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3971,
+  "output_tokens_details": {
+   "thinking_tokens": 3013
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23450
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3971,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23450,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23450,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3971,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23450,
+   "webSearchRequests": 0,
+   "costUSD": 0.19691699999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3013,
+   "cacheCreationEphemeral5mInputTokens": 23450,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 1, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「이대로 가면」是「再這樣下去」，譯文誤解成速度，寫成「以這個速度」\", \"fix\": \"再……再這樣下去……\"}, {\"n\": 8, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是問已經在逃的但丁「為什麼要逃」，譯文變成質疑他是否打算逃跑\", \"fix\": \"這是什麼意思，經理？你為什麼要逃跑？\"}, {\"n\": 13, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是現在進行的狀態，指維吉里烏斯現在聽不懂我的聲音，譯文寫成只有剛才那一次沒聽懂\", \"fix\": \"維吉里烏斯他……現在聽不懂我說的話。\"}, {\"n\": 16, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「다녀 왔을 가능성」是推測已經去過鏡像世界，譯文「可能會造訪」變成尚未發生的事\", \"fix\": \"照浮士德所說，你可能已經在夢中造訪過數個鏡像世界……\"}, {\"n\": 19, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「나뒹굴지 말고」是叫他別在地上打滾，譯文寫成別添麻煩\", \"fix\": \"所以別在那裡滾來滾去……\"}, {\"n\": 23, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是他正煩躁地擦掉手上的油汙，所以不好搭話，譯文只說他手上沾滿油汙，漏掉了煩躁擦拭這個不宜搭話的原因\", \"fix\": \"但看來現在不適合跟正煩躁地擦著手上油汙的他進行談話。\"}, {\"n\": 93, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是真正的但丁被藏在某處，有人帶來一個高度發達、自以為能獨立思考的東西頂替他，譯文寫成真正的但丁自己躲起來並用技術讓我深信不疑\", \"fix\": \"說不定真正的「但丁」被藏在某處，而有人帶來了某個高度發達、甚至深信自己能夠獨立思考的東西，由此頂替了他的角色。\"}, {\"n\": 104, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「我們必須背負一生的那場戰鬥」，戰鬥是背負的對象，譯文寫成「必須背負一生才戰鬥」，關係錯亂\", \"fix\": \"一生只是旁觀的你……是不會懂得我們必須背負一生的那場戰鬥的……\"}]",
+ "ttft_ms": 29664,
+ "type": "result",
+ "duration_ms": 36612,
+ "uuid": "ed3b0de9-803f-43cc-be47-e3d83c34b27d",
+ "ttft_stream_ms": 2037,
+ "time_to_request_ms": 31,
+ "first_content_frame_ms": 2037,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

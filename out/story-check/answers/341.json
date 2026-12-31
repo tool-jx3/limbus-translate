@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29633,
+ "stop_reason": "end_turn",
+ "session_id": "fd4d9e9d-6720-476a-8f81-d1f0c29ecbff",
+ "total_cost_usd": 0.17849199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22201,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3362,
+  "output_tokens_details": {
+   "thinking_tokens": 2610
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22201
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3362,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22201,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22201,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3362,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22201,
+   "webSearchRequests": 0,
+   "costUSD": 0.17849199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2610,
+   "cacheCreationEphemeral5mInputTokens": 22201,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 3, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「잔챙이」是不值一提的小嘍囉，ZH 寫成「殘兵」，變成戰敗後剩下的士兵\", \"fix\": \"這些人只是小嘍囉罷了。\"}, {\"n\": 36, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 承接前文，指的是惜春問起的那一個神秘人物對唐吉訶德格外感興趣，ZH 寫成複數「他們」，指錯了對象\", \"fix\": \"那傢伙似乎對那個人格外感興趣。\"}, {\"n\": 87, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是轉述對方說目前已經在走註冊程序，ZH 寫成現在就可以去辦理，把進行中的事變成尚未開始的可能\", \"fix\": \"是的。據說因為是簡單的裝備，所以現在正在辦理註冊手續。\"}, {\"n\": 115, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「그들의 몫이 아니니」是說能完整感受演奏之美的福分並不屬於他們，ZH 把「몫」譯成「分內之事」，變成那不是他們的職責\", \"fix\": \"但能夠完整感受這種美妙演奏的，卻偏偏不是他們……多麼令人不甘啊。\"}, {\"n\": 137, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說他們首次回收了黃金枝這個當初集結的目的，所以情緒高昂也很合理，ZH 卻把首次回收金枝寫成他們聚集在一起的原因，因果錯置\", \"fix\": \"畢竟罪人們首次成功地回收了他們聚集在一起的理由——金枝，這也情有可原。\"}, {\"n\": 144, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「햄버그」是漢堡排，ZH 寫成「漢堡」，變成夾麵包的漢堡\", \"fix\": \"哦～那裡是不是還開著家漢堡排好吃到出名的連鎖餐廳來著？\"}]",
+ "ttft_ms": 24028,
+ "type": "result",
+ "duration_ms": 29667,
+ "uuid": "053e2c3b-1c56-4db2-9433-73144872cda1",
+ "ttft_stream_ms": 1658,
+ "time_to_request_ms": 33,
+ "first_content_frame_ms": 1658,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

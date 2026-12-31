@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29221,
+ "stop_reason": "end_turn",
+ "session_id": "86678b45-9958-4f23-91ee-fc99885e1d03",
+ "total_cost_usd": 0.138332,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 16721,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2724,
+  "output_tokens_details": {
+   "thinking_tokens": 2024
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 16721
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2724,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 16721,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 16721,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2724,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 16721,
+   "webSearchRequests": 0,
+   "costUSD": 0.138332,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2024,
+   "cacheCreationEphemeral5mInputTokens": 16721,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 11, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「네」是良秀答應對方的條件，譯文「啊」成了單純的感嘆，沒有應允的意思\", \"fix\": \"……好。\"}, {\"n\": 12, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「맞지?」是向對方求證「對吧？」，譯文寫成指著東西說「這個」\", \"fix\": \"對吧？\"}, {\"n\": 13, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是問自己是不是躲得很好（숨어 있었지），譯文寫成畫得很好\", \"fix\": \"我躲得很好對吧？\"}, {\"n\": 75, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「나아가려고 하자」接後句的過去式，是說當時正想往前走，譯文寫成尚未發生的假設\", \"fix\": \"當妳想往前邁進時……\"}, {\"n\": 77, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「감쌌던 것처럼」是說蛛絲過去曾纏住妳的腳，譯文寫成將來才會發生，也漏了「就像……那樣」的比況\", \"fix\": \"就像曾經纏上你的腳踝那樣。\"}, {\"n\": 84, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說她忘記這裡生活的歲月太長，沒資格一口否定，譯文把「斷然否定」寫成她說要一刀兩斷否定一切，失去「太久而不足以否定」的關係\", \"fix\": \"要一口否定的話……妳忘了這裡活到現在的時間，未免也太過漫長了吧？\"}, {\"n\": 122, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「너의 소망」指但丁一個人的願望，譯文寫成「你們的願望」，指錯了對象\", \"fix\": \"至今為止，它不是一直在實現你的願望嗎？\"}]",
+ "ttft_ms": 22922,
+ "type": "result",
+ "duration_ms": 29273,
+ "uuid": "f13003c9-b6e8-4bbf-94dc-369b7ff6e5d2",
+ "ttft_stream_ms": 1414,
+ "time_to_request_ms": 51,
+ "first_content_frame_ms": 1414,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

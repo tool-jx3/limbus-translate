@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 19222,
+ "stop_reason": "end_turn",
+ "session_id": "78ebc36e-de7d-406f-a3fe-c3e46703c8ea",
+ "total_cost_usd": 0.176127,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 26016,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2290,
+  "output_tokens_details": {
+   "thinking_tokens": 2140
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 26016
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2290,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 26016,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 26016,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2290,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 26016,
+   "webSearchRequests": 0,
+   "costUSD": 0.176127,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2140,
+   "cacheCreationEphemeral5mInputTokens": 26016,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 124, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「더럽게」是加強程度的副詞（有夠、超級），「깐깐」是挑剔、龜毛，整句是嫌對方規矩多、太計較；ZH 照字面譯成「骯髒」，又把「깐깐」譯成「糾纏不休」，意思不同\", \"fix\": \"有夠龜毛。\"}]",
+ "ttft_ms": 18150,
+ "type": "result",
+ "duration_ms": 19259,
+ "uuid": "7f8c528e-9cf2-4f5d-9b7b-e3d21c2d1a57",
+ "ttft_stream_ms": 1507,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1507,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

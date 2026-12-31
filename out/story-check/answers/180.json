@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 19591,
+ "stop_reason": "end_turn",
+ "session_id": "c308a83c-189d-4f17-93c8-1ad681698db5",
+ "total_cost_usd": 0.148387,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21492,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2034,
+  "output_tokens_details": {
+   "thinking_tokens": 1880
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21492
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2034,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21492,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21492,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2034,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21492,
+   "webSearchRequests": 0,
+   "costUSD": 0.148387,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1880,
+   "cacheCreationEphemeral5mInputTokens": 21492,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 28, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「터벅터벅」是拖著步子、無力緩慢地走，「걸터앉아」是在座位上坐下，譯文寫成「大步」走過並「跨坐」，動作的樣子不符\", \"fix\": \"他拖著沉重的步伐從靜下來的罪人們之間走過，在巴士前方的坐席上坐了下來。\"}]",
+ "ttft_ms": 18505,
+ "type": "result",
+ "duration_ms": 19627,
+ "uuid": "699c349e-b955-4986-9f71-b20be4826432",
+ "ttft_stream_ms": 1350,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1350,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

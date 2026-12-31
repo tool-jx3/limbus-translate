@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21874,
+ "stop_reason": "end_turn",
+ "session_id": "c20d7c79-b0b3-40ed-b978-13ba26ad7c58",
+ "total_cost_usd": 0.185067,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 26500,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2616,
+  "output_tokens_details": {
+   "thinking_tokens": 2056
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 26500
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2616,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 26500,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 26500,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2616,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 26500,
+   "webSearchRequests": 0,
+   "costUSD": 0.185067,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2056,
+   "cacheCreationEphemeral5mInputTokens": 26500,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 10, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「뺏기지 않는 게 중요」是說不讓金枝被搶走才重要，譯文寫成「奪回金枝」，變成金枝已經被奪走\", \"fix\": \"……當作是不幸中的大幸吧，畢竟沒什麼比不讓那金枝被奪走更重要了，對吧？\"}, {\"n\": 80, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「대단히. 반갑습니다」是說非常高興見到各位，譯文寫成致以崇高的謝意，把問候變成道謝\", \"fix\": \"今天在場的各位，非常。高興見到你們。\"}, {\"n\": 102, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「잔잔하게 수다를 떨고」只是小聲閒聊，譯文寫成「說風涼話」，多了譏諷的意思\", \"fix\": \"大部分人都是一副對已經知曉的情報索然無味的模樣，要嘛在走神，要嘛在悄悄地閒聊。\"}, {\"n\": 137, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「그 안에만 있으면」是說只要人待在建築物裡面，譯文誤解成「在其承受範圍內」\", \"fix\": \"應用了P公司奇點的建築物具有很強的伸縮性，只要待在建築物裡面，基本不會遇到崩塌或是塌陷事故。所以他們應該是得出了居住地受到拉．曼查領外圍的影響也沒有關係的結論。\"}]",
+ "ttft_ms": 18519,
+ "type": "result",
+ "duration_ms": 21936,
+ "uuid": "e525d6ce-d87c-4b4f-9bb1-fa57ef066472",
+ "ttft_stream_ms": 1420,
+ "time_to_request_ms": 61,
+ "first_content_frame_ms": 1420,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

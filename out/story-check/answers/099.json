@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22648,
+ "stop_reason": "end_turn",
+ "session_id": "d9968f9c-7408-491f-9cbe-a0d6869212ad",
+ "total_cost_usd": 0.14950200000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20511,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2335,
+  "output_tokens_details": {
+   "thinking_tokens": 1788
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20511
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2335,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20511,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20511,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2335,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20511,
+   "webSearchRequests": 0,
+   "costUSD": 0.14950200000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1788,
+   "cacheCreationEphemeral5mInputTokens": 20511,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 8, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是疲憊的孩子（李箱）點頭同意後，另一個孩子（良秀）開始飛快穿越走廊，譯文只有一個主詞，變成點頭的孩子自己跑過走廊\", \"fix\": \"疲憊不堪的孩子點了點頭表示同意後，另一個孩子就比任何人都快地開始穿過走廊。\"}, {\"n\": 42, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「웃으려다가」是正要自嘲地笑卻沒笑成，譯文寫成已經笑了\", \"fix\": \"惜春本想自嘲地笑一笑，隨後卻又緩緩調整呼吸看向我們。\"}, {\"n\": 48, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「덤덤하게」是平靜、淡然地接受，譯文「欣然接受」變成樂意接受，也和後文的不甘與遺憾不合\", \"fix\": \"丟下我吧。如果我該面對的結局是落選的話，我也想坦然地接受。\"}, {\"n\": 125, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「고위 권속 혈귀」是指身為高階眷屬的血魔本身，譯文寫成「高階血魔的眷屬」，「高階」修飾的對象錯了\", \"fix\": \"沒想到高階眷屬的血魔居然那般強大。和棲身在鴻園的長老擁有的力量完全不同。\"}]",
+ "ttft_ms": 18554,
+ "type": "result",
+ "duration_ms": 22686,
+ "uuid": "3b5ac633-634a-4b22-add8-43df74faa1e3",
+ "ttft_stream_ms": 1654,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1654,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

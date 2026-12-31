@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 41894,
+ "stop_reason": "end_turn",
+ "session_id": "96c2b576-e6fd-4c39-9534-ebeec96337e5",
+ "total_cost_usd": 0.215622,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23175,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4975,
+  "output_tokens_details": {
+   "thinking_tokens": 3695
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23175
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4975,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23175,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23175,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4975,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23175,
+   "webSearchRequests": 0,
+   "costUSD": 0.215622,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3695,
+   "cacheCreationEphemeral5mInputTokens": 23175,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 4, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「噴出憎恨與一切邪惡」是修飾那頭鯨的傳聞，整句說的是我們最終遇上了牠；ZH 寫成面對鯨時仇恨與邪惡當場噴湧而出\", \"fix\": \"最終，我們面對了那頭據說會噴湧出仇恨與世上所有邪惡的鯨……\"}, {\"n\": 20, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說船員們漂浮在湖面上並逐一被吞食，ZH 只寫漂浮，漏掉被吞食\", \"fix\": \"那些獻上生命追隨她的船員們漂浮在郊區的湖面上，一個個被吞噬，但她甚至看都不看一眼。\"}, {\"n\": 32, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「잠시」是指蝴蝶短暫停落在水坑上，ZH 寫成過了片刻之後才落下\", \"fix\": \"就這樣，它在一個水坑上短暫地停落了下來。\"}, {\"n\": 42, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說它們並沒有在說什麼，自己一直在聽；ZH 寫成是自己聽不懂\", \"fix\": \"它們並沒有在說什麼，儘管我一直在聽著。\"}, {\"n\": 47, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 說的是必須緊緊待在經理身邊才能解決，呼應下一句主角一走遠臉就再次被覆蓋；ZH 寫成需要經理幫忙\", \"fix\": \"我想……的確，若不緊緊待在經理老爺身邊，這件事便無法解決。\"}, {\"n\": 51, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是自我與感覺（감각）被白色黏膜掩蓋，ZH 把感覺寫成身體\", \"fix\": \"不止是它們的感覺，還有它們的自我意識，全部被掩蓋在那層蒼白色的薄膜之下了。\"}, {\"n\": 61, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是原以為良秀會嫌這種事麻煩，ZH 寫成驚訝她很會照顧小孩\", \"fix\": \"我還以為良秀小姐會嫌這種事麻煩……還真不可思議。\"}, {\"n\": 70, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說明明用「일. 말.」這個縮寫（即第 72 句「總之先說吧」的縮略）就能了事，ZH 的「要一．完」與該句對不上，也沒有譯出「這樣就能了結」的意思\", \"fix\": \"錯了，小不點家主。明明用總．說．就能了結……看來妳還不懂縮短的美妙啊。\"}, {\"n\": 86, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是一種介於慘叫與呻吟之間的可怕聲音，ZH 寫成慘叫、呻吟以及介於兩者之間的聲音三種並列\", \"fix\": \"介於慘叫與呻吟之間的可怕聲音從繩子的縫隙間逐漸傳出，但是這個孩子並沒有停下刀的意思。\"}, {\"n\": 148, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「我的一切」也停止了，下文接著說自己停止關心；ZH 寫成我周圍的一切\", \"fix\": \"九人會的崩裂粉碎了一切，我的一切也隨之戛然而止。\"}]",
+ "ttft_ms": 33072,
+ "type": "result",
+ "duration_ms": 41945,
+ "uuid": "71fb0007-1f30-4e59-aaf6-00124565cd8b",
+ "ttft_stream_ms": 1314,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 1314,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

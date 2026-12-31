@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27794,
+ "stop_reason": "end_turn",
+ "session_id": "d5e268af-e86e-4265-a304-ece16dc4059e",
+ "total_cost_usd": 0.17522700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23796,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2800,
+  "output_tokens_details": {
+   "thinking_tokens": 2459
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23796
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2800,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23796,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23796,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2800,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23796,
+   "webSearchRequests": 0,
+   "costUSD": 0.17522700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2459,
+   "cacheCreationEphemeral5mInputTokens": 23796,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 25, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是請「與候選人走散的勢力」留在原地，譯文寫成請「淘汰的候選人與其附屬的勢力」待在原地，對象弄錯\", \"fix\": \"看來是花費了太多時間而沒辦法移動到牆內。請與候選人走散的勢力待在原地不要移動哦。\"}, {\"n\": 56, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「놈들」是複數，指賈丘與賈環兩人，譯文寫成單數的「那傢伙」\", \"fix\": \"我們接下來要面對的那些傢伙……\"}, {\"n\": 123, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「어버이」是父母，這裡指把他變成血魔的父親，譯文寫成指祖先的「祖上」\", \"fix\": \"啊啊……父親啊，請原諒我未經允許再一次……\"}]",
+ "ttft_ms": 25646,
+ "type": "result",
+ "duration_ms": 27825,
+ "uuid": "ba9df8d6-d907-4393-8762-1064f7e629f8",
+ "ttft_stream_ms": 1337,
+ "time_to_request_ms": 31,
+ "first_content_frame_ms": 1337,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

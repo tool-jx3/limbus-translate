@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 34114,
+ "stop_reason": "end_turn",
+ "session_id": "12827dd8-3dcd-485b-b7ca-91d346aa7c48",
+ "total_cost_usd": 0.21679199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 28273,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3759,
+  "output_tokens_details": {
+   "thinking_tokens": 3261
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 28273
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3759,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 28273,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 28273,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3759,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 28273,
+   "webSearchRequests": 0,
+   "costUSD": 0.21679199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3261,
+   "cacheCreationEphemeral5mInputTokens": 28273,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 46, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「상소를 올리려 하네」是打算向上呈遞這份上疏（奏疏），譯文寫成法律上的「上訴」，還多出原文沒有的「賭一把」\", \"fix\": \"下週，老夫打算呈上這份奏疏。到那時為止……保護好我這老傢伙。\"}, {\"n\": 64, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「다른 노인」，指另一位老人（右議政），譯文漏掉「另一位」，會與前文已遇害的左議政混淆\", \"fix\": \"正在睡夢中的另一位老人被未知的聲響驚醒。\"}, {\"n\": 65, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「게 누구 없느냐」是呼喚下人、問有沒有人在，譯文寫成質問來者是誰\", \"fix\": \"什麼……來人，沒有人在嗎？\"}, {\"n\": 84, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 承接前句，是孩子帶著友人與劍契眾人，由孩子自己期盼重返之日，譯文寫成友人與眾人在等待他率領他們回來\", \"fix\": \"他帶著這些友人，以及在S公司內以劍契組之名舞劍的眾人，期盼著終有一日能捲土重來。\"}]",
+ "ttft_ms": 30608,
+ "type": "result",
+ "duration_ms": 34146,
+ "uuid": "07e0e5f5-26d4-4615-862b-25a56550769a",
+ "ttft_stream_ms": 1689,
+ "time_to_request_ms": 31,
+ "first_content_frame_ms": 1689,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

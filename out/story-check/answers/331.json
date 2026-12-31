@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27718,
+ "stop_reason": "end_turn",
+ "session_id": "783e5f1c-4487-4174-b970-dc5765df18d3",
+ "total_cost_usd": 0.182337,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23590,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3207,
+  "output_tokens_details": {
+   "thinking_tokens": 2633
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23590
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3207,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23590,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23590,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3207,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23590,
+   "webSearchRequests": 0,
+   "costUSD": 0.182337,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2633,
+   "cacheCreationEphemeral5mInputTokens": 23590,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 29, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是說那些人之中「有幾個人」的外貌可能不是治療副作用造成的，譯文寫成「包含那些人的外貌變化在內的一系列情況」，對象從部分人變成全部人，還多出其他情況\", \"fix\": \"缺失……這麼說，那些人當中有幾個人的外貌，也可能並不是由於「治療」的副作用所導致了。\"}, {\"n\": 57, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「열 번 정도」，即十次左右，譯文寫成「十幾次」，也和後文更正的「一天十次」對不上\", \"fix\": \"沒問題的。決鬥的話，我小時候就已經經歷過十次左右了。\"}, {\"n\": 97, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「從逐漸消逝又存續的一切」修飾「閉合著的」，指刀鞘對這一切是封閉的，譯文寫成從萬物之中拿起刀鞘\", \"fix\": \"拿著對逐漸消逝又不斷存續下去的萬物……始終緊閉的、屬於自己的刀鞘。\"}, {\"n\": 100, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是列舉她已失去的記憶（為何回來、想守護的是什麼、思念的是什麼），接到下一句的「已一無所有」，譯文寫成反問她是否想守護或眷戀什麼\", \"fix\": \"妳為何會回到這裡，想要守護的是什麼，一直眷戀著的又是什麼……\"}]",
+ "ttft_ms": 23403,
+ "type": "result",
+ "duration_ms": 27763,
+ "uuid": "75b4eaba-d149-43a1-aad3-c73c2cc468a8",
+ "ttft_stream_ms": 1503,
+ "time_to_request_ms": 45,
+ "first_content_frame_ms": 1503,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

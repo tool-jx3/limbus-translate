@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25197,
+ "stop_reason": "end_turn",
+ "session_id": "d61059d1-f054-4f54-8b9c-476b325e3533",
+ "total_cost_usd": 0.167902,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21403,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3032,
+  "output_tokens_details": {
+   "thinking_tokens": 2409
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21403
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3032,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21403,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21403,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3032,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21403,
+   "webSearchRequests": 0,
+   "costUSD": 0.167902,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2409,
+   "cacheCreationEphemeral5mInputTokens": 21403,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 74, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說對方當年敬禮的對象並不是本人（只是海報），是已發生的事；譯文寫成「不需要你對著真人敬禮」，變成有沒有必要的問題\", \"fix\": \"哎呀，你又不是對著我本人敬的禮，就別這麼說了。\"}, {\"n\": 83, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 的「째로」是連同那個叛徒把你們一起砍死，譯文只剩下要殺叛徒一人，漏掉了對其他人的威脅\", \"fix\": \"但現在我要把你們連同那個混帳叛徒一起切得稀碎。\"}, {\"n\": 99, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「장교」是軍官，譯文寫成「將軍」，軍階不符\", \"fix\": \"……說完了嗎？這麼說的話，那個現在還自認為是戰時軍官的老頑固……\"}, {\"n\": 123, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「아늑하다」是溫馨舒適，用來和後面的毛骨悚然對比；譯文寫成「幽靜」，意思不同，對比也消失了\", \"fix\": \"雖然看起來很舒適……但偶爾會有毛骨悚然的感覺湧上心頭。\"}, {\"n\": 139, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「저마다」是每個人各自發出呻吟，譯文寫成「爭先恐後」，多了互相搶先的意思\", \"fix\": \"浮士德話音剛落，罪人們就各自發出一聲聲哀嚎，搖搖晃晃地向前走去。\"}]",
+ "ttft_ms": 20974,
+ "type": "result",
+ "duration_ms": 25241,
+ "uuid": "a6badb3d-6af3-44bb-b9c8-4f577cbc236d",
+ "ttft_stream_ms": 1328,
+ "time_to_request_ms": 44,
+ "first_content_frame_ms": 1328,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

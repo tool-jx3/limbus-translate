@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24172,
+ "stop_reason": "end_turn",
+ "session_id": "3b3486d3-de62-4d33-a534-a209de99ab32",
+ "total_cost_usd": 0.16728200000000001,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22623,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2696,
+  "output_tokens_details": {
+   "thinking_tokens": 2193
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22623
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2696,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22623,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22623,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2696,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22623,
+   "webSearchRequests": 0,
+   "costUSD": 0.16728200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2193,
+   "cacheCreationEphemeral5mInputTokens": 22623,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 13, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是壓力朝所有方向迸發出去，譯文的「從四面八方」把方向寫成了來源\", \"fix\": \"強大的壓力向四面八方散開。\"}, {\"n\": 51, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「我將與你立下我的約」，立約的主體是說話者，譯文寫成因為對方應當來與我立約，主體顛倒，還多了因果\", \"fix\": \"「……然吾將與汝立下吾之誓約……」\"}, {\"n\": 64, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「뼈가 굵은」是慣用語，指入社後資歷深、經驗老到，譯文照字面誤解成體格最為強壯\", \"fix\": \"即使是入社後已歷練頗深的鎚們，也會在接連不斷的「淨化」中逐漸感到疲憊，但這孩子卻沒有流露出一絲倦意。\"}, {\"n\": 77, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 說的是此刻正在孩子面前遭她攻擊的那些人連被震懾的力氣都沒有，譯文寫成那兩名鎚如果直面孩子會如何的假設，對象與事實性都錯了\", \"fix\": \"因為，那些正面對著這孩子的人，連感到震撼的力氣都沒有了。\"}]",
+ "ttft_ms": 20080,
+ "type": "result",
+ "duration_ms": 24213,
+ "uuid": "e11068bc-17fe-4780-bbae-afb948226773",
+ "ttft_stream_ms": 1863,
+ "time_to_request_ms": 40,
+ "first_content_frame_ms": 1863,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

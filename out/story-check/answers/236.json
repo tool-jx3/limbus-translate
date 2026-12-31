@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 23003,
+ "stop_reason": "end_turn",
+ "session_id": "ec165afa-da62-4484-b8a7-cd3fb208c7c3",
+ "total_cost_usd": 0.164057,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22594,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2542,
+  "output_tokens_details": {
+   "thinking_tokens": 1866
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22594
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2542,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22594,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22594,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2542,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22594,
+   "webSearchRequests": 0,
+   "costUSD": 0.164057,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1866,
+   "cacheCreationEphemeral5mInputTokens": 22594,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 17, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「불경한」是「不敬的、褻瀆的」，譯文寫成「不潔的」，與後文形容車輛的「불결한（不潔）」混淆\", \"fix\": \"砍下那不敬的旅者的頭顱。\"}, {\"n\": 76, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「전기」是電，譯文寫成「火星」；「시험에 들게 되겠지」是面臨試煉、考驗，譯文寫成「審判」\", \"fix\": \"很快，那個世界也將經歷一場由烈火，滾油與電流織成的暴風雨。在那個世界的這孩子將也經歷一場類似，但截然不同的試煉。\"}, {\"n\": 79, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是孩子連自己選擇的道路都無法走下去，譯文寫成「無法改變自己的道路」，意思不同\", \"fix\": \"那孩子在火焰中哭泣。即使他不停的揮舞著手中的鐵器，他也無法執握住任何東西，連自己選擇的道路都無法走下去，也終將被火焰燃盡。\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是當時沒有人掌握、注意到希斯克利夫正在做什麼，譯文寫成沒人能猜到他「接下來」的行動\", \"fix\": \"而我們之中沒有任何人注意到他的行動。\"}, {\"n\": 121, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「묵사발이 되다」是被打得稀爛、慘遭修理，譯文寫成只是挨一頓痛罵，後果的性質與程度不符\", \"fix\": \"難道你們是想讓老闆知道，你們在打架時把機台砸碎了，然後所有人一起被打得稀巴爛嗎？\"}]",
+ "ttft_ms": 18321,
+ "type": "result",
+ "duration_ms": 23052,
+ "uuid": "ffe15957-f227-4cab-9eae-6109e88b55a5",
+ "ttft_stream_ms": 1281,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 1281,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25426,
+ "stop_reason": "end_turn",
+ "session_id": "364d1bd3-5331-41bb-8313-67f93f163750",
+ "total_cost_usd": 0.240012,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 36317,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2909,
+  "output_tokens_details": {
+   "thinking_tokens": 2466
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 36317
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2909,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 36317,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 36317,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2909,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 36317,
+   "webSearchRequests": 0,
+   "costUSD": 0.240012,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2466,
+   "cacheCreationEphemeral5mInputTokens": 36317,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 58, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是賈環親手把我們全員打到瀕死（빈사 상태로 만들고서），譯文只寫「在我們瀕臨死亡之時」，漏掉了是他造成的\", \"fix\": \"他將我們所有人打到瀕臨死亡，用輕蔑的眼神俯視著我們，以毒蛇般的聲音吐露著話語，而那一瞬間，似乎在鴻璐的記憶中被改寫為了閒聊。\"}, {\"n\": 61, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「진짜」是無言以對的感嘆（真是的），譯文寫成反問真假的「真的嗎」\", \"fix\": \"哈哈哈……真是的。你到底是在開玩笑呢，還是出於擔心才這麼說的呢。\"}, {\"n\": 78, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「그쪽들」是指鴻璐一行人整體很會引來不必要的注意，譯文寫成只是「你們之中有人」\", \"fix\": \"我看著就覺得，你們這群人似乎很擅長吸引不必要的注意……而我喜歡安靜行事。\"}]",
+ "ttft_ms": 23277,
+ "type": "result",
+ "duration_ms": 25472,
+ "uuid": "8423933b-189f-44c2-9104-536e85e3438c",
+ "ttft_stream_ms": 1297,
+ "time_to_request_ms": 45,
+ "first_content_frame_ms": 1298,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 19605,
+ "stop_reason": "end_turn",
+ "session_id": "9087e779-066d-4f90-9fdf-ada5352165ca",
+ "total_cost_usd": 0.162392,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23173,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2314,
+  "output_tokens_details": {
+   "thinking_tokens": 1943
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23173
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2314,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23173,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23173,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2314,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23173,
+   "webSearchRequests": 0,
+   "costUSD": 0.162392,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1943,
+   "cacheCreationEphemeral5mInputTokens": 23173,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 56, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「흥분한」指冬柏因為被瞞著而情緒激動、動怒，ZH 寫成「焦慮」，變成擔憂不安的意思\", \"fix\": \"我明白你很激動，但請注意對靈之哥的說話方式，冬柏。\"}, {\"n\": 82, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「很快就要到那個時間了」，指即將來臨的後巷深宵（下一句的清掃浪潮），ZH 寫成「眼下的時間」，變成在說現在的時刻\", \"fix\": \"但不管怎麼說，很快就要到那個時間了……\"}, {\"n\": 100, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說由但丁帶路這個想法似乎從未經過大家同意，ZH 寫成沒有辦法達成共識，把「未曾商議」誤為「無法達成」\", \"fix\": \"看起來這是個未曾達成共識的想法啊……\"}]",
+ "ttft_ms": 16880,
+ "type": "result",
+ "duration_ms": 19662,
+ "uuid": "2a3723c8-82a5-47d6-95de-88f0a478cde4",
+ "ttft_stream_ms": 1512,
+ "time_to_request_ms": 56,
+ "first_content_frame_ms": 1512,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

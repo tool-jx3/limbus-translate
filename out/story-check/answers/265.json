@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 35519,
+ "stop_reason": "end_turn",
+ "session_id": "9abb6a80-837a-468d-8728-43e61ec62062",
+ "total_cost_usd": 0.184902,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20223,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4177,
+  "output_tokens_details": {
+   "thinking_tokens": 3410
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20223
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4177,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20223,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20223,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4177,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20223,
+   "webSearchRequests": 0,
+   "costUSD": 0.184902,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3410,
+   "cacheCreationEphemeral5mInputTokens": 20223,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 20, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是萬物成了無法給我任何刺激與感動的「點」，譯文把「感激（感動）」寫成「靈感」，也漏掉「刺激」，並把「點」寫成「點滴」\", \"fix\": \"如今萬物皆化為不過爾爾的點，再也無法給我任何刺激與感動。\"}, {\"n\": 36, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「當時以為」看見了我們沒有的東西，後文隨即推翻這個想法，譯文寫成確實「發現了」，變成既定事實\", \"fix\": \"我們在……至少我在看到你的鏡子的時候，以為自己看見了我們身上沒有的東西。\"}, {\"n\": 68, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「요동치며」是悲戚地不斷搧動僅存的翅膀根部，譯文寫成「撫摸」，動作不符\", \"fix\": \"我以為我只是悲戚地搧動著僅存的翅膀根部，一直執著於研究之中……\"}, {\"n\": 73, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「어디까지라도」是指無論到什麼地步都要一直活下去，譯文寫成「無論在何處」，變成指地點\", \"fix\": \"總有一天會迎來註定的絕望……但正因如此……無論到何種地步……也一定要活下去。\"}, {\"n\": 115, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「멀지 않아」是問距離會不會太遠，譯文寫成時間上「太遲」\", \"fix\": \"會不會太遠了……？我們這麼慢，那傢伙那麼快。\"}, {\"n\": 150, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是公司和那些傢伙（其他罪人）都不會說什麼，譯文只提到公司，漏掉「쟤들」\", \"fix\": \"適當地應付我一下就好……那樣不管是公司還是那些傢伙，都不會對你有什麼怨言。你真的有必要……為我如此費心嗎？\"}]",
+ "ttft_ms": 30468,
+ "type": "result",
+ "duration_ms": 35782,
+ "uuid": "1612556b-9717-4074-860a-da9d25dd98dc",
+ "ttft_stream_ms": 1898,
+ "time_to_request_ms": 262,
+ "first_content_frame_ms": 1898,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

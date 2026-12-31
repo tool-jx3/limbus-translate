@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 34726,
+ "stop_reason": "end_turn",
+ "session_id": "73d3bc51-bb9f-47d6-924b-b8ee0fc0f049",
+ "total_cost_usd": 0.193142,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21635,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4236,
+  "output_tokens_details": {
+   "thinking_tokens": 3201
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21635
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4236,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21635,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21635,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4236,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21635,
+   "webSearchRequests": 0,
+   "costUSD": 0.193142,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3201,
+   "cacheCreationEphemeral5mInputTokens": 21635,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 41, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說對方完全不提那天在這裡發生了什麼事，譯文漏掉「在這裡發生了什麼事」，隻字不提的對象不明\", \"fix\": \"那一天。這裡究竟發生了什麼事，您隻字不提……僅僅只是掛著微笑。\"}, {\"n\": 55, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 後半是「是什麼把兄長（變成這樣）」的未完疑問，譯文漏掉「是什麼」，變成無法忍受的是兄長本人\", \"fix\": \"但我不論如何都無法忍受的是……究竟是什麼把兄長您……！\"}, {\"n\": 75, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的 공허 是聲音空洞、空虛，譯文寫成身體狀態上的「虛弱」\", \"fix\": \"浮士德呼喚我名字的聲音，原本就是這般空洞的嗎。\"}, {\"n\": 88, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是罪人們看著答案漸漸清晰而一再站起來，譯文寫成「扳回局勢」，變成戰況好轉\", \"fix\": \"正因能看著原本模糊的答案逐漸變得清晰，罪人們才能不斷地重新站起來。\"}, {\"n\": 104, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的 의지 是「意志」，指意志被徹底摧折，譯文誤作「意識」消失\", \"fix\": \"但這個人直到我們全員的呼吸與意志都被徹底摧折為止，直到自己的憤怒消失，幫派的聲譽恢復為止，都不會停止殺戮的吧。\"}, {\"n\": 107, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是仍不斷試圖站起來，尚未站起，譯文寫成已經站在面前\", \"fix\": \"明明已經遍體鱗傷了，目光卻還沒死去，仍不斷想要站起來啊。\"}, {\"n\": 121, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 明說「不需要安慰我們」，譯文整句漏掉，使「這」失去所指，也接不上下一句「需要安慰的另有其人」\", \"fix\": \"順便補充一句，不需要安慰我們，索德科長。別看這樣，這在我們研究員之間是近似幽默的對話。\"}, {\"n\": 131, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是以實瑪利自己覺得必須幫助但丁並平安地帶領，譯文寫成讓但丁去引導，帶領者弄反\", \"fix\": \"看但丁背負的重擔似乎有些吃力，我得幫助他，並平安地帶領大家的那股使命感……不知道什麼時候開始漸漸地萌芽……\"}]",
+ "ttft_ms": 27559,
+ "type": "result",
+ "duration_ms": 34772,
+ "uuid": "cb39eeaf-e791-46c4-b710-a09dedf2fe0c",
+ "ttft_stream_ms": 1699,
+ "time_to_request_ms": 45,
+ "first_content_frame_ms": 1699,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

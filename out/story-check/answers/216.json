@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28972,
+ "stop_reason": "end_turn",
+ "session_id": "82202113-adfd-48aa-8988-67ed2d22e436",
+ "total_cost_usd": 0.267522,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 40219,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3309,
+  "output_tokens_details": {
+   "thinking_tokens": 2591
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 40219
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3309,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 40219,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 40219,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3309,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 40219,
+   "webSearchRequests": 0,
+   "costUSD": 0.267522,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2591,
+   "cacheCreationEphemeral5mInputTokens": 40219,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 93, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 是有人拉扯「我們」的衣襟，譯文寫成只扯希斯克利夫一人的外套，人物不符\", \"fix\": \"有誰急切地扯了扯我們的衣襟。\"}, {\"n\": 107, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是托瑪的嘴詭異地張開，長長的觸角隨之冒出，譯文自行加上 KR 沒有的「他的頭上」，改變了觸角長出的位置\", \"fix\": \"托瑪的嘴部以一種古怪的方式裂開了，開始長出長長的觸角。\"}, {\"n\": 121, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是反問 L 公司拿員工去獻祭時是否徵得了他們的同意，員工是被獻祭的一方，譯文寫成員工心甘情願去獻祭別人\", \"fix\": \"L公司的員工，難道都是在徵得同意之後才被拿去獻祭的嗎？\"}, {\"n\": 130, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是因為「必須看遍一切」才不再注目於任何事物，譯文寫成所有事物都「只能眺望」，把義務變成了限制\", \"fix\": \"因為必須看著所有的事物，所以無論什麼都變得不再感興趣。\"}, {\"n\": 136, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是他們只顧眼前的事物而看不見未來，譯文寫成被「近在眼前的未來」所囚禁，意思相反\", \"fix\": \"他們只顧著眼前的事物，看不見未來，因此成不了大事，短暫的性命便就此結束。\"}, {\"n\": 142, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是推測鴻璐當時應該曾有過心，說的是過去，譯文寫成現在「還有著心」\", \"fix\": \"也就是……我認為你那時是有著心的。\"}]",
+ "ttft_ms": 23781,
+ "type": "result",
+ "duration_ms": 29005,
+ "uuid": "809bb4c6-8a0d-4744-8be2-33cb7c6a46fc",
+ "ttft_stream_ms": 1343,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1343,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

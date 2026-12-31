@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 35716,
+ "stop_reason": "end_turn",
+ "session_id": "48d98236-e0b8-4a0f-831d-7dd6bb73f5ae",
+ "total_cost_usd": 0.196507,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22308,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4236,
+  "output_tokens_details": {
+   "thinking_tokens": 2792
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22308
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4236,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22308,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22308,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4236,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22308,
+   "webSearchRequests": 0,
+   "costUSD": 0.196507,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2792,
+   "cacheCreationEphemeral5mInputTokens": 22308,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 22, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「아껴두다」是捨不得看完、把結局留著以後再讀，譯文「放到一旁」變成擱置不理\", \"fix\": \"結局，還是留著比較好呢。\"}, {\"n\": 23, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說從來沒有一本書讀到最後（끝까지 읽은 게 없다），譯文把「到最後」當成「結果」，變成最後還是沒有讀過\", \"fix\": \"你每天都是這樣說的，但從來沒有一本讀到最後不是嗎。\"}, {\"n\": 35, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「거미줄」是蜘蛛絲，與上一句要斬斷的東西相同，譯文寫成「蜘蛛巢」，會和組織名「蜘蛛巢」（거미집）混淆\", \"fix\": \"這個蜘蛛絲無論用多麼鋒利的刀斬下，到最後也仍斬不斷一般……\"}, {\"n\": 36, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「질기다」在此形容蜘蛛絲強韌、不易斷，譯文「頑固」選成了形容人性格的意思\", \"fix\": \"堅韌。\"}, {\"n\": 46, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「열어 줄게」是接下來要替她開門，譯文寫成門已經打開了\", \"fix\": \"通向那裡的門我來幫妳打開。看來這個地方，還會有客人前來拜訪呢。\"}, {\"n\": 56, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「말해줄게」是現在要告訴她，接著下文就開始描述那孩子，譯文寫成過去已經教過\", \"fix\": \"我來告訴妳吧。\"}, {\"n\": 62, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是果斷去除「不必要的東西」，譯文漏掉受詞，看不出切除的是什麼，極簡主義的說明因此不完整\", \"fix\": \"為了本質，像這樣毅然決然地切除掉不必要的東西。\"}, {\"n\": 72, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR「나는… 나는…!」只是「我……我……」，是想表明自己身分卻沒說完，譯文多了「會」，變成要說自己將做什麼\", \"fix\": \"呃……你們，以為做了這種事還能全身而退嗎？我……我可是……！\"}, {\"n\": 83, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「기골」指體格、骨架，與下文「肉體不會說謊」相應，譯文「骨氣」變成指志氣節操\", \"fix\": \"這種人……骨頭大多都很軟，骨架也不出色。\"}, {\"n\": 124, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「목을 긋고」是劃開脖子、割喉，譯文「割斷頭顱」說成了別的部位與動作\", \"fix\": \"割開最敬愛的隊長的喉嚨，整整兩個小時就拖著那遺體到處走，見人就懺悔自己犯下的罪行。\"}, {\"n\": 125, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是慶幸自己與「那個人」（그자，上一句的那名員工）沒有交情，譯文寫成平常沒跟人打好交情，對象變成泛指所有人\", \"fix\": \"邊慶幸自己平常就沒跟那傢伙打好什麼交情，邊見證了舞台的落幕。畢竟劇場一旦開始，除了奉陪到底，就別無他法了。\"}, {\"n\": 147, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「회사」是公司，說的是在這間公司裡最天才，譯文誤作「社會」，範圍不同\", \"fix\": \"我的身體素質不怎麼優秀，但卻擁有這公司裡最為天才的腦袋。\"}]",
+ "ttft_ms": 25451,
+ "type": "result",
+ "duration_ms": 35758,
+ "uuid": "cba078dd-0cbe-4366-b5ce-4b53d7fc8657",
+ "ttft_stream_ms": 1461,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1461,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

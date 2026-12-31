@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 38774,
+ "stop_reason": "end_turn",
+ "session_id": "9e029509-5563-477a-a485-9982ca64f4e6",
+ "total_cost_usd": 0.302682,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 43959,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4132,
+  "output_tokens_details": {
+   "thinking_tokens": 3202
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 43959
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4132,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 43959,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 43959,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4132,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 43959,
+   "webSearchRequests": 0,
+   "costUSD": 0.302682,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3202,
+   "cacheCreationEphemeral5mInputTokens": 43959,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 29, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「조곤한」是輕聲細語、低聲的意思，譯文寫成嗓音「沙啞」\", \"fix\": \"這孩子輕聲的獨白——或者說對話——是對她的刀說的。\"}, {\"n\": 35, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「따라가야 했던 걸까」是回顧過去，自問當初是否該好好沿著正道走，譯文寫成現在考慮自己是否也該走上這條路\", \"fix\": \"或許，我當初還是應該好好沿著正道走下去？\"}, {\"n\": 46, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「네놈들을 남김없이 토벌」是把你們一個不留地全部討伐，譯文寫成剿滅「你們的殘黨」，對象變成了殘餘勢力\", \"fix\": \"我們是來將你們一個不留地剿滅的。\"}, {\"n\": 68, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「숨까지 헐떡거리면서」是跑得氣喘吁吁，譯文寫成呼吸帶著擔憂，少了喘氣的意思，也接不上後文「跑得上氣不接下氣」\", \"fix\": \"但你不是立刻飛奔而來了嗎。甚至……還跑得氣喘吁吁。\"}, {\"n\": 96, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是沒有任何人會代替你為人生負責或替你活下去，譯文寫成沒有人「需要」為他人負責、他人「不需要」替我而活，把「不會」變成了「不必」\", \"fix\": \"我的死即是世界的終結，那我的生活與生存方式即是世界本身！我如此決定！沒有人會代替你為人生負責，也沒有人會替你活下去！！！\"}, {\"n\": 100, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「정하고 새겨준 거다」是已經定下善惡並刻在你們身上，譯文「我將決定」讀起來是還沒做、將要做的事\", \"fix\": \"我決定了這世間不容置疑的善與惡，並鐫刻在了你們身上！為了讓你們能堅定不移地活下去！！！\"}, {\"n\": 107, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「누구의 악이 그토록 억세고 강할지」是比較誰的惡更頑強、更強大，譯文寫成爭論「誰才是惡」\", \"fix\": \"看看誰的惡更為頑強、更為強大！來對決吧！！！\"}]",
+ "ttft_ms": 31545,
+ "type": "result",
+ "duration_ms": 38809,
+ "uuid": "3dc7ef95-6241-430b-b1f3-d28e46ce284c",
+ "ttft_stream_ms": 1801,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1802,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

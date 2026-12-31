@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22151,
+ "stop_reason": "end_turn",
+ "session_id": "bb565644-44a5-47aa-afa0-501140b4a758",
+ "total_cost_usd": 0.14783200000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20017,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2375,
+  "output_tokens_details": {
+   "thinking_tokens": 1989
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20017
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2375,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20017,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20017,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2375,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20017,
+   "webSearchRequests": 0,
+   "costUSD": 0.14783200000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1989,
+   "cacheCreationEphemeral5mInputTokens": 20017,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 10, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「전술적 맥락」是戰術上的脈絡、情境，譯文誤作「戰術文獻」，變成熟讀文件資料的意思\", \"fix\": \"就像是……被知曉裝備的所有細節、熟知戰術脈絡的某人動了手腳一樣。\"}, {\"n\": 130, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「눈도 다 녹았어」是陳述雪已經全部融化，譯文寫成「應該化了吧」的推測\", \"fix\": \"金色的花。我都不知道咆哮山莊也迎來了春天。雪也全都化了。\"}, {\"n\": 132, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「그렇게 보일 수도」是有所保留地說「或許看起來是那樣」，譯文寫成「我想應該是這樣的」，變成認同這很浪漫，與後文她的不滿不符\", \"fix\": \"或許看起來是這樣吧。他一定為這個花了不少錢。\"}]",
+ "ttft_ms": 19539,
+ "type": "result",
+ "duration_ms": 22190,
+ "uuid": "b4f84ebd-db44-4b3c-a041-a2528fd2d86f",
+ "ttft_stream_ms": 1214,
+ "time_to_request_ms": 38,
+ "first_content_frame_ms": 1214,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

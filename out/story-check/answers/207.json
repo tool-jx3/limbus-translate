@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 17499,
+ "stop_reason": "end_turn",
+ "session_id": "0cccb6bf-e9dd-467e-a030-e01fbdd279e6",
+ "total_cost_usd": 0.194767,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 30256,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2162,
+  "output_tokens_details": {
+   "thinking_tokens": 1781
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 30256
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2162,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 30256,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 30256,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2162,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 30256,
+   "webSearchRequests": 0,
+   "costUSD": 0.194767,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1781,
+   "cacheCreationEphemeral5mInputTokens": 30256,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 8, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是叫他在原地裝作不知情、靜靜躲著（숨어있으라고），ZH 漏掉「躲藏」，只剩裝作一無所知\", \"fix\": \"如果他說我應當場裝作自己一無所知、靜靜躲藏起來，我也會照做的。\"}, {\"n\": 50, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是推測「好像會出現有趣的結果」（나올 것 같아요），結果尚未出現，ZH 寫成已經得到結果\", \"fix\": \"好像會得到有趣的結果呢。我們去前臺看看吧？\"}, {\"n\": 138, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是從小時候起就時常看見（어렸을 때부터…보곤 했어），ZH 寫成只是小時候曾經看見過，少了持續與反覆的意思\", \"fix\": \"而我從小時候起，就時常看見在這宅邸裡去世的媽媽的幽靈。\"}]",
+ "ttft_ms": 15419,
+ "type": "result",
+ "duration_ms": 17531,
+ "uuid": "860cdfaf-6bfd-48f8-9b23-dc4b1039bca5",
+ "ttft_stream_ms": 1130,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1130,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

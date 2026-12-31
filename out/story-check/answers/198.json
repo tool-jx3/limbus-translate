@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 32386,
+ "stop_reason": "end_turn",
+ "session_id": "7b2d5c3d-6d82-429b-8a81-1a676efaecc0",
+ "total_cost_usd": 0.16888199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20003,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3431,
+  "output_tokens_details": {
+   "thinking_tokens": 2464
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20003
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3431,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20003,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20003,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3431,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20003,
+   "webSearchRequests": 0,
+   "costUSD": 0.16888199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2464,
+   "cacheCreationEphemeral5mInputTokens": 20003,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 18, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是「在比平時更加肅殺的氣氛中」，譯文寫成「不知道何時會消失的殺氣」，意思不符\", \"fix\": \"……在比以往更加肅殺的氣氛之中，時間倒轉。\"}, {\"n\": 23, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「못 본 사이에」是「沒見面的這段期間」，譯文誤作「在看不見的地方」\", \"fix\": \"我們寶玉啊……在沒見面的這段期間。\"}, {\"n\": 31, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是賈元春看似隨時要命令黑獸殺死我們，但尚未下令，譯文寫成正在使喚黑獸\", \"fix\": \"賈元春似乎打算立刻使喚黑獸殺死我們，但是……\"}, {\"n\": 59, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是宣布散會的話「一說完」眾人就湧下樓，譯文寫成「不管是否說完」\", \"fix\": \"宣布散會的話語才剛說完，觀眾席的人們便開始一窩蜂地向一樓走去……\"}, {\"n\": 73, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是原以為寶玉只會被賈惜春的意思擺布、事情就此了結，譯文漏掉「被擺布」，變成事情會如賈惜春所願結束\", \"fix\": \"我本以為這件事會以他受賈惜春的意思擺布就此結束……\"}, {\"n\": 80, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是希斯克利夫傻眼得倒抽一口氣的聲音，譯文寫成「像是剛睡醒般疑惑的聲音」\", \"fix\": \"隨著希斯克利夫傻眼得倒抽一口氣的聲音，能聽見罪人們的嘆氣聲從四面八方傳來。\"}, {\"n\": 83, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是指寶玉因為輪到自己就已經毫無防備地跳進火裡，譯文寫成打算等輪到時才要跳，已發生變成未發生\", \"fix\": \"連一絲準備都沒有，只因為輪到了自己，就以毫無防備之姿跳進火堆中了嗎。\"}, {\"n\": 102, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「그 흑수들」是複數，指那群黑獸，譯文寫成單數「那隻黑獸」\", \"fix\": \"緊張地都要冒冷汗了。若演變成要和賈丘……和那些黑獸為敵的話……\"}]",
+ "ttft_ms": 24418,
+ "type": "result",
+ "duration_ms": 32429,
+ "uuid": "54ed58b8-4795-45a3-9837-c0393108e724",
+ "ttft_stream_ms": 1208,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1208,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

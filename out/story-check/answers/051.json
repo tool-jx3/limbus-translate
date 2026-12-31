@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28066,
+ "stop_reason": "end_turn",
+ "session_id": "d9efca93-4022-4b99-967d-cdd997f3f78b",
+ "total_cost_usd": 0.191917,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24254,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3520,
+  "output_tokens_details": {
+   "thinking_tokens": 2747
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24254
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3520,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24254,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24254,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3520,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24254,
+   "webSearchRequests": 0,
+   "costUSD": 0.191917,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2747,
+   "cacheCreationEphemeral5mInputTokens": 24254,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 33, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說沒有辦法「代替別人」把崩塌的心重新堆起來，ZH 漏掉「대신」，變成破碎的心根本無法復原，與下一句「只是指路、由本人選擇」接不上\", \"fix\": \"代替他人將破碎的心重新拼湊起來的方法是不存在的。\"}, {\"n\": 40, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「세력은 어디였지」是問發動恐攻的是哪個勢力，ZH 譯成問該組織的所在位置，與下一句回答成員身分不明也對不上\", \"fix\": \"引發武裝突襲的是哪個組織？\"}, {\"n\": 60, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「심기 불편해졌다」是指三朝心情變差、不高興了，ZH 的「不太舒服」會讓人以為他身體不適\", \"fix\": \"哎呀，我們家三朝先生好像不太高興了。那麼接下來讓我們進入正題吧？三朝先生。\"}, {\"n\": 73, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「절반 이상」，即一半以上都聽不懂，ZH 只說有一半\", \"fix\": \"說個祕密，其實三朝先生說的話我有一半以上都聽不懂。我只是點點頭說「是這樣啊～」一語帶過。\"}, {\"n\": 94, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「신발 잃어버렸는데」是說凱茜把鞋子弄丟了，也是下一句怕被奈莉罵的原因，ZH 只說她沒有穿鞋\", \"fix\": \"凱茜……你……把鞋子弄丟了。\"}, {\"n\": 136, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是形容那氣味「센슈얼」（性感、撩人），ZH 漏掉這個形容，只說味道繚繞，並多出「仍舊」瀰漫的意思\", \"fix\": \"唔唔唔嗯……那是一股滲入肺部深處的性感氣味。\"}]",
+ "ttft_ms": 22834,
+ "type": "result",
+ "duration_ms": 28106,
+ "uuid": "4dfe136d-e01d-4014-80e6-321fd536e14f",
+ "ttft_stream_ms": 1693,
+ "time_to_request_ms": 40,
+ "first_content_frame_ms": 1693,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

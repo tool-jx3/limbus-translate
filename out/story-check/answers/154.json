@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28675,
+ "stop_reason": "end_turn",
+ "session_id": "85bde58a-d78d-4375-9fbb-b1d56630f41f",
+ "total_cost_usd": 0.16651200000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21517,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2934,
+  "output_tokens_details": {
+   "thinking_tokens": 2191
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21517
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2934,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21517,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21517,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2934,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21517,
+   "webSearchRequests": 0,
+   "costUSD": 0.16651200000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2191,
+   "cacheCreationEphemeral5mInputTokens": 21517,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 46, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「애들 단도리」是管束部下、叫他們做好戒備，譯文寫成「讓部下完成計畫」\", \"fix\": \"雖然管好部下、叫他們戒備是每次都會做的事……但總感覺光是那樣無法結束啊。\"}, {\"n\": 55, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「몇 놈이냐」是問對方到底有多少人，下一句也以幫派數量回應，譯文寫成問對方是什麼人\", \"fix\": \"這些傢伙到底有多少人？\"}, {\"n\": 86, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「기어오르고 자빠졌네요」是罵對方沒大沒小、得寸進尺（자빠지다在此是粗俗的補助用法），譯文誤解為「突圍倒下了」\", \"fix\": \"如今你都敢隨便爬到我頭上來了呢。這可不是開玩笑的時候。\"}, {\"n\": 100, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「돌아올 테니」承接上句，是仇甫說自己黃昏時會再回來，譯文寫成叫李箱黃昏時再回來\", \"fix\": \"時至黃昏我會再回來的。\"}, {\"n\": 114, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「무언가를 치료하려」是想治療某些東西，且強調「獨自一人」，譯文寫成「治癒過去」，KR 沒有「過去」的意思\", \"fix\": \"所以受傷也沒關係。我沒必要獨自為了治療些什麼而把自己搞得身心俱疲。那挺蠢的，對吧？\"}, {\"n\": 115, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「죽었어야지」是責備對方當初就該那麼做卻沒做，譯文寫成叫對方現在回鄉自盡\", \"fix\": \"那你當初就該滾回家鄉，獨自咬舌自盡才對！\"}]",
+ "ttft_ms": 22350,
+ "type": "result",
+ "duration_ms": 28718,
+ "uuid": "0df337b5-c3b2-4907-bc91-537d31a39d26",
+ "ttft_stream_ms": 1218,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1218,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

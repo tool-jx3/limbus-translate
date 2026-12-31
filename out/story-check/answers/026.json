@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21372,
+ "stop_reason": "end_turn",
+ "session_id": "81bcb5b9-c390-48ad-86d7-ec83219ba453",
+ "total_cost_usd": 0.166432,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23597,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2410,
+  "output_tokens_details": {
+   "thinking_tokens": 1786
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23597
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2410,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23597,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23597,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2410,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23597,
+   "webSearchRequests": 0,
+   "costUSD": 0.166432,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1786,
+   "cacheCreationEphemeral5mInputTokens": 23597,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 89, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「안은 좀 어떤…」是以實瑪利走進來時問裡面怎麼樣，譯文寫成在問食物嚐起來如何\", \"fix\": \"裡面怎麼……\"}, {\"n\": 92, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「아직까지도」是到目前為止還沒有人弄懂，譯文「到最後也沒有」變成始終沒有弄清楚的結局\", \"fix\": \"……當然，到現在也還沒有人弄清楚那張桌子的意義。\"}, {\"n\": 101, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「성의가 없어도 너무 없어서」是說對方準備得太沒誠意、太敷衍，譯文寫成環境髒亂，也與前面說這裡相當整潔不符\", \"fix\": \"……敷衍得我都說不出話了。\"}, {\"n\": 128, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是不知浮士德從何時起就在旁聽，然後悄悄加入對話，譯文漏掉「在聽」，變成不知何時加入了對話\", \"fix\": \"不知從什麼時候開始就在聽的浮士德，也悄悄加入了對話。\"}, {\"n\": 150, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「절실한 축」是指自己探究時屬於相當迫切、渴求的那類人，譯文寫成作風嚴謹\", \"fix\": \"在非隔離空間裡將單一個體的時間回溯的方法是不存在的。如果不這麼解釋就代表我的探究尚不完全。不對，那是十分嚴重的問題，因為我屬於相當迫切的那一類。\"}]",
+ "ttft_ms": 16554,
+ "type": "result",
+ "duration_ms": 21408,
+ "uuid": "5ab4551e-e190-47dc-8794-23c55bf260c2",
+ "ttft_stream_ms": 1236,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1237,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

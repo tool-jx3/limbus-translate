@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22286,
+ "stop_reason": "end_turn",
+ "session_id": "558c9c6e-a195-49e8-8c20-08506675a9dc",
+ "total_cost_usd": 0.164022,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21675,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2770,
+  "output_tokens_details": {
+   "thinking_tokens": 2164
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21675
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2770,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21675,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21675,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2770,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21675,
+   "webSearchRequests": 0,
+   "costUSD": 0.164022,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2164,
+   "cacheCreationEphemeral5mInputTokens": 21675,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 9, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是相信對方「或許已經因此發現了可能性」（發現했을지도），譯文寫成將來才會發現，與後文「你所發現的我的可能性」不合\", \"fix\": \"但是，我相信你最後或許已經因為這個選擇而發現了我的可能性。\"}, {\"n\": 60, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是他們涉嫌對大觀園犯下叛逆罪，若非如此很快就會被釋放；譯文漏掉「叛逆」與「嫌疑」，並把尚未發生的「不久會獲釋」寫成「早就被釋放了」\", \"fix\": \"何況他們是因為涉嫌反叛大觀園而被抓走的。若不是這樣的話，很快就會被釋放吧。\"}, {\"n\": 65, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「어떻게」是問怎麼辦到、怎麼弄懂的，譯文寫成問動機的「為什麼要」，與下一句回答上了好課也接不上\", \"fix\": \"……真的嗎？那種事妳是怎麼……\"}, {\"n\": 76, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是沒有合適的手段能最有效地展示控制情感的短期訓練，才不得已選了這遊戲；譯文把「短期訓練」寫成「在短時間內展示」，又漏掉「不得已才選」而改成「知道了嗎」\", \"fix\": \"我選擇這個遊戲是因為，沒有其他合適的手段可以最有效地展示控制情感的短期訓練，所以才不得已……選了它。\"}]",
+ "ttft_ms": 17984,
+ "type": "result",
+ "duration_ms": 22327,
+ "uuid": "9fc358bf-fec8-44c4-8ce0-1b64fba8db86",
+ "ttft_stream_ms": 1257,
+ "time_to_request_ms": 40,
+ "first_content_frame_ms": 1257,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

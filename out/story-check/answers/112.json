@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 34429,
+ "stop_reason": "end_turn",
+ "session_id": "6bbde80e-2e3d-40a5-96a2-df6d33439af0",
+ "total_cost_usd": 0.193597,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21582,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4272,
+  "output_tokens_details": {
+   "thinking_tokens": 3091
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21582
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4272,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21582,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21582,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4272,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21582,
+   "webSearchRequests": 0,
+   "costUSD": 0.193597,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3091,
+   "cacheCreationEphemeral5mInputTokens": 21582,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 6, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「작위적인 끝」是指刻意、不自然的結局，譯文寫成「主觀製造出結局」，把「作為的」誤解成「主觀」\", \"fix\": \"既然連如此刻意的結局都能製造出來，那麼這或許是在警告我們，不論我們如何行動，故事都可能會強制進行。\"}, {\"n\": 43, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「섞여 들어왔어요」是說明這次已經混入了雜質，譯文寫成「便會混入」，變成一般性的規律\", \"fix\": \"當金枝在失控狀態下產生自我心道時……混入了一些雜質。\"}, {\"n\": 46, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是說剛才的畫面似乎就是關於落淚之物的、已融解的記憶，譯文寫成「它們」跟融解崩潰的記憶有關，漏掉記憶所屬的對象，指涉也變了\", \"fix\": \"是的，這似乎是關於那個東西的……融解崩潰的記憶。\"}, {\"n\": 59, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說利害關係複雜糾結的他們會聯手，最大的原因或許就是前句那個人率軍返鄉，譯文卻把錯綜複雜的利害關係本身當成聯手的原因\", \"fix\": \"被錯綜複雜的利害關係糾纏的他們之所以會像這樣聯手，或許最大的原因也正是如此吧。\"}, {\"n\": 92, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「새로운 높낮이의 소리」是指音高不同的新聲音，譯文寫成「高昂之聲」，變成聲音高亢\", \"fix\": \"……不久後一個新的音調加入其中，隨之一同迴響起來。\"}, {\"n\": 101, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是「看起來像是士兵們首領的人」，譯文寫成「疑似薛家家兵的人」，漏掉首領身分，還變成懷疑他是不是薛家家兵\", \"fix\": \"看似士兵首領的人，毫不猶豫地將武器刺向自己的胸膛。\"}, {\"n\": 108, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「그냥 시계」是「只是個時鐘」，用來和T公司的錶帶們區別，譯文寫成「那個時鐘」，失去「普通、單純」的意思\", \"fix\": \"你們最終還是找到了這裡，T公司骯髒的錶帶們和……普通的時鐘。\"}, {\"n\": 109, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是但丁重複對方說的「只是個時鐘」，譯文寫成「那個時鐘」，看不出他在意的是被說成普通時鐘\", \"fix\": \"<普通的時鐘……>\"}, {\"n\": 142, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「그들의 위협」是指來自陸地人的威脅，擔心她被他們所傷，譯文寫成「那個『危險』」，把威脅看成危險，也漏掉了威脅來自陸地人\", \"fix\": \"……因爲他們的威脅，妳可能也會受到傷害。\"}]",
+ "ttft_ms": 26045,
+ "type": "result",
+ "duration_ms": 34476,
+ "uuid": "d3c4283d-00d0-4c1c-9dec-4a073b2d3881",
+ "ttft_stream_ms": 1420,
+ "time_to_request_ms": 47,
+ "first_content_frame_ms": 1420,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

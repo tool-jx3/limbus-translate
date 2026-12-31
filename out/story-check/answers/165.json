@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29874,
+ "stop_reason": "end_turn",
+ "session_id": "e2167159-0781-4a4c-9355-66f839ce8ad8",
+ "total_cost_usd": 0.184212,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24641,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3038,
+  "output_tokens_details": {
+   "thinking_tokens": 2264
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24641
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3038,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24641,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24641,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3038,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24641,
+   "webSearchRequests": 0,
+   "costUSD": 0.184212,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2264,
+   "cacheCreationEphemeral5mInputTokens": 24641,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 15, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 的「마저 이야기를 하다」是把還沒談完的話談完，譯文漏了「繼續談完」，並多出原文沒有的「親自」\", \"fix\": \"我必須和他把話談完。\"}, {\"n\": 21, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「잊은 기사」是看過卻忘記的報導，譯文寫成沒看到而漏掉的報導\", \"fix\": \"吾從未聽聞過所謂血魔！？或許是記載在了某篇被吾遺忘的報導之中？！\"}, {\"n\": 50, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 說血液的消耗與消化之類的過程無關、是分開進行的，譯文卻寫成會進行類似消化或別的行為，意思相反\", \"fix\": \"對他們而言，血液是蘊含了眾多內容，包括感情、成就、金錢、存在意義……即各種維持自我所需的某種存在。因此只要他們有意，便可以消耗血液，而這與消化之類的過程是分開進行的。\"}, {\"n\": 113, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 的「무전무패」是沒打過仗所以也沒輸過的「無戰無敗」，譯文只剩從未戰敗，漏了「無戰」這層意思\", \"fix\": \"我有著無戰無敗的歷史，經理也有著接近不死的復甦能力。\"}, {\"n\": 137, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「짓밟히겠군」是推測異想體再出逃時食物將會被踩爛，譯文「都被浪費了」讀起來像已經發生\", \"fix\": \"為了迎接各位歸來，特地從副食倉庫拿出來的食物也都會被踩爛吧……真可惜啊。你們也這麼想對吧？\"}, {\"n\": 145, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「싱글벙글」是笑容滿面、心情很好，譯文寫成很有幹勁\", \"fix\": \"妳還真是笑得合不攏嘴啊。\"}]",
+ "ttft_ms": 24511,
+ "type": "result",
+ "duration_ms": 29915,
+ "uuid": "d9af040b-2215-4c75-a37c-3d7a684e78b1",
+ "ttft_stream_ms": 1373,
+ "time_to_request_ms": 40,
+ "first_content_frame_ms": 1373,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22784,
+ "stop_reason": "end_turn",
+ "session_id": "71806585-96d9-4c1f-b202-2a402222d8ec",
+ "total_cost_usd": 0.16170700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23692,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2150,
+  "output_tokens_details": {
+   "thinking_tokens": 1928
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23692
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2150,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23692,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23692,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2150,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23692,
+   "webSearchRequests": 0,
+   "costUSD": 0.16170700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1928,
+   "cacheCreationEphemeral5mInputTokens": 23692,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 12, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是黛玉像是沒來由地感到過意不去而道歉，譯文寫成「慎重地」道歉，原本的歉疚之意不見了\", \"fix\": \"黛玉像是莫名感到過意不去似地向我們道歉。\"}, {\"n\": 29, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是看著已在變形的車感嘆「原來是這樣變的」，譯文寫成詢問它是否即將變形\", \"fix\": \"噢噢噢噢？！原來是這樣變形的啊！\"}]",
+ "ttft_ms": 21290,
+ "type": "result",
+ "duration_ms": 22827,
+ "uuid": "b34f6c27-12bb-4a3d-a90e-4ccc43e44f8b",
+ "ttft_stream_ms": 1381,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1381,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

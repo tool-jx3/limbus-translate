@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 37378,
+ "stop_reason": "end_turn",
+ "session_id": "6dd92ebc-62d2-41ca-b5cc-992c2222fb61",
+ "total_cost_usd": 0.208127,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24232,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4336,
+  "output_tokens_details": {
+   "thinking_tokens": 3228
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24232
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4336,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24232,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24232,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4336,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24232,
+   "webSearchRequests": 0,
+   "costUSD": 0.208127,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3228,
+   "cacheCreationEphemeral5mInputTokens": 24232,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 16, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「멕이는 맛」是指話裡暗中挖苦、損人的感覺，譯文寫成拍馬屁，意思不同\", \"fix\": \"那種暗中損人的感覺是不是有些相似……？\"}, {\"n\": 42, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是藏不住（숨기지 못하고）微妙的不自在神情，譯文寫成沒有去掩藏，把能力寫成了意願，也把不自在寫成不滿\", \"fix\": \"維吉里烏斯沒能藏住微妙的不自在神情，轉身走向梅菲斯托費勒斯。\"}, {\"n\": 63, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「超出必要的」勞動與思考並不理想，譯文寫成「其餘」的事務，也接不上下一句的「超出必要地殺人」\", \"fix\": \"超出必要的勞心勞力，皆非理想之事。\"}, {\"n\": 66, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是眼睛下方發黑（有黑眼圈）的孩子，譯文寫成眼睛陰沉\", \"fix\": \"二人你來我往地一問一答。忽然，有著黑眼圈的孩子像是想起了什麼似的，補充道：\"}, {\"n\": 76, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「제어실」是燈塔的控制室，譯文寫成船上掌舵用的操舵室\", \"fix\": \"終於抵達了控制室，但這裡與外牆不同，沒有嚴重損壞的地方……\"}, {\"n\": 89, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是有人騎著某種漆黑的東西衝來，漆黑的是坐騎，譯文漏掉騎乘，寫成漆黑的是那個人\", \"fix\": \"如李箱所說，在破裂的外牆下，可以看見某人正騎著某種漆黑的東西，全速朝燈塔襲來。\"}, {\"n\": 104, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是敘述者預感這會是一場苦戰，譯文的主詞接到騎士的馬，變成對方料到苦戰才奔馳而來\", \"fix\": \"就在我預感到這將會是一場苦戰的同時，騎士的馬劃開了大海奔馳而來，逼近眼前。\"}, {\"n\": 115, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是把菸蒂輕輕彈飛，譯文寫成敲斷菸頭\", \"fix\": \"叼著香菸的孩子「啪」的一聲彈飛了菸蒂，帶著扭曲的表情走遠了。\"}, {\"n\": 132, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「비틀거리는」修飾他，是他腳步踉蹌，譯文寫成酒氣搖搖晃晃地散出\", \"fix\": \"……從搖搖晃晃的他身上散發而出的，是濃厚刺鼻的酒氣。\"}]",
+ "ttft_ms": 29902,
+ "type": "result",
+ "duration_ms": 37420,
+ "uuid": "9ebf1a71-8e2e-461d-8990-e67e52bcbbe0",
+ "ttft_stream_ms": 1675,
+ "time_to_request_ms": 41,
+ "first_content_frame_ms": 1675,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

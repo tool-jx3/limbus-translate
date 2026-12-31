@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 48081,
+ "stop_reason": "end_turn",
+ "session_id": "77128caa-0161-4832-8787-f4ec3b44670f",
+ "total_cost_usd": 0.22583699999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23694,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 5356,
+  "output_tokens_details": {
+   "thinking_tokens": 3685
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23694
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5356,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23694,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23694,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 5356,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23694,
+   "webSearchRequests": 0,
+   "costUSD": 0.22583699999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3685,
+   "cacheCreationEphemeral5mInputTokens": 23694,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 8, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「낯설어하다」是對環境感到陌生、不自在，與下一句鴻璐的「習慣」相對，譯文寫成還有許多疑惑\", \"fix\": \"雖然大家都感到無比陌生……\"}, {\"n\": 9, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是正朝著建築物走去，尚未進入，譯文寫成已經走進建築物之中\", \"fix\": \"鴻璐卻像是習慣了一樣，依舊踏著輕快的步伐朝建築物走去。\"}, {\"n\": 13, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「아마도」是「大概、也許」，是不確定的含糊回答，譯文寫成斬釘截鐵的「確實如此」\", \"fix\": \"是的，大概是這樣吧。\"}, {\"n\": 14, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是漸漸無法明白鴻璐笑容的含義，譯文寫成慢慢理解了，意思相反\", \"fix\": \"如今，我似乎也越來越無法理解鴻璐臉上的笑容所隱藏的涵義了。\"}, {\"n\": 36, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的俗語「눈 뜨고 코 베인다」是指睜著眼睛卻在眼前被人得手，譯文「束手無策」是指毫無辦法，意思不同\", \"fix\": \"而我的脖子也感受到一股疼痛……看來我也在那一瞬間被突擊了，這就是李箱所說的「睜著眼睛被人割了鼻子」嗎？\"}, {\"n\": 38, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說明明叫他慢慢來，他卻這麼快就已經放空了心思，譯文寫成要求對方將思緒放空，已發生的事變成了指示\", \"fix\": \"呵呵……我明明說了要一步一步慢慢來，你卻這麼快就將思緒放空了啊。要是早點拜入我門下的話，我早就傾囊相授了。\"}, {\"n\": 47, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說的是「總覺得像是臨時湊出來的招式名」，譯文漏掉「倉促取名」的意思，並把「不知怎麼地」改成修飾課程結束\", \"fix\": \"這堂課最後以一個總覺得像是臨時湊出來的招式名作尾，結束了課程。\"}, {\"n\": 60, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是奧提斯要去指示下屬準備迎接客人，譯文寫成她自己被吩咐了迎接客人的工作，施受顛倒\", \"fix\": \"那麼，我還要去指示迎接今日受邀客人的工作……先失禮了。\"}, {\"n\": 102, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是晚宴之前不速之客似乎已經到了，因此做了準備，譯文寫成客人大概會在晚餐前抵達，已發生變成未發生\", \"fix\": \"……晚餐前，似乎已有不速之客抵達，因此做了這些準備。\"}, {\"n\": 109, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 只是「這麼說道」，下一句是對不速之客說的話，譯文寫成喃喃自語\", \"fix\": \"孩子也在一隻手上纏好餐巾……這麼說道。\"}, {\"n\": 112, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「기침」在此是「起寢、醒來」，譯文誤作同音詞「咳嗽」，又把稱呼對方的「그대」譯成「剛才」\", \"fix\": \"嗯。你醒了嗎。\"}, {\"n\": 128, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是感嘆對方很沉著，下一句對方便解釋自己為何如此平靜，譯文寫成要求對方保持沉著\", \"fix\": \"你真是沉著啊。\"}, {\"n\": 138, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是質疑自己的性命究竟有什麼意義（價值），下一句也以「對都市有意義」回答，譯文寫成詢問這話是什麼意思\", \"fix\": \"這究竟有什麼意義啊。\"}, {\"n\": 146, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是對「那是你的指令嗎」明確回答「是」，譯文只說「我便直說了」，漏掉了肯定的答覆\", \"fix\": \"無須隱瞞，我便說是吧。\"}]",
+ "ttft_ms": 35455,
+ "type": "result",
+ "duration_ms": 48119,
+ "uuid": "91ac9741-dc04-46bc-82bf-da0b52184aa7",
+ "ttft_stream_ms": 1256,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1256,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 56688,
+ "stop_reason": "end_turn",
+ "session_id": "10b65b40-b54f-48c0-9a4c-d15b501cbf98",
+ "total_cost_usd": 0.255062,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21463,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 7375,
+  "output_tokens_details": {
+   "thinking_tokens": 4961
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21463
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 7375,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21463,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21463,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 7375,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21463,
+   "webSearchRequests": 0,
+   "costUSD": 0.255062,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 4961,
+   "cacheCreationEphemeral5mInputTokens": 21463,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 21, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「컷」是斬掉、解決掉眼珠，譯文寫成「到手」，變成取得眼珠\", \"fix\": \"眼珠，斬。\"}, {\"n\": 35, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是沒有確實斬開「腦（뇌）」，譯文寫成沒把腦袋（頭）斬下來\", \"fix\": \"之所以沒確實斬開大腦，或許僅是出於一絲憐憫吧。\"}, {\"n\": 36, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是必須斬開「腦（뇌）」才能徹底終結生命，譯文寫成要把腦袋（頭）砍掉\", \"fix\": \"又或者是在揮刀的途中，忘掉了不斬開大腦就無法徹底結束生命的事實。\"}, {\"n\": 53, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「그 사이」是指屍體之間，說的是有人撥開屍體逃跑，譯文誤作時間上的「這期間」，還寫成分散逃跑\", \"fix\": \"冰冷而僵硬的屍體。看見了在屍體之間穿梭逃跑的逃亡者。\"}, {\"n\": 54, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是「就算拚命跑也逃不出蛇的掌心，他們不會不知道」的讓步關係，譯文寫成在奔跑的時候就該知道\", \"fix\": \"明明該知道，就算拚盡全力奔跑，也無法從蛇的掌中逃離。\"}, {\"n\": 63, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「억울함」是覺得冤枉、不甘，譯文寫成後悔自責的「懊悔」\", \"fix\": \"冤屈、恐懼、憂鬱。\"}, {\"n\": 64, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 只說那些情感再熟悉不過，譯文多出「許久不見」，意思與熟悉相反\", \"fix\": \"未曾闔上的混濁雙瞳中，那些再熟悉不過的情感正波動著。\"}, {\"n\": 68, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是伸長手臂揮動自己的長槍，譯文寫成把槍枝打落\", \"fix\": \"聽見背後傳來的怒吼，她連身子都不轉，直接伸長了手臂揮動長槍。\"}, {\"n\": 69, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是明知已沒有人會聽，喉嚨裡仍覺得乾澀鬱悶，譯文寫成沒有人會聽見她乾啞的聲音，漏掉了轉折後的感受\", \"fix\": \"明明知道已經沒有人會聽了，喉間深處卻仍乾澀而鬱悶。\"}, {\"n\": 70, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是他們「不知道」自己犯了什麼過錯，並以此作為開口的原因，譯文寫成他們「不會反省」\", \"fix\": \"因為他們會死的原因清楚地攤開在陽光下……即使如此，他們也不知道自己究竟犯下何等過錯。\"}, {\"n\": 71, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「끼익거리는」是地板嘎吱作響，譯文寫成地板不平\", \"fix\": \"行走於嘎吱作響的地板，她對滾落的頭顱們開口。\"}, {\"n\": 74, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「눈 밖에 나다」是惹人不快、失去歡心，且為推測語氣，譯文寫成已被候選人和主公剔除\", \"fix\": \"大概是因為那過剩的慾望，而惹得其他的候選人和主公不快吧。\"}, {\"n\": 90, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「숨기다」是把孩子藏起來，抱怨的是藏孩子的大人，譯文寫成孩子自己要躲藏\", \"fix\": \"哈啊……若是要把人藏起來的話應該找更好的地方吧。藏在箱子下是怎樣。\"}, {\"n\": 98, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「날 꺼내주려면」是主公要把我從黑獸中帶出去，譯文寫成「主公現在出手」，漏掉了救出我的意思\", \"fix\": \"要是主公打算把我帶出去的話……今後就無法再將重任交予我們蛇了，對吧？\"}, {\"n\": 107, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是警告孩子亂動的話頭會飛掉，譯文寫成說話者自己失手\", \"fix\": \"安分點唷。要是亂動的話，頭飛出去可是會讓人很困擾的啊。\"}, {\"n\": 120, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是「與主公的約定」即將實現，且是當下的慰藉，譯文寫成主公實現自己的夙願，還加上「曾經」\", \"fix\": \"即使如此，只要想到與主公的約定實現之日已不遠矣，我也算能有所慰藉。\"}, {\"n\": 125, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"承接前句，KR 打算動手的是主公，譯文寫成不明的「他們」\", \"fix\": \"聽說主公明天打算對薛氏家族的一位有力候選人動手。\"}, {\"n\": 127, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「하던 거」是指主公說過要帶妳離開的那番話，譯文寫成「那個傢伙」，像是另有其人\", \"fix\": \"那個啊……保險起見我確認一下，之前說要帶妳離開還是什麼的那番話……你應該沒有真的相信吧？\"}, {\"n\": 141, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是移開視線並離開了小庵，譯文寫成視線轉移到小庵後方，漏掉離開的動作\", \"fix\": \"隨後移開視線，離開了小庵。\"}, {\"n\": 148, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「就算竭力效忠主公，也無法脫離蛇的身分」的讓步關係，譯文拆成兩件並列的事\", \"fix\": \"明明很清楚，就算拚盡全力對主公效忠，也無法從巳之中脫離。\"}, {\"n\": 149, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是主公當初可以選擇我，我是被選的對象，譯文寫成我自己有選擇的權利\", \"fix\": \"明明也可以選擇我的吧。\"}]",
+ "ttft_ms": 39825,
+ "type": "result",
+ "duration_ms": 56722,
+ "uuid": "41b21994-9e31-49ce-bc71-130b4fb97de5",
+ "ttft_stream_ms": 1497,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1497,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

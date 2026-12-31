@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24912,
+ "stop_reason": "end_turn",
+ "session_id": "719cfda3-1a7d-4797-8dcb-318c10897ff5",
+ "total_cost_usd": 0.163847,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22112,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2652,
+  "output_tokens_details": {
+   "thinking_tokens": 2244
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22112
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2652,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22112,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22112,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2652,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22112,
+   "webSearchRequests": 0,
+   "costUSD": 0.163847,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2244,
+   "cacheCreationEphemeral5mInputTokens": 22112,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 33, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「때려 맞추듯」是憑瞎猜硬湊來解讀，ZH「偶一為之」是偶爾做一次的意思，語意不符\", \"fix\": \"這次只是運氣好，但丁。歸根究柢，那些符號的排列並非靠胡亂猜測便能解釋清楚的。\"}, {\"n\": 93, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「감으로 운전할 뿐」是只憑感覺開車（所以她也不知道這是哪裡），ZH 寫成專心開車，沒回答的理由因此變了\", \"fix\": \"希斯克利夫問向卡戎，但不知道是因為沒有叫自己的名字，還是因為只是像往常一樣憑感覺開車，她什麼都沒有回答。\"}, {\"n\": 126, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「단말」是巴士上的終端機，ZH 譯成「末端」，變成看向巴士的尾端\", \"fix\": \"浮士德像往常一樣看了看巴士的終端機，然後望向我。\"}]",
+ "ttft_ms": 22830,
+ "type": "result",
+ "duration_ms": 24950,
+ "uuid": "f3c6561a-00d9-45d4-981c-7867cd377589",
+ "ttft_stream_ms": 1451,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1451,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

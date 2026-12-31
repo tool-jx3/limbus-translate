@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24980,
+ "stop_reason": "end_turn",
+ "session_id": "c0730ac7-f309-44e6-926e-43eff8125bae",
+ "total_cost_usd": 0.177787,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23152,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3089,
+  "output_tokens_details": {
+   "thinking_tokens": 2522
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23152
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3089,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23152,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23152,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3089,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23152,
+   "webSearchRequests": 0,
+   "costUSD": 0.177787,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2522,
+   "cacheCreationEphemeral5mInputTokens": 23152,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 69, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是阿米婭想起的那個人「身在」一間平凡的辦公室，譯文寫成那個存在本身「是」辦公室\", \"fix\": \"但浮現在阿米婭腦海中的存在，與之大相逕庭，身處一間非常平凡的辦公室。\"}, {\"n\": 75, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是能最淡然地「揮舞」過去所有名譽的罪人，譯文寫成「捨棄」過往的名譽，意思相反\", \"fix\": \"能最為淡然地揮舞那一切過往名譽的罪人……\"}, {\"n\": 78, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 要求劈開的是騎士的「突進」與浪潮，譯文漏掉了突進\", \"fix\": \"<用這個E.G.O劈開那突進、那浪潮吧。>\"}, {\"n\": 121, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是先回到斯卡蒂那裡，再前往博士所在的大眾號會合，譯文寫成會合的對象是斯卡蒂\", \"fix\": \"<那太好了。先回斯卡蒂那裡，再過去跟博士會合吧。>\"}, {\"n\": 139, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「이 앞」是指前面不遠處的後巷，譯文誤解成時間上的「之前那個」\", \"fix\": \"我們打算去前面後巷的火腿嘭嘭，你要一起來嗎？\"}]",
+ "ttft_ms": 21670,
+ "type": "result",
+ "duration_ms": 25030,
+ "uuid": "834cdf31-31d5-4bf5-9d02-34c6d289526a",
+ "ttft_stream_ms": 1303,
+ "time_to_request_ms": 50,
+ "first_content_frame_ms": 1303,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

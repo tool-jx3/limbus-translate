@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 35001,
+ "stop_reason": "end_turn",
+ "session_id": "4660a1e6-d073-4cdf-b3a7-76b9bd0fe110",
+ "total_cost_usd": 0.20061700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23830,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4061,
+  "output_tokens_details": {
+   "thinking_tokens": 2917
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23830
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4061,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23830,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23830,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4061,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23830,
+   "webSearchRequests": 0,
+   "costUSD": 0.20061700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2917,
+   "cacheCreationEphemeral5mInputTokens": 23830,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 27, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是沒有人料想得到對方竟是連孩子的隱情都知道的人，譯文卻寫成只要知道隱情的人誰都能預想到，肯定與否定及條件關係都顛倒了\", \"fix\": \"畢竟誰都沒能預想到，對方竟是連孩子的隱情都知道的人。\"}, {\"n\": 39, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「탄피」是擊發後的彈殼，譯文寫成裝子彈的彈匣\", \"fix\": \"隨著喀嚓一聲，用盡的彈殼便從孩子的劍中滾落。\"}, {\"n\": 49, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是更強力的「맹호표탄」（猛虎標彈），譯文寫成普通的虎標彈，與前文猶豫是否改用猛虎標彈的內容矛盾\", \"fix\": \"然而孩子還是將猛虎標彈裝入了刀身側面的彈匣中。\"}, {\"n\": 59, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是因為感到倦怠，剛才正在玩樂消遣，譯文寫成還沒開始、正打算要玩，且把倦怠寫成疲憊\", \"fix\": \"我感到倦怠……剛才正稍微玩玩呢。\"}, {\"n\": 70, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「이 바닥」指這一行、這個圈子，譯文誤解成社會底層\", \"fix\": \"這一行哪還有傢伙會說那種話啊？呵呵。能報出的名字和身分，一個都沒有！\"}, {\"n\": 88, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 的客服中心在 5 樓，譯文寫成 6 樓\", \"fix\": \"為防止汙染，目前僅允許部分顧客進入地下停車場。需要申請停車登記證的顧客，請至5樓客服中心。\"}, {\"n\": 102, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「정차」是巴士暫時停靠在後巷，譯文寫成眾人下車，與後文但丁和浮士德留在巴士內不符\", \"fix\": \"我們為了解決扭曲事件的委託，將巴士在N公司的後巷停靠一段時間。\"}, {\"n\": 111, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 的「몇 번」是指有過幾次流露失望，對象是特定的浮士德，譯文把次數誤作人數，寫成幾名浮士德\", \"fix\": \"雖然最近有過幾次對特定的浮士德流露出失望……但這也只是個人的不滿罷了。\"}, {\"n\": 131, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是被阿賴耶識斬中的人從眾人的記憶中被剜除，譯文寫成記憶被阿賴耶識斬去，漏掉了被斬的人\", \"fix\": \"不論是在K公司接受消除記憶，或是凱瑟琳因金枝之力而被抹去，以及被阿賴耶識所斬之人從記憶中被剜除之時……\"}]",
+ "ttft_ms": 26880,
+ "type": "result",
+ "duration_ms": 35044,
+ "uuid": "38df484d-4907-4bc6-86ae-a581c575600a",
+ "ttft_stream_ms": 1422,
+ "time_to_request_ms": 44,
+ "first_content_frame_ms": 1422,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 32707,
+ "stop_reason": "end_turn",
+ "session_id": "d57737bb-2b46-43d3-81d0-65619d65fd80",
+ "total_cost_usd": 0.23674199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 32151,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3787,
+  "output_tokens_details": {
+   "thinking_tokens": 3023
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 32151
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3787,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 32151,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 32151,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3787,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 32151,
+   "webSearchRequests": 0,
+   "costUSD": 0.23674199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3023,
+   "cacheCreationEphemeral5mInputTokens": 32151,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 15, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR「고문만 하는 장소가 아닌」是說這裡不只是用來拷問的地方，譯文漏掉「只」，變成這裡不用於拷問\", \"fix\": \"……以及，這裡與之前的樓層不同，似乎並不只是用於拷問義體使用者的地方。\"}, {\"n\": 32, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「하릴없이 붙어있기만 하는」修飾的是鴻璐的腦袋，指它只是白白連在身上，譯文寫成這樣下去是在浪費時間\", \"fix\": \"直接砍下那顆只是白白連在身上的沒用腦袋，也沒什麼不好吧。\"}, {\"n\": 42, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「싸워갈 마음」是繼續戰鬥下去的意願，譯文寫成沒有「理由」\", \"fix\": \"你沒有自刎的勇氣，也沒有繼續奮鬥的意志。\"}, {\"n\": 43, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是指責這種心態正是「貪慾本身」，譯文寫成「你的慾望」，變成只是在說那是他想要的東西\", \"fix\": \"但那才是……貪慾本身啊，這都還不明白嗎，賈寶玉？\"}, {\"n\": 57, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「그곳」承接上一句，指鴻璐閉上的嘴，說嘴裡又如平常般聚滿浮雲似的話，譯文寫成「心底深處」，地方錯了，也漏掉「如平常一樣」\", \"fix\": \"在那張嘴裡，一如往常……拼湊著如浮雲一般曖昧不清的話語。\"}, {\"n\": 150, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「친숙한」是大家較為熟悉的公司或事務所，譯文誤作距離上的「附近」\", \"fix\": \"就是啊～在都市中，普通的派送一般都是交給大家更熟悉的公司或事務所的。\"}]",
+ "ttft_ms": 27288,
+ "type": "result",
+ "duration_ms": 32743,
+ "uuid": "5c3303aa-ecf3-4f1a-a38b-3578400a2f3e",
+ "ttft_stream_ms": 1571,
+ "time_to_request_ms": 35,
+ "first_content_frame_ms": 1571,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

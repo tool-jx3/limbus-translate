@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 16785,
+ "stop_reason": "end_turn",
+ "session_id": "cc96f61d-adac-4973-8b54-5efe7eb4bbbb",
+ "total_cost_usd": 0.164422,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24683,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2038,
+  "output_tokens_details": {
+   "thinking_tokens": 1525
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24683
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2038,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24683,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24683,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2038,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24683,
+   "webSearchRequests": 0,
+   "costUSD": 0.164422,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1525,
+   "cacheCreationEphemeral5mInputTokens": 24683,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 67, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是罪種常因其他異想體或扭曲的影響而出逃，譯文漏掉「影響而出逃」，變成「受到其他異想體或是扭曲的情況」很常見，意思不通\", \"fix\": \"罪種獨自出逃的情況並不常見，但受到其他異想體或是扭曲的影響而出逃的情況卻很常見。\"}, {\"n\": 74, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「그래, 그래야지」是同意對方、表示是該去幫忙了，譯文寫成「有那個必要的話」的條件句，變成有所保留\", \"fix\": \"啊，是該這麼做……91%。\"}, {\"n\": 87, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「언제나 그랬지만」是說一如往常，這種話只限於自己人之間說，譯文寫成「一直都有話題」，意思不符\", \"fix\": \"雖然一直以來都是如此，但這些話在我們這邊說就好了。\"}, {\"n\": 127, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「좋은 소재네요」是記者說這是很好的報導題材，譯文把「소재（題材）」誤譯成「目標」\", \"fix\": \"哦哦……憧憬的偶像！真是不錯的題材啊～目標只是見面的話，聖者們應該很忙吧？\"}]",
+ "ttft_ms": 13273,
+ "type": "result",
+ "duration_ms": 16824,
+ "uuid": "3598161f-1260-454c-8ca4-dc4644e5ea8e",
+ "ttft_stream_ms": 1273,
+ "time_to_request_ms": 38,
+ "first_content_frame_ms": 1273,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

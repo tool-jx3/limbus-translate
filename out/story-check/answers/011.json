@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28686,
+ "stop_reason": "end_turn",
+ "session_id": "c3df6fca-d497-46e7-adcb-016e26ae9037",
+ "total_cost_usd": 0.182532,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24029,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3107,
+  "output_tokens_details": {
+   "thinking_tokens": 2578
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24029
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3107,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24029,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24029,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3107,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24029,
+   "webSearchRequests": 0,
+   "costUSD": 0.182532,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2578,
+   "cacheCreationEphemeral5mInputTokens": 24029,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 8, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「빼곡히 놓여있는」是實驗管排得密密麻麻，譯文寫成空間狹窄，且漏掉數量眾多、排列密集的意思\", \"fix\": \"密密麻麻地放置著的來歷不明的實驗管。未曾見過的人們於其中一動不動地躺著。\"}, {\"n\": 67, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是旁白推測大概只有W公司高層才能知道原因，譯文的「肯定會認為」變成孩子們抱持這種想法\", \"fix\": \"但是身為員工的孩子不可能知道準確的原因吧。大概只有W公司的高層才能知曉。\"}, {\"n\": 117, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「뒤를 돌아보며」是回過頭看向身後的隊員下令，譯文「背過身」變成背對他們，方向相反\", \"fix\": \"雖然另一個孩子煩躁的低語伴隨著香菸的煙霧傳了過來，但孩子無視了，回過頭對他們下了命令。\"}, {\"n\": 141, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「어떤 것도」是任何東西都出不來，談的是丟棄事物的洞，譯文「任誰也無法逃脫」變成專指人逃不出去\", \"fix\": \"正因如此，一個一旦進入任何事物都無法再出來的洞……\"}]",
+ "ttft_ms": 25013,
+ "type": "result",
+ "duration_ms": 28733,
+ "uuid": "c5c637c1-8ce8-4dd9-90b1-68deca355dee",
+ "ttft_stream_ms": 1204,
+ "time_to_request_ms": 46,
+ "first_content_frame_ms": 1204,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

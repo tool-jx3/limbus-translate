@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26224,
+ "stop_reason": "end_turn",
+ "session_id": "e9f57e1a-28d0-447a-bf06-9ff2652d0f58",
+ "total_cost_usd": 0.182918,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24014,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 3142,
+  "output_tokens_details": {
+   "thinking_tokens": 2419
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24014
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3142,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 24014,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24014,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3142,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 24014,
+   "webSearchRequests": 0,
+   "costUSD": 0.182918,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2419,
+   "cacheCreationEphemeral5mInputTokens": 24014,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 61, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說直到幾天前和嚮導之間似乎還有過溫馨的氣氛，譯文寫成當時覺得這種氛圍「能維持下去」，變成對未來的預期\", \"fix\": \"明明直到幾天前和嚮導之間的氛圍好像還很和諧……可現在卻覺得那是很遙遠的事了。\"}, {\"n\": 87, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「想成為家主」修飾的是被剷除的其他人，譯文寫成惜春自己想成為家主\", \"fix\": \"變成怨恨我、嫉妒我、進而想剷除其他想成為家主之人的存在吧。\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是「期待這種感情」，期待就是那份感情，譯文用「與」拆成期待和另一份感情兩樣東西\", \"fix\": \"但寶釵姊姊所說的那份名為期待的感情，對我而言只是過於沉重的裝飾品罷了。\"}, {\"n\": 102, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「과분」是超出自己本分、承受不起的意思，譯文寫成「多餘」，自認不配變成了嫌棄\", \"fix\": \"那既麻煩，又是我承受不起的東西。因此我一笑帶過。\"}, {\"n\": 105, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是黛玉自己看到那微笑時原本喜歡，卻又變得極不想看見，譯文把「喜歡」寫成兄長的表情很高興\", \"fix\": \"明明心裡是喜歡的……卻又變得再也不想看見了。\"}, {\"n\": 111, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「我能展現給她看的，就只有……」，譯文寫成別人把事物展示在我眼前，施受顛倒\", \"fix\": \"因此我所能展現給她看的，僅僅只有……\"}]",
+ "ttft_ms": 21114,
+ "type": "result",
+ "duration_ms": 26324,
+ "uuid": "af215022-ad46-42b4-b714-f6b185c22336",
+ "ttft_stream_ms": 1404,
+ "time_to_request_ms": 99,
+ "first_content_frame_ms": 1405,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

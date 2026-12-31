@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 36867,
+ "stop_reason": "end_turn",
+ "session_id": "bb1ddb4f-c3d8-4931-ae59-ec7dd2e30000",
+ "total_cost_usd": 0.190712,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22225,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3967,
+  "output_tokens_details": {
+   "thinking_tokens": 3112
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22225
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3967,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22225,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22225,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3967,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22225,
+   "webSearchRequests": 0,
+   "costUSD": 0.190712,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3112,
+   "cacheCreationEphemeral5mInputTokens": 22225,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 26, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「무척이나 궁금하군」是非常好奇，譯文寫成「有些好奇」，程度變弱\", \"fix\": \"你們具體是什麼關係？我們是他重要的友人、同事以及戰友，因此對你們二位之間的關係非常好奇。\"}, {\"n\": 70, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「잘 이겨냈다네」是說剛才的戰鬥已經順利撐過來了，譯文寫成將來必定會戰勝，把已發生的事變成未發生\", \"fix\": \"即便如此，吾等仍順利克之！\"}, {\"n\": 87, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是要求讓「我們」也能一邊看清楚一邊戰鬥，譯文寫成讓我們能看見戰鬥，把參戰者變成了旁觀者\", \"fix\": \"讓我們也能看清楚再戰鬥吧！\"}, {\"n\": 91, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「뜰」是庭院，譯文寫成「亭」（涼亭），地點不同\", \"fix\": \"<i><color=#5bffde>庭前哀葬埋花影。</i></color>\"}, {\"n\": 99, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「그러니」是承接上句的「所以」，譯文寫成轉折的「然而」，因果關係變成相反的轉折\", \"fix\": \"<color=#9a2d30>所以......</color>\"}, {\"n\": 145, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說陽傘太過突兀老舊，不像是為了讓人休息而設置的，譯文寫成像是給誰休息而設置的，意思相反\", \"fix\": \"跟隨著羅佳的視線，看見了一組突兀又破舊、不像是為了給誰休息而設置的陽傘桌，孤零零地在那裡。\"}, {\"n\": 150, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「지켜보고 있었거든요」是鴻璐以知情者的身分肯定地說明過去的事實，並以此解釋陽傘的由來，譯文用「看來是……吧」寫成了推測\", \"fix\": \"因為當時有位帶著爪牙前來的高層人物，就坐在那裡靜靜地看著全局呢。\"}]",
+ "ttft_ms": 30391,
+ "type": "result",
+ "duration_ms": 36922,
+ "uuid": "dadec7d3-a79e-4f79-9790-b056527da109",
+ "ttft_stream_ms": 1864,
+ "time_to_request_ms": 55,
+ "first_content_frame_ms": 1864,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

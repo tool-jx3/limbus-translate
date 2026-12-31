@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 32980,
+ "stop_reason": "end_turn",
+ "session_id": "f5dabbed-f427-4919-9559-f32c9edcbec4",
+ "total_cost_usd": 0.18009199999999997,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22757,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3303,
+  "output_tokens_details": {
+   "thinking_tokens": 2511
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22757
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3303,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22757,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22757,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3303,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22757,
+   "webSearchRequests": 0,
+   "costUSD": 0.18009199999999997,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2511,
+   "cacheCreationEphemeral5mInputTokens": 22757,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 34, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是審判官的視線裡帶有「對威脅的恐懼」，她是感到害怕的一方，譯文寫成「威脅性質的恐懼」，變成恐懼本身帶有威脅性\", \"fix\": \"同時也包含著面對威脅的恐懼。\"}, {\"n\": 36, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說懂得太多的阿戈爾人有微小的機率可能對伊比利亞有幫助，譯文寫成幾乎不可能有益，肯定可能性變成否定，也和後面「不過，他們大多是……」的轉折接不上\", \"fix\": \"我曾聽大審判官這樣說過。如果一個阿戈爾人懂得太多……那麼他或許有微小的可能，會是對伊比利亞有所助益之人。\"}, {\"n\": 63, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「데리고」是帶著村民陸續走回空地，譯文寫成把村民一個個「扛」回來\", \"fix\": \"那副光景凍住了陸續將村民帶回空地的罪人們。\"}, {\"n\": 67, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「감탄」是讚嘆，吐槽良秀稱讚那一擊絕妙，譯文寫成「驚訝」\", \"fix\": \"現、現在不是讚嘆的時候吧！？\"}, {\"n\": 104, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是改口說其實早已感到不安，只是不願相信會發生的襲擊，譯文漏掉「不安」，並把「不願相信」寫成「難以置信」，變成完全沒有預感\", \"fix\": \"預料之外……不，這雖曾感到不安、卻不願相信的襲擊尚未結束。\"}, {\"n\": 127, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是艾麗妮表示自己不會嚴加追究這件事，譯文寫成這件事本身不是什麼大問題\", \"fix\": \"……這件事我不會多加追究。不可饒恕的是這群利用無知的局外人，企圖逃過審判的邪教徒。\"}]",
+ "ttft_ms": 26526,
+ "type": "result",
+ "duration_ms": 33049,
+ "uuid": "75590587-e6f4-44ef-a20e-d8b22f092619",
+ "ttft_stream_ms": 1479,
+ "time_to_request_ms": 68,
+ "first_content_frame_ms": 1479,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

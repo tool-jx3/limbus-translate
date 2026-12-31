@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27681,
+ "stop_reason": "end_turn",
+ "session_id": "04fd9154-26da-47e4-9770-9f97d34b7a35",
+ "total_cost_usd": 0.192127,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24472,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3476,
+  "output_tokens_details": {
+   "thinking_tokens": 2406
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24472
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3476,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24472,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24472,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3476,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24472,
+   "webSearchRequests": 0,
+   "costUSD": 0.192127,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2406,
+   "cacheCreationEphemeral5mInputTokens": 24472,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 57, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「구깃거리며」是把文件捏得皺巴巴，譯文寫成輕輕把文件疊好，動作相反\", \"fix\": \"維吉里烏斯把文件捏得皺巴巴的，疲憊地閉上雙眼。他低聲叫來兩位罪人。\"}, {\"n\": 67, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是分不清他到底是在關心我們還是冷淡，譯文把「신경을 써주는」寫成不關心，肯定與否定弄反，對比也消失了\", \"fix\": \"該說他是在關心我們，還是說他很冷淡呢……哈啊。以實，那上面到底寫著什麼？\"}, {\"n\": 82, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「간절하게」是懇切、拚命地搶下文件，譯文寫成小心地\", \"fix\": \"我急忙跑到以實瑪利那裡，用雙手拚命地搶走了文件。\"}, {\"n\": 122, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是推測等級可能不同的陳述句說完後，因差點被羅佳打到而驚呼「헛?!」，譯文把驚呼譯成「嗎？！」，整句變成了疑問\", \"fix\": \"嗯。我們不是進行管理而是只進行戰鬥，所以可能會和舊L公司的等級不一樣……唔？！\"}, {\"n\": 126, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 是細節確定之後會再通知，譯文寫成在最終決定之前就會告知，時間先後顛倒\", \"fix\": \"咳。所以……這就是他們根據戰鬥力重新分配危險等級的原因。因此，圖鑑中的危險等級可能會更改。……噢，具體細節確定之後他們會再告知我們的。接下來還有要傳達的內容。是關於扭曲的……\"}, {\"n\": 137, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「고유성」在此指獨一無二、不會有相同個體並存的獨特性，譯文寫成內在特徵，變成罪種沒有內在特徵\", \"fix\": \"喔……分類標準……異想體與扭曲均有其獨特性，而罪種則不然。這又是什麼意思？\"}, {\"n\": 139, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是在解釋「고유성」即獨特性的定義，譯文寫成內在特徵，與後面「相同實體不會同時出現」的說明對不上\", \"fix\": \"所謂獨特性，也就代表著，相同實體在相同空間內不會同時出現。\"}, {\"n\": 147, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說不知怎地覺得神清氣爽，譯文寫成總算完事了，變成擺脫麻煩的意思\", \"fix\": \"內容就到這了。呼……總覺得神清氣爽呢。\"}]",
+ "ttft_ms": 20484,
+ "type": "result",
+ "duration_ms": 27720,
+ "uuid": "0feb3528-101e-45b4-8388-4bb7f355eb30",
+ "ttft_stream_ms": 1386,
+ "time_to_request_ms": 38,
+ "first_content_frame_ms": 1386,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

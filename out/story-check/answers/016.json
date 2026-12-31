@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30264,
+ "stop_reason": "end_turn",
+ "session_id": "ee475ae3-e74b-404e-acd1-6f0a46e86337",
+ "total_cost_usd": 0.187717,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23838,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3414,
+  "output_tokens_details": {
+   "thinking_tokens": 2401
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23838
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3414,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23838,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23838,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3414,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23838,
+   "webSearchRequests": 0,
+   "costUSD": 0.187717,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2401,
+   "cacheCreationEphemeral5mInputTokens": 23838,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 23, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「눈치를 살폈어」是同伴們偷瞄孩子的臉色，譯文寫成等待孩子表態\", \"fix\": \"面對著如果超過事務所的預算，代表就必須自掏腰包的事實，同伴們偷偷瞄了瞄孩子的臉色。\"}, {\"n\": 44, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「쉼 없이 방아쇠를 당겼어」是不停歇地連續扣扳機，譯文寫成立刻扣下扳機，變成只開一槍\", \"fix\": \"突入煙氣中的瞬間，孩子就不停地扣動扳機。\"}, {\"n\": 45, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR「대부분 빗나갔지만」是連續射擊中的大部分都打偏了，譯文寫成單獨一槍「大約」打偏，數量與意思都錯\", \"fix\": \"那些射擊大部分都打偏了，但孩子的目的並不是直接放倒信徒。\"}, {\"n\": 48, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「채 끝나기도 전에」是呼叫還沒結束槍聲就響了，譯文寫成呼聲結束之後才響\", \"fix\": \"對講機的呼聲還沒結束，就傳來一聲短促的槍響。\"}, {\"n\": 49, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「현란하게」修飾的是信徒眼花撩亂的動作，譯文把「華麗地」改成修飾子彈粉碎腦袋\", \"fix\": \"順應指示發射的同伴的子彈，粉碎了動作令人眼花撩亂的信徒的腦袋。\"}, {\"n\": 56, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「총기」是槍械，首腦的禁忌限制的是槍械，譯文寫成「重型武器」\", \"fix\": \"非常熟悉被首腦定為禁忌的關於槍械的限制的孩子，最大限度地利用著這個情報。\"}, {\"n\": 141, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「신부를 턱으로 가리키더니」是惜春用自己的下巴指向神父，譯文寫成指著神父的下巴\", \"fix\": \"賈惜春一邊用下巴指著被她無情地放倒的神父，一邊用輕蔑的語氣說道。\"}, {\"n\": 144, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「어느 날부터」是不特定的「從某一天開始」，譯文寫成「從那天開始」，變成指前文某個特定日子\", \"fix\": \"從某一天開始，那位叫羅倫佐的血魔來訪了很多次。起初他樂觀積極到不需要我多說什麼。\"}]",
+ "ttft_ms": 23354,
+ "type": "result",
+ "duration_ms": 30309,
+ "uuid": "15f722d9-c152-4f2c-ab1e-e5f2b773b9ed",
+ "ttft_stream_ms": 1273,
+ "time_to_request_ms": 44,
+ "first_content_frame_ms": 1273,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

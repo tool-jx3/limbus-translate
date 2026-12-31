@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 32143,
+ "stop_reason": "end_turn",
+ "session_id": "64d8f275-af85-448a-bafb-0e7355adc0ec",
+ "total_cost_usd": 0.19894699999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24248,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3873,
+  "output_tokens_details": {
+   "thinking_tokens": 2781
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24248
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3873,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24248,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24248,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3873,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24248,
+   "webSearchRequests": 0,
+   "costUSD": 0.19894699999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2781,
+   "cacheCreationEphemeral5mInputTokens": 24248,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 72, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「나머지 선원」是指其餘不見了的船員，譯文寫成看不到「倖存的船員」，意思相反\", \"fix\": \"我看不到。其餘的船員。只有五個。為什麼？\"}, {\"n\": 74, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說需要的人數已經湊足，譯文寫成「我很清楚我需要的人手是多少」\", \"fix\": \"我需要的人手已經足夠了。為了抵達這裡，其他所有人都是……可拋棄的。你會問出這樣的問題，肯定是因為受了這些人的影響。\"}, {\"n\": 98, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是把船員踢進那條路裡試路，譯文只說踢了一腳，漏掉推進去的意思，與後句探路的因果斷開\", \"fix\": \"我把那個船員踢了進去。看來右邊不是正確的道路。\"}, {\"n\": 105, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是船員表態自己可以去死、願意犧牲，譯文「我會死的」變成害怕喪命的求饒\", \"fix\": \"我可以去死……！\"}, {\"n\": 111, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是孩子覺得那些氣味很有小市民味道而享受，譯文寫成孩子像市井小民一樣享受，修飾對象錯了\", \"fix\": \"或許是因為他幾年前還在老家聞慣了高級奢侈的香氣。即使是令一般的都市人感到不適的氣味，那孩子也會說很有市井小民的味道而樂在其中。\"}, {\"n\": 123, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是現在才敷衍地說姑且會覺得抱歉，譯文寫成早已說過「非常抱歉」，時間與程度都不符\", \"fix\": \"因為難得能遇上那樣適合集體展示的作品……我姑且會覺得抱歉的。\"}, {\"n\": 127, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「시치미를 떼다」是裝作與自己無關，指自己昨天也玩得開心，裝傻說不過去，譯文誤作沒必要掃大家的興\", \"fix\": \"而且，他自己昨天也樂在其中，要是裝作沒這回事，似乎也不太對。\"}, {\"n\": 135, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是詢問對方是否打算提出改善方案，譯文變成要求對方提出的命令句\", \"fix\": \"那麼，你是打算提出改善措施嗎？\"}, {\"n\": 144, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是因為有穩定收入才用得起這個武器，譯文寫成用了它就能穩定賺錢，因果顛倒\", \"fix\": \"啊，沒錯！價格便宜又很靈活，是不是很棒？這也是因為能穩定地賺到錢才用得起的囉～\"}]",
+ "ttft_ms": 24342,
+ "type": "result",
+ "duration_ms": 32195,
+ "uuid": "cfa15e64-fe8f-4318-91d5-c7a0be289d07",
+ "ttft_stream_ms": 1432,
+ "time_to_request_ms": 52,
+ "first_content_frame_ms": 1432,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

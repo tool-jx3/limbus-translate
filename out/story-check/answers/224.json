@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27159,
+ "stop_reason": "end_turn",
+ "session_id": "f028ccfe-2c69-47df-9aea-7756640c9194",
+ "total_cost_usd": 0.17876199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22815,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3222,
+  "output_tokens_details": {
+   "thinking_tokens": 2335
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22815
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3222,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22815,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22815,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3222,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22815,
+   "webSearchRequests": 0,
+   "costUSD": 0.17876199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2335,
+   "cacheCreationEphemeral5mInputTokens": 22815,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 31, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「다수의 소재」是「許多素材」，譯文寫成「其中大多數素材」，變成還有一部分沒被刺中\", \"fix\": \"如同點畫一般，我巨大的畫筆迅速地刺入了眾多素材的身體。\"}, {\"n\": 61, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「기어올랐다」是抓著血管束往上攀爬，譯文寫成在地上「匍匐前進」\", \"fix\": \"伴著羅佳的抱怨聲，我們緊握著那束毛細血管，努力地向上攀爬。\"}, {\"n\": 93, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「카론을 두고」是「針對卡戎這個人」，那人是因為沒聽過這位船長而撓頭，譯文寫成「先不提」，把兩者的關聯切斷了\", \"fix\": \"對於突然當上船長的卡戎，那個人撓了撓頭。\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 承接前面「會這樣打結的人只有一個」，指的是那一個人就在這裡，譯文寫成複數的「他們」\", \"fix\": \"那樣的話……這代表著那個人就在這裡嗎……\"}, {\"n\": 106, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「정식 초대를 받았대」是收到翼的正式邀請，譯文寫成「被正式聘請了」，變成已經受雇\", \"fix\": \"我聽說他收到了翼的正式邀請。這大概是第二次了。\"}, {\"n\": 109, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是靈之提議一起去，而冬柏堅決拒絕了這個提議，譯文寫成冬柏「提議堅決拒絕」，提議的人弄錯了\", \"fix\": \"妳為什麼這麼不高興？堅決拒絕靈之哥一起去的提議的人不是妳嗎，冬柏。\"}, {\"n\": 148, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是為了研製隱密而珍貴的丸而設的實驗室，「은밀하고」是修飾語，譯文寫成實驗室的目的是「隱藏」丸\", \"fix\": \"雖然我未曾親眼看見，但聽說大觀園的地下某處……存在一個為了隱密而珍貴的丸而設置的實驗室。\"}]",
+ "ttft_ms": 21385,
+ "type": "result",
+ "duration_ms": 27284,
+ "uuid": "6eddbe3a-98e2-40bd-b2d1-d3f320822003",
+ "ttft_stream_ms": 1417,
+ "time_to_request_ms": 125,
+ "first_content_frame_ms": 1417,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

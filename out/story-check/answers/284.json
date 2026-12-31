@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29011,
+ "stop_reason": "end_turn",
+ "session_id": "5ad7155d-70f3-42f9-8c9c-a079826fd05c",
+ "total_cost_usd": 0.181462,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22287,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3489,
+  "output_tokens_details": {
+   "thinking_tokens": 2655
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22287
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3489,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22287,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22287,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3489,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22287,
+   "webSearchRequests": 0,
+   "costUSD": 0.181462,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2655,
+   "cacheCreationEphemeral5mInputTokens": 22287,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 16, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說用力出招並不就是萬能的，譯文漏了「非」字，「並上策」讀不通，也失去否定的意思\", \"fix\": \"空有蠻力並非上策。這次向老夫出手試試吧。\"}, {\"n\": 25, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「찔렀다」在這裡是用樹枝戳了一下背部，譯文「插在背上」變成樹枝刺進並留在背上\", \"fix\": \"不一會兒，醉掌之夜客用樹枝戳了賈惜春的背。\"}, {\"n\": 54, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說因為夜客沒有對他說什麼，這個弟子便擺出得意的臉，譯文寫成弟子自己一言不發\", \"fix\": \"咯咯……這邊還不錯嘛。那……這邊這個因為沒被說什麼，就趁機一臉得意洋洋的弟子又如何呢。\"}, {\"n\": 73, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「어떻게… 죽었는지」是問凱茜怎麼死的、死時的情形，譯文後半寫成問「為什麼會死」\", \"fix\": \"她到底是怎麼死的，請告訴我一切。到底……凱……凱茜是怎麼……死的？她也是帶著和平常一樣的溫柔笑容閉上雙眼的嗎？\"}, {\"n\": 106, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是解釋當初離開並不代表放棄了凱茜，講的是已發生的事，譯文寫成今後永遠不會放棄的宣言\", \"fix\": \"但我……絕對不是放棄了凱茜。\"}, {\"n\": 113, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說「我們是夫妻」，譯文多加了「恩愛」，變成在強調兩人感情很好\", \"fix\": \"「我們是夫妻。」\"}, {\"n\": 138, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「그 새끼들」是複數，指那些混帳，譯文寫成單數的「那個混帳」\", \"fix\": \"如果真的像那些混帳所說……我變成了無法溝通的野獸……\"}]",
+ "ttft_ms": 23389,
+ "type": "result",
+ "duration_ms": 29046,
+ "uuid": "c09e566c-2ba7-4a29-bbb7-42ebaf14fb44",
+ "ttft_stream_ms": 1732,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1733,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

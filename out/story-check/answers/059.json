@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 42336,
+ "stop_reason": "end_turn",
+ "session_id": "6d0c847e-f42b-4c30-883a-bee680bee7f8",
+ "total_cost_usd": 0.210082,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23731,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4559,
+  "output_tokens_details": {
+   "thinking_tokens": 3002
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23731
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4559,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23731,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23731,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4559,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23731,
+   "webSearchRequests": 0,
+   "costUSD": 0.210082,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3002,
+   "cacheCreationEphemeral5mInputTokens": 23731,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 6, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「직원」是指站在旁邊、忍耐到極限的那一名員工，譯文寫成複數的「員工們」\", \"fix\": \"……並且，對於忍耐到極限的那名員工也是同理。\"}, {\"n\": 10, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「반려」是把簽呈退回、駁回，且是說「你也知道我通常不會駁回」，譯文誤作「反駁」\", \"fix\": \"讓我看看……批准？你不是知道我一般都不會駁回的嗎？還有我不是把印章給你，讓你來敲定了嗎！\"}, {\"n\": 15, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是羅佳直接主張那不是代表該考慮的範圍，譯文變成「你們也許會覺得那是代表的工作」，漏掉了否定\", \"fix\": \"那可不是代表該考慮的事情呢～本代表啊，可是非常相信你們的～\"}, {\"n\": 18, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「비키세요」是叫人讓開，譯文誤作「怎麼樣」\", \"fix\": \"啊，到出外勤的時間了。好～讓開讓開～本代表要照你說的，去做代表該做的事囉！\"}, {\"n\": 38, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的介紹對象是前一句的那一位魔法少女朋友（O-01-04），譯文寫成複數的「她們」\", \"fix\": \"向她介紹，關於在北部出色且充滿正義感的收尾人們之事的日子！\"}, {\"n\": 41, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是替自己的行為找說法，表示「應該說這是在進行溝通工作」，譯文寫成「是時候去進行溝通工作了」\", \"fix\": \"哼……應該說這是在進行溝通工作才對。\"}, {\"n\": 49, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「需要正義使者來對抗惡徒的巨大意志」，為下一句選中她們的主詞，譯文寫成正義使者自己必須懷抱堅定意志\", \"fix\": \"從小阿爾卡那至大阿爾卡那……面對持有此般龐大力量的惡徒們，需要能與其正面對抗的正義使者的某個巨大意志……\"}, {\"n\": 68, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是她為了協助鎮壓逃脫的異想體而走出來，譯文寫成「為了幫助她鎮壓」，變成別人來幫助她\", \"fix\": \"接著是比什麼都重要的事……她為了協助鎮壓逃脫的異想體而來到外面，親眼目睹吾戰鬥姿態的瞬間！\"}, {\"n\": 70, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是現在已經一起守護著公司的正義，譯文寫成從今以後才要行動\", \"fix\": \"如今吾等正一同守護著公司的正義。\"}, {\"n\": 71, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是自己被 Sephirah 們責罵時機不好，又聽到犧牲於異想體的員工們怨恨的慘叫，是並列的兩件事；譯文寫成員工在糟糕的時間點死去，Sephirah 們聽到哀嚎才口出惡言\", \"fix\": \"即使會被Sephirah們責罵時機不對，也會聽見因異想體而犧牲的其他員工們飽含恨意的哀嚎……\"}, {\"n\": 144, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是替孩子泡咖啡的員工一邊說笑一邊點燃自己的菸，譯文把動作的主詞寫成孩子\", \"fix\": \"替那孩子泡了咖啡的員工一邊這樣開著玩笑，一邊也給自己的菸點上火。\"}, {\"n\": 147, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 是等一下凌晨做一件、天亮時再做一件，共兩件，譯文寫成明天晚上只有一份，並在日出前收拾掉\", \"fix\": \"剛剛一口氣解決了兩份……然後等等凌晨有一份，天亮時再解決一份，就能稍微休息下了。\"}]",
+ "ttft_ms": 29130,
+ "type": "result",
+ "duration_ms": 42401,
+ "uuid": "e17af775-1023-4f8b-a128-d0348ed949fe",
+ "ttft_stream_ms": 1350,
+ "time_to_request_ms": 65,
+ "first_content_frame_ms": 1350,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

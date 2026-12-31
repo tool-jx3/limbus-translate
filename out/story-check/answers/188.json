@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 32291,
+ "stop_reason": "end_turn",
+ "session_id": "5589036a-d66b-4bd4-9fd2-3b3367d86946",
+ "total_cost_usd": 0.206907,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25680,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3913,
+  "output_tokens_details": {
+   "thinking_tokens": 3048
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25680
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3913,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25680,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25680,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3913,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25680,
+   "webSearchRequests": 0,
+   "costUSD": 0.206907,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3048,
+   "cacheCreationEphemeral5mInputTokens": 25680,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 35, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是鴻璐自己厭倦了「一味地閃耀」（身為寶石只能發光），譯文寫成厭倦了那些閃亮卻空洞的東西，把自身的處境變成外在事物\", \"fix\": \"若是我已經厭倦了只是一味地閃閃發光，那該怎麼辦呢？\"}, {\"n\": 38, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是力量彷彿被吸入賈母體內般捲起氣流，譯文漏掉「吸入其體內」，寫成氣流像要吞噬力量，力量的去向不明\", \"fix\": \"刺進賈母體內的金枝光芒閃爍，不久後力量像是被吸入她的體內一般，氣流開始捲成了漩渦狀。\"}, {\"n\": 66, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是良秀推測摩西當時應該什麼都讀不出來，承接摩西說的「讀不出任何規律」，譯文把主詞寫成良秀自己\", \"fix\": \"所以……妳才無法從他身上讀到任何訊息吧。\"}, {\"n\": 115, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是列舉拇指父輩、襲擊研究員的中指，再從屍體製成的人偶推斷是環指的手法，譯文多出 KR 沒有的「給予手指」，變成有人把人偶交給手指\", \"fix\": \"能夠拖延猩紅凝視的被稱為拇指父輩的人物，然後是襲擊研究員的中指……再從以屍體製成的人偶來看，那種手段大概就是環指那邊的吧。\"}, {\"n\": 117, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是指拇指這群在黑雲會之上充當頭目的人，譯文寫成黑雲會自己的幫主也在這裡，像是拇指之外另有其人\", \"fix\": \"拇指……！就連在黑雲會頭上充當頭目的那幫人也在這裡嗎……\"}, {\"n\": 140, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是即使能夠說，也不容易說出口，譯文寫成就算說出來了也無法三言兩語講清楚，把難以啟齒變成內容複雜\", \"fix\": \"這很難說明。就算能說，也不是那麼容易說出口的。\"}]",
+ "ttft_ms": 26431,
+ "type": "result",
+ "duration_ms": 32330,
+ "uuid": "76d665a6-4ff7-4d15-9ab7-ab47c89b4aed",
+ "ttft_stream_ms": 1973,
+ "time_to_request_ms": 39,
+ "first_content_frame_ms": 1973,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

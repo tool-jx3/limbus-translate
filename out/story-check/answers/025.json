@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29414,
+ "stop_reason": "end_turn",
+ "session_id": "75d82fa3-daac-4bc0-aed0-9afc1e32f247",
+ "total_cost_usd": 0.190967,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24080,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3516,
+  "output_tokens_details": {
+   "thinking_tokens": 2892
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24080
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3516,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24080,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24080,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3516,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24080,
+   "webSearchRequests": 0,
+   "costUSD": 0.190967,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2892,
+   "cacheCreationEphemeral5mInputTokens": 24080,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 42, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「솜씨」是本領、身手，指本事還沒生疏，譯文誤作身體部位的「手臂」\", \"fix\": \"大家，看好了。我的身手還沒生鏽呢。\"}, {\"n\": 89, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說的是「每一台」的費用就超過10名2級員工的價值，譯文漏掉「한 대당」，變成那些機器整體的費用\", \"fix\": \"那些機器每一台的費用，哪怕是10名2級員工的價值都無法與其相提並論。您可以理解了嗎？\"}, {\"n\": 114, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說隔了很久現在終於又有新居民來了，譯文寫成有新居民是很久以前的事，沒有表達出眼前這群人就是新居民\", \"fix\": \"這裴廓德鎮可是好久沒有新的居民來了啊。\"}, {\"n\": 139, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「장단 좀 맞춰줘」是請但丁配合、附和一下唐吉訶德，譯文誤作「達成共識」\", \"fix\": \"那什麼，稍微配合她一下吧……她就是在說那個，莫梭每天早上都例行公事般地讀報紙的事情吧。\"}, {\"n\": 147, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「우리가 그 정도야?!」是驚訝自己竟然有上第三版的份量，原文沒有「只有」之意，譯文變成嫌牌面太小\", \"fix\": \"欸？第三頁？！我們已經這麼有牌面了嗎？！\"}]",
+ "ttft_ms": 24958,
+ "type": "result",
+ "duration_ms": 29465,
+ "uuid": "d353473a-3d41-4609-b185-0d1f3c42d8d0",
+ "ttft_stream_ms": 1444,
+ "time_to_request_ms": 51,
+ "first_content_frame_ms": 1444,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

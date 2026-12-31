@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26772,
+ "stop_reason": "end_turn",
+ "session_id": "d8455b64-778b-4ba9-93ff-0345735313d7",
+ "total_cost_usd": 0.164502,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21579,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2818,
+  "output_tokens_details": {
+   "thinking_tokens": 2353
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21579
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2818,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21579,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21579,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2818,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21579,
+   "webSearchRequests": 0,
+   "costUSD": 0.164502,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2353,
+   "cacheCreationEphemeral5mInputTokens": 21579,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 83, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說「當時莫名覺得看起來很帥」，並未提到任何文件，譯文多出「在文件上描述得」\", \"fix\": \"唉……我那時應該要選別的工作才是。只是這看起來莫名很酷……\"}, {\"n\": 90, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「짜증이 난」是煩躁、不耐煩，譯文寫成情緒低落的「沮喪」\", \"fix\": \"一個興奮的孩子，和一個煩躁的孩子……\"}, {\"n\": 91, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是兩人不露痕跡地加快速度、跟上 VIP，譯文的「以巧妙的速度走到」沒有譯出加速與不被察覺的意思\", \"fix\": \"二人不露痕跡地加快速度，跟到VIP的身後。\"}, {\"n\": 144, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是抱著堅定的決心進來，卻已經搞砸了，譯文寫成「想嚴肅」與「事情已經發生了」，少了決心與搞砸的意思\", \"fix\": \"我本來是抱著堅定的決心進來的，但已經搞砸了。\"}]",
+ "ttft_ms": 23508,
+ "type": "result",
+ "duration_ms": 26808,
+ "uuid": "5e1402f7-e098-4938-9260-b3d01be7b229",
+ "ttft_stream_ms": 1298,
+ "time_to_request_ms": 35,
+ "first_content_frame_ms": 1298,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

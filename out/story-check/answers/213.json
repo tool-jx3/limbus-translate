@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 17675,
+ "stop_reason": "end_turn",
+ "session_id": "1d66ff28-cc1a-4939-b5cb-6b6ef10cf72d",
+ "total_cost_usd": 0.161487,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23508,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2185,
+  "output_tokens_details": {
+   "thinking_tokens": 1916
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23508
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2185,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23508,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23508,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2185,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23508,
+   "webSearchRequests": 0,
+   "costUSD": 0.161487,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1916,
+   "cacheCreationEphemeral5mInputTokens": 23508,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 32, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「흉한」在此指難看、不美觀（下一句羅佳也附和說不太好看），譯文寫成「兇狠」，意思不同\", \"fix\": \"啊啊，那個……就吾之駑騂難得的裝飾而言有些難看了……因此吾將一邊重新綁成了蝴蝶結的模樣！\"}, {\"n\": 84, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說我們當時不該忽視心中的不安（事後懊悔），譯文寫成無法掩蓋不安，失去了「不該忽視」的意思\", \"fix\": \"無論是哪一個理由，我們都不該忽視心中的那一抹不安。\"}]",
+ "ttft_ms": 15822,
+ "type": "result",
+ "duration_ms": 17720,
+ "uuid": "9ef6f4b7-f650-442d-9e02-0c6d3791cf9f",
+ "ttft_stream_ms": 1292,
+ "time_to_request_ms": 44,
+ "first_content_frame_ms": 1292,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

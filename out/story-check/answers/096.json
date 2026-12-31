@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20167,
+ "stop_reason": "end_turn",
+ "session_id": "54be9155-0c1d-4a97-90c0-2ea933856b0f",
+ "total_cost_usd": 0.151562,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20943,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2330,
+  "output_tokens_details": {
+   "thinking_tokens": 1766
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20943
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2330,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20943,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20943,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2330,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20943,
+   "webSearchRequests": 0,
+   "costUSD": 0.151562,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1766,
+   "cacheCreationEphemeral5mInputTokens": 20943,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 2, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「겸사겸사」是指藉這次派遣順便達成另一個目的，ZH「順便一提」變成說話時附帶提起一件事\", \"fix\": \"另外，也順便。\"}, {\"n\": 3, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「오늘도」修飾「在背後推了我一把」，指同伴今天也支持了自己，ZH 卻把「今天也」接到「會找到辦法」上，並把推動、支持寫成催著出門\", \"fix\": \"我應該能找到，和今天也在背後推了我一把的同僚們更加接近的辦法吧。\"}, {\"n\": 119, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說副船長應該會知道，承接的是對方詢問老大所在的問題，沒有提到人質，ZH 多出「人質的資訊」，改變了所知道的內容\", \"fix\": \"船長不在這裡……但是有大副在，那位應該會知道。\"}, {\"n\": 135, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說還沒決定今後要做什麼，沒有「不在乎」的意思，ZH 多加了這個態度\", \"fix\": \"……我還沒決定好，今後要做什麼。\"}, {\"n\": 149, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是思考「活著究竟是什麼」，ZH 寫成思考自己的人生目標，意思不同\", \"fix\": \"每天早上醒來，我都在思考活著究竟是什麼。\"}]",
+ "ttft_ms": 15847,
+ "type": "result",
+ "duration_ms": 20210,
+ "uuid": "7a90402e-0efd-40df-a72a-fb0582201dda",
+ "ttft_stream_ms": 1368,
+ "time_to_request_ms": 43,
+ "first_content_frame_ms": 1368,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

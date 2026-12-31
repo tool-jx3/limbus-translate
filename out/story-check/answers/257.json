@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25804,
+ "stop_reason": "end_turn",
+ "session_id": "7a8042ed-5029-470d-86c9-ffcdeaf6e51b",
+ "total_cost_usd": 0.23505700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 35498,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2866,
+  "output_tokens_details": {
+   "thinking_tokens": 2278
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 35498
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2866,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 35498,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 35498,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2866,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 35498,
+   "webSearchRequests": 0,
+   "costUSD": 0.23505700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2278,
+   "cacheCreationEphemeral5mInputTokens": 35498,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 4, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「미지」是「未知」，指看不見的未知事物在閃耀，譯文寫成「道路」\", \"fix\": \"正因為那尚不可見的未知是如此閃耀……\"}, {\"n\": 11, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「길을 들이다」是「馴服」，問孩子們是否已馴服金枝，譯文寫成只是「熟悉」\", \"fix\": \"那些孩子們已經馴服金枝了嗎？\"}, {\"n\": 91, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說換作平時，希斯克利夫此刻早該暴跳如雷（暗示這次反常地沒有發火），譯文寫成他平時看起來總像在生氣\", \"fix\": \"看著換作平時早該暴跳如雷的希斯克利夫的臉色，某些罪人打算說上幾句話。\"}, {\"n\": 103, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「기분 탓」是「錯覺」，羅佳是希望有人告訴她這只是錯覺，譯文寫成請人解釋是不是心情在作祟\", \"fix\": \"看起來和剛剛好像不太一樣，有沒有人能來告訴我，這只是我的錯覺？\"}, {\"n\": 110, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「같이」在此是「像……一樣」，意為他們的舉動像完全失了神智的人，譯文誤解成「一同」行動\", \"fix\": \"<他們的舉動就像是完全精神失常的人一樣。>\"}]",
+ "ttft_ms": 21602,
+ "type": "result",
+ "duration_ms": 25853,
+ "uuid": "01ee7a5a-8eaa-418e-916f-359c8358685f",
+ "ttft_stream_ms": 1263,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 1263,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

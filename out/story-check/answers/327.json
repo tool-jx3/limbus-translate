@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25983,
+ "stop_reason": "end_turn",
+ "session_id": "ff70a12c-4419-4643-9e5b-dca3263793da",
+ "total_cost_usd": 0.15535700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 18970,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3013,
+  "output_tokens_details": {
+   "thinking_tokens": 2131
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 18970
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3013,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 18970,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 18970,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3013,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 18970,
+   "webSearchRequests": 0,
+   "costUSD": 0.15535700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2131,
+   "cacheCreationEphemeral5mInputTokens": 18970,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 38, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「툭툭 친다」是用腳輕輕碰踢頭顱幾下，譯文「踢開了」變成把頭顱踢到一旁\", \"fix\": \"赫爾曼用腳輕輕踢了踢尤莉的頭顱。\"}, {\"n\": 40, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「수거해 갈게」是宣告要把金枝回收帶走，譯文只說會妥善保管，漏掉了帶走的意思\", \"fix\": \"金枝就由我們這邊安全地回收帶走了。\"}, {\"n\": 97, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「못마땅한 한숨」是羅佳因不滿、看不順眼而嘆氣，譯文寫成苦惱\", \"fix\": \"無論是滿臉悲傷的以實瑪利，還是低聲啜泣的辛克萊，抑或不滿地嘆息著的羅佳，都不願意再說一句話。\"}, {\"n\": 106, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是王家一失去銅錢，史家（사씨）就砸爛了王家的頭，譯文寫成王家打爆對方的頭，施受顛倒，還把史家誤作薛家\", \"fix\": \"王家失去銅錢的瞬間，史家就直接打爆了他的頭。可謂是同歸於盡呢！\"}, {\"n\": 132, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「워낙 여러 번 휘둘렀어야지」是慣用語氣，指她那天揮刀的次數實在太多，譯文誤解成她「不得不」揮刀\", \"fix\": \"希望妳至少還記得她的樣子呢。畢竟那天，妳揮了太多次刀呢。\"}, {\"n\": 137, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「그때」是指當時曾（誤）以為她有躲貓貓的才能，下一句才說出真相，譯文「從那時起」變成從此一直這麼相信\", \"fix\": \"那時候，我還相信妳很有躲貓貓的才能呢。\"}, {\"n\": 149, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「알진 모르겠지만」是不確定她知不知道這件事，譯文寫成「還記不記得」，變成她原本就知道\", \"fix\": \"不知道妳知不知道，但我全都用書籤記錄下來了。\"}]",
+ "ttft_ms": 19725,
+ "type": "result",
+ "duration_ms": 26015,
+ "uuid": "eb3b75b8-ecb7-4a9b-9cbe-dcb3c33aad6b",
+ "ttft_stream_ms": 1365,
+ "time_to_request_ms": 31,
+ "first_content_frame_ms": 1365,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

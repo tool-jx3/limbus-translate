@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21678,
+ "stop_reason": "end_turn",
+ "session_id": "f346e625-c3d6-4400-9b81-54b229022a65",
+ "total_cost_usd": 0.178902,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24935,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2699,
+  "output_tokens_details": {
+   "thinking_tokens": 2052
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24935
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2699,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24935,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24935,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2699,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24935,
+   "webSearchRequests": 0,
+   "costUSD": 0.178902,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2052,
+   "cacheCreationEphemeral5mInputTokens": 24935,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 7, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「줄 것이다」是接下來會給予充足的緩衝時間，譯文「給予了」寫成已經給過\", \"fix\": \"我會給予他們充足的準備時間。\"}, {\"n\": 55, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「직원들도 알아야 해」是員工們也應該知道，譯文寫成員工們已經知道\", \"fix\": \"也沒關係吧！員工們也該知道，這是——\"}, {\"n\": 69, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「만나진 않았습니다만」是這次沒有遇到變異後的憎惡女王，譯文寫成今後不會遇到，且漏掉「這次」\", \"fix\": \"萬幸的是，我們這次沒有遇到紀錄中所寫的變異後的憎惡女王。\"}, {\"n\": 70, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說異想體們也有如同我們的心理平衡狀態（理智值），譯文寫成「它對我們的心理平衡狀態」，變成它作用於我們的理智\", \"fix\": \"它們也有如同我們的心理平衡狀態……講理智值會比較好懂吧。\"}, {\"n\": 73, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說至少到目前為止，只要討好到那種程度就行，暗示日後會更難，譯文寫成這次已足夠讓它開心\", \"fix\": \"……即使如此，目前也還只需要討好到那種程度就夠了。\"}, {\"n\": 89, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「그러니」是「所以」，承接前句引出再去一次的決定，譯文「但是」寫成轉折\", \"fix\": \"所以……\"}]",
+ "ttft_ms": 17300,
+ "type": "result",
+ "duration_ms": 21712,
+ "uuid": "09d91a30-1bdd-4eba-97c4-bee52c95ce5b",
+ "ttft_stream_ms": 1430,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1430,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

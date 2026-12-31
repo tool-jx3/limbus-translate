@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21998,
+ "stop_reason": "end_turn",
+ "session_id": "3900ff88-ec83-41b2-8e3b-eed780e11780",
+ "total_cost_usd": 0.171147,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24156,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2506,
+  "output_tokens_details": {
+   "thinking_tokens": 1852
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24156
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2506,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24156,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24156,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2506,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24156,
+   "webSearchRequests": 0,
+   "costUSD": 0.171147,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1852,
+   "cacheCreationEphemeral5mInputTokens": 24156,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 17, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「적잖은 친구」是指松鼠成了很要好、給了不少慰藉的朋友，譯文卻寫成「為數不多的友人」，把「不少」弄成了「很少」\", \"fix\": \"噢噢……每當那個時候，這位松鼠先生想必成了汝莫大的良友吧……！\"}, {\"n\": 75, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是您讓作品連大腦都吸收進去的藝術（已經做了），譯文寫成「連大腦都能吸收的您」，變成在說您或作品有吸收大腦的能力\", \"fix\": \"若是您那連大腦都讓其吸收進去的藝術，越是花費時間越能讓法希雅變得更完美。\"}, {\"n\": 81, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是覺得對方的回答或許有助於自己對存在的考察，譯文顛倒成存在的考察能對此事有所幫助\", \"fix\": \"只是覺得說不定能對關於存在的考察有所幫助。\"}, {\"n\": 90, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是長輩們因為寂寞想看看外面，才把這隻眼睛放進我身上，譯文寫成「放我進來」，受詞錯成了我\", \"fix\": \"呼呼。以前曾經以為是他們因為寂寞想看外面景色……才幫我放進這隻眼睛的……\"}, {\"n\": 144, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是右腳「腳跟」的肌腱，譯文只寫右腳肌腱，漏了腳跟這個部位\", \"fix\": \"這是……為我帶來最初靈感，某個素材的右腳跟肌腱纏繞三次製成的繩子。\"}]",
+ "ttft_ms": 17311,
+ "type": "result",
+ "duration_ms": 22045,
+ "uuid": "32b7060e-dfd5-45e1-99fd-ad8ea83e9585",
+ "ttft_stream_ms": 1151,
+ "time_to_request_ms": 47,
+ "first_content_frame_ms": 1151,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

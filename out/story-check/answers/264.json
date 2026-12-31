@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21682,
+ "stop_reason": "end_turn",
+ "session_id": "004330df-0831-4fb2-a8c1-c98c6331174a",
+ "total_cost_usd": 0.169442,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25055,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2196,
+  "output_tokens_details": {
+   "thinking_tokens": 1693
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25055
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2196,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25055,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25055,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2196,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25055,
+   "webSearchRequests": 0,
+   "costUSD": 0.169442,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1693,
+   "cacheCreationEphemeral5mInputTokens": 25055,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 5, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是亞哈追問鯨魚是否到現在還沒出現在視野裡（「看不見嗎…？還是…？」），譯文寫成質問對方「你看不出來嗎」，且漏掉「아직도（仍然）」\", \"fix\": \"還看不見嗎……？到現在還是……？\"}, {\"n\": 99, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「머물러도 된다면」是「如果可以繼續留在這裡」，譯文的「嘮叨」是囉嗦、話多的意思，與停留無關\", \"fix\": \"如果……還能繼續在這裡稍微叨擾一陣子，我想留下來，直到找到屬於自己的方向為止。\"}, {\"n\": 109, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「해야 할 일」是「該做的事」，之後才改口為內心想前往的方向，譯文寫成「想要去做的事」，把義務變成意願，改口的對比也消失了\", \"fix\": \"頭領應該去做的事、不，是您心中所想要前往的方向……請一定不要忘記。\"}, {\"n\": 115, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「그럼…」是「那麼……」，承接上文準備開始行動，譯文「另外」變成要補充別的事\", \"fix\": \"呼……明白了。那麼……\"}]",
+ "ttft_ms": 18325,
+ "type": "result",
+ "duration_ms": 21745,
+ "uuid": "e2213a4d-7706-491a-9d3d-bc61dbf6518e",
+ "ttft_stream_ms": 1445,
+ "time_to_request_ms": 64,
+ "first_content_frame_ms": 1445,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30965,
+ "stop_reason": "end_turn",
+ "session_id": "150d0b52-9c8a-4fbc-8ac0-5161c15659dd",
+ "total_cost_usd": 0.172672,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21133,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3338,
+  "output_tokens_details": {
+   "thinking_tokens": 2693
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21133
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3338,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21133,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21133,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3338,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21133,
+   "webSearchRequests": 0,
+   "costUSD": 0.172672,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2693,
+   "cacheCreationEphemeral5mInputTokens": 21133,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 34, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說對方並非只是因家主選拔而興奮起來才纏上我們，譯文把「들떠서」的主詞寫成「我們」，變成因為我們活躍於選拔\", \"fix\": \"……他們有比我想像中更堅實的後盾。並不只是因為家主選拔而得意忘形，才纏上我們的那種程度。\"}, {\"n\": 71, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是反問「怎麼可能忍得住不笑」，譯文把「어떻게」譯成「為什麼」，字面變成在問自己為何能夠不笑\", \"fix\": \"我怎麼能忍住不笑呢？\"}, {\"n\": 72, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是祈求對方在自己到他面前之前千萬別死，譯文漏了主詞且寫成「我看到這場景之前都絕不會死」，讀起來像是說自己不會死\", \"fix\": \"我每天都在期盼著。讓我等多久都無所謂，只求他在我走到他面前之前絕對不要死。\"}, {\"n\": 92, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 說的是今天的天氣（날씨）依舊爛透了，譯文寫成糟糕的一天，漏掉了天氣\", \"fix\": \"坐下吧，給我倒杯啤酒。希斯克利夫。今天又是個糟糕的天氣。\"}, {\"n\": 97, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是主持人詢問「可以正式開始了嗎」，後面唐吉訶德才回答「是」，譯文寫成直接宣布開始的陳述句\", \"fix\": \"那麼，第二輪審查可以正式開始了嗎！\"}]",
+ "ttft_ms": 25949,
+ "type": "result",
+ "duration_ms": 30998,
+ "uuid": "8970b372-165a-4860-ae64-96487afe09cd",
+ "ttft_stream_ms": 1181,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1181,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

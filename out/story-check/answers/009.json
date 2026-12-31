@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24840,
+ "stop_reason": "end_turn",
+ "session_id": "2cb528ee-20be-48fc-88ab-0661f7344f42",
+ "total_cost_usd": 0.18571200000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25297,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2949,
+  "output_tokens_details": {
+   "thinking_tokens": 2331
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25297
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2949,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25297,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25297,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2949,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25297,
+   "webSearchRequests": 0,
+   "costUSD": 0.18571200000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2331,
+   "cacheCreationEphemeral5mInputTokens": 25297,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 2, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是文件還沒翻過幾頁就開始指摘，譯文寫成在翻動文件之前，變成完全沒翻就開始\", \"fix\": \"不出意料，孩子還沒翻過幾頁文件，就在顯示器的畫面上列出一系列資料並開始了指摘。\"}, {\"n\": 23, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「어이없다는 듯」是對收尾人的大驚小怪感到無言、傻眼，譯文「有些呆住」變成孩子自己愣住了\", \"fix\": \"那誇張的反應讓孩子從文件上移開目光，稍稍降下眉毛，帶著有些無言的表情看向收尾人。\"}, {\"n\": 29, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是下屬問要不要由自己拿來給代表，譯文寫成問代表要不要自己帶上\", \"fix\": \"轉、轉動軸？有必要的話要我拿來給您嗎？\"}, {\"n\": 58, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是感嘆戰鬥結束得比想像中無趣，譯文寫成別考慮這種事、催促趕緊結束，意思完全不同\", \"fix\": \"比想像中還要無趣地結束了啊。\"}, {\"n\": 125, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「오리지늄 기술」是指源石的工程技術，譯文「源石技藝」在該世界觀中是指施放法術的能力，概念不同\", \"fix\": \"因為和一般的源石技術完全不同，現在應該沒有能夠進行維修的技術人員了。這種情況下……\"}]",
+ "ttft_ms": 20768,
+ "type": "result",
+ "duration_ms": 24887,
+ "uuid": "ee6ad3a4-ad4f-4cad-a2a5-a325caed5fda",
+ "ttft_stream_ms": 1659,
+ "time_to_request_ms": 46,
+ "first_content_frame_ms": 1659,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

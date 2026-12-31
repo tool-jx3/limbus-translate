@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20693,
+ "stop_reason": "end_turn",
+ "session_id": "c94b79f1-01e8-4f9c-af64-e39fc5a10edc",
+ "total_cost_usd": 0.16731200000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23629,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2446,
+  "output_tokens_details": {
+   "thinking_tokens": 1941
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23629
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2446,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23629,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23629,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2446,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23629,
+   "webSearchRequests": 0,
+   "costUSD": 0.16731200000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1941,
+   "cacheCreationEphemeral5mInputTokens": 23629,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 6, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只是猜測剛才湖水混進了水壺，譯文多出「壺蓋鬆了」、語氣變成「肯定」，還把湖水寫成海水\", \"fix\": \"除此以外……呸！好鹹……唔，是剛才湖水混進去了嗎。\"}, {\"n\": 44, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 中抓扯頭髮的是研究員們，譯文寫成霍恩海姆自己抓著頭\", \"fix\": \"記得我們剛道完別，他就說必須去確認其他研究的進度，和焦躁地抓著頭的研究員們一同離去了。\"}, {\"n\": 82, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「동시다발적으로」是多處同時發生，譯文「連鎖性」變成一個引發一個的連鎖反應\", \"fix\": \"為伴隨外部入侵，異想體與扭曲、罪種同時多處出逃的狀況。\"}, {\"n\": 141, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是反問對方是否想說「因為我是目不識丁的劍客，所以無法改變想法」，譯文寫成對方要求她改變思考方式\", \"fix\": \"現在管理人浮士德是想說，因為我只是個目不識丁的劍客，所以……無法改變想法嗎？\"}]",
+ "ttft_ms": 17222,
+ "type": "result",
+ "duration_ms": 20734,
+ "uuid": "2a1d51f6-b985-46cf-955f-3df8dad4749c",
+ "ttft_stream_ms": 1194,
+ "time_to_request_ms": 40,
+ "first_content_frame_ms": 1194,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

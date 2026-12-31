@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 19842,
+ "stop_reason": "end_turn",
+ "session_id": "0e886c77-77d2-46cc-8b6a-d94bd2d54a88",
+ "total_cost_usd": 0.168502,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23895,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2439,
+  "output_tokens_details": {
+   "thinking_tokens": 1769
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23895
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2439,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23895,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23895,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2439,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23895,
+   "webSearchRequests": 0,
+   "costUSD": 0.168502,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1769,
+   "cacheCreationEphemeral5mInputTokens": 23895,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 10, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是有人看到尖耳的人就罵對方是阿戈爾人並憎恨對方，譯文的「有人光看見尖耳就被罵作」把看見的人寫成了被罵、被憎恨的人\", \"fix\": \"就算所有阿戈爾人都回歸海洋，也會有人光看見尖耳就罵對方是阿戈爾人，甚至加以憎恨吧。\"}, {\"n\": 13, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「아마 없을 거야」是「大概不存在」的推測，譯文寫成「一定不存在」的斷定\", \"fix\": \"沒錯。就如你們所說，能真心為了誰而犧牲自己的人類……大概不存在吧。\"}, {\"n\": 21, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「인력」在此是「引力」，指把 E.G.O 引導出來的牽引力，譯文誤解成「人」\", \"fix\": \"只是能將其引導出來的引力，可能不存在於這世界，或是非常微弱吧。\"}, {\"n\": 71, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「망가질지 모를」是「說不定會連妳的心都弄壞」的可能性，譯文寫成「只會毀壞」的斷定\", \"fix\": \"<color=#dc3531>就這樣……放下可能連妳的心靈都會毀壞的道具吧。</color>\"}, {\"n\": 74, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「妳自己認為除此之外沒有剩下的答案」，認為的主詞是邁爾斯，譯文寫成說話的聲音「我想」\", \"fix\": \"<color=#dc3531>反正妳也認為除了這個以外……自己已經沒有其他答案了吧。</color>\"}]",
+ "ttft_ms": 16070,
+ "type": "result",
+ "duration_ms": 19879,
+ "uuid": "f3a7271c-b321-45d4-af6e-6f54be2b0481",
+ "ttft_stream_ms": 1273,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1273,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

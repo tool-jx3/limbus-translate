@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20092,
+ "stop_reason": "end_turn",
+ "session_id": "4cdb2c6d-5f8a-4fa6-aa83-0d73b20cf3d0",
+ "total_cost_usd": 0.184917,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 27506,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2357,
+  "output_tokens_details": {
+   "thinking_tokens": 1956
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 27506
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2357,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 27506,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 27506,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2357,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 27506,
+   "webSearchRequests": 0,
+   "costUSD": 0.184917,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1956,
+   "cacheCreationEphemeral5mInputTokens": 27506,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 7, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 後半句說浮士德無法知曉的知識「不存在」，與前半句的「少見」形成對比，譯文寫成「鳳毛麟角」，變成仍有極少數\", \"fix\": \"……大膽說來，浮士德鮮有未曾閱覽的書籍，更沒有浮士德無法知曉的知識。\"}, {\"n\": 17, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是想支援「讓我們不被奪走家園的最後一道防壁」（指前文那些清廉之人），譯文寫成頭領自己採取的「最終手段」，漏掉支援的對象\", \"fix\": \"這或許是源自頭領內心的正義感，也可能是為了支援那道確保我們的立足之地不被奪走的最後防壁。\"}, {\"n\": 34, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「가리워지려나 봅니다」是推測月光即將被遮住，尚未發生，譯文寫成已經被遮蔽\", \"fix\": \"月光似乎要被遮蔽了。\"}]",
+ "ttft_ms": 17351,
+ "type": "result",
+ "duration_ms": 20130,
+ "uuid": "2958c852-5752-4dad-9c2b-28140fb141d2",
+ "ttft_stream_ms": 1293,
+ "time_to_request_ms": 38,
+ "first_content_frame_ms": 1293,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26058,
+ "stop_reason": "end_turn",
+ "session_id": "e3d5fc5f-c10c-4ec7-914c-280ad3152069",
+ "total_cost_usd": 0.16599200000000003,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21017,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3033,
+  "output_tokens_details": {
+   "thinking_tokens": 2617
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21017
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3033,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21017,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21017,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3033,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21017,
+   "webSearchRequests": 0,
+   "costUSD": 0.16599200000000003,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2617,
+   "cacheCreationEphemeral5mInputTokens": 21017,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 24, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「살아있기만 한 상태」是「僅僅活著的狀態」，譯文寫成「能夠行動的狀態」，把「活著」換成了「能行動」\", \"fix\": \"只是活著的狀態而已。看起來並沒有任何意識和理性存在。\"}, {\"n\": 53, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「어버이」指血魔們的父親，前後文也都譯為「父親」，譯文卻寫成「親族大人」，弄錯了唐吉訶德與他們的關係；「몰락한」是沒落、衰敗，也不是「墮落」\", \"fix\": \"沒落的拉．曼查血魔們的父親大人，一代眷屬唐吉訶德。\"}, {\"n\": 112, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「무슨 일이 있었냐면요」是準備說明經過的開場白，意為「事情是這樣的」，譯文寫成疑問語氣的「發生了什麼事呢」，像是他自己也不清楚\", \"fix\": \"這、這個嘛，事情是這樣的……\"}]",
+ "ttft_ms": 23030,
+ "type": "result",
+ "duration_ms": 26101,
+ "uuid": "a40d2c24-de55-42f8-bddb-424b7e6bd7e1",
+ "ttft_stream_ms": 1422,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1422,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

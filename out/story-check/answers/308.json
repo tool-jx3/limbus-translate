@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 34330,
+ "stop_reason": "end_turn",
+ "session_id": "72210669-4c94-42fc-a72b-6d8090cbd44b",
+ "total_cost_usd": 0.193627,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23968,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3677,
+  "output_tokens_details": {
+   "thinking_tokens": 2909
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23968
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3677,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23968,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23968,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3677,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23968,
+   "webSearchRequests": 0,
+   "costUSD": 0.193627,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2909,
+   "cacheCreationEphemeral5mInputTokens": 23968,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 71, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是肯定地說影響力強到遍及列車所有車廂，而且不僅如此；譯文加了「也許」變成猜測，又把「不止」放錯位置，變成影響超出所有車廂\", \"fix\": \"他的影響力不僅強大到能夠波及列車所有車廂的程度……\"}, {\"n\": 87, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是只剩一隻手臂時「才終於」冒出這個念頭，譯文漏掉「그때서야 이런 생각이 들었어」，只說都只剩一隻手了，與下一句連成「卻還是」的轉折\", \"fix\": \"但是，很奇怪啊。直到只剩下一隻手，我才終於有了這樣的念頭。\"}, {\"n\": 88, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 只是念頭的內容「啊……不想死……」，譯文多了「卻還是想著」，把斷臂後才產生的念頭說成一直都有的念頭\", \"fix\": \"啊啊……我不想死啊……這樣……\"}, {\"n\": 114, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR「수십 명」是數十個，譯文寫成十幾個\", \"fix\": \"從薩莎背後出現的數十個血袋逼近了我們。……而在那之中，有一個非常矮的血袋。\"}, {\"n\": 129, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是探春開口請求對方能不能公開支持自己，譯文的「不能……對吧」變成她已認定對方不能支持、只是在確認\", \"fix\": \"那就……不能公開地支持我嗎？\"}, {\"n\": 137, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是用繩索比喻：要抓住眼前的家主當依靠，這條繩子看起來還有點單薄；譯文「恨鐵不成鋼」是對她不爭氣感到焦急惋惜，意思不同\", \"fix\": \"雖說如此，要把眼前的這位家主當成救命繩索來抓，看起來還是有點不夠牢靠。\"}]",
+ "ttft_ms": 28266,
+ "type": "result",
+ "duration_ms": 34363,
+ "uuid": "25d26232-cbae-4ea6-a834-5a439534ae2c",
+ "ttft_stream_ms": 1377,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1377,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 40873,
+ "stop_reason": "end_turn",
+ "session_id": "0f01037b-52d9-486c-b8b2-bc8564c532cf",
+ "total_cost_usd": 0.21035199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23333,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4672,
+  "output_tokens_details": {
+   "thinking_tokens": 3562
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23333
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4672,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23333,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23333,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4672,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23333,
+   "webSearchRequests": 0,
+   "costUSD": 0.21035199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3562,
+   "cacheCreationEphemeral5mInputTokens": 23333,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 12, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「편만 들 수는 없다」是不能只偏袒林頓一方，譯文寫成完全不會站在他那邊\", \"fix\": \"不管林頓少爺再怎麼抓著我的褲腿苦苦哀求，我也不可能只站在他那一邊的。\"}, {\"n\": 33, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「非常非常辛苦且稀有」的職位，譯文漏掉「辛苦」，只剩稀有\", \"fix\": \"管家是一種需要各種各樣的素養，非常非常辛苦又稀有的收尾人職位～\"}, {\"n\": 45, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是反問小姐「您不是說過，那些人就算見了面也只會令人不悅嗎」，說這話的是小姐，譯文寫成李箱自己說過\", \"fix\": \"小姐不是說過，縱使勉強相見，所逢之人也盡皆令人不悅嗎。\"}, {\"n\": 63, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的結構是「■■造訪大湖這件事是■■」，後一個遮蔽處是對此行的敘述，譯文誤當成拜訪的對象\", \"fix\": \"為了尋找不老不死的線索，■■造訪大湖雖然是■■，但是……\"}, {\"n\": 76, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是寶石被藏在懷中、長年籠罩於陰影，譯文寫成心中藏了許多事，也漏掉歲月長久與蒙上陰影的意思\", \"fix\": \"♬卻藏懷中久蔽陰♬\"}, {\"n\": 86, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是他任意動用藉此拓展的人脈後，嫉妒「逐漸（서서히）」變成恐懼，譯文寫成「很快」，且只說拓展人脈，漏掉任意動用人脈這個原因\", \"fix\": \"但當他開始肆意動用藉此拓展的人脈時，那份感情逐漸變成了恐懼與不安。\"}, {\"n\": 108, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「목숨 이전에」是說別說性命，帶回來的線索會先保不住，譯文誤解成「用性命帶來的線索」\", \"fix\": \"若未能抵擋此次襲擊，那麼別說性命，帶回來的線索就先不可能留下了。\"}, {\"n\": 115, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「쏘아붙였지만」是用言語沒好氣地回嗆，譯文寫成瞪著他\", \"fix\": \"看見對自己開奇怪玩笑的親信，孩子有些無奈地回嗆了他……\"}, {\"n\": 122, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「다 모였네」是人已經全聚在這裡了，譯文寫成接下來才要在這裡集合\", \"fix\": \"在歡迎宴上沒露面的，原來全都聚在這裡了……\"}]",
+ "ttft_ms": 33061,
+ "type": "result",
+ "duration_ms": 40915,
+ "uuid": "4399147f-8e9c-4741-8b1a-911fbfc60cc5",
+ "ttft_stream_ms": 1612,
+ "time_to_request_ms": 41,
+ "first_content_frame_ms": 1612,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22499,
+ "stop_reason": "end_turn",
+ "session_id": "1ca0c3e8-f918-4100-851c-8cc2684c7f99",
+ "total_cost_usd": 0.14863200000000001,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20433,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2311,
+  "output_tokens_details": {
+   "thinking_tokens": 1845
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20433
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2311,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20433,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20433,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2311,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20433,
+   "webSearchRequests": 0,
+   "costUSD": 0.14863200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1845,
+   "cacheCreationEphemeral5mInputTokens": 20433,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 14, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「原來是因為這種打算才想見他」，雙方還沒見到面，譯文寫成「去見他」，像是已經去見過了\", \"fix\": \"<什麼，原來是打著這樣的算盤才想見他的嗎？>\"}, {\"n\": 20, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「대리전」是代理戰爭（替他人出戰），譯文把「대리」誤解為職稱，寫成「系長競爭」\", \"fix\": \"H公司的代理戰爭也不了了之地結束了……\"}, {\"n\": 42, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是反問羅佳自己以前過聖誕節的情形如何，下文羅佳也據此回答，譯文寫成問她現在「是怎麼了」\", \"fix\": \"羅佳小姐以前又是怎麼樣啊……\"}, {\"n\": 45, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「크리스마스가 뭐라고」是「聖誕節有什麼大不了」的不屑，譯文寫成不知道聖誕節是什麼的疑問\", \"fix\": \"聖誕節有什麼大不了的、為什麼大家都鬧哄哄的……\"}]",
+ "ttft_ms": 19135,
+ "type": "result",
+ "duration_ms": 22548,
+ "uuid": "8d33d3b9-973f-4fc6-9a93-4b10aba51bfd",
+ "ttft_stream_ms": 1795,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 1796,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

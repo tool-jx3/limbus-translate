@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22005,
+ "stop_reason": "end_turn",
+ "session_id": "ff73e1bb-7bde-4141-97da-089823f9c4f5",
+ "total_cost_usd": 0.164062,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22103,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2665,
+  "output_tokens_details": {
+   "thinking_tokens": 2050
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22103
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2665,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22103,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22103,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2665,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22103,
+   "webSearchRequests": 0,
+   "costUSD": 0.164062,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2050,
+   "cacheCreationEphemeral5mInputTokens": 22103,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 48, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「因為看了心煩，才會忍不住一直說」，譯文漏掉「忍不住一直說」，還多出沒有下文的「而且」\", \"fix\": \"沒、沒事……不必多說。反正說了也沒用。就是因為太令人心煩，我才會忍不住一直說……\"}, {\"n\": 59, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「所羨慕的對象總是會被高估」，譯文寫成被高估的是「羨慕這種情感」本身\", \"fix\": \"……人們所羨慕的事物，無論何時都會被高估。\"}, {\"n\": 100, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是「如果情況不順利」的假設條件，譯文寫成「根據現在的情況」，變成依現況做出的判斷\", \"fix\": \"如果情況不順利的話……或許我們需要駕駛大眾號直接從次元之門離開，但是……\"}, {\"n\": 136, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「更大更洶湧的波濤」就是指巨大海嗣，是騎士衝向的目標，譯文寫成騎士自己捲起更大的波濤\", \"fix\": \"正如鴻璐所說，騎士並不把我們和大眾號放在眼內，朝著更大、更洶湧的波濤……衝向那巨大的海嗣。\"}, {\"n\": 150, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「我們很難全員一起為你們送行」，「一起」修飾送行的一方，譯文寫成完全不能為大家送行\", \"fix\": \"看來……我們很難全員一起為各位送行了。\"}]",
+ "ttft_ms": 17923,
+ "type": "result",
+ "duration_ms": 22048,
+ "uuid": "e2f004a4-5412-4a66-a293-08798b187bd3",
+ "ttft_stream_ms": 1337,
+ "time_to_request_ms": 43,
+ "first_content_frame_ms": 1337,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

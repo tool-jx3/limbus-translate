@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 50537,
+ "stop_reason": "end_turn",
+ "session_id": "dd72af62-f397-496c-8445-34dd0b41e9f6",
+ "total_cost_usd": 0.29780700000000004,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 35388,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 6031,
+  "output_tokens_details": {
+   "thinking_tokens": 4643
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 35388
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 6031,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 35388,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 35388,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 6031,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 35388,
+   "webSearchRequests": 0,
+   "costUSD": 0.29780700000000004,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 4643,
+   "cacheCreationEphemeral5mInputTokens": 35388,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 2, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「힘 빼지 말렴」在此是叫兩人別為了鬥嘴先白費力氣，譯文寫成別鬆懈，意思相反\", \"fix\": \"……以斯拉、韋斯帕。別在開始作戰前就白費力氣。\"}, {\"n\": 23, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是回答「有沒有去過」，意思是沒去過，譯文寫成沒有打算要過去\", \"fix\": \"沒、沒有。我沒去過……\"}, {\"n\": 47, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「가소롭다는 듯 비웃었지만」是覺得可笑而嗤之以鼻，譯文寫成笑到肚子痛\", \"fix\": \"孩子不屑地嗤笑了一聲，但她也清楚從鄰座那裡聽來的話也不完全是錯的。\"}, {\"n\": 55, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「결국 이렇게 되는군」是說事情終究演變成這樣，譯文寫成抵達某地的「我們到了」\", \"fix\": \"嗯。結果還是變成這樣了啊。\"}, {\"n\": 67, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「재밌는 일에만」是今後只讓自己參與有意思的工作，譯文寫成給更多有意思的工作，漏掉「只」的限定\", \"fix\": \"今後……他們應該只會派我去做有意思的工作了吧？呵。\"}, {\"n\": 84, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是任何技術都還不曾存在的過去，譯文「不復存在」變成技術曾經有過、後來消失\", \"fix\": \"「回到那個不曾存在任何技術，也因此一切看起來都更為閃耀的過去。」\"}, {\"n\": 97, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「잘했어」是稱讚對方做得好，譯文寫成道謝\", \"fix\": \"<做得好……>\"}, {\"n\": 102, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是這件事似乎以刺客單獨犯案的說法被掩蓋了過去，譯文漏掉「單獨」與「掩蓋」，變成斷定事件就是刺客引起的\", \"fix\": \"這次的事件，似乎被當成是由名為醉掌之夜客……一名身分不明的刺客單獨所為，就這麼掩蓋過去了。\"}, {\"n\": 112, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「망나니」在此指胡作非為的惡棍，譯文寫成居無定所的流浪漢\", \"fix\": \"……那人本就是只要有錢就什麼都肯做的鴻園惡棍。\"}, {\"n\": 118, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「답답하게 여길」是別人對惜春感到煩悶、不耐，譯文寫成別人覺得惜春自己心急如焚\", \"fix\": \"或許這裡有許多人都看我不順眼，或是對我感到不耐煩吧。\"}, {\"n\": 120, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 強調自己是「적법한」（合法、正當的）勝利者，譯文漏掉這個主張正當性的關鍵修飾\", \"fix\": \"我是家主爭奪的正當勝者。\"}, {\"n\": 142, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說話者以前看不起惜春，而她並不如他所想的那樣膚淺，譯文寫成惜春曾輕視說話者\", \"fix\": \"那傢伙……並不是我以前所輕視的那種膚淺之人。也不會草率地考慮戰爭……但也不畏懼戰爭。咳咳……而且，還記住了我的名字。\"}]",
+ "ttft_ms": 40361,
+ "type": "result",
+ "duration_ms": 50579,
+ "uuid": "04f69354-3a0e-4248-b5f2-06ef1c65d023",
+ "ttft_stream_ms": 1232,
+ "time_to_request_ms": 41,
+ "first_content_frame_ms": 1232,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 16711,
+ "stop_reason": "end_turn",
+ "session_id": "b4e4bc80-e26d-40aa-91e8-cbe0b69023aa",
+ "total_cost_usd": 0.141102,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20399,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 1943,
+  "output_tokens_details": {
+   "thinking_tokens": 1656
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20399
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1943,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20399,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20399,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 1943,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20399,
+   "webSearchRequests": 0,
+   "costUSD": 0.141102,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1656,
+   "cacheCreationEphemeral5mInputTokens": 20399,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 73, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「벼락이 여러 번 치는 것」，只說閃電打下好幾次，譯文寫成明確的「七道」\", \"fix\": \"會不會就是字面意思上的，閃電會打下好幾次？\"}, {\"n\": 136, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「머리를 쪼갤 거야」是等一下回去後把腦袋劈開，譯文寫成把頭骨挖出來，也漏了「回去之後」；KR 只說揮舞，沒有說是揮拳，後文是用刀刃砍殺敵人\", \"fix\": \"啊～那邊那位～如果你再這麼半吊子地亂揮的話，等等回去我會把你的腦袋劈開的～\"}]",
+ "ttft_ms": 15028,
+ "type": "result",
+ "duration_ms": 16760,
+ "uuid": "8a4162d4-79b0-42fd-b950-48fa4009bbc2",
+ "ttft_stream_ms": 1549,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 1549,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

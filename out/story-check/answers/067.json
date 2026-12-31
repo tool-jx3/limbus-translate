@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26689,
+ "stop_reason": "end_turn",
+ "session_id": "8602b571-5a1f-4651-97ef-fa3ee4694c19",
+ "total_cost_usd": 0.168847,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21300,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3105,
+  "output_tokens_details": {
+   "thinking_tokens": 2284
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21300
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3105,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21300,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21300,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3105,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21300,
+   "webSearchRequests": 0,
+   "costUSD": 0.168847,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2284,
+   "cacheCreationEphemeral5mInputTokens": 21300,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 14, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是使盡全力大聲喊叫著往外跑，ZH 漏掉「喊叫」，只剩拚盡全力地跑，與後面的慘叫及希斯克利夫的抱怨接不上\", \"fix\": \"接著，辛克萊總算回神了，一邊拚盡全力大叫一邊跑了出去。\"}, {\"n\": 54, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「손」是損失，意思是賈丘從戰場上消失也是一種損失，ZH 寫成「血賺不虧」，意思相反\", \"fix\": \"這還真是榮幸啊。你要是從戰場上消失，那也算是一種損失啊。\"}, {\"n\": 63, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是賈丘走向勉強喘著氣、靠牆而坐的子路，ZH 寫成只是看著她，還把奄奄一息寫成靜靜調整呼吸\", \"fix\": \"賈丘對騷動的雷橫的挑釁絲毫沒有動搖，只是走向靠坐在牆邊、勉強喘著氣的子路。\"}, {\"n\": 74, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是雷橫的勢力會企圖在此時砍下賈惜春的頭，ZH 寫成賈惜春必定會人頭落地，把企圖說成了結果\", \"fix\": \"在新任家主使役黑獸之前，他們便會企圖砍下賈惜春的人頭。\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 強調只是「非常些微地」改良過，且是目前最普遍使用的，ZH 漏掉改良的程度，也把「最普遍」弱化成「常用」\", \"fix\": \"雖然有過這樣那樣的困難，但目前最普遍使用的是我最近稍微改良了一點點的款式。\"}, {\"n\": 149, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是斥責對方說話無禮，ZH 的「恕吾冒昧」變成唐吉訶德為自己的失禮致歉，無禮的一方顛倒了\", \"fix\": \"休得無禮！吾並非孩童！更非小不點！\"}]",
+ "ttft_ms": 20703,
+ "type": "result",
+ "duration_ms": 26741,
+ "uuid": "7c659ca9-d743-4da3-b34c-90cb1b97f60e",
+ "ttft_stream_ms": 1333,
+ "time_to_request_ms": 52,
+ "first_content_frame_ms": 1333,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28307,
+ "stop_reason": "end_turn",
+ "session_id": "e153277c-5b90-4794-b36f-86c100c6e075",
+ "total_cost_usd": 0.17689699999999997,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21906,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3356,
+  "output_tokens_details": {
+   "thinking_tokens": 2771
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21906
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3356,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21906,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21906,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3356,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21906,
+   "webSearchRequests": 0,
+   "costUSD": 0.17689699999999997,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2771,
+   "cacheCreationEphemeral5mInputTokens": 21906,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 48, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說的是「只能」傷害、貶低、憎恨彼此的「人類」的生命，譯文漏掉「不得不如此」與「人類」，變成泛指某種人生\", \"fix\": \"這只能傷害他人、互相貶低及憎恨的人類的一生……又有何價值可言呢。\"}, {\"n\": 53, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「권리」是應享有的「權利」，譯文寫成意指支配力量的「權力」\", \"fix\": \"無論是何種文明，生存都是種權利。\"}, {\"n\": 104, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說她對都市和光的認識全都只是「聽來的」，譯文寫成「只知道這些」，漏掉了並非親身見聞的質疑重點\", \"fix\": \"妳……關於都市跟光芒的事情，也全都只是聽來的吧。\"}, {\"n\": 105, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是質疑光能否保護「海嗣的自我」，譯文寫成保護自我不受海嗣影響，把受保護的對象變成了威脅\", \"fix\": \"妳要怎麼確信……那樣真的能保護那些叫海嗣什麼的傢伙的自我？\"}, {\"n\": 150, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「비릿한」是帶腥味、血腥味的意思，譯文寫成「稚拙」，變成幼稚笨拙\", \"fix\": \"真是……許久未聞的帶著血腥味的字眼。\"}]",
+ "ttft_ms": 24582,
+ "type": "result",
+ "duration_ms": 28356,
+ "uuid": "12f42ee2-963f-4e4b-8aae-fc3a42b2d705",
+ "ttft_stream_ms": 1485,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 1486,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

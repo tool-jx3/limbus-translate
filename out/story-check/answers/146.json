@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 42795,
+ "stop_reason": "end_turn",
+ "session_id": "c533326a-271c-4236-a246-78b2930769f3",
+ "total_cost_usd": 0.22010699999999997,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25164,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4702,
+  "output_tokens_details": {
+   "thinking_tokens": 3306
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25164
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4702,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25164,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25164,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4702,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25164,
+   "webSearchRequests": 0,
+   "costUSD": 0.22010699999999997,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3306,
+   "cacheCreationEphemeral5mInputTokens": 25164,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 46, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是回答前面「誰來做」的問題，說會由沒有「否決權」的我們來做；譯文只說我們沒有否決權，漏掉了由我們來做\", \"fix\": \"……就是由連「否決權」都沒有的我們來做的意思吧。\"}, {\"n\": 50, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是希斯克利夫說反了，說成為了好好研究扭曲而去解決扭曲；譯文把目的與手段對調，變成說對了，與下一句「說反了」矛盾\", \"fix\": \"這些都是為了……更好地研究扭曲，而去解決扭曲……\"}, {\"n\": 52, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是更正後的說法，為了更好地解決扭曲而必須研究扭曲；譯文寫成為了更好地研究扭曲並將其解決，目的與手段顛倒\", \"fix\": \"啊……是為了更好地解決扭曲，才必須研究扭曲。反正就是這個意思！\"}, {\"n\": 65, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是扭曲的起源與形態不穩定、不確定又難以觀測，所以編號中剔除這些資訊，改填罪孽屬性與傷害預期；譯文寫成起源是「實體」，漏掉形態以及剔除並替換資訊的內容\", \"fix\": \"當然。扭曲的起源與形態既不穩定也不確定，而且很難觀測。因此，我們剔除了這些情報，改為在該處填入其罪孽屬性和傷害能力預期。\"}, {\"n\": 72, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是已經計算出預期的最大損害並填進編號；譯文的「將計算」寫成尚未進行的事，也漏掉填入編號\", \"fix\": \"因此，我們計算了邊獄公司員工在與其戰鬥時可能遭受的最大損失，並將其填入了編號。\"}, {\"n\": 79, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 說獨石是期待價值較高的業務之一；譯文寫成價值最高的業務\", \"fix\": \"除了獨石之外還能是什麼呢？這是邊獄公司的潛在價值較高的業務之一。\"}, {\"n\": 81, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是懷疑使用獨石這件事本身是否正確；譯文寫成不確定能否以正確的方式使用它\", \"fix\": \"該實體的本質極其危險。我無法確定使用它是否正確……\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是驚訝對方想起曾遭遇過的敵人後還能說出這種話；譯文寫成樂觀地想像敵人，漏掉是已經交手過的敵人\", \"fix\": \"想起你們曾遭遇過的敵人，居然還能說出這種話，還真是讓我驚訝。\"}, {\"n\": 103, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說你們只是處在不會發生那種事、經理得以存續的流向的世界；譯文寫成「他們不會」，主詞指錯了人，句意也斷裂\", \"fix\": \"不能。只是，各位所處的是不會發生那種事、經理得以存活的流向的世界……\"}, {\"n\": 120, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是浮士德不明白「那個」指什麼而反問；譯文寫成她已經知道並向對方確認，與下一句但丁的說明接不上\", \"fix\": \"……您說的「那個」是指？\"}, {\"n\": 150, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是聽到前面有說話聲；譯文寫成籠統的動靜，沒有傳達出前方有人在說話\", \"fix\": \"前面有說話聲。\"}]",
+ "ttft_ms": 32161,
+ "type": "result",
+ "duration_ms": 42833,
+ "uuid": "067420a4-c429-4591-8a66-39e736c0442d",
+ "ttft_stream_ms": 1345,
+ "time_to_request_ms": 38,
+ "first_content_frame_ms": 1345,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

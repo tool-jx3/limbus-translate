@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 23825,
+ "stop_reason": "end_turn",
+ "session_id": "91397758-d77b-4658-8efe-a7bdbb8d2acd",
+ "total_cost_usd": 0.177962,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23539,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3001,
+  "output_tokens_details": {
+   "thinking_tokens": 2456
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23539
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3001,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23539,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23539,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3001,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23539,
+   "webSearchRequests": 0,
+   "costUSD": 0.177962,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2456,
+   "cacheCreationEphemeral5mInputTokens": 23539,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 57, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是問「因為貧窮，所以才得一直帶著這種暗沉的顏色嗎」，譯文寫成問對方所說的貧乏是不是指色彩貧乏，因果關係不見了\", \"fix\": \"因為貧乏……吾等才不得不一直帶著這般灰暗的色彩嗎？\"}, {\"n\": 64, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「살아갈 의지」是活下去的意志，譯文寫成活下去的「意義」\", \"fix\": \"無論走到哪裡色彩都沒有恢復原狀！難道我們要保持一輩子這樣嗎？這樣下去食慾也會不振、也會喪失活下去的意志啊……\"}, {\"n\": 146, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是說這支隊伍裡有一位都市中屈指可數的天才（指浮士德），譯文寫成屈指可數的天才全都在這裡\", \"fix\": \"聽說這是都市裡屈指可數的天才所屬的隊伍，周圍可都對你們抱有很高的期待啊。\"}, {\"n\": 149, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「가만히 있어」在此是問李箱被人忽略了為何不吭聲、不反駁，譯文寫成身體「一動也不動」\", \"fix\": \"喂，你為什麼悶不吭聲？這傢伙也是頭腦派的。別把他無視了。\"}]",
+ "ttft_ms": 20364,
+ "type": "result",
+ "duration_ms": 23867,
+ "uuid": "f17f857c-26b7-4f1c-b881-162df21f1a57",
+ "ttft_stream_ms": 1377,
+ "time_to_request_ms": 41,
+ "first_content_frame_ms": 1377,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

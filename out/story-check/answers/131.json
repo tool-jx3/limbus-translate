@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30081,
+ "stop_reason": "end_turn",
+ "session_id": "7cdb1c6b-bb9a-493f-99e0-3375cea34cfa",
+ "total_cost_usd": 0.17212699999999997,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20592,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3446,
+  "output_tokens_details": {
+   "thinking_tokens": 2768
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20592
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3446,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20592,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20592,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3446,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20592,
+   "webSearchRequests": 0,
+   "costUSD": 0.17212699999999997,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2768,
+   "cacheCreationEphemeral5mInputTokens": 20592,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 72, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「백 가닥」是一百條舌頭，譯文寫成「數百條」\", \"fix\": \"懂．自．懂，區區士兵的你也搞不清自己的地位。就算有一百條舌頭也不夠用。\"}, {\"n\": 77, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「지금은」修飾「알고 있다」，指奧提斯如今才明白他們是不做判斷的蠢貨，譯文寫成「如今的他們」，變成拇指現在才淪為如此，且把「不做判斷」寫成「無法判別是非」\", \"fix\": \"但如今我已經知道，他們只不過是群不做判斷的蠢貨罷了。\"}, {\"n\": 110, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 說賈菱的大腦已經一起腐爛，所以幾乎不可能復原，是既成事實與原因，譯文寫成「如果連大腦也腐爛的話」的假設\", \"fix\": \"我聽到其他僕從說，因為連大腦也一起腐爛了，所以幾乎無力回天了。\"}, {\"n\": 122, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「암암리에 공유하며」是其他候選人私下互相共享情報，譯文寫成從暗中「獲得」消息，失去彼此串通的意思\", \"fix\": \"雖然其他候選人肯定已經在暗中共享有關第二輪審查的消息，並構思著作戰計畫……\"}, {\"n\": 123, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「어디에도 끼지 못한 채」是哪個圈子都沒能加入，譯文寫成「無法得到」（消息）\", \"fix\": \"但你們哪一邊都沒能加入，一直被孤立，回到宿舍後正讀著我的信吧。\"}]",
+ "ttft_ms": 25373,
+ "type": "result",
+ "duration_ms": 30126,
+ "uuid": "88154af7-0850-4601-8564-eaee0d9bc1f0",
+ "ttft_stream_ms": 1684,
+ "time_to_request_ms": 44,
+ "first_content_frame_ms": 1685,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

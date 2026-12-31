@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25013,
+ "stop_reason": "end_turn",
+ "session_id": "e637ed06-5380-4709-a275-4b7ab63f20fa",
+ "total_cost_usd": 0.165742,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21211,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2972,
+  "output_tokens_details": {
+   "thinking_tokens": 2120
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21211
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2972,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21211,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21211,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2972,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21211,
+   "webSearchRequests": 0,
+   "costUSD": 0.165742,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2120,
+   "cacheCreationEphemeral5mInputTokens": 21211,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 23, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說我們被對方當成敵人對待是理所當然的，譯文卻寫成我們應將他們視為敵人，施受顛倒\", \"fix\": \"被視為敵人也是理所當然的吧。\"}, {\"n\": 35, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR「벌써」是「這麼快就、已經」之意，帶有嫌來得早的意味，譯文只問是否回來了，漏掉這層意思\", \"fix\": \"……這麼快就回來了嗎。\"}, {\"n\": 69, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是只要與H公司有過一次關聯的人，就能從本名認出他是鴻園的人，譯文寫成在H公司內聽過本名的人，對象範圍不符\", \"fix\": \"正如令慈所言，鴻璐先生的本名頗具知名度，但凡與H公司有過一絲關聯的人，都能察覺他來自鴻園。\"}, {\"n\": 76, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「끔찍하군」是糟糕透頂、令人反感的意思，譯文「無趣」變成乏味\", \"fix\": \"嘖。真是糟透了。鴻璐還比較好。\"}, {\"n\": 112, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說她身邊似乎不是任何人都能靠近，所以要先得到允許，譯文「並非禁止所有人靠近」意思相反\", \"fix\": \"看樣子似乎並非任何人都能靠近她，鴻璐得到侍女允許後才走到了賈母身旁。\"}, {\"n\": 139, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「제 몫을 하는 사내가 되어」是成為能獨當一面的男人，譯文寫成已完成使命，與後文催他早日完成使命矛盾\", \"fix\": \"能成為獨當一面的男子漢並平安地回來，光是這樣，我就別無所求了……\"}, {\"n\": 144, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是賈母替他締結的約定，譯文寫成寶玉與賈母兩人之間立下的約定，立約的對象錯誤\", \"fix\": \"早日完成使命後歸來，才能遵守賈母老太太為你定下的那樁約定……會遵守的吧？\"}]",
+ "ttft_ms": 19079,
+ "type": "result",
+ "duration_ms": 25058,
+ "uuid": "bb269851-6d2a-4efa-a28a-1a736c321d3f",
+ "ttft_stream_ms": 1500,
+ "time_to_request_ms": 44,
+ "first_content_frame_ms": 1500,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25179,
+ "stop_reason": "end_turn",
+ "session_id": "eb1f92e9-711f-42bd-9b59-498a05660fdb",
+ "total_cost_usd": 0.163342,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21299,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2830,
+  "output_tokens_details": {
+   "thinking_tokens": 2224
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21299
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2830,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21299,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21299,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2830,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21299,
+   "webSearchRequests": 0,
+   "costUSD": 0.163342,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2224,
+   "cacheCreationEphemeral5mInputTokens": 21299,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 28, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「흘려보내야 했던」是不得不把事物放手、任其流逝，與下一句「我沒有放手」相對；ZH「隨波逐流」變成自己跟著潮流走\", \"fix\": \"不得不任其流逝的不止你一人，賈寶玉。\"}, {\"n\": 39, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「모든 것의 울음소리」是一切事物的哭聲，不限於人；ZH 寫成「所有人的哭泣聲」，縮小了範圍\", \"fix\": \"那些未知的東西彼此咆哮的喜悅、垂死之人的怨恨、萬物的哭泣聲。\"}, {\"n\": 48, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「발목부터 휘었는데」是腳踝扭曲彎折，ZH 寫成腳筋斷裂，傷勢不同\", \"fix\": \"我覺得一開始最有趣呢。腳踝都彎折了卻還是放不下執念，一直努力往前爬的那小子。\"}, {\"n\": 65, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「찾은 나의 도는」是已經在大觀園外找到的道，並作為下一句的主詞；ZH 寫成仍在「尋找」，已完成變成未完成\", \"fix\": \"而我在大觀園外找到的道……\"}, {\"n\": 66, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「조용한 시간」是安靜、平靜的時間，ZH 誤作「寶貴的時間」\", \"fix\": \"它教會了我忍耐、給予我寧靜的時間。\"}]",
+ "ttft_ms": 20769,
+ "type": "result",
+ "duration_ms": 25237,
+ "uuid": "354a6dda-7b65-4027-8dbe-c3d3c8570750",
+ "ttft_stream_ms": 1269,
+ "time_to_request_ms": 58,
+ "first_content_frame_ms": 1269,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

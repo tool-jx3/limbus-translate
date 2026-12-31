@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25975,
+ "stop_reason": "end_turn",
+ "session_id": "6a6dd43c-6229-423c-9ef2-1cc72d44e7c7",
+ "total_cost_usd": 0.179247,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23936,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2966,
+  "output_tokens_details": {
+   "thinking_tokens": 2698
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23936
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2966,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23936,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23936,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2966,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23936,
+   "webSearchRequests": 0,
+   "costUSD": 0.179247,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2698,
+   "cacheCreationEphemeral5mInputTokens": 23936,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 23, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「아마도」是「大概、恐怕」的不確定推測，譯文寫成「一定就是」，變成十分肯定\", \"fix\": \"這大概就是之前來過的，處於某個時間、某種可能性之下的……腦葉公司本部了。\"}, {\"n\": 46, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說這裡殺風景與其說是因為它是公司，不如說是從一開始就不適合人工作和生活，譯文寫成這裡不能稱為公司\", \"fix\": \"嗯……你說得對。與其說因為這裡是公司才這樣，不如說這根本從一開始就不是一個適合人工作和生活的地方。\"}]",
+ "ttft_ms": 24313,
+ "type": "result",
+ "duration_ms": 26007,
+ "uuid": "ed222bd3-faf1-4dc9-b8ac-fcc4972324b5",
+ "ttft_stream_ms": 1104,
+ "time_to_request_ms": 31,
+ "first_content_frame_ms": 1105,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

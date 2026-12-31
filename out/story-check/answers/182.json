@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27660,
+ "stop_reason": "end_turn",
+ "session_id": "73ed9827-26e8-4704-9cc5-1e8b7e055b91",
+ "total_cost_usd": 0.195972,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25857,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3322,
+  "output_tokens_details": {
+   "thinking_tokens": 2729
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25857
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3322,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25857,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25857,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3322,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25857,
+   "webSearchRequests": 0,
+   "costUSD": 0.195972,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2729,
+   "cacheCreationEphemeral5mInputTokens": 25857,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 122, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說每個人的時間不同，所以鐘錶也是配合個人的一天來走，譯文寫成每天都要校準自己的鐘錶；另外 KR 是各區域的鐘塔合計12座，譯文讀起來像每個區域各有12座\", \"fix\": \"在T公司，每片區域都設有可以確認以A公司時間為基準時間的鐘塔，總共12座。每個人擁有的時間都不一樣，所以鐘錶也是配合個人的一天來調整的。想知道準確時間的話就只能看鐘塔了。\"}, {\"n\": 127, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「치고」是說以時間殺人魔這種綽號來看，對方打扮得意外講究，譯文寫成西裝配上這名字很帥\", \"fix\": \"嗯……西裝嗎……以時間殺人魔這綽號來說，打扮得還蠻講究的嘛……\"}, {\"n\": 128, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 只是說西裝是訂製的，而且穿起來相當舒服，譯文加上「雖然……但是……意外地」，變成訂製本來應該不舒服的轉折關係\", \"fix\": \"那可是價值約5800萬眼的西裝唷。是定製的，穿起來相當舒服哇。\"}, {\"n\": 130, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「멋지고」和「날렵한」都是修飾小鬍子，譯文寫成人長得很帥\", \"fix\": \"而且還留著又帥氣又細長俐落的小鬍子哦。\"}]",
+ "ttft_ms": 23772,
+ "type": "result",
+ "duration_ms": 27705,
+ "uuid": "8b1e71b2-e753-419f-85b1-6e18a7410c14",
+ "ttft_stream_ms": 1553,
+ "time_to_request_ms": 44,
+ "first_content_frame_ms": 1553,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

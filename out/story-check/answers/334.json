@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27104,
+ "stop_reason": "end_turn",
+ "session_id": "cfca155a-4fa7-462b-b025-b62ac073d428",
+ "total_cost_usd": 0.16722700000000001,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20816,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3145,
+  "output_tokens_details": {
+   "thinking_tokens": 2019
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20816
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3145,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20816,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20816,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3145,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20816,
+   "webSearchRequests": 0,
+   "costUSD": 0.16722700000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2019,
+   "cacheCreationEphemeral5mInputTokens": 20816,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 16, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「파고듭니다」是趁虛而入、攻擊人們想像力不足的破綻，譯文寫成「深入鑽研」，變成在研究這份空白\", \"fix\": \"而し協會則是趁虛而入，直擊這份想像力的空白。\"}, {\"n\": 20, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是「收尾人稀少正是因為這個緣故」的因果，譯文「亦是如此」變成並列類比，因果關係不見了\", \"fix\": \"し協會收尾人數量稀少正是因為如此。\"}, {\"n\": 35, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「좀 더 높죠」是薪水稍微高一些，譯文寫成「高出不少」，程度不符\", \"fix\": \"而且，薪水也比其他收尾人稍高一些。\"}, {\"n\": 48, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是被動的「소비되어야 한다」，百貨公司是被消費的對象，譯文寫成百貨公司自己必須去消費\", \"fix\": \"百貨公司必須被消費。\"}, {\"n\": 68, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「這一切全都是因為害怕」，譯文把「전부」當成害怕的對象，變成恐懼所有事物，而後文說明害怕的是死亡\", \"fix\": \"這一切都是因為恐懼。\"}, {\"n\": 80, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「人類存在的理由」，譯文漏了「理由」，變成對人類的存在本身做處置，也接不上前一句問的理由\", \"fix\": \"然而我並非想對人類存在的理由、起源，還有設計做出任何處置。\"}, {\"n\": 83, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是推測孩子將會什麼都不留下（全部吃光），譯文寫成孩子自己已經一無所有，施受與時態都不對\", \"fix\": \"但是這孩子什麼也不會留下。\"}, {\"n\": 103, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是存在於萬人都市中的雜質被濾除後的世界，都市是雜質所在之處，譯文寫成經由都市來濾除雜質\", \"fix\": \"向著那個將存在於萬人都市的雜質濾除後得以顯現的、至高無瑕的純淨世界邁進！\"}, {\"n\": 123, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「향하지 않는다」是他不再朝克羅默前進，譯文寫成「無法」前進，把放棄變成能力不足\", \"fix\": \"他不再朝著克羅默前進了。\"}, {\"n\": 141, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是辛克萊不必再因淺薄的脅迫或欺瞞而扼殺自己，動作者是他自己，譯文寫成脅迫與欺瞞無法扼殺他\", \"fix\": \"你就不必再因那些淺薄的脅迫與欺瞞而扼殺你自己了。\"}]",
+ "ttft_ms": 18652,
+ "type": "result",
+ "duration_ms": 27142,
+ "uuid": "6c7f90ba-75da-4a8c-bdaa-79fd0c47daf3",
+ "ttft_stream_ms": 1164,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1164,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

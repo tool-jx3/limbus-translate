@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29899,
+ "stop_reason": "end_turn",
+ "session_id": "f887dfe1-2ef0-4b46-a23f-d4e16ec74084",
+ "total_cost_usd": 0.182977,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23358,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3297,
+  "output_tokens_details": {
+   "thinking_tokens": 2483
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23358
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3297,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23358,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23358,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3297,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23358,
+   "webSearchRequests": 0,
+   "costUSD": 0.182977,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2483,
+   "cacheCreationEphemeral5mInputTokens": 23358,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 76, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「혈귀 답게」是「以血魔該有的樣子」，說話者本身就是血魔，譯文「如同血魔一樣」變成把自己比作血魔\", \"fix\": \"消滅你們、殺害人類、以血餵養父親。像個血魔該有的樣子。\"}, {\"n\": 94, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「죄를 지었는지」是推測那些傢伙大概也犯了罪才去找神父，譯文寫成他們想知道自己有沒有犯罪\", \"fix\": \"你得先排隊才行……剛剛也有些傢伙，大概也是犯下了罪孽，進去拜訪神父大人了。\"}, {\"n\": 125, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是說話者會依對方希望的程度自行毀傷自己的身體，譯文寫成任由對方處置，動手的人不同，也和後文的「自我懲處」對不上\", \"fix\": \"我為方才粗俗的語氣表達歉意。若您仍感到不快，我願意遵從拇指的禮儀，依您所望的程度自行毀傷此身頑軀。\"}, {\"n\": 132, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「깊은 감사」是深深的感謝，譯文寫成敬意\", \"fix\": \"雖表達了深摯的感謝，但聲音和表情之中絲毫沒有感情的孩子……\"}, {\"n\": 143, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 的條件是「史家沒有人被選為家主」時才斬首選出的家主，譯文漏掉否定，寫成史家的人成為家主就斬首\", \"fix\": \"除此之外……若史家的人沒有成為家主……便斬下當選家主的人頭，令鴻園陷入混亂……嗎。\"}, {\"n\": 148, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「잠시 텀을 두고」是孩子停頓片刻後才深吸雪茄，譯文誤把「暫時」拿去修飾雪茄，變成吸了擱置著的雪茄\", \"fix\": \"……孩子並沒有立刻回答，而是停頓了片刻，深吸了一口雪茄。\"}]",
+ "ttft_ms": 23768,
+ "type": "result",
+ "duration_ms": 29950,
+ "uuid": "0fe28a61-4773-453e-8e80-c7fb65606a69",
+ "ttft_stream_ms": 1635,
+ "time_to_request_ms": 50,
+ "first_content_frame_ms": 1635,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

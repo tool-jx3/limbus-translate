@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21993,
+ "stop_reason": "end_turn",
+ "session_id": "a5b1d626-8140-43b6-a065-c200b4892f34",
+ "total_cost_usd": 0.161682,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22303,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2496,
+  "output_tokens_details": {
+   "thinking_tokens": 2037
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22303
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2496,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22303,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22303,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2496,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22303,
+   "webSearchRequests": 0,
+   "costUSD": 0.161682,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2037,
+   "cacheCreationEphemeral5mInputTokens": 22303,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 18, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「빼돌리려던 물건」是對方正打算偷運走、尚未得手的東西，譯文寫成已經偷來的東西\", \"fix\": \"因為你們想偷運走的東西就在這裡。\"}, {\"n\": 117, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是主人舉起（치켜들고）長劍擺好架勢，孩子搖頭（고개를 저어）勸阻，譯文寫成收好長劍、點了點頭，兩個動作都相反\", \"fix\": \"當作為她主人的那個孩子舉起長劍、擺好架勢後，孩子小心翼翼地搖了搖頭。\"}, {\"n\": 142, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「헛구역질을 했다」是真的乾嘔了起來，譯文寫成只是做出乾嘔的表情\", \"fix\": \"辛克萊搖著頭回應道，隨後乾嘔了起來。\"}, {\"n\": 149, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「심상치 않은 수업」是指課程不尋常、不單純，譯文寫成課程難度很高\", \"fix\": \"<看來這次的課程也不單純呢……>\"}]",
+ "ttft_ms": 19499,
+ "type": "result",
+ "duration_ms": 22035,
+ "uuid": "dd453167-a2c3-4e90-be7a-b2585e6aa6f5",
+ "ttft_stream_ms": 1390,
+ "time_to_request_ms": 41,
+ "first_content_frame_ms": 1390,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

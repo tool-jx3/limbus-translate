@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20075,
+ "stop_reason": "end_turn",
+ "session_id": "27c62cc1-c407-446b-9135-7ff334780771",
+ "total_cost_usd": 0.27906200000000003,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 46587,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2294,
+  "output_tokens_details": {
+   "thinking_tokens": 1929
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 46587
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2294,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 46587,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 46587,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2294,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 46587,
+   "webSearchRequests": 0,
+   "costUSD": 0.27906200000000003,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1929,
+   "cacheCreationEphemeral5mInputTokens": 46587,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 35, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「직접 몸으로 부딪히는」是指與其苦惱不如親身去嘗試、直接面對（此處指開門親眼確認），譯文寫成出手爭鬥\", \"fix\": \"有時比起苦惱，直接親身去闖闖看可能會有更好的結果。\"}, {\"n\": 60, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是魔王希斯克利夫醒悟到自己從一開始就認定了一切、帶著成見去看，譯文寫成一切早已註定，並變成問對方看到了沒有\", \"fix\": \"原來我從一開始……就是在認定了一切的情況下……去看的嗎……\"}, {\"n\": 133, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「끝내지 않더라도」是即使我不在這裡終結，譯文寫成「不能」終結，把不做變成了做不到\", \"fix\": \"……即使我不在這裡終結你的冒險。\"}]",
+ "ttft_ms": 17776,
+ "type": "result",
+ "duration_ms": 20117,
+ "uuid": "96e19d21-bd13-4d8c-aedf-f38cfc838c2e",
+ "ttft_stream_ms": 1707,
+ "time_to_request_ms": 40,
+ "first_content_frame_ms": 1707,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

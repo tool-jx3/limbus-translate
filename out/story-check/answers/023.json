@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27396,
+ "stop_reason": "end_turn",
+ "session_id": "69573343-10f7-445b-bea1-a023eb792361",
+ "total_cost_usd": 0.182717,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22850,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3411,
+  "output_tokens_details": {
+   "thinking_tokens": 2690
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22850
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3411,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22850,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22850,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3411,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22850,
+   "webSearchRequests": 0,
+   "costUSD": 0.182717,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2690,
+   "cacheCreationEphemeral5mInputTokens": 22850,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 1, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「줄 것이다」是將要給予充分的寬限時間，譯文寫成「給予了」，把未發生的事說成已發生\", \"fix\": \"我會給予他們充足的準備時間。\"}, {\"n\": 21, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「이제와서」是「事到如今」的意思，譯文寫成「到達這裡後」，變成抵達某個地點之後\", \"fix\": \"事到如今……最終留存在我記憶裡的，只剩下誰曾說出口的一句話語。\"}, {\"n\": 45, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「살아가고 있소」是現在已經比以前更能接受地活著，譯文寫成「想接受著活下去」，把現況說成意願\", \"fix\": \"如今我更能接受著活下去了。\"}, {\"n\": 114, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「행동을 삼가라」是要對方不要做計畫外的行動，譯文寫成計畫外的行動要謹慎，變成可以做、只是要小心\", \"fix\": \"切勿做出計畫之外的行動……小生曾多次強調了。\"}, {\"n\": 123, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「뜻을 헤아릴 줄도 모르는 망나니」是罵對方是不懂得體察上意的莽徒，譯文寫成「無法交流的木偶」，意思變成不能溝通的人偶\", \"fix\": \"……連意旨都不懂得體察的莽徒，看來需要修剪一下妳的枝了。\"}, {\"n\": 149, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 點明車上坐著的大部分人就是「수감자들」（罪人們），譯文漏掉這個身分，並把「大部分」寫成「許多」\", \"fix\": \"巴士上坐著的大部分人，也就是罪人們，眼神各異，都不約而同地凝視著前方。\"}]",
+ "ttft_ms": 22303,
+ "type": "result",
+ "duration_ms": 27447,
+ "uuid": "7d4341cc-1097-4e0f-8a53-3c507fe55076",
+ "ttft_stream_ms": 1353,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 1353,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

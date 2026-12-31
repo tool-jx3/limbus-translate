@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 19249,
+ "stop_reason": "end_turn",
+ "session_id": "c2cd69d1-9b60-40bd-b791-9008057c36bc",
+ "total_cost_usd": 0.147737,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20358,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2285,
+  "output_tokens_details": {
+   "thinking_tokens": 1734
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20358
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2285,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20358,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20358,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2285,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20358,
+   "webSearchRequests": 0,
+   "costUSD": 0.147737,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1734,
+   "cacheCreationEphemeral5mInputTokens": 20358,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 78, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「면면」指一個個人物，意思是他也是你們先前短暫接觸過的那些人之一，譯文寫成「我的那段人生」\", \"fix\": \"正是你們之前也曾短暫接觸過的那些人之一。\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說當時只知道海、河與都市在哪裡，自己卻一直停滯在原地（고여 있기만 했다），譯文漏掉停滯不前，與下一句用翅膀去觸及的對比因此不見\", \"fix\": \"那時，我只知曉大海、河流、與都市的所在之處，卻始終停滯於原地……\"}, {\"n\": 112, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是罪人們以和平常略為不同的意義因戰鬥而疲憊（指噁心反胃），「不同」修飾的是疲憊的性質，譯文寫成戰鬥本身與以往不同\", \"fix\": \"在罪人因為戰鬥而感到與以往意義稍有不同的疲憊的身影後方，能看到遠處有個瑟瑟發抖的身影。\"}, {\"n\": 120, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說那些朋友手頭並不寬裕（없는 형편에）卻花了很多錢，譯文漏掉經濟拮据這一點\", \"fix\": \"那些朋友們……明明手頭不寬裕，卻花了不少錢吧？\"}]",
+ "ttft_ms": 15223,
+ "type": "result",
+ "duration_ms": 19300,
+ "uuid": "9fe5a277-f384-44a6-b580-34dba5243ebf",
+ "ttft_stream_ms": 1270,
+ "time_to_request_ms": 50,
+ "first_content_frame_ms": 1270,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

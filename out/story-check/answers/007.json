@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26259,
+ "stop_reason": "end_turn",
+ "session_id": "da1f3216-a2a2-4d00-982c-98cbf41d0970",
+ "total_cost_usd": 0.166222,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20803,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3098,
+  "output_tokens_details": {
+   "thinking_tokens": 2448
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20803
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3098,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20803,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20803,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3098,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20803,
+   "webSearchRequests": 0,
+   "costUSD": 0.166222,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2448,
+   "cacheCreationEphemeral5mInputTokens": 20803,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 23, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是魚叉毫不在乎會不會射中人、無情地飛來，譯文把「不在乎」的主體寫成我們，變成我們躲避時顧不上有沒有撞到人\", \"fix\": \"魚叉像是射中人也無所謂似地無情飛來，我們所有人都只能慌忙躲避。\"}, {\"n\": 30, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 句末的「뭐냐」是希斯克利夫想不出接下來該怎麼說的口頭語，譯文寫成在問海盜們要做什麼\", \"fix\": \"就算他們不停地向這邊發射魚叉，也不可能把船拉到我們這裡……所以在此期間……那個什麼……\"}, {\"n\": 44, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說從外面看到的宅邸外觀來推斷，並未提到地圖，譯文多出了與「實際地圖」比較的內容\", \"fix\": \"是的，從在外面看到的宅邸外觀來推斷，這裡早已脫離了合乎邏輯的構造。\"}, {\"n\": 107, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是衣服上沾了不少血，譯文寫成只有些許血跡，程度偏輕\", \"fix\": \"……雖然衣服上沾了不少血，但恐怕不是子路自身的血。\"}, {\"n\": 110, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「미아 될 뻔했다」是差點迷路、實際上沒有，譯文寫成真的迷路了\", \"fix\": \"該死，都不知道有這條路，讓我繞了好一大圈啊。這裡就沒個地圖嗎？一把年紀了還差點迷路……\"}]",
+ "ttft_ms": 22003,
+ "type": "result",
+ "duration_ms": 26301,
+ "uuid": "3c226caf-8143-4a51-861e-90c331ea6bcb",
+ "ttft_stream_ms": 1583,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1583,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

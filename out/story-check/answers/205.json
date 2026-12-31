@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29150,
+ "stop_reason": "end_turn",
+ "session_id": "29888bd5-d902-4693-b420-5873ae0b51ea",
+ "total_cost_usd": 0.16597699999999999,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20894,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3063,
+  "output_tokens_details": {
+   "thinking_tokens": 2550
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20894
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3063,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20894,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20894,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3063,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20894,
+   "webSearchRequests": 0,
+   "costUSD": 0.16597699999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2550,
+   "cacheCreationEphemeral5mInputTokens": 20894,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 11, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是接續上句「能否避開」，說即使如此也不是做不到，辛克萊才回答會是條艱辛的路；ZH 多加「發生」，變成那個未來並非不可能發生\", \"fix\": \"……即使如此，也並非不可能吧。\"}, {\"n\": 16, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是假設「如果能成為我的力量」，ZH 用「既然成為了」寫成已經發生的事實\", \"fix\": \"是啊。但如果那能成為我的力量，就這麼接受比較好。\"}, {\"n\": 51, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「뭐라…」是聽到對方的話後震驚地說「你說什麼」，ZH 寫成詢問原因的「為什（麼）」\", \"fix\": \"你說什……\"}, {\"n\": 79, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的片段是「（우）리는」（我們）與「나누」（分、分享），ZH 譯成「誰」與「潛」，意思不符\", \"fix\": \"我們……這……人……分……\"}, {\"n\": 96, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「봤잖아요」是「你們也看到了吧」，ZH 譯成叫大家聽的「你們聽」\", \"fix\": \"你們也看到了吧，它明明……！\"}]",
+ "ttft_ms": 25192,
+ "type": "result",
+ "duration_ms": 29183,
+ "uuid": "c7f0c489-fbb3-44d0-8bc5-3a6ce80353f9",
+ "ttft_stream_ms": 1453,
+ "time_to_request_ms": 33,
+ "first_content_frame_ms": 1453,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 17644,
+ "stop_reason": "end_turn",
+ "session_id": "b9f07057-d35b-440b-aae0-acb9ff0446b6",
+ "total_cost_usd": 0.146402,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21187,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2011,
+  "output_tokens_details": {
+   "thinking_tokens": 1772
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21187
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2011,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21187,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21187,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2011,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21187,
+   "webSearchRequests": 0,
+   "costUSD": 0.146402,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1772,
+   "cacheCreationEphemeral5mInputTokens": 21187,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 26, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「죽일 수 있는 거죠」是確認「能夠殺掉牠」，問的是能力與可能，譯文寫成「你會殺掉它」，變成詢問船長的意願\", \"fix\": \"我們能殺掉它的吧，船長……？\"}, {\"n\": 149, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「중간 시험」是期中（中途階段）的考試，譯文「課間」是兩堂課之間的休息時間，意思不同\", \"fix\": \"接下來每過六天，董事會……賈元春那邊的人便會安排期中試煉。\"}]",
+ "ttft_ms": 16132,
+ "type": "result",
+ "duration_ms": 17683,
+ "uuid": "68622c0b-0bce-4d03-8c7a-4923b5b6c421",
+ "ttft_stream_ms": 1185,
+ "time_to_request_ms": 39,
+ "first_content_frame_ms": 1185,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25373,
+ "stop_reason": "end_turn",
+ "session_id": "1474af67-f4f5-4406-b1df-9359ba70a1d9",
+ "total_cost_usd": 0.163877,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20606,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3030,
+  "output_tokens_details": {
+   "thinking_tokens": 2180
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20606
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3030,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20606,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20606,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3030,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20606,
+   "webSearchRequests": 0,
+   "costUSD": 0.163877,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2180,
+   "cacheCreationEphemeral5mInputTokens": 20606,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 10, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說上頭讓七大家族維持原狀，看來是打算照顧首腦級的組織，譯文卻寫成首腦階級的人在關照「我們」，施受顛倒，且「沒有遭到懲罰」也非原意\", \"fix\": \"從七大家族又被原封不動地留下來看……幫派首腦階級的……還是會予以關照……是這個意思嗎。\"}, {\"n\": 35, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「무의미한」是「沒有意義的」，譯文寫成「沒有異議」，變成無人反對的意思\", \"fix\": \"沒有意義的假設就在這打住吧。\"}, {\"n\": 100, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"前句問「您沒事吧」，KR 答「전혀」是「一點也不好」，譯文寫成「沒事」，意思相反\", \"fix\": \"一點也不好。\"}, {\"n\": 118, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 後半句是「再稍微集中精神一下吧」，譯文寫成「現在高興還太早了」，與 KR 不符\", \"fix\": \"很好，進展不錯！再稍微集中精神一下吧。\"}, {\"n\": 119, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是接前句說「集中啊……沒錯，是該集中精神」，譯文寫成「現在放棄還太早了」，與 KR 不符\", \"fix\": \"集中精神嗎……沒錯，是該集中精神。\"}, {\"n\": 124, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「-기를」是祈願，希望孩子能更加努力、堅持到最後不放棄，譯文寫成「努力的樣子」「不肯放棄的樣子」，成了對既有情景的描述，失去祈願之意\", \"fix\": \"所以……願孩子能更加努力。願他直到最後一刻都不放棄。\"}, {\"n\": 137, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說那些人已不再「親自出面行動」，譯文寫成不再採取「這種激烈行為」，把是否親自出面變成了手段激烈與否\", \"fix\": \"怎麼會，不可能吧？那些傢伙已經……不會再親自出面行動了。就算是在J公司也……\"}]",
+ "ttft_ms": 19141,
+ "type": "result",
+ "duration_ms": 25411,
+ "uuid": "3ccbe7a8-8f96-476b-bf54-866724e8978b",
+ "ttft_stream_ms": 1372,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1373,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

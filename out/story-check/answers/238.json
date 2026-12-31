@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24250,
+ "stop_reason": "end_turn",
+ "session_id": "f8c7e4df-02f9-4cf3-acc2-4bc0ac914219",
+ "total_cost_usd": 0.154762,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 19283,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2905,
+  "output_tokens_details": {
+   "thinking_tokens": 2210
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 19283
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2905,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 19283,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 19283,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2905,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 19283,
+   "webSearchRequests": 0,
+   "costUSD": 0.154762,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2210,
+   "cacheCreationEphemeral5mInputTokens": 19283,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 17, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「깨우치게 해주었다」是戰鬥結束後說已經讓對方領悟了，譯文「那我就……讓他有所領悟」讀起來像是正要動手\", \"fix\": \"他選擇面對我，所以我再一次用這拳頭讓他有所領悟了。\"}, {\"n\": 18, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「주먹이라는 것을」承接前面的「不知道」與「不是書呆子」，是說協會和孩子其實是強韌的拳頭，譯文加上「用這」，變成用拳頭讓對方領悟的手段\", \"fix\": \"而是從無盡的探求與經驗之中磨礪而出的強韌之拳。\"}, {\"n\": 29, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「어쩌면 운 좋게 돌려세웠지만」是說過去好幾次或許算是運氣好，已經成功讓他們回頭，譯文寫成「如果運氣好，能」的假設與可能\", \"fix\": \"我向罪人們喊著這樣的夢，將想法傳遞給他們，就這樣好幾次……或許是運氣好，將他們引回了正途。\"}, {\"n\": 31, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 從門縫中取出的是罪人們失去的夢，譯文寫成把罪人們「他們」拉出來\", \"fix\": \"結果，我只不過是擠進門縫，將罪人們那失去的夢從中拉出來的角色罷了。\"}, {\"n\": 119, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「돌려보내실 겁니까」是問是否真的打算就這樣放她回去，譯文「讓她那麼回去了嗎」寫成已經發生的事\", \"fix\": \"您真的打算就讓她那麼回去嗎？讓那個警告說還會來訪的人類欸？\"}]",
+ "ttft_ms": 19448,
+ "type": "result",
+ "duration_ms": 24291,
+ "uuid": "c873bf65-84eb-4365-9e84-67f7d8b9aeec",
+ "ttft_stream_ms": 1244,
+ "time_to_request_ms": 40,
+ "first_content_frame_ms": 1244,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

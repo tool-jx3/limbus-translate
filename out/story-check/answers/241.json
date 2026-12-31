@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25324,
+ "stop_reason": "end_turn",
+ "session_id": "746974c4-60b8-4635-b4fd-8d10a2e0ac91",
+ "total_cost_usd": 0.16700700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20916,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3109,
+  "output_tokens_details": {
+   "thinking_tokens": 2416
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20916
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3109,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20916,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20916,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3109,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20916,
+   "webSearchRequests": 0,
+   "costUSD": 0.16700700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2416,
+   "cacheCreationEphemeral5mInputTokens": 20916,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 52, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 用過去式「사냥꾼이었습니다」，說他以前是禁忌獵人，譯文寫成現在仍隸屬 N 公司\", \"fix\": \"不。他過去是隸屬N公司的禁忌獵人。\"}, {\"n\": 64, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「꿰뚫을 것처럼」是目光銳利得像要把對方刺穿，譯文的「看穿」變成識破對方\", \"fix\": \"猶如只憑眼神就能刺穿小指父輩般，她眨都不眨眼地怒視著對方。\"}, {\"n\": 119, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是疑惑來的怎麼是 LCA，不是該由剛才那個說話兇的收尾部隊來嗎，譯文卻把 LCA 當成那支收尾部隊\", \"fix\": \"<嗯？LCA？不是剛剛那個說話帶刺的收尾部隊要來……>\"}, {\"n\": 123, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「우르르 들어와」是驚訝一大群人蜂擁而入，譯文寫成來得很快\", \"fix\": \"天啊，怎麼一下子湧進來這麼多人？！\"}, {\"n\": 138, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「움찔거리며 동요하는」是身體一顫、慌亂動搖，譯文寫成猶豫\", \"fix\": \"這時，我看見LCA的員工在沙發旁身子一顫、慌亂動搖的樣子。\"}, {\"n\": 145, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說自己無法詳細知道對方的過去有多痛苦，譯文寫成沒有權利得知\", \"fix\": \"您……有著多麼痛苦的過去，我無法詳細得知。\"}]",
+ "ttft_ms": 20583,
+ "type": "result",
+ "duration_ms": 25377,
+ "uuid": "2b4be66c-ca51-48a9-9674-6901be15f72a",
+ "ttft_stream_ms": 1269,
+ "time_to_request_ms": 52,
+ "first_content_frame_ms": 1269,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

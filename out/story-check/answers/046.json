@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22234,
+ "stop_reason": "end_turn",
+ "session_id": "b99310e6-bb7f-4249-b084-cb3e86d03c82",
+ "total_cost_usd": 0.165267,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21344,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2915,
+  "output_tokens_details": {
+   "thinking_tokens": 2184
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21344
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2915,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21344,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21344,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2915,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21344,
+   "webSearchRequests": 0,
+   "costUSD": 0.165267,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2184,
+   "cacheCreationEphemeral5mInputTokens": 21344,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 23, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是挑選布料、攤開後裁剪（펼쳐 오리고），譯文只寫展開，漏掉了裁剪的動作\", \"fix\": \"選擇布料，將其展開裁剪。拿一根手指粗細的針四處縫合，再打結。\"}, {\"n\": 80, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是曾遭受過他人的嫉妒，且明說兩者的共通點是會刺痛，譯文寫成自己體會嫉妒的情緒，也漏掉了刺痛這個共通點\", \"fix\": \"若是誰也曾遭受過他人的嫉妒，便會同意那種感受與靜電有著同樣會刺痛人的相似之處。\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是在眾人之中，浮士德一副理所當然之事到來的樣子，譯文漏掉這層意思，並把「其中」寫成「在這樣的混亂中」\", \"fix\": \"在眾人之中，浮士德一副理所當然之事到來了的樣子，冷靜地走上前去，關閉了警報。\"}, {\"n\": 139, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是門已經變了樣（바뀌어 있었다），譯文寫成門正在變形\", \"fix\": \"沒錯，那扇門已經變了樣。\"}, {\"n\": 140, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 承接上句，指門已經變成熟悉的形狀，譯文寫成正在變化\", \"fix\": \"而且是變成了似乎在某處見過的，令人熟悉的形狀。\"}, {\"n\": 150, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「거꾸로 돌아가며」是倒過來從後往前回答，譯文寫成照順序回答，意思相反\", \"fix\": \"……你的話中有不少需要訂正的部分。就讓我按相反的順序來回答吧。\"}]",
+ "ttft_ms": 17254,
+ "type": "result",
+ "duration_ms": 22282,
+ "uuid": "5fc5c723-cbc3-4375-803b-35e11681102b",
+ "ttft_stream_ms": 1185,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 1185,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

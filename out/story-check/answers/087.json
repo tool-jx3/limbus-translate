@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 19064,
+ "stop_reason": "end_turn",
+ "session_id": "45689047-13ab-44a9-8238-40ee096077b7",
+ "total_cost_usd": 0.151872,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20793,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2383,
+  "output_tokens_details": {
+   "thinking_tokens": 2003
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20793
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2383,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20793,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20793,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2383,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20793,
+   "webSearchRequests": 0,
+   "costUSD": 0.151872,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2003,
+   "cacheCreationEphemeral5mInputTokens": 20793,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 36, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「1차전의 작전」是指家主審查第一輪的作戰方案，譯文寫成「第一次作戰」，變成首次進行的作戰\", \"fix\": \"那麼……浮士德。索德科長所說的第一輪審查的作戰是指什麼？\"}, {\"n\": 37, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說索德只含蓄地問了浮士德是否理解便帶過，沒有告訴我們內容；譯文寫成李箱自己問浮士德，而浮士德沒有回答\", \"fix\": \"這麼說來，索德科長只是委婉地詢問浮士德女士是否理解了便就此帶過，並未向我們說明此事。\"}, {\"n\": 78, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「靜靜地笑著」，譯文的「微顰」是微微皺眉，多出了 KR 沒有的愁容\", \"fix\": \"在沉默的憤怒中，靜靜地微笑著。\"}]",
+ "ttft_ms": 16172,
+ "type": "result",
+ "duration_ms": 19098,
+ "uuid": "572c1820-837c-4a1e-979c-3c320ff3a699",
+ "ttft_stream_ms": 1376,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1376,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

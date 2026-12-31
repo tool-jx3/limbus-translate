@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 23065,
+ "stop_reason": "end_turn",
+ "session_id": "f7a02376-af84-457f-9bd0-5736b8816fdc",
+ "total_cost_usd": 0.182337,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25438,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2745,
+  "output_tokens_details": {
+   "thinking_tokens": 1848
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25438
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2745,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25438,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25438,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2745,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25438,
+   "webSearchRequests": 0,
+   "costUSD": 0.182337,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1848,
+   "cacheCreationEphemeral5mInputTokens": 25438,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 69, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是減免店家的保護費，作為交換由對方提供食物；譯文寫成拿保護費去換食物\", \"fix\": \"我們一如既往收取保護費，也如往常一樣以減免部分保護費為條件，換取足以讓成員們飽腹的食物。\"}, {\"n\": 74, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是人還在外面時就已預料到會發生這種事（事情發生在回據點之後）；譯文寫成這種事在外面發生是意料之中\", \"fix\": \"當然，還在外面的時候，我就已經預料到會發生這種事了。\"}, {\"n\": 87, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「멱을 따오라」是割喉取命，要他去殺掉對方一名底層成員；譯文寫成「抓住」某個成員\", \"fix\": \"幸運的是，有一幫與我們水火不容的幫派，即使死了一兩個人，彼此也都會覺得理所當然，讓他去殺掉其中某個在外走動的底層成員作為測試並不困難。\"}, {\"n\": 90, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是臉和拳頭都沾滿血；譯文只說臉上有血，拳頭則變成「攥著」\", \"fix\": \"另一件是……他不久後就帶著滿是鮮血的臉和拳頭……將一具斷氣的屍體裝入袋中拖了回來。\"}, {\"n\": 103, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 說的是自己仍留在「6과」（六協會底下的第6科）；譯文寫成留在六協會，把科別誤作整個協會\", \"fix\": \"這條指引著六協會所有人的法則也曾教導過我。正因如此，火焰才會自然產生，正如我自然而然地留在6科，直至今日。\"}, {\"n\": 113, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是「它沒有回答」，主詞是法希雅；譯文寫成「那不能作為回答」，變成在評斷某件事算不算回答\", \"fix\": \"它沒有回答。不，該說是無法回答才正確。\"}, {\"n\": 119, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「바쁘게 손을 놀리고」是雙手忙個不停；譯文「不慌不忙」意思相反\", \"fix\": \"浮士德以輕柔的口吻回答，一邊忙碌地動著雙手。\"}]",
+ "ttft_ms": 16673,
+ "type": "result",
+ "duration_ms": 23115,
+ "uuid": "83732562-81e6-4ea7-9c35-9b08ec56a978",
+ "ttft_stream_ms": 1255,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 1255,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 34747,
+ "stop_reason": "end_turn",
+ "session_id": "e4636c0a-46c3-4c82-983e-1d69f3ec9992",
+ "total_cost_usd": 0.19047199999999997,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23281,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3691,
+  "output_tokens_details": {
+   "thinking_tokens": 2977
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23281
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3691,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23281,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23281,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3691,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23281,
+   "webSearchRequests": 0,
+   "costUSD": 0.19047199999999997,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2977,
+   "cacheCreationEphemeral5mInputTokens": 23281,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 45, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「이거 놔」是要抓住自己的對方放手，譯文「走開」變成叫對方離開\", \"fix\": \"放開我。\"}, {\"n\": 74, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 說有類似印記的是德米安和림（Rim）兩人，譯文漏掉了림（此處暫譯「林」，請依既有譯名調整）\", \"fix\": \"只是一想到有著類似印記的德米安和林，我就無法安心下來。\"}, {\"n\": 99, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「망나니 자식」是罵人為無賴、惡棍，譯文「野種」變成指對方是私生子\", \"fix\": \"啊……這不是奈莉嗎。還有宅邸裡的無賴和他帶來的不速之客。\"}, {\"n\": 127, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「본때를 보여주다」是給對方一點教訓，譯文「展示看家本領」變成展現自己的本事；且「쥐새끼 분」是單指辛德利一人，譯文誤作複數\", \"fix\": \"因為我要給企圖耍花招奪走我們的咆哮山莊的老鼠……一點教訓。\"}, {\"n\": 139, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說不會照你所想的那樣去做（丟下辛德利），譯文寫成不會抱有和你一樣的想法，把行動的決定變成了想法的異同\", \"fix\": \"……時鐘頭。我不會照你想的那樣做。\"}, {\"n\": 150, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是敲著門的孩子「說話的聲音」裡透出殺氣，承接上句的明朗語氣，譯文寫成「敲門聲」裡透出殺氣\", \"fix\": \"……然而，敲著門的孩子的嗓音裡卻顯露出難以隱藏的殺氣。\"}]",
+ "ttft_ms": 29278,
+ "type": "result",
+ "duration_ms": 34780,
+ "uuid": "5f0a496e-531c-4a76-9b0f-a5655e4c282b",
+ "ttft_stream_ms": 1397,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1397,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

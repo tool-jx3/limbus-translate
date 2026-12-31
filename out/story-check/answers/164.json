@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22333,
+ "stop_reason": "end_turn",
+ "session_id": "b2d464cb-123a-4b1c-b069-3e3d5e041684",
+ "total_cost_usd": 0.16157700000000003,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21458,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2702,
+  "output_tokens_details": {
+   "thinking_tokens": 2336
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21458
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2702,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21458,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21458,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2702,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21458,
+   "webSearchRequests": 0,
+   "costUSD": 0.16157700000000003,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2336,
+   "cacheCreationEphemeral5mInputTokens": 21458,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 13, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「一切」燒得純白後從世界剝離，譯文把「燃燒至純白」改成修飾世界，變成世界被燒成純白\", \"fix\": \"一切都將被一刀兩斷。燃燒至純白，從這個世界中剝離。\"}, {\"n\": 31, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「버렸겠지」是推測對方已經把該丟的東西丟掉了，譯文寫成催促人快點去丟，已發生的推測變成未發生的命令\", \"fix\": \"嘛，大概是把該扔掉的東西扔掉了吧。\"}, {\"n\": 118, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「바느질」是用針線縫合的手藝，指把假面縫到臉上，譯文的「針織」是編織毛線、布料的意思\", \"fix\": \"如果不是我，你覺得有誰還能做出這麼細緻又結實的縫紉工藝？\"}]",
+ "ttft_ms": 19539,
+ "type": "result",
+ "duration_ms": 22370,
+ "uuid": "bc47e23a-be9f-4f3b-8b14-bb3372e9a9ce",
+ "ttft_stream_ms": 1468,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1468,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

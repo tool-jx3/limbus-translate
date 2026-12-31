@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25459,
+ "stop_reason": "end_turn",
+ "session_id": "3e2e96f3-b2bc-4a98-93c0-56bca33ced7a",
+ "total_cost_usd": 0.155002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20483,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2617,
+  "output_tokens_details": {
+   "thinking_tokens": 1929
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20483
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2617,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20483,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20483,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2617,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20483,
+   "webSearchRequests": 0,
+   "costUSD": 0.155002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1929,
+   "cacheCreationEphemeral5mInputTokens": 20483,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 8, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「내뱉듯이」是像吐出來般冷冷丟下一句話，ZH 寫成「不經意地脫口而出」，變成無意間說溜嘴\", \"fix\": \"良秀啐了一口似地說道。\"}, {\"n\": 17, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「정작 꿰뚫고 나오진 못해」是說螺旋雖然不斷深入，卻終究無法貫穿出去，ZH 誤成無法刺穿「關鍵處」這個部位\", \"fix\": \"不過即使繼續深入，終究還是無法貫穿出去。\"}, {\"n\": 63, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「개죽음」是毫無意義地白白送死，ZH 寫成死狀「很慘」\", \"fix\": \"嘖，夠了。結果就是會白白送死吧。\"}, {\"n\": 111, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「오늘따라 유난히」是今天格外、偏偏今天特別如此，ZH「僅限今天」變成只限定在今天的意思\", \"fix\": \"今天格外地……\"}, {\"n\": 114, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「싹 다 바뀌어야지만」是說要等這群人全都換掉才會聽話，這也是後文被當成願望的那句話，ZH 誤成大家懂得「換位思考」\", \"fix\": \"<是不是要大家全都換過一遍、才會比較聽我的話啊。>\"}, {\"n\": 137, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「잠깐 트였던 시야」是短暫恢復開闊的視野，ZH 寫成「模糊的視線」，與原意不符且漏掉「短暫」\", \"fix\": \"我透過短暫恢復的視野，看見罪人們圍在我身邊……\"}]",
+ "ttft_ms": 19652,
+ "type": "result",
+ "duration_ms": 25492,
+ "uuid": "beb5d129-ada6-4f67-a774-ba0162ff5974",
+ "ttft_stream_ms": 1231,
+ "time_to_request_ms": 33,
+ "first_content_frame_ms": 1231,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

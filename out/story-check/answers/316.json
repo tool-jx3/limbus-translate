@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 32342,
+ "stop_reason": "end_turn",
+ "session_id": "4a042f83-2b53-418e-94dd-94a76d716394",
+ "total_cost_usd": 0.174312,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20997,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3454,
+  "output_tokens_details": {
+   "thinking_tokens": 2775
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20997
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3454,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20997,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20997,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3454,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20997,
+   "webSearchRequests": 0,
+   "costUSD": 0.174312,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2775,
+   "cacheCreationEphemeral5mInputTokens": 20997,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 66, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「몰아내고는 있지만」是正在勉強擊退、戰鬥尚未結束，ZH 寫成已經解決了對方\", \"fix\": \"<雖然總算是在擊退雙鉤的那群傢伙……>\"}, {\"n\": 80, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「몇몇에게는」是對其中幾個人而言，ZH 寫成對好多人\", \"fix\": \"<皮利托先生也是這樣……遇到中指的情況……貌似對某幾個人來說有很強的衝擊性……>\"}, {\"n\": 94, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「찌뿌둥하군」是身體僵硬、不舒暢，ZH 寫成無聊\", \"fix\": \"身體都僵了……我沒想到會花這麼長時間。\"}, {\"n\": 103, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「털어가는」是把金庫裡的東西洗劫走，ZH 只說破壞了金庫，失去偷走財物的意思\", \"fix\": \"就是因為你們洗劫了我的私人金庫的原因！\"}, {\"n\": 118, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「우스워서 돌아버릴 것만 같군」是好笑到自己快要發瘋，ZH 寫成可笑的程度很奇怪\", \"fix\": \"是「復仇帳簿」。在那上面被寫上名字的人就臨．終了。簡直可笑到我快要發瘋了……哈哈……\"}, {\"n\": 128, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「위치한」是說美容院位於魟魚港船上，ZH 寫成標記了港船位置，變成在修飾優惠券的內容\", \"fix\": \"位於U公司最高級的港口，魟魚港船上的……\"}]",
+ "ttft_ms": 27122,
+ "type": "result",
+ "duration_ms": 32386,
+ "uuid": "4cd8a9ed-279c-4802-8c5a-fcb4faeb82d6",
+ "ttft_stream_ms": 1202,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1202,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

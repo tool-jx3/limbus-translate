@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30176,
+ "stop_reason": "end_turn",
+ "session_id": "4bd0adfb-d745-4d63-9bd1-7b6c3492427e",
+ "total_cost_usd": 0.164377,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20854,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2993,
+  "output_tokens_details": {
+   "thinking_tokens": 2633
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20854
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2993,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20854,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20854,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2993,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20854,
+   "webSearchRequests": 0,
+   "costUSD": 0.164377,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2633,
+   "cacheCreationEphemeral5mInputTokens": 20854,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 9, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「속이 안 좋아져서」是胃裡不舒服、反胃（隨後他就嘔吐了），譯文寫成肚子痛\", \"fix\": \"我……只是突然有點反胃。對不起。\"}, {\"n\": 21, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「두괄적 발화」是先講結論的說話方式，正是回應希斯克利夫要她先說是或不是，譯文「概括式說明」變成了概略總結的意思\", \"fix\": \"先概括結論的說明方式並不總是正確的。浮士德只是選擇了該場合下最有效的敘述方式而已。\"}, {\"n\": 55, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「철두철미한 성격」是指個性嚴謹周密、滴水不漏，譯文「有始有終」變成做事會堅持到底\", \"fix\": \"雖然我和我的隊友們做事相當嚴謹周密……\"}]",
+ "ttft_ms": 27695,
+ "type": "result",
+ "duration_ms": 30225,
+ "uuid": "d1d1936b-c964-4832-9ec6-eaac1c540e2b",
+ "ttft_stream_ms": 1357,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 1357,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

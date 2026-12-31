@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 33080,
+ "stop_reason": "end_turn",
+ "session_id": "47a596b3-29a2-4127-b1a0-22ec48fcd8ed",
+ "total_cost_usd": 0.171012,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20657,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3374,
+  "output_tokens_details": {
+   "thinking_tokens": 3124
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20657
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3374,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20657,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20657,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3374,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20657,
+   "webSearchRequests": 0,
+   "costUSD": 0.171012,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3124,
+   "cacheCreationEphemeral5mInputTokens": 20657,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 114, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「허탈한 듯한 숨」是帶著空虛、悵然的吐息，譯文寫成「若有似無」，變成在說氣息微弱，漏掉了情緒\", \"fix\": \"然而能感受到似乎有些空虛悵然的吐息自口中吐出。\"}, {\"n\": 139, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「확보」是把金枝拿到手，此時金枝還在敵人那一側的保存容器裡，譯文寫成「保護」金枝，目的不同\", \"fix\": \"<趕緊收拾他們……我們必須拿到金枝。>\"}]",
+ "ttft_ms": 31280,
+ "type": "result",
+ "duration_ms": 33124,
+ "uuid": "b48c96ad-7a53-4f6e-9fd7-dcdbbb3468c0",
+ "ttft_stream_ms": 1653,
+ "time_to_request_ms": 44,
+ "first_content_frame_ms": 1653,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

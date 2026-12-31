@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27575,
+ "stop_reason": "end_turn",
+ "session_id": "2c0bb100-ee9f-40fc-929c-78514a72aff6",
+ "total_cost_usd": 0.369917,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 59994,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3485,
+  "output_tokens_details": {
+   "thinking_tokens": 2705
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 59994
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3485,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 59994,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 59994,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3485,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 59994,
+   "webSearchRequests": 0,
+   "costUSD": 0.369917,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2705,
+   "cacheCreationEphemeral5mInputTokens": 59994,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 22, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「검토를 끝마친」是子路審閱完課程計畫書，譯文寫成「考慮完了」，變成她在考慮某件事\", \"fix\": \"此後就是諸位的……啊，看來子路也審核完了呢。\"}, {\"n\": 78, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「찜찜하게 마무리될 거 같은데」是覺得事情會留下疙瘩、不踏實地收場，譯文寫成「平淡無奇地結束了，什麼展開都沒有」，變成嫌過程無聊，也把推測寫成已經結束\", \"fix\": \"感覺會就這樣不清不楚地收場，真的沒關係嗎？結果那些恐怖組織連個影子都沒見到，好像是全都跑掉了……\"}, {\"n\": 93, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 句末還有「딱 보면 모르겠니?」（看一眼還不明白嗎），是在回應東朗問其他同夥在哪裡，並帶出下一句的全員疏散，譯文整句漏掉\", \"fix\": \"還有「前輩」什麼的，誰是你的「前輩」了？你以為我們才認識多久？看一眼還不明白嗎？\"}, {\"n\": 96, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「너네가 지렁이라서 그렇지」是回答東朗「怎麼察覺的」，意思是「就因為你們是蚯蚓」，譯文寫成「明明是一群蚯蚓」，因果關係消失，變成單純的辱罵\", \"fix\": \"還不就因為你們是蚯蚓。看看你們自己。區區領過一次最佳員工獎就這麼趾高氣揚……\"}, {\"n\": 112, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「그을음」是煤灰、焦痕，指唯一留下的痕跡只有焦黑的煙灰，譯文寫成「一片燒焦的廢墟」，變成整棟建築化為廢墟\", \"fix\": \"唯一留下的痕跡只有焦黑的煤灰。\"}]",
+ "ttft_ms": 21858,
+ "type": "result",
+ "duration_ms": 27610,
+ "uuid": "2b1cdafa-0308-4f5e-84ee-f10ddd0f3a71",
+ "ttft_stream_ms": 1180,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1180,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

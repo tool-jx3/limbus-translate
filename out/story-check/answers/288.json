@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26819,
+ "stop_reason": "end_turn",
+ "session_id": "6b0dc79c-eeaa-48e7-8508-060434dc5e8e",
+ "total_cost_usd": 0.16525700000000001,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21398,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2901,
+  "output_tokens_details": {
+   "thinking_tokens": 2492
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21398
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2901,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21398,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21398,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2901,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21398,
+   "webSearchRequests": 0,
+   "costUSD": 0.16525700000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2492,
+   "cacheCreationEphemeral5mInputTokens": 21398,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 85, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是 K 公司的戰鬥人員與機械互相爭鬥時的事，並指兩者的編號依循相同規則；譯文寫成（我方）與 K 公司人員及機械爭鬥，又漏掉「編號」而成了安瓿是同一種類型，使下一句的「序列號」失去所指\", \"fix\": \"與先前K公司戰鬥人員同機械爭鬥時，以實瑪利女士被強制注射進體內的「崩解安瓿」，是同一種規則的編號。\"}, {\"n\": 99, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是東朗自己按捺不住、極想把東西展現出來，譯文寫成他的行為讓別人無法忍受\", \"fix\": \"而你總是想將它們展現於世，急切得按捺不住。\"}, {\"n\": 124, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「맥없이」是無力、癱軟地倒下，譯文寫成「猛然」，變成突然猛烈的動作\", \"fix\": \"李箱的身體無力地倒在地上。\"}]",
+ "ttft_ms": 23705,
+ "type": "result",
+ "duration_ms": 26865,
+ "uuid": "f2132a59-7ea4-401d-b17d-2f42ff6708f0",
+ "ttft_stream_ms": 1395,
+ "time_to_request_ms": 46,
+ "first_content_frame_ms": 1395,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

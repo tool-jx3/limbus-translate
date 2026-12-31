@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30269,
+ "stop_reason": "end_turn",
+ "session_id": "b5179bb7-8606-4d26-b6a7-7b402e51467a",
+ "total_cost_usd": 0.17271199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 19381,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3778,
+  "output_tokens_details": {
+   "thinking_tokens": 2561
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 19381
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3778,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 19381,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 19381,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3778,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 19381,
+   "webSearchRequests": 0,
+   "costUSD": 0.17271199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2561,
+   "cacheCreationEphemeral5mInputTokens": 19381,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 2, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是指揮不管用，雖然可以一直復活你們但（仍無濟於事），讓步落在「能復活」上；譯文把讓步放在「指揮無效」，變成以能復活作為正面結論\", \"fix\": \"<那個啊，現在我的指揮不是很有效。雖然還是可以無數次地復活你們……>\"}, {\"n\": 30, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是吹向自己的風輕搔著背，催促自己朝那個方向（相信但丁）去；譯文寫成風從身旁掠過、將吹向但丁\", \"fix\": \"因為向我吹來的清風，輕搔著我的背，要我朝那個方向前去呢。\"}, {\"n\": 46, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是這本書教導人讓心靈的餐食豐盛起來比什麼都重要；譯文寫成最好是一頓用心的大餐並反問對方意見，漏掉「比什麼都重要」的教誨\", \"fix\": \"心靈的餐食……這本書教導我們，讓它豐盛起來比什麼都重要。\"}, {\"n\": 55, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「잘 들었어요」是採訪者表示已經聽完對方的話，譯文「聽好了」變成要求對方注意聽\", \"fix\": \"好的，我都聽到了。本次訪談充滿胡言亂語，嚴重缺乏「營養」，我想本次訪談可以就此為止。\"}, {\"n\": 66, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是記憶模糊的「好像也有過那種時候」，譯文寫成語氣肯定的「確實有過」，也漏了朋友是前兩天才死去的\", \"fix\": \"在那之前，我靠從街上撿來的沾滿灰塵的陳腐麵包為生……剝下前兩天死去的朋友身上的衣服做成被褥……我好像有過這樣一段經歷。\"}, {\"n\": 88, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是下巴張開超過一定程度，以及滿臉憤怒與憂慮；譯文寫成「微微張著嘴」，程度相反，又把「憂慮」譯成「不確定性」\", \"fix\": \"大多數人不是維持困惑的神情將嘴張大到一定程度以上，就是用充滿憤怒和憂慮的表情怒吼著。\"}, {\"n\": 128, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 承接上句「見到並學習了許多」，意思是「就像你應該也是如此」；譯文寫成「如同你所想的那樣」，意思不同\", \"fix\": \"就如同你想必也是那樣，寶玉啊。\"}, {\"n\": 129, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是賈母恍然明白「你來到此處的緣由就是這個嗎」；譯文變成詢問此處有沒有他前來的理由\", \"fix\": \"你前來此處的理由，便是這個嗎。\"}, {\"n\": 144, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 承接上句，補充說要在他們面前死去，而且要死得非常確實；譯文「那也是，非常明確的」變成評論某件事很明確，失去補充死法的意思\", \"fix\": \"而且，要非常確實地死去。\"}]",
+ "ttft_ms": 21533,
+ "type": "result",
+ "duration_ms": 30301,
+ "uuid": "8f075248-728c-4207-b8f4-dc99bb7ef171",
+ "ttft_stream_ms": 1501,
+ "time_to_request_ms": 31,
+ "first_content_frame_ms": 1501,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

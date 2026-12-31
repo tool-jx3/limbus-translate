@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29571,
+ "stop_reason": "end_turn",
+ "session_id": "2c91b915-8d06-4cd6-a0f2-f3c07799a72f",
+ "total_cost_usd": 0.184902,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22379,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3638,
+  "output_tokens_details": {
+   "thinking_tokens": 2654
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22379
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3638,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22379,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22379,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3638,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22379,
+   "webSearchRequests": 0,
+   "costUSD": 0.184902,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2654,
+   "cacheCreationEphemeral5mInputTokens": 22379,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 1, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「맞아요」是附和唐吉訶德的說法，譯文寫成轉折的「不過」，像是在提出異議\", \"fix\": \"沒錯……在這輛列車裡應該不會感到飢餓和口渴才對……\"}, {\"n\": 7, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「피로 만들었겠지」是有把握的推測「應該是用血做的吧」，譯文寫成不確定的「不知道是不是」\", \"fix\": \"聞起來有血味。應該是由血組成的吧。\"}, {\"n\": 44, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是奈莉說自己在街上從紅眼的死兔幫身上「看到」過，譯文寫成街上流傳要小心紅眼死兔幫的說法，與後面看不到顏色的矛盾也對不上\", \"fix\": \"她還聲稱是在街上從眼睛泛著紅光的死兔幫身上看到的……但我們都知道，在街上是看不到任何顏色的。\"}, {\"n\": 50, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「옥상」是屋頂，譯文只寫「上樓」，沒有交代要去的地點是屋頂\", \"fix\": \"來，現在快上屋頂吧……希斯克利夫。\"}, {\"n\": 54, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「처참히 망하게끔」是讓辛德利悽慘地敗落、身敗名裂，譯文寫成讓他「死去」\", \"fix\": \"她邀請我到此，為了讓辛德利悽慘地敗落而將消息傳給了我。\"}, {\"n\": 55, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是奈莉把伊莎貝拉介紹給希斯克利夫，譯文寫成把希斯克利夫介紹給伊莎貝拉，介紹的對象顛倒\", \"fix\": \"另外，把伊莎貝拉那孩子介紹給我的也是奈莉。\"}, {\"n\": 124, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「결코 잊지 못할」是「絕對忘不了」的約定，譯文寫成「絕對不能遺忘」，變成禁止忘記\", \"fix\": \"雖然你現在可能忘記了……但你要再次回憶起，並且守護那個絕對無法忘懷的約定。\"}, {\"n\": 143, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「앞으로」是「今後、接下來」，譯文寫成「今天開始」，多出了 KR 沒有的具體時間點\", \"fix\": \"今後來訪的客人應該會多起來吧，桑丘。所以……\"}]",
+ "ttft_ms": 22619,
+ "type": "result",
+ "duration_ms": 29615,
+ "uuid": "36dd2b10-b008-49a6-892b-54ac66fd2f6b",
+ "ttft_stream_ms": 1345,
+ "time_to_request_ms": 43,
+ "first_content_frame_ms": 1345,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

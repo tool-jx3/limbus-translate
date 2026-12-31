@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20958,
+ "stop_reason": "end_turn",
+ "session_id": "100081a3-7d28-4c43-8cea-4b98ec489c15",
+ "total_cost_usd": 0.145727,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 19536,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2390,
+  "output_tokens_details": {
+   "thinking_tokens": 1879
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 19536
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2390,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 19536,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 19536,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2390,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 19536,
+   "webSearchRequests": 0,
+   "costUSD": 0.145727,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1879,
+   "cacheCreationEphemeral5mInputTokens": 19536,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 37, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「서류상」是指文件、書面上，且語氣是「也可能會轉到他名下」，譯文寫成「理論上」「很可能已經是」，失去依遺囑等文件認定的意思，也把可能性說得過高\", \"fix\": \"就文件上而言，咆哮山莊的實際所有者也可能會變成希斯克利夫先生呢。\"}, {\"n\": 42, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「다들」是催促在場的所有人跟上，譯文寫成只對單獨一個人說的「你」\", \"fix\": \"你們在幹嘛？還不趕緊跟上來啊。\"}, {\"n\": 113, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是為了開門而去打開那扇打不開的門，譯文寫成用打不開的門當工具去開啟另一扇門\", \"fix\": \"關於我和鏡中的自己對決是誰會獲勝之自我分裂實習以及為了開門而打開無法打開的門這充滿矛盾與裂痕的理想論……\"}, {\"n\": 128, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「마음이 약해져서」是指對方心軟下來而遲疑，譯文「心神衰弱」變成精神耗弱的意思\", \"fix\": \"這麼做的話，對方也會在不知不覺間心軟然後退縮呢。\"}]",
+ "ttft_ms": 17247,
+ "type": "result",
+ "duration_ms": 20990,
+ "uuid": "d7237f4b-c092-43e5-bf03-3033e7f5ce7b",
+ "ttft_stream_ms": 1192,
+ "time_to_request_ms": 31,
+ "first_content_frame_ms": 1192,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

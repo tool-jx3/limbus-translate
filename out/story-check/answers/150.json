@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 23683,
+ "stop_reason": "end_turn",
+ "session_id": "5efaa1d4-3af9-4c92-8010-1fe6514df396",
+ "total_cost_usd": 0.181432,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24613,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2906,
+  "output_tokens_details": {
+   "thinking_tokens": 2369
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24613
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2906,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24613,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24613,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2906,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24613,
+   "webSearchRequests": 0,
+   "costUSD": 0.181432,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2369,
+   "cacheCreationEphemeral5mInputTokens": 24613,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 47, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 承接上句，說的是冬眠膠囊的性能足以在超過列車「實際」移動時間後仍穩定運作；譯文寫成是WARP列車的設計讓乘客能承受移動時間，主體錯置\", \"fix\": \"因為膠囊艙的性能即使超過WARP列車「實際上」移動所花費的時間也能穩定運作，所以乘客可以獲得眨眼之間就能到達目的地的體驗。\"}, {\"n\": 106, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是肯定自己心中有富足，並認為今天的測試已把前述兩點都展現出來；譯文寫成「如果還存在富足」的假設，以及「能展現出來」的可能性\", \"fix\": \"而且在我心中還存在著富足……也許今天的測試，已經將這兩者都展現出來了。\"}, {\"n\": 115, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的 간절하게 是懇切、迫切地（注視），譯文寫成「擔憂」，意思不同\", \"fix\": \"不能說是熱烈而應該說是懇切……吧？\"}, {\"n\": 148, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的 손가락 指「手指」這個組織，意思是沒想到手指會想要自己；譯文誤解成用手指指著自己說需要自己\", \"fix\": \"吾……！如何得知！手指竟然會需要吾……！\"}]",
+ "ttft_ms": 19742,
+ "type": "result",
+ "duration_ms": 23721,
+ "uuid": "2297b8b2-a700-42f1-b2fe-b32cc6f74e93",
+ "ttft_stream_ms": 1225,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1225,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

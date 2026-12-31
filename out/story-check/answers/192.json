@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20853,
+ "stop_reason": "end_turn",
+ "session_id": "8d8dbd8f-a76c-4b95-b238-6ea956952360",
+ "total_cost_usd": 0.160312,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21489,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2631,
+  "output_tokens_details": {
+   "thinking_tokens": 2054
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21489
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2631,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21489,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21489,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2631,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21489,
+   "webSearchRequests": 0,
+   "costUSD": 0.160312,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2054,
+   "cacheCreationEphemeral5mInputTokens": 21489,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 60, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「나직하게 외쳤다」是壓低聲音喊道，譯文寫成「大叫」，音量相反；且「보이는」是指看似軀幹的碎片，譯文誤成唐吉訶德看上去像在聆聽\", \"fix\": \"唐吉訶德側耳聆聽碎片之中看似軀幹的東西，然後釋然般地低聲喊道。\"}, {\"n\": 61, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「나뒹굴고 있을 뿐」是指無法活動、散落倒在地上，譯文寫成「在地上翻滾」，變成他們還在動，與前半句的無法活動矛盾\", \"fix\": \"他們就如同分散的拼圖碎片，只是以無法活動的狀態散落在地上而已。\"}, {\"n\": 85, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「그러니까」在此是「也就是說」，用來換句話說明那種與人類不同的感覺，譯文當成因果的「所以」，並把「與人類不同」從感覺的修飾改成對這些東西的判斷\", \"fix\": \"從這些東西身上，也能感受到和人類不同的……也就是在怪物身上會感受到的感覺。\"}, {\"n\": 87, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「그 정체를 알 수 없다」是不知道這種感覺的真面目，譯文寫成不清楚具體位置在哪\", \"fix\": \"我之前確實在哪裡有過這種感覺……但不清楚它的真面目是什麼。\"}]",
+ "ttft_ms": 17365,
+ "type": "result",
+ "duration_ms": 20894,
+ "uuid": "399dc1cb-ffa8-4281-89ea-553bf541fce7",
+ "ttft_stream_ms": 1164,
+ "time_to_request_ms": 40,
+ "first_content_frame_ms": 1164,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

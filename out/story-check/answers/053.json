@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27704,
+ "stop_reason": "end_turn",
+ "session_id": "d89fc58e-fc85-4153-afea-6b86ad8a069c",
+ "total_cost_usd": 0.167802,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21759,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2938,
+  "output_tokens_details": {
+   "thinking_tokens": 2143
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21759
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2938,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21759,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21759,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2938,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21759,
+   "webSearchRequests": 0,
+   "costUSD": 0.167802,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2143,
+   "cacheCreationEphemeral5mInputTokens": 21759,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 8, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 承接上句「只是露個臉」，指這些人馬上要被掃掉，反正也不會記得（我），譯文寫成我不必記得他們，主詞與受詞顛倒\", \"fix\": \"反正他們馬上就要被清掃掉了，想必也不可能記得我了，哈哈哈！\"}, {\"n\": 98, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是這些偶然的瞬間應該都在罪人們的腦海中閃過，譯文「擦肩而過」變成與罪人們錯過\", \"fix\": \"所有這些偶然的瞬間，想必都在罪人們的腦海中一閃而過。\"}, {\"n\": 99, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是指亞哈那種彷彿看透一切的說話口氣毫無改變，譯文寫成她的說話方式全都如（以實瑪利）預料一般\", \"fix\": \"你那種彷彿看透一切的說話方式，完全看不到有一點變化的痕跡。\"}, {\"n\": 107, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「성큼성큼」是大步邁進的樣子，譯文寫成「緩緩地」，意思相反\", \"fix\": \"亞哈大步流星地走近以實瑪利。\"}, {\"n\": 122, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「我這份凝聚起來的渴望朝向何處」，譯文把「凝聚」誤作「束縛我」，並寫成渴望將我導向何方\", \"fix\": \"那句話沒有半點虛假，你不是最清楚的嗎，以實瑪利！你一定知道我凝聚起來的這份渴求，究竟指向何方吧！\"}, {\"n\": 129, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 的「이렇게！」是亞哈邊示範邊說自己可以像這樣把脖子扭過去，譯文寫成「你隨便這麼做」，多出允許對方隨意行動的意思\", \"fix\": \"只要我能達成我的目標，就像這樣！為了能讓動脈被看得更清楚，我會親切地露出脖子給你看的。\"}]",
+ "ttft_ms": 21053,
+ "type": "result",
+ "duration_ms": 27747,
+ "uuid": "a7a3817a-1c53-4a6a-ae0c-0f9128e757b1",
+ "ttft_stream_ms": 1238,
+ "time_to_request_ms": 43,
+ "first_content_frame_ms": 1238,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

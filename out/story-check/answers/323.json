@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29613,
+ "stop_reason": "end_turn",
+ "session_id": "63cfc807-7f9e-48d1-9fd3-25cf84a78f84",
+ "total_cost_usd": 0.17671699999999999,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20838,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3614,
+  "output_tokens_details": {
+   "thinking_tokens": 2615
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20838
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3614,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20838,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20838,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3614,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20838,
+   "webSearchRequests": 0,
+   "costUSD": 0.17671699999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2615,
+   "cacheCreationEphemeral5mInputTokens": 20838,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 10, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「或許會有人說應該傾聽子民的話」，指有人這樣主張；譯文寫成有人實際在傾聽子民意見\", \"fix\": \"雖然或許有人會說應該傾聽子民的意見，但那樣缺乏效率。\"}, {\"n\": 27, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「마다하진 않았던」是不曾推辭被吩咐的工作，譯文寫成從未搞砸\", \"fix\": \"好吧，至少他好像從未推辭任何被吩咐過的事情。\"}, {\"n\": 35, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「빚쟁이들」在此是背負債務的人，譯文寫成「人質們」\", \"fix\": \"債務人們只是默默揮舞著還剩四千七百九十萬次的十字鎬。\"}, {\"n\": 37, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「빚쟁이들」在此是背負債務的人，譯文寫成「人質」\", \"fix\": \"從結果來說，那些債務人還是幫了我們。\"}, {\"n\": 48, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「자신」指揮刀斬去自己記憶的良秀，不是說話的食指父輩，譯文寫成「我自己的腦海」，指錯了人\", \"fix\": \"她自己的腦海罷了。\"}, {\"n\": 50, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「선을 잇는 법」是把線連接起來的方法，與「劃線」相對；譯文寫成「打結的方法」，失去連接的意思\", \"fix\": \"<i><color=#cf0000>因此比起劃線，我學的是把線相連的方法。</i></color>\"}, {\"n\": 89, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「칭얼거리다」是哭鬧、哼哼唧唧地撒嬌抱怨，譯文「磨磨蹭蹭」變成動作拖拉\", \"fix\": \"少在我面前哭哭啼啼的。\"}, {\"n\": 145, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「과충전된」是充能過度，譯文「充能過的」只表示曾經充能，程度不符\", \"fix\": \"孩子將充能過度的護手放出電力，像是鬆了一口氣般吐出了白色的氣息。\"}, {\"n\": 150, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「특상품」是特級品，與前一句鴻璐說的相同，譯文寫成「專利品」\", \"fix\": \"冰霜工坊？什麼的雖然不清楚，但那是工坊製品中的特級品對吧？難怪特別強。那個收尾人的位階是多少啊？\"}]",
+ "ttft_ms": 23075,
+ "type": "result",
+ "duration_ms": 29661,
+ "uuid": "5866b61a-c4f2-4811-a8be-6108229c8600",
+ "ttft_stream_ms": 1259,
+ "time_to_request_ms": 47,
+ "first_content_frame_ms": 1260,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

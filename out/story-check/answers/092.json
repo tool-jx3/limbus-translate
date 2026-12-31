@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 19620,
+ "stop_reason": "end_turn",
+ "session_id": "8fb521d6-1a3d-45b3-9161-ee5a74ce5125",
+ "total_cost_usd": 0.13739200000000001,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 18381,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2262,
+  "output_tokens_details": {
+   "thinking_tokens": 1621
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 18381
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2262,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 18381,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 18381,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2262,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 18381,
+   "webSearchRequests": 0,
+   "costUSD": 0.13739200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1621,
+   "cacheCreationEphemeral5mInputTokens": 18381,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 20, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「숨어버리겠지」是推測阿賴耶之後又會躲起來，尚未發生，譯文寫成已經躲起來了\", \"fix\": \"阿賴耶大概又會躲起來吧。\"}, {\"n\": 45, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是斷言媽媽不會回來，用來否定孩子的等待，譯文寫成過去「沒有回來」的事實陳述\", \"fix\": \"媽媽不會回來。\"}, {\"n\": 59, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說孩子期待的那些日子不會到來，譯文寫成已成過去的「沒有到來」\", \"fix\": \"那樣的日子不會到來，阿賴耶。\"}, {\"n\": 60, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 強調「진짜 옥상」（真正的屋頂），譯文漏掉「真正的」，失去與現在所處之地的對比\", \"fix\": \"我們還要在清風吹拂的真正的屋頂上，一起吃冰涼的西瓜。\"}, {\"n\": 78, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「고유한 감각」是指那孩子獨有的感覺，譯文寫成「本體感覺」，變成感知肢體位置的生理學術語\", \"fix\": \"感知並觀望時間的方式，靠的是那孩子特有的感覺、平衡感以及視角……是他人模仿不來的。\"}, {\"n\": 89, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「어렵게 생겼어」是說看到的名字字形看起來很難，譯文寫成聽起來很難念\", \"fix\": \"看起來好難……\"}]",
+ "ttft_ms": 15409,
+ "type": "result",
+ "duration_ms": 19660,
+ "uuid": "efa10a34-96e9-4e7e-add5-97c5c5a0513b",
+ "ttft_stream_ms": 1394,
+ "time_to_request_ms": 40,
+ "first_content_frame_ms": 1394,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

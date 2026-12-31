@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 31026,
+ "stop_reason": "end_turn",
+ "session_id": "230d434c-45ac-4283-96dd-443ffd8ab05e",
+ "total_cost_usd": 0.27716199999999996,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 41203,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3545,
+  "output_tokens_details": {
+   "thinking_tokens": 2816
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 41203
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3545,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 41203,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 41203,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3545,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 41203,
+   "webSearchRequests": 0,
+   "costUSD": 0.27716199999999996,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2816,
+   "cacheCreationEphemeral5mInputTokens": 41203,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 13, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「한동안」是說有好一段時間沒踏足這裡，譯文「才一陣子沒來而已」變成只隔了很短的時間\", \"fix\": \"還真的，我都好一陣子沒來這裡了。\"}, {\"n\": 17, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是當時工作量過多、全堆在一起，才一時忘了處理這裡，譯文寫成自己過於專注於業務\", \"fix\": \"當然，我也有一部分責任，當時我的業務堆積過多，一時忘了處理此處……\"}, {\"n\": 21, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是評價對方的成果不錯，譯文變成詢問對方感覺好不好\", \"fix\": \"成果還不錯嘛？\"}, {\"n\": 68, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「아니야」是說你們不是水手，與後文「너는 맞아」相對，譯文寫成「沒有水手」\", \"fix\": \"還有，不是。水手。\"}, {\"n\": 106, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是亞哈竟對剛才還拚死撲向她的人（以實瑪利）這樣背過身去，譯文寫成亞哈剛才想跟我們決一死戰\", \"fix\": \"哈啊……面對剛才還拚了命撲上來的傢伙，居然就這樣背過身去……\"}, {\"n\": 129, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是但丁在確認「是聲音對吧」，譯文多了「只是」，變成質疑是否僅有聲音\", \"fix\": \"<……是聲音，對吧？>\"}, {\"n\": 135, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「말을 흐렸다」是話說到一半含糊帶過、沒有說完，譯文寫成一直在嘟噥\", \"fix\": \"辛克萊小心翼翼地含糊了話尾。\"}]",
+ "ttft_ms": 25727,
+ "type": "result",
+ "duration_ms": 31069,
+ "uuid": "7ccd06ae-ad82-4f67-b381-00471179d6c4",
+ "ttft_stream_ms": 1639,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1640,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

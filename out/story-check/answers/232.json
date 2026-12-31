@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 33930,
+ "stop_reason": "end_turn",
+ "session_id": "f4eafd26-54d5-4463-989c-bc85030e0e88",
+ "total_cost_usd": 0.250822,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 33351,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4191,
+  "output_tokens_details": {
+   "thinking_tokens": 3261
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 33351
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4191,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 33351,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 33351,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4191,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 33351,
+   "webSearchRequests": 0,
+   "costUSD": 0.250822,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3261,
+   "cacheCreationEphemeral5mInputTokens": 33351,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 4, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是家人們因不安而急忙開始製作武器，「我」制止了他們；譯文寫成「我」因不安而急忙阻止\", \"fix\": \"我阻止了因為不安而急忙開始製作武器的家人們。\"}, {\"n\": 11, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「我」看著不安的家人們和投來奇怪視線的姊妹；譯文寫成「我」被他們看著，施受顛倒\", \"fix\": \"看著不安的家人們和投來奇怪視線的姊妹，我更進一步地刺入了長槍。\"}, {\"n\": 24, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「다가왔구나」是義務來到、逼近自己面前，譯文寫成義務「強迫著我」\", \"fix\": \"由血脈中誕生的沉重且不斷膨脹的義務正向我逼近。\"}, {\"n\": 83, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「발」是腳，走太久所以腳痛，譯文寫成腿部疼痛\", \"fix\": \"漫長的徒步令我雙腳疼痛。而陣雨也恰好到來。\"}, {\"n\": 106, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是延伸出去的路看不到盡頭，譯文寫成看不見路的延伸，意思相反；「다각」也是多角度而非廣角\", \"fix\": \"這條路沒有出錯。從多角度鏡頭的影像觀察周圍的話，延伸出去的路看不見盡頭。毋容置疑，此處確實是入侵者的巢穴。\"}, {\"n\": 121, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說費德里科是「1級」收尾人，譯文漏掉了等級\", \"fix\": \"Девять協會的1級收尾人——費德里科閣下的傳記……「上吧，波魯德尼察」的片頭曲……\"}, {\"n\": 135, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是即將進入後門之前（직전），譯文寫成進入後門的當下\", \"fix\": \"不久前，即將進入後門之前。\"}, {\"n\": 140, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 是第三個進入的人（세 번째로 들어간 사람），譯文寫成第三批進入的人\", \"fix\": \"譬如，假設現在除了我們以外沒有其他人會出入蜘蛛巢的話，浮士德知道第三個進入的人會到達「環指父輩的藝廊」。\"}]",
+ "ttft_ms": 27737,
+ "type": "result",
+ "duration_ms": 33967,
+ "uuid": "0dcff685-02d4-44ed-bc21-c774c15a88d6",
+ "ttft_stream_ms": 1486,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1486,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

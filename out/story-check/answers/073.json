@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 35839,
+ "stop_reason": "end_turn",
+ "session_id": "8de5a188-642f-4432-a5a3-fcee18056c8d",
+ "total_cost_usd": 0.201917,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22270,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4516,
+  "output_tokens_details": {
+   "thinking_tokens": 3328
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22270
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4516,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22270,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22270,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4516,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22270,
+   "webSearchRequests": 0,
+   "costUSD": 0.201917,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3328,
+   "cacheCreationEphemeral5mInputTokens": 22270,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 8, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「我來代替你擋下」，譯文漏掉代替惜春承受攻擊的意思，寫成盡全力阻攔\", \"fix\": \"我來……代替妳擋下，惜春小姐！\"}, {\"n\": 16, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「부축하다」是攙扶，譯文寫成背著，也與後文搭著肩膀一步步走的情節不合\", \"fix\": \"我……將倒下的辛克萊用繃帶纏好，並攙扶著他……我才不會獨自一人下山……\"}, {\"n\": 23, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「이끈 거지」是過去式，指努力與經驗已經引領她擔起領導者的角色，譯文寫成將來才會發生\", \"fix\": \"為了得到這柄劍的努力與經驗……引領我成為了家主……不、是成為了領導之人。\"}, {\"n\": 47, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說話者補充「我並不是叫你們不要把重量放在武器上」，譯文寫成曾有不要給武器增加重量的說法\", \"fix\": \"訣竅在於敏捷。雖然我並不是說不要把重量壓在武器上，但是……\"}, {\"n\": 66, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是質問「難道不能試著救活他們嗎、當初真的有必要現在就駛向浪潮嗎」，譯文把救人寫成為了生存，後半的反問又變成主張本該駛向浪潮\", \"fix\": \"難道不能試著救救他們嗎，當初真的有必要現在就向著浪潮移動嗎，那種事……\"}, {\"n\": 83, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「성정적으로」是「在性情上」，指輔佐在性格上拿這孩子沒辦法，譯文誤作「煽情地」並用來修飾斬開煙氣\", \"fix\": \"與其說是他對這孩子格外寬容，倒不如說是在性情上就對這個能夠靠劍術斬開煙氣的下屬無可奈何。\"}, {\"n\": 125, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是心中喜悅與悲傷都不復存在，譯文的「亦是悲苦」變成心中仍是悲苦\", \"fix\": \"內心再無歡喜，亦無悲苦。\"}, {\"n\": 134, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「曾短暫結下緣分的孩子」，譯文漏掉短暫，並把關係的程度改成相當要好\", \"fix\": \"她是我小時候曾短暫結下緣分的人。現在的話，正如你們剛剛所見，我們在不太理想的狀況下相逢了呢。\"}, {\"n\": 141, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是這些參加者很快就會與我們碰上，不確定的只是會發生什麼事，譯文寫成連會不會相遇都不確定\", \"fix\": \"低頭向下看時，還有些候選人並沒有搭上他們的電梯，而他們正抬頭看向我們。我們很快就會與他們碰上，卻不知道屆時會發生什麼事。\"}]",
+ "ttft_ms": 27594,
+ "type": "result",
+ "duration_ms": 35883,
+ "uuid": "e5f97223-64c7-428e-bad5-2859238305ca",
+ "ttft_stream_ms": 1151,
+ "time_to_request_ms": 43,
+ "first_content_frame_ms": 1151,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

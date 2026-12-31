@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 32985,
+ "stop_reason": "end_turn",
+ "session_id": "caa78345-3e10-4720-a79c-63af2742a143",
+ "total_cost_usd": 0.18335200000000001,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21645,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3744,
+  "output_tokens_details": {
+   "thinking_tokens": 2937
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21645
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3744,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21645,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21645,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3744,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21645,
+   "webSearchRequests": 0,
+   "costUSD": 0.18335200000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2937,
+   "cacheCreationEphemeral5mInputTokens": 21645,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 34, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是朝客戶伸出手指（借火的動作），譯文寫成用手指指了指客戶\", \"fix\": \"孩子一邊笑著說，一邊不著痕跡地朝客戶伸出手指。\"}, {\"n\": 82, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「확실한」是最確實有效、最保險的方法，譯文寫成「腳踏實地」，變成形容踏實的態度\", \"fix\": \"我來教你們一種最確實有效的鍛鍊膽量的方式。\"}, {\"n\": 86, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是不管對方說什麼他都能不計較，譯文把說話的人弄錯，寫成希斯克利夫自己什麼都不會說\", \"fix\": \"順帶一提，不管你們說啥，我都能照單全收。\"}, {\"n\": 87, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 是「수 십년」，即幾十年，譯文寫成好幾年\", \"fix\": \"跟你倆不一樣，我在後巷的世界裡打滾了好幾十年，渾身是膽。簡直無敵。\"}, {\"n\": 114, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「혹시 알아?…넘겨줄지」是「誰知道呢，說不定我會多給銅錢」，譯文寫成猜對方可能知道什麼，並把「說不定會給」變成只要提供就會給\", \"fix\": \"嘛，誰知道呢？要是提供有價值的情報，我說不定會再多給點銅錢。\"}, {\"n\": 121, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是擔心地自問賈惜春現在是否撐得住，譯文寫成推測她會順利撐過去，疑問變成樂觀的判斷\", \"fix\": \"賈惜春小姐那邊……不知道有沒有好好撐著呢……\"}, {\"n\": 122, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「씩씩한」是堅強、有朝氣，譯文寫成可靠\", \"fix\": \"她會沒事的，就像往常一樣。畢竟她是個堅強的孩子呢。\"}]",
+ "ttft_ms": 26998,
+ "type": "result",
+ "duration_ms": 33021,
+ "uuid": "0ffbe4f5-196c-4d8d-9b3b-b127f5cc2252",
+ "ttft_stream_ms": 1320,
+ "time_to_request_ms": 35,
+ "first_content_frame_ms": 1320,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

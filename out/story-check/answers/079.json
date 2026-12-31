@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25062,
+ "stop_reason": "end_turn",
+ "session_id": "4ed80d2b-4cac-482a-9475-d0c7f0579357",
+ "total_cost_usd": 0.170022,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22771,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2796,
+  "output_tokens_details": {
+   "thinking_tokens": 2216
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22771
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2796,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22771,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22771,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2796,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22771,
+   "webSearchRequests": 0,
+   "costUSD": 0.170022,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2216,
+   "cacheCreationEphemeral5mInputTokens": 22771,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 55, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「메마른 소리」是乾枯、乾澀的聲音，譯文寫成「渴求的聲音」，變成渴望、懇求的意思\", \"fix\": \"沒有人會傾聽她乾枯的聲音。哪怕是一隻隨處可見的蟲子也不會。\"}, {\"n\": 102, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「신경증」是精神官能症（神經症），譯文寫成「恐慌症」，是另一種病症\", \"fix\": \"精神官能症，歇斯底里。扭曲的痛苦，經常以電氣的形式出現。\"}, {\"n\": 104, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說屍體並非「自己」在動，而是有東西在操控，譯文漏掉「저절로」，變成否定屍體在動\", \"fix\": \"嚯……屍體不是自己在動的啊。丫頭！那個，看到嗎？\"}, {\"n\": 128, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說比起異想體的情報，若能利用自己親手解決過、並親自移交給LCE的扭曲會更好，可惜這裡沒有那些扭曲；譯文漏掉「解決過」，使「能夠由我來」語意不明，又多出重複的「幻想體」，並把「這裡沒有它們」寫成用不到這個手段\", \"fix\": \"比起異想體的情報，能夠利用由我親自解決過的……還有親自引渡給LCE的扭曲的話會更好，但這裡沒有那些東西。\"}]",
+ "ttft_ms": 20791,
+ "type": "result",
+ "duration_ms": 25101,
+ "uuid": "ae310f5f-55b0-406f-b7b7-222e87d57159",
+ "ttft_stream_ms": 1191,
+ "time_to_request_ms": 38,
+ "first_content_frame_ms": 1192,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

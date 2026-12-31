@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26719,
+ "stop_reason": "end_turn",
+ "session_id": "aba858c0-c205-4141-b199-c8680588289b",
+ "total_cost_usd": 0.158747,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21132,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2642,
+  "output_tokens_details": {
+   "thinking_tokens": 2010
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21132
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2642,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21132,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21132,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2642,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21132,
+   "webSearchRequests": 0,
+   "costUSD": 0.158747,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2010,
+   "cacheCreationEphemeral5mInputTokens": 21132,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 33, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「人類要再次來了？」，ZH 漏掉「다시（再次）」，看不出人類以前來過\", \"fix\": \"人類……人類會再次來這裡嗎？\"}, {\"n\": 36, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「믿었지」是過去式，指當時曾經相信，ZH 寫成現在仍然相信\", \"fix\": \"我曾相信是可以改變的。\"}, {\"n\": 37, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「시작될 거다」是戰爭即將開始，ZH 寫成已經開始了\", \"fix\": \"漫長艱苦的戰爭將要開始了。\"}, {\"n\": 42, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 承接上句，指要用彼此的手斬斷彼此唯一的理解者，「理解者」是受詞，ZH 卻把它變成手的主人，失去了斬斷的對象\", \"fix\": \"用彼此的手，斬斷彼此唯一的理解者。\"}, {\"n\": 82, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「결연한」是下定決心的決然氣氛，指眾人準備試吃的覺悟，ZH 的「殺機四伏」變成處處潛藏殺意\", \"fix\": \"空氣中瀰漫著比戰鬥開始前還要決然的氣氛。\"}, {\"n\": 134, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是努力「三勺半」，ZH 寫成三勺，少了半勺\", \"fix\": \"所謂失去的菜譜，其實不就是「一勺真心、三勺半努力」之類的嗎？\"}]",
+ "ttft_ms": 21548,
+ "type": "result",
+ "duration_ms": 26755,
+ "uuid": "240bcdd7-db77-4197-b409-950febaea27c",
+ "ttft_stream_ms": 1359,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1359,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

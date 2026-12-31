@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24474,
+ "stop_reason": "end_turn",
+ "session_id": "406688ff-1313-4def-b300-94bbacab5389",
+ "total_cost_usd": 0.256592,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 40773,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2624,
+  "output_tokens_details": {
+   "thinking_tokens": 2328
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 40773
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2624,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 40773,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 40773,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2624,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 40773,
+   "webSearchRequests": 0,
+   "costUSD": 0.256592,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2328,
+   "cacheCreationEphemeral5mInputTokens": 40773,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 20, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「제일 눈엣가시가 된 오빠」是說哥哥成了他們最大的眼中釘，ZH 寫成「突然參加的哥哥」，沒有譯出被視為眼中釘的意思\", \"fix\": \"在這個節骨眼上，他們不可能放過成了頭號眼中釘的哥哥的吧。\"}, {\"n\": 77, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是承諾不會因為煩悶就做出超過必要的出頭舉動，ZH 只說會盡力控制焦慮，漏掉了不再擅自出頭的承諾\", \"fix\": \"……既然您這麼說，那好吧。我不會因為心裡煩悶，就做出超過必要的出頭舉動。\"}]",
+ "ttft_ms": 22573,
+ "type": "result",
+ "duration_ms": 24506,
+ "uuid": "49fcd0c2-037e-49a9-8501-3123f4b38716",
+ "ttft_stream_ms": 1284,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1284,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

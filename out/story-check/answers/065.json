@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 23246,
+ "stop_reason": "end_turn",
+ "session_id": "037c6629-0114-41bd-a1f8-37a2808c23f3",
+ "total_cost_usd": 0.144022,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 18331,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2606,
+  "output_tokens_details": {
+   "thinking_tokens": 2152
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 18331
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2606,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 18331,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 18331,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2606,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 18331,
+   "webSearchRequests": 0,
+   "costUSD": 0.144022,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2152,
+   "cacheCreationEphemeral5mInputTokens": 18331,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 3, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說話者想以這些知識為基礎，一步步去改變不合理之處（바꿔 나가보고 싶어，表達意願），譯文寫成只要累積知識就能改變的推測\", \"fix\": \"但我想以這些知識為基礎，一點一滴地……去改變那不講理的事。\"}, {\"n\": 5, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是不再因逼近的再積日而感到窒息，譯文的「憶起」寫成不必回想起過去的窒息感\", \"fix\": \"無須因逼近的再積日而感到窒息……不必計算坪數、擔心是否會墜落……安穩地迎來明日……\"}, {\"n\": 6, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是肯定地回應「會的」，譯文的「但願如此」變成沒有把握的期望\", \"fix\": \"……是，一定會的。\"}, {\"n\": 99, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是「妳越長大，我就會越不幸吧」，主詞是孩子長大，譯文寫成「我」越是養育妳\", \"fix\": \"今後妳越是長大，我就會變得更加不幸吧？\"}]",
+ "ttft_ms": 20533,
+ "type": "result",
+ "duration_ms": 23292,
+ "uuid": "89800bd6-24cb-4655-a08c-96e0d53bd2af",
+ "ttft_stream_ms": 1595,
+ "time_to_request_ms": 45,
+ "first_content_frame_ms": 1595,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

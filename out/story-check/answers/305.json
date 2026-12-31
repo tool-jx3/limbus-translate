@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 36862,
+ "stop_reason": "end_turn",
+ "session_id": "971b163d-5d31-4170-b2ab-3f1458c2adeb",
+ "total_cost_usd": 0.180992,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 19637,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4128,
+  "output_tokens_details": {
+   "thinking_tokens": 3043
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 19637
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4128,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 19637,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 19637,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4128,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 19637,
+   "webSearchRequests": 0,
+   "costUSD": 0.180992,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3043,
+   "cacheCreationEphemeral5mInputTokens": 19637,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 47, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「오. 만.」是「오랜만（好久不見）」的縮略，下一句希斯克利夫也以「그래, 오랜만이지」回應，ZH 寫成斥責對方的「無禮」\", \"fix\": \"好．久。\"}, {\"n\": 48, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 只是回答「是啊，好久不見了」，ZH 寫成「對我這歸鄉之人無需多禮」，久別重逢的意思不見了\", \"fix\": \"是啊，好久不見了。\"}, {\"n\": 50, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說「在當你保姆的時候」，沒有提到受僱，ZH 多了「被僱來」\", \"fix\": \"我在當你保姆的時候，完全想不到未來會是這樣。\"}, {\"n\": 84, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說「（你）竟然還是那些不純傢伙的孩子的話」，指辛克萊的出身，ZH 寫成「連那些傢伙的孩子也是這樣」，變成孩子也同樣不淨\", \"fix\": \"但如果你還是那些不淨的傢伙們的孩子的話……\"}, {\"n\": 96, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是克羅默先前塞到我手裡的兩枚硬幣，ZH 只寫成「我拿著的」，漏掉硬幣是她給的\", \"fix\": \"是她曾塞到我手中的兩枚硬幣中的一枚。\"}, {\"n\": 108, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 問的是入侵者可能從哪些路徑進來，ZH 寫成有沒有供入侵者用的「暗道」，把一般路徑縮限成密道，也把「有哪些」改成「有沒有」\", \"fix\": \"喂，入侵者能夠進入這棟建築物的路徑有哪些？\"}, {\"n\": 121, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說對方從容地避開攻擊並往後退，ZH 只寫退到後方，漏掉輕鬆閃過罪人們攻擊的意思\", \"fix\": \"但對方從容地避開並退到了後方，大口大口地喝下了手中的東西。\"}, {\"n\": 136, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 是「從來沒有」和友人們做過像樣的體育活動，ZH 寫成「不常」，變成偶爾有過\", \"fix\": \"回首過去，我不曾與友人們進行過什麼像樣的體育活動。\"}, {\"n\": 143, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是以實瑪利開始向四面八方唸出陰森的低語，承接上一句的碎唸，ZH 寫成全身散發陰鬱的氣息，漏掉喃喃自語\", \"fix\": \"這次輪到以實瑪利開始向四面八方發出陰森的喃喃自語。\"}]",
+ "ttft_ms": 29061,
+ "type": "result",
+ "duration_ms": 36902,
+ "uuid": "5ddd430a-ec50-49f0-bb27-ae4b1b0ad306",
+ "ttft_stream_ms": 1548,
+ "time_to_request_ms": 39,
+ "first_content_frame_ms": 1548,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

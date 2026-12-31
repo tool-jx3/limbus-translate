@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 17438,
+ "stop_reason": "end_turn",
+ "session_id": "df4077d9-c164-4a62-961c-88a8ea59ccc6",
+ "total_cost_usd": 0.21272700000000003,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 35260,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 1809,
+  "output_tokens_details": {
+   "thinking_tokens": 1575
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 35260
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1809,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 35260,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 35260,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 1809,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 35260,
+   "webSearchRequests": 0,
+   "costUSD": 0.21272700000000003,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1575,
+   "cacheCreationEphemeral5mInputTokens": 35260,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 13, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「한데 뭉쳐있던 우리」是原本聚成一團的我們，譯文誤作「邁著僵硬的步子」\", \"fix\": \"原本聚在一起的我們，慢慢回到了自己的座位上……\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「로쟈 만이 묵묵하게」是只有羅佳一個人默默地拍著他的背，譯文把「只有」改為修飾動作，變成羅佳僅僅是在拍背\", \"fix\": \"只有羅佳默默地拍著他的背。\"}]",
+ "ttft_ms": 15998,
+ "type": "result",
+ "duration_ms": 17477,
+ "uuid": "d5e44674-a429-4fcf-9c8b-35951b231850",
+ "ttft_stream_ms": 1429,
+ "time_to_request_ms": 39,
+ "first_content_frame_ms": 1429,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

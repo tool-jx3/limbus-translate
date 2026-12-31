@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30016,
+ "stop_reason": "end_turn",
+ "session_id": "ac9f32b3-1e01-4ac0-b2f2-ad49b608f32d",
+ "total_cost_usd": 0.185532,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22137,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3730,
+  "output_tokens_details": {
+   "thinking_tokens": 2950
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22137
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3730,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22137,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22137,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3730,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22137,
+   "webSearchRequests": 0,
+   "costUSD": 0.185532,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2950,
+   "cacheCreationEphemeral5mInputTokens": 22137,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 9, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「발달할 수 있다고 보기는…」是話沒說完的否定，意思是難以認為直覺能朝這方向發展，ZH 寫成假設「若是能朝這一方向發展」，失去了懷疑的意思\", \"fix\": \"羅佳，我沒預料到妳知曉大湖的規則。實在很難認為直覺能朝這一方向發展……\"}, {\"n\": 65, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR「우리가 넘어온 구역까지」是巨浪一路湧到我們越界後所在的區域，所以下一句船才會劇烈搖晃，ZH 寫成巨浪發生在我們剛離開的區域，地點相反\", \"fix\": \"難以僅靠巨大一詞形容的那東西的出現，讓滔天巨浪一路湧到了我們越界後所在的區域……\"}, {\"n\": 91, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「파견된 적도 있으니까요」是過去確實有禁忌獵人因這種事例被派遣，ZH 寫成「或許會引來」，把已發生的事變成未發生的推測\", \"fix\": \"過去也曾有U公司的禁忌獵人因這種事例而被派遣。一切規則都以口述形式傳達才更為安全。\"}, {\"n\": 98, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是會看到「融化到不留痕跡的你們」，ZH 漏掉「你們」，看不出被溶解的是誰\", \"fix\": \"因為我覺得要是再這麼窩著，就會看見你們被溶解殆盡的樣子了。\"}, {\"n\": 102, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說以實瑪利的毒舌和修船廠那時一樣，像是被什麼追趕著般猛烈，ZH 漏掉「무언가에 쫓기는 듯」，少了她焦躁不安的狀態\", \"fix\": \"自修船廠事件已經過去了許久，但以實瑪利的毒舌依然像是被什麼追趕著一般，兇猛的來勢分毫不減。\"}]",
+ "ttft_ms": 24501,
+ "type": "result",
+ "duration_ms": 30062,
+ "uuid": "e36e80ff-61e9-483b-99b6-e90abdb7fd04",
+ "ttft_stream_ms": 1292,
+ "time_to_request_ms": 46,
+ "first_content_frame_ms": 1292,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

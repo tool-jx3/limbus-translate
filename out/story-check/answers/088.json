@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22429,
+ "stop_reason": "end_turn",
+ "session_id": "8b53cc7b-3ed2-4c43-bcdc-0db9f8dffc71",
+ "total_cost_usd": 0.166942,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22695,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2661,
+  "output_tokens_details": {
+   "thinking_tokens": 1931
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22695
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2661,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22695,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22695,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2661,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22695,
+   "webSearchRequests": 0,
+   "costUSD": 0.166942,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1931,
+   "cacheCreationEphemeral5mInputTokens": 22695,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 27, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說自己也可能被吞噬，所以一個人不夠；譯文多加了「速度不夠快的話」這個 KR 沒有的條件，使原本的理由變了樣\", \"fix\": \"我一個人無法及時把他拉出來。因為就連我自己也有可能會被吞噬。\"}, {\"n\": 39, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「방을 나서자마자」是跟著進入房間後，一走出那個房間就看到另一條走廊；譯文寫成進去的時候就看到\", \"fix\": \"就在我跟著進入房間、又從中走出來的時候，另一條走廊映入眼簾。\"}, {\"n\": 52, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「쭉 뻗었다」是用沒牽著的那隻手把雙手劍筆直伸出去，好讓希斯克利夫抓住；譯文寫成抽出（拔出）劍\", \"fix\": \"浮士德如此回答道，並用沒有牽著我的另一隻手將雙手劍筆直地伸了出去。\"}, {\"n\": 82, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說不知道良秀是從什麼時候就出來了；譯文卻斷定她是在執行救援任務時離開房間，多了 KR 沒有的內容，也漏掉她邊走邊嘟囔\", \"fix\": \"不知是什麼時候出來的，良秀嘴裡叼著一支香菸，一邊嘟囔著，一邊從我與浮士德兩人之間走過。\"}, {\"n\": 102, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「시계」是指但丁的時鐘頭，嘆氣也沒有一絲風從時鐘裡吹出來；譯文誤作「時針」，變成時針捲不起風\", \"fix\": \"我沮喪地嘆了口氣，但那可悲的時鐘之外卻連一絲微風也沒有揚起。\"}]",
+ "ttft_ms": 17154,
+ "type": "result",
+ "duration_ms": 22476,
+ "uuid": "31491277-0b96-40dc-98cf-2531c4c0174d",
+ "ttft_stream_ms": 1907,
+ "time_to_request_ms": 45,
+ "first_content_frame_ms": 1908,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

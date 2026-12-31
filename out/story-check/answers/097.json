@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 34502,
+ "stop_reason": "end_turn",
+ "session_id": "db341eb1-3ee0-4c82-9fd7-1c729295ad6b",
+ "total_cost_usd": 0.291707,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 43376,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3729,
+  "output_tokens_details": {
+   "thinking_tokens": 2739
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 43376
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3729,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 43376,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 43376,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3729,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 43376,
+   "webSearchRequests": 0,
+   "costUSD": 0.291707,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2739,
+   "cacheCreationEphemeral5mInputTokens": 43376,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 2, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「꼿꼿하게 서 있는」是站得比誰都筆直，譯文寫成身形比任何人都高大\", \"fix\": \"儘管她少了一條腿，卻站得比任何人都要來得挺直。\"}, {\"n\": 49, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「막았어요」是把嘍囉全部擋住、牽制住，譯文寫成已經全部解決，與後文敵人仍在場、之後才逃走不符\", \"fix\": \"科長！像往常一樣，我們把他們全部擋住了！\"}, {\"n\": 60, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說自己的領袖倒下時不知道會變成怎樣，譯文寫成斷定他們無法應對\", \"fix\": \"但是，反過來說……這也代表著，如果自己的領袖被打敗，誰也不知道會變成怎樣。\"}, {\"n\": 64, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是喧鬧以來訪人數的兩倍之勢累積，譯文把比較對象寫成往日的噪音\", \"fix\": \"來往於此處的人日漸增多，噪音更以他們的兩倍之勢不斷累積。\"}, {\"n\": 66, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是懷念過去只有九人的時候才剛好，譯文沒有過去的意思，讀起來像現在就是九人且數量正好\", \"fix\": \"……還是九個人的時候正好。\"}, {\"n\": 73, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是有人把混亂視為成長，屬正面看法，譯文寫成不過是正在增長的混亂，意思相反\", \"fix\": \"有些人將這片混亂視為成長。//而有些人覺得這是踏入嶄新未來的一步。\"}, {\"n\": 102, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「달라」是「不一樣」，譯文寫成表示錯誤或否定的「不對」\", \"fix\": \"不一樣……\"}, {\"n\": 132, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是征戰經驗讓奧提斯自己有了這樣的確信，譯文寫成帶給說話者鴻璐信任感\", \"fix\": \"是征戰無數的經驗，讓奧提斯小姐有了這樣的確信呢。\"}, {\"n\": 141, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是辛克萊在那之後仍一直不斷反問，譯文漏掉「之後也持續」，變成只問了一次\", \"fix\": \"在那之後，辛克萊仍不斷反問希斯克利夫是不是在說自己。\"}]",
+ "ttft_ms": 27140,
+ "type": "result",
+ "duration_ms": 34530,
+ "uuid": "a432e6ff-5e8b-46fe-b4f0-889e6bfbe06a",
+ "ttft_stream_ms": 1731,
+ "time_to_request_ms": 28,
+ "first_content_frame_ms": 1731,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

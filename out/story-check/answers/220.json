@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24489,
+ "stop_reason": "end_turn",
+ "session_id": "79a38ad0-afec-4fb4-9534-f1ba4bf8b151",
+ "total_cost_usd": 0.15118199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 19575,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2653,
+  "output_tokens_details": {
+   "thinking_tokens": 2044
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 19575
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2653,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 19575,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 19575,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2653,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 19575,
+   "webSearchRequests": 0,
+   "costUSD": 0.15118199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2044,
+   "cacheCreationEphemeral5mInputTokens": 19575,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 24, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是小蟲「全部」（모두）炸裂，譯文寫成「絕大多數」\", \"fix\": \"在毫無喘息的餘地與連番射出的箭矢及彈藥之下，所有的小蟲都隨之炸裂四散。\"}, {\"n\": 43, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「그 많은 덕목들」是「那眾多的德目」，指全部歸為三類，譯文寫成只有「大多數」的德目\", \"fix\": \"所以，我們將那眾多的德目分為三大項。\"}, {\"n\": 55, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是光聽剛才的說明就知道那些人都不具備資格，卻還敢嚷著要當老師；譯文誤成他們「連聽課的資格都沒有」，並把他們自己想當老師寫成別人要他們當\", \"fix\": \"哼，光聽說明就知道這裡都是些不具備資格的傢伙，他們怎麼還敢嚷著要當教師？\"}, {\"n\": 146, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「망나니 새끼」是罵人的「無賴混帳」，「새끼」是罵詞而非子女，譯文誤成「賤民之子」，變成在講出身血統\", \"fix\": \"作為一個無可救藥的、披著破袋子的無賴混帳。\"}, {\"n\": 147, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「망나니」在此指行為惡劣的無賴，承接上句的罵詞，譯文寫成表示身分低賤的「賤民」\", \"fix\": \"無賴……\"}]",
+ "ttft_ms": 20154,
+ "type": "result",
+ "duration_ms": 24533,
+ "uuid": "d5574292-2f71-4dfa-a586-ee885352882b",
+ "ttft_stream_ms": 1265,
+ "time_to_request_ms": 43,
+ "first_content_frame_ms": 1265,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

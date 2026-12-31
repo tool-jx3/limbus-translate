@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 35316,
+ "stop_reason": "end_turn",
+ "session_id": "efcbcab7-f650-4761-8073-0c008b3c2db9",
+ "total_cost_usd": 0.18443199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22753,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3521,
+  "output_tokens_details": {
+   "thinking_tokens": 2838
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22753
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3521,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22753,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22753,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3521,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22753,
+   "webSearchRequests": 0,
+   "costUSD": 0.18443199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2838,
+   "cacheCreationEphemeral5mInputTokens": 22753,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 2, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR「서너 일」是三、四天，譯文寫成兩、三天\", \"fix\": \"是嗎。如果是鴻園的人，三、四天就會看到一次吧。不張嘴就能說話的傢伙。\"}, {\"n\": 29, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「토지 대금」是土地的款項，不是稅金，譯文寫成土地稅\", \"fix\": \"我們明明是聽了她說會延長鴻園營業場所的土地款項支付期限才決定幫她……怎麼會料到再積日那天，她直接把一切夷為平地啊？\"}, {\"n\": 57, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「풀었나」是推測有人把子派出來追捕，譯文「被解放了」變成子獲得自由\", \"fix\": \"把子放出來了嗎。\"}, {\"n\": 59, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「제 발이 저리다」是作賊心虛，指那些人自己心裡有鬼，譯文寫成被別人握住了把柄\", \"fix\": \"雖說我在這個鴻園之底，除一人外對誰都沒有興趣……但那些珍惜生命的傢伙們，看來都心虛得很啊。\"}, {\"n\": 96, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「황홀한」是欣喜陶醉，譯文「恍惚」在中文是神志不清、心神不定的意思\", \"fix\": \"林頓帶著無比陶醉的表情笑了起來。\"}, {\"n\": 115, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說創造新的人類本身只是過程（後句接著說最後的目的），譯文寫成這是創造新人類的過程，把手段變成了目的\", \"fix\": \"……不，創造一個新的人類無非只是其中的過程罷了……\"}]",
+ "ttft_ms": 29875,
+ "type": "result",
+ "duration_ms": 35369,
+ "uuid": "6617d905-bf8d-4764-80bc-8d8c19af83d7",
+ "ttft_stream_ms": 2116,
+ "time_to_request_ms": 52,
+ "first_content_frame_ms": 2116,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

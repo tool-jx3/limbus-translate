@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 31641,
+ "stop_reason": "end_turn",
+ "session_id": "44678326-dc4d-4f42-8ace-30d8ce0bcdba",
+ "total_cost_usd": 0.178037,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22430,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3282,
+  "output_tokens_details": {
+   "thinking_tokens": 2437
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22430
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3282,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22430,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22430,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3282,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22430,
+   "webSearchRequests": 0,
+   "costUSD": 0.178037,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2437,
+   "cacheCreationEphemeral5mInputTokens": 22430,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 14, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「어디」是想湊過去看時的感嘆詞（我瞧瞧），不是問地點，譯文寫成「哪裡」\", \"fix\": \"我、我瞧瞧！且讓吾也一觀！\"}, {\"n\": 17, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「超過一年的時間裡」斷斷續續聽到，譯文寫成「這一年的時間裡」，少了「超過」與「斷斷續續」\", \"fix\": \"當然，按順序即將輪到自己的罪人大多都會這樣，但在這一年多的時間裡，從鴻璐那裡斷斷續續聽到的「故鄉故事」始終都很灰暗。\"}, {\"n\": 29, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「어디」是「我來看看」的感嘆詞，不是問地點，譯文寫成「在哪呢」\", \"fix\": \"<我瞧瞧，讓我也看看。>\"}, {\"n\": 94, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「사료」在此指餵給對象以催出眼淚的「飼料」，與第 114 句的「視聽飼料」是同一個詞，譯文寫成「資料」，失去餵食的含意\", \"fix\": \"今日視聽飼料已傳送完畢。\"}, {\"n\": 113, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說「這時候也」創下淚水數值紀錄，並對拿下最優秀獎起了很大作用，譯文漏掉「這時候也」，又寫成「可能」「能否拿下今年的」，變成獎項尚未確定\", \"fix\": \"這時候我們的淚水數值也創下了紀錄，對我們拿下最佳部門獎可說是立了大功。\"}, {\"n\": 116, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「原來這就是那筆交易」，指出交易的內容本身，譯文寫成交易的「結果」\", \"fix\": \"原來這就是那筆交易。\"}, {\"n\": 126, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「正在考慮要不要這樣稱呼它」，尚未定案，譯文寫成已經「決定」\", \"fix\": \"所以，我正在考慮這樣為其命名。\"}]",
+ "ttft_ms": 25152,
+ "type": "result",
+ "duration_ms": 31676,
+ "uuid": "52305411-26f4-4a82-b9d5-f38254642777",
+ "ttft_stream_ms": 1804,
+ "time_to_request_ms": 35,
+ "first_content_frame_ms": 1805,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

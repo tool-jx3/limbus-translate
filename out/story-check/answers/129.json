@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20617,
+ "stop_reason": "end_turn",
+ "session_id": "77b52839-12ea-49c5-9627-2236bf7a04a5",
+ "total_cost_usd": 0.156037,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21662,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2374,
+  "output_tokens_details": {
+   "thinking_tokens": 1990
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21662
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2374,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21662,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21662,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2374,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21662,
+   "webSearchRequests": 0,
+   "costUSD": 0.156037,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1990,
+   "cacheCreationEphemeral5mInputTokens": 21662,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 19, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「헛디딘 것」是一時踩空、失足，用來否定「逃跑」；ZH 譯成「一時離開了」，意思不同，也與前句「從未逃避」相牴觸\", \"fix\": \"是的。你……從來沒有逃避過。你只是一時失足了而已。\"}, {\"n\": 35, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「또한」是「並且、此外」，承接前面列舉的恩情；ZH 譯成「再次」，與下一句連讀會變成「又一次讓心臟跳動」\", \"fix\": \"並且……\"}, {\"n\": 148, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「옹기종기」是形容人們緊挨著聚成一團，沒有吵鬧的意思；ZH 譯成「喧鬧地」，與原文不符\", \"fix\": \"披著破舊布料的人們三五成群地緊挨著聚集在低矮的壇，而唐吉訶德在矮壇上宛如一名演員。\"}]",
+ "ttft_ms": 17887,
+ "type": "result",
+ "duration_ms": 20673,
+ "uuid": "2a05c99b-dec0-4cd4-9093-b3a963a69624",
+ "ttft_stream_ms": 1836,
+ "time_to_request_ms": 56,
+ "first_content_frame_ms": 1837,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

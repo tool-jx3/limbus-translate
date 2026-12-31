@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 45288,
+ "stop_reason": "end_turn",
+ "session_id": "fb348d44-04aa-4542-845a-5f02893edc64",
+ "total_cost_usd": 0.314947,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 42344,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 5149,
+  "output_tokens_details": {
+   "thinking_tokens": 4053
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 42344
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5149,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 42344,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 42344,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 5149,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 42344,
+   "webSearchRequests": 0,
+   "costUSD": 0.314947,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 4053,
+   "cacheCreationEphemeral5mInputTokens": 42344,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 34, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 最後一項只是「不得不經歷的失去」，譯文改成「得知珍視的人事物總有一日會離開的恐懼」，把失去本身寫成對失去的恐懼，並多出 KR 沒有的內容\", \"fix\": \"混亂。孤獨。對未知的焦慮。不得不經歷的失去。\"}, {\"n\": 36, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「단 하나의 집념」是「唯一的一個執念」，譯文寫成「一種奇特的執念」，把唯一誤作奇特\", \"fix\": \"在我意識到之前，我心中的那些縫隙……被唯一的一個執念填滿了。它太過於擁擠，以致於令我感到窒息。\"}, {\"n\": 51, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是魁魁格說「是我太遲了」，把責任歸於自己，譯文漏掉主詞，變成「現在已經來不及了」\", \"fix\": \"不。是我。太遲了。\"}, {\"n\": 52, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「스스로 생각하는 거」是「靠自己去思考」對錯，譯文寫成「思考我自己」，把自己變成思考的對象\", \"fix\": \"去思考什麼是正確。什麼是錯誤。靠我自己去思考。太晚了。\"}, {\"n\": 78, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「或許是為了……也說不定」的推測，譯文寫成「是為了」的斷定\", \"fix\": \"……或許是為了給罪人們的無數次彷徨提供錨點。\"}, {\"n\": 92, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「무뚝뚝하게 되었어도」是襲人變得冷淡生硬，譯文寫成「更直率」，意思不同\", \"fix\": \"只是……如果是襲人的話，即使她變得這麼冷淡，但她仍是原本的襲人，所以沒有關係的。\"}, {\"n\": 97, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是生命保險不會動到記憶本身，所以記憶仍在，譯文寫成保險不包含保留記憶，意思相反\", \"fix\": \"是，因為生命保險並不會動到記憶本身。\"}, {\"n\": 103, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是襲人默默收拾茶杯，我們離開她走向轎子，譯文寫成我們默默放下茶杯\", \"fix\": \"我們離開了默默收拾著茶杯的襲人，向準備好接應我們往第二輪審查的轎子走去。\"}, {\"n\": 108, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是罪人們似乎認為這次奧提斯的話會有幫助，譯文寫成奧提斯認為自己的話有幫助，主詞錯誤\", \"fix\": \"所以唯獨這次，大家似乎都認為她所說的字句會有所幫助。\"}]",
+ "ttft_ms": 37551,
+ "type": "result",
+ "duration_ms": 45317,
+ "uuid": "148275b0-273a-4271-9376-f39b75127a2a",
+ "ttft_stream_ms": 1683,
+ "time_to_request_ms": 30,
+ "first_content_frame_ms": 1683,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

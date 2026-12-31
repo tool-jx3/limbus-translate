@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21431,
+ "stop_reason": "end_turn",
+ "session_id": "9763f880-24bf-47b3-b9c7-377440c0644f",
+ "total_cost_usd": 0.159892,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22109,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2455,
+  "output_tokens_details": {
+   "thinking_tokens": 2049
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22109
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2455,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22109,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22109,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2455,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22109,
+   "webSearchRequests": 0,
+   "costUSD": 0.159892,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2049,
+   "cacheCreationEphemeral5mInputTokens": 22109,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 60, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是扭曲由只有當事人才知曉的不明心理衝擊所引發，心理衝擊是原因；譯文寫成扭曲是不明原因導致心理受創的現象，把心理受創變成了結果，因果顛倒\", \"fix\": \"扭曲……是由只有當事人才知曉的不明心理衝擊所引發的現象。\"}, {\"n\": 69, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「應該是我聽錯了吧？」，譯文寫成「我沒有聽錯吧？」，意思相反\", \"fix\": \"……剛剛是誰在嗤笑來著……應該是我聽錯了吧？\"}, {\"n\": 118, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說辛克萊能解讀良秀的縮略語，到這地步兩人簡直是靈魂伴侶，譯文寫成辛克萊離不開良秀，變成依賴的意思\", \"fix\": \"<辛克萊……到了這個地步，你和良秀該不會是靈魂伴侶吧？>\"}]",
+ "ttft_ms": 18926,
+ "type": "result",
+ "duration_ms": 21487,
+ "uuid": "242ad7ef-2598-41a4-9dcc-852773440dd4",
+ "ttft_stream_ms": 1617,
+ "time_to_request_ms": 55,
+ "first_content_frame_ms": 1617,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

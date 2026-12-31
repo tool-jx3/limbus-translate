@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 33966,
+ "stop_reason": "end_turn",
+ "session_id": "87964603-5a10-4e55-83c4-41736b061803",
+ "total_cost_usd": 0.174527,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20524,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3583,
+  "output_tokens_details": {
+   "thinking_tokens": 2671
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20524
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3583,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20524,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20524,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3583,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20524,
+   "webSearchRequests": 0,
+   "costUSD": 0.174527,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2671,
+   "cacheCreationEphemeral5mInputTokens": 20524,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 5, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「現在正在懷疑妳是不是真的瘋了」，譯文寫成過去只有一瞬間這樣以為\", \"fix\": \"說真的……我正在懷疑妳是不是真的瘋了。\"}, {\"n\": 11, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是「替他辦葬禮」這個舉動不像邊獄公司的作風，譯文寫成要辦一個「不像邊獄公司的葬禮」，修飾對象錯了\", \"fix\": \"還是你們打算一反邊獄公司的作風，替他舉辦葬禮嗎？\"}, {\"n\": 63, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「처분」承接上一句的「즉결 처분」，指處決罪人，意思是雖無權處決，仍需施以與之相當的處罰；譯文寫成沒有懲罰的權限卻又必須懲處，前後矛盾，也漏了「與之相當」\", \"fix\": \"雖然我知道您並沒有被授予處決罪人們的權限，但為了今後的管理做準備，我想建議您對她施以與之相當的懲處。\"}, {\"n\": 80, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是但丁覺得這種想法「恐怕並非所有人一致的想法」，譯文寫成「是否被所有人認可」，少了否定的推測\", \"fix\": \"我們全員都是一個團隊的想法，以及我們之間存在紐帶感的想法……我忽然覺得，這恐怕並不是所有人一致的想法。\"}, {\"n\": 98, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「사고를 치다」是闖禍、惹出事端，譯文寫成「發生了什麼意外」，變成罪人們自己遭遇意外\", \"fix\": \"如果你們中的任何一個在這裡闖出了什麼預料之外的禍……\"}, {\"n\": 128, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「沒有飯了」，指巴士的燃料沒了，譯文寫成「沒有吃飯」\", \"fix\": \"沒有飯了。梅菲餓了。\"}, {\"n\": 141, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是命令對方「那這20秒就拿去祈禱吧」，譯文寫成當作對方已經祈禱過20秒，未發生的事變成已發生\", \"fix\": \"哦……哦……那這20秒你們就好好祈禱吧！\"}]",
+ "ttft_ms": 26759,
+ "type": "result",
+ "duration_ms": 34011,
+ "uuid": "1a84ce5e-eafa-4139-b891-c55851a0c408",
+ "ttft_stream_ms": 1430,
+ "time_to_request_ms": 45,
+ "first_content_frame_ms": 1430,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

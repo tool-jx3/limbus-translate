@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28419,
+ "stop_reason": "end_turn",
+ "session_id": "ec1bfdba-d4a6-4f04-be9c-0cd718236cf2",
+ "total_cost_usd": 0.175012,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21521,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3358,
+  "output_tokens_details": {
+   "thinking_tokens": 2459
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21521
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3358,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21521,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21521,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3358,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21521,
+   "webSearchRequests": 0,
+   "costUSD": 0.175012,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2459,
+   "cacheCreationEphemeral5mInputTokens": 21521,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 17, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「맞닥뜨린 결말」是兩人已經面臨的結局，譯文「終將抵達」寫成尚未發生的未來\", \"fix\": \"那就是，妳與我已然抵達的結局。\"}, {\"n\": 32, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是眼神彷彿徘徊於過去某處，且實際上仍在不安地晃動；譯文把「彷彿」錯放到顫抖上，也漏了「仍然」\", \"fix\": \"衛的瞳孔彷彿徘徊於過去的某處，依然不安地顫抖著。\"}, {\"n\": 33, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「아시잖아요」是說對方明明知道，譯文「你還不懂嗎」變成指對方還不明白\", \"fix\": \"你明明知道的吧，衛先生。\"}, {\"n\": 49, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「어떻게 생겼더라」是在回想這人長什麼樣子，譯文誤成帶著什麼表情\", \"fix\": \"<color=#ffffa1>那麼，這人長什麼樣子來著。</color>\"}, {\"n\": 89, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「인정하지」是說話者自己表示承認，譯文「承認吧」讀起來像在催促別人承認\", \"fix\": \"<color=#ffffa1>對，我承認。那時候的我有些無聊。</color>\"}, {\"n\": 94, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是他們真正想加害的對象可能是我，譯文顛倒成我是加害他們的人\", \"fix\": \"<color=#ffffa1>或許，他們真正想加害的人是我吧。</color>\"}, {\"n\": 125, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「밖에서」是想在外面玩，譯文把「外面的」拿去修飾黛玉，變成和在外面的黛玉玩\", \"fix\": \"我想在外面和黛玉……還有環……一起玩。\"}, {\"n\": 135, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「우는 것만 보았어」是只看到人們在哭的樣子，譯文寫成只能聽見哭喊聲，看與聽弄錯\", \"fix\": \"不知道……聽說是為了創造新的黑獸……途中我的眼睛一直被蒙著……我只看到了人們在哭的樣子……\"}]",
+ "ttft_ms": 21978,
+ "type": "result",
+ "duration_ms": 28454,
+ "uuid": "7b1b302d-ab7f-49f0-b1be-825564b9c01e",
+ "ttft_stream_ms": 1630,
+ "time_to_request_ms": 35,
+ "first_content_frame_ms": 1630,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

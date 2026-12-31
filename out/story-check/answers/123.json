@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28238,
+ "stop_reason": "end_turn",
+ "session_id": "40aaf4c8-3e1e-45fc-979d-2e923bb7d153",
+ "total_cost_usd": 0.16659200000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21897,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2843,
+  "output_tokens_details": {
+   "thinking_tokens": 2284
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21897
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2843,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21897,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21897,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2843,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21897,
+   "webSearchRequests": 0,
+   "costUSD": 0.16659200000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2284,
+   "cacheCreationEphemeral5mInputTokens": 21897,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 27, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「剛才救了我的、哥哥的朋友」，被救的是惜春自己；譯文寫成「救了我哥哥的朋友」，被救的人變成哥哥（或哥哥的朋友）\", \"fix\": \"所以那個血魔……和之前救了我的那位哥哥的朋友是同一個人？\"}, {\"n\": 32, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「任誰都會懷疑或苦惱的情況」，譯文的「身陷囹圄」是被關進牢獄的意思，原文沒有這個內容\", \"fix\": \"比起確信，或許鴻璐的風格本就如此。即使是在任誰都會懷疑或苦惱的情況下，他也總會以平靜的語氣做出回答，彷彿只是在面對無關緊要的事情一般。\"}, {\"n\": 67, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是這個方法至今仍不為人知、也無人能接觸，譯文的「曾一度不為人知」變成只有過去不為人知、現在已經為人所知\", \"fix\": \"然後便是……既不為人知，也無人能夠觸及的，最後的方法。\"}, {\"n\": 100, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「요란한」是喧鬧、吵鬧的音樂聲，譯文寫成「隱約的」，音量程度相反\", \"fix\": \"……一家俱樂部的門口。喧鬧的音樂聲從門後傳出來。\"}]",
+ "ttft_ms": 23754,
+ "type": "result",
+ "duration_ms": 28277,
+ "uuid": "7eebd161-031d-465e-a305-741292383213",
+ "ttft_stream_ms": 1326,
+ "time_to_request_ms": 39,
+ "first_content_frame_ms": 1326,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20675,
+ "stop_reason": "end_turn",
+ "session_id": "da5c2421-0c4d-4958-af60-c8ff7fd639c4",
+ "total_cost_usd": 0.168382,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23303,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2581,
+  "output_tokens_details": {
+   "thinking_tokens": 2184
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23303
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2581,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23303,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23303,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2581,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23303,
+   "webSearchRequests": 0,
+   "costUSD": 0.168382,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2184,
+   "cacheCreationEphemeral5mInputTokens": 23303,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 9, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「안쓰럽다」是覺得對方可憐、心疼對方（指沒有嘴巴的但丁），譯文「難受」變成鴻璐自己不舒服\", \"fix\": \"我在這種時候都能感受到一絲遺憾與悲傷。該說是心疼嗎……\"}, {\"n\": 49, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是索德這邊為了讓其他團隊移動而打開卡車的門，譯文寫成其他部門自己打開，且「문」只是卡車的門，不是傳送門\", \"fix\": \"然後～今天突然！為了讓其他團隊轉移而打開那輛卡車的門時……\"}, {\"n\": 61, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是記得他各種「瑣碎的」失誤中的幾個，譯文漏掉「사소한（瑣碎）」與「몇（幾個）」，變成清楚他許多失誤\", \"fix\": \"並不是。但我記得幾個他各式各樣的小失誤。\"}]",
+ "ttft_ms": 17798,
+ "type": "result",
+ "duration_ms": 20725,
+ "uuid": "07cbd653-8f6d-4a8e-aa34-539a1dab1714",
+ "ttft_stream_ms": 1209,
+ "time_to_request_ms": 50,
+ "first_content_frame_ms": 1209,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

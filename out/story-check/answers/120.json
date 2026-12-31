@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 23013,
+ "stop_reason": "end_turn",
+ "session_id": "9c8be434-5020-4a1e-8c32-696be1c391b8",
+ "total_cost_usd": 0.149342,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 19475,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2586,
+  "output_tokens_details": {
+   "thinking_tokens": 1989
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 19475
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2586,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 19475,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 19475,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2586,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 19475,
+   "webSearchRequests": 0,
+   "costUSD": 0.149342,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1989,
+   "cacheCreationEphemeral5mInputTokens": 19475,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 16, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「그 덕에」承接上句「我也還有呼吸」，指多虧自己也還活著才能轉動指針，譯文寫成多虧了辛克萊\", \"fix\": \"我也一樣。多虧如此，我才有餘力去轉動時鐘的指針。\"}, {\"n\": 35, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR「살아날 수 있다」是肯定地說其他人能復活，譯文多了「貌似」，變成不確定的推測\", \"fix\": \"只要這個人活著，其他人就能復活。全都用來修復他的身體。\"}, {\"n\": 63, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「지나오고 있는 거라면」是假設正在穿越隧道的途中，譯文「既然要穿過」寫成還沒開始穿越\", \"fix\": \"<如果是正在穿越很長的隧道……>\"}, {\"n\": 64, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說「等待早晨到來就好了吧」，比喻在隧道中等待天亮，譯文多了「再出發」，變成延後到早上才動身\", \"fix\": \"<那只要等待早晨到來不就好了嗎？>\"}, {\"n\": 72, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「조금은 달라진 나의 마음가짐」是指自己稍有改變的心態，譯文寫成「這份微妙的心情」，失去心態有所轉變的意思\", \"fix\": \"關於這次既成功也失敗的作戰，我也有想過和罪人們訴說自己稍有改變的心態……\"}]",
+ "ttft_ms": 19339,
+ "type": "result",
+ "duration_ms": 23050,
+ "uuid": "8360773a-6e3d-45b2-97ce-dcfb46f148be",
+ "ttft_stream_ms": 1542,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1542,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30051,
+ "stop_reason": "end_turn",
+ "session_id": "c70fc8b4-1e46-4823-a9ff-1173f6f6e3ff",
+ "total_cost_usd": 0.179682,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22307,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3395,
+  "output_tokens_details": {
+   "thinking_tokens": 2695
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22307
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3395,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22307,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22307,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3395,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22307,
+   "webSearchRequests": 0,
+   "costUSD": 0.179682,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2695,
+   "cacheCreationEphemeral5mInputTokens": 22307,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 30, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「알음알음 퍼지고」是消息私下口耳相傳、漸漸傳開，「사정」是整體處境；ZH 寫成資金短缺的消息「傳得沸沸揚揚」，程度與內容都不符\", \"fix\": \"確實呢……確實有道理。W公司的處境越來越糟的消息，早已在私下漸漸傳開了。這足以成為一個機會。\"}, {\"n\": 33, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「쉽게 볼 수 있는 일은 아니지」是說這種事並不常見，ZH「談何容易」變成難以做到\", \"fix\": \"但是……要在翼自身崩毀之前將其取代，可不是常見的事。\"}, {\"n\": 48, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「이런」在此是看到眾人閒扯時發出的感嘆（哎呀），ZH 當成指示詞譯為「這樣」\", \"fix\": \"哎呀。\"}, {\"n\": 66, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是確認對方身分「確定是你本人嗎」，ZH 譯成詢問有無不妥\", \"fix\": \"文職琥珀，確定是妳本人嗎？\"}, {\"n\": 67, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「맞아요」是肯定自己就是琥珀，ZH 譯成否定的「沒有」\", \"fix\": \"沒、沒錯……嗚、嗚嗚……\"}, {\"n\": 98, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說腦神經系統被佔領的狀態只持續了極短的時間，ZH 寫成在短時間內就迅速被佔領\", \"fix\": \"值得注意的是，基於從孵化前借由受害者的口發言的內容，推定腦神經系統曾被佔領，儘管時間極為短暫。\"}]",
+ "ttft_ms": 25056,
+ "type": "result",
+ "duration_ms": 30083,
+ "uuid": "7500697e-5d9d-40ad-9191-4936481b5c7a",
+ "ttft_stream_ms": 1464,
+ "time_to_request_ms": 31,
+ "first_content_frame_ms": 1464,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

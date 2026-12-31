@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 15899,
+ "stop_reason": "end_turn",
+ "session_id": "c0b98260-4543-4194-81ad-adafa9509c9c",
+ "total_cost_usd": 0.139987,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20324,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 1906,
+  "output_tokens_details": {
+   "thinking_tokens": 1448
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20324
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1906,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20324,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20324,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 1906,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20324,
+   "webSearchRequests": 0,
+   "costUSD": 0.139987,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1448,
+   "cacheCreationEphemeral5mInputTokens": 20324,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 21, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是更正說法，指出準確來說是「鏡」折射軌道，譯文漏掉「鏡」，改成 KR 此句沒有的「4號線」\", \"fix\": \"是的。準確來說是鏡折射軌道。\"}, {\"n\": 83, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是依過往的折射軌道推測這次不會遇上贏不了的對手，譯文寫成過去從未面對過這種對手，把對未來的推測變成對過去的陳述\", \"fix\": \"回首至今為止的折射軌道，我認為此次不會遇上不可戰勝的對手。只不過，過程頗為坎坷。\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「유난히」是說這次格外不尋常，譯文用「亦」變成和以往一樣不尋常，程度與比較關係不符\", \"fix\": \"此次折射軌道……格外非同尋常。\"}, {\"n\": 128, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「욱하다」是一時衝動發火，譯文寫成經常罵人\", \"fix\": \"我沒受過教育，性格也不好，還經常衝動發火。\"}]",
+ "ttft_ms": 12490,
+ "type": "result",
+ "duration_ms": 15942,
+ "uuid": "57089661-5f40-43bd-aa8d-09899b5068f7",
+ "ttft_stream_ms": 1355,
+ "time_to_request_ms": 43,
+ "first_content_frame_ms": 1355,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

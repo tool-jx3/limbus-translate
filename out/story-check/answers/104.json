@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25026,
+ "stop_reason": "end_turn",
+ "session_id": "4e9778ad-acf5-4285-8a60-75bb64314d36",
+ "total_cost_usd": 0.155467,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21060,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2496,
+  "output_tokens_details": {
+   "thinking_tokens": 2077
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21060
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2496,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21060,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21060,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2496,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21060,
+   "webSearchRequests": 0,
+   "costUSD": 0.155467,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2077,
+   "cacheCreationEphemeral5mInputTokens": 21060,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 3, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是我方可以把同樣的手法用在之後抵達的中指父輩身上，譯文寫成中指父輩也能利用這個手法，施與受顛倒\", \"fix\": \"……既然是單獨一人難以解決的異想體，看來對之後抵達的中指父輩應該也能使出同個手法吧。\"}, {\"n\": 41, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「샌님」指只會讀書、文弱古板的書呆子，譯文的「紈褲子弟」是指遊手好閒的富家子弟\", \"fix\": \"幸好她們不是光會耍嘴皮子的書呆子。尤其是剛開始洋溢電氣的屍體列隊……還真是刺激啊。\"}, {\"n\": 45, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是已經有人去找庫存了，要對方親自確認看看，譯文寫成正要去看庫存、順便再確認一次，把已發生的事寫成未發生，也多出「再次」的意思\", \"fix\": \"正好已經有人去找庫存了……你就確認看看如何。\"}]",
+ "ttft_ms": 22513,
+ "type": "result",
+ "duration_ms": 25072,
+ "uuid": "4c765de3-3e2d-45c5-96dd-6a149177c22d",
+ "ttft_stream_ms": 1555,
+ "time_to_request_ms": 46,
+ "first_content_frame_ms": 1555,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

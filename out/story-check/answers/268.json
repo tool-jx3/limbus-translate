@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 45257,
+ "stop_reason": "end_turn",
+ "session_id": "63263280-a07c-46cf-91c4-e7f3fc46d9e3",
+ "total_cost_usd": 0.208382,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22943,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4671,
+  "output_tokens_details": {
+   "thinking_tokens": 3039
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22943
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4671,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22943,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22943,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4671,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22943,
+   "webSearchRequests": 0,
+   "costUSD": 0.208382,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3039,
+   "cacheCreationEphemeral5mInputTokens": 22943,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 17, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是孩子把變形的手臂往各個方向彎曲試試、陷入沉思，譯文寫成看著手臂東倒西歪的模樣，還多出原文沒有的「呢喃」\", \"fix\": \"孩子用那沒有感情的雙瞳注視著自己的手臂，將變形的手臂往各個方向彎來彎去，陷入了沉思。\"}, {\"n\": 22, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是其他黑獸為了使用丸而走進來，譯文寫成他們正在「直接使用丸」\", \"fix\": \"還在調查手臂的孩子看著其他隨即進來準備使用丸的黑獸們，露出了訝異的表情。\"}, {\"n\": 24, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是看起來即將成為巳的人，並未提到意願，譯文寫成「想要成為巳的志願者」\", \"fix\": \"再加上同時來了許多看似即將成為巳的人的緣故吧……\"}, {\"n\": 25, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是用醃漬入醬來比喻把新人浸入丸液受術的時候到了，譯文寫成「收買新人」\", \"fix\": \"什麼啊。已經到了要把新人們下缸醃漬的時候了嗎？\"}, {\"n\": 32, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是叫蛇去打單純的泥沼戰，蛇的命當然保不住，譯文寫成讓蛇上場對救命幫助不大、只會變成泥沼戰\", \"fix\": \"呼……讓蛇去打單純的泥沼戰，性命哪可能保得住啊。\"}, {\"n\": 38, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是獲賜丸的「好日子」，譯文寫成「罕見日子」，且與前文才剛派發過丸的情況不合\", \"fix\": \"賞賜給我們丸的這種好日子，為什麼要擺出那副表情呢？\"}, {\"n\": 45, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是提醒對方一開始會不適應所以要小心，以後姑且不論，初次受術後手臂纏住會很麻煩；譯文寫成對方已經留心注意了、之後才要特別注意，時間點顛倒\", \"fix\": \"啊。不過一開始應該會無法好好適應，所以要小心。以後姑且不論，剛受完第一次手術手臂就纏在一起的話可是件慘事啊。\"}, {\"n\": 58, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是眼眶含淚、快要哭出來的樣子，譯文寫成「嚎啕大哭」，程度不符\", \"fix\": \"泫然欲泣的幼小候選人以及在其面前猶豫著的蛇。\"}, {\"n\": 60, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是手臂悄悄占據候選人身後的位置，譯文寫成攀附到候選人的背脊上\", \"fix\": \"手臂如蛇般爬行於地板上緩慢前進，隨即悄聲占據了候選人的身後。\"}, {\"n\": 61, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是用過去式回想當時是不是往下揮的，譯文寫成接下來只要往下揮就行\", \"fix\": \"這個角度的話……是往下揮的來著？\"}, {\"n\": 87, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說所在的地方相當昏暗，所以沒有再遇襲，譯文寫成因為「天色已暗」，把地點的特徵誤作時間\", \"fix\": \"正如他所說的，因為這裡是相當昏暗的地方，所以再也沒人襲擊了。\"}, {\"n\": 121, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是維吉里烏斯剛才叫人說明的那件事是什麼，譯文寫成要維吉里烏斯來說明，施受顛倒\", \"fix\": \"<說起來，剛剛維吉里烏斯要你說明的是什麼事？雖然說了是要幫工作上的忙……>\"}, {\"n\": 145, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是對希斯克利夫的待遇一落千丈只感到無比惋惜，譯文寫成「有些可憐，但也沒辦法」，變成無奈接受\", \"fix\": \"……希斯克利夫的待遇降到了底層，實在令人惋惜不已。\"}]",
+ "ttft_ms": 31681,
+ "type": "result",
+ "duration_ms": 45304,
+ "uuid": "092d41c5-b62b-420d-88ad-50ac0addddd2",
+ "ttft_stream_ms": 1342,
+ "time_to_request_ms": 47,
+ "first_content_frame_ms": 1342,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30448,
+ "stop_reason": "end_turn",
+ "session_id": "38314855-43fb-4e6a-9197-414962e2f3c6",
+ "total_cost_usd": 0.17508200000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20635,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3583,
+  "output_tokens_details": {
+   "thinking_tokens": 2549
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20635
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3583,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20635,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20635,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3583,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20635,
+   "webSearchRequests": 0,
+   "costUSD": 0.17508200000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2549,
+   "cacheCreationEphemeral5mInputTokens": 20635,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 15, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是只能呼吸船長允許的那麼一點量，譯文寫成只被允許做呼吸這件事，限制的對象變了\", \"fix\": \"我們全身都被握在掌心，只能呼吸她所允許的那點空氣。\"}, {\"n\": 44, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「불안해 하시잖아」是老大此刻正感到不安，譯文寫成最近感覺不大好，像是身體不適，還多了「最近」\", \"fix\": \"老大他……他正感到不安呢。現在得靠你來給他打氣了，明白了嗎，新來的？\"}, {\"n\": 61, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 是血如噴泉般湧出（피분수），譯文寫成只飆出一小股血，程度相反\", \"fix\": \"剛剛提到「皮納塔」的孩子頭上噴出了血泉。\"}, {\"n\": 103, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說眼前這東西原本就是多多魯科長（指其屍骸），譯文寫成這些是多多魯科長留下來的東西\", \"fix\": \"諾姆！！！這不就是原本的多多魯科長嗎諾姆？\"}, {\"n\": 116, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是反問，意思是「哪有什麼好神奇的」，用來否定但丁的話，譯文變成詢問是哪一種奇蹟\", \"fix\": \"哪有什麼奇蹟啊。請振作起來。\"}, {\"n\": 129, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是薛家或史家之中會帶來最有實力的人，譯文漏掉史家，只剩薛家\", \"fix\": \"恐怕薛家或史家會派出他們最厲害的人出來吧。\"}, {\"n\": 132, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是考前鼓勵惜春「妳一定能做好」，事情尚未發生，譯文寫成稱讚她已經做得很好\", \"fix\": \"妳一定能做好的哦，惜春。\"}, {\"n\": 137, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「가마」是惜春乘坐的轎子，譯文寫成現代的轎車\", \"fix\": \"……我們送走轎子後，回到教室後。\"}, {\"n\": 142, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是與事實相反的假設「要是惜春和寶玉都只在自己的位置上靜靜笑著的話」，並接到下一句，譯文寫成兩人正在這麼做的陳述\", \"fix\": \"我總覺得很難受，所以就順道過來了。如果不管是惜春，還是寶玉……都只是站在自己該站的地方，靜靜地笑著的話……\"}]",
+ "ttft_ms": 23066,
+ "type": "result",
+ "duration_ms": 30494,
+ "uuid": "80986add-e9df-4f92-91ae-b1017ff713e8",
+ "ttft_stream_ms": 1284,
+ "time_to_request_ms": 46,
+ "first_content_frame_ms": 1284,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

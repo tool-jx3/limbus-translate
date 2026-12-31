@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27611,
+ "stop_reason": "end_turn",
+ "session_id": "67327a18-0172-4b00-bcf5-41367713ff53",
+ "total_cost_usd": 0.180272,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22545,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3365,
+  "output_tokens_details": {
+   "thinking_tokens": 2628
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22545
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3365,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22545,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22545,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3365,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22545,
+   "webSearchRequests": 0,
+   "costUSD": 0.180272,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2628,
+   "cacheCreationEphemeral5mInputTokens": 22545,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 13, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是海嗣受到兩人夾攻而「被逼退」（밀려난）的瞬間，譯文只說被夾擊，漏掉了被擊退的結果\", \"fix\": \"巨大的海嗣被斯卡蒂與騎士兩人夾擊而退開的瞬間。\"}, {\"n\": 19, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是咆哮聲響徹的激烈戰場，沒有漩渦，譯文把日文「咆哮渦巻く」誤解成實際的漩渦，也漏掉「激烈」\", \"fix\": \"咆哮聲響徹的激烈戰場上。\"}, {\"n\": 48, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說生命的價值沒有所謂「唯一」，譯文多出「這些都不是」，變成在否定某些特定的答案\", \"fix\": \"生命的價值沒有唯一的答案。\"}, {\"n\": 87, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說據她所知村長金盆洗手已經很久了，譯文漏掉「很久」這個時間資訊\", \"fix\": \"這個……據我所知，他已經金盆洗手很久了。\"}, {\"n\": 111, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「乘船逃走或許還比較好」的推測，譯文寫成「才是上策」的斷定\", \"fix\": \"在伊比利亞反抗審判官是……是不行的。乘船逃走或許還比較好。\"}, {\"n\": 149, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「그쪽의 처우」是指對方（阿米婭等人）會受到的處置，譯文把 그쪽 當成「那邊」、처우 當成「情況」，看不出是在說如何處置她們\", \"fix\": \"羅德島相關事件由大審判官負責。你們會受到什麼處置，取決於那個話很多的醫生怎麼交涉，請妳靜候。\"}]",
+ "ttft_ms": 22472,
+ "type": "result",
+ "duration_ms": 27651,
+ "uuid": "5af342ee-8ce7-4978-91e1-1037c7aae51f",
+ "ttft_stream_ms": 1690,
+ "time_to_request_ms": 38,
+ "first_content_frame_ms": 1690,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

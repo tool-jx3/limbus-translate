@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26005,
+ "stop_reason": "end_turn",
+ "session_id": "8787219f-0a3e-44f3-a217-4c6759d71f8c",
+ "total_cost_usd": 0.16348200000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22191,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2614,
+  "output_tokens_details": {
+   "thinking_tokens": 2119
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22191
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2614,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22191,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22191,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2614,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22191,
+   "webSearchRequests": 0,
+   "costUSD": 0.16348200000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2119,
+   "cacheCreationEphemeral5mInputTokens": 22191,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 43, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「不畏懼」是在說明何謂以自己的方式行事，指唐吉訶德自己不會害怕；譯文「無需恐懼」變成叫駑騂難得不必害怕\", \"fix\": \"「吾要以自身的方式行事，駑騂難得啊。也就是無所畏懼。」\"}, {\"n\": 54, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「운이 띄워졌어」是指最終作品起了頭、開了端，後文也說尚未完成；譯文寫成已到展示的時候\", \"fix\": \"所有手指殷殷期盼的蜘蛛巢的最終作品，終於揭開序幕了。\"}, {\"n\": 75, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是「握著無我」，無我是對方手中所持的刀；譯文寫成身處無我的精神境界\", \"fix\": \"……與手握無我並抵達修羅之道的人交手，此機會世間罕有。\"}, {\"n\": 103, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說只會由激情匯聚成洪流，絕不會反過來由洪流產生激情；譯文「無法逆轉」變成洪流形成後不可挽回\", \"fix\": \"而正是那股激情，最終成就了洪流。絕不會是反過來的。\"}]",
+ "ttft_ms": 22128,
+ "type": "result",
+ "duration_ms": 26054,
+ "uuid": "18b0e044-4fc4-4fd0-82cc-c84de9039693",
+ "ttft_stream_ms": 1435,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 1435,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

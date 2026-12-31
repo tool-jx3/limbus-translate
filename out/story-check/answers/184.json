@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26797,
+ "stop_reason": "end_turn",
+ "session_id": "4248e8b5-8fd8-4964-b9ea-7473b0f0b8e2",
+ "total_cost_usd": 0.176977,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22274,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3268,
+  "output_tokens_details": {
+   "thinking_tokens": 2629
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22274
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3268,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22274,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22274,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3268,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22274,
+   "webSearchRequests": 0,
+   "costUSD": 0.176977,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2629,
+   "cacheCreationEphemeral5mInputTokens": 22274,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 13, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR「유일하게 살아남아」指唯一活下來的人，譯文只寫倖存下來，漏掉「唯一」\", \"fix\": \"唯一倖存下來，並且能夠將其過程說明清楚的人……或許是那樣的存在吧。\"}, {\"n\": 103, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是推測眼前所見的現象並非採用倒轉時間的方式，譯文寫成時間本身自然無法回溯，把對該現象原理的推測變成了普遍論斷，也與前一句矛盾\", \"fix\": \"但我錯了。我親眼目睹了時間以自己不曾知曉的形式回溯。當然，據我的推測，那並不是真正讓時間倒流的方式，但仍然留有一絲可能。\"}, {\"n\": 141, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「들뜬 목소리」是興奮雀躍的語氣，譯文寫成「高聲」，變成音量大，漏掉情緒高昂的意思\", \"fix\": \"自從回到巴士以來，羅佳就一直用雀躍的聲音向其他罪人們搭話。\"}, {\"n\": 147, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「그렇게나 좋나」是問對方有那麼高興嗎，譯文誤解成詢問這樣是否可以\", \"fix\": \"有那麼開心嗎……明明妳整個都糊掉了。\"}, {\"n\": 148, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「기분 좋다잖아」是說小不點很開心，譯文誤寫成她說沒問題\", \"fix\": \"真是的，你這人啊～我們小不點不都說她很開心了嘛～\"}]",
+ "ttft_ms": 22373,
+ "type": "result",
+ "duration_ms": 26832,
+ "uuid": "f7f847d8-4d86-45b0-88b4-ef38ad794f73",
+ "ttft_stream_ms": 1321,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1322,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

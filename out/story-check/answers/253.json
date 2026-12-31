@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 39397,
+ "stop_reason": "end_turn",
+ "session_id": "a44bc30a-46c4-4a42-b987-ea7f19a36ffd",
+ "total_cost_usd": 0.19558199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23335,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3933,
+  "output_tokens_details": {
+   "thinking_tokens": 2860
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23335
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3933,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23335,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23335,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3933,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23335,
+   "webSearchRequests": 0,
+   "costUSD": 0.19558199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2860,
+   "cacheCreationEphemeral5mInputTokens": 23335,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 9, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說「我們」似乎來到了離原本所在處很遠的地方，譯文寫成「他們」來自更遠的地方，主詞弄錯\", \"fix\": \"<我第一次見到穿這種衣服的人。看來我們來到了離原本所在之處很遠的地方。>\"}, {\"n\": 12, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說又不能替他們轉動時鐘（但丁的時鐘對他們無效），譯文寫成即使倒轉時鐘也救不回來\", \"fix\": \"才管不了那麼多……那些傢伙過不了多久就會斷氣。又不能替他們倒轉時鐘……還是快點回去吧。\"}, {\"n\": 53, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是條件句「若不閉上眼睛」，接下句「就無從擺脫」，意指唯有閉眼才能解脫；譯文寫成閉上了眼，連下句變成閉眼也無法解脫，條件顛倒\", \"fix\": \"<i><color=#5bffde>若非閉眼辭塵世，</i></color>\"}, {\"n\": 66, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「미아보호소」是收容迷路者的保護所，侍從每月來一次救出迷路的人；譯文寫成防止迷路的設施，也漏了救援的意思\", \"fix\": \"啊，這點請不必擔心～收容迷路者的保護設施可是到處都是呢。侍從的各位也會每月巡邏一次，把迷路的人救出來。當然，如果到那時候還活著的話～\"}, {\"n\": 72, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 的「거진 10년 전」是將近十年前，譯文寫成超過十年的「十幾年前」\", \"fix\": \"在同一張餐桌上吃飯也已經是將近十年前的事了。\"}, {\"n\": 76, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說寶玉成了能獨當一面的男子漢，譯文寫成已完成使命，與後文擔心他無法完成使命相矛盾\", \"fix\": \"能成為獨當一面的男子漢並平安地回來，光是這樣我就別無所求了……\"}, {\"n\": 110, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「미리 유감」是預先表達遺憾，譯文寫成「感慨萬分」，意思不同，也漏了「預先」\", \"fix\": \"容我先向各位表達遺憾。如果可以的話，我也不想與各位兵戎相向……\"}, {\"n\": 138, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說參加一事「已經是定下來的事」，迴避了是否為自己的選擇；譯文寫成「我已經決定參加」，變成鴻璐自己做的決定\", \"fix\": \"嗯……我參加家主爭奪應該是已經定下來的事了，但如果妳還是很在意的話……\"}]",
+ "ttft_ms": 30650,
+ "type": "result",
+ "duration_ms": 39432,
+ "uuid": "a23310e1-ce38-4999-a649-6f13b7676245",
+ "ttft_stream_ms": 1362,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1362,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

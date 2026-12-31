@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21905,
+ "stop_reason": "end_turn",
+ "session_id": "62d66aaa-359c-48d2-92f8-91ef9dede6d5",
+ "total_cost_usd": 0.146962,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 19127,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2554,
+  "output_tokens_details": {
+   "thinking_tokens": 2194
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 19127
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2554,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 19127,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 19127,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2554,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 19127,
+   "webSearchRequests": 0,
+   "costUSD": 0.146962,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2194,
+   "cacheCreationEphemeral5mInputTokens": 19127,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 64, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「펴볼 수 있도록」是隨時能在枕邊翻開來看（暗指日記本），譯文寫成從枕邊將它們「尋回」\", \"fix\": \"為了隨時可以在我的枕邊翻開來看。\"}, {\"n\": 105, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「분명 내 기억으로는…」是「在我的記憶中，確實……」，話沒說完，正要說出自己記得的地下室情況；譯文寫成日記內容和自己的記憶一致\", \"fix\": \"奈莉……在我的記憶中，確實……\"}, {\"n\": 140, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 說平和的是園區的廣播，與收尾人冰冷的語氣形成對比；譯文寫成收尾人自己說的話內容平和\", \"fix\": \"與平和的園內廣播截然不同，收尾人的語氣冷得可怕。\"}]",
+ "ttft_ms": 19157,
+ "type": "result",
+ "duration_ms": 21942,
+ "uuid": "e4230f1e-0b9a-41d1-9dcb-7cfd2f759ea3",
+ "ttft_stream_ms": 1304,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1304,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

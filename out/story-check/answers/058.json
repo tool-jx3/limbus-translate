@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25614,
+ "stop_reason": "end_turn",
+ "session_id": "53d683b6-6d0a-4a70-a63f-a5afa6dc4b41",
+ "total_cost_usd": 0.174937,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23142,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2949,
+  "output_tokens_details": {
+   "thinking_tokens": 2164
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23142
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2949,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23142,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23142,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2949,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23142,
+   "webSearchRequests": 0,
+   "costUSD": 0.174937,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2164,
+   "cacheCreationEphemeral5mInputTokens": 23142,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 7, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「저당이 잡히다」是說自己不能被那種紙片抵押、束縛住，譯文寫成那張紙當不了憑據\", \"fix\": \"我可不能被那種破紙給束縛住。\"}, {\"n\": 16, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「무색하게」是指良秀的威嚇毫無作用、形同虛設，譯文寫成威嚇本身漸漸褪去\", \"fix\": \"良秀帶有殺氣的威嚇也只是徒勞……\"}, {\"n\": 61, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「벗삼으려 하오」是打算把他們當作朋友的意願，譯文寫成早已認定的既成事實\", \"fix\": \"<color=#d4e1e8>不論他們想法如何……我都打算將他們視為友人。</color>\"}, {\"n\": 83, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「여기서 문제야」是要出題提問，下一句就是題目，譯文寫成毛病出在這裡\", \"fix\": \"好，那麼現在問你一個問題。\"}, {\"n\": 123, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說格里高爾擺出和善的表情試著向新乘客搭話，沒有「想讓她放鬆下來」這個目的，是譯文自行增加的\", \"fix\": \"格里高爾盡己所能地擺出一副友善的表情，似乎想和新乘客搭話。\"}, {\"n\": 146, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「심통이 난」是鬧脾氣、不高興的意思，譯文誤作「悲痛」\", \"fix\": \"是那孩子的下屬嗎？那人懷裡正抱著一捆紙，用略帶不滿的聲音呼喚著她。\"}, {\"n\": 148, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「결재」是主管簽核、批准，譯文誤看成「결제」而寫成付款文件\", \"fix\": \"這、這是拖欠了五天的待簽核文件。請您快讀一……\"}]",
+ "ttft_ms": 20331,
+ "type": "result",
+ "duration_ms": 25651,
+ "uuid": "f3957cae-7189-43be-93b4-7c9d20ddbbd6",
+ "ttft_stream_ms": 1453,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1453,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

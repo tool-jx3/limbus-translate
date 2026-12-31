@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 44447,
+ "stop_reason": "end_turn",
+ "session_id": "f6bdd961-c3d9-43c9-8acd-f7375d57bd00",
+ "total_cost_usd": 0.21051699999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22746,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4827,
+  "output_tokens_details": {
+   "thinking_tokens": 3437
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22746
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4827,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22746,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22746,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4827,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22746,
+   "webSearchRequests": 0,
+   "costUSD": 0.21051699999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3437,
+   "cacheCreationEphemeral5mInputTokens": 22746,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 27, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「과거에 들었다」是以前就聽說合約已經雙方確認，譯文寫成「剛剛聽到」，時間不符\", \"fix\": \"我先前就已聽說，這份合約是你們互相確認過「沒有問題」的。我的公證只是確保這份合約正常生效。\"}, {\"n\": 37, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「-는 법이지」是表示理所當然、必定如此的句型，譯文把「법」誤解為「法律」\", \"fix\": \"協會認可並下令公證的合約的執行，是必定會遵守到底的。\"}, {\"n\": 38, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是簽約室原本應只因一個人的聲音而吵鬧，譯文寫成「十分安靜」，意思相反，也漏了「우당탕거리는 소리」（乒乓碰撞聲）\", \"fix\": \"本應只因一人的聲音而吵鬧的簽約室內，瞬間充斥著乒乒乓乓的碰撞聲與切割某物的聲音。\"}, {\"n\": 58, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「맺는다면」是「如果與我簽訂契約」的假設，此時尚未簽訂，譯文寫成「既然你與我簽訂了契約」，變成已發生的事實\", \"fix\": \"「但。如果你與我簽訂契約……」\"}, {\"n\": 60, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是阻擋在前的無數事物的「頭」被貫穿，譯文漏掉「머리」，只說一切被貫穿\", \"fix\": \"阻攔在孩子面前的無數事物，頭顱被盡數貫穿。\"}, {\"n\": 80, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「돌아간 후」是最後的子彈終於與孩子一同回家「之後」，譯文寫成「如果」的假設條件\", \"fix\": \"那貫穿一切阻礙的最後一枚子彈，終於與孩子一同歸家之後……\"}, {\"n\": 83, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「누구든 속일 수 있다」是無論是誰都能欺騙，譯文寫成打算要欺騙所有人，把可能弄成意圖，範圍也變了\", \"fix\": \"「只為改變那彈道，無論是誰你都能欺騙嗎。」\"}, {\"n\": 88, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「그렇게 끝날 거야」是契約將來會以那種方式結束，譯文「就此終止」寫成契約現在就結束了\", \"fix\": \"答案無從知曉，但契約將會那樣結束。\"}, {\"n\": 90, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是要求有人出面替雙方介紹，譯文寫成要有人先自我介紹，與下一句「沒有人會替我介紹」接不上\", \"fix\": \"都打算閉嘴到什麼時候！總該有個人來幫忙介紹一下吧！\"}, {\"n\": 131, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「패다」是痛揍、毆打，譯文寫成「宰掉」（殺死），程度不符\", \"fix\": \"再這麼下去我就真的要痛揍其中一個人了，不能趕快完事回巴士去嗎？\"}, {\"n\": 143, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「의도에 맞게」是順著他們的意圖，心想「大概就是這樣吧」便可，譯文把「맞게」誤解為「正確」，寫成認為他們的意圖是正確的\", \"fix\": \"這時候只需要順著他們的意圖，想著「大概就是這麼回事吧」，就行了。\"}]",
+ "ttft_ms": 34161,
+ "type": "result",
+ "duration_ms": 44495,
+ "uuid": "6a271385-ef43-4688-8c3a-db795858e095",
+ "ttft_stream_ms": 2471,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 2471,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

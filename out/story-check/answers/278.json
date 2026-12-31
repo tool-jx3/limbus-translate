@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 33122,
+ "stop_reason": "end_turn",
+ "session_id": "e8ce6345-07ea-4882-9a70-0bfc1cf03b15",
+ "total_cost_usd": 0.18489699999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20758,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4043,
+  "output_tokens_details": {
+   "thinking_tokens": 2592
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20758
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4043,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20758,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20758,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4043,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20758,
+   "webSearchRequests": 0,
+   "costUSD": 0.18489699999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2592,
+   "cacheCreationEphemeral5mInputTokens": 20758,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 15, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「억울한 표정」是無故挨打而委屈、不服氣的表情，譯文寫成「後悔」，意思不同\", \"fix\": \"毫無防備之下被拍了背的孩子在驚訝之下轉過頭，露出了委屈的表情。\"}, {\"n\": 28, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「섭섭함」是因自己的波魯德尼察沒這麼親切而感到委屈、失落，譯文寫成「寂寞」，情緒不符\", \"fix\": \"或許是因為波魯德尼察那聽起來有些親切的話語，他感到了一絲失落。\"}, {\"n\": 29, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是走路時、吃飯時都一直在抱怨，且波魯德尼察退還的是包；譯文變成邊走邊吃飯，又漏掉退還的對象「包」\", \"fix\": \"孩子不論是走在路上，還是在吃飯的時候……都不停地向收尾人同事吐露對那隻沒聽他的話就自行退還了包的波魯德尼察的不滿。\"}, {\"n\": 37, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「낭패감」是事情失敗、陷入困境的挫敗與狼狽，譯文寫成「困惑」，變成不解的意思\", \"fix\": \"索德的眸中，染上了深深的挫敗感。\"}, {\"n\": 57, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「적어도 목표는 명확하군요」是「至少目標很明確」，譯文寫成目標「稍微」明確了，程度與意思不符\", \"fix\": \"至少目標是明確的。我認為處理追過來的襲擊者並救出卡戎即可，經理。雖然說目前敵人的目的仍不明朗……\"}, {\"n\": 88, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「듣게 될 줄이야」是「沒想到竟會聽到」的感嘆，譯文寫成「這還是第一次」，KR 沒有第一次的意思\", \"fix\": \"沒想到竟然會在連嚮導都不在的情況下……得知本該提供作戰指引的公司本部遇襲的消息。\"}, {\"n\": 98, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「그토록 고대하던」是「如此殷切期盼」，表示程度，譯文寫成「從那時開始」，變成時間起點\", \"fix\": \"那般引頸期盼的時刻，現在終於自己送上門了。\"}, {\"n\": 117, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是我們先對付完追兵再進入後門，時間正好；譯文把「進去」的主詞寫成追兵，變成等他們進來再趁機收拾\", \"fix\": \"呼。先對付完馬上就會追著你過來的傢伙再進去的話，時間正好。\"}, {\"n\": 122, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「如果借助翼的力量來解決，日後就得付出龐大代價」的假設，譯文寫成因牽扯到公司本部而「需要」借助翼的力量，條件變成了必要\", \"fix\": \"確實可行。不過既然牽扯到公司本部，就算與其交情不淺，要是借助翼的力量來解決……之後要付出的代價恐怕難以想像。\"}, {\"n\": 124, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 的目的地是「본사 연구소」（公司本部研究所），譯文漏掉「研究所」，只寫公司本部\", \"fix\": \"<……等索德一打開傳送門，就前往公司本部研究所。>\"}, {\"n\": 133, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「살짝 금 간 것 같지 않아」是天花板好像已經出現一點裂痕，譯文寫成「快裂開了」，把已發生變成未發生\", \"fix\": \"安、安全嗎？不覺得天花板剛才好像有點裂開了嗎！？\"}]",
+ "ttft_ms": 23346,
+ "type": "result",
+ "duration_ms": 33155,
+ "uuid": "466cf98b-ac88-4174-a990-4bea3e0edaac",
+ "ttft_stream_ms": 1633,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1634,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

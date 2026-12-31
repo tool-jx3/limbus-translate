@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20954,
+ "stop_reason": "end_turn",
+ "session_id": "cd0c831e-5a09-489e-b719-dcc0585aefe6",
+ "total_cost_usd": 0.16273700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22014,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2621,
+  "output_tokens_details": {
+   "thinking_tokens": 2199
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22014
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2621,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22014,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22014,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2621,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22014,
+   "webSearchRequests": 0,
+   "costUSD": 0.16273700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2199,
+   "cacheCreationEphemeral5mInputTokens": 22014,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 10, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說這家公司像是新成立、卻又似乎不是，來歷不明；譯文只說「甚至可能剛剛建立」，漏掉「又不像新公司」與「來歷不明」的意思\", \"fix\": \"這是因為，「邊獄公司」是一家名不見經傳，看似剛剛建立……卻又不太像是如此的來歷不明的公司。\"}, {\"n\": 13, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 說以實瑪利像是在問對方是否直接向他們發出委託，譯文只寫「對此進行了確認」，漏掉確認的內容，與上一句「你說的委託是……」連讀會誤以為她在問委託內容\", \"fix\": \"以實瑪利像是在確認對方是否直接向他們發出了委託般地問道，她的表情看起來相當滿足。\"}, {\"n\": 77, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「이제 어떡하죠?」是問接下來該怎麼辦，譯文寫成詢問現在是什麼狀況\", \"fix\": \"現……現在該怎麼辦？\"}]",
+ "ttft_ms": 18112,
+ "type": "result",
+ "duration_ms": 20992,
+ "uuid": "ef6283b0-c4c1-4028-815d-43e2ddb1e619",
+ "ttft_stream_ms": 1332,
+ "time_to_request_ms": 38,
+ "first_content_frame_ms": 1332,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

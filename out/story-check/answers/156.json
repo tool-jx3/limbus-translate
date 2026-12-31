@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21512,
+ "stop_reason": "end_turn",
+ "session_id": "075816e8-3fcc-42db-89a1-6a761783b1f2",
+ "total_cost_usd": 0.15795199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22389,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2288,
+  "output_tokens_details": {
+   "thinking_tokens": 2029
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22389
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2288,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22389,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22389,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2288,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22389,
+   "webSearchRequests": 0,
+   "costUSD": 0.15795199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2029,
+   "cacheCreationEphemeral5mInputTokens": 22389,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 58, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「같은 별 풍경」是指眾人看見同一片星空景象，下一句也接著描寫星辰環繞，譯文卻寫成同一顆星球上的風景\", \"fix\": \"當我撥動時針，我們便會一齊望見同一片星空的風景。\"}, {\"n\": 140, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「동생인 크로머」是說死去的克羅默是海因里希的妹妹，譯文「底下的克羅默」會讓人以為是部下\", \"fix\": \"連妹妹克羅默逝去時都無動於衷的她，竟然會有所行動……看來那時刻不遠了呢。\"}]",
+ "ttft_ms": 20049,
+ "type": "result",
+ "duration_ms": 21550,
+ "uuid": "e2dde54a-7da6-4387-8016-755ca881a64d",
+ "ttft_stream_ms": 1100,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1100,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

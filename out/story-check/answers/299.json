@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21701,
+ "stop_reason": "end_turn",
+ "session_id": "ec76cc39-2da9-4e51-827d-244cecb11efc",
+ "total_cost_usd": 0.147512,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20425,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2257,
+  "output_tokens_details": {
+   "thinking_tokens": 1787
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20425
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2257,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20425,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20425,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2257,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20425,
+   "webSearchRequests": 0,
+   "costUSD": 0.147512,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1787,
+   "cacheCreationEphemeral5mInputTokens": 20425,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 29, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「체액」是泛指鯨魚體內的體液，且此處並非胃部，譯文寫成「胃液」\", \"fix\": \"此外，進行體內的調查需要在那體液上方移動。船隻在那時也是必要的。\"}, {\"n\": 39, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「개소리」是指對方的提案如預料般全是鬼話、胡說八道，譯文寫成「無趣」，變成在說提案乏味\", \"fix\": \"哈，這提案……還真是不出所料的鬼話啊。\"}, {\"n\": 87, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「내려앉는다」是聖歌隨著火焰一同飄落、籠罩下來，且下一句歌聲仍在繼續，譯文寫成歌聲「平息了」\", \"fix\": \"從各個只剩空殼的頭顱中響起的聖歌，隨著火焰一同飄落而下。\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「한참 동안」是盯著看了許久，譯文寫成只看了「一會兒」\", \"fix\": \"辛克萊盯著那顆掛著鄰居的聖誕樹看了許久，轉頭看向我。\"}]",
+ "ttft_ms": 18455,
+ "type": "result",
+ "duration_ms": 21749,
+ "uuid": "d3f44b66-d8f8-4714-b551-6830f210d443",
+ "ttft_stream_ms": 1667,
+ "time_to_request_ms": 47,
+ "first_content_frame_ms": 1667,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

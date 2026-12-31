@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25648,
+ "stop_reason": "end_turn",
+ "session_id": "4dace37e-057e-4adb-a497-dd37f7f02540",
+ "total_cost_usd": 0.17982700000000001,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23368,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3137,
+  "output_tokens_details": {
+   "thinking_tokens": 2420
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23368
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3137,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23368,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23368,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3137,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23368,
+   "webSearchRequests": 0,
+   "costUSD": 0.17982700000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2420,
+   "cacheCreationEphemeral5mInputTokens": 23368,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 33, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是對方可能先被嚇到而下令把人處理掉，譯文寫成嚇得無法執行命令\", \"fix\": \"也有對方先嚇破膽，下令處理掉他們的可能性存在。然而作為審查家主的一員，膽量應該不至於如此。\"}, {\"n\": 51, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是窗戶的背景可以換成別的背景，譯文寫成和其他扇窗戶交換\", \"fix\": \"<嗯……這扇窗戶的背景～好像也可以換成別的耶？！>\"}, {\"n\": 65, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 先說「我可沒有」，否認自己有收集花瓣，譯文寫成「什麼東西？」，漏掉否認，使下一句鴻璐的回應失去依據\", \"fix\": \"……我可沒有啊？為什麼要收集那玩意兒？\"}, {\"n\": 78, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說即使頭髮不變白，春天仍會過去，譯文寫成有方法知曉春日已過，多出「有方法知曉」，也失去對「永駐青春」的反駁\", \"fix\": \"因為即使不長白髮，春日依然會逝去。\"}, {\"n\": 83, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是表明意願的「不會丟掉」，譯文寫成沒有能力的「無法捨離」\", \"fix\": \"這些都是回憶。下雨時日的回憶。所以我不會丟掉的。\"}, {\"n\": 120, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的 달리다 是奔跑，指希斯克利夫若在那裡應該會自由地奔跑，譯文寫成逛逛\", \"fix\": \"呼呼，如果是希斯克利夫先生，肯定會自由自在地奔跑吧。但還是小心為上比較好哦。\"}]",
+ "ttft_ms": 20264,
+ "type": "result",
+ "duration_ms": 25681,
+ "uuid": "a1819c7c-f982-4429-a8e8-4bf0c5ae122c",
+ "ttft_stream_ms": 1237,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1237,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

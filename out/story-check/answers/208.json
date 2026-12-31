@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21850,
+ "stop_reason": "end_turn",
+ "session_id": "2dee4425-1c6b-45a6-99ab-55a4aad9fd84",
+ "total_cost_usd": 0.157762,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21647,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2464,
+  "output_tokens_details": {
+   "thinking_tokens": 1987
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21647
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2464,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21647,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21647,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2464,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21647,
+   "webSearchRequests": 0,
+   "costUSD": 0.157762,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1987,
+   "cacheCreationEphemeral5mInputTokens": 21647,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 41, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「다 준비해 놓을 거야」是之後會全部準備好，譯文寫成已經準備好了\", \"fix\": \"嗯，實驗室我會按照你們說的全部準備好。無論花多少錢都沒問題。\"}, {\"n\": 55, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「만들게 해줄래」是請對方允許赫爾曼一方製作麵糰，譯文寫成請凱瑟琳替他們做麵糰\", \"fix\": \"你可以讓我們做一個「麵糰」嗎？這就是我的條件。\"}, {\"n\": 133, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「혼자 보낸 거야」是質問誰讓新人獨自前來，譯文寫成有人把新人帶過來，漏掉「獨自」且意思相反\", \"fix\": \"這份仇怨可不是一個人能收拾的……是誰讓一個新人獨自過來的啊？\"}, {\"n\": 135, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「작은 형님이나 누님」指幼兄或幼姐，譯文把「누님」（姐）誤作「幼弟」\", \"fix\": \"但……如果是幼兄或幼姐，有些事不想知道也會知道的。\"}]",
+ "ttft_ms": 18574,
+ "type": "result",
+ "duration_ms": 21906,
+ "uuid": "317a7083-4794-41eb-bd1b-94270214dcdc",
+ "ttft_stream_ms": 1486,
+ "time_to_request_ms": 55,
+ "first_content_frame_ms": 1486,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

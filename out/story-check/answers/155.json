@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 18517,
+ "stop_reason": "end_turn",
+ "session_id": "cfb3a0a1-fec8-40a6-910e-ec0fa6246838",
+ "total_cost_usd": 0.158472,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24013,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 1908,
+  "output_tokens_details": {
+   "thinking_tokens": 1482
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24013
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1908,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24013,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24013,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 1908,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24013,
+   "webSearchRequests": 0,
+   "costUSD": 0.158472,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1482,
+   "cacheCreationEphemeral5mInputTokens": 24013,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 68, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「-다는 소리지」是「也就是說」，由維吉里烏斯自己說明成本極高，ZH 寫成「據說」變成轉述傳聞\", \"fix\": \"當然不是那樣。這仍然是處於測試中的模型。也就是說，投入成本也高得嚇人。\"}, {\"n\": 110, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「이걸로도 괜찮으려나」是不確定地自問「這樣也可以嗎」，ZH 寫成斷定的否定「這不太對啊」\", \"fix\": \"<我是想表達笑臉來著……這樣也可以嗎……>\"}, {\"n\": 150, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說自己都忍受了「蟲子大叔」這個稱呼，希斯克利夫至少也該同等程度地忍一忍（回答上一句的「我還得忍著他嗎」），ZH 卻寫成要求對方少用這個稱呼\", \"fix\": \"我都忍著讓你叫我蟲子大叔了，你是不是至少也該跟我一樣忍一忍？\"}]",
+ "ttft_ms": 15314,
+ "type": "result",
+ "duration_ms": 18561,
+ "uuid": "32131d5f-6213-4b5f-94bf-3cc3ad3632d9",
+ "ttft_stream_ms": 1334,
+ "time_to_request_ms": 43,
+ "first_content_frame_ms": 1334,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

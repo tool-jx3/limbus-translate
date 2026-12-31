@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26617,
+ "stop_reason": "end_turn",
+ "session_id": "ea0262f5-f5bb-4f88-9ab1-b82fe17dee93",
+ "total_cost_usd": 0.168857,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20598,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3281,
+  "output_tokens_details": {
+   "thinking_tokens": 2264
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20598
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3281,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20598,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20598,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3281,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20598,
+   "webSearchRequests": 0,
+   "costUSD": 0.168857,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2264,
+   "cacheCreationEphemeral5mInputTokens": 20598,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 21, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「언제나」是每次殺人後「總是」會抽菸，譯文寫成「一般會」，頻率變弱\", \"fix\": \"我在殺人之後，總是會點根菸。\"}, {\"n\": 59, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「뒷골목을 빠져나가는」是從後巷溜走脫身，譯文寫成逃往後巷，方向相反\", \"fix\": \"比起讓那件發明被T公司的專利局抓到，我更想看到它在都市中傳播開來。所以即使在他從後巷逃走的時候，我也沒有積極地去逮捕他。絕不是因為太麻煩了。\"}, {\"n\": 96, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「모두 모였는가」是詢問大家是否都到齊了，譯文寫成陳述「我們聚在一起」\", \"fix\": \"諸位都到齊了嗎……\"}, {\"n\": 98, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「한 치의 거짓도 없다네」是保證自己所說沒有半點虛假，譯文寫成「這絕對值得」\", \"fix\": \"絕無半句虛言！來，快來這邊……\"}, {\"n\": 107, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「다른 건 몰라도 네 녀석이」是「別的事姑且不論，你總不會搞錯這種東西」，譯文把「別的事」寫成「別的人」\", \"fix\": \"別的事我不知道，但你這傢伙肯定不會搞錯這種東西吧……我開門了？\"}, {\"n\": 121, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「아닌 것 같았다」只是推測似乎不是人類，譯文寫成「肯定不是」，與後文但丁仍在確認對方是否為人類不合\", \"fix\": \"……它們似乎不是人類。\"}, {\"n\": 135, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是旁白吐槽唐吉訶德為何說得好像理所當然，譯文變成旁白自己認同這件事理所當然\", \"fix\": \"怎麼說得好像理所當然一樣。\"}, {\"n\": 142, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「역시나」是猜測得到印證的「果然」，譯文「我知道」變成表示自己知道都市\", \"fix\": \"都、都市……果然……\"}, {\"n\": 143, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說重要的是抱著怎樣的心、做怎樣的事，譯文漏掉「做怎樣的事」，並多出「勤於工作」的意思\", \"fix\": \"嘛，是不是人類又有何重要！重要的是懷著怎樣的心，做著怎樣的事！\"}]",
+ "ttft_ms": 19636,
+ "type": "result",
+ "duration_ms": 26679,
+ "uuid": "4358a523-22b3-4b84-94e9-1815add58a42",
+ "ttft_stream_ms": 1361,
+ "time_to_request_ms": 62,
+ "first_content_frame_ms": 1361,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

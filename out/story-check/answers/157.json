@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20138,
+ "stop_reason": "end_turn",
+ "session_id": "88b9ba8f-27bb-484f-b7bc-70e3a2f0db65",
+ "total_cost_usd": 0.15651700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21790,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2366,
+  "output_tokens_details": {
+   "thinking_tokens": 1648
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21790
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2366,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21790,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21790,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2366,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21790,
+   "webSearchRequests": 0,
+   "costUSD": 0.15651700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1648,
+   "cacheCreationEphemeral5mInputTokens": 21790,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 65, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「격려」是「鼓勵」，指兩人的鼓勵讓他覺得空洞，譯文誤作「隔離感」\", \"fix\": \"他們總是鼓勵我說我也能幫上很大的忙……但這份鼓勵還是讓我感到無比空洞。\"}, {\"n\": 68, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「두 분」是用敬語當面問對方，指師父與前輩兩位，譯文寫成「那兩個人」，變成在談論不在場的第三者\", \"fix\": \"我能夠……幫到您兩位嗎……？\"}, {\"n\": 110, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 有「사람의 모습으로」，指他仍以人的樣貌將劍指向敵人，與未能觸及純粹的自我相呼應，譯文漏掉\", \"fix\": \"最終沒能觸及純粹的自我，以人的姿態將劍指向了敵人。\"}, {\"n\": 112, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「찰나 동안」是說觸及極致的狀態只維持了一剎那，譯文「在瞬間就」變成很快就達到\", \"fix\": \"我認識一位跟他很像的孩子，那孩子曾在短短一剎那間觸碰到了極致的自我。\"}, {\"n\": 125, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「나를 가로막는 껍질」是阻擋我的外殼，譯文寫成「保護我的外殼」，意思相反\", \"fix\": \"突破這阻擋我的外殼，飛往更高處。\"}, {\"n\": 130, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「확신에 차 있다」是充滿確信，下一句接著說他們確信我們會陷入危險，譯文誤作「鎮定」\", \"fix\": \"<那些海盜……他們看起來不是都充滿確信嗎？>\"}]",
+ "ttft_ms": 15771,
+ "type": "result",
+ "duration_ms": 20174,
+ "uuid": "b67c7f13-0519-4711-b88a-d2619469ab93",
+ "ttft_stream_ms": 1443,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1443,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

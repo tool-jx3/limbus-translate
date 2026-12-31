@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22957,
+ "stop_reason": "end_turn",
+ "session_id": "c1a80b7e-eadf-44e2-9ead-2d9abb1944b4",
+ "total_cost_usd": 0.166212,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22033,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2790,
+  "output_tokens_details": {
+   "thinking_tokens": 2236
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22033
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2790,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22033,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22033,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2790,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22033,
+   "webSearchRequests": 0,
+   "costUSD": 0.166212,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2236,
+   "cacheCreationEphemeral5mInputTokens": 22033,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 78, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是希斯克利夫在罵剛說出悠哉感想的鴻璐（男性），譯文用「妳」會讓人以為他在罵以實瑪利或羅佳等女性角色\", \"fix\": \"你瘋了嗎！！我們都快被壓扁了你怎麼還能說這種風涼話？！\"}, {\"n\": 93, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「주파수」是頻率，譯文誤作「波長」\", \"fix\": \"那種大型船隻所使用的共鳴音叉……足夠直接吞併像我們這樣沒有共鳴音叉，或者是頻率不符合的船隻，而且這種情況經常發生。\"}, {\"n\": 97, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 說的是沒被要求就做了「說明」，以及不能在「船中央」戴耳塞，譯文寫成給出「建議」和在「海中央」\", \"fix\": \"啊。也請理解在您沒有下令的時候我就做了說明。某人一直在對我嘮叨，所以我不得不這麼做。我總不能在船中央把耳朵塞住吧？\"}, {\"n\": 128, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「살생만을 목적으로」是只以殺生本身為目的，此處對象是罪種，譯文寫成「為了殺人」\", \"fix\": \"你認為為了生存而殺戮，和只為了殺戮而殺戮是不一樣的嗎？\"}]",
+ "ttft_ms": 19313,
+ "type": "result",
+ "duration_ms": 23007,
+ "uuid": "8d12b404-d42c-40a2-a20d-c2de9396de41",
+ "ttft_stream_ms": 1243,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 1243,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

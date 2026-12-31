@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30370,
+ "stop_reason": "end_turn",
+ "session_id": "6cbe0645-8b63-434f-89f3-6d03648cb8ce",
+ "total_cost_usd": 0.195782,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24563,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3636,
+  "output_tokens_details": {
+   "thinking_tokens": 2512
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24563
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3636,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24563,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24563,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3636,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24563,
+   "webSearchRequests": 0,
+   "costUSD": 0.195782,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2512,
+   "cacheCreationEphemeral5mInputTokens": 24563,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 9, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「출근이 완료될 예정」是文職人員即將全部到班，譯文寫成員工即將結束工作，意思相反\", \"fix\": \"由於再過不久文職員工們便會全部到班……因此略微有些嘈雜。\"}, {\"n\": 14, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是推測「似乎已經另外招募了新員工」，譯文寫成我們正在招募新員工\", \"fix\": \"雖然似乎已經另外招募了新員工……\"}, {\"n\": 38, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是異想體用自己的頭把員工砸死（머리로 찧어），譯文寫成把員工的頭敲碎\", \"fix\": \"結果……由於NE-BOX產生太多，它的頭變成了類似於金屬的東西……隨後用頭將那名員工砸死……呼。\"}, {\"n\": 76, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是金枝的位置很遠，所以無法得知確切方向，譯文寫成「離正確的方向有些遠」\", \"fix\": \"<嗯，跟之前我們去過的分部不一樣。確實就在「這裡面」某處。但是很遠，沒辦法連正確的方向都……>\"}, {\"n\": 86, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「비위가 약한」是指容易感到噁心、受不了這類景象的人，譯文照字面寫成腸胃不好的人\", \"fix\": \"受不了噁心場面的人看見此景想必會嘔吐吧，然而孩子滿臉不在意。\"}, {\"n\": 103, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 有「한쪽을 제외하면」，指除了其中一方之外關係仍然生疏，譯文漏掉這個限定，變成雙方都疏遠\", \"fix\": \"自兩人自加入N公司以來，雖然並肩作戰過數十次，但除了其中一方之外，似乎依舊保持著相當疏遠的距離。\"}, {\"n\": 107, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「갖춰가던」是正逐漸具備形態、尚未完成，譯文寫成已經成形\", \"fix\": \"從切碎的肉塊來看，似乎正逐漸成形了呢。\"}, {\"n\": 112, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是這曾是自己過去的專業領域，而被排除後即使想進一步了解實驗也無從得知，譯文漏掉「過去」，並寫成不知道被排除的具體原因\", \"fix\": \"雖然這是我過去的專業領域，但董事仍將我排除在這個實驗之外……沒什麼。即使想了解更多也無從得知。如今我也對那不感興趣就是了。\"}, {\"n\": 123, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「그대」是在叫對方，譯文寫成「確實」，變成在附和良秀前面的話\", \"fix\": \"……妳啊。妳的話語中染上了些許專橫的色彩。\"}]",
+ "ttft_ms": 22563,
+ "type": "result",
+ "duration_ms": 30420,
+ "uuid": "33a1d78c-324b-4f35-b770-13835e9942c9",
+ "ttft_stream_ms": 1364,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 1364,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29488,
+ "stop_reason": "end_turn",
+ "session_id": "c5d8d20c-3849-440e-b65f-c14698611ee0",
+ "total_cost_usd": 0.189612,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25993,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2970,
+  "output_tokens_details": {
+   "thinking_tokens": 2079
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25993
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2970,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25993,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25993,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2970,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25993,
+   "webSearchRequests": 0,
+   "costUSD": 0.189612,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2079,
+   "cacheCreationEphemeral5mInputTokens": 25993,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 11, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說父輩們確實是為了見自己而來（已經來了），譯文寫成他們將來一定會來見我\", \"fix\": \"那他們確實是為了見我而來的，怪人偵探。\"}, {\"n\": 52, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的公開對象是公司內的主要相關人士「以及」幾個小組，譯文寫成主要利害關係人底下的幾個小組\", \"fix\": \"那個實驗成果本來是要向社內主要利害關係人和幾個小組公開的……卻發生了這樣的事故。\"}, {\"n\": 77, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是假設 LCA 的支援「將會」到達，並配合那個時機行動，譯文寫成支援已經到達、現在就合流\", \"fix\": \"假設LCA的支援將會到達的話，配合那個時機點行動，對我們也比較有利。這樣一來我們進行夾擊的可能性也會提高。\"}, {\"n\": 91, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 問的是棘手的大約有幾種（數量），譯文寫成問有哪些種類\", \"fix\": \"收容在這裡的異想體和扭曲，其中棘手的大約有幾種？\"}, {\"n\": 93, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是實驗室與實驗室之間通訊用的無線電，譯文寫成實驗人員之間使用\", \"fix\": \"這是實驗室之間通訊時會使用的超小型通訊器。如果相距太遠的話會收不到訊號，但用來告訢你們鎮壓的方法應該就夠用了。\"}, {\"n\": 132, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「거렁뱅이」是乞丐，用來對比貧富與身分的差距，譯文寫成品行不良的無賴\", \"fix\": \"巷子裡遊蕩的乞丐般的人們……和那些人之間的差距可大了去了。\"}, {\"n\": 139, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「像變了個人似的」是形容希斯克利夫先前喃喃自語的樣子，譯文寫成他瞪大眼睛、提高音量時才判若兩人，也漏掉了喃喃自語\", \"fix\": \"剛才還判若兩人般喃喃自語的希斯克利夫，一下子瞪大了眼睛，提高了音量。\"}]",
+ "ttft_ms": 22400,
+ "type": "result",
+ "duration_ms": 29537,
+ "uuid": "06d14e3d-bef3-4439-8822-e3c0dd67836a",
+ "ttft_stream_ms": 1271,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 1271,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

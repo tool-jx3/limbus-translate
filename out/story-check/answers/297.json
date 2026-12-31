@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22049,
+ "stop_reason": "end_turn",
+ "session_id": "1655cdb4-7852-4ba8-b717-be75f72d30d5",
+ "total_cost_usd": 0.168297,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22522,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2772,
+  "output_tokens_details": {
+   "thinking_tokens": 2063
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22522
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2772,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22522,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22522,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2772,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22522,
+   "webSearchRequests": 0,
+   "costUSD": 0.168297,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2063,
+   "cacheCreationEphemeral5mInputTokens": 22522,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 1, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「측정 불가」是無法測量（數值超出可測範圍），譯文寫成「測量錯誤」，變成測量出錯\", \"fix\": \"哎呀哎呀哎呀……看來一次性抽取你朋友100億4000萬眼的時間確實太難了。看到了嗎？它顯示「無法測量」。這種情況幾乎沒出現過。\"}, {\"n\": 78, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 介紹博士是在羅德島擔任研究者的人，譯文漏掉了研究者這個身分\", \"fix\": \"這一位就是在羅德島擔任研究者的博士。\"}, {\"n\": 102, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是博士和阿米婭為了支援並掌握艦橋內部狀況，也會一起進入艦橋，譯文漏掉一同進入，還把掌握狀況寫成協助對方去做\", \"fix\": \"我希望邊獄公司的各位和艾麗妮能闖入艦橋並壓制法比烏斯。我和阿米婭也會一同進入，支援你們並掌握艦橋內部的狀況。\"}, {\"n\": 103, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是在布署接下來的行動，要凱爾希等人到事先指定的外部地點待命，譯文寫成他們已經在待命，且漏掉「外部」\", \"fix\": \"凱爾希和其他幹員則在事先指定的外部地點待命。我想避免我們在制服在艦橋的深海教會之前被恐魚包圍。\"}, {\"n\": 148, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「친절한」是親切、和善，譯文寫成「心切」，意思變成心情急切\", \"fix\": \"我們的願望只有一個。僅僅……希望優秀且親切的諸位能成為同胞，自由自在地在海中暢游罷了。\"}]",
+ "ttft_ms": 17449,
+ "type": "result",
+ "duration_ms": 22100,
+ "uuid": "861d5196-2dc5-4696-b919-7441713e03e7",
+ "ttft_stream_ms": 1365,
+ "time_to_request_ms": 50,
+ "first_content_frame_ms": 1365,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

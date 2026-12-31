@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29577,
+ "stop_reason": "end_turn",
+ "session_id": "b01e56b4-5e08-43d6-8e44-c49c44e3cffb",
+ "total_cost_usd": 0.16573699999999997,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20006,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3273,
+  "output_tokens_details": {
+   "thinking_tokens": 2707
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20006
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3273,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20006,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20006,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3273,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20006,
+   "webSearchRequests": 0,
+   "costUSD": 0.16573699999999997,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2707,
+   "cacheCreationEphemeral5mInputTokens": 20006,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 9, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「애초에」是「當初、打從一開始」，指當初是誰把外師安插進來的，譯文誤作「第一位」外師\", \"fix\": \"……說起來，你們忘記當初是誰安排了外師嗎？\"}, {\"n\": 24, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「其實也可以更早告訴你們」（有能力卻選擇不說），譯文寫成「本來想早點讓你們知道」，把能力弄成了意願\", \"fix\": \"其實本來可以早點讓你們知道的……\"}, {\"n\": 47, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 指簽約時口頭說的話是謊言，譯文寫成合約上寫著謊言\", \"fix\": \"……你是覺得即使簽約時說的話是謊言，合約也仍然具有效力嗎？\"}, {\"n\": 49, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 只說打從一開始就沒有謊言，指的是簽約時說的話，譯文多出「上面」，變成指合約內容\", \"fix\": \"因為一開始就沒有謊言。\"}, {\"n\": 71, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是李箱自嘲：以剛才還刻意保留不說來看，這番話可能沒什麼價值；譯文寫成除去之前說了一半的部分，沒有其他更有價值的情報\", \"fix\": \"嗯。虧我剛才還有所保留，這番話說不定沒什麼價值。\"}]",
+ "ttft_ms": 25569,
+ "type": "result",
+ "duration_ms": 29622,
+ "uuid": "85fe391d-89a4-486e-9df7-8639eff558e1",
+ "ttft_stream_ms": 1620,
+ "time_to_request_ms": 44,
+ "first_content_frame_ms": 1620,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

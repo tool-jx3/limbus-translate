@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27739,
+ "stop_reason": "end_turn",
+ "session_id": "14c4312b-bcd0-4032-b9d6-b64067a2bf49",
+ "total_cost_usd": 0.168842,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20799,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3230,
+  "output_tokens_details": {
+   "thinking_tokens": 2374
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20799
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3230,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20799,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20799,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3230,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20799,
+   "webSearchRequests": 0,
+   "costUSD": 0.168842,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2374,
+   "cacheCreationEphemeral5mInputTokens": 20799,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 2, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是雷橫聽到賈丘那句出乎意料的話而失笑，譯文寫成雷橫自己說出預料外的話，也漏了苦笑的動作\", \"fix\": \"聽到那預料外的話語，雷橫乾笑了一聲，然後從懷裡拿出了雪茄。\"}, {\"n\": 12, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是雷橫的話還沒說完棍棒就揮了過去，譯文寫成說完的瞬間\", \"fix\": \"雷橫話還沒說完，棍棒便毫無前兆地在他肩上水平地橫揮……\"}, {\"n\": 20, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「얼이 빠져 있던」是看到那景象而愣住失神，譯文寫成看到那畫面而放鬆\", \"fix\": \"他毫無動搖的聲音，將看到那畫面而一時失神的我們拉回了現實。\"}, {\"n\": 21, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 站在先鋒的是「그」，只指賈丘一人，譯文寫成「他們」\", \"fix\": \"我們跟在作為先鋒的他身後，將阻擋新任家主上任的勢力一個接一個地打倒。\"}, {\"n\": 88, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是賈元春也加入了包含薛氏、史氏在內的反叛勢力，譯文寫成反叛勢力以賈元春與薛、史兩家為首\", \"fix\": \"……啊。話說主公，還有一事仍處於推測中……但從情報看來，賈元春很可能也加入了包含薛氏、史氏家族在內的鴻園反叛勢力。\"}, {\"n\": 102, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「볼만한 모습」是指再會時彼此都會是值得一看的模樣，譯文寫成彼此還有相互學習之處\", \"fix\": \"我們彼此應該都會是值得一看的模樣吧。\"}, {\"n\": 134, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是停留並非「唯一」的答案，譯文漏了「만」，變成完全否定停留是答案\", \"fix\": \"有朝一日我可能也會離開大觀園。我意識到停留並不是唯一的答案。\"}]",
+ "ttft_ms": 21759,
+ "type": "result",
+ "duration_ms": 27778,
+ "uuid": "26805234-92d0-4349-a48d-cf5a33a2426e",
+ "ttft_stream_ms": 1690,
+ "time_to_request_ms": 38,
+ "first_content_frame_ms": 1690,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

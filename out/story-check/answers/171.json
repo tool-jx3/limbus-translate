@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 37297,
+ "stop_reason": "end_turn",
+ "session_id": "53e2be4a-416b-4484-afe8-1c5e6981c6d4",
+ "total_cost_usd": 0.190862,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23647,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3619,
+  "output_tokens_details": {
+   "thinking_tokens": 2597
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23647
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3619,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23647,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23647,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3619,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23647,
+   "webSearchRequests": 0,
+   "costUSD": 0.190862,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2597,
+   "cacheCreationEphemeral5mInputTokens": 23647,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 27, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說虛報時間、從中牟利這種事，在領到的時間很少的低等級徵收人員之間很常見；譯文寫成「獲取的時間很少」本身是常態\", \"fix\": \"對獲取的時間很少的T公司低等級徵收人員來說，這是常有的事。\"}, {\"n\": 60, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是不要相信「主動先接近你的人」，譯文寫成「阿諛奉承之徒」，意思不同\", \"fix\": \"「切勿相信主動接近你的人」，在鴻園……不、在都市沒有比這更好的格言了。\"}, {\"n\": 63, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的 투구꽃 是有毒植物「烏頭」，譯文誤寫成「鳥頭」，變成了鳥的頭\", \"fix\": \"哈哈，雇主給我錢的時候，還給了我一個錦囊。結果我一打開，裡面是烏頭毒的粉末啊。\"}, {\"n\": 64, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 是確認對方受命偷偷下毒，接著追問「那為什麼（沒這麼做）？」，譯文漏掉這句追問，使下一句的回答失去對應\", \"fix\": \"……所以是要你偷偷對我下毒啊。可是，為什麼沒有那麼做？\"}, {\"n\": 67, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的 남긴 것도 없이 是「沒有留下任何東西」，譯文寫成「一無所有」，變成沒有擁有任何東西\", \"fix\": \"我這輩子……如同水流一般，得過且過。一無所獲，也什麼都沒留下，是個無常的人生。\"}, {\"n\": 71, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是過去式，說鴻園已經一路變得越來越黑暗窒悶；譯文用「將」寫成尚未發生的未來\", \"fix\": \"被握在一個人手中的鴻園……變得越來越不見天日、令人窒息。\"}, {\"n\": 121, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的 언제나 是「總是、無論何時」，譯文寫成「時常」，減弱了頻率\", \"fix\": \"執柄者的聲音總是能夠推翻我那愚蠢的想法，讓我被正確的思想所充盈。\"}, {\"n\": 122, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的 부름을 받다 是「受到召喚、徵召」成為鎚，譯文誤解為「被稱呼為鎚」\", \"fix\": \"第一次作為鎚受到召喚的時候也是，第一次揮下鎚子的時候也是，那道聲音引導著我平靜下來！\"}]",
+ "ttft_ms": 28976,
+ "type": "result",
+ "duration_ms": 37342,
+ "uuid": "cdfa1c36-7055-4c95-9519-4c340291972b",
+ "ttft_stream_ms": 1377,
+ "time_to_request_ms": 44,
+ "first_content_frame_ms": 1378,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

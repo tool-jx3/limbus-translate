@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24977,
+ "stop_reason": "end_turn",
+ "session_id": "25bd8543-7536-4646-9d90-8a504ea0c126",
+ "total_cost_usd": 0.175597,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23550,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2880,
+  "output_tokens_details": {
+   "thinking_tokens": 2131
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23550
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2880,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23550,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23550,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2880,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23550,
+   "webSearchRequests": 0,
+   "costUSD": 0.175597,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2131,
+   "cacheCreationEphemeral5mInputTokens": 23550,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 6, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是說對方談論那場虐殺的口吻像在觀賞比賽，譯文寫成對方把虐殺說成競技並且去觀戰\", \"fix\": \"對於把那場虐殺說得像在觀賞競技一樣的人，吾為何要交出收尾人們的象徵。\"}, {\"n\": 30, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「지극정성」是對女兒無微不至、極為用心，譯文「乾脆」是爽快俐落的意思\", \"fix\": \"對待女兒還真是無微不至呢。\"}, {\"n\": 31, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「그런 것치고」是轉折，指雖然父輩如此疼愛女兒，良秀卻似乎憎恨所有父輩；譯文用「而且」變成遞進，也把憎恨減弱成不是很喜歡\", \"fix\": \"話雖如此……良秀。那個人似乎對你們所有父輩都很憎恨呢。\"}, {\"n\": 45, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「아쉬운 소리하는」是自己得低聲下氣向弟妹們開口求助，譯文寫成會讓弟妹們感到不舒服\", \"fix\": \"如果有想要的東西的話，就算得向弟妹們低聲下氣地開口求助，我全都會買回來……\"}, {\"n\": 56, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「끝났을 테니」是推測對方（但丁）應該已確認完狀況，並作為下一句請託的理由，譯文寫成說話者自己已經確認好的陳述\", \"fix\": \"你應該已經確認好狀況了……\"}, {\"n\": 75, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「이쪽이야말로」是回應血魔喊嚇死了，表示我們這邊才是被嚇到的人，譯文「這更是」把「이쪽」誤解成指事物，意思不通\", \"fix\": \"我、我們才是……\"}]",
+ "ttft_ms": 19665,
+ "type": "result",
+ "duration_ms": 25014,
+ "uuid": "9a112283-fb29-4d47-a394-245483c76e15",
+ "ttft_stream_ms": 1575,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1575,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

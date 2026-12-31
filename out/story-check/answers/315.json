@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 18501,
+ "stop_reason": "end_turn",
+ "session_id": "eb3866f2-d1f7-4500-bbe8-d0fc0a039b1f",
+ "total_cost_usd": 0.160537,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23446,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2153,
+  "output_tokens_details": {
+   "thinking_tokens": 1744
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23446
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2153,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23446,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23446,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2153,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23446,
+   "webSearchRequests": 0,
+   "costUSD": 0.160537,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1744,
+   "cacheCreationEphemeral5mInputTokens": 23446,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 4, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是趁其他勢力或收尾人覬覦這些東西（金枝等）之前悄悄交易，譯文寫成「我們」被盯上，受詞錯了\", \"fix\": \"……是想在其他勢力或收尾人盯上那些東西之前悄悄交易呢。\"}, {\"n\": 9, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「괜히 따로 부른 게 아니었네」是說對方把大家單獨叫來果然是有原因的，譯文寫成「沒什麼特別的」，意思相反\", \"fix\": \"我就知道是這樣……我還以為是要送什麼紀念品之類的呢，原來把我們單獨叫來是有原因的啊。\"}, {\"n\": 104, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 後半句「어떻게 해야했을까」是回顧過去，自問當時該怎麼做，譯文寫成現在「又能做點什麼」，時間與「應該」的語意都不符\", \"fix\": \"我該為她做點什麼？不，我當時又該怎麼做才對？\"}]",
+ "ttft_ms": 15875,
+ "type": "result",
+ "duration_ms": 18547,
+ "uuid": "2b94d213-4753-4539-85eb-2283b6a83415",
+ "ttft_stream_ms": 1217,
+ "time_to_request_ms": 46,
+ "first_content_frame_ms": 1217,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

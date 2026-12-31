@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 37509,
+ "stop_reason": "end_turn",
+ "session_id": "e708fbf5-db9c-4ba3-93ca-60b0eb70e811",
+ "total_cost_usd": 0.19529700000000003,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21434,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4394,
+  "output_tokens_details": {
+   "thinking_tokens": 3146
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21434
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4394,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21434,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21434,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4394,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21434,
+   "webSearchRequests": 0,
+   "costUSD": 0.19529700000000003,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3146,
+   "cacheCreationEphemeral5mInputTokens": 21434,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 1, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「這幾天以來第一次聽到」，譯文寫成「好久沒聽到」，時間長度不符\", \"fix\": \"……這種打招呼，我這幾天好像還是第一次聽到。\"}, {\"n\": 4, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「저희」是「我們」，指罪人一行人，譯文寫成只有辛克萊自己\", \"fix\": \"難、難道是因為我們的關係……\"}, {\"n\": 7, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「자로」是子路，譯文寫成另一個人物子貢（자공）\", \"fix\": \"所以……哥哥你要教我什麼？之前所說的圓滑處世的方法，都被子路駁回了……\"}, {\"n\": 31, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是連不含硫的毒也能辨別，譯文寫成辨別是否有硫磺毒，意思相反\", \"fix\": \"寶玉兄長所持的銀湯匙……是大觀園的特製品。連不含硫磺的毒也能夠辨別，是四大家族的公子們的必備品。\"}, {\"n\": 43, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是銀湯匙正在慢慢熔化，譯文寫成已經溶解了\", \"fix\": \"鴻璐放入的三根銀湯匙，在那時刻，別說是變黑了，甚至還在慢慢溶解。\"}, {\"n\": 50, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「我們又不是希斯克利夫，怎麼學得來」，暗指他才做得到，譯文寫成連希斯克利夫也學不來\", \"fix\": \"直、直覺？我們又不是希斯克利夫先生，那種東西怎麼學得來啊！？\"}, {\"n\": 87, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「간절한」是急切渴望的眼神，譯文的「誠懇」是真誠的意思，與良秀急著找孩子的心情不符\", \"fix\": \"良秀用殷切的目光交互看著手上刻著的密碼和金庫，顫抖地打開了金庫的門。\"}, {\"n\": 96, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是承接前句，肯定地說那是本該在此的孩子的名字，譯文改成「或許……吧」的推測，也漏了「名字」\", \"fix\": \"那個本該在這裡、理應在這裡的孩子的名字。\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「어렵게 생겼어」是指寫出來的字看起來很難，譯文寫成「聽起來」\", \"fix\": \"看起來好難……\"}, {\"n\": 119, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是良秀看起來受到很大的打擊，譯文寫成但丁自己很震驚\", \"fix\": \"<她好像受到了很大的打擊。那……不是我撥動指針就能解決的問題。>\"}, {\"n\": 133, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是不耐煩地質問「到底要這樣聚著閒聊到什麼時候」，譯文變成陳述你們非得吵鬧，漏了「到何時」，與下一句「剛準備完畢」的回答接不上\", \"fix\": \"到底要這樣聚在一起閒聊到什麼時候。\"}]",
+ "ttft_ms": 28987,
+ "type": "result",
+ "duration_ms": 37556,
+ "uuid": "d5b72cd3-595d-4c77-a40d-02a6bbd79357",
+ "ttft_stream_ms": 1398,
+ "time_to_request_ms": 47,
+ "first_content_frame_ms": 1398,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

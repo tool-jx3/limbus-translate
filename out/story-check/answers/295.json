@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 25146,
+ "stop_reason": "end_turn",
+ "session_id": "a55ad9ab-6757-4142-a8bd-23d6a30c8873",
+ "total_cost_usd": 0.164367,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20568,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3064,
+  "output_tokens_details": {
+   "thinking_tokens": 2305
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20568
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3064,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20568,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20568,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3064,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20568,
+   "webSearchRequests": 0,
+   "costUSD": 0.164367,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2305,
+   "cacheCreationEphemeral5mInputTokens": 20568,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 3, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「很久以前」就忘記的某物，譯文寫成「不知何時」忘記，時間資訊不符\", \"fix\": \"很久以前就忘記的某物，逐漸變得清晰。\"}, {\"n\": 7, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「因為想要相信」（믿고 싶었기에），表達的是願望與理由，譯文寫成已經確信的「我相信」\", \"fix\": \"因為我想要相信，這句話語能夠改變鴻園。\"}, {\"n\": 47, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 只說會把子路派往你們那邊，下一句更說明走的路不同，譯文寫成與你們同行，前後矛盾\", \"fix\": \"我會派出我最自豪的劍——子路，前往你們那邊。\"}, {\"n\": 107, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「偵探」（탐정님），譯文寫成「隊長」，誤作另一個稱呼 팀장님\", \"fix\": \"這邊的話……偵探和我還有櫻桃小姐……欸然後是……\"}, {\"n\": 116, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是「看來也沒辦法了」（어쩔 수 없을 것 같군），表示無奈接受變動，譯文寫成變動「不影響」\", \"fix\": \"雖然發生了一點意外……但看來也沒辦法了。照作戰行動吧。\"}, {\"n\": 120, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的 확보 是「取得、拿到手」金枝，譯文寫成「保護」金枝，任務目的不同\", \"fix\": \"經理以及剩餘人員的小隊，就前往實驗室取得金枝。\"}, {\"n\": 140, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是凡能稱為菸的東西大部分都抽過，譯文寫成抽過的東西裡菸草類佔了一大半\", \"fix\": \"能被稱為香菸的東西，大部分都抽過。\"}]",
+ "ttft_ms": 20056,
+ "type": "result",
+ "duration_ms": 25186,
+ "uuid": "c300c5c2-8134-4060-aa0e-9f892d941160",
+ "ttft_stream_ms": 1176,
+ "time_to_request_ms": 39,
+ "first_content_frame_ms": 1176,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

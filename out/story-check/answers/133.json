@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 34549,
+ "stop_reason": "end_turn",
+ "session_id": "b9ef31ec-ba07-4490-b70d-7372ab6bf70b",
+ "total_cost_usd": 0.18859700000000001,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22346,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3831,
+  "output_tokens_details": {
+   "thinking_tokens": 2396
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22346
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3831,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22346,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22346,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3831,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22346,
+   "webSearchRequests": 0,
+   "costUSD": 0.18859700000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2396,
+   "cacheCreationEphemeral5mInputTokens": 22346,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 2, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是對比「那裡（分部收容單元）像把異想體關在受限空間」與「這裡像為異想體營造了居住環境」，譯文寫成把那個場所本身囚禁起來，且漏掉「這裡」，兩地對比變成對同一處的兩種描述\", \"fix\": \"若謂彼處乃囚之於受限之空間……此處則可說是為使幻想體得以棲居而構築之環境。\"}, {\"n\": 3, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是存在於此的異想體自己把環境營造成適合自己居住的形態，譯文變成空間根據異想體而被塑造，漏掉異想體是主動營造者\", \"fix\": \"是的。這裡類似於一種玻璃生態缸。是存在於此處的異想體自行將其塑造成適宜自己居住的形態。\"}, {\"n\": 7, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是逆卡巴拉抑制力「被削弱」的異想體，譯文寫成已經「脫離」抑制力場，程度不符\", \"fix\": \"準確而言是指被塑造。逆卡巴拉抑制力減弱的異想體本身就擁有塑造對自身有利環境的能力。\"}, {\"n\": 78, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「비아냥대다」是說話挖苦、冷嘲熱諷，譯文「憤世嫉俗」是指對世道不滿，意思不同\", \"fix\": \"哈哈，羅佳。你現在還是那麼愛冷嘲熱諷嗎？\"}, {\"n\": 83, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「어려운 말」是艱深難懂的話，且是正要開始說，譯文「說起大話」變成吹牛誇口\", \"fix\": \"唉，又要開始講那些難懂的話了。來個人讓他打住。\"}, {\"n\": 106, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「않도록」表示目的，是為了不再忘記自己是誰才回來，譯文用「所以我不會」寫成了結果\", \"fix\": \"為了不再度遺忘自己是誰。\"}, {\"n\": 112, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「그런 용도 치곤」是「以那種用途來說」，感嘆宴會場地竟大得像一座村子，譯文「還分用途的啊」變成驚訝建築有分用途\", \"fix\": \"嚯……以那種用途來說，這裡簡直就像是一座村子了吧……\"}, {\"n\": 125, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是承接上句「家人難以見到面」，說正是為了這樣才各住各的建築，譯文寫成為了見面而另建一棟，意思相反\", \"fix\": \"就是為了這樣才分開住的呀。\"}, {\"n\": 129, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「그저 보고 있으라」是叮囑他只要看著就好，譯文「儘管去見識外頭」變成鼓勵他盡情去闖蕩見識，失去只旁觀的限制\", \"fix\": \"他們說時機到了自然會歸來，在那之前只要靜靜看著許多事物就好。\"}, {\"n\": 137, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是推想正因為鴻璐一向超然，接下來的事或許也能超然度過，譯文寫成正因如此才擔心他能不能接受，因果與態度都弄反，並增添了「擔心」\", \"fix\": \"正因為是何時都泰然自若的鴻璐，接下來發生的一切也都能淡然地度過嗎。\"}, {\"n\": 138, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「단정」是斷定、下定論，指但丁對鴻璐的判斷，譯文「下決定」變成做出決策\", \"fix\": \"即使是那樣……我也能輕率地下定論嗎？\"}]",
+ "ttft_ms": 22910,
+ "type": "result",
+ "duration_ms": 34592,
+ "uuid": "3b84cd65-01db-4241-b25c-1aabe61eb5aa",
+ "ttft_stream_ms": 1438,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1438,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

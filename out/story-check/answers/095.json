@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24028,
+ "stop_reason": "end_turn",
+ "session_id": "0f6873d1-d43f-4663-ba91-a626a976cfba",
+ "total_cost_usd": 0.175337,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23694,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2831,
+  "output_tokens_details": {
+   "thinking_tokens": 2055
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23694
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2831,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23694,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23694,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2831,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23694,
+   "webSearchRequests": 0,
+   "costUSD": 0.175337,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2055,
+   "cacheCreationEphemeral5mInputTokens": 23694,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 3, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「잘 따랐는데」是說小黃以前非常黏對方、很親近他，譯文寫成牠現在看起來很認真地在聽對方說話\", \"fix\": \"它以前可是非常黏你呢，我真是搞不懂你有什麼好的。\"}, {\"n\": 109, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是唐吉訶德轉述偵察時聽到黑雲會說是兩天後，譯文寫成「你說」，變成向奧提斯確認她說過的話\", \"fix\": \"……他們說是在兩天後。\"}, {\"n\": 111, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說外來的石頭終究會和原本嵌在地裡的石頭相撞，指新來的勢力與既有勢力必有衝突，譯文的「長江後浪推前浪」是新人勝過舊人、世代更替的意思\", \"fix\": \"原來如此……外來的石頭，終究免不了要和原本就嵌在地裡的石頭相撞啊。\"}, {\"n\": 123, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「읽을 줄 알았지」是說自己每天只知道在藏書室挑書來讀，譯文誤解成「本以為今天也會像往常一樣讀書」\", \"fix\": \"畢竟我每天只知道從藏書室裡挑書來讀，自從升上3科，除了搬離個人房間的時候，我幾乎沒見過陽光。\"}, {\"n\": 139, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「어떻게든」是火焰無論如何總會燃起，譯文寫成可以從任何地方燃起，把方式誤作地點\", \"fix\": \"在我領悟到只要不拘泥於單一的思想，火焰無論如何都會燃起之後，我終於得以晉升至3科。\"}, {\"n\": 149, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「초식」是武術的招式，譯文寫成「規矩」\", \"fix\": \"雖然地區、招式、禮儀，以及每個科之間的本領差距都各有不同……\"}]",
+ "ttft_ms": 19637,
+ "type": "result",
+ "duration_ms": 24076,
+ "uuid": "7cfd7a36-6ab2-4ee4-9fd8-86e60fa5e483",
+ "ttft_stream_ms": 1678,
+ "time_to_request_ms": 47,
+ "first_content_frame_ms": 1678,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

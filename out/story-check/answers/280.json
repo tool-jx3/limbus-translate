@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20532,
+ "stop_reason": "end_turn",
+ "session_id": "572efa26-e421-40c9-8f9c-b9598f723c58",
+ "total_cost_usd": 0.141452,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 19149,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2273,
+  "output_tokens_details": {
+   "thinking_tokens": 1538
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 19149
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2273,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 19149,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 19149,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2273,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 19149,
+   "webSearchRequests": 0,
+   "costUSD": 0.141452,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1538,
+   "cacheCreationEphemeral5mInputTokens": 19149,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 1, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說對方（昏倒的櫻桃）果然握有某些情報，譯文寫成「我們」掌握了資訊，主詞錯誤\", \"fix\": \"儘管如此，正如經理料想的一樣，她確實掌握著一些資訊呢。\"}, {\"n\": 6, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「黑色的人們」持刀鬧事，譯文漏掉「黑色」這個特徵，而下一句正是據此判斷對方是黑雲會\", \"fix\": \"前方有帶刀鬧事的黑衣人，很多。\"}, {\"n\": 100, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「불렀지」是回憶當時對方已經這樣稱呼過自己，譯文寫成「會這樣稱呼」，把已發生的事變成尚未發生的推測\", \"fix\": \"<這個時候，你是這樣稱呼我的吧。「約定的時鐘」。>\"}, {\"n\": 141, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「뒤쪽」是後面、背面，譯文寫成「下面」，位置不符\", \"fix\": \"果然～背面有擦除的痕跡啊？\"}, {\"n\": 142, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「날아간 기록」是遺失、消失的紀錄，譯文寫成「被修改的紀錄」\", \"fix\": \"尋找被隱藏或已遺失的紀錄的時候，果然沒有比鑰匙更好的東西了啊～\"}, {\"n\": 146, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說兩派的差別只不過在於拳派受以手摸索知識的特性影響而走向格鬥，譯文漏掉「兩者的差異只是」這層意思，變成單純介紹拳派\", \"fix\": \"兩者的差異，只不過是拳派受到以手摸索知識的特性影響，而走向了格鬥的形態。\"}]",
+ "ttft_ms": 16084,
+ "type": "result",
+ "duration_ms": 20566,
+ "uuid": "46842417-dda4-4e68-9a13-029f50dde8c0",
+ "ttft_stream_ms": 1543,
+ "time_to_request_ms": 33,
+ "first_content_frame_ms": 1543,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

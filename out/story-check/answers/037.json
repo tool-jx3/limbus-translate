@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 35928,
+ "stop_reason": "end_turn",
+ "session_id": "e10b032e-7aaa-460c-a659-8e4d86e58701",
+ "total_cost_usd": 0.312952,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 44101,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4610,
+  "output_tokens_details": {
+   "thinking_tokens": 3599
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 44101
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4610,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 44101,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 44101,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4610,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 44101,
+   "webSearchRequests": 0,
+   "costUSD": 0.312952,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3599,
+   "cacheCreationEphemeral5mInputTokens": 44101,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 46, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是弟子說父輩對美的執著未減，也為弟子自己的作品帶來莫大靈感與提示，因而暗自高興；譯文沒有轉述也沒換主詞，變成父輩對自己的作品產生靈感並竊喜\", \"fix\": \"那個人說，雖然父輩現在已經卸下了大師的職位，但由於對美的執念未減，也為自己這個弟子的作品帶來了極大的靈感與提示，內心暗自欣喜。\"}, {\"n\": 56, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「既是父輩的命令，也是父輩的關注」，譯文把「관심（關注）」譯成「囑咐」，失去小生渴望父輩關注的意思\", \"fix\": \"有人稱之為作業、有人稱之為課題……也有人稱之為跑腿，雖然都是逐一完成父輩的命令，亦即父輩的關注，對小生而言這類事情漸漸稀少，因此這樣的工作純粹令人喜悅。\"}, {\"n\": 58, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「아직 비어 있지도 않은」，即地慧星之名尚未空出、仍有人在位，譯文寫成仍處空缺，意思相反\", \"fix\": \"尚未持有小指的幫派名，正朝著甚至還未空出的地慧星之名邁步前行。\"}, {\"n\": 127, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「그러는」是指揮劍斬殺敵人的當下臉上毫無表情，譯文寫成一切結束之後，時間點不符\", \"fix\": \"這麼做的時候，那孩子的臉上不會有任何表情。\"}, {\"n\": 130, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 承接上句，是那孩子自己換上裝傻的笑容開玩笑，譯文主詞寫成「他們」，變成眾人都在裝傻\", \"fix\": \"她會裝著傻開起玩笑，臉上露出笑容。\"}, {\"n\": 140, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「될 뻔한 적도 있었소」是鏡子差點被用來粉碎可能性而非映照可能性，實際並未發生，譯文寫成確實有過粉碎可能性的時期\", \"fix\": \"如妳所言……「鏡子」也曾險些不是用來映照可能性，而是被用來將那可能性粉碎。\"}, {\"n\": 143, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是問對方怎麼能放棄那一切（同伴與過去的成果），譯文寫成斷絕「這種念頭」，放棄的對象錯了\", \"fix\": \"你是怎麼……能夠放棄那一切的？\"}]",
+ "ttft_ms": 29358,
+ "type": "result",
+ "duration_ms": 35982,
+ "uuid": "ae515542-52f3-4577-a973-6bdebcbb9935",
+ "ttft_stream_ms": 2118,
+ "time_to_request_ms": 53,
+ "first_content_frame_ms": 2118,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

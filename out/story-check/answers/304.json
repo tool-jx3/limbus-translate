@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26934,
+ "stop_reason": "end_turn",
+ "session_id": "bf696f05-89f8-4826-aed1-ba4c83e510af",
+ "total_cost_usd": 0.23604199999999997,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 33983,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3294,
+  "output_tokens_details": {
+   "thinking_tokens": 2718
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 33983
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3294,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 33983,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 33983,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3294,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 33983,
+   "webSearchRequests": 0,
+   "costUSD": 0.23604199999999997,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2718,
+   "cacheCreationEphemeral5mInputTokens": 33983,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 2, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「휘둘려 주는 것」是任由對方牽著走、擺布，譯文寫成「認真聽」，少了自己是在遷就對方的意思\", \"fix\": \"我任由妳牽著走，也就這一次。\"}, {\"n\": 35, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是孩子體驗過那股力量後，想法似乎已經有些改變，譯文寫成將來可能會改變\", \"fix\": \"但，體驗過它的力量之後，她的想法似乎有些改變了。\"}, {\"n\": 36, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「있는 거군요」是親手揮舞後發現這麼重的武器竟能輕鬆揮動的驚嘆，譯文寫成詢問自己可不可以揮舞\", \"fix\": \"哇……原來看起來這麼重的武器也可以自由揮舞啊？\"}, {\"n\": 70, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「방식」是指活動的方式，譯文寫成「宗旨」，變成目的與理念不同\", \"fix\": \"我聽說Cinq協會本部所在的西部和東部的行動方式相當不同，您認為具體有哪些差異呢？\"}, {\"n\": 78, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「던지지 않는」是不丟出手套，指下一句提到的本部決鬥申請方式，譯文誤作不脫手套，與後文接不上\", \"fix\": \"所以您才不扔手套啊……\"}]",
+ "ttft_ms": 22725,
+ "type": "result",
+ "duration_ms": 26969,
+ "uuid": "f4c714d7-2819-48d9-bff2-99a42fbbafb4",
+ "ttft_stream_ms": 1186,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1186,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29015,
+ "stop_reason": "end_turn",
+ "session_id": "6610ffbc-d1bc-4e87-9339-b59274bb416b",
+ "total_cost_usd": 0.183217,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22114,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3620,
+  "output_tokens_details": {
+   "thinking_tokens": 2286
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22114
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3620,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22114,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22114,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3620,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22114,
+   "webSearchRequests": 0,
+   "costUSD": 0.183217,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2286,
+   "cacheCreationEphemeral5mInputTokens": 22114,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 28, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是面對不幸而流下的眼淚，以及深植在被貪慾玷汙的鴻璐心象中的可怕實驗；譯文寫成心象被實驗玷汙、直視的對象是淚水，還漏了「不幸」\", \"fix\": \"那只能無止盡地面對不幸而流下的淚水，以及深深刻在鴻璐那被貪慾玷汙的心象之中的淒慘實驗。\"}, {\"n\": 30, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是泰拉有「許多人」患病，譯文寫成「大多」數人都患病\", \"fix\": \"在泰拉生活的許多人們……都因病而苦。\"}, {\"n\": 33, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「오른쪽 손등」是右手手背，譯文寫成右臂\", \"fix\": \"阿米婭展示了她右手手背上附著的黑色晶體。\"}, {\"n\": 34, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「불온한 기색」是令人不安的不祥氣息，譯文寫成「不穩定」，變成在說晶體的狀態不穩\", \"fix\": \"那塊晶體的樣子讓我聯想到H公司後巷的活體手術……但與那不同，有種令人不安的不祥氣息蘊含其中。\"}, {\"n\": 53, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是希望目標有一天能實現的願望，譯文寫成斷定目標肯定會達成\", \"fix\": \"……希望有朝一日，阿米婭小姐的目標一定能夠達成。\"}, {\"n\": 65, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說世上沒有不荒謬的地方，藉此回應辛克萊；譯文寫成形容都市是個處處令人感到荒謬的地方\", \"fix\": \"沒有任何地方是不荒謬的。\"}, {\"n\": 81, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說早就覺得她今天興奮過頭會闖禍，譯文漏了「會闖禍」與早有預感的意思，只剩推測她太興奮\", \"fix\": \"啊哦……我就覺得那傢伙今天太興奮，遲早會闖禍。\"}, {\"n\": 114, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是敲了敲「沒有倒塌」的那一側牆壁，譯文寫成倒塌的牆壁，意思相反\", \"fix\": \"邁爾斯敲了敲沒有倒塌的那側牆壁苦笑著。\"}, {\"n\": 115, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「낮에」是白天，譯文寫成早上，時間不符\", \"fix\": \"這牆壁幾乎沒隔音效果。所以白天……唔，是叫唐吉訶德嗎？那個人說話的聲音大到能聽得一清二楚。\"}, {\"n\": 123, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是反駁說太吵的話自己也會（睡不著），譯文的「就算很吵，我也」變成即使吵也睡得著，條件關係顛倒\", \"fix\": \"你說什麼……把我當笨蛋啊。要是太吵的話，我也會……\"}, {\"n\": 136, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是說唐吉訶德口中的都市充滿了正義的收尾人與令人激動的冒險，譯文寫成都市和收尾人都是冒險故事\", \"fix\": \"唐吉訶德小姐所說的都市……充滿了正義的收尾人和令人雀躍的冒險呢。\"}]",
+ "ttft_ms": 19526,
+ "type": "result",
+ "duration_ms": 29059,
+ "uuid": "6d54fecd-f102-41c8-b3f2-ec0a033ba4c4",
+ "ttft_stream_ms": 1304,
+ "time_to_request_ms": 44,
+ "first_content_frame_ms": 1305,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

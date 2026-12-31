@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22804,
+ "stop_reason": "end_turn",
+ "session_id": "c799694f-cb58-4b6a-96c6-e27081fc7a24",
+ "total_cost_usd": 0.16382200000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22911,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2451,
+  "output_tokens_details": {
+   "thinking_tokens": 2134
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22911
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2451,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22911,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22911,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2451,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22911,
+   "webSearchRequests": 0,
+   "costUSD": 0.16382200000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2134,
+   "cacheCreationEphemeral5mInputTokens": 22911,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 110, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「상관없었죠」是說當時爭執再多也無關緊要（因為亞哈對誰都不關心），譯文寫成「已經無所謂了」，變成現在才不在乎，與下一句的因果也接不上\", \"fix\": \"雖然走得近也代表著會有不少分歧與爭執……嘛，反正那在當時也無關緊要。\"}, {\"n\": 132, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「내가 보았다는 증거」是「證明我見過（金枝）的證據」，譯文「我見過的證據」讀起來變成她看過某項證據，修飾關係錯誤\", \"fix\": \"我來說說能證明我見過它的證據。那根枝條從遠處就散發出了金光。那是一種既耀眼又不至於眩目的，溫和的感覺。\"}]",
+ "ttft_ms": 20633,
+ "type": "result",
+ "duration_ms": 22842,
+ "uuid": "65104709-3800-40bb-8f04-c1a172c3905d",
+ "ttft_stream_ms": 1233,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1233,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

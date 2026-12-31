@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 35094,
+ "stop_reason": "end_turn",
+ "session_id": "2a575150-6d96-49a6-8436-e50d4181fccf",
+ "total_cost_usd": 0.255177,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 34962,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4006,
+  "output_tokens_details": {
+   "thinking_tokens": 3032
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 34962
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4006,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 34962,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 34962,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4006,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 34962,
+   "webSearchRequests": 0,
+   "costUSD": 0.255177,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3032,
+   "cacheCreationEphemeral5mInputTokens": 34962,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 21, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「조심해」是提醒對方小心、別大意，譯文寫成警告對方注意說話的口氣\", \"fix\": \"小心點。你不知道越是被小看的傢伙，越不能掉以輕心嗎？\"}, {\"n\": 37, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是領導者對下屬沉默不語，並把下屬當成用完就丟的道具，譯文寫成下屬是沉默聽命的道具，沉默的一方顛倒\", \"fix\": \"對下屬沉默不語，還將其視為用完就丟的道具的領導者，終將腐敗墮落！\"}, {\"n\": 38, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「자격 없는 자」是沒有資格的人，譯文的「無權之人」會被理解成沒有權力的人\", \"fix\": \"我史思靜，絕不會放任如此沒有資格之人！\"}, {\"n\": 51, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「다듬으면」是把肋骨打磨、修整成形，譯文寫成「保養」，變成維護保存的意思\", \"fix\": \"只要好好打磨，肋骨便可成為最鋒利的刀刃，大腿骨便可成為最結實的鈍器。\"}, {\"n\": 56, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「最想活下去的那傢伙」的骨頭，「最想活」修飾的是人，譯文寫成「他最想活下去的骨頭」，修飾對象錯誤\", \"fix\": \"最想活下去的那傢伙的骨頭……已經成為最適合屠戮的刀刃了呢。\"}, {\"n\": 76, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「어리바리한」是說眼前這個孩子看起來呆頭呆腦、不可靠，譯文寫成質疑決定太草率，批評的對象與內容都不同\", \"fix\": \"老闆，您確定沒問題嗎？他看起來也太呆頭呆腦了吧？\"}, {\"n\": 94, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是射向收尾人卻沒射中的箭飛向營救對象，譯文寫成箭是收尾人自己射偏的，施與受顛倒\", \"fix\": \"沒射中收尾人們的箭，朝著營救對象的方向飛了過去。\"}, {\"n\": 129, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「조막만 한 게」是嘲笑對方個子小，譯文只寫「小姑娘」，使下一句反嘲他沒資格說的笑點無從理解\", \"fix\": \"這小不點……！\"}]",
+ "ttft_ms": 27760,
+ "type": "result",
+ "duration_ms": 35132,
+ "uuid": "20bda227-9a67-4c8d-a615-873d6126d012",
+ "ttft_stream_ms": 1830,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1830,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

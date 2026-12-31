@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 17568,
+ "stop_reason": "end_turn",
+ "session_id": "44d691ca-c17e-4afd-8d16-ef268de8e13d",
+ "total_cost_usd": 0.156282,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22579,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2157,
+  "output_tokens_details": {
+   "thinking_tokens": 1792
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22579
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2157,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22579,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22579,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2157,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22579,
+   "webSearchRequests": 0,
+   "costUSD": 0.156282,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1792,
+   "cacheCreationEphemeral5mInputTokens": 22579,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 49, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「그간의 일」是指這段時間以來發生的種種經過，譯文寫成「最新情況」，與後文從進入圖書館講起的往事不符\", \"fix\": \"……然後名為雷恩的人走上前來，代為向我們說明這段時間以來發生的事。\"}, {\"n\": 75, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「종잡을 수 없는 표정」是讓人捉摸不透的表情，譯文寫成「面露無奈」，變成了另一種明確的情緒\", \"fix\": \"船塢裡，那個叫美香的人手持扳手，帶著令人捉摸不透的表情走了過來。\"}, {\"n\": 109, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「무사하군」是奧提斯親眼確認蟲完好無損的陳述，譯文「沒事吧」成了不確定的詢問或推測\", \"fix\": \"「蟲」平安無事啊。\"}]",
+ "ttft_ms": 14883,
+ "type": "result",
+ "duration_ms": 17622,
+ "uuid": "2636cb5a-dba8-4726-be86-6743bc9d7c65",
+ "ttft_stream_ms": 1215,
+ "time_to_request_ms": 53,
+ "first_content_frame_ms": 1215,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

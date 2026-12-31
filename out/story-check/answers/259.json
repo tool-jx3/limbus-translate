@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20455,
+ "stop_reason": "end_turn",
+ "session_id": "9a0be699-c477-4064-805d-18c0100ab239",
+ "total_cost_usd": 0.144732,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 19849,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2262,
+  "output_tokens_details": {
+   "thinking_tokens": 1789
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 19849
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2262,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 19849,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 19849,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2262,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 19849,
+   "webSearchRequests": 0,
+   "costUSD": 0.144732,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1789,
+   "cacheCreationEphemeral5mInputTokens": 19849,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 91, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「멀찍한 곳」是離眾人有段距離的地方，譯文寫成「不遠的地方」，遠近相反\", \"fix\": \"當其他人忙著和新成員打招呼的時候，維吉里烏斯把我叫到一個稍遠的地方。\"}, {\"n\": 112, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是問接下來的第三波要怎麼應付，此時第三波尚未開始，譯文寫成確認現在已經是第三輪\", \"fix\": \"哈啊……呼……不過這第三輪要怎麼辦啊。\"}, {\"n\": 129, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是中指全員像炮彈一樣被射飛出去，譯文寫成像是被炮彈擊中\", \"fix\": \"為了對抗浪潮集中在一起的中指全員……都像炮彈一樣被射向遠方。\"}, {\"n\": 133, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「스토커 새끼들」是複數，指里卡多與中指的一夥人，譯文寫成只有一個跟蹤狂\", \"fix\": \"哈。我還是搞不清發生了啥事，不過反正已經擺脫了那些煩人的跟蹤狂……\"}]",
+ "ttft_ms": 17338,
+ "type": "result",
+ "duration_ms": 20491,
+ "uuid": "78ff3140-6c74-49b7-b242-1296db69e403",
+ "ttft_stream_ms": 1388,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1388,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

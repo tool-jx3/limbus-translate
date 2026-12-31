@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 36872,
+ "stop_reason": "end_turn",
+ "session_id": "4e3eb7ca-8df5-49f5-a655-b931f0173e35",
+ "total_cost_usd": 0.274632,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 38369,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4127,
+  "output_tokens_details": {
+   "thinking_tokens": 3219
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 38369
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4127,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 38369,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 38369,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4127,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 38369,
+   "webSearchRequests": 0,
+   "costUSD": 0.274632,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3219,
+   "cacheCreationEphemeral5mInputTokens": 38369,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 51, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 說會回到那個時代生活的人「很少」（드물죠），譯文寫成完全沒有人\", \"fix\": \"他們不過是透過這種行為來回顧人生，並為自己現在所擁有的東西感到滿足罷了。真心希望回到那個時代生活的人少之又少。\"}, {\"n\": 73, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是「確認身分」的發條聲（신분을 확인하는），指查驗身分時發出的聲音，譯文寫成象徵他們身分的發條聲\", \"fix\": \"整齊的腳步聲，查驗身分的發條聲，沉重而低沉的話語聲。\"}, {\"n\": 78, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「交不出技術」（내놓지 못한），指沒有能力拿出來，下一句也說她的技術沒有價值，譯文寫成不願讓出技術\", \"fix\": \"為何交不出技術就成了罪過？\"}, {\"n\": 81, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「只要交出玻璃」是承接前句、讓事情結束的辦法，譯文加上「但如果」，變成與前句相反的轉折\", \"fix\": \"只要我回去的話，一切就都結束了。只要我交出玻璃窗……\"}, {\"n\": 85, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是早就知道總會輪到自己（올 줄 알고 있었다），譯文寫成現在知道已經輪到自己，少了早有預料的意思\", \"fix\": \"我早就知道會輪到我。\"}, {\"n\": 87, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「平靜」是形容被帶走的人態度淡然，譯文的「被平靜帶走」變成形容帶走的方式\", \"fix\": \"那些平靜地任人帶走的人……\"}, {\"n\": 95, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是冬天正在到來（오고 있었소），尚未到達，譯文寫成嚴冬已經到了\", \"fix\": \"如此往去……嚴冬將至。\"}, {\"n\": 134, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是巴士沿著林道開進了城鎮入口，譯文寫成才剛駛入通往城鎮的林道，抵達的地點不符\", \"fix\": \"不一會，巴士沿著漸趨寂靜的林道，駛入了城鎮的入口。\"}]",
+ "ttft_ms": 30026,
+ "type": "result",
+ "duration_ms": 36906,
+ "uuid": "489a185b-c8e0-405a-b645-0b117d99264a",
+ "ttft_stream_ms": 1256,
+ "time_to_request_ms": 33,
+ "first_content_frame_ms": 1256,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

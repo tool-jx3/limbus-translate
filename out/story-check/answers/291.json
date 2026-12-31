@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 32910,
+ "stop_reason": "end_turn",
+ "session_id": "ee37f7ec-974c-483b-9438-1988eb0df838",
+ "total_cost_usd": 0.192272,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23889,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3629,
+  "output_tokens_details": {
+   "thinking_tokens": 2768
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23889
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3629,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23889,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23889,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3629,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23889,
+   "webSearchRequests": 0,
+   "costUSD": 0.192272,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2768,
+   "cacheCreationEphemeral5mInputTokens": 23889,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 18, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是孩子正壓抑著煩躁，語氣因而尖銳，譯文寫成難以抑制惱怒\", \"fix\": \"當然……孩子強壓著內心的惱怒，語氣十分尖銳。\"}, {\"n\": 94, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「경건하게」是莊重虔敬地走出來，譯文寫成害怕發抖的「戰戰兢兢」\", \"fix\": \"幾分鐘後，辛克萊神情莊重地出場了。\"}, {\"n\": 103, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「절제된 리듬」是克制、收斂的節奏，譯文寫成「恰當的節奏」\", \"fix\": \"這手腕的搖擺……這陶醉的表情……這克制的節奏……完美！\"}, {\"n\": 104, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「뭔가를 읽고 있어」是少年正在讀取、感受某種東西，譯文寫成在「表達」某種東西\", \"fix\": \"如此冷靜……但這份冷靜反而攪動了我的心緒……這位少年，在解讀著某種東西……\"}, {\"n\": 107, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是燃燒一夜後只剩餘燼的篝火，飛舞的是灰燼，譯文寫成徹夜不熄的篝火與塵土\", \"fix\": \"哦哦……在餘燼中殘留下的火種……被這火種點燃的節奏……配合那節奏表現的動作……這動作簡直是，燃燒了一夜後殘留下來的巨大篝火！在那之中飛散的灰燼正如翩翩起舞般舉行著黎明舞會！\"}, {\"n\": 129, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「평범하고 흔한」修飾的是一時想不起來的「人類」，指平凡常見的人類的時代將結束，譯文寫成「廣為人知的那個觀點」；且 KR 說現在就是最優秀頭腦的時代，不是從現在才開始\", \"fix\": \"如今那平凡又常見的，叫什麼來著……對了，我覺得屬於人類的時代已經接近尾聲了。現在是屬於那些最優秀的頭腦的時代。發自內心地領悟到這一點的人還並不多。\"}]",
+ "ttft_ms": 26693,
+ "type": "result",
+ "duration_ms": 32969,
+ "uuid": "8e0fb5a4-11f3-4bdc-9cc2-8580768343de",
+ "ttft_stream_ms": 1304,
+ "time_to_request_ms": 58,
+ "first_content_frame_ms": 1304,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

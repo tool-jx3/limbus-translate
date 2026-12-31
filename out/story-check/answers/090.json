@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 36074,
+ "stop_reason": "end_turn",
+ "session_id": "71cc3349-80ee-40be-8792-818c36c9f96c",
+ "total_cost_usd": 0.198972,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23845,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3975,
+  "output_tokens_details": {
+   "thinking_tokens": 2817
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23845
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3975,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23845,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23845,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3975,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23845,
+   "webSearchRequests": 0,
+   "costUSD": 0.198972,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2817,
+   "cacheCreationEphemeral5mInputTokens": 23845,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 29, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「或許還留有」憤怒與復仇心的推測，譯文寫成賈丘確實抱有這些情緒\", \"fix\": \"以及雖然不知道他腦中所想，但或許仍對鴻璐抱有憤怒、並因被抄家滅門而懷有復仇心的賈丘。\"}, {\"n\": 75, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是賈丘摸清王照認為有益的事物，並答應讓他得到益處，譯文寫成看透王照為了行有益之事，且自己將實踐此道\", \"fix\": \"我只是看透了他認為有益之事，而告訴他我會使他得益。\"}, {\"n\": 86, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 列出「強大的力量」與「有能的行政」兩項，譯文併成「強而有力的行政」，漏掉了力量這一項\", \"fix\": \"鴻園所需要的是強大的力量與有能的行政。非要再說的話，那就是不落後於其他翼的新技術。\"}, {\"n\": 89, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是猜測賈丘對鴻璐的沉默感到不滿意，譯文寫成只是注意到這點\", \"fix\": \"也許是對此感到不滿……賈丘的視線落在了鴻璐身上。\"}, {\"n\": 94, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「포부」是抱負、志向，指鴻璐連說漂亮話的抱負都沒有，譯文寫成沒膽子\", \"fix\": \"那傢伙也沒有足以舌粲蓮花一番的抱負。\"}, {\"n\": 111, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「或許是」能給的最後機會，譯文斷定為最後一次機會\", \"fix\": \"這是我第一次向你釋出善意……同時也可能是我能給你的最後一次機會。\"}, {\"n\": 112, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是質問對方「打算不知其珍貴就浪費掉嗎」，譯文寫成對方已任其流逝的陳述\", \"fix\": \"你打算不知其貴而任憑流逝嗎。\"}, {\"n\": 117, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是寄望於鴻璐曾經展現過的一絲可能性，譯文寫成期望今後能從他身上看到可能性\", \"fix\": \"即使如此……我寄望於你曾展現出的一絲可能性，而給了你寶貴的時間。\"}, {\"n\": 118, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是準備已久的一切可能被「延誤」的風險，譯文寫成全部付諸流水，程度與意思都不同\", \"fix\": \"甚至承擔了使長久以來所準備的一切遭到延誤的風險。\"}, {\"n\": 125, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是命令鴻璐想出答案並說出口，譯文寫成「方能得到答案」的結果陳述，失去對鴻璐的要求\", \"fix\": \"想出答案，並親口說出來吧。\"}]",
+ "ttft_ms": 27189,
+ "type": "result",
+ "duration_ms": 36124,
+ "uuid": "cc465ee1-c96c-4c7f-8558-674b78d1309c",
+ "ttft_stream_ms": 1238,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 1238,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

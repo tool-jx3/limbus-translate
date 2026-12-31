@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28991,
+ "stop_reason": "end_turn",
+ "session_id": "d3ad12f4-d5d3-4806-83bc-c31782913d22",
+ "total_cost_usd": 0.19208199999999997,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24211,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3539,
+  "output_tokens_details": {
+   "thinking_tokens": 2740
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24211
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3539,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24211,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24211,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3539,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24211,
+   "webSearchRequests": 0,
+   "costUSD": 0.19208199999999997,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2740,
+   "cacheCreationEphemeral5mInputTokens": 24211,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 2, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「한참을」是沉默了好一陣子，譯文寫成只沉默「片刻」，時間長短相反\", \"fix\": \"沉默許久的靛藍老人突然提問。\"}, {\"n\": 21, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是說老人似乎還有能一舉讓連珠炮般的提問安靜下來的能力，譯文只寫成老人沒有回答問題\", \"fix\": \"老人似乎還有能讓這一連串的問題一下子安靜下來的能力……\"}, {\"n\": 36, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「한계에 부딪힐 수 없다」是無法去碰撞、直面極限，譯文寫成不能「突破」極限，變成談能否超越的結果\", \"fix\": \"就是不能直面極限的意思。\"}, {\"n\": 96, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR「이들과의 미래」是我與他們共同的未來，譯文寫成只是「他們的未來」，把但丁自己排除在外\", \"fix\": \"思考並煩惱與他們共同的未來，和給予建議的瞬間是否都是徒勞，這想法在我的腦中揮之不去。\"}, {\"n\": 109, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「불평하기도 무엇 했을 거야」是不太好意思、不便抱怨，譯文寫成抱怨了也不會有什麼改變\", \"fix\": \"那個地方充斥著潮濕的味道又布滿塵埃，就連光照也是黯淡無光，但根據事前調查，孩子好像總是租用這種地方，所以也不太好開口抱怨吧。\"}, {\"n\": 135, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 說分部本身因無法寫進報導的內部情況而正在瓦解，譯文只說「分部正面臨的事情」，漏掉瓦解這項關鍵內容與因果\", \"fix\": \"浮士德知曉南部的事情始末。大量的人被圖書館做成「藏書」，以及因無法刊登在報導上的內部情況，分部本身正逐漸瓦解的事情亦有所耳聞。\"}]",
+ "ttft_ms": 23243,
+ "type": "result",
+ "duration_ms": 29040,
+ "uuid": "075a0b21-730d-475e-8966-8998e4539be5",
+ "ttft_stream_ms": 1250,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 1250,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

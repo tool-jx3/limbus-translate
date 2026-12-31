@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27946,
+ "stop_reason": "end_turn",
+ "session_id": "57af3c07-f6b8-4857-83f1-e06721ccbbef",
+ "total_cost_usd": 0.163342,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21199,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2855,
+  "output_tokens_details": {
+   "thinking_tokens": 2233
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21199
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2855,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21199,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21199,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2855,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21199,
+   "webSearchRequests": 0,
+   "costUSD": 0.163342,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2233,
+   "cacheCreationEphemeral5mInputTokens": 21199,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 52, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是父輩們至今不懂「對媽媽而言」真正珍貴的是什麼，譯文寫成父輩們「身為母親」卻不知道真正重要的事物\", \"fix\": \"妳……妳們父輩……到現在還不知道對媽媽而言真正重要的事物為何啊。\"}, {\"n\": 58, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「打算奪走什麼」都不知道，事情尚未發生，譯文寫成已經奪走\", \"fix\": \"連自己想要奪走什麼都不知道……像是在誇示般喧鬧的那些話語。\"}, {\"n\": 62, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「당신들」是複數，指全體父輩，譯文寫成只針對眼前一人的「你」\", \"fix\": \"你們所重視的一切……我會千刀萬剮地毀掉。\"}, {\"n\": 66, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是疑惑他們為何在鴻璐「一抵達就」詢問離開的日子，譯文漏掉剛抵達，誤作「總是」詢問，並多出「不論有何原因」\", \"fix\": \"究竟是何緣故，他們竟在鴻璐先生剛抵達時便詢問何時離去呢。\"}, {\"n\": 82, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「잘 보여?」是問對方看不看得清楚項鍊，譯文寫成問項鍊好不好看\", \"fix\": \"自你離家以來，為了惦記著你，我做了條顏色一樣的項鍊天天戴著。怎麼樣，看得清楚嗎？\"}]",
+ "ttft_ms": 22890,
+ "type": "result",
+ "duration_ms": 27982,
+ "uuid": "4c58d51e-54c8-4701-9fc7-e5a81c78dd33",
+ "ttft_stream_ms": 1866,
+ "time_to_request_ms": 35,
+ "first_content_frame_ms": 1867,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27043,
+ "stop_reason": "end_turn",
+ "session_id": "d1dc93bd-6770-447f-af82-9794154f3838",
+ "total_cost_usd": 0.168297,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23234,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2594,
+  "output_tokens_details": {
+   "thinking_tokens": 2210
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23234
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2594,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23234,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23234,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2594,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23234,
+   "webSearchRequests": 0,
+   "costUSD": 0.168297,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2210,
+   "cacheCreationEphemeral5mInputTokens": 23234,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 103, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「선선히」是爽快、不猶豫地點頭答應，譯文寫成「誠摯地」，變成態度真誠的意思\", \"fix\": \"被稱為村長的人，看了阿米婭的右袖一眼立刻爽快地點了點頭。\"}, {\"n\": 109, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「무슨 수로」是問用什麼方法在海岸生存，譯文「為何能」變成問原因，也和村長下一句針對「怎麼能」的回答對不上\", \"fix\": \"你們是用什麼方法在這種「海岸」生活的？\"}, {\"n\": 134, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是刻意裝作沒察覺那股快要變得有點尷尬的氣氛，譯文寫成氣氛已經變尷尬，而且是試著撐過去\", \"fix\": \"我們努力裝作沒察覺那似乎快變得有些尷尬的氣氛，走進了附近的一棟空屋。\"}]",
+ "ttft_ms": 23955,
+ "type": "result",
+ "duration_ms": 27083,
+ "uuid": "ecc1af49-02da-49e8-a9ea-4d76ef73b7ee",
+ "ttft_stream_ms": 1386,
+ "time_to_request_ms": 39,
+ "first_content_frame_ms": 1386,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

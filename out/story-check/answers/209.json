@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26722,
+ "stop_reason": "end_turn",
+ "session_id": "d7eb3abd-5149-4218-8348-de1af03141b5",
+ "total_cost_usd": 0.22685200000000003,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 32625,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3174,
+  "output_tokens_details": {
+   "thinking_tokens": 2818
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 32625
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3174,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 32625,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 32625,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3174,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 32625,
+   "webSearchRequests": 0,
+   "costUSD": 0.22685200000000003,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2818,
+   "cacheCreationEphemeral5mInputTokens": 32625,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 105, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說高層策劃時大概就沒指望別人（如索德）能理解這項安排，譯文寫成沒打算讓隊員們互相理解\", \"fix\": \"這項計畫大概本來就沒指望能得到理解吧。\"}, {\"n\": 113, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「섭한 말」是指對方的話見外、令人不快，譯文寫成「淒涼的話」，意思不符\", \"fix\": \"說這什麼傷人的話。老夫寧願活於瓶底，也不願寄人籬下。\"}, {\"n\": 129, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是在回應前一句的辛克萊，後文又以「至少有一個像首席弟子」稱讚惜春作對比，譯文用「妳」變成在說惜春的表情\", \"fix\": \"呵呵，老夫可沒教過你在敵人面前擺出這種表情。\"}]",
+ "ttft_ms": 23987,
+ "type": "result",
+ "duration_ms": 26772,
+ "uuid": "5bb17769-98c6-4696-83b5-fec266e841ab",
+ "ttft_stream_ms": 1270,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 1270,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

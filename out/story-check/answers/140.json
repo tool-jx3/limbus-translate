@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24530,
+ "stop_reason": "end_turn",
+ "session_id": "0f54bc93-bb34-45a1-bca4-b15e23793470",
+ "total_cost_usd": 0.166232,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23021,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2544,
+  "output_tokens_details": {
+   "thinking_tokens": 2223
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23021
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2544,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23021,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23021,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2544,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23021,
+   "webSearchRequests": 0,
+   "costUSD": 0.166232,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2223,
+   "cacheCreationEphemeral5mInputTokens": 23021,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 41, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是密碼只有「把它插上去的人」才知道，譯文只寫「本人」，漏掉所指對象，容易誤解成被刺的人或說話者自己\", \"fix\": \"唔嗯……雖、雖然我知道運作原理，但是密碼只有把它刺進去的人才知道，不、不過我也會努力想辦法的！\"}, {\"n\": 89, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是但丁推測良秀若對實現願望半信半疑，就不會一路跟隨「我和維吉里烏斯」，譯文把半信半疑與追隨的人寫成「我」，還漏掉「我」也是被追隨的對象\", \"fix\": \"即使說是契約……如果她對實現願望還半信半疑的話，也不會追隨我和維吉里烏斯至今吧。\"}]",
+ "ttft_ms": 22156,
+ "type": "result",
+ "duration_ms": 24567,
+ "uuid": "02e9d4da-8ce1-4bcd-aa18-15039e9a4d83",
+ "ttft_stream_ms": 1307,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1307,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

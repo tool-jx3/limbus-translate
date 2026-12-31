@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 18541,
+ "stop_reason": "end_turn",
+ "session_id": "37477e4a-38ee-49be-908d-b382ec1a1f42",
+ "total_cost_usd": 0.148627,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21096,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2145,
+  "output_tokens_details": {
+   "thinking_tokens": 1702
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21096
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2145,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21096,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21096,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2145,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21096,
+   "webSearchRequests": 0,
+   "costUSD": 0.148627,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1702,
+   "cacheCreationEphemeral5mInputTokens": 21096,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 29, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「얻고자 했던」是他們想藉由傷害人類來獲得幸福（意願），譯文寫成只有傷害人類才能獲得幸福（能力與條件）\", \"fix\": \"作為血魔，想透過傷害人類來獲得幸福的他們……沒有被父親寬恕的時候。\"}, {\"n\": 36, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「여전히」是笑聲仍然持續迴響，譯文「又迴響起」變成停止後再次響起\", \"fix\": \"走廊裡依然迴響著父親和騎士的笑聲。\"}, {\"n\": 97, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是父親幼稚的夢正在得到（人們的）認同，譯文寫成說話者自己認同了那個夢\", \"fix\": \"父親那幼稚的夢……正在得到認同。\"}, {\"n\": 140, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是當面對父親說「我們也拋棄了您（당신）」，譯文用「他」，變成向旁人談論父親，與後文的「您」不符\", \"fix\": \"……所以我們也拋棄了您。\"}]",
+ "ttft_ms": 15563,
+ "type": "result",
+ "duration_ms": 18593,
+ "uuid": "d5401d38-60c1-46ae-9803-314a33a8028a",
+ "ttft_stream_ms": 1522,
+ "time_to_request_ms": 51,
+ "first_content_frame_ms": 1522,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 18232,
+ "stop_reason": "end_turn",
+ "session_id": "0e7ce561-a5d1-4ed0-8b2b-639a5e7e09f2",
+ "total_cost_usd": 0.143372,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21241,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 1846,
+  "output_tokens_details": {
+   "thinking_tokens": 1721
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21241
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1846,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21241,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21241,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 1846,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21241,
+   "webSearchRequests": 0,
+   "costUSD": 0.143372,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1721,
+   "cacheCreationEphemeral5mInputTokens": 21241,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 38, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「무게다」是賈丘斷定地告訴眾人這就是鴻園家主的份量，ZH 句尾加了「嗎」，變成他自己在疑問或剛領悟\", \"fix\": \"……這就是鴻園家主該承受的重擔。\"}]",
+ "ttft_ms": 17647,
+ "type": "result",
+ "duration_ms": 18280,
+ "uuid": "5c4be083-c9e7-4beb-bbfc-9250d7ea13d0",
+ "ttft_stream_ms": 1280,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 1280,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

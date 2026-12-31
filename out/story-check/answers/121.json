@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 21488,
+ "stop_reason": "end_turn",
+ "session_id": "8eed24c2-b645-4767-887a-38d7bb69a277",
+ "total_cost_usd": 0.156382,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21755,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2368,
+  "output_tokens_details": {
+   "thinking_tokens": 1838
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21755
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2368,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21755,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21755,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2368,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21755,
+   "webSearchRequests": 0,
+   "costUSD": 0.156382,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1838,
+   "cacheCreationEphemeral5mInputTokens": 21755,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 9, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是指令與孩子的意識以難以察覺的剎那「之差」相互咬合（呼應前句的迴響），譯文漏掉「差」，變成在剎那間契合\", \"fix\": \"指令與孩子的意識，必須以極其細微……甚至難以察覺的剎那之差相互契合才行吧。\"}, {\"n\": 13, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「색색이 황홀하고」是指色彩繽紛、絢爛迷人，譯文「形色恍惚」在中文是神情恍惚、精神不集中的意思\", \"fix\": \"要吾帶回色彩絢爛迷人……行於抗拒受人銘記之道者的衣裳\"}, {\"n\": 31, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「自行認定為指令的概念」作受詞，後面的動詞被遮蔽；譯文寫成概念把自身認知為指令，還把受詞改成「概念是■」的主詞句\", \"fix\": \"把自行認定為指令的概念■……\"}, {\"n\": 50, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「등쳐먹고」是詐取、壓榨他人錢財，譯文誤作「盯著我背後」，漏掉被人榨取利益的意思\", \"fix\": \"我周圍總是些只想壓榨我，虎視眈眈地準備捅刀子的混蛋……\"}]",
+ "ttft_ms": 17534,
+ "type": "result",
+ "duration_ms": 21525,
+ "uuid": "ed2f04e4-c080-4aa0-8750-66eea5c6595c",
+ "ttft_stream_ms": 1415,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1415,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

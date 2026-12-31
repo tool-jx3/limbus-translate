@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22605,
+ "stop_reason": "end_turn",
+ "session_id": "9b0887d6-6f29-40b8-85e3-5e79d6e63fbd",
+ "total_cost_usd": 0.16950199999999999,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23155,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2674,
+  "output_tokens_details": {
+   "thinking_tokens": 2023
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23155
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2674,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23155,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23155,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2674,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23155,
+   "webSearchRequests": 0,
+   "costUSD": 0.16950199999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2023,
+   "cacheCreationEphemeral5mInputTokens": 23155,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 18, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「검 좀 휘두른다는 놈들」指劍術有兩下子的人，譯文寫成「想要揮劍的人」，把有本事說成有意願\", \"fix\": \"是因為投奔了拇指嗎……怪不得那些劍術有兩下子的人都紛紛自創流派，到別的地方去了。你說是吧？\"}, {\"n\": 28, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR「자신과 같이」是「像自己一樣」真心對待劍的人很少見，譯文誤作「為了自己」\", \"fix\": \"但，和自己一樣真心對待劍的人寥寥無幾。\"}, {\"n\": 40, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是孩子用威嚴的聲音指向對面的某個人（要部下當心他），譯文寫成「命令對面的人」，動作與說話對象都錯了\", \"fix\": \"簡直不像是昨天還喝得醉醺醺的傢伙，那孩子用威嚴的口吻，指向對面的某個人。\"}, {\"n\": 122, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「아는 척을 해 오지 않았다」是克羅默不會來打招呼搭話，譯文寫成不會「擺出親切的樣子」，變成態度不親切\", \"fix\": \"奇怪的是，在德米安找我的日子裡，克羅默就不會來跟我打招呼。\"}, {\"n\": 137, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「부러 말하지 않았다」是刻意不說，譯文寫成「不敢」分享，把有意的選擇說成沒有膽量\", \"fix\": \"儘管他似乎在意著我身上的許多事情，但我刻意沒有告訴他。\"}]",
+ "ttft_ms": 17905,
+ "type": "result",
+ "duration_ms": 22655,
+ "uuid": "b8659e1f-ae97-49e5-8adf-3e701f68de77",
+ "ttft_stream_ms": 1223,
+ "time_to_request_ms": 49,
+ "first_content_frame_ms": 1223,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

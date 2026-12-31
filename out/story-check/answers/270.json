@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 27328,
+ "stop_reason": "end_turn",
+ "session_id": "2818f841-a0e2-47d2-a717-4e39b02c46ff",
+ "total_cost_usd": 0.18959700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24094,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3444,
+  "output_tokens_details": {
+   "thinking_tokens": 2666
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24094
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3444,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24094,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24094,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3444,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24094,
+   "webSearchRequests": 0,
+   "costUSD": 0.18959700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2666,
+   "cacheCreationEphemeral5mInputTokens": 24094,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 1, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 明說同時倒下的是「三名」LCA隊員，譯文漏掉人數，讀起來像是全隊倒下\", \"fix\": \"無聲無息地，戒備著三個方向並緩緩前進的三名LCA隊員同時倒下。\"}, {\"n\": 22, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「절도 있는」是俐落有度、有紀律的意思，與前面的從容形成對比，譯文寫成「游刃有餘」，只是重複從容之意\", \"fix\": \"<從從容容……卻又俐落有度的步伐。>\"}, {\"n\": 23, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 是殺害了「數十名」LCA隊員的人慢慢「轉過身」面向我們，譯文寫成「數名」，且把轉身誤為走過來\", \"fix\": \"那名將數十名LCA隊員殺死的人……伴隨著緩慢的腳步聲，慢慢地轉身面向了我們。\"}, {\"n\": 43, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「如果真如剛才與LCE的無線電通訊所說，經理就有危險」，譯文寫成以「剛才才接上無線電」為條件，條件的內容錯了\", \"fix\": \"不對，如果……真如剛才和LCE的無線電通訊所說，經理正處於危險……！\"}, {\"n\": 88, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「역겨움」是噁心、作嘔的感覺，譯文誤譯為「恐懼」\", \"fix\": \"不。噁心這一情緒對我並沒有什麼影響。\"}, {\"n\": 106, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是鴻園動盪，連和朋友玩都沒辦法，在這種時候久違地看到了笑容而高興，譯文寫成看到不能出門的朋友們而露出微笑，把看到的對象弄錯了\", \"fix\": \"聽說因為鴻園動盪不安，連和朋友們玩都沒辦法，所以久違地看到笑容……妳很高興呢。\"}]",
+ "ttft_ms": 21815,
+ "type": "result",
+ "duration_ms": 27377,
+ "uuid": "f05109ae-79c9-4439-bf49-c7e62a6cb777",
+ "ttft_stream_ms": 1439,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 1439,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

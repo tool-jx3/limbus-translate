@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 19437,
+ "stop_reason": "end_turn",
+ "session_id": "a2b69894-0f8e-4985-8615-769fb21042e7",
+ "total_cost_usd": 0.171502,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24935,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2329,
+  "output_tokens_details": {
+   "thinking_tokens": 1876
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24935
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2329,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24935,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24935,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2329,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24935,
+   "webSearchRequests": 0,
+   "costUSD": 0.171502,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1876,
+   "cacheCreationEphemeral5mInputTokens": 24935,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 18, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「이게 필요한 이유」是問對方是否有需要「這東西」（指被當成累贅的她）的理由，譯文寫成有必須「這樣做」的理由\", \"fix\": \"依路秋調查到的……你跟她什麼關係都沒有……你難道有什麼需要她的理由嗎？\"}, {\"n\": 19, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「꾸역꾸역 가지고 다니는」是指勉強把她一直帶在身邊，譯文寫成「只能硬上」，變成硬著頭皮行動或開打的意思\", \"fix\": \"為了那個目的……你進退兩難，看到你只能勉強把她帶在身邊的模樣……\"}, {\"n\": 20, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「어쩔 수 없이 주운 건가」是問是否為了理想的未來而不得已撿下她，譯文寫成只能把想殺她的念頭拋諸腦後，漏掉了撿來收留的意思\", \"fix\": \"她是像門票……或是那邊的教材那樣……就算礙眼到想要殺掉，但為了理想的未來，才不得已撿回來的嗎？\"}]",
+ "ttft_ms": 16308,
+ "type": "result",
+ "duration_ms": 19474,
+ "uuid": "bea40580-85e8-478c-a683-1ada625eac54",
+ "ttft_stream_ms": 1484,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1485,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

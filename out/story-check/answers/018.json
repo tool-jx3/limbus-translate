@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 33220,
+ "stop_reason": "end_turn",
+ "session_id": "75d07c40-4d1f-48aa-b4a3-d7a4c6e285f8",
+ "total_cost_usd": 0.174062,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 19647,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3779,
+  "output_tokens_details": {
+   "thinking_tokens": 2848
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 19647
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3779,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 19647,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 19647,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3779,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 19647,
+   "webSearchRequests": 0,
+   "costUSD": 0.174062,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2848,
+   "cacheCreationEphemeral5mInputTokens": 19647,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 6, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「아무 연고도 없이」是說自己沒有任何人脈關係，譯文寫成辦公室裡全是陌生人\", \"fix\": \"即使熬夜完成了那些大家都不想做的工作，想要在毫無人脈的情況下獲得辦公室的認可還是很難的。\"}, {\"n\": 32, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「둘러멨다」是把倒地的罪人一個個扛上肩（要搬去復活），譯文寫成只是扶起\", \"fix\": \"這麼說著，尤莉摘下了防毒面具，一臉淡然地將倒地的罪人們逐個扛到肩上。\"}, {\"n\": 43, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說對方剛才似乎並沒有要求自己回答，譯文寫成自己沒有義務回覆\", \"fix\": \"我不認為你有特別要求我回答。\"}, {\"n\": 44, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR「그래도 눈치라는 게 있잖아」是指就算沒被要求回答也該懂得看氣氛，譯文只剩「就是，拜託老兄」，漏掉了這層責備\", \"fix\": \"就算這樣，也該懂得看氣氛吧……你真的打算在別人說你壞話的時候也就這麼坐著？\"}, {\"n\": 61, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說光看著這孩子就覺得故事已經滿滿當當（所以其他的下次再說），譯文寫成足以說明全部問題\", \"fix\": \"因為現在，光是看著這個孩子乾嚼止痛藥的樣子，就覺得故事已經滿滿當當了。\"}, {\"n\": 109, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是提出的問題沒有得到回答，譯文寫成對方給了似是而非的回答\", \"fix\": \"我的提問得不到回答，讓我自然而然地失去了和他正常交談的希望。\"}, {\"n\": 130, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 承接上句「博士您……」，是說博士是我們邊獄島的一員，譯文把主詞寫成「我們」\", \"fix\": \"是我們「邊獄島」的一員。\"}, {\"n\": 144, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「머, 머리가…」是但丁說自己的頭（不舒服），譯文寫成「你、你是……」，意思完全不同\", \"fix\": \"<頭、我的頭……>\"}]",
+ "ttft_ms": 26550,
+ "type": "result",
+ "duration_ms": 33264,
+ "uuid": "807b199d-9dbc-4db8-960f-b3c45dd0eb69",
+ "ttft_stream_ms": 1311,
+ "time_to_request_ms": 44,
+ "first_content_frame_ms": 1311,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

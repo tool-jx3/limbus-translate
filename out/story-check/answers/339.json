@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 23230,
+ "stop_reason": "end_turn",
+ "session_id": "314bf5ed-5e3b-45c6-896c-9a691b417363",
+ "total_cost_usd": 0.159667,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21944,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2485,
+  "output_tokens_details": {
+   "thinking_tokens": 2045
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21944
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2485,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21944,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21944,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2485,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21944,
+   "webSearchRequests": 0,
+   "costUSD": 0.159667,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2045,
+   "cacheCreationEphemeral5mInputTokens": 21944,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 13, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是問按下按鈕後，我們在這個區域要做的事是否就結束了，譯文漏掉「在這個區域」，又多出「再前往下一片區域」，變成去了下一區才算結束\", \"fix\": \"<我們只要按下按鈕，在這片區域要做的事就結束了？>\"}, {\"n\": 68, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「어떻게」是問「怎麼做到的」，與下一句「如何拿到第一」相連，譯文誤作詢問原因的「為什麼」\", \"fix\": \"……怎麼……\"}, {\"n\": 69, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是問對方「怎麼拿到第一名的」，譯文變成質問「為什麼要拿第一」，把方法問成了動機\", \"fix\": \"你是怎麼拿到第一的？\"}, {\"n\": 138, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是羅佳自誇「我就是很厲害」，沒有變化的意思，譯文寫成「也變厲害了點」，成了自己比以前進步\", \"fix\": \"我還挺厲害的吧？\"}]",
+ "ttft_ms": 20214,
+ "type": "result",
+ "duration_ms": 23261,
+ "uuid": "45f72b9b-adf5-4e32-af95-83bff1004be4",
+ "ttft_stream_ms": 1634,
+ "time_to_request_ms": 30,
+ "first_content_frame_ms": 1635,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

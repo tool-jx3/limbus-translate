@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 31684,
+ "stop_reason": "end_turn",
+ "session_id": "83d8128a-639b-4a1b-9e19-6ff3c3c1bb96",
+ "total_cost_usd": 0.197817,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24730,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3696,
+  "output_tokens_details": {
+   "thinking_tokens": 3218
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24730
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3696,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24730,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24730,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3696,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24730,
+   "webSearchRequests": 0,
+   "costUSD": 0.197817,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3218,
+   "cacheCreationEphemeral5mInputTokens": 24730,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 15, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是小姐踏上了無法問候安否的漫長冒險，譯文省略主詞又寫「無法向您問候的旅程」，變成寫信的自己踏上旅程\", \"fix\": \"因為您踏上了無法問候安否的漫長冒險，故此寫下這封無法傳遞的信詢問。\"}, {\"n\": 21, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「超過一生半數的時間」，譯文只寫成「半數時間」\", \"fix\": \"此生超過半數的時間都被繫著繩子於某處生活，如此這般的自由令我感到陌生。\"}, {\"n\": 108, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是奧提斯用頭部動作指向莫梭，示意在問他，譯文寫成向莫梭點頭，變成致意或同意\", \"fix\": \"奧提斯用頭朝莫梭的方向示意了一下。\"}, {\"n\": 144, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「억울하다」是覺得委屈、不服氣，譯文寫成「令人沮喪」，情緒的意思不同\", \"fix\": \"那個時候的情況真的十分緊急，因此被這樣追究責任實在是讓人覺得有些委屈。\"}]",
+ "ttft_ms": 28339,
+ "type": "result",
+ "duration_ms": 31722,
+ "uuid": "55c94d4d-50c8-4784-9a83-d5478da28d07",
+ "ttft_stream_ms": 1218,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1218,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29717,
+ "stop_reason": "end_turn",
+ "session_id": "4b460dcb-f9a3-4894-9c7f-4cd5eaf6ca40",
+ "total_cost_usd": 0.174507,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21132,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3430,
+  "output_tokens_details": {
+   "thinking_tokens": 2470
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21132
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3430,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21132,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21132,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3430,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21132,
+   "webSearchRequests": 0,
+   "costUSD": 0.174507,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2470,
+   "cacheCreationEphemeral5mInputTokens": 21132,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 22, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「내리치다」是拿時鐘往頭上砸下去，譯文「拋擲」變成把鬧鐘丟過去\", \"fix\": \"其實……拿鬧鐘砸在你頭上的，是我……\"}, {\"n\": 23, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是紙從這裡被截斷、後半段不見了（之後鴻璐撿回那一片），譯文寫成整張紙被撕成碎片\", \"fix\": \"至於此事是如何發生的，要說到……（紙張從此處被撕去）\"}, {\"n\": 44, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「尚未被證明的現象」，譯文寫成「無法證明的現象」，把未發生弄成不可能\", \"fix\": \"嗯……未經證明的現象……不觀測就難以證實……\"}, {\"n\": 63, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「등하불명」是燈下黑，指犯人就在身邊卻沒發現，譯文「當局者迷」是指當事人看不清事情，意思不同\", \"fix\": \"真是燈下黑啊。\"}, {\"n\": 130, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是把縫合線繞上針的環孔（針眼），譯文「輪針」變成另一種針具，也與下一句選用的2號縫針不符\", \"fix\": \"將縫合用的線卷上針眼。\"}, {\"n\": 131, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「봉합근」是用肌肉與肌腱撚成、供縫合用的筋線，譯文「縫匠肌」是大腿上的一條肌肉，且漏掉這是要捲上針的線\", \"fix\": \"選用2號縫針，捲上的則是用喙肱肌以及後腿的阿基里斯腱作為素材，以Z撚法製成的第27號縫合筋。\"}, {\"n\": 139, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是想把戒指本身一圈圈盤繞上去（兩圈、三圈），譯文寫成往戒指上纏繞東西，受詞弄錯\", \"fix\": \"雖然嘗試過依照導覽員所指點的概念，基於希望能將戒指盤繞上兩圈甚至三圈的慾望，試著去對作品產生執著，但現在已確認我並沒有那種慾望。\"}, {\"n\": 141, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「충동적」是衝動的，譯文看成「衝擊性」\", \"fix\": \"相關小課題意在親身體會野性與衝動的感受，但……\"}]",
+ "ttft_ms": 22549,
+ "type": "result",
+ "duration_ms": 29750,
+ "uuid": "31ec1027-dd18-40d9-9204-c30bee276cbc",
+ "ttft_stream_ms": 1560,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1560,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

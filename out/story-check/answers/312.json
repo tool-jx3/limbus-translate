@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 35562,
+ "stop_reason": "end_turn",
+ "session_id": "64c4f376-f45f-4613-8305-6bb7491c321f",
+ "total_cost_usd": 0.200262,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23207,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4199,
+  "output_tokens_details": {
+   "thinking_tokens": 3045
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23207
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4199,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23207,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23207,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4199,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23207,
+   "webSearchRequests": 0,
+   "costUSD": 0.200262,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3045,
+   "cacheCreationEphemeral5mInputTokens": 23207,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 5, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是希望女兒今後能不接觸這些東西活下去的擔憂，譯文「本來應該」變成女兒已經被牽扯進去\", \"fix\": \"女兒……可得遠離這些黑暗的東西活下去才行啊。\"}, {\"n\": 21, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是回憶當時「好像是」經常下雨的時期，表示不確定的推測，譯文「恰似」變成比喻\", \"fix\": \"那時似乎正值經常降雨之時。\"}, {\"n\": 35, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是叫對方不必把話聽得太複雜（듣다，解讀），譯文寫成不必說得拐彎抹角\", \"fix\": \"無需解讀得如此複雜曲折。就只是並未實行而已。\"}, {\"n\": 37, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「반파」是使其半毀，譯文寫成整個摧毀，程度不符\", \"fix\": \"將南部Zwei協會摧毀過半似乎過於顯眼，不知不覺成為了都市之星……\"}, {\"n\": 57, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「살려주기로」是完成作業就饒小狗一命，譯文寫成授予自由，失去以性命要脅的意思\", \"fix\": \"自古以來，子女的教育都是父母的苦惱與擔憂。因此我們父輩為了女兒，曾拾起嚴厲的教鞭。將螺旋樁釘入心愛之小狗，完成作業才饒牠一命。小狗理當會放入時間金庫中，無限延長時間，安全保存。世人不也稱其為震撼教育嗎？\"}, {\"n\": 59, \"level\": \"clear\", \"type\": \"漏譯增譯\", \"why\": \"KR 明說女兒「殺得」比預期更快更俐落，譯文只寫「完成了」，漏掉作業內容是殺人的關鍵資訊\", \"fix\": \"女兒非常聰穎，很快便完成作業歸來。比我們預期更快且俐落地殺掉了。呵呵……實在令人欣慰。\"}, {\"n\": 61, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「새로 생긴 딸」是這次新有了的女兒，且已展現才華，譯文寫成「新出生」，變成剛生下的嬰兒\", \"fix\": \"這次新得到的女兒雖也才華出眾……但無法獲得這種天生的時間適性。哈啊，到底何時才會歸來呢……\"}, {\"n\": 109, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「시현」是當場展示、演示解答，譯文「道出」寫成用言語說出\", \"fix\": \"從現在開始，按照呼叫的順序，將你們不老、不死、長生的珍貴答案一一展示出來。\"}, {\"n\": 110, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是若無法當場演示解答就須拿出真實證據，譯文寫成無法用言語給出答案，條件不同\", \"fix\": \"若是無法當場演示答案，便須展示出無偽的證明來作為回應。\"}]",
+ "ttft_ms": 28192,
+ "type": "result",
+ "duration_ms": 35624,
+ "uuid": "56d706e6-c046-41c7-8912-923b1505d25e",
+ "ttft_stream_ms": 1600,
+ "time_to_request_ms": 62,
+ "first_content_frame_ms": 1600,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

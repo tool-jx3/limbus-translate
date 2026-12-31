@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26561,
+ "stop_reason": "end_turn",
+ "session_id": "d26d95fb-2c4b-4196-ad09-7954f0252d21",
+ "total_cost_usd": 0.16314700000000001,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20956,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2906,
+  "output_tokens_details": {
+   "thinking_tokens": 2269
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20956
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2906,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20956,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20956,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2906,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20956,
+   "webSearchRequests": 0,
+   "costUSD": 0.16314700000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2269,
+   "cacheCreationEphemeral5mInputTokens": 20956,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 15, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「比任何時候都更長地」吐出煙，譯文只寫成緩慢吐煙，漏掉了與平時的比較\", \"fix\": \"格里高爾點上了菸，並比以往任何時候都更長地吐出了煙息。\"}, {\"n\": 95, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「깃털」（羽）指翼的職員，且沒有「只有」之意，譯文寫成「只有無辜的居民」\", \"fix\": \"考慮到上次有無辜的羽被捲入，因此暫且不提。但此次事件涉及到一系列與K公司有直接聯繫的研究員和研究所……\"}, {\"n\": 96, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說即使與有關聯的地方相連，這件事仍值得封鎖在煙幕中隱瞞，譯文寫成K公司不想與這件事扯上關係\", \"fix\": \"即使與有關聯的地方相連，這也是件值得封鎖在煙幕之中的事，不是嗎？\"}, {\"n\": 116, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是自己失去了太多，已無法只計較利益與損失來行動，譯文寫成「若只考慮利益和損失，我也失去了很多」，邏輯顛倒\", \"fix\": \"我的意思是，我也失去了太多東西，沒辦法再只計較利益和損失來行動了。\"}, {\"n\": 143, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是旁白的聲音變得模糊不清，譯文寫成聲音遲疑了片刻\", \"fix\": \"剎那間，旁白的聲音變得模糊，隨後暫時陷入沉默。\"}]",
+ "ttft_ms": 21895,
+ "type": "result",
+ "duration_ms": 26594,
+ "uuid": "e5bbf9d6-b8a0-44b9-b72f-8f1b15539efa",
+ "ttft_stream_ms": 1338,
+ "time_to_request_ms": 33,
+ "first_content_frame_ms": 1338,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

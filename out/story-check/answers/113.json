@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 20144,
+ "stop_reason": "end_turn",
+ "session_id": "5db22df4-4c0c-471a-9d24-6f0d0d0dd71a",
+ "total_cost_usd": 0.148232,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20525,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2268,
+  "output_tokens_details": {
+   "thinking_tokens": 1612
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20525
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2268,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20525,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20525,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2268,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20525,
+   "webSearchRequests": 0,
+   "costUSD": 0.148232,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1612,
+   "cacheCreationEphemeral5mInputTokens": 20525,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 13, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「我只能眼看著審判庭的人把阿戈爾人一個個抓走的某一天」，譯文漏掉「只是看著」，變成單純敘述抓人的那天\", \"fix\": \"某一天，我只是眼睜睜看著從審判庭來的人，將阿戈爾人一個接一個帶走。\"}, {\"n\": 14, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 映入眼簾的是恐魚的標本「和資料」，譯文漏掉了資料\", \"fix\": \"突然，我的視線停留在正在研究的恐魚標本與資料上。\"}, {\"n\": 17, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「並非只說了謊話」，即有真有假，譯文漏掉「只」，變成完全沒有以謊言欺騙\", \"fix\": \"她對吾等……並非全是以虛言玩弄啊。\"}, {\"n\": 33, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的 허락하다 是「允許」，承接上一句都市的人是否允許，指我們不會答應，譯文誤作「原諒」\", \"fix\": \"我不認為我們會允許這種事。\"}, {\"n\": 94, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 브리칭 是 breaching，指破門突入收容單元，譯文「肅清」是清除殲滅的意思\", \"fix\": \"破門突入！\"}, {\"n\": 140, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 죽을 것 같이 무서워요 是「怕得要死」，形容對下船艙的恐懼程度，譯文寫成害怕的對象是死亡\", \"fix\": \"船長！比普不想到船艙裡。比普怕得要死，非常害怕。\"}]",
+ "ttft_ms": 15345,
+ "type": "result",
+ "duration_ms": 20189,
+ "uuid": "03f74965-c1e8-4511-bb22-bb9871c4b41f",
+ "ttft_stream_ms": 1825,
+ "time_to_request_ms": 45,
+ "first_content_frame_ms": 1825,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

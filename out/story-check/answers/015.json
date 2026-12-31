@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24786,
+ "stop_reason": "end_turn",
+ "session_id": "8d5961f8-d10b-4c2a-acf2-8d7a6dc3f63d",
+ "total_cost_usd": 0.180537,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23718,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3085,
+  "output_tokens_details": {
+   "thinking_tokens": 2222
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23718
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3085,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23718,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23718,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3085,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23718,
+   "webSearchRequests": 0,
+   "costUSD": 0.180537,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2222,
+   "cacheCreationEphemeral5mInputTokens": 23718,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 2, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「술잔을 나누신 지 얼마 되지 않아」指與前副會長交杯結義（幫派的結盃儀式）才沒多久，譯文寫成剛喝完酒，變成是因為酒後才這麼說\", \"fix\": \"副會長……我明白您和她才剛交杯結義不久，所以會這麼說，但幹我們這一行的，像這樣消失不是什麼稀罕事情。\"}, {\"n\": 7, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「실례하겠습니다」在此是被以實瑪利威嚇後告退離開的話，譯文「恕我冒昧」變成為自己的唐突致歉\", \"fix\": \"……恕我先告退了。\"}, {\"n\": 12, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「쥐뿔도 모르는 상태에선」是說自己在什麼都不懂的狀態下只感到沉重的責任，譯文「不知為何」變成不明白為什麼會有這種感受\", \"fix\": \"但實際收下這把刀後，在什麼都不懂的狀態下，只能感受到沉重的責任感。\"}, {\"n\": 25, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「멋대로 기어오르고 자빠졌네요」是罵對方放肆、爬到自己頭上來，「자빠졌다」是粗俗的貶斥語氣，譯文誤作擅自突圍並倒下\", \"fix\": \"如今你倒是放肆地爬到我頭上來了呢。這可不是開玩笑的時候。\"}, {\"n\": 33, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是以實瑪利心想，部下僅憑兩三人就殺出通往對方幫派代表的路，自己該回報這份功勞；譯文寫成要敵方為此付出代價，付出者與對象都錯了\", \"fix\": \"他們只憑兩三個人就殺出了通往對方幫派代表的路，我總得回報這份功勞才行。\"}, {\"n\": 107, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是有東西（下一句提到的罪種）從關著人的實驗管裡爬出來，「사람들이 갇혀 있는」只是修飾實驗管；譯文寫成被關的人自己爬出來\", \"fix\": \"有東西正在從關著人的實驗管裡爬出來……！\"}]",
+ "ttft_ms": 18548,
+ "type": "result",
+ "duration_ms": 24839,
+ "uuid": "47955006-c605-4fd8-a88a-8a98a65381c9",
+ "ttft_stream_ms": 1352,
+ "time_to_request_ms": 53,
+ "first_content_frame_ms": 1353,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

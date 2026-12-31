@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 33084,
+ "stop_reason": "end_turn",
+ "session_id": "5267e79a-f53f-4089-b8ad-b23d64d33152",
+ "total_cost_usd": 0.196077,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23210,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3989,
+  "output_tokens_details": {
+   "thinking_tokens": 2887
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23210
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3989,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23210,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23210,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3989,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23210,
+   "webSearchRequests": 0,
+   "costUSD": 0.196077,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2887,
+   "cacheCreationEphemeral5mInputTokens": 23210,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 5, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「잠시 만끽하고 있으렴」是要對方暫且享受一陣子，暗示坐不久，譯文寫成「慢慢品嘗」，時間長短的意思相反\", \"fix\": \"好吧，好不容易才爭取到的家主之位，妳就暫且品嘗一陣子吧。\"}, {\"n\": 15, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「코가 비뚤어진 것」是說寶玉的鼻子歪了、嗅覺出了問題，回應前面聞不到香氣的話，譯文寫成品行被帶壞\", \"fix\": \"一定是因為他和不知哪來的賤人在一起，所以鼻子才歪掉了。\"}, {\"n\": 17, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「적어도 저로는」是「至少憑我是辦不到的」，限定的是讓他回來的人，譯文把「至少」接到「我知道」上\", \"fix\": \"寶玉不會回來了。我知道，沒辦法讓他回來了。至少憑我是……\"}, {\"n\": 19, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「내쳐진」是被薛家趕出、拋棄，譯文寫成只是被視而不見\", \"fix\": \"……欸？連薛家都把我拋棄了，我去了那裡又能……\"}, {\"n\": 24, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「H사를 넘어」是香氣越過H公司、傳到寶玉那裡，譯文寫成飄到H公司，把越過的範圍當成抵達的地點\", \"fix\": \"等到時機來臨，妳的香氣將會越過H公司，飄到寶玉的身旁。\"}, {\"n\": 38, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「말도 하지 마」是惜春叫對方別說有機會再見這種話，譯文寫成惜春自己不會說\", \"fix\": \"也別說什麼「如果未來還有機會的話再見面吧」這種話。最近不會再碰面也好，我可是會忙得不可開交。\"}, {\"n\": 61, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「수업을 시작하던 때부터」是從開始授課那時起就時常如此，譯文寫成每次開始上課時才會這樣\", \"fix\": \"自從開始授課以來，良秀便時常帶著微妙的表情，看向遠方。\"}, {\"n\": 70, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「이제 떠났으니」是他們已經離開，譯文寫成正要出發、尚未離開\", \"fix\": \"飯桶們……不，咳咳。……他們如今也離開了，大觀園也會清閒一陣子吧。\"}, {\"n\": 126, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「본때를 보여줘」是要老大給對方一點顏色瞧瞧，譯文當成「做示範」\", \"fix\": \"來，給他們點顏色瞧瞧。\"}]",
+ "ttft_ms": 25160,
+ "type": "result",
+ "duration_ms": 33131,
+ "uuid": "143c58cd-5fe5-4dcd-a86b-2d232db781ef",
+ "ttft_stream_ms": 1271,
+ "time_to_request_ms": 47,
+ "first_content_frame_ms": 1271,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

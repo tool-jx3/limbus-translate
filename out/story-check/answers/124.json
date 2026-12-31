@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 16566,
+ "stop_reason": "end_turn",
+ "session_id": "996e4fca-91f3-4583-87b2-d7a03a707fed",
+ "total_cost_usd": 0.14113199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20397,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 1945,
+  "output_tokens_details": {
+   "thinking_tokens": 1587
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20397
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1945,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20397,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20397,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 1945,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20397,
+   "webSearchRequests": 0,
+   "costUSD": 0.14113199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1587,
+   "cacheCreationEphemeral5mInputTokens": 20397,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 32, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「데리고 다니던 잔챙이」指小指父輩先前帶在身邊的嘍囉，譯文寫成平常隨處可見的小混混，指涉對象錯了\", \"fix\": \"和她之前帶在身邊的小嘍囉不同。\"}, {\"n\": 43, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「도우실 생각이시겠죠」是推測對方有意願幫忙，譯文寫成有能力幫上忙\", \"fix\": \"索拉……既然同期生小姐已經有像枷鎖般的E.G.O裝備的話，應該是打算幫忙的吧？\"}, {\"n\": 72, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「몸 절반이 찢긴」是半邊身體被撕裂，譯文寫成整個身體被撕成兩半\", \"fix\": \"……拉維的半邊身體被撕裂，倒在走廊一角。\"}]",
+ "ttft_ms": 14376,
+ "type": "result",
+ "duration_ms": 16615,
+ "uuid": "1548d0d8-2c36-4b11-9eb4-71fb1a12ae16",
+ "ttft_stream_ms": 1176,
+ "time_to_request_ms": 48,
+ "first_content_frame_ms": 1176,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

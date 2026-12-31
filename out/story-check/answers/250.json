@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 38840,
+ "stop_reason": "end_turn",
+ "session_id": "e92e06a4-8589-4fdd-b7d3-f289bc950201",
+ "total_cost_usd": 0.238462,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 31975,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3917,
+  "output_tokens_details": {
+   "thinking_tokens": 3159
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 31975
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3917,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 31975,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 31975,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3917,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 31975,
+   "webSearchRequests": 0,
+   "costUSD": 0.238462,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3159,
+   "cacheCreationEphemeral5mInputTokens": 31975,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 12, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是低價買下未能成為翼的奇點，再把它丟進「只定好目的地的次元」裡，「目標」是修飾次元的；譯文寫成把「目標」扔進指定的次元，也漏了「低價」\", \"fix\": \"[23:02:33] \\\\n[低價購買未能成為翼的奇點科技，僅僅是將其扔進只定好了目標的「次元」之中。]\"}, {\"n\": 30, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「이시잖아요?」是認定對方就是店員的反問，用來解釋自己為何那樣問；譯文成了不確定對方是不是店員的疑問\", \"fix\": \"哦……您不是薛西弗斯百貨公司的櫃員……嗎？\"}, {\"n\": 56, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是「而且也多少確信他們會遵守合約了」，是另外補充的理由；譯文用「正因如此」，寫成因為不斷前進才產生信心，因果不符\", \"fix\": \"這家公司屈指可數的優點之一，就是不會讓你有時間沉淪在那種情緒裡，而是不斷前進。畢竟我對他們會履行合約也多了幾分信心。\"}, {\"n\": 77, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「자」是開口引起眾人注意的發語詞（好了、那麼），譯文當成時間詞「現在」\", \"fix\": \"那麼。\"}, {\"n\": 130, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「말. 더. 않.」是不再多說的縮略，後句旁白也寫她不回答；譯文「說不通」變成指對方無法溝通\", \"fix\": \"……不．多．說。\"}, {\"n\": 150, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「익숙한 움직임」是熟練、熟悉的動作，譯文寫成「條件反射」，變成不由自主的反應\", \"fix\": \"動作乾淨俐落……應該說是很熟練的動作吧？簡直就像我家的……\"}]",
+ "ttft_ms": 32776,
+ "type": "result",
+ "duration_ms": 38875,
+ "uuid": "daecda70-e5d4-4ebc-ac7a-ceb2c483ce4b",
+ "ttft_stream_ms": 1756,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1756,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

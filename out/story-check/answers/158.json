@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28259,
+ "stop_reason": "end_turn",
+ "session_id": "c9da1a6f-5126-4849-bf47-54ae1e480ef1",
+ "total_cost_usd": 0.188847,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24072,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3412,
+  "output_tokens_details": {
+   "thinking_tokens": 2680
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24072
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3412,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24072,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24072,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3412,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24072,
+   "webSearchRequests": 0,
+   "costUSD": 0.188847,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2680,
+   "cacheCreationEphemeral5mInputTokens": 24072,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 33, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR「비가 몰아치네요」是說暴雨猛烈襲來，譯文只說開始下雨，程度明顯減弱\", \"fix\": \"……暴雨猛打過來了呢。\"}, {\"n\": 120, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「시본이… 뭐?」是不敢置信地反問「成為海嗣……什麼？」，譯文寫成詢問原因的「為什麼」\", \"fix\": \"妳、妳在說什麼啊。成為海嗣……什麼？\"}, {\"n\": 122, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說這和深海教會在這裡的所作所為毫無區別，譯文寫成和「在這裡成立深海教會」這件事沒有區別\", \"fix\": \"那樣做……跟深海教會在這裡所做的事情，完全沒有區別喔，邁爾斯小姐。\"}, {\"n\": 129, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說大部分人會失去自我，譯文寫成失去「眾多事物」，把「大部分人」誤作失去的對象，也漏掉關鍵的「自我」\", \"fix\": \"雖然會一舉重生為利他的生命體，但大部分人都會因此失去自我。\"}, {\"n\": 135, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是問為何不考慮只研究光之後就返回此處，譯文把「只研究光」寫成對方正在做的事，與勸人成為海嗣的後文矛盾\", \"fix\": \"既然如此，為何不考慮僅研究光之後便重返此處……而是勸導都市之民成為海嗣呢。\"}, {\"n\": 141, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是都市為了活過「今天這一天」而背對過去、放棄明天，譯文把「今天」改成修飾都市，失去為今日犧牲昨日與明日的意思\", \"fix\": \"都市為了活過今天而背對過去、放棄明天。\"}]",
+ "ttft_ms": 23069,
+ "type": "result",
+ "duration_ms": 28292,
+ "uuid": "550ae489-2018-4ad9-98ba-7f56a38da558",
+ "ttft_stream_ms": 1221,
+ "time_to_request_ms": 33,
+ "first_content_frame_ms": 1222,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

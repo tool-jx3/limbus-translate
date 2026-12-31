@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28392,
+ "stop_reason": "end_turn",
+ "session_id": "51d6c7fd-2353-44fa-8778-3a6ce0bb87f7",
+ "total_cost_usd": 0.186432,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23509,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3432,
+  "output_tokens_details": {
+   "thinking_tokens": 2456
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23509
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3432,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23509,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23509,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3432,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23509,
+   "webSearchRequests": 0,
+   "costUSD": 0.186432,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2456,
+   "cacheCreationEphemeral5mInputTokens": 23509,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 21, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「幾乎」全被奪走（거의 다），譯文寫成全部都被奪走\", \"fix\": \"銅錢……也幾乎都被奪走了。\"}, {\"n\": 35, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說自己的心情一直以來都沒事、很好，譯文寫成自己的心情怎樣都不重要\", \"fix\": \"我的心情一直都很好哦。\"}, {\"n\": 41, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「又」修飾鴻璐再次想要隨波逐流，譯文寫成敘述者又一次瞥到\", \"fix\": \"我瞥到了鴻璐那又想要隨波逐流的眼睛，以及林黛玉寄宿排山倒海的情緒的雙眸。\"}, {\"n\": 44, \"level\": \"clear\", \"type\": \"錯位\", \"why\": \"KR 後半句是「你不是說自己是班長嗎」，譯文寫成「反正都一樣」，漏掉了班長這個理由\", \"fix\": \"你決定就好。你不是班長嗎。\"}, {\"n\": 54, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的 민첩한 是動作敏捷，用來呼應飛快關門，譯文寫成狡猾\", \"fix\": \"呼啊啊啊！經、經理老爺！現在不是這種場合了！這樣下去的話，諸位都會被當成敏捷的膽小鬼的！\"}, {\"n\": 64, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的 정말이네요 是親眼確認後的驚訝附和（真的耶），譯文寫成懷疑對方的反問\", \"fix\": \"真、真的耶？為什麼脖子上會有銅錢呢……\"}, {\"n\": 69, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的 간절하게 是懇切、迫切地祈求，譯文寫成著急\", \"fix\": \"十分懇切，又像是放棄了一切。\"}, {\"n\": 93, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 是無數員工（수많은 직원）喪命，譯文寫成只有數名\", \"fix\": \"儘管眼前展現的是無數員工不幸喪命後的地獄般的景象，卻恰好滿足了孩子那獨特的審美需求。\"}, {\"n\": 102, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的 날 것 그대로 是未經雕琢、原始的樣貌，譯文寫成形容逼真的栩栩如生\", \"fix\": \"儘管你的作品原始而未經雕琢，但你的天性既無美麗可言，又稱不上純粹。\"}]",
+ "ttft_ms": 21836,
+ "type": "result",
+ "duration_ms": 28428,
+ "uuid": "884f6c5c-4bfa-474c-b340-7613daa50777",
+ "ttft_stream_ms": 1256,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1256,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

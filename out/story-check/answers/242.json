@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 41059,
+ "stop_reason": "end_turn",
+ "session_id": "77b24d66-afa9-4108-ac5f-2a4040ec5330",
+ "total_cost_usd": 0.210627,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23200,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4719,
+  "output_tokens_details": {
+   "thinking_tokens": 3716
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23200
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4719,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23200,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23200,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4719,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23200,
+   "webSearchRequests": 0,
+   "costUSD": 0.210627,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3716,
+   "cacheCreationEphemeral5mInputTokens": 23200,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 32, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「실적」是業績、成果，指這件事有助於扭曲方面的業績，譯文寫成兩人作為扭曲「實例」會派上用場\", \"fix\": \"而且～兩人都是圖書館的倖存者～兩人都進入過扭曲狀態然後被解除，這對扭曲方面的業績肯定也會有幫助的。\"}, {\"n\": 37, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是被說服後承認對方說得有理，譯文「說是這麼說」變成有所保留、不太認同\", \"fix\": \"說的也是……\"}, {\"n\": 54, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是知道卻不說（不肯說），譯文寫成「不能說出口」，把意願變成能力或許可的問題\", \"fix\": \"……就像是知道什麼，卻不說出來一樣。\"}, {\"n\": 55, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的眾多其他部門就是指 LCA、LCD、LCCA，譯文用「以及」寫成除了這三個之外還接觸了許多別的部門\", \"fix\": \"轉眼間，我們與LCA、LCD、LCCA這些公司的眾多其他部門接觸過了。\"}, {\"n\": 61, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是在遙遠的將來翻閱自己寫下的旅行記錄，會發現現在還不到十頁，譯文寫成將來才提筆寫回憶\", \"fix\": \"我莫名覺得，當我在遙遠的將來翻閱自己寫下的這段旅程的記錄時，會發現此刻也許尚未超過十頁。\"}, {\"n\": 88, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是卡戎自己一直在等布隆布隆時間，譯文「久等了」變成讓對方久等的致意，等待的人顛倒\", \"fix\": \"等很久了，布隆布隆時間。\"}, {\"n\": 108, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「기가 찰 노릇이지…아무렴…」是約瑟芬自己感嘆此事荒唐得令人無言，譯文寫成夫人聽到了必定會慌張\", \"fix\": \"若她見到了這場面，一定會大吃一驚吧……這神聖的咆哮山莊竟被流浪者們所佔據……真是荒唐至極……可不是嘛……\"}, {\"n\": 124, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是像壓不住怒火似地猛然從沙發站起，譯文卻寫成因為氣過頭而沒站穩\", \"fix\": \"他臉漲得通紅，像是壓不住怒火似地從沙發上猛地站起。\"}]",
+ "ttft_ms": 33353,
+ "type": "result",
+ "duration_ms": 41096,
+ "uuid": "4c9e0a5e-2a96-404f-9b0c-6761862b9f18",
+ "ttft_stream_ms": 1413,
+ "time_to_request_ms": 36,
+ "first_content_frame_ms": 1413,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

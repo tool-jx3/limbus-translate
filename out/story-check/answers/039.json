@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28215,
+ "stop_reason": "end_turn",
+ "session_id": "cd7f88ea-ea52-4aef-94ad-0ebd60afa7f2",
+ "total_cost_usd": 0.16946699999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20536,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3327,
+  "output_tokens_details": {
+   "thinking_tokens": 2308
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20536
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3327,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20536,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20536,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3327,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20536,
+   "webSearchRequests": 0,
+   "costUSD": 0.16946699999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2308,
+   "cacheCreationEphemeral5mInputTokens": 20536,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 10, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「미각 입력기」是把味覺輸入給但丁的「輸入器」，譯文寫成相反的「輸出器」\", \"fix\": \"啊，回來了嗎？那正好。經理，我找到了要交給你的味覺輸入器。\"}, {\"n\": 17, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「입력기 본체」是「輸入器本體」，譯文寫成相反的「輸出機」\", \"fix\": \"總之，我已經把你想品嚐的搖搖軟QQ輸進這台輸入機裡了。來，快嚐嚐味道吧。\"}, {\"n\": 70, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是「順著情感的湧動而伸出手」，譯文寫成把手伸向情感，情感變成了伸手的對象\", \"fix\": \"我不想只停留於眺望……我想順著情感的湧動伸出手。\"}, {\"n\": 78, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「제 생각일 뿐」是「只是我的想法」，譯文的「獨斷獨行」變成擅自行動的意思\", \"fix\": \"是的。因為這也僅僅是我的想法呢。\"}, {\"n\": 87, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「시작했나요」是問當時是否已再次開始決鬥，譯文寫成尚未發生、詢問要不要再開始\", \"fix\": \"那後來再次開始決鬥了嗎？\"}, {\"n\": 90, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「이쯤에서」是「到此、在這個時間點」先停下來休息，譯文誤作地點「在此周圍」\", \"fix\": \"「歷經三天三夜毫無停歇的決鬥，吾等皆疲憊不堪，何不就此打住，休息片刻？」\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是叫決鬥的兩人一起去吃點心，譯文多了「與我們」，變成邀對方和說話者一方共享\", \"fix\": \"「我早些時候準備了一些點心，兩位何不一同享用呢。」\"}, {\"n\": 145, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「가야 할」是「該去、必須去」的地方，譯文寫成出於意願的「想去」\", \"fix\": \"我找到該去的新地方了。\"}, {\"n\": 150, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「괴로울 만도 하건만」是「照理說應該很痛苦」，譯文寫成「看起來很痛苦」，與他滿臉歡喜的神情矛盾\", \"fix\": \"照理說應該很痛苦，但法比烏斯臉上洋溢著愉悅之情地分享著自己的血肉……\"}]",
+ "ttft_ms": 21203,
+ "type": "result",
+ "duration_ms": 28258,
+ "uuid": "c6b74fd3-6ae4-4f29-8d23-dcab69fa99d2",
+ "ttft_stream_ms": 1594,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1594,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

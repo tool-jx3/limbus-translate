@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 32236,
+ "stop_reason": "end_turn",
+ "session_id": "e69e5a1b-5870-4680-88e3-5221823cfa4c",
+ "total_cost_usd": 0.208862,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 25175,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4137,
+  "output_tokens_details": {
+   "thinking_tokens": 2899
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 25175
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4137,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 25175,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 25175,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4137,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 25175,
+   "webSearchRequests": 0,
+   "costUSD": 0.208862,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2899,
+   "cacheCreationEphemeral5mInputTokens": 25175,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 91, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「팀장이라는 놈」是「自稱／據說是隊長的傢伙」，ZH 寫成「很明顯是」，把轉述變成了肯定的判斷\", \"fix\": \"我們成功抓到了好像是……某個公司派來的人。據說是個隊長。應該很快就能給我們帶來一筆鉅額贖金吧？\"}, {\"n\": 97, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「뭘 아냐~」是反駁船員上一句的「아닙니다（沒有）」，意思是「什麼沒有啊」，ZH 誤作「我明白啦」\", \"fix\": \"什麼沒有啊～唉，混蛋虎克……我們一起在船上戰鬥的時候還覺得他很可靠，但每次只要停船他就總要去喝什麼精靈酒……\"}, {\"n\": 98, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「능청맞은」是裝傻、裝模作樣的狡黠語氣，ZH 譯成「天真」，意思相反\", \"fix\": \"孩子用裝傻的聲音開著玩笑，但船員們就像被軍紀束縛的軍人一般不敢亂動。\"}, {\"n\": 100, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「그럴만한 이유」指船員們氣氛如此僵硬是有原因的，ZH 誤作有「被那樣稱呼（被叫做海盜）」的原因\", \"fix\": \"其實，他們會這樣僵硬是有原因的。\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「능글 맞은」是油滑、厚臉皮，ZH 譯成「懶散隨意」，人物性格不符\", \"fix\": \"而那也是……為什麼這個油腔滑調的人是海盜們的大副的原因。\"}, {\"n\": 104, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「모가지」是脖子，ZH 誤作「腦袋」\", \"fix\": \"啊～別那麼害怕嘛。要是因為害怕而亂抖的話，你脖子上可能會多個氣孔哦？那樣的話可不能怪我哦？\"}, {\"n\": 108, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是叫對方別太用力點頭，因為自己事先改過扳機，風一吹就會走火；ZH 把已改過扳機的原因寫成「只要輕輕擺弄一下扳機」的條件，並多出「變成這樣」\", \"fix\": \"啊啊，不過也別太用力點頭啊。因為我稍微動過扳機，哪怕只是一陣風吹過，也會砰！地走火哦。\"}, {\"n\": 125, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「彷彿在叫我這輩子連一絲那種錯覺都不准有」，承接宅邸連遮雨之物都不給的處境，ZH 寫成自己從未產生過那種錯覺的事實陳述\", \"fix\": \"就像是在告訴我，這輩子連一絲那樣的錯覺都不准有。\"}, {\"n\": 139, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR「그자」是單數，指前文照顧自己的首席管家，ZH 寫成複數「他們」，指錯了對象\", \"fix\": \"反正與那人相處的記憶早已如繚繞的煙霧一般稀薄。\"}]",
+ "ttft_ms": 23654,
+ "type": "result",
+ "duration_ms": 32271,
+ "uuid": "5476f912-1d39-4c7e-8467-109071cbf0bc",
+ "ttft_stream_ms": 1345,
+ "time_to_request_ms": 35,
+ "first_content_frame_ms": 1345,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

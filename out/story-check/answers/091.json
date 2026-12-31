@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 31432,
+ "stop_reason": "end_turn",
+ "session_id": "562fc87d-39fa-4286-b65b-bfd399d86f4d",
+ "total_cost_usd": 0.189937,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 24002,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3484,
+  "output_tokens_details": {
+   "thinking_tokens": 2552
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 24002
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3484,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 24002,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 24002,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3484,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 24002,
+   "webSearchRequests": 0,
+   "costUSD": 0.189937,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2552,
+   "cacheCreationEphemeral5mInputTokens": 24002,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 18, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是正要提議改用先前被否決的B案，話未說完；譯文「我們用了」寫成已經用過\", \"fix\": \"總之不要擔心。老實說，我對你的設備修理能力至今仍有一點偏見，但情況變成這樣也是無可奈何的。我們就用之前否決掉的方案B……\"}, {\"n\": 56, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「구역질을 해대며」是不停乾嘔，譯文寫成只是做出噁心的表情\", \"fix\": \"有幾名罪人已經暈倒，還有幾名痛苦地不停乾嘔。\"}, {\"n\": 81, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「누군가는」是「在某些人看來」微不足道，譯文寫成對任何人來說都微不足道\", \"fix\": \"從在某些人看來微不足道的工作開始，一步步積累起來的日子。\"}, {\"n\": 125, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「저 자는」是單數，指里卡多一人，譯文寫成「那些人」\", \"fix\": \"你不知道嗎。那個人是……\"}, {\"n\": 138, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是本可交給東部的人，他卻特地去拜託東部的長兄，也要親自過來；譯文寫成沒必要麻煩長兄，意思相反\", \"fix\": \"其實只要交給在東部活動的小子們就可以了……但我甚至不惜特地去拜託東部的長兄，也要親自過來。\"}, {\"n\": 139, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「밤톨만 한 것들」是複數，叫那邊一夥人都滾開，譯文寫成只叫一個矮子滾開\", \"fix\": \"所以，那邊的矮子們先滾開。執行中指帳簿是最優先的。\"}, {\"n\": 143, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是「與其說憤怒，不如說是驚訝」的表情，譯文寫成既憤怒又驚訝\", \"fix\": \"里卡多帶著與其說是憤怒，不如說是驚訝的表情沉默地思考了一會兒……\"}, {\"n\": 148, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 的「저 도둑 놈팽이들」是複數，指罪人一行人，要手下負責對付他們；譯文寫成只抓一個小偷\", \"fix\": \"小的們，那群混蛋小偷就交給你們對付！\"}]",
+ "ttft_ms": 24633,
+ "type": "result",
+ "duration_ms": 31465,
+ "uuid": "5e27169f-ac30-466e-98d1-17c1c99f5f5b",
+ "ttft_stream_ms": 1283,
+ "time_to_request_ms": 32,
+ "first_content_frame_ms": 1283,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

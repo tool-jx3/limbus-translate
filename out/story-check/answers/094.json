@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 26719,
+ "stop_reason": "end_turn",
+ "session_id": "ce9579d4-eb91-4132-8cba-8c3030ae2610",
+ "total_cost_usd": 0.18298199999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23779,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3192,
+  "output_tokens_details": {
+   "thinking_tokens": 2603
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23779
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3192,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23779,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23779,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3192,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23779,
+   "webSearchRequests": 0,
+   "costUSD": 0.18298199999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2603,
+   "cacheCreationEphemeral5mInputTokens": 23779,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 4, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是負債的收尾人幾乎被迫選擇加入Девять協會，譯文寫成協會從負債的收尾人中強制挑選人，選擇的主體顛倒，也漏了「幾乎」\", \"fix\": \"但孩子也特地省略了進入Девять協會的人大多都是陷入債務困境、幾乎是被迫選擇這裡的收尾人的事實。\"}, {\"n\": 87, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說這份劇本按演員的人數分發，每人一份，譯文寫成演員按角色數量分配，被分配的對象錯了\", \"fix\": \"那麼，合理推測這是按演員人數分發的。\"}, {\"n\": 98, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「형상」是形象、形體，指心靈具現化後的樣貌，譯文寫成「現象」\", \"fix\": \"自我心道是再現某人心靈的地方，或者形象。\"}, {\"n\": 102, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「못한다면」是問如果做不到會怎樣，譯文寫成不願配合，把能力變成了意願\", \"fix\": \"……如果我們做不到的話？\"}, {\"n\": 149, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「이렇다 할 기술」是指值得一提的技術，東朗說自己還沒有像樣的成果，譯文寫成沒有「這樣的」技術，變成指冬柏的那種技術\", \"fix\": \"有點不好意思。我還沒有什麼像樣的技術呢。\"}]",
+ "ttft_ms": 22959,
+ "type": "result",
+ "duration_ms": 26770,
+ "uuid": "55ada647-9467-4847-94ad-dd31259decc9",
+ "ttft_stream_ms": 1650,
+ "time_to_request_ms": 50,
+ "first_content_frame_ms": 1650,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

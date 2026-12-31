@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28460,
+ "stop_reason": "end_turn",
+ "session_id": "700523d3-ac98-4195-935c-ee7134cb3606",
+ "total_cost_usd": 0.18756699999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 23940,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3381,
+  "output_tokens_details": {
+   "thinking_tokens": 2451
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 23940
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3381,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 23940,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 23940,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3381,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 23940,
+   "webSearchRequests": 0,
+   "costUSD": 0.18756699999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2451,
+   "cacheCreationEphemeral5mInputTokens": 23940,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 25, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「한 소리 하다」是開口唸人、責備，譯文寫成「偷偷地說」，變成背地裡講\", \"fix\": \"要是我加入了，黛玉肯定會唸我犯規吧？\"}, {\"n\": 37, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「각 흑수의 선인들」是各支黑獸各自的仙人，譯文寫成「歷代」，變成世代相承的意思\", \"fix\": \"就算一時掌握了某支黑獸，也難以增加其數量。因為黑獸的數量一直由各支黑獸的仙人們嚴格管理著。\"}, {\"n\": 38, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「시도조차 하지 못했던」是因配方被藏起來而連嘗試都做不到，譯文寫成「不願意嘗試」，把能力弄成意願\", \"fix\": \"沒錯……誰也無法嘗試讓新的黑獸誕生……不就是因為黑獸仙人們將黑獸丸的配方藏起來了嗎。\"}, {\"n\": 48, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「한 걸음 다가갔다는 걸 보여준다면」是展示已經向前邁進一步的成果，譯文寫成「將……踏出一步」，變成尚未發生\", \"fix\": \"若能趕上生產之時，向大眾展示我們已朝著這片被認為不可能的領域踏出了一步。\"}, {\"n\": 54, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「기분이 좋아 보이시나요」是問為何看起來心情好，譯文寫成「氣色」好，變成在說臉色與健康\", \"fix\": \"奶奶……為什麼你看上去心情這麼好呢？\"}, {\"n\": 79, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是說那也不是特別想再想起的記憶，態度中性，譯文寫成「不願再次想起」，變成主動抗拒\", \"fix\": \"嗯……與其說是好或壞，不如說是一種彆扭的感覺。那並不是我試圖遺忘的記憶，但也不是我想要再次想起的往事。\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「벽이 올라오지 않을」是牆壁不會升起的地方，譯文寫成「尚未升起」，變成之後仍會升起\", \"fix\": \"在格里高爾簡單地安慰過後，我們便朝著牆壁不會升起的深處走去。\"}]",
+ "ttft_ms": 22261,
+ "type": "result",
+ "duration_ms": 28495,
+ "uuid": "5cb69698-0705-4ba6-ae20-4cfb6ece5076",
+ "ttft_stream_ms": 1623,
+ "time_to_request_ms": 35,
+ "first_content_frame_ms": 1623,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

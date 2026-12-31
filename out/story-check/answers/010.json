@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 47565,
+ "stop_reason": "end_turn",
+ "session_id": "a487103c-2385-46ae-87b3-126562e90b1c",
+ "total_cost_usd": 0.21625699999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22302,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 5225,
+  "output_tokens_details": {
+   "thinking_tokens": 3923
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22302
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5225,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22302,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22302,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 5225,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22302,
+   "webSearchRequests": 0,
+   "costUSD": 0.21625699999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3923,
+   "cacheCreationEphemeral5mInputTokens": 22302,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 27, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是「最後還有一樣需要的東西」，指下一句的碎片，譯文寫成還要做最後一件事\", \"fix\": \"沒錯！為此，我們還需要最後一樣東西。\"}, {\"n\": 64, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是問對方是否在哀求饒命，譯文寫成愛惜生命\", \"fix\": \"哼，意料之中。你是在求我饒命嗎？\"}, {\"n\": 72, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說「承受、撐過去」與犧牲不同，呼應前文的「견딘다」，譯文把承受寫成鬥爭\", \"fix\": \"這就是承受並不等於犧牲的原因。\"}, {\"n\": 86, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 指的是前文要找的那一顆真理之星，譯文寫成複數的群星\", \"fix\": \"當你重新睜眼時，那顆曾經遙不可及的星星……\"}, {\"n\": 87, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"主詞是前句的那一顆星，譯文用「都」寫成許多星星一起對視\", \"fix\": \"將會與您對視。\"}, {\"n\": 105, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「逃跑似的離開」是修飾被收留前四處飄蕩的我，轉折在收留之後，譯文寫成我雖然逃離了他們，他們仍然收留我\", \"fix\": \"他們收留了像逃跑似的離開、像後巷裡被遺棄的破傘一樣飄蕩的我，但是……\"}, {\"n\": 110, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是指本來可以不必死、實際上已死的同伴，譯文寫成沒死的傢伙，變成倖存者\", \"fix\": \"我現在就能和那群本來不必死的傢伙一起在後巷的酒館裡盡情嬉笑了吧。\"}, {\"n\": 111, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是決心這次一定要確實且全心全意地破壞後「回去」，譯文漏掉回去，也把「這次一定要確實」改成這次才真正下定決心\", \"fix\": \"於是我下定決心，這次一定要確實地、全心全意地將這一切破壞掉，然後回去。\"}, {\"n\": 116, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是說它可能是某人的朋友，而且遭到驅趕拋棄，譯文寫成它被某個朋友趕走並拋棄\", \"fix\": \"也許，就和那天的我一樣……它也是某個人被趕走並拋棄的朋友。\"}, {\"n\": 118, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是已經做到解決守護技術的人，並把技術全部埋葬、不再問世，譯文寫成只是感覺能做到，還把後半的對象當成那些人\", \"fix\": \"我得以將那些守著該死技術的混帳全都收拾掉，並把那些技術全部埋葬，讓它們再也無法問世。\"}, {\"n\": 143, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是格里高爾總對我們說那都是往事而若無其事地帶過，譯文寫成對我們來說那些已是過往雲煙並繼續過活，主詞錯置\", \"fix\": \"……雖然他總是對我們說那些都是陳年往事，若無其事地一語帶過，然而格里高爾卻曾身處在為了殺戮而走到極端中的極端，那都市的現場之中。\"}]",
+ "ttft_ms": 37577,
+ "type": "result",
+ "duration_ms": 47627,
+ "uuid": "575135d2-294d-445d-927d-7ff080fc12bf",
+ "ttft_stream_ms": 1798,
+ "time_to_request_ms": 61,
+ "first_content_frame_ms": 1799,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

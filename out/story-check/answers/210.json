@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 18353,
+ "stop_reason": "end_turn",
+ "session_id": "931e28fe-fcb1-4e59-92b9-9c815fe2b726",
+ "total_cost_usd": 0.150117,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21094,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2220,
+  "output_tokens_details": {
+   "thinking_tokens": 1858
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21094
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2220,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21094,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21094,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2220,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21094,
+   "webSearchRequests": 0,
+   "costUSD": 0.150117,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1858,
+   "cacheCreationEphemeral5mInputTokens": 21094,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 26, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是說一開始就帶著畏縮的氣勢上路不太好，譯文寫成一來就發生這種事、擔心以後還會出事\", \"fix\": \"這可不是什麼好兆頭啊～剛開場就這麼畏畏縮縮的，可不太好呢。\"}, {\"n\": 49, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「김이 빠지다」是看到這情景覺得有些洩氣、掃興，譯文寫成也許自己的擔心是多餘的\", \"fix\": \"幾名罪人圍成一圈，好像在對邀請函的內容進行逐字逐句地分析，這模樣讓我多少有些洩氣。\"}, {\"n\": 56, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「아니다」是把話收回，表示「算了、沒什麼」，譯文寫成向但丁道歉\", \"fix\": \"啊，算了，沒什麼……\"}]",
+ "ttft_ms": 15803,
+ "type": "result",
+ "duration_ms": 18396,
+ "uuid": "ff5f49a5-281e-408f-9850-e2cd2784f973",
+ "ttft_stream_ms": 1378,
+ "time_to_request_ms": 41,
+ "first_content_frame_ms": 1378,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

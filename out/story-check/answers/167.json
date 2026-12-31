@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 32384,
+ "stop_reason": "end_turn",
+ "session_id": "7c941704-0459-4d55-9d65-fbb6257b3fae",
+ "total_cost_usd": 0.192532,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 21465,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 4248,
+  "output_tokens_details": {
+   "thinking_tokens": 3016
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 21465
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4248,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 21465,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 21465,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 4248,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 21465,
+   "webSearchRequests": 0,
+   "costUSD": 0.192532,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3016,
+   "cacheCreationEphemeral5mInputTokens": 21465,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 51, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是假設能休息的話，自己想躺在溫暖的沙灘上看天空，表達的是願望，譯文寫成對「休憩」下定義\", \"fix\": \"若能得以休憩，我想在溫熱的沙灘上橫躺著仰望天空。\"}, {\"n\": 71, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「탐탁잖음」是不滿、不稱心，譯文寫成「苦痛」\", \"fix\": \"一步，又踏出了一步。似乎每一步都會讓心中的思緒和不滿滲入福利部的走廊。\"}, {\"n\": 78, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是自問「我看起來有點累嗎」，指別人眼中的樣子，譯文寫成自己真的累了\", \"fix\": \"我看起來有點累嗎……沒錯，最近主管讓我負責了許多收容單元。\"}, {\"n\": 87, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是那個異想體賦予了自己某種東西（加護）之後，主管就不再指派管理工作，譯文寫成主管指派自己負責該異想體之後\", \"fix\": \"不……自從那個異想體賦予了我某種東西後，主管就不再分發管理工作給我了。\"}, {\"n\": 102, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是不服氣地質問「那個員工到底哪裡比自己好」，譯文寫成認定對方一定比自己優秀\", \"fix\": \"內心只有自己沒被「選擇」這件事、離開的那位員工到底哪裡比自己更加優秀，這種自卑感在她的腦海中肆虐。\"}, {\"n\": 116, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「從一開始」修飾的是孩子不必感到背叛，譯文卻變成「從一開始就被背叛」\", \"fix\": \"這樣的話，孩子從一開始就不必覺得被那異想體背叛了。\"}, {\"n\": 120, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是主管早在把異想體放進收容單元之前，就知道它將提供的一切，譯文把「之前」接到異想體上，變成知道它在進入收容單元前所提供的情報\", \"fix\": \"主管知道的。早在將這個異想體放進收容單元之前，他就知道它所能提供的一切的相關情報。\"}, {\"n\": 127, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「쓸데없는」修飾自責，指無謂的自責，譯文寫成異想體因自己「什麼都做不好」而自責\", \"fix\": \"又在為自己沒能保護好而無謂地自責吧。妳本來就是那種性格。\"}, {\"n\": 132, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是確認對方打算把自己磨利的劍射過來，譯文漏掉主詞，讀起來像是羅佳在叫劍飛來\", \"fix\": \"妳是打算把妳磨利的刺劍射過來吧？\"}, {\"n\": 139, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 說上層的狀況「更糟」，譯文只寫「也不太好」，少了比較的程度\", \"fix\": \"聽說上層的狀況更糟。Malkuth大人似乎終於忍受不了工作疲憊，最近變得越來越奇怪了。\"}]",
+ "ttft_ms": 24136,
+ "type": "result",
+ "duration_ms": 32422,
+ "uuid": "0d918468-728d-4f7b-aba0-53fa813096e1",
+ "ttft_stream_ms": 1271,
+ "time_to_request_ms": 38,
+ "first_content_frame_ms": 1271,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

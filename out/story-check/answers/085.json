@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28714,
+ "stop_reason": "end_turn",
+ "session_id": "29f5a208-20e5-47c5-bea1-0c941c1735e1",
+ "total_cost_usd": 0.16879699999999997,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20422,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3322,
+  "output_tokens_details": {
+   "thinking_tokens": 2281
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20422
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3322,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20422,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20422,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3322,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20422,
+   "webSearchRequests": 0,
+   "costUSD": 0.16879699999999997,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2281,
+   "cacheCreationEphemeral5mInputTokens": 20422,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 1, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「뺨을 때렸어」是打了對方一記耳光，譯文「拍了拍臉頰」變成輕拍\", \"fix\": \"孩子搧了那傢伙一巴掌，嘴裡吐出冷酷無情的話語。\"}, {\"n\": 4, \"level\": \"clear\", \"type\": \"數量不符\", \"why\": \"KR 是只有乖乖不動才能「多活一會兒」，譯文寫成「才能活命」，變成聽話就能保住性命\", \"fix\": \"不過他很快就明白只有乖乖不動才能多活一會兒。\"}, {\"n\": 8, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是「後巷最棒的美術品，也是美食……以及藝術」，譯文漏掉「美術品」，「最棒的」後面沒有所指\", \"fix\": \"這一管昂貴的麻醉注射器可是混合了各式各樣的調味劑，能把你變成後巷最棒的美術品，一頓佳餚……和一門藝術。\"}, {\"n\": 28, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「우연일까」是帶著懷疑的提問「這會是偶然嗎」，譯文寫成推定「應該只是個偶然吧」，也和下一句的「不需要懷疑」接不上\", \"fix\": \"刀子上流著的血形似一個笑臉，這會是偶然嗎？\"}, {\"n\": 50, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR「말을 따라 한」是跟著複述那個人說的話，譯文寫成照那個人的吩咐去做\", \"fix\": \"<唔……跟著剛才那個人複述了那句話之後，我已經完全想不起來以前的事情了。>\"}, {\"n\": 86, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「관리 직원」是管理職員，譯文寫成「清掃人員」，意思不同，也提前透露了此時她還不知道的工作內容\", \"fix\": \"咳……當、當然吾也如此認為！那麼，吾等管理職員是……\"}, {\"n\": 98, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「도착한 열차」是已經到站的列車，「얼마 지나지 않아」指不久之後，譯文寫成列車「即將到站」，把已發生弄成未發生\", \"fix\": \"不久之後，親眼向已到站的列車門內看去的那孩子，慘白的臉上帶著困惑與厭惡混雜的表情，當場癱坐下來。\"}, {\"n\": 142, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「먹먹한 알람 소리」是從走廊傳來的沉悶警報聲，譯文寫成「刺耳」，聲音的性質相反\", \"fix\": \"……在我下定決心搬出這個話題的下一刻，沉悶的警報聲便從走廊傳來。\"}]",
+ "ttft_ms": 21701,
+ "type": "result",
+ "duration_ms": 28752,
+ "uuid": "684b0e93-58ce-40f9-af61-49f1a6de158e",
+ "ttft_stream_ms": 1671,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1671,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

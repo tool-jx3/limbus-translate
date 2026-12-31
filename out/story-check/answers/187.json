@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30693,
+ "stop_reason": "end_turn",
+ "session_id": "09367bc4-9539-4138-875f-4b955ef9004d",
+ "total_cost_usd": 0.23329699999999998,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 32670,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3485,
+  "output_tokens_details": {
+   "thinking_tokens": 2722
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 32670
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3485,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 32670,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 32670,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3485,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 32670,
+   "webSearchRequests": 0,
+   "costUSD": 0.23329699999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2722,
+   "cacheCreationEphemeral5mInputTokens": 32670,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 13, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是孩子恨不得立刻揪住他、甚至割斷他的喉嚨，卻終究下不了手，說的是意願；譯文寫成看上去隨時都能做到，變成能力\", \"fix\": \"孩子看上去恨不得馬上揪住那個守財奴的領子，不，是恨不得割斷他的喉嚨，但似乎終究沒辦法這樣做。\"}, {\"n\": 71, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是林頓說他在焚化爐看到了希斯克利夫寄的信，譯文寫成林頓承認自己把信全扔進焚化爐\", \"fix\": \"……奈莉，剛剛林頓……那傢伙不是說他在焚化爐看到了我寄來的信嗎。\"}, {\"n\": 87, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 說的是「這棟建築」無邊無際地寬廣，譯文寫成「這房間」\", \"fix\": \"以往在這裡遭遇襲擊時……只覺得這棟建築實在是廣無邊際。\"}, {\"n\": 132, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 是判斷對方身體斷成兩半、已經無法再動，譯文寫成勸對方別動\", \"fix\": \"……身體都被截成兩半了，汝應該再也動不了了。\"}, {\"n\": 134, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是閣下們（特色收尾人等人）要向中指弟子展示什麼是真正的帥氣，譯文寫成讓閣下們去見識，施與受顛倒\", \"fix\": \"接下來……閣下們會讓汝見識，何謂真正的帥氣。\"}, {\"n\": 137, \"level\": \"minor\", \"type\": \"數量不符\", \"why\": \"KR 是「從某個角度看」他們似乎連動嘴唇的力氣都沒有，譯文寫成「無論從哪個角度來看」，範圍變成全部\", \"fix\": \"從某個角度來看，他們甚至像是連動動嘴唇的力氣也都失去了。\"}]",
+ "ttft_ms": 25435,
+ "type": "result",
+ "duration_ms": 30736,
+ "uuid": "18cc3098-21fd-49b3-8eb6-cdff88c5f515",
+ "ttft_stream_ms": 1296,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1296,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

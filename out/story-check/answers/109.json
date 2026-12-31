@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 24201,
+ "stop_reason": "end_turn",
+ "session_id": "bdbf7469-25fa-48de-9039-87da006f9d6b",
+ "total_cost_usd": 0.162057,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20106,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3064,
+  "output_tokens_details": {
+   "thinking_tokens": 2321
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20106
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3064,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20106,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20106,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3064,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20106,
+   "webSearchRequests": 0,
+   "costUSD": 0.162057,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2321,
+   "cacheCreationEphemeral5mInputTokens": 20106,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 18, \"level\": \"minor\", \"type\": \"漏譯增譯\", \"why\": \"KR 是問「是不是郊區其他地方的怪物」，譯文漏掉「其他地方」，變成只問是不是郊區的怪物\", \"fix\": \"那個。既非人魚，也非鯨。是郊區其他地方的怪物嗎？\"}, {\"n\": 26, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「스스로」是副詞，問牠們自己是否知道想要什麼，譯文當成受詞，變成問牠們是否知道「自我」\", \"fix\": \"它們自己，知道嗎？自己想要的。和所希望的。\"}, {\"n\": 49, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是請對方慢慢說出在鏡中看見的東西，譯文寫成和鏡子中的自己對話\", \"fix\": \"那麼，若準備好的話，慢慢說出你在鏡子中看見的東西吧。\"}, {\"n\": 54, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「한번 가볼까 했건만」是惜春自己本來想去一趟看看，譯文寫成對方要她至少看一眼\", \"fix\": \"記得。但是衛你說感覺不妙，所以讓我別去。那位說有一朵只在夜晚才看得到的珍貴的花而纏著我，我本來還想說去看一眼也好……\"}, {\"n\": 74, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「어딘가」是「總覺得、似乎」，意思是辛克萊好像無法好好直視鏡子，譯文誤解成不知在看哪一處的鏡子\", \"fix\": \"……給出這般回答的辛克萊，總覺得似乎沒辦法好好直視鏡子。\"}, {\"n\": 114, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是世間眾生會迷惑人心，譯文顛倒成凡夫俗子被世俗迷惑\", \"fix\": \"所以，不要輕口向那些會迷惑人心的世間凡夫俗子談及此事。\"}]",
+ "ttft_ms": 19581,
+ "type": "result",
+ "duration_ms": 24244,
+ "uuid": "c9502ca0-560e-4d90-8a55-4da82006df3e",
+ "ttft_stream_ms": 1362,
+ "time_to_request_ms": 42,
+ "first_content_frame_ms": 1363,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

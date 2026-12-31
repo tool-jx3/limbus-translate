@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 28324,
+ "stop_reason": "end_turn",
+ "session_id": "fdc33319-b02b-41e7-999c-6dbb3ef7ce41",
+ "total_cost_usd": 0.17717699999999997,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22198,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3297,
+  "output_tokens_details": {
+   "thinking_tokens": 2511
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22198
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3297,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22198,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22198,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3297,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22198,
+   "webSearchRequests": 0,
+   "costUSD": 0.17717699999999997,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2511,
+   "cacheCreationEphemeral5mInputTokens": 22198,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 22, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是問「這場合重要到得打扮得那麼體面才能去嗎」，ZH 變成問他為了什麼事不得不打扮，漏掉了「重要」的意思\", \"fix\": \"<希斯克利夫，那是重要到你得打扮得那麼體面才能去的場合嗎？>\"}, {\"n\": 67, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是刮擦木頭的金屬聲與暴風雪聲兩種聲音同時傳來，ZH 漏掉金屬刮擦聲，寫成暴雪吹得木頭吱嘎作響\", \"fix\": \"而且，正當我聽到咻咻、吱嘎的金屬刮擦木頭聲，以及暴雪呼嘯的聲音時。\"}, {\"n\": 69, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「여러 노움들」是好幾個小矮人，ZH 誤作「顏色各異」；且 KR 是雪橇沿著地板上既有的痕跡駛來，ZH 寫成能留下劃痕的雪橇\", \"fix\": \"好像已經往返多次了，巨大的雪橇沿著地板上既有的劃痕向我們駛來，旁邊還跟著好幾個小矮人。\"}, {\"n\": 72, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是肯定陳述上面確實沾著血和肉塊，ZH 寫成「像是……一樣」的比喻，變成不確定的樣子\", \"fix\": \"黏著血肉。\"}, {\"n\": 106, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「내가 미쳤지」是自責「我真是瘋了」，ZH 寫成感嘆事態為何變成這樣，失去自責的意思\", \"fix\": \"我真是瘋了。\"}, {\"n\": 132, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR 的「싶었는데」是說過去曾想在這種大公司工作，ZH 寫成現在仍希望能進去工作\", \"fix\": \"哇……我以前……也很想在這麼大的公司裡面工作看看呢。\"}]",
+ "ttft_ms": 22837,
+ "type": "result",
+ "duration_ms": 28370,
+ "uuid": "827d696f-31d3-4e21-8d29-a650d82eb8b0",
+ "ttft_stream_ms": 1338,
+ "time_to_request_ms": 45,
+ "first_content_frame_ms": 1338,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

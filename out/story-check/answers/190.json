@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 31394,
+ "stop_reason": "end_turn",
+ "session_id": "f30784e2-1158-4ea3-8a45-20813793ee00",
+ "total_cost_usd": 0.194997,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 26022,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3232,
+  "output_tokens_details": {
+   "thinking_tokens": 2680
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 26022
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3232,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 26022,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 26022,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3232,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 26022,
+   "webSearchRequests": 0,
+   "costUSD": 0.194997,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2680,
+   "cacheCreationEphemeral5mInputTokens": 26022,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 42, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 的「절반 넘게」是指超過一半的聽眾睡著，譯文寫成一半以上的「時間」都在打瞌睡\", \"fix\": \"起碼不會像上次發表時一樣，有超過一半的聽眾都在打瞌睡了吧。\"}, {\"n\": 52, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是那項研究若取得成果，本身就能提高設備區的電力效率，譯文寫成拿出研究成果去「申請」提升供電效率\", \"fix\": \"那項研究如果取得成果的話，應該也能提升設備區的電力效率。現在進行的實驗太耗電，目前能使用的供電量應付起來很勉強。\"}, {\"n\": 55, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「절단」是把人的身體切斷，對方因此失去意識，譯文寫成「打斷」，變成打斷對方說話\", \"fix\": \"抱歉呢，雖然本來不想這樣無謂地切斷。遺憾的是他似乎失去了意識，就由我代為傳達。用代號去稱呼太誇張了……\"}, {\"n\": 103, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是懷疑這艘船能否在一兩天內修好，修理尚未完成，譯文寫成已經在一兩天內修好了\", \"fix\": \"<我原本以為再大也就差不多像梅菲的程度……這艘船真的能在一兩天內修好嗎？>\"}]",
+ "ttft_ms": 27145,
+ "type": "result",
+ "duration_ms": 31432,
+ "uuid": "ed649ee1-358a-4cad-bbbc-dacc05dff3da",
+ "ttft_stream_ms": 1457,
+ "time_to_request_ms": 38,
+ "first_content_frame_ms": 1457,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

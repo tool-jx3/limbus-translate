@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 22607,
+ "stop_reason": "end_turn",
+ "session_id": "91132cf4-dabd-4124-9c5c-bfed2524db3c",
+ "total_cost_usd": 0.16850700000000002,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22760,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2723,
+  "output_tokens_details": {
+   "thinking_tokens": 2009
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22760
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2723,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22760,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22760,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2723,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22760,
+   "webSearchRequests": 0,
+   "costUSD": 0.16850700000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2009,
+   "cacheCreationEphemeral5mInputTokens": 22760,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 61, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 的「괘씸하게도」是插入語，意思是「可恨的是，他說的應該不是（不想還）那個意思」，譯文寫成「令我憤怒的不應該是那個意思」，把憤怒的對象當成主詞\", \"fix\": \"不是。令人火大的是，他應該不是那個意思。\"}, {\"n\": 62, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「감히」是「竟敢」，斥責對方膽大妄為，譯文「難道」變成猜測語氣\", \"fix\": \"你的頭髮……竟敢……\"}, {\"n\": 95, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「어딘가 엉성한」是「總覺得有些粗糙」，形容入口給人的感覺，譯文誤作地點「某處有個入口」\", \"fix\": \"可是……總覺得構造有些粗糙的入口。以及慌張走向叧一扉門的小偷的背影。\"}, {\"n\": 96, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是「不用想太久」就察覺小偷的目的，譯文寫成「思考了一陣子」才發現，意思相反\", \"fix\": \"孩子沒有思考太久，似乎就察覺了小偷的目的，隨即提高音量。\"}, {\"n\": 101, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「바로 옆방」是緊鄰的隔壁房間，譯文寫成「附近的房子」，地點不符\", \"fix\": \"那個惡人逃進隔壁房間了！要是一下子破壞掉的話……\"}, {\"n\": 145, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「그 검은」是「那把劍」加主題助詞「은」，不是形容詞「黑色的」，譯文誤作「黑刀」\", \"fix\": \"良秀那把終於出鞘的刀，流暢地貫穿了小指父輩。\"}]",
+ "ttft_ms": 17808,
+ "type": "result",
+ "duration_ms": 22651,
+ "uuid": "cedeb6f5-e0e7-48ff-9ae3-67d834018565",
+ "ttft_stream_ms": 1464,
+ "time_to_request_ms": 43,
+ "first_content_frame_ms": 1464,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

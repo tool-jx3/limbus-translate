@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 30361,
+ "stop_reason": "end_turn",
+ "session_id": "b9dc0801-e2b0-4437-aec5-a08f1c757ffc",
+ "total_cost_usd": 0.176987,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 20936,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3603,
+  "output_tokens_details": {
+   "thinking_tokens": 2711
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 20936
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3603,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 20936,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 20936,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3603,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 20936,
+   "webSearchRequests": 0,
+   "costUSD": 0.176987,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2711,
+   "cacheCreationEphemeral5mInputTokens": 20936,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 31, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 承接前句海嗣會不斷進化適應，問的是海嗣若學會語言是否就能對話（後文也接「學會語言的海嗣」），譯文寫成由我方去學習牠們的語言\", \"fix\": \"嗯～那麼如果牠們學會語言，就能進行對話了嗎？\"}, {\"n\": 40, \"level\": \"minor\", \"type\": \"語氣極性錯\", \"why\": \"KR「있지 않아?」是但丁提出扭曲作為反例的反問（不是也有嗎），譯文變成單純詢問有沒有這種情況\", \"fix\": \"<不是也有像扭曲一樣，原本就知道語言的情況嗎？>\"}, {\"n\": 81, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是低頭看著被拖到自己面前的人，譯文寫成看著那個人從眼前被帶走，方向相反，也與後文的審問矛盾\", \"fix\": \"他的表情和聲音無動於衷，就這樣低頭看著那個被拖到他面前的人。\"}, {\"n\": 108, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「잃어버리게 된 것이오」是說不知何時已經失去了，譯文寫成未來終將失去，已發生變成未發生\", \"fix\": \"不知何時……已然失去了。為追求方便與快捷，而忽視了比技術更為重要的東西。\"}, {\"n\": 110, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR「눈을 굴리며」是慌張得眼珠亂轉、目光游移，譯文寫成睜大眼睛\", \"fix\": \"孩子的話令被抓住的那人眼珠亂轉，似乎十分困惑。\"}, {\"n\": 141, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR「없다는 듯」是描述父親彷彿認為自己沒有資格辯解的樣子，譯文變成敘述者斷定他根本沒有資格\", \"fix\": \"只是……彷彿認為自己連開口找個藉口的資格都沒有。\"}, {\"n\": 148, \"level\": \"minor\", \"type\": \"關係錯\", \"why\": \"KR 是家人們看著沉醉於冒險故事的父親，彼此談笑說要支持他的夢想，譯文的「一邊……一邊……」讓談笑的主詞變成父親\", \"fix\": \"是家人們看著父親沉醉在騎士的冒險故事裡，談笑著要支持他的夢想的那天。\"}]",
+ "ttft_ms": 24089,
+ "type": "result",
+ "duration_ms": 30401,
+ "uuid": "446aef58-face-4afc-a202-60bba55d485c",
+ "ttft_stream_ms": 1670,
+ "time_to_request_ms": 40,
+ "first_content_frame_ms": 1670,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

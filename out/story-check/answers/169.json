@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 19228,
+ "stop_reason": "end_turn",
+ "session_id": "545d890a-88a8-4953-a21b-fcbb27da86e3",
+ "total_cost_usd": 0.155597,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22078,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 2248,
+  "output_tokens_details": {
+   "thinking_tokens": 1901
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22078
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2248,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22078,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22078,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 2248,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22078,
+   "webSearchRequests": 0,
+   "costUSD": 0.155597,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1901,
+   "cacheCreationEphemeral5mInputTokens": 22078,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 53, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 是說鴻璐的表情看起來和平常一樣，用來反駁唐吉訶德；譯文寫成「也這麼覺得」，變成同意她的看法\", \"fix\": \"……好、好像和平常一樣吧？\"}, {\"n\": 111, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「여직 궁금했겠군」是說對方想必到現在都很好奇，譯文寫成因此懸著心，變成擔憂，也漏了「至今」\", \"fix\": \"是啊，想必你至今一直都很好奇吧。\"}, {\"n\": 134, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是反問「現在不是該動身前行了嗎」，催促大家出發；譯文寫成現在不是緩步前行的時候，意思相反\", \"fix\": \"此刻、是否該邁步前行了呢？我可預見前路漫漫。\"}]",
+ "ttft_ms": 16625,
+ "type": "result",
+ "duration_ms": 19266,
+ "uuid": "880d9009-9d1d-46b6-9d17-dc0198e49487",
+ "ttft_stream_ms": 1323,
+ "time_to_request_ms": 37,
+ "first_content_frame_ms": 1323,
+ "queued_turn_count": 0,
+ "result_index": 0
+}

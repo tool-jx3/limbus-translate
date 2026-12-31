@@ -1,0 +1,101 @@
+{
+ "duration_api_ms": 29449,
+ "stop_reason": "end_turn",
+ "session_id": "46aaacaa-316c-4eec-932a-8378461aef3a",
+ "total_cost_usd": 0.18623699999999999,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 22114,
+  "cache_read_input_tokens": 1195,
+  "output_tokens": 3771,
+  "output_tokens_details": {
+   "thinking_tokens": 2848
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 22114
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3771,
+    "cache_read_input_tokens": 1195,
+    "cache_creation_input_tokens": 22114,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 22114,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-6": {
+   "inputTokens": 2,
+   "outputTokens": 3771,
+   "cacheReadInputTokens": 1195,
+   "cacheCreationInputTokens": 22114,
+   "webSearchRequests": 0,
+   "costUSD": 0.18623699999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2848,
+   "cacheCreationEphemeral5mInputTokens": 22114,
+   "cacheCreationEphemeral1hInputTokens": 0,
+   "canonicalModel": "claude-opus-5-6",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 1,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "[{\"n\": 63, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 是扶李箱走到通往他房間的門前，譯文寫成扶進了房間，也與後面李箱自己走進門、但丁揮手目送矛盾\", \"fix\": \"我沒有再多說什麼，而是稍微攙扶著李箱，把他送到了他的房門前。\"}, {\"n\": 72, \"level\": \"clear\", \"type\": \"關係錯\", \"why\": \"KR 是把他們已經緊閉的門拋在身後離開，譯文寫成但丁動手關上了他們的門\", \"fix\": \"我轉過身來，將他們緊閉的門留在身後，準備走進我的房間。\"}, {\"n\": 89, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「마침 잘 되었네요」是說但丁來得正好，譯文寫成問候語「貴安」\", \"fix\": \"但丁，你來得正好。讓我們一起來看看情況吧。\"}, {\"n\": 111, \"level\": \"minor\", \"type\": \"詞義錯\", \"why\": \"KR 的「꽝인가」是問這次是不是落空、沒有收穫，譯文「不是那樣吧」成了否定某件事的反問\", \"fix\": \"<……落空了嗎？>\"}, {\"n\": 114, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「섣부른」是輕率、過早下定論，譯文寫成「過時的」\", \"fix\": \"迷宮和軌道第一次出現的時間也很「奇怪」，但丁。因為新的變數任何時候都可能出現，所以建議您不要抱有輕率的固定觀念。\"}, {\"n\": 116, \"level\": \"clear\", \"type\": \"語氣極性錯\", \"why\": \"KR 是警報響起就表示走廊某處已經出現了新的門，譯文寫成之後通常才會出現\", \"fix\": \"如果這種波動觸發了梅菲斯托費勒斯引擎的警報，也就意味著走廊裡的某處已經出現了新的門。\"}, {\"n\": 119, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 重提前面的「섣부른 고정관념」，意思是輕率的固定觀念，譯文寫成「過時的」\", \"fix\": \"……不要抱有輕率的固定觀念。\"}, {\"n\": 146, \"level\": \"clear\", \"type\": \"詞義錯\", \"why\": \"KR 的「경질」是撤換、免去職務，譯文寫成只是「譴責」\", \"fix\": \"那麼一來公司的選擇便是……透過撤換一個恰當的可以被指指點點之人，進而鞏固自身完美勝利者形象的戰略。\"}]",
+ "ttft_ms": 23504,
+ "type": "result",
+ "duration_ms": 29484,
+ "uuid": "c5b9e961-ab91-4ce8-9364-71b275b33a67",
+ "ttft_stream_ms": 1355,
+ "time_to_request_ms": 34,
+ "first_content_frame_ms": 1355,
+ "queued_turn_count": 0,
+ "result_index": 0
+}
