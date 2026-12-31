@@ -1,0 +1,210 @@
+- key: StoryData/S810B.json|/dataList/29/content
+  raw: raw-20261231
+  kr_sha: 17a024c40622b6a88f9644e66a6fe82bbff1ff91ccf9464ef8988088d2009bc5
+  zh: 莫失，莫棄。芳齡永繼。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「놓치지 말고」是不要失去，不是「機不可失」；原典是《紅樓夢》寶玉與金鎖上的句子
+  rule: one-off
+- key: StoryData/S812A.json|/dataList/18/content
+  raw: raw-20261231
+  kr_sha: 5345a139f91cd26b8ac7eb1570e4d9243a4c87ce0dd4bbf1178f82e2fecfb6fb
+  zh: 第二十八位參加者……史氏家族的大政。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：同一人在 P10516 已譯「史大政」，JP 也寫「大政」
+  rule: one-off
+- key: StoryData/S951B.json|/dataList/58/content
+  raw: raw-20261231
+  kr_sha: b3d8ac62d2dc9a4684a2ec789e72cd8bdf1a672a05b2babb8c6cd19c9bead8ca
+  zh: 我只有痛苦。除此之外……
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「그 외에는」是「除此之外」，譯文寫成「而我……」
+  rule: one-off
+- key: StoryData/S912B.json|/dataList/145/content
+  raw: raw-20261231
+  kr_sha: 3ffe3dd0ccd3631c363e065012439e068f804268aaf2a9c7e576d2b01021ce34
+  zh: 經理在詢問金枝的位置。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「관리자님」漏譯成「其」
+  rule: one-off
+- key: StoryData/S830I1.json|/dataList/34/content
+  raw: raw-20261231
+  kr_sha: 2d4ed99a13f140b89bfe233775ffe56e1220d6a59de499b77aa61107f67b1725
+  zh: 不知不覺間，那陣風似乎正一點一點地推著我往前走。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「조금씩」與推測語氣漏譯
+  rule: one-off
+- key: StoryData/S322B.json|/dataList/8/content
+  raw: raw-20261231
+  kr_sha: 0067b784c11328b041cb56c3992f5b21f715d57bcfb97c7b8715efae61b4f8d6
+  zh: 看，他不是連眼淚都沒流嗎？這是虛偽的告解。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：KR 是「沒流」，不是「流不出來」
+  rule: one-off
+- key: StoryData/S409B.json|/dataList/43/content
+  raw: raw-20261231
+  kr_sha: 7a7cdd206fe8e65145b6e5d91a900c230dc718714b4fe53da1c3d376beb4569a
+  zh: 不會有事的，三朝先生。他們可是與配備了再生安瓿的K公司警衛戰鬥後還能毫髮無傷的實力派。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「경비들」是警衛，不是員工
+  rule: one-off
+- key: StoryData/S421B.json|/dataList/34/content
+  raw: raw-20261231
+  kr_sha: 42e410a9ad968a453faae77ff9b4684c2d81c4646eda365aa32b7d33015ca3fc
+  zh: 一個個都像是鬧彆扭似的，把洗清嫌疑的機會一腳踢開，就像是在說「請殺了我吧～」一樣呢。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「죄다」是所有人，「수틀린」是不順心；譯文寫成「欣然」「唯一」
+  rule: one-off
+- key: StoryData/S427B.json|/dataList/31/content
+  raw: raw-20261231
+  kr_sha: 3d87e7b75898308b577899aa355cd493f111e30d0eef26d7a010f4a528aac947
+  zh: 看來還剩下一個人呢。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：KR 是「還剩一個人」，不是「你還有一個人要見」
+  rule: one-off
+- key: StoryData/S428B.json|/dataList/20/content
+  raw: raw-20261231
+  kr_sha: dca4b2b38df3957de7c59beb3d0b64565c89e9436d6747dc6ff4b0f5b4bf0176
+  zh: ……冬柏一定是打算刺殺我，才會在那裡等著。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：錯字「等這著」
+  rule: one-off
+- key: StoryData/S428B.json|/dataList/26/content
+  raw: raw-20261231
+  kr_sha: 96ee80af7bcd94661f9edb75846bb29501de1e77c8c39d6558610e58fc4fce92
+  zh: 啥……？什麼……我們的同伴替人挨了刀，死了又活過來，你居然還說什麼這很好……
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：漏掉「대신」（替人挨刀）
+  rule: one-off
+- key: StoryData/S447B.json|/dataList/60/content
+  raw: raw-20261231
+  kr_sha: ce30ef4751ca3c9d2f7650a527299e940169a3a65cf18ed047471a17f56c30a7
+  zh: 如果一個頭部凹陷的人使用了再生安瓿，就會把頭部完好無損的模樣記成原本的模樣。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：錯字「頭袋」；「함몰」是凹陷，不是破洞
+  rule: one-off
+- key: StoryData/S447B.json|/dataList/82/content
+  raw: raw-20261231
+  kr_sha: f230a4042bc3b16b669d05dc42303fe651713e4ea16587d3c887bc9cb8346b5d
+  zh: 所以我們才能夠自由。擺脫對生存的執著。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「집착」是執著，不是迷戀
+  rule: one-off
+- key: StoryData/S504B.json|/dataList/67/content
+  raw: raw-20261231
+  kr_sha: 3042a50f7da598d2fbd5e339a7e8fd2a04a08d7cf194b359123060582c2c32ff
+  zh: 那樣的話，我們就把好吃的店整套介紹給你們。算免費招待。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「서비스」是免費招待，不是售後服務；「派人當嚮導」是 KR 沒有的內容
+  rule: one-off
+- key: StoryData/S514B.json|/dataList/43/content
+  raw: raw-20261231
+  kr_sha: 8d143a8b46d087bab9e80ac2db47a0504ed6f65cf9b768b8dcea1c7710fbafc8
+  zh: 是……虛脫感。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「純粹的」是 KR 沒有的內容，「허탈함」是虛脫
+  rule: one-off
+- key: StoryData/S610B.json|/dataList/47/content
+  raw: raw-20261231
+  kr_sha: 84ae2c889b21f4ae8fc916f64c0dc3062d30f4fd0ec8889c8b0e09ea7d677eae
+  zh: 看得我都傻眼了。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：KR 是「看著」，不是聽
+  rule: one-off
+- key: StoryData/S632B.json|/dataList/20/content
+  raw: raw-20261231
+  kr_sha: 94f977d78e1d00f5d04afe8c9476784912d5483c8e21e7690d890255475aad8e
+  zh: ……與獨石那一次不同，這次是典型的扭曲。浮士德認為，扭曲就像是必然一般開始並進行。如果沒有扭曲主體自身的強烈意志，僅僅進行物理干預的話，是無法在事前阻止這種現象發生的。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「정석적인」是典型的
+  rule: one-off
+- key: StoryData/S647B.json|/dataList/77/content
+  raw: raw-20261231
+  kr_sha: 867b0ec0778b106857f5f1166145632a43b08dcefde712bcad1d04eb66c39fe2
+  zh: 這塊地不好，什麼都不能建。許多建築家都異口同聲地這麼說過。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「터」是地，不是地勢；「입을 모아서」漏譯
+  rule: one-off
+- key: StoryData/S713B.json|/dataList/10/content
+  raw: raw-20261231
+  kr_sha: 6b7088fcf5c126eafbc45d4c795e539879b070462491b39455a9c530f261418b
+  zh: 每次相遇都忙著互相詆毀、爭鬥。血魔試圖捕食人類……而人類開始憎恨血魔。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「헐뜯고」是詆毀，不是廝殺
+  rule: one-off
+- key: StoryData/S728B.json|/dataList/22/content
+  raw: raw-20261231
+  kr_sha: af5a5b675da70ac54f42052ce1933b65dad75f962ec1bdf8e82145b887387abe
+  zh: 神父曾真心誠意地想照料這裡的每個人，但失敗了。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「보살피려고」是想照料，不只是關心
+  rule: one-off
+- key: StoryData/S736B.json|/dataList/136/content
+  raw: raw-20261231
+  kr_sha: 08a420788511cc072473fcaafa1676bd4b837d1951ac0b4e85f1e908b5913e2b
+  zh: 但我是……。我不能和人類一起生活……
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「살 수는…」是「不能生活」，譯文沒有否定
+  rule: one-off
+- key: StoryData/S737B.json|/dataList/79/content
+  raw: raw-20261231
+  kr_sha: d866f54fd4757e88c1966f5e0faf934aae6d0ed2261e9de6645c82a48529caf3
+  zh: 一如那一位的教誨。
+  reason: 對照 MEOWPHISTO 的社群精修找出的舊譯錯誤：「가르침」是教誨，不是「所說的」
+  rule: one-off
+- key: Skills_personality-01.json|/dataList/21/levelList/0/name
+  raw: raw-20261231
+  kr_sha: 127ff2bb7395c4d45cb003b1e80f8ec8db705ecae6651982701cdfba2f9642cd
+  zh: 予生者以莊嚴哀悼
+  reason: 「남은 자」是留下來的人，「彌留者」是快過世的人
+  rule: one-off
+- key: Skills_personality-01.json|/dataList/21/levelList/1/name
+  raw: raw-20261231
+  kr_sha: 127ff2bb7395c4d45cb003b1e80f8ec8db705ecae6651982701cdfba2f9642cd
+  zh: 予生者以莊嚴哀悼
+  reason: 「남은 자」是留下來的人，「彌留者」是快過世的人
+  rule: one-off
+- key: Skills_personality-01.json|/dataList/21/levelList/2/name
+  raw: raw-20261231
+  kr_sha: 127ff2bb7395c4d45cb003b1e80f8ec8db705ecae6651982701cdfba2f9642cd
+  zh: 予生者以莊嚴哀悼
+  reason: 「남은 자」是留下來的人，「彌留者」是快過世的人
+  rule: one-off
+- key: Skills_personality-06.json|/dataList/17/levelList/0/name
+  raw: raw-20261231
+  kr_sha: 16813fbb1e7625d947d0ffcea4ae99c74a042b1c55d0afcfd4bbf925b55d0d30
+  zh: 碎骨
+  reason: 「뼈 부수기」是打碎骨頭的動作，不是機器
+  rule: one-off
+- key: Skills_personality-06.json|/dataList/17/levelList/1/name
+  raw: raw-20261231
+  kr_sha: 16813fbb1e7625d947d0ffcea4ae99c74a042b1c55d0afcfd4bbf925b55d0d30
+  zh: 碎骨
+  reason: 「뼈 부수기」是打碎骨頭的動作，不是機器
+  rule: one-off
+- key: Skills_personality-06.json|/dataList/17/levelList/2/name
+  raw: raw-20261231
+  kr_sha: 16813fbb1e7625d947d0ffcea4ae99c74a042b1c55d0afcfd4bbf925b55d0d30
+  zh: 碎骨
+  reason: 「뼈 부수기」是打碎骨頭的動作，不是機器
+  rule: one-off
+- key: Skills_personality-08.json|/dataList/46/levelList/0/name
+  raw: raw-20261231
+  kr_sha: d09668cf4ab69759f54ad9eaad792f9f34953f51179a6d17533fe71b315b564a
+  zh: 穿線
+  reason: 「실 걸기」是縫紉的穿線（JP 糸掛け、EN Threading）
+  rule: one-off
+- key: Skills_personality-08.json|/dataList/46/levelList/1/name
+  raw: raw-20261231
+  kr_sha: d09668cf4ab69759f54ad9eaad792f9f34953f51179a6d17533fe71b315b564a
+  zh: 穿線
+  reason: 「실 걸기」是縫紉的穿線（JP 糸掛け、EN Threading）
+  rule: one-off
+- key: Skills_personality-08.json|/dataList/46/levelList/2/name
+  raw: raw-20261231
+  kr_sha: d09668cf4ab69759f54ad9eaad792f9f34953f51179a6d17533fe71b315b564a
+  zh: 穿線
+  reason: 「실 걸기」是縫紉的穿線（JP 糸掛け、EN Threading）
+  rule: one-off
+- key: Skills_Abnormality-a1c10p2.json|/dataList/20/levelList/0/name
+  raw: raw-20261231
+  kr_sha: d09668cf4ab69759f54ad9eaad792f9f34953f51179a6d17533fe71b315b564a
+  zh: 穿線
+  reason: 「실 걸기」是縫紉的穿線（JP 糸掛け、EN Threading）
+  rule: one-off
+- key: Passives.json|/dataList/668/desc
+  raw: raw-20261231
+  kr_sha: 1b747173c86eb102fe2eb8bd3ab6fb4d44e6de7749ebba6529fdedc3ccd9f47d
+  zh: |-
+    戰鬥開始時，獲得自身體力上限( [ChargeNoirAlly] 強度+ [Agility] ×2)%的護盾(最多8%)
+
+    包含自身在內的<漆黑派>所屬友方人格受到敵人攻擊後，於該技能攻擊結束時，以「穿線」對攻擊者發動單方面攻擊(每回合最多1次)
+  reason: 引用的技能名「실 걸기」改為「穿線」
+  rule: one-off
+- key: Passives.json|/dataList/671/desc
+  raw: raw-20261231
+  kr_sha: eaa8bb8641ca46e633b0f755be3dccd592e1ff1b844f427cb669f3a4e078b2e2
+  zh: |-
+    戰鬥開始時，獲得自身體力上限( [ChargeNoirAlly] 強度<style="highlight">×2</style>+ [Agility] ×<style="highlight">4</style>)%的護盾(最多<style="highlight">16%</style>)
+
+    包含自身在內的<漆黑派>所屬友方人格受到敵人攻擊後，於該技能攻擊結束時，以「穿線」對攻擊者發動單方面攻擊(每回合最多1次)
+  reason: 引用的技能名「실 걸기」改為「穿線」
+  rule: one-off
