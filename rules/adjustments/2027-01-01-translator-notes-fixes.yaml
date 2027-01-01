@@ -1,0 +1,314 @@
+- key: StoryData/S1002B.json|/dataList/4/content
+  raw: raw-20261231
+  kr_sha: 3f912eba882fb748faf91c3a1faa57deb08a33d8ce32bca660a2a929dcf9c20a
+  zh: 真好笑。「死前」這種說法，我真的好久沒聽到了。那傢伙是從6樓掉下來的。大概是在上去客服中心的途中放棄了吧。不然就是為了黃金皮革之類的東西，起了些大大小小的爭執。
+  reason: 譯者註記：對話裡的樓層其他地方都寫「N樓」，只有這一檔有兩句寫「6F」「3F」（F 只用在地點標籤）
+  rule: one-off
+- key: StoryData/S1002B.json|/dataList/21/content
+  raw: raw-20261231
+  kr_sha: 538846dafdec64fd1a911cd4b300c22157006bbdc821bff46287cdcc4467c929
+  zh: 從泉裡出來的……對，就是在說你們這些異鄉人。你們現在實在太寒酸了。再這樣下去，要是遇上嚴格的樓層經理，可是會出大事的喔？嗯，3樓有在賣還算像樣的衣服，去那裡逛逛的話，應該會好一點吧。不過挑選的眼光很重要就是了。
+  reason: 譯者註記：對話裡的樓層其他地方都寫「N樓」，只有這一檔有兩句寫「6F」「3F」（F 只用在地點標籤）
+  rule: one-off
+- key: Walpu10EventText.json|/dataList/58/content
+  raw: raw-20261231
+  kr_sha: e18004a3b327f08e2c8da8520d43e29a508afa554cb129f448795fbdcfc94393
+  zh: 點擊門即可進入簡單難度戰鬥。進入戰鬥時會消耗腦啡肽模組。在簡單難度戰鬥中，等級低於65的人格會提升至65級。此外，人格的同步等級、E.G.O的異想解析等級低於3級時，會提升至3級。
+  reason: 譯者註記：환상해석 全庫 27 處寫「異想解析」，詞彙表也是；只有這一句不同
+  rule: glossary/terms.yaml
+- key: ActionEvents-walpu8.json|/dataList/9/name
+  raw: raw-20261231
+  kr_sha: 0b0dbef181e795b6a5d987e874ed1b215aacb6e796860d3f534ef436709157c5
+  zh: 歌唱機飾品第2次選項 - 獲得自行鳴響的貝斯時
+  reason: 譯者註記：同一個飾品在另一個檔案寫「自行鳴響」，也較貼近韓文（自己響起）
+  rule: one-off
+- key: MainUIText-a1c10p1.json|/dataList/19/content
+  raw: raw-20261231
+  kr_sha: a0e1c41d78280e536dd158e82aaa5d5f0a9cd9745d174ffd7791d58fd0a0c28f
+  zh: "楔事務所收尾人 唐吉訶德與楔事務所收尾人 辛克萊在提取中視為1個3星人格，\n出現時一定會同時獲得兩個人格。\n\n．楔事務所收尾人 唐吉訶德 & 楔事務所收尾人 辛克萊的出現機率如下。\n- 兩個人格為代表3星人格（UP）的特定提取：與1名代表3星人格的出現機率相同\n- 其他會出現這兩個人格的提取：與1名非代表3星人格的出現機率相同\n（詳細機率可在各提取的[機率詳情]中確認。）\n \n．星芒也以1名3星人格計算，在提取中首次獲得時，兩個人格合計獲得300個星芒。\n\n．在兩個人格為代表3星人格的特定提取中，可用200個[理想]同時兌換兩個人格。\n\n．在已持有兩個人格的狀態下再次獲得時，\n會獲得當前賽季的唐吉訶德自我碎片25個與辛克萊自我碎片25個，取代依稀有度給予的自我碎片。\n\n．加入自動販賣機後，可用唐吉訶德自我碎片與辛克萊自我碎片合計400個同時購買兩個人格。兩種自我碎片各需使用至少1個，比例可自由決定。\n\n．人格升級、同步、外觀投影時，兩個人格需分別進行，每個人格都需要與一般3星人格相同的素材。此時，自我碎片使用該罪人的自我碎片。"
+  reason: 譯者註記：這是兌換用的道具，其他地方都寫「[理想]」。第二句另把「各兌換25個罪人的碎片」改清楚（韓文是每名罪人各 25 個）
+  rule: one-off
+- key: MainUIText-a1c10p1.json|/dataList/24/content
+  raw: raw-20261231
+  kr_sha: 4351015c020b831f005a824724b3cabe4c565f31dcb89c4d8772d8c3dcbec696
+  zh: 已持有所選的所有人格。是否要消耗200個[理想]，兌換每名罪人的碎片各25個？
+  reason: 譯者註記：這是兌換用的道具，其他地方都寫「[理想]」。第二句另把「各兌換25個罪人的碎片」改清楚（韓文是每名罪人各 25 個）
+  rule: one-off
+- key: Items.json|/dataList/106/name
+  raw: raw-20261231
+  kr_sha: 392014c8922b8e915c3bb3630a57201b7946fc1a7ce4cf22273156d2233cb2e8
+  zh: 播報員選擇券 [理想兌換]（圖式構築 Beta）
+  reason: 譯者註記：另一張相同的選擇券已寫「[理想兌換]」；說明裡的「可從……可獲得」也重複
+  rule: one-off
+- key: Items.json|/dataList/106/desc
+  raw: raw-20261231
+  kr_sha: 6be1c51dcdd3057bf2840a86eb6c4443fdeae810f85b61923bf60784f315829d
+  zh: |-
+    使用後，可從提取的[理想]兌換所能獲得、且在兌換範圍內的播報員中選擇一名獲得。
+    （※瓦爾普吉斯之夜的播報員無法獲得）
+    （※兌換範圍：第8賽季結束日前推出的播報員）
+  reason: 譯者註記：另一張相同的選擇券已寫「[理想兌換]」；說明裡的「可從……可獲得」也重複
+  rule: one-off
+- key: BattleKeywords-a1c10p3.json|/dataList/44/flavor
+  raw: raw-20261231
+  kr_sha: d9643ca469c125296f6a40b28b3a4c153f40561d99db37a42ea2136ee10e493b
+  zh: 鞋子……讓我好高興……
+  reason: 譯者註記：同一句韓文有兩種寫法（4 處對 6 處），統一成較多的
+  rule: one-off
+- key: BattleKeywords-a1c10p3.json|/dataList/45/flavor
+  raw: raw-20261231
+  kr_sha: 4ec0b9816ad8ed055ae4927ef2886d815533cc7bd1a5badb15c5cc0d392a803e
+  zh: |-
+    謝謝你……願意看著我的眼睛……
+
+    鞋子……讓我好高興……
+  reason: 譯者註記：同一句韓文有兩種寫法（4 處對 6 處），統一成較多的
+  rule: one-off
+- key: Bufs-a1c10p3.json|/dataList/44/flavor
+  raw: raw-20261231
+  kr_sha: d9643ca469c125296f6a40b28b3a4c153f40561d99db37a42ea2136ee10e493b
+  zh: 鞋子……讓我好高興……
+  reason: 譯者註記：同一句韓文有兩種寫法（4 處對 6 處），統一成較多的
+  rule: one-off
+- key: Bufs-a1c10p3.json|/dataList/45/flavor
+  raw: raw-20261231
+  kr_sha: 4ec0b9816ad8ed055ae4927ef2886d815533cc7bd1a5badb15c5cc0d392a803e
+  zh: |-
+    謝謝你……願意看著我的眼睛……
+
+    鞋子……讓我好高興……
+  reason: 譯者註記：同一句韓文有兩種寫法（4 處對 6 處），統一成較多的
+  rule: one-off
+- key: RPGSystem/rpg-loc-dialogue-floor-3-b.json|/dataList/142/texts/0/text
+  raw: raw-20261231
+  kr_sha: a93915b7ed982bdc831bfa2bef231f9a66205115bb302e7ef9823f909127d13d
+  zh: 上面寫著[摺紙服裝系列 N°92，5件中的第2件 以重疊的時間表現了某人的墜落。]。
+  reason: 譯者註記：摺紙服裝系列的編號，其他幾件都寫「5件中的第N件」
+  rule: one-off
+- key: Passives_Enemy-a1c8p1.json|/dataList/2/desc
+  raw: raw-20261231
+  kr_sha: 5e7569af8989390b7f8f1b7db548419937e22be7d9befd65cc8f6a105e168576
+  zh: |-
+    受到的傷害至少需不低於10點才會受到傷害
+    未達該數值的傷害變為0點
+  reason: 譯者註記：前一句說不低於 10 點才會受傷，後一句又說不高於 10 點變 0，剛好 10 點時互相矛盾。JP、EN、MEOW 都是「低於」，同樣的兩句也已寫「未達」
+  rule: one-off
+- key: BattleKeywords.json|/dataList/608/desc
+  raw: raw-20261231
+  kr_sha: 2cca8c41be511dc80b06cbd3b2e94491b81efb9082ed209119ffd0cc6837f5c1
+  zh: |-
+    除自身以外屬於丹紅派的友方單位滿足條件時，觸發以下效果
+    - 即使該友方單位處於死亡狀態，效果仍維持生效
+
+    高級訂製服::丹紅派 精品專櫃 以實瑪利
+    - 若該友方單位處於改頭換面模式時，使自身的體力上限提升10%。基礎攻擊命中時，使自身恢復體力上限5%的體力(無條件進位，每回合最多5次)
+
+    高級訂製服::丹紅派 裁縫之王 希斯克利夫
+    - 技能「要求（la demande）」的硬幣命中時，使自身獲得1回脈動並恢復體力上限5%的體力
+
+    高級訂製服::丹紅派 B2F 線團之巢 格里高爾
+    - 脈動回數上限+5
+    使用技能「貪求」、「閹割」前，獲得5回脈動
+  reason: 譯者註記：譯的時候還沒有技能譯名，所以暫寫原文；現在技能名與另一處說明都是「貪求」「閹割」
+  rule: one-off
+- key: LimtochessUI.json|/dataList/1006/content
+  raw: raw-20261231
+  kr_sha: 2fbe79b9031f010a7f56687cfe201c9de8a936c41dab7644b15212bf4738b2fe
+  zh: 通關在選項中選擇「是從某處傳來的音樂聲。輕快的節奏。」而登場的最終BOSS
+  reason: 譯者註記：條件裡引用的選項文字，和玩家實際看到的選項不同，會找不到是哪一個
+  rule: one-off
+- key: LimtochessUI.json|/dataList/1007/content
+  raw: raw-20261231
+  kr_sha: 6806d13e53502ccf2cbc2870afc8b5059fa970e6aa098c60bbca370007f455a0
+  zh: 通關在選項中選擇「是變暗的四周。拿出終端看看時間吧。」而登場的最終BOSS
+  reason: 譯者註記：條件裡引用的選項文字，和玩家實際看到的選項不同，會找不到是哪一個
+  rule: one-off
+- key: LimtochessUI.json|/dataList/1009/content
+  raw: raw-20261231
+  kr_sha: edd0eebe388b0e3034087868ad82b887c387a34b394bb7f4ac68b8f99e9f1055
+  zh: 通關在選項中選擇「斬開雲。」而登場的最終BOSS
+  reason: 譯者註記：條件裡引用的選項文字，和玩家實際看到的選項不同，會找不到是哪一個
+  rule: one-off
+- key: StoryData/E812B.json|/dataList/104/content
+  raw: raw-20261231
+  kr_sha: 1c55e3093a6c88fbcf2921c648936cf893d02941c85f8b38fc52e9ba6601b271
+  zh: 哈哈，羅佳小姐才是，該不會在自己擅長的領域被狠狠反擊了吧？
+  reason: 譯者註記：韓文是「您該不會也……吧？」的反問，現在寫成「不也被反咬了一口嗎」，變成肯定對方輸了。前一句羅佳虧希斯克利夫的話有同樣的問題；同一段另有錯字「一堆化」
+  rule: one-off
+- key: StoryData/E812B.json|/dataList/103/content
+  raw: raw-20261231
+  kr_sha: 511804dcee05af442592f884097f3f5053a6913206a844c449e9bbc2581d156d
+  zh: 說別人呢，希斯你該不會是耍帥耍到一半，反而輸給小辛了吧？哈哈。
+  reason: 譯者註記：韓文是「您該不會也……吧？」的反問，現在寫成「不也被反咬了一口嗎」，變成肯定對方輸了。前一句羅佳虧希斯克利夫的話有同樣的問題；同一段另有錯字「一堆化」
+  rule: one-off
+- key: StoryData/E812B.json|/dataList/100/content
+  raw: raw-20261231
+  kr_sha: 341367feabe570db5344bc128a9ff30ecc17ab57046a2b174ded63c3a06c81db
+  zh: 惜春像龍捲風一樣說了一堆話之後，轉身朝著衛的方向離去。
+  reason: 譯者註記：韓文是「您該不會也……吧？」的反問，現在寫成「不也被反咬了一口嗎」，變成肯定對方輸了。前一句羅佳虧希斯克利夫的話有同樣的問題；同一段另有錯字「一堆化」
+  rule: one-off
+- key: Items.json|/dataList/94/desc
+  raw: raw-20261231
+  kr_sha: 55edbaa3bdc4496a71b5495f02aa14c3962a271af0f5d60f7868f0ad8f4712ca
+  zh: |-
+    獲取機率較低，獲得時將立即轉變為20個智、勇、仁 基礎教學書。
+
+    <color=#a16a3b>網羅隱密知識的卷軸。能夠無視基礎，讀者會以令人驚豔的速度將渴求的知識與技術內化於己身。究竟是卷軸本身為奇點，還是其中的文字為奇點，又或是寫字的墨為奇點，至今無人知曉。對於渴求秘傳書之人，其原理與方法也只是不足掛齒的小事。然而囫圇吞棗，反而會將食物吐出，此乃常理。不符自身分寸之物，必須時刻提防。 - 某位師父。</color>
+  reason: 譯者註記：漏了量詞；스승 在詞彙表是「師父」，全庫只有這裡寫「師傅」
+  rule: one-off
+- key: TutorialMainUIText.json|/dataList/964/content
+  raw: raw-20261231
+  kr_sha: b7caaa83664fc6665b52cc0fb063ff811429f39d7d2e657d638f41325bad1e0d
+  zh: 消耗獲得的[智、勇、仁 基礎教學書]，即可在[獎勵兌換]中獲得各種獎勵。
+  reason: 譯者註記：「在[獎勵兌換]處中花費」多了字；韓文是「消耗獲得的……可在[獎勵兌換]獲得各種獎勵」
+  rule: one-off
+- key: TutorialMainUIText.json|/dataList/954/content
+  raw: raw-20261231
+  kr_sha: 3d56004e244d19f7ad268fa7217b7274511eb482e951bfed3d0d5b0d064a6345
+  zh: |-
+    此處展示了切磋琢春活動的持續時間。活動期間內，通關切磋琢春關卡或鏡像迷宮，或在活動開始後首次通關主線關卡，即可獲得[智、勇、仁 基礎教學書]。
+
+    ※ 採光關卡與折射軌道中無法獲取[智、勇、仁 基礎教學書]。
+  reason: 譯者註記：韓文是活動期間通關鏡像迷宮就能拿，「首次」只指主線關卡，而且是「活動開始後」首次。現在的譯文會讓人以為鏡像迷宮也只有首次
+  rule: one-off
+- key: Personalities.json|/dataList/197/desc
+  raw: raw-20261231
+  kr_sha: b966c84cf68c02760a73b3090915d1ea0b58a381cd6b7636c7e903089b00dbdd
+  zh: 李箱的第17人格
+  reason: 譯者註記：人格說明 196 句寫「第16人格」，只有最新 4 句寫「第十六個人格」
+  rule: one-off
+- key: Personalities.json|/dataList/198/desc
+  raw: raw-20261231
+  kr_sha: 6cd062d918d4f6e0ee2c5abc3ef0dd1558b9aa4d4e2fcf56309c118668bb99aa
+  zh: 格里高爾的第17人格
+  reason: 譯者註記：人格說明 196 句寫「第16人格」，只有最新 4 句寫「第十六個人格」
+  rule: one-off
+- key: Personalities.json|/dataList/199/desc
+  raw: raw-20261231
+  kr_sha: 72b0825f47f698a33049c38afe1f033233972959bf7fab54b4aa32badf8cb2ed
+  zh: 莫梭的第16人格
+  reason: 譯者註記：人格說明 196 句寫「第16人格」，只有最新 4 句寫「第十六個人格」
+  rule: one-off
+- key: Personalities.json|/dataList/200/desc
+  raw: raw-20261231
+  kr_sha: 024fa1d346d7694645ed0f085a624fb06d4a806cf48020f14ef9abf59b82b4a5
+  zh: 辛克萊的第18人格
+  reason: 譯者註記：人格說明 196 句寫「第16人格」，只有最新 4 句寫「第十六個人格」
+  rule: one-off
+- key: BattleAnnouncerDlg/Announcer_Palette_62.json|/dataList/15/dlg
+  raw: raw-20261231
+  kr_sha: 029efc5a7cc3d7b1c3d8c72ded994498106248f6c7cf9df2aad2d99e90d78533
+  zh: 照那樣下去，就算過了三十季也結束不了吧。
+  reason: 譯者註記：百貨公司的「一季」其他對話都寫「季」；教學裡的兩句指遊戲賽季，詞彙表是「賽季」
+  rule: one-off
+- key: BattleKeywords-a1c10p1.json|/dataList/8/flavor
+  raw: raw-20261231
+  kr_sha: d69272176566e5a35d74be978cf228878bae07df8cefea9f6afc8ddc0a1e7ab6
+  zh: 只要跟隨著那溫暖的聲音……就能邁向嶄新的一季……！
+  reason: 譯者註記：百貨公司的「一季」其他對話都寫「季」；教學裡的兩句指遊戲賽季，詞彙表是「賽季」
+  rule: one-off
+- key: Bufs-a1c10p1.json|/dataList/8/flavor
+  raw: raw-20261231
+  kr_sha: d69272176566e5a35d74be978cf228878bae07df8cefea9f6afc8ddc0a1e7ab6
+  zh: 只要跟隨著那溫暖的聲音……就能邁向嶄新的一季……！
+  reason: 譯者註記：百貨公司的「一季」其他對話都寫「季」；教學裡的兩句指遊戲賽季，詞彙表是「賽季」
+  rule: one-off
+- key: TutorialMainUIText.json|/dataList/189/content
+  raw: raw-20261231
+  kr_sha: f3f7981374a055a119e1a2024764ae983506fc824300fca86081036af0f5450a
+  zh: 能夠購買常駐或是特定賽季的人格及E.G.O。
+  reason: 譯者註記：百貨公司的「一季」其他對話都寫「季」；教學裡的兩句指遊戲賽季，詞彙表是「賽季」
+  rule: one-off
+- key: TutorialMainUIText.json|/dataList/221/content
+  raw: raw-20261231
+  kr_sha: 25412278af937ad4ac8ca9cfeaa565d24de182f4f3ac3478b81aa809ab1a6b5b
+  zh: 能夠確認戰鬥通行證持續的時間及賽季名稱。
+  reason: 譯者註記：百貨公司的「一季」其他對話都寫「季」；教學裡的兩句指遊戲賽季，詞彙表是「賽季」
+  rule: one-off
+- key: StoryData/S1012B.json|/dataList/8/content
+  raw: raw-20261231
+  kr_sha: fcd32d88f2517737f4734d42c400528d325ab834a4c19fd9e108b62986237110
+  zh: 你們是什麼人喔？
+  reason: 譯者註記：副廚在百貨公司探索各檔的句尾都寫「喔」，只有這一句寫「的說」
+  rule: one-off
+- key: StoryData/S1015B.json|/dataList/15/content
+  raw: raw-20261231
+  kr_sha: 67868d284b17c0bea1bd4a8136c6aa4cd115d9dbf215f874ff4c4a00386163c7
+  zh: 現在……是您繼承了那個位置吧。
+  reason: 譯者註記：角色指引規定辛克萊對所有人用「您」，MEOW 也是「您」
+  rule: one-off
+- key: StoryData/S1041B.json|/dataList/71/content
+  raw: raw-20261231
+  kr_sha: 58833dac2868639d76c5b98f7039f9661948330b8d30b1309ee2eaf97f4ad508
+  zh: 那麼，剝除了所有視線的我，還剩下什麼。
+  reason: 譯者註記：S1039I2 與 S1041B 是同一段文字，韓文都是 시선，目前同檔裡「目光」「視線」混用。JP、MEOW 都是「視線」
+  rule: one-off
+- key: StoryData/S1041B.json|/dataList/73/content
+  raw: raw-20261231
+  kr_sha: c677e604794c3fce04aebea7b9c2c2f708f1952e7b54156c3db80826c99e2b1a
+  zh: 對被我剝除了所有視線的莫梭而言……
+  reason: 譯者註記：S1039I2 與 S1041B 是同一段文字，韓文都是 시선，目前同檔裡「目光」「視線」混用。JP、MEOW 都是「視線」
+  rule: one-off
+- key: StoryData/S1039I2.json|/dataList/45/content
+  raw: raw-20261231
+  kr_sha: 5335af99532221f096356608ef413b55d37646a5252164f4786bc53b702165d5
+  zh: 那所有的視線都像魚叉一樣……深深刺進我的心裡，痛得難以忍受……
+  reason: 譯者註記：S1039I2 與 S1041B 是同一段文字，韓文都是 시선，目前同檔裡「目光」「視線」混用。JP、MEOW 都是「視線」
+  rule: one-off
+- key: StoryData/S1039I2.json|/dataList/70/content
+  raw: raw-20261231
+  kr_sha: 365a36f22c972be4d5895678b8d02ac29eb777e877cd13130ce0a1d83f698d9d
+  zh: 浮現在腦海中關於我的一切……都是由他人的視線構成的。
+  reason: 譯者註記：S1039I2 與 S1041B 是同一段文字，韓文都是 시선，目前同檔裡「目光」「視線」混用。JP、MEOW 都是「視線」
+  rule: one-off
+- key: StoryData/S1039I2.json|/dataList/71/content
+  raw: raw-20261231
+  kr_sha: 58833dac2868639d76c5b98f7039f9661948330b8d30b1309ee2eaf97f4ad508
+  zh: 那麼，剝除了所有視線的我，還剩下什麼。
+  reason: 譯者註記：S1039I2 與 S1041B 是同一段文字，韓文都是 시선，目前同檔裡「目光」「視線」混用。JP、MEOW 都是「視線」
+  rule: one-off
+- key: StoryData/S1039I2.json|/dataList/73/content
+  raw: raw-20261231
+  kr_sha: c677e604794c3fce04aebea7b9c2c2f708f1952e7b54156c3db80826c99e2b1a
+  zh: 對被我剝除了所有視線的莫梭而言……
+  reason: 譯者註記：S1039I2 與 S1041B 是同一段文字，韓文都是 시선，目前同檔裡「目光」「視線」混用。JP、MEOW 都是「視線」
+  rule: one-off
+- key: StoryData/E927B.json|/dataList/100/content
+  raw: raw-20261231
+  kr_sha: 5aebe46b265a94ab4386254becf7560c9c9ec1e29d20f2a9b11d98d8797bc8d3
+  zh: 為了對被驅逐者重新執行處分，即將開庭審判。
+  reason: 譯者註記：莫梭被 N 公司 추방 的劇情，10 處寫「驅逐」、4 處寫「放逐」；MEOW 也是「驅逐」
+  rule: one-off
+- key: StoryData/S1003B.json|/dataList/38/content
+  raw: raw-20261231
+  kr_sha: 5aebe46b265a94ab4386254becf7560c9c9ec1e29d20f2a9b11d98d8797bc8d3
+  zh: 為了對被驅逐者重新執行處分，即將開庭審判。
+  reason: 譯者註記：莫梭被 N 公司 추방 的劇情，10 處寫「驅逐」、4 處寫「放逐」；MEOW 也是「驅逐」
+  rule: one-off
+- key: StoryData/S1003B.json|/dataList/40/content
+  raw: raw-20261231
+  kr_sha: fdd401a79b3d251fc9fdbfa857d37679311a5c95acb71a2a167c4c0e97571343
+  zh: <……幫我仔細問問那些人，那場審判是怎麼回事，還有驅逐令又是什麼意思。>
+  reason: 譯者註記：莫梭被 N 公司 추방 的劇情，10 處寫「驅逐」、4 處寫「放逐」；MEOW 也是「驅逐」
+  rule: one-off
+- key: StoryData/S1003B.json|/dataList/50/content
+  raw: raw-20261231
+  kr_sha: eb574155ea2530ab4af932d8882f8fe0117c969f65285c7fb098b1ef36427f98
+  zh: 嫌疑人莫梭。儘管目前永久驅逐令已經生效，其仍涉嫌擅自滯留於N公司。
+  reason: 譯者註記：莫梭被 N 公司 추방 的劇情，10 處寫「驅逐」、4 處寫「放逐」；MEOW 也是「驅逐」
+  rule: one-off
+- key: BattleSpeechBubbleDlg.json|/dataList/912/dlg
+  raw: raw-20261231
+  kr_sha: f09939f6b7c777678c723ac620be0e51c130a405f10e1ac60bb0597f453c7c85
+  zh: 無常地顯露出來吧。
+  reason: 譯者註記：韓文 무상히 是副詞「無常地」，JP、MEOW 都是「無常」；之前依 EN 與另一句「無念無想」譯成「無想」
+  rule: one-off
+- key: Passives-BossRaid.json|/dataList/38/desc
+  raw: raw-20261231
+  kr_sha: 2130d677c345088c1c7d0a5bcc9a0e0fc20b438ebc6f43560b898280d0c2cfb9
+  zh: |-
+    優先以體力最低的罪人為目標(體力相同時，優先以速度值較高者為目標)
+
+    成為醉掌之夜客<color=#ff6000><mark color=#ff000040><b><u>「準備捉蛇吧」技能的目標後，於下回合</color></mark></b></u>對罪人使用「蛇之橫掃」
+  reason: 譯者註記：「目標」重複，語句不順
+  rule: one-off
