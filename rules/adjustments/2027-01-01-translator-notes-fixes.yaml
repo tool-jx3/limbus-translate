@@ -312,3 +312,9 @@
     成為醉掌之夜客<color=#ff6000><mark color=#ff000040><b><u>「準備捉蛇吧」技能的目標後，於下回合</color></mark></b></u>對罪人使用「蛇之橫掃」
   reason: 譯者註記：「目標」重複，語句不順
   rule: one-off
+- key: TutorialMainUIText.json|/dataList/1487/content
+  raw: raw-20261231
+  kr_sha: b7caaa83664fc6665b52cc0fb063ff811429f39d7d2e657d638f41325bad1e0d
+  zh: 消耗獲得的[智、勇、仁 基礎教學書]，即可在[獎勵兌換]中獲得各種獎勵。
+  reason: '譯者註記：「在[獎勵兌換]處中花費」多了字；和 #964 是同一句韓文'
+  rule: one-off
