@@ -540,7 +540,7 @@ func assemble(
 				JP:            jp,
 				Refs:          cleanRefs(item.Refs),
 				Keep:          constraints(u.KR),
-				RubyCustomize: env.Rules.RubyCustomizeAt(fd.file, u.Pointer),
+				RubyCustomize: env.Rules.RubyCustomizeAt(fd.file, u.Pointer, u.KR),
 			}
 			if label, ok := labelOf(env.Fields, fd.doc, u); ok {
 				bu.ItemID, bu.Label = u.ItemID, label

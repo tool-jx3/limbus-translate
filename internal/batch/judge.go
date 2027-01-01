@@ -66,7 +66,7 @@ func Judge(env Env, prov []rules.Term, file, pointer, kr, zh, note, jp, en strin
 	} else {
 		scriptOK = env.Rules.ScriptRenderings(file)
 	}
-	issues := checkNewTerms(hits, prov, file, pointer, kr, zh, scriptOK, env.Rules.RubyCustomizeAt(file, pointer))
+	issues := checkNewTerms(hits, prov, file, pointer, kr, zh, scriptOK, env.Rules.RubyCustomizeAt(file, pointer, kr))
 	entries := append(slices.Clip(hits), prov...)
 	warnOnly := env.Rules.GlossaryWarnOnly(file)
 	for j := range issues {

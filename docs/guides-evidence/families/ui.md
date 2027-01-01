@@ -13,3 +13,8 @@
 
 - **統計**（raw-20261105）：既有 159／163
 - **出處**：`IAPProduct.json|/dataList/14/desc`
+
+### 理想的雙關
+
+- **決定**：使用者 2027-01-01（介面上方加注音「李箱」；顯示效果待確認，見 `docs/research/2027-01-01-ui-ruby/README.md`）
+- **出處**：`MainUIText.json|/dataList/342/content`

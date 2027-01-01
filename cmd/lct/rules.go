@@ -101,13 +101,13 @@ func runRulesLint(ctx *cli.Context, args []string) error {
 	}
 	report.OK = len(report.Errors) == 0
 	var krFiles []string
-	var krHasField func(file, field string) bool
+	var krHasUnit func(file, field, text string) bool
 	if kr := krPack(ctx.Root); kr != nil {
-		krFiles, krHasField = kr.Files(), hasField(kr)
+		krFiles, krHasUnit = kr.Files(), hasUnit(kr)
 	}
 	report.Warnings = append(report.Warnings, rules.LintScopeWarnings(ctx.Root, krFiles)...)
 	report.Warnings = append(report.Warnings, rules.LintRoutingWarnings(ctx.Root, krFiles)...)
-	report.Warnings = append(report.Warnings, rules.LintRubyCustomizeWarnings(ctx.Root, krFiles, krHasField)...)
+	report.Warnings = append(report.Warnings, rules.LintRubyCustomizeWarnings(ctx.Root, krFiles, krHasUnit)...)
 	report.Warnings = append(report.Warnings, rules.LintStoryOrderWarnings(ctx.Root, krFiles)...)
 	report.Warnings = append(report.Warnings, rules.LintGuideTextWarnings(ctx.Root)...)
 	if err := ctx.Emit(report); err != nil {
@@ -138,17 +138,17 @@ func krPack(root string) *pack.Pack {
 	return set.KR
 }
 
-// hasField reports whether a file of kr has a unit of a field (units.Extract,
-// whose Field is what the whitelist of <rubycustomize> names). A file that
-// cannot be read counts as having it: lint judges the rule files, not the
-// pack.
-func hasField(kr *pack.Pack) func(file, field string) bool {
-	return func(file, field string) bool {
+// hasUnit reports whether a file of kr has a unit of a field (units.Extract,
+// whose Field is what the whitelist of <rubycustomize> names) whose text
+// contains text. A file that cannot be read counts as having it: lint judges
+// the rule files, not the pack.
+func hasUnit(kr *pack.Pack) func(file, field, text string) bool {
+	return func(file, field, text string) bool {
 		doc, err := kr.Doc(file)
 		if err != nil {
 			return true
 		}
-		return slices.ContainsFunc(units.Extract(file, doc), func(u units.Unit) bool { return u.Field == field })
+		return slices.ContainsFunc(units.Extract(file, doc), func(u units.Unit) bool { return u.Field == field && strings.Contains(u.KR, text) })
 	}
 }
 

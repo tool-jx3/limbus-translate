@@ -150,7 +150,7 @@ func prepareAdjustmentText(r *rules.Rules, keywordNames []string, file, pointer,
 	if validate.KeywordField(file, pointer) {
 		zh = validate.NormalizeKeywordSpace(zh, keywordNames)
 	}
-	return zh, validate.Check(kr, zh, validate.Context{Terms: r.ValidateTerms(file, kr), Existing: false, File: file, Pointer: pointer, ScriptOK: r.ScriptRenderings(file), RubyCustomize: r.RubyCustomizeAt(file, pointer)})
+	return zh, validate.Check(kr, zh, validate.Context{Terms: r.ValidateTerms(file, kr), Existing: false, File: file, Pointer: pointer, ScriptOK: r.ScriptRenderings(file), RubyCustomize: r.RubyCustomizeAt(file, pointer, kr)})
 }
 
 // adjustKRText returns the raw snapshot the repo is at, its packs and the KR
