@@ -1721,7 +1721,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "超速護駕",
+          "name": "超速護衛",
           "desc": "[CanDuelGuard]\n[SupportProtect] 專用技能\n[BeforeUse] 若自身 [EnhanceZilu] 層數不低於10，則改為使用「黑獸-卯 奧義 雲解顯現」\n[WhenUse] 本場戰鬥中自身每累計失去體力上限10%的體力，則使本技能防禦等級+1(最多+6。以發動時的體力最大值為基準)\n[WhenUse] 直至本技能結束前，自身不會因傷害而陷入混亂\n[WhenUse] 使自身獲得2層 [Protection] (每回合最多1次)",
           "coinlist": [
             {
@@ -1735,7 +1735,7 @@
         },
         {
           "level": 4,
-          "name": "超速護駕",
+          "name": "超速護衛",
           "desc": "[CanDuelGuard]\n[SupportProtect] 專用技能\n[BeforeUse] 若自身 [EnhanceZilu] 層數不低於10，則改為使用「黑獸-卯 奧義 雲解顯現」\n[WhenUse] 本場戰鬥中自身每累計失去體力上限10%的體力，則使本技能防禦等級+1(最多+6。以發動時的體力最大值為基準)\n[WhenUse] 直至本技能結束前，自身不會因傷害而陷入混亂\n[WhenUse] 使自身獲得2層 [Protection] (每回合最多1次) <style=\"highlight\"></style>",
           "coinlist": [
             {

@@ -86,7 +86,7 @@
     },
     {
       "id": "BloodScissorScars",
-      "name": "血刃劃傷",
+      "name": "深度裂傷",
       "desc": "- 拚點失敗時：對自身施加3回流血 並觸發流血 ，隨後減少1回流血 \n- 回合結束時解除本效果",
       "summary": "",
       "undefined": "-"

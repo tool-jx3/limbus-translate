@@ -1,8 +1,8 @@
 {
   "raw_tag": "raw-20261231",
   "raw_token": "l20261231_y2ARPX1Ea7VxunTJnILX",
-  "rules_commit": "365ca8d95b2f02166c88903220d78bcfe1a9372d",
-  "built_at": "2026-12-31T23:23:10Z",
+  "rules_commit": "f4b001653ddfb08d7a5da954943192a4e9b592f2",
+  "built_at": "2027-01-01T03:38:34Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
@@ -10,15 +10,15 @@
   },
   "notes_seen": 1440,
   "zips": {
-    "zh-TW_complete_raw-20261231.zip": "7380a8b053d75896bc1ebdd14074055b0183275e46bf21d9cab44ffe0129f554",
-    "zh-TW_text_raw-20261231.zip": "2ea75554b4ff49e1f87240d1350acb11120f27381edda755bcd3fb89a47d8990"
+    "zh-TW_complete_raw-20261231.zip": "cb1b42783d02b993b19457bbf18b487e6a54cf3b5d54b4879938fdff93fdd436",
+    "zh-TW_text_raw-20261231.zip": "16abdf0fcb958cfebb87f32bb17f4ccf5d6656b699b4c1369593a6359765811a"
   },
   "report": {
     "origins": {
-      "claude": 24197,
+      "claude": 24015,
       "copy": 94977,
-      "human": 3718,
-      "paratranz": 161004
+      "human": 3927,
+      "paratranz": 160977
     },
     "pending": 0,
     "needs_review": 0,
@@ -42,7 +42,7 @@
       "number-mismatch": 1,
       "page-count": 3,
       "shared-line": 10,
-      "term-missing": 692,
+      "term-missing": 690,
       "threshold-mismatch": 3
     },
     "missing_glyphs": [],
@@ -50,7 +50,7 @@
       "ErrorCodeMsgLocal.json"
     ],
     "stand_in": 0,
-    "ruby_converted": 85,
+    "ruby_converted": 92,
     "warning_samples": {
       "ascii-ellipsis": [
         "AbEvents-pilgrimage.json|/dataList/3/successDesc/0",
@@ -255,10 +255,10 @@
     "notes": [],
     "new_translated": 22,
     "shown": {
-      "claude": 24197,
+      "claude": 24015,
       "copy": 94977,
-      "human": 3718,
-      "paratranz": 161004
+      "human": 3927,
+      "paratranz": 160977
     },
     "misaligned": [
       {

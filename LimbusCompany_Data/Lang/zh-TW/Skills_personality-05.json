@@ -3004,7 +3004,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "返蹴",
+          "name": "反蹴",
           "desc": "[CanDuelGuard]\n[StartBattle] 下回合獲得3層 [SnakeStance]\n[StartBattle] 使自身增加2回 [Breath] (每回合最多2次)",
           "coinlist": [
             {
@@ -3018,7 +3018,7 @@
         },
         {
           "level": 4,
-          "name": "返蹴",
+          "name": "反蹴",
           "desc": "[CanDuelGuard]\n[StartBattle] 下回合獲得3層 [SnakeStance]\n[StartBattle] 使自身增加2回 [Breath] (每回合最多2次)\n<style=\"highlight\">[StartBattle] 獲得4級 [Breath] 強度(每回合最多2次)\n[WhenUse] 若自身的 [Breath] 強度不低於10，則硬幣威力+1</style>",
           "coinlist": [
             {

@@ -974,7 +974,7 @@
     },
     {
       "id": "limtochess_report_p0_line",
-      "content": "共同週期 {0} ． 拚點 {1}勝{2}負 ． 單方面攻擊 我方 {3}/敵方 {4} ． 理智值 {5}→{6} ． 死亡 {7} ． 防守 發動 {8}/達成條件 {9}/佇列不足 {10}"
+      "content": "共同週期 {0} ． 拚點 {1}勝{2}負 ． 單方面攻擊 我方 {3}/敵方 {4} ． 理智值 {5}→{6} ． 死亡 {7} ． 守備 發動 {8}/達成條件 {9}/佇列不足 {10}"
     },
     {
       "id": "limtochess_report_p0_death",
@@ -3382,379 +3382,379 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10910",
-      "content": "物流箱-羅佳不低於15且可以撤退時，使用防守"
+      "content": "物流箱-羅佳不低於15且可以撤退時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11011",
-      "content": "物流箱-辛克萊不低於15且可以撤退時，使用防守"
+      "content": "物流箱-辛克萊不低於15且可以撤退時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10812",
-      "content": "始不低於3且可以撤退時，使用防守"
+      "content": "始不低於3且可以撤退時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10613",
-      "content": "有待機、歸隊人員，且有可撤退的黑獸時，使用防守"
+      "content": "有待機、歸隊人員，且有可撤退的黑獸時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10710",
-      "content": "準備杜拉罕時，或受到攻擊時已有杜拉罕且理智值不低於15、可以強化反擊時，使用防守"
+      "content": "準備杜拉罕時，或受到攻擊時已有杜拉罕且理智值不低於15、可以強化反擊時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10415",
-      "content": "有要準備天殺的蜘蛛巢友方時，使用防守"
+      "content": "有要準備天殺的蜘蛛巢友方時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10416",
-      "content": "在漆黑派 華達呢布料長大衣與衣料甦醒之間切換時，或受到攻擊時可以使用強化攻擊，則使用防守"
+      "content": "在漆黑派 華達呢布料長大衣與衣料甦醒之間切換時，或受到攻擊時可以使用強化攻擊，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10216",
-      "content": "受到攻擊時，若炎蝶之棺不低於30且沒有過熱之棺，則使用防守"
+      "content": "受到攻擊時，若炎蝶之棺不低於30且沒有過熱之棺，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11216",
-      "content": "受到攻擊時，若曉光之火不低於30，則使用防守"
+      "content": "受到攻擊時，若曉光之火不低於30，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10110",
-      "content": "生蝶與亡蝶的合計不高於最大值的25%，且再次裝填後理智值高於-40時，使用防守"
+      "content": "生蝶與亡蝶的合計不高於最大值的25%，且再次裝填後理智值高於-40時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10115",
-      "content": "可以準備解放 - Ⅱ時，使用防守"
+      "content": "可以準備解放 - Ⅱ時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10213",
-      "content": "可以準備狙擊架式或切換為閃弓時，使用防守"
+      "content": "可以準備狙擊架式或切換為閃弓時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10309",
-      "content": "可以開始時間租賃時，使用防守"
+      "content": "可以開始時間租賃時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10314",
-      "content": "可以提升解放階段時，使用防守"
+      "content": "可以提升解放階段時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10315",
-      "content": "漆黑之神的加護不低於100、可以使用強化攻擊時，使用防守"
+      "content": "漆黑之神的加護不低於100、可以使用強化攻擊時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10412",
-      "content": "可以進入視線的輕蔑狀態時，使用防守"
+      "content": "可以進入視線的輕蔑狀態時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10514",
-      "content": "孢子彈[基本]與孢子彈[霰彈]的合計不高於最大值的25%，且再次裝填後理智值高於-40時，使用防守"
+      "content": "孢子彈[基本]與孢子彈[霰彈]的合計不高於最大值的25%，且再次裝填後理智值高於-40時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10611",
-      "content": "沒有子彈且可以再次裝填時，使用防守"
+      "content": "沒有子彈且可以再次裝填時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10713",
-      "content": "充能次數低於15且可以準備過度充能時，使用防守"
+      "content": "充能次數低於15且可以準備過度充能時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10813",
-      "content": "下一個技能累積了不低於2個技能1而要切換組牌時，使用防守"
+      "content": "下一個技能累積了不低於2個技能1而要切換組牌時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10816",
-      "content": "體力不高於10%而進入更衣室時，或在更衣室中體力低於最大體力而回復時，使用防守"
+      "content": "體力不高於10%而進入更衣室時，或在更衣室中體力低於最大體力而回復時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10902",
-      "content": "受到攻擊時，若呼吸法不低於5、可以透過黑雲刀被動使用強化反擊，則使用防守"
+      "content": "受到攻擊時，若呼吸法不低於5、可以透過黑雲刀被動使用強化反擊，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10909",
-      "content": "可以開始時間租賃時，使用防守"
+      "content": "可以開始時間租賃時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10913",
-      "content": "淚鋒低於3，且消耗理智值後理智值高於-40時，使用防守"
+      "content": "淚鋒低於3，且消耗理智值後理智值高於-40時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10915",
-      "content": "自身沒有反思，且發動攻擊的敵人有不低於3個負面效果、可以使用批評時，使用防守"
+      "content": "自身沒有反思，且發動攻擊的敵人有不低於3個負面效果、可以使用批評時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10916",
-      "content": "加速彈低於5、可以補充時，使用防守"
+      "content": "加速彈低於5、可以補充時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11113",
-      "content": "可以開始時間租賃時，使用防守"
+      "content": "可以開始時間租賃時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11213",
-      "content": "有體力不高於40%的敵人，且可以準備慈悲追加攻擊時，使用防守"
+      "content": "有體力不高於40%的敵人，且可以準備慈悲追加攻擊時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10111",
-      "content": "精靈誘餌低於3時，在輪到使用技能1時使用防守"
+      "content": "精靈誘餌低於3時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10113",
-      "content": "有可以反擊的對象，且撕裂的回憶低於2時，使用防守"
+      "content": "有可以反擊的對象，且撕裂的回憶低於2時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10114",
-      "content": "沒有腳力【午】且下回合也不會獲得時，在輪到使用技能1時使用防守"
+      "content": "沒有腳力【午】且下回合也不會獲得時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10207",
-      "content": "受到攻擊時，若震顫次數低於6，則使用防守"
+      "content": "受到攻擊時，若震顫次數低於6，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10210",
-      "content": "受到攻擊時，若充能次數低於5，則使用防守"
+      "content": "受到攻擊時，若充能次數低於5，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10211",
-      "content": "受到攻擊時，若自身燒傷不低於10，則使用防守"
+      "content": "受到攻擊時，若自身燒傷不低於10，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10212",
-      "content": "有可以反擊的對象，且沒有腳力【卯】時，使用防守"
+      "content": "有可以反擊的對象，且沒有腳力【卯】時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10312",
-      "content": "受到攻擊時，若愛/憎惡次數低於4，則使用防守"
+      "content": "受到攻擊時，若愛/憎惡次數低於4，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10313",
-      "content": "有可以反擊的對象，且沒有發角時，使用防守"
+      "content": "有可以反擊的對象，且沒有發角時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10411",
-      "content": "有可以反擊的對象，且沒有腳力【卯】時，使用防守"
+      "content": "有可以反擊的對象，且沒有腳力【卯】時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10413",
-      "content": "沒有護衛架式時，在輪到使用技能1時使用防守"
+      "content": "沒有護衛架式時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10503",
-      "content": "充能次數低於5時，在輪到使用技能1時使用防守"
+      "content": "充能次數低於5時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10506",
-      "content": "受到攻擊時，若充能次數低於5，則使用防守"
+      "content": "受到攻擊時，若充能次數低於5，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10612",
-      "content": "受到攻擊時，若充能次數低於10，則使用防守"
+      "content": "受到攻擊時，若充能次數低於10，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10709",
-      "content": "受到攻擊時，若充能次數低於5，則使用防守"
+      "content": "受到攻擊時，若充能次數低於5，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10714",
-      "content": "有可以反擊的對象，且沒有血炎時，使用防守"
+      "content": "有可以反擊的對象，且沒有血炎時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10810",
-      "content": "沒有防禦姿態時，在輪到使用技能1時使用防守"
+      "content": "沒有防禦姿態時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10905",
-      "content": "充能次數低於5時，在輪到使用技能1時使用防守"
+      "content": "充能次數低於5時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10912",
-      "content": "沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用防守"
+      "content": "沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10914",
-      "content": "受到攻擊時，若充能次數低於5，則使用防守"
+      "content": "受到攻擊時，若充能次數低於5，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11010",
-      "content": "受到攻擊時，若震顫次數低於3，則使用防守"
+      "content": "受到攻擊時，若震顫次數低於3，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11014",
-      "content": "有可以反擊的對象，且沒有血炎時，使用防守"
+      "content": "有可以反擊的對象，且沒有血炎時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11015",
-      "content": "呼吸法低於25時，在輪到使用技能1時使用防守。呼吸法不低於25時，受到攻擊時使用防守"
+      "content": "呼吸法低於25時，在輪到使用技能1時使用守備。呼吸法不低於25時，受到攻擊時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11110",
-      "content": "受到攻擊時，若充能次數低於15，則使用防守"
+      "content": "受到攻擊時，若充能次數低於15，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11112",
-      "content": "有可以反擊的對象，且沒有腳力【卯】時，使用防守"
+      "content": "有可以反擊的對象，且沒有腳力【卯】時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11211",
-      "content": "12區燃料低於50時，在輪到使用技能1時使用防守"
+      "content": "12區燃料低於50時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11212",
-      "content": "沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用防守"
+      "content": "沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11215",
-      "content": "沒有高壓電外皮時，在輪到使用技能1時使用防守"
+      "content": "沒有高壓電外皮時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10105",
-      "content": "受到攻擊時，若待機技能中只剩下不低於2個技能1，則使用防守"
+      "content": "受到攻擊時，若待機技能中只剩下不低於2個技能1，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11105",
-      "content": "受到攻擊時，若待機技能中只剩下不低於2個技能1，則使用防守"
+      "content": "受到攻擊時，若待機技能中只剩下不低於2個技能1，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10108",
-      "content": "受到攻擊時，若待機技能中沒有技能3，且可以透過捨棄維持或提升所解真知，則使用防守"
+      "content": "受到攻擊時，若待機技能中沒有技能3，且可以透過捨棄維持或提升所解真知，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10608",
-      "content": "受到攻擊時，若待機技能中沒有技能3，且可以透過捨棄維持或提升所解真知，則使用防守"
+      "content": "受到攻擊時，若待機技能中沒有技能3，且可以透過捨棄維持或提升所解真知，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10510",
-      "content": "受到攻擊時，若能保留待機技能中的技能3，同時維持或提升所解真知，則使用防守"
+      "content": "受到攻擊時，若能保留待機技能中的技能3，同時維持或提升所解真知，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10907",
-      "content": "受到攻擊時，若能保留待機技能中的技能3，同時維持或提升所解真知，則使用防守"
+      "content": "受到攻擊時，若能保留待機技能中的技能3，同時維持或提升所解真知，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10116",
-      "content": "充能次數低於7，且支付體力代價後體力不低於60%時，在輪到使用技能1時使用防守。充能次數高於15、體力低於85%時，使用防守"
+      "content": "充能次數低於7，且支付體力代價後體力不低於60%時，在輪到使用技能1時使用守備。充能次數高於15、體力低於85%時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10310",
-      "content": "血宴不低於10、硬血低於10，且體力不低於60%時，在輪到使用技能1時使用防守"
+      "content": "血宴不低於10、硬血低於10，且體力不低於60%時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10414",
-      "content": "受到攻擊時，若體力不低於80%、花瓣低於10且沒有易損，則使用防守"
+      "content": "受到攻擊時，若體力不低於80%、花瓣低於10且沒有易損，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10513",
-      "content": "受到攻擊時，若硬血鎧甲低於3，且目標友方支付流血代價後體力不低於60%，則使用防守"
+      "content": "受到攻擊時，若硬血鎧甲低於3，且目標友方支付流血代價後體力不低於60%，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10605",
-      "content": "受到攻擊時，若體力不高於50%且K公司的安瓿低於2，則使用防守"
+      "content": "受到攻擊時，若體力不高於50%且K公司的安瓿低於2，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10702",
-      "content": "受到攻擊時，若呼吸法次數不低於3，且消耗5點體力後體力不低於60%，則使用防守"
+      "content": "受到攻擊時，若呼吸法次數不低於3，且消耗5點體力後體力不低於60%，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10705",
-      "content": "受到攻擊時，若體力不低於60%、理智值介於-20到0之間，且自身沉淪低於5，則使用防守"
+      "content": "受到攻擊時，若體力不低於60%、理智值介於-20到0之間，且自身沉淪低於5，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11005",
-      "content": "理智值不高於-30時，使用防守"
+      "content": "理智值不高於-30時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11006",
-      "content": "受到攻擊時，若符咒為4，且之後有可傳遞的技能3，則使用防守"
+      "content": "受到攻擊時，若符咒為4，且之後有可傳遞的技能3，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11016",
-      "content": "不在暴走狀態、脈動次數低於15，且支付體力代價後體力不低於60%時，在輪到使用技能1時使用防守"
+      "content": "不在暴走狀態、脈動次數低於15，且支付體力代價後體力不低於60%時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11107",
-      "content": "受到攻擊時，若魔彈低於6，且支付理智值代價後理智值不低於-20，則使用防守"
+      "content": "受到攻擊時，若魔彈低於6，且支付理智值代價後理智值不低於-20，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11210",
-      "content": "體力低於40%且有血宴時，使用防守。除此之外，若磨滅的心低於3，且支付流血代價後體力不低於60%，則在輪到使用技能1時使用防守"
+      "content": "體力低於40%且有血宴時，使用守備。除此之外，若磨滅的心低於3，且支付流血代價後體力不低於60%，則在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11214",
-      "content": "目燈低於8，且支付體力代價後體力不低於60%時，在輪到使用技能1時使用防守"
+      "content": "目燈低於8，且支付體力代價後體力不低於60%時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10215",
-      "content": "處於解除拘束 - 投入創作狀態時，若有體力不高於70%的友方且沒有掩護防禦，則使用防守"
+      "content": "處於解除拘束 - 投入創作狀態時，若有體力不高於70%的友方且沒有掩護防禦，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10614",
-      "content": "有體力不高於70%的友方且沒有掩護防禦時，使用防守"
+      "content": "有體力不高於70%的友方且沒有掩護防禦時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10615",
-      "content": "受到攻擊時，若呼吸法低於5，且沒有被施加捕縛 [鴻璐]的敵人，則使用防守"
+      "content": "受到攻擊時，若呼吸法低於5，且沒有被施加捕縛 [鴻璐]的敵人，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10711",
-      "content": "受到攻擊時，若有可以掩護的句點 鴻璐，且沒有集中精神【狙擊】，則使用防守"
+      "content": "受到攻擊時，若有可以掩護的句點 鴻璐，且沒有集中精神【狙擊】，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10808",
-      "content": "受到攻擊時，若兩側友方中有理智值不高於35的友方，則使用防守"
+      "content": "受到攻擊時，若兩側友方中有理智值不高於35的友方，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10811",
-      "content": "速度值最快的2名黑雲會友方中，有體力不高於70%且沒有忍耐的友方時，使用防守"
+      "content": "速度值最快的2名黑雲會友方中，有體力不高於70%且沒有忍耐的友方時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10815",
-      "content": "有體力不高於70%的友方且沒有掩護防禦時，使用防守"
+      "content": "有體力不高於70%的友方且沒有掩護防禦時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10911",
-      "content": "受到攻擊時，若有流血不低於3的其他友方，則使用防守"
+      "content": "受到攻擊時，若有流血不低於3的其他友方，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10917",
-      "content": "自身或體力比例最低的2名友方中，有體力不高於70%且沒有護盾的對象時，使用防守"
+      "content": "自身或體力比例最低的2名友方中，有體力不高於70%且沒有護盾的對象時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10410",
-      "content": "受到攻擊時，若透過反擊可獲得的赤瞳或懺悔低於7，則使用防守"
+      "content": "受到攻擊時，若透過反擊可獲得的赤瞳或懺悔低於7，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11116",
-      "content": "有體力不高於70%的友方且沒有掩護防禦時，使用防守"
+      "content": "有體力不高於70%的友方且沒有掩護防禦時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10316",
-      "content": "發動攻擊的敵人的楔 - 辛克萊不低於4時，使用防守"
+      "content": "發動攻擊的敵人的楔 - 辛克萊不低於4時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11017",
-      "content": "發動攻擊的敵人的楔 - 唐吉訶德不低於4時，使用防守"
+      "content": "發動攻擊的敵人的楔 - 唐吉訶德不低於4時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10617",
-      "content": "有傾聽時分時，受到攻擊時使用防守。除此之外，有體力不高於70%的友方且沒有掩護防禦時，使用防守"
+      "content": "有傾聽時分時，受到攻擊時使用守備。除此之外，有體力不高於70%的友方且沒有掩護防禦時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10717",
-      "content": "受到攻擊時，若自身體力不低於50%，則使用防守"
+      "content": "受到攻擊時，若自身體力不低於50%，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10117",
-      "content": "發動攻擊的敵人有「規則：禁止指定守備技能」時，使用防守"
+      "content": "發動攻擊的敵人有「規則：禁止指定守備技能」時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_11217",
-      "content": "沒有持有相連之線的友方時，使用防守"
+      "content": "沒有持有相連之線的友方時，使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10516",
-      "content": "沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用防守"
+      "content": "沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用守備"
     },
     {
       "id": "limtochess_defense_identity_condition_10817",
-      "content": "沒有亮光媒劑時，在輪到使用技能1或技能2時使用防守；或受到攻擊時，若針數調節器加速不低於12，則使用防守"
+      "content": "沒有亮光媒劑時，在輪到使用技能1或技能2時使用守備；或受到攻擊時，若針數調節器加速不低於12，則使用守備"
     },
     {
       "id": "limtochess_defense_identity_retreat_support",
@@ -4026,11 +4026,11 @@
     },
     {
       "id": "mission_ui_condition_tags_401002002",
-      "content": "通關在選項中選擇「是從某處傳來的音樂聲。節奏很歡快。」而登場的最終BOSS"
+      "content": "通關在選項中選擇「是從某處傳來的音樂聲。輕快的節奏。」而登場的最終BOSS"
     },
     {
       "id": "mission_ui_condition_tags_401002003",
-      "content": "通關在選項中選擇「周遭變暗了。拿出終端機看看時間吧。」而登場的最終BOSS"
+      "content": "通關在選項中選擇「是變暗的四周。拿出終端看看時間吧。」而登場的最終BOSS"
     },
     {
       "id": "mission_ui_condition_tags_401002004",
@@ -4038,7 +4038,7 @@
     },
     {
       "id": "mission_ui_condition_tags_401002005",
-      "content": "通關在選項中選擇「斬開雲朵。」而登場的最終BOSS"
+      "content": "通關在選項中選擇「斬開雲。」而登場的最終BOSS"
     },
     {
       "id": "mission_ui_condition_tags_401002006",

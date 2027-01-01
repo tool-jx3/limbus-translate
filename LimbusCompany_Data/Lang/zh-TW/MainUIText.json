@@ -1350,7 +1350,7 @@
     },
     {
       "id": "notice_of_pity_system",
-      "content": "在卡池持續期間，進行提取可以獲得[理想]。\n收集一定數量的[理想]即可兌換當前特定提取的\n3星人格以及E.G.O。\n\n※ 不同卡池之間不會共享[理想]，每個卡池都會獨立計算[理想]數量。\n※ 當卡池結束時，剩餘的[理想]將會轉換為紡錘。"
+      "content": "在卡池持續期間，進行提取可以獲得[<nobr>理想<space=-1.5em><voffset=1em><size=50%>李箱</size></voffset><space=0.5em></nobr>]。\n收集一定數量的[理想]即可兌換當前特定提取的\n3星人格以及E.G.O。\n\n※ 不同卡池之間不會共享[理想]，每個卡池都會獨立計算[理想]數量。\n※ 當卡池結束時，剩餘的[理想]將會轉換為紡錘。"
     },
     {
       "id": "twine_store",
@@ -1366,15 +1366,15 @@
     },
     {
       "id": "notice_of_pity_point_expiration",
-      "content": "{0}中所積攢的{1}個[理想]已被轉換為紡錘。"
+      "content": "{0}中所積攢的{1}個[<nobr>理想<space=-1.5em><voffset=1em><size=50%>李箱</size></voffset><space=0.5em></nobr>]已被轉換為紡錘。"
     },
     {
       "id": "notice_of_pity_point_progress_or_not",
-      "content": "是否消耗200個理想進行兌換？"
+      "content": "是否消耗200個[<nobr>理想<space=-1.5em><voffset=1em><size=50%>李箱</size></voffset><space=0.5em></nobr>]進行兌換？"
     },
     {
       "id": "notice_of_pity_point_progress_or_not_already_have",
-      "content": "您已擁有選定的人格。是否消耗200個理想兌換所選罪人的50個自我碎片？"
+      "content": "您已擁有選定的人格。是否消耗200個[<nobr>理想<space=-1.5em><voffset=1em><size=50%>李箱</size></voffset><space=0.5em></nobr>]兌換所選罪人的50個自我碎片？"
     },
     {
       "id": "open_date_description_month_day_time_zone",
@@ -1622,7 +1622,7 @@
     },
     {
       "id": "notice_of_pity_point_already_have_announcer",
-      "content": "您已擁有所選播報員。請問是否要用200[理想]兌換50紡錘箱？"
+      "content": "您已擁有所選播報員。請問是否要用200個[<nobr>理想<space=-1.5em><voffset=1em><size=50%>李箱</size></voffset><space=0.5em></nobr>]兌換50個紡錘箱？"
     },
     {
       "id": "gacha_rate_info_announcer1",
