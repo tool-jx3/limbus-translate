@@ -4,7 +4,7 @@
   RE_WORK=… python3 -I md_decrypt.py            解密並寫出 $RE_WORK/global-metadata.std.dat
   RE_WORK=… python3 -I md_decrypt.py probe      只印出載入函式的常數與解密後的檔頭，不寫檔
 
-遊戲做了什麼（2026-11-12 版）：
+遊戲做了什麼（以 2026-11-12 版的數字為例；2026-12-31 版的檔頭是 0x474 bytes、95 組，其餘相同）：
 
   檔頭    不是標準的 0xFAB11BAF＋版本＋31 組 (位移, 大小, 筆數)，而是 0x324 bytes、67 組 (大小, 筆數, 位移)，
           其中 31 組是真的表，其餘是假的；順序打亂；真正的位移 ＝ 檔頭裡的位移 ＋ 一個寫死在程式裡的常數。
@@ -24,9 +24,10 @@
   4. 用內容檢查位置對不對（名稱索引是否都落在字串開頭）。
   5. 依標準順序重寫檔頭與各表。
 
-遊戲改版後可能要改的地方（都在下面的常數）：
+遊戲改版後可能要改的地方（都在下面的 LAYOUTS，每個版本一組，以檔頭大小區分）：
 
-  TABLES   標準表名 → 檔頭欄位位置。對不上時先跑 probe：看每組的「大小÷筆數」（stride）與位移順序重新對應。
+  TABLES   照標準 v39 的表順序：標準表名 → 各表在自訂檔頭裡的欄位位置（該位置是大小，+4 筆數，+8 位移）。
+           對不上時先跑 probe：看每組的「大小÷筆數」（stride）與位移順序重新對應。
            已知的 stride：stringLiteral 4、events 24、properties 20、methods 32、parameters／fields／兩種
            DefaultValues／fieldMarshaledSizes 12、genericParameters 14、genericContainers 16、
            interfaceOffsets／fieldRefs／attributeDataRange／unresolved…Ranges 8、typeDefinitions 82、images 36、
@@ -48,19 +49,31 @@ from re_common import META_RAW, META_STD, PE
 
 M64 = (1 << 64) - 1
 
-# 標準 v39 的表順序，以及（這一版）各表在自訂檔頭裡的欄位位置：該位置是大小，+4 筆數，+8 位移
-TABLES = [
-    ("stringLiteral", 0x288), ("stringLiteralData", 0x2E8), ("string", 0x0CC), ("events", 0x24C),
-    ("properties", 0x1EC), ("methods", 0x0E4), ("parameterDefaultValues", 0x258), ("fieldDefaultValues", 0x1D4),
-    ("fieldAndParameterDefaultValueData", 0x1E0), ("fieldMarshaledSizes", 0x084), ("parameters", 0x2A0),
-    ("fields", 0x00C), ("genericParameters", 0x168), ("genericParameterConstraints", 0x09C),
-    ("genericContainers", 0x120), ("nestedTypes", 0x0C0), ("interfaces", 0x240), ("vtableMethods", 0x1B0),
-    ("interfaceOffsets", 0x060), ("typeDefinitions", 0x2D0), ("images", 0x078), ("assemblies", 0x174),
-    ("fieldRefs", 0x228), ("referencedAssemblies", 0x1A4), ("attributeData", 0x21C), ("attributeDataRange", 0x090),
-    ("unresolvedVirtualCallParameterTypes", 0x018), ("unresolvedVirtualCallParameterRanges", 0x210),
-    ("windowsRuntimeTypeNames", 0x2C4), ("windowsRuntimeStrings", 0x03C), ("exportedTypeDefinitions", 0x114),
-]
-GAPS = {"fieldMarshaledSizes": 4}
+# 各版的檔頭配置：檔頭大小 → (版本, TABLES, GAPS)。檔頭大小從載入函式讀出來，用它挑配置
+LAYOUTS = {
+    0x324: ("2026-11-12", [
+        ("stringLiteral", 0x288), ("stringLiteralData", 0x2E8), ("string", 0x0CC), ("events", 0x24C),
+        ("properties", 0x1EC), ("methods", 0x0E4), ("parameterDefaultValues", 0x258), ("fieldDefaultValues", 0x1D4),
+        ("fieldAndParameterDefaultValueData", 0x1E0), ("fieldMarshaledSizes", 0x084), ("parameters", 0x2A0),
+        ("fields", 0x00C), ("genericParameters", 0x168), ("genericParameterConstraints", 0x09C),
+        ("genericContainers", 0x120), ("nestedTypes", 0x0C0), ("interfaces", 0x240), ("vtableMethods", 0x1B0),
+        ("interfaceOffsets", 0x060), ("typeDefinitions", 0x2D0), ("images", 0x078), ("assemblies", 0x174),
+        ("fieldRefs", 0x228), ("referencedAssemblies", 0x1A4), ("attributeData", 0x21C), ("attributeDataRange", 0x090),
+        ("unresolvedVirtualCallParameterTypes", 0x018), ("unresolvedVirtualCallParameterRanges", 0x210),
+        ("windowsRuntimeTypeNames", 0x2C4), ("windowsRuntimeStrings", 0x03C), ("exportedTypeDefinitions", 0x114),
+    ], {"fieldMarshaledSizes": 4}),
+    0x474: ("2026-12-31", [
+        ("stringLiteral", 0x120), ("stringLiteralData", 0x0C0), ("string", 0x3FC), ("events", 0x450),
+        ("properties", 0x2D0), ("methods", 0x270), ("parameterDefaultValues", 0x30C), ("fieldDefaultValues", 0x3F0),
+        ("fieldAndParameterDefaultValueData", 0x42C), ("fieldMarshaledSizes", 0x144), ("parameters", 0x210),
+        ("fields", 0x2B8), ("genericParameters", 0x2AC), ("genericParameterConstraints", 0x054),
+        ("genericContainers", 0x018), ("nestedTypes", 0x420), ("interfaces", 0x048), ("vtableMethods", 0x1EC),
+        ("interfaceOffsets", 0x204), ("typeDefinitions", 0x3C0), ("images", 0x108), ("assemblies", 0x0B4),
+        ("fieldRefs", 0x21C), ("referencedAssemblies", 0x138), ("attributeData", 0x240), ("attributeDataRange", 0x00C),
+        ("unresolvedVirtualCallParameterTypes", 0x354), ("unresolvedVirtualCallParameterRanges", 0x198),
+        ("windowsRuntimeTypeNames", 0x3B4), ("windowsRuntimeStrings", 0x2F4), ("exportedTypeDefinitions", 0x0F0),
+    ], {}),
+}
 # 第一欄是名稱索引（u32）的表：(表名, stride)，用來檢查位置
 NAME_INDEXED = [("events", 24), ("properties", 20), ("methods", 32), ("parameters", 12), ("fields", 12)]
 
@@ -136,8 +149,10 @@ def main(probe=False):
     print("檔頭 0x%x bytes，種子 %016x，替換表 rva 0x%x，加密表 %d 張" % (header_size, header_seed, sbox_rva, len(sections)))
     for field, (delta, seed) in sorted(enc.items()):
         print("  欄位 0x%03x  位移常數 %+#x  種子 %016x" % (field, delta, seed))
+    version, tables, gaps = LAYOUTS.get(header_size, ("", [], {}))
+    print("檔頭配置：%s" % (version or "沒有符合的（新版本），先用 probe 對應再加進 LAYOUTS"))
     if probe:
-        known = {f: n for n, f in TABLES}
+        known = {f: n for n, f in tables}
         print("解密後的檔頭（依位移排序）：")
         for o in sorted(range(0, header_size - 8, 12), key=lambda o: h(o + 8)):
             size, count, off = h(o), h(o + 4), h(o + 8)
@@ -145,19 +160,20 @@ def main(probe=False):
                 o, off, size, count, "%.3f" % (size / count) if count else "-",
                 "加密" if o in enc else "    ", known.get(o, "")))
         return
-    missing = set(enc) - {f for _, f in TABLES}
+    missing = set(enc) - {f for _, f in tables}
     if missing:
-        sys.exit("加密表的檔頭欄位 %s 不在 TABLES 裡：檔頭配置改了，先跑 probe" % [hex(x) for x in sorted(missing)])
+        sys.exit("加密表的檔頭欄位 %s 不在 LAYOUTS 的配置裡：檔頭配置改了，先跑 probe" % [hex(x) for x in sorted(missing)])
 
     # 依標準順序推算每張表的實際位移
-    first = TABLES[0][1]
+    first = tables[0][1]
     if first not in enc:
         sys.exit("第一張表沒有加密，無法定位起點")
-    pos, layout = h(first + 8) + enc[first][0], []
-    for name, field in TABLES:
+    # 位移是 32 位元，檔頭的位移加上常數可能超過 2^32 而回繞（2026-12-31 版）
+    pos, layout = (h(first + 8) + enc[first][0]) & 0xFFFFFFFF, []
+    for name, field in tables:
         size, count, off = h(field), h(field + 4), h(field + 8)
-        pos = ((pos + 3) & ~3) + GAPS.get(name, 0)
-        if field in enc and off + enc[field][0] != pos:
+        pos = ((pos + 3) & ~3) + gaps.get(name, 0)
+        if field in enc and (off + enc[field][0]) & 0xFFFFFFFF != pos:
             sys.exit("%s：推算位移 0x%x，載入函式說是 0x%x。前面有表的大小或空隙不對（見 GAPS）" % (name, pos, off + enc[field][0]))
         layout.append((name, field, pos, size, count))
         pos += size
@@ -166,7 +182,7 @@ def main(probe=False):
         sys.exit("推算超出檔案大小：TABLES 對應錯了")
 
     # 解密、重寫
-    out, body, base, entries, plain = bytearray(struct.pack("<Ii", 0xFAB11BAF, 39)), bytearray(), 8 + 12 * len(TABLES), [], {}
+    out, body, base, entries, plain = bytearray(struct.pack("<Ii", 0xFAB11BAF, 39)), bytearray(), 8 + 12 * len(tables), [], {}
     for name, field, pos, size, count in layout:
         while (base + len(body)) % 4:
             body.append(0)

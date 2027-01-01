@@ -197,6 +197,6 @@
 ## 讀不到、沒有確認的部分
 
 - 三份檔案清單都已取得：主要清單見上方 2026-11-18 的補充，啟動用清單與 RPG 清單見 [10-assets.md](10-assets.md) 第 2 節。
-- `LobbyBGMCategory` 由誰讀（它在清單裡，有自己的表）。`ChapterBannerConfig`、`SynergyKeyword` 不在清單裡，不會載入；四個 `Tutorial*` 檔的表見上方補充。（鏡牢節點表 `MirrorDungeonNode1-1`、`HellsChickenDungeonNode` 已確認沒有人讀，見 [07-field-display.md](07-field-display.md)。）
+- `LobbyBGMCategory` 由誰讀（它在清單裡，有自己的表）。`ChapterBannerConfig` 不在清單裡，不會載入；`SynergyKeyword` 在 11-12 版不在，11-26 版起有自己的表（[15](15-2026-12-31.md) 第 3 節）；四個 `Tutorial*` 檔的表見上方補充。（鏡牢節點表 `MirrorDungeonNode1-1`、`HellsChickenDungeonNode` 已確認沒有人讀，見 [07-field-display.md](07-field-display.md)。）
 - `ChoiceEventKeyword`、`ChoiceEventTarget` 屬於選擇事件結果表：原本是推定，2026-11-16 已確認讀這張表的是各個結果類別的建構式。
 - 介面文字表 98 個節點裡有 32 個是只憑類別與檔名歸進去的。

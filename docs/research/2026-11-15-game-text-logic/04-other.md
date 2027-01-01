@@ -14,7 +14,7 @@
 | `TMProStringMatcher.CheckKRText`（選擇事件紀錄、玩家名片） | 只在 KR 時把 `(을/를)` 這類助詞選項換成正確的一個，而且前一個字必須是韓文字（確認） | 沒有。`(消耗的層數/10)` 這種半形括號加斜線不會被改 |
 | `PersonalityTextDataManager.GetTitleWithName`（鐵道增益文字） | KR、EN：「稱號＋半形空格＋名字」；JP：不加空格 | 選 KR、EN 時稱號與名字之間有一個半形空格 |
 | `UIVerticalWriteLocalize` | KR 用直排的文字物件，其他用橫排 | 選 KR 時部分標籤是直排 |
-| `TextSizeByLocalize` 等 | 字級、邊界、物件顯示依語言取 prefab 裡的值 | 中文套用所選語言的字級；數值讀不到 |
+| `TextSizeByLocalize` 等 | 字級、邊界、物件顯示依語言取 prefab 裡的值 | 中文套用所選語言的字級；遊戲本體裡只有 3 個，都在第 8 賽季通行證（[15](15-2026-12-31.md) 第 6 節） |
 | `FormationNameDataManager` | 自動產生的編隊名稱長度上限：KR 20、EN 40、JP 20 | 依所選語言 |
 | 做成圖片的文字 | 只有三種語言的圖 | 照所選語言 |
 | 劇情 `P10704` 的名字遮蔽 | 把 KR／EN／JP 的特定名字換成 `■■■■■` | 中文名字不會被遮蔽 |
