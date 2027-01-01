@@ -51,30 +51,30 @@
 - key: LimtochessUI.json|/dataList/937/content
   raw: raw-20261126
   kr_sha: 81a5e520dd3b4bcea4b9b4d404a0a52434639ced8a1bf8362c3241e8d2648501
-  zh: 沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用防守
+  zh: 沒有巳臂且下回合也不會獲得時，在輪到使用技能1時使用守備
   reason: 13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：사완 = SnakeStance「巳臂」。使用者同意依據明確者照改 2026-11-28
   rule: one-off
 - key: LimtochessUI.json|/dataList/908/content
   raw: raw-20261126
   kr_sha: 18ca318501d2f0e0a3652200dedcadb748a50ae80ef66e3291ed398765d2761a
-  zh: 血宴不低於10、硬血低於10，且體力不低於60%時，在輪到使用技能1時使用防守
+  zh: 血宴不低於10、硬血低於10，且體力不低於60%時，在輪到使用技能1時使用守備
   reason: 13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：혈찬 = BloodDinner「血宴」。使用者同意依據明確者照改 2026-11-28
   rule: one-off
 - key: LimtochessUI.json|/dataList/918/content
   raw: raw-20261126
   kr_sha: 8ad528c867a72eec2d0fad1fd782906c6e061d637fd1b21ef18a456402d81c75
-  zh: 體力低於40%且有血宴時，使用防守。除此之外，若磨滅的心低於3，且支付流血代價後體力不低於60%，則在輪到使用技能1時使用防守
+  zh: 體力低於40%且有血宴時，使用守備。除此之外，若磨滅的心低於3，且支付流血代價後體力不低於60%，則在輪到使用技能1時使用守備
   reason: 13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：혈찬 = BloodDinner「血宴」。使用者同意依據明確者照改 2026-11-28
   rule: one-off
 - key: LimtochessUI.json|/dataList/919/content
   raw: raw-20261126
   kr_sha: 28ade185071a3cb24ae4676b5bb1f98169ef4cce1584f95cc6ebb7ba5b8b5bae
-  zh: 目燈低於8，且支付體力代價後體力不低於60%時，在輪到使用技能1時使用防守
+  zh: 目燈低於8，且支付體力代價後體力不低於60%時，在輪到使用技能1時使用守備
   reason: 13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：램프 = LanternHohenheimBigBird「目燈」。使用者同意依據明確者照改 2026-11-28
   rule: one-off
 - key: LimtochessUI.json|/dataList/929/content
   raw: raw-20261126
   kr_sha: c666045040a43b3e24e86f330023ba3c686b37a0ecc9d3719f7199713527d167
-  zh: 受到攻擊時，若透過反擊可獲得的赤瞳或懺悔低於7，則使用防守
+  zh: 受到攻擊時，若透過反擊可獲得的赤瞳或懺悔低於7，則使用守備
   reason: 13-schemacraft：防守條件不做關鍵字連結，狀態名稱要手寫得和 Bufs 一致：적안 = RedEyeFirst「赤瞳」。使用者同意依據明確者照改 2026-11-28
   rule: one-off

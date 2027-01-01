@@ -7098,10 +7098,12 @@
 - kr: 엉킴
   jp: 絡まり
   en: Tangling
-  zh: 纏繞
+  zh: 糾纏
+  also: [糾結]
   status: approved
   category: [buff]
-  notes: 2026-12-10 暫定詞定案（審核 #40）：8/8 個單位寫「纏繞」。狀態名
+  notes: 狀態名，與 뒤엉킴「糾纏」是同一個狀態（JP、EN 相同）。2026-12-10 曾定為「纏繞」，2027-01-01 依譯者註記改為「糾纏」；敘述絲線、時代等一般用法寫「糾結」
+  sources: ["game:BattleKeywords-a1c10p2.json#/dataList/0/name"]
 
 - kr: 오혈루
   jp: 汚血涙
