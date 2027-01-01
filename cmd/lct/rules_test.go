@@ -393,6 +393,7 @@ func TestRulesLintWarnsOfARubyCustomizeFieldNoUnitHas(t *testing.T) {
 		"BattleAnnouncerDlg/KR_a.json":    `{"dataList":[{"id":"1","dlg":"가자."}]}`,
 		"KR_BattleSpeechBubbleDlg-x.json": `{"dataList":[{"id":"1","dlg":"가자."}]}`,
 		"KR_AbDlg_Faust.json":             `{"dataList":[{"id":"1","teller":"파우스트","dialog":"가자."}]}`,
+		"KR_MainUIText.json":              `{"dataList":[{"id":"a","content":"이상[理想] 200개를 소모하여 교환하시겠습니까?"}]}`,
 	} {
 		writeTestFile(t, root, ".work/raw/kr/"+file, text)
 	}

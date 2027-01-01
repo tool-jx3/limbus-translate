@@ -35,11 +35,20 @@ type RubyField struct {
 	Files []string `yaml:"files"`
 	// Field is the field name of the unit (units.FieldName).
 	Field string `yaml:"field"`
+	// KR, when it is not empty, narrows the entry to the units whose KR text
+	// contains it: one phrase of a file whose other units stay closed.
+	KR string `yaml:"kr"`
+}
+
+// allows reports whether the entry covers a unit of the field whose KR text
+// is kr; the files are the caller's to match.
+func (f RubyField) allows(field, kr string) bool {
+	return f.Field == field && strings.Contains(kr, f.KR)
 }
 
 var (
 	rubyTopFields   = map[string]bool{"size": true, "voffset": true, "fields": true}
-	rubyEntryFields = map[string]bool{"files": true, "field": true}
+	rubyEntryFields = map[string]bool{"files": true, "field": true, "kr": true}
 )
 
 // parseRubyCustomize decodes the file. unknownTop and unknownEntry hold the
@@ -72,14 +81,15 @@ func parseRubyCustomize(data []byte) (rc RubyCustomize, unknownTop []string, unk
 }
 
 // RubyCustomizeAt reports whether <rubycustomize> may be written in the unit
-// at pointer (a JSON pointer) of file. An empty pointer is no unit.
-func (r *Rules) RubyCustomizeAt(file, pointer string) bool {
+// at pointer (a JSON pointer) of file, whose KR text is kr. An empty pointer is
+// no unit.
+func (r *Rules) RubyCustomizeAt(file, pointer, kr string) bool {
 	if pointer == "" {
 		return false
 	}
 	field := units.FieldName(pointer)
 	for _, f := range r.RubyCustomize.Fields {
-		if f.Field == field && config.MatchAny(f.Files, file) {
+		if f.allows(field, kr) && config.MatchAny(f.Files, file) {
 			return true
 		}
 	}
@@ -137,12 +147,13 @@ func (l *linter) rubyCustomize() {
 // LintRubyCustomizeWarnings returns a warning for each entry of the whitelist
 // that allows no unit of the KR pack: its files match no file of krFiles (a
 // misspelled pattern, or a file the game has dropped), or none of the files
-// they match has a unit of its field, as hasField(file, field) tells (a
-// misspelled field, which would otherwise disable the position without a
-// word). krFiles empty means the pack is not at hand, and there are no
-// warnings; hasField nil leaves the fields unchecked. A file that does not
+// they match has a unit of its field whose KR text contains its kr, as
+// hasUnit(file, field, kr) tells (a misspelled field, or a phrase the game has
+// reworded, which would otherwise disable the position without a word).
+// krFiles empty means the pack is not at hand, and there are no warnings;
+// hasUnit nil leaves the fields unchecked. A file that does not
 // parse, and an entry without files or field, are Lint's to report.
-func LintRubyCustomizeWarnings(root string, krFiles []string, hasField func(file, field string) bool) []LintError {
+func LintRubyCustomizeWarnings(root string, krFiles []string, hasUnit func(file, field, kr string) bool) []LintError {
 	if len(krFiles) == 0 {
 		return nil
 	}
@@ -168,8 +179,12 @@ func LintRubyCustomizeWarnings(root string, krFiles []string, hasField func(file
 		switch {
 		case len(matched) == 0:
 			out = append(out, LintError{File: RubyCustomizeFile, Message: fmt.Sprintf("fields entry %d (%s): files %v match no file of the KR pack", i+1, f.Field, f.Files)})
-		case hasField != nil && strings.TrimSpace(f.Field) != "" && !slices.ContainsFunc(matched, func(k string) bool { return hasField(k, f.Field) }):
-			out = append(out, LintError{File: RubyCustomizeFile, Message: fmt.Sprintf("fields entry %d: no unit of the %d KR file(s) that files %v match has the field %q", i+1, len(matched), f.Files, f.Field)})
+		case hasUnit != nil && strings.TrimSpace(f.Field) != "" && !slices.ContainsFunc(matched, func(k string) bool { return hasUnit(k, f.Field, f.KR) }):
+			need := fmt.Sprintf("the field %q", f.Field)
+			if f.KR != "" {
+				need += fmt.Sprintf(" with %q in its KR text", f.KR)
+			}
+			out = append(out, LintError{File: RubyCustomizeFile, Message: fmt.Sprintf("fields entry %d: no unit of the %d KR file(s) that files %v match has %s", i+1, len(matched), f.Files, need)})
 		}
 	}
 	return out

@@ -7098,10 +7098,12 @@
 - kr: 엉킴
   jp: 絡まり
   en: Tangling
-  zh: 纏繞
+  zh: 糾纏
+  also: [糾結]
   status: approved
   category: [buff]
-  notes: 2026-12-10 暫定詞定案（審核 #40）：8/8 個單位寫「纏繞」。狀態名
+  notes: 狀態名，與 뒤엉킴「糾纏」是同一個狀態（JP、EN 相同）。2026-12-10 曾定為「纏繞」，2027-01-01 依譯者註記改為「糾纏」；敘述絲線、時代等一般用法寫「糾結」
+  sources: ["game:BattleKeywords-a1c10p2.json#/dataList/0/name"]
 
 - kr: 오혈루
   jp: 汚血涙
@@ -7519,3 +7521,152 @@
   status: approved
   category: [system]
   notes: 2026-12-31 暫定詞定案（審核 #56）：6/6 個單位寫「自動使用」。5 個是 LimtochessUI 的 E.G.O 方針設定用語，1 個是 RPG 道具說明的一般用法，意思相同
+
+- kr: 심해 교단
+  en: Church of the Deep
+  zh: 深海教會
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：明日方舟聯動的組織；ScenarioModelCodes 的 심해 교회（JP 深海教会、EN Church of the Deep）同譯「深海教會」
+  sources: ["game:AbEvents-pilgrimage.json#/dataList/7/title"]
+
+- kr: 비나
+  jp: ビナー
+  en: Binah
+  zh: Binah
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：Sephirah，比照 Malkuth、Gebura 保留英文
+  sources: ["game:Announcer.json#/dataList/48/name"]
+
+- kr: 아틀리에 뒤 프르미에 아르브르
+  jp: アトリエ・デュ・プルミエ・アルブル
+  en: Atelier du Premier Arbre
+  zh: 最初之樹工作室
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：百貨公司漆黑派的工作室
+  sources: ["game:RPGSystem/rpg-loc-dialogue-floor-2-b.json#/dataList/71/texts/0/text"]
+
+- kr: 시겔
+  jp: シーゲル
+  en: Siegel
+  zh: 席格爾
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：百貨公司 3 樓的人台模特兒名
+  sources: ["game:RPGSystem/rpg-loc-dialogue-floor-3.json#/dataList/62/texts/0/text"]
+
+- kr: 시지프 플라자
+  jp: シーシュポスプラザ
+  en: Plaza Sisyphe
+  zh: 薛西弗斯廣場
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：百貨公司附屬的廣場
+  sources: ["game:RPGSystem/rpg-loc-dialogue-floor-4-b.json#/dataList/216/texts/3/text"]
+
+- kr: 바니타스
+  jp: ヴァニタス
+  en: Vanitas
+  zh: 虛空派
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：百貨公司 4 樓家具的台詞提到的藝術流派
+  sources: ["game:RPGSystem/rpg-loc-dialogue-floor-4.json#/dataList/71/texts/0/text"]
+
+- kr: 브리앙
+  jp: ブリアン
+  en: Briand
+  zh: 布里昂
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：百貨公司 6 樓的模特兒
+  sources: ["game:RPGSystem/rpg-loc-dialogue-floor-4-b.json#/dataList/90/texts/3/text"]
+
+- kr: 하이 도메스틱
+  zh: 國內精品館
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：百貨公司的國內高級品牌區；官方 JP、EN 沒有這兩個名稱
+  sources: ["game:ScenarioModelCodes-AutoCreated.json#/dataList/711/name"]
+
+- kr: 김립
+  en: Kim Lib
+  zh: 金笠
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：김삿갓 的本名；第一次出現時可加 ruby「Lib」
+  sources: ["game:StoryData/E925B.json#/dataList/44/content"]
+
+- kr: 경험 요리
+  jp: 経験料理
+  en: Experience Cuisine
+  zh: 經驗料理
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：N公司的經驗商品，與「經驗罐頭」成組；動詞 경험하다 寫「體驗」
+  sources: ["game:StoryData/S1011B.json#/dataList/2/content"]
+
+- kr: 도넛 골목
+  jp: ドーナツ通り
+  en: Donut Alley
+  zh: 甜甜圈巷
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：地點
+  sources: ["game:StoryData/S1016B.json#/dataList/0/content"]
+
+- kr: 스노 글로브
+  jp: スノードーム
+  en: Snow Globe
+  zh: 雪花球
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：第十章 7F 的地點名，也指櫥窗裡的雪花球
+  sources: ["game:StoryData/S1037B.json#/dataList/44/place"]
+
+- kr: 목소리들의 목소리
+  jp: 声たちの声
+  en: The Voice of Voices
+  zh: 眾聲之聲
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：第十章
+  sources: ["game:StoryData/S1037B.json#/dataList/99/content"]
+
+- kr: 마음의 물질화
+  jp: 心の物質化
+  zh: 心靈物質化
+  also: [心靈的物質化]
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：第十章的概念，名詞用「心靈物質化」；句中要斷開時寫「心靈的物質化」，動詞用法照句意譯
+  sources: ["game:StoryData/S1043B.json#/dataList/29/content"]
+
+- kr: 경험 수프
+  jp: 経験スープ
+  en: Experience Soup
+  zh: 經驗湯
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：與「經驗罐頭」成組
+  sources: ["game:StoryData/S1044B.json#/dataList/107/content"]
+
+- kr: 시지프의 비
+  jp: シーシュポスの雨
+  en: Sisyphean Rain
+  zh: 薛西弗斯之雨
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：第十章
+  sources: ["game:StoryData/S1044B.json#/dataList/150/content"]
+
+- kr: 프레타 포르테
+  jp: プレタポルテ
+  en: Prêt-à-porter
+  zh: Prêt-à-porter
+  status: approved
+  category: [city]
+  notes: 2027-01-01 譯者註記整理：百貨公司 3 樓的陳列架與牌子，劇情另有一句解釋意思是「高級成衣」，所以寫原文
+  sources: ["game:RPGSystem/rpg-loc-dialogue-floor-3.json#/dataList/120/texts/0/text"]

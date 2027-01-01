@@ -729,7 +729,7 @@ func CheckNewAt(r *rules.Rules, file, pointer, kr, zh string) []validate.Issue {
 // CheckNewTermsAt is CheckNewTerms for the unit at pointer in file; the
 // pointer is used as CheckNewAt uses it.
 func CheckNewTermsAt(r *rules.Rules, provisional []rules.Term, file, pointer, kr, zh string) []validate.Issue {
-	return checkNewTerms(r.GlossaryHits(file, kr), provisional, file, "", kr, zh, r.ScriptRenderings(file), r.RubyCustomizeAt(file, pointer))
+	return checkNewTerms(r.GlossaryHits(file, kr), provisional, file, "", kr, zh, r.ScriptRenderings(file), r.RubyCustomizeAt(file, pointer, kr))
 }
 
 // checkNewTerms is CheckNewTerms on the glossary hits of kr and the script

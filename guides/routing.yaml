@@ -120,7 +120,7 @@ families:
     guide: guides/families/unsorted.md
 
 guides:
-  # ruby 與注音的指引只給用得到的檔：劇情台詞（StoryData/ 的 content）與 rules/ruby-customize.yaml 的白名單位置所在的檔
+  # ruby 與注音的指引只給用得到的檔：劇情台詞（StoryData/ 的 content）與 rules/ruby-customize.yaml 的白名單位置所在的檔（MainUIText* 只開放一個道具名稱，寫法在 ui.md，不附這份）
   - when: "StoryData/"
     guide: guides/shared/ruby.md
   - when: "ScenarioModelCodes*"

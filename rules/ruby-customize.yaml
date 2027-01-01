@@ -1,7 +1,10 @@
 # 可以寫 <rubycustomize=注音>本文</rubycustomize> 的位置。每個位置都在遊戲裡測過才加入
-# （見 docs/superpowers/specs/2026-11-16-ruby-customize-design.md 第 1 節）。
+# （見 docs/superpowers/specs/2026-11-16-ruby-customize-design.md 第 1 節）；
+# 例外是註明「顯示效果待確認」的位置：只從遊戲程式確認不會出錯，要看的畫面列在
+# docs/research/2027-01-01-ui-ruby/README.md。
 # files 比對語言包內的路徑（不含語言前綴），寫法同其他規則檔；
 # field 必須和單位的欄位名完全相同，同一個檔裡的其他欄位不在白名單內。
+# kr（選用）：只開放韓文含這段文字的單位，同檔同欄位的其他單位不在白名單內。
 size: 50%        # 注音的字級
 voffset: 1em     # 注音上移的高度
 fields:
@@ -22,3 +25,8 @@ fields:
   # 但三種元件都把 dlg 原樣交給顯示元件（研究報告 05-battle-speech-bubble.md），所以一併列入。
   - files: ['BattleSpeechBubbleDlg*']
     field: dlg
+  # 2027-01-01 顯示效果待確認（使用者決定先加）：提取兌換用的「이상[理想]」。文字原樣交給
+  # 顯示元件，不會出錯；清單與確認方法見 docs/research/2027-01-01-ui-ruby/README.md。
+  - files: ['MainUIText*']
+    field: content
+    kr: '이상[理想]'

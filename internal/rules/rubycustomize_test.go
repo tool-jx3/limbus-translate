@@ -31,18 +31,38 @@ func TestRubyCustomizeAt(t *testing.T) {
 		{"ScenarioModelCodes-AutoCreated.json", ""},
 	}
 	for _, c := range yes {
-		if !r.RubyCustomizeAt(c[0], c[1]) {
+		if !r.RubyCustomizeAt(c[0], c[1], "이상") {
 			t.Errorf("%v not allowed", c)
 		}
 	}
 	for _, c := range no {
-		if r.RubyCustomizeAt(c[0], c[1]) {
+		if r.RubyCustomizeAt(c[0], c[1], "이상") {
 			t.Errorf("%v allowed", c)
 		}
 	}
 	st, err := r.RubyStyle()
 	if err != nil || st.Scale != 0.5 || st.VOffset != "1em" {
 		t.Errorf("RubyStyle = %v, %v", st, err)
+	}
+}
+
+// An entry with kr allows only the units whose KR text contains it: the
+// other units of the same files and field stay closed.
+func TestRubyCustomizeAtByKRText(t *testing.T) {
+	r := loadRepo(t)
+	for _, c := range []struct {
+		file, pointer, kr string
+		want              bool
+	}{
+		{"MainUIText.json", "/dataList/342/content", "이상[理想] 200개를 소모하여 교환하시겠습니까?", true},
+		{"MainUIText-a1c10p1.json", "/dataList/24/content", "이상[理想] 200개를 소모하여 각 수감자의 파편을 25개씩 교환하시겠습니까?", true},
+		{"MainUIText.json", "/dataList/0/content", "교환하시겠습니까?", false},
+		{"TutorialMainUIText.json", "/dataList/0/content", "이상[理想]", false},
+		{"Items.json", "/dataList/66/name", "이상 [理想]", false},
+	} {
+		if got := r.RubyCustomizeAt(c.file, c.pointer, c.kr); got != c.want {
+			t.Errorf("%s%s %q: allowed = %v, want %v", c.file, c.pointer, c.kr, got, c.want)
+		}
 	}
 }
 
@@ -63,7 +83,7 @@ func TestRubyCustomizeMissingFile(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if r.RubyCustomizeAt("StoryData/P1.json", "/dataList/0/teller") {
+	if r.RubyCustomizeAt("StoryData/P1.json", "/dataList/0/teller", "이상") {
 		t.Error("allowed without the file")
 	}
 	if errs := rules.Lint(root); len(errs) != 0 {
@@ -111,15 +131,15 @@ func TestRubyCustomizeWarnings(t *testing.T) {
 		t.Fatal(err)
 	}
 	writeRuby(t, root, string(data))
-	if w := rules.LintRubyCustomizeWarnings(root, []string{"Skills.json"}, nil); len(w) != 5 {
-		t.Errorf("warnings = %v, want 5", w)
+	if w := rules.LintRubyCustomizeWarnings(root, []string{"Skills.json"}, nil); len(w) != 6 {
+		t.Errorf("warnings = %v, want 6", w)
 	}
 	shipped := map[string]string{
 		"StoryData/P1.json": "teller", "ScenarioModelCodes-A.json": "name", "PersonalityVoiceDlg/a.json": "dlg",
-		"BattleAnnouncerDlg/a.json": "dlg", "BattleSpeechBubbleDlg-x.json": "dlg",
+		"BattleAnnouncerDlg/a.json": "dlg", "BattleSpeechBubbleDlg-x.json": "dlg", "MainUIText.json": "content",
 	}
 	krFiles := slices.Sorted(maps.Keys(shipped))
-	has := func(file, field string) bool { return shipped[file] == field }
+	has := func(file, field, kr string) bool { return shipped[file] == field }
 	if w := rules.LintRubyCustomizeWarnings(root, krFiles, has); len(w) != 0 {
 		t.Errorf("warnings = %v, want none", w)
 	}
@@ -136,12 +156,26 @@ func TestRubyCustomizeWarnsOfAFieldNoUnitHas(t *testing.T) {
 		"  - files: ['StoryData/**']\n    field: teller\n"+
 		"  - files: ['StoryData/**']\n    field: tellr\n")
 	krFiles := []string{"StoryData/P1.json", "StoryData/P2.json"}
-	has := func(file, field string) bool { return file == "StoryData/P2.json" && field == "teller" }
+	has := func(file, field, kr string) bool { return file == "StoryData/P2.json" && field == "teller" }
 	w := rules.LintRubyCustomizeWarnings(root, krFiles, has)
 	if len(w) != 1 || w[0].File != rules.RubyCustomizeFile || !strings.Contains(w[0].Message, "fields entry 2") || !strings.Contains(w[0].Message, `"tellr"`) {
 		t.Errorf("warnings = %v, want one of fields entry 2 that names tellr", w)
 	}
 	if w := rules.LintRubyCustomizeWarnings(root, krFiles, nil); len(w) != 0 {
 		t.Errorf("warnings without hasField = %v, want none: the files match", w)
+	}
+}
+
+// An entry whose phrase (kr) no unit of its field contains any more allows
+// nothing either, and its warning names the phrase.
+func TestRubyCustomizeWarnsOfAPhraseNoUnitHas(t *testing.T) {
+	root := copyRules(t)
+	writeRuby(t, root, "size: 50%\nvoffset: 1em\nfields:\n"+
+		"  - files: ['MainUIText*']\n    field: content\n    kr: 이상\n"+
+		"  - files: ['MainUIText*']\n    field: content\n    kr: 저상\n")
+	has := func(file, field, kr string) bool { return field == "content" && strings.Contains("이상[理想]", kr) }
+	w := rules.LintRubyCustomizeWarnings(root, []string{"MainUIText.json"}, has)
+	if len(w) != 1 || !strings.Contains(w[0].Message, "fields entry 2") || !strings.Contains(w[0].Message, "저상") {
+		t.Errorf("warnings = %v, want one of fields entry 2 that names its phrase", w)
 	}
 }

@@ -35,7 +35,7 @@
 ### ruby
 
 - **ruby 注音**：KR 的 `<ruby=注音>本文</ruby>` 中，注音是顯示在本文上方的文字，要和本文一起翻譯（例如 `<ruby=천퇴성>삽시호</ruby>` → `<ruby=天退星>插翅虎</ruby>`）；標籤本身保留；KR 沒有的 ruby 只在劇情台詞加，`<rubycustomize>` 只在白名單位置加，見「ruby 的位置」
-- **ruby 的位置**：遊戲只在劇情台詞（`StoryData/` 的 `content`）處理 `<ruby>`；白名單位置（劇情的說話者名稱、人格語音、播報員、戰鬥氣泡）用 `<rubycustomize>`。有這些位置的檔，批次附有 `guides/shared/ruby.md`，照它寫
+- **ruby 的位置**：遊戲只在劇情台詞（`StoryData/` 的 `content`）處理 `<ruby>`；白名單位置（劇情的說話者名稱、人格語音、播報員、戰鬥氣泡，與介面的 `이상[理想]`）用 `<rubycustomize>`。有這些位置的檔，批次附有 `guides/shared/ruby.md`，照它寫
   - **其他位置**（不是劇情台詞，也不是帶 `ruby_customize` 的單位）：`<ruby>` 照原樣顯示。KR 沒有 `<ruby>` 時譯文也不加；參考譯文的 `<ruby=X>Y</ruby>` 改寫成「Y(X)」（半形，例如「沒有異常(李箱)」；口齒不清或扭曲的台詞標出的原意也這樣寫），不可直接刪掉。X 只是外語原文或讀音、沒有雙關時只留 Y（`<ruby=YoshiHide>良秀</ruby>`）；只解釋字義、沒有雙關時把意思融入句子，不加括號（`<ruby=明亮>玲瓏</ruby>`）；只是著重點時只留本文（`<ruby=．>歌</ruby>`）；X 是 Y 的原文名稱、而且依規定寫原文時寫 X（源質之樹 `<ruby=Sephirot>生命之樹</ruby>` → Sephirot）
 
 ## 標點與書寫
