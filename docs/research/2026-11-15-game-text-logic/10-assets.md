@@ -10,7 +10,7 @@
 ## 先講結論
 
 1. **官方文字是下載後以檔案讀取的**（設定值確認），每個檔都有固定的網址；`RemoteLocalizeFileList.json`、語音表、RPG 檔案清單都能直接下載。
-2. **官方檔案清單**：77 張表、1,259 個檔名；KR 有 17 個檔不在清單裡，遊戲不會載入（細節在 [01](01-custom-language.md)、[07](07-field-display.md) 第 6 節）。RPG 的清單列了 189 個檔，和 KR 的 `RPGSystem/` 完全一致。
+2. **官方檔案清單**：77 張表、1,259 個檔名；KR 有 17 個檔不在清單裡，遊戲不會載入（12-31 版是 79 張表、1,297 個檔名、16 個檔，見 [15](15-2026-12-31.md) 第 1 節；細節在 [01](01-custom-language.md)、[07](07-field-display.md) 第 6 節）。RPG 的清單列了 189 個檔，和 KR 的 `RPGSystem/` 完全一致。
 3. **啟動用清單**有四張表、五個檔；其中 `ErrorCodeMsgLocal` 不在 `raw` 裡，語言包沒有它，啟動階段的 16 句錯誤訊息推定不會是中文。這 16 句的 id 與文字和 `ErrorCodeMsg` 完全相同；2026-11-18 起建置時會把建好的 `ErrorCodeMsg.json` 複製成 `ErrorCodeMsgLocal.json` 放進語言包（`lct.yaml` 的 `build.copies`）。
 4. **樣式表**有 31 個樣式。`highlight` 與 `upgradeHighlight` 是空的，顏色是程式另外加的；`dkr`／`den`／`djp` 系列是**切換到該語言字型專用的材質**，不是單純的顏色。
 5. **換行規則**是 TextMeshPro 的避頭尾字元表：開頭括號、`—`、`…` 後面不斷行；結尾括號與 `、。，！？：；` 前面不斷行。
@@ -52,7 +52,7 @@ Addressables 目錄也印證這一點：裡面沒有官方文字檔。
 > **2026-11-26 補記：語言包換了位置**。這天的更新（`l20261126_CyAvkL3PNEtM8xcoews6`）起，`<base>/Assets/LocalizePatch/localize_<lang>.zip` 回 404，三個語言的壓縮檔改在 `<base>/Assets/Resources_moved/Localize/localize_<lang>.zip`（實際下載確認）。之前的版本（如 `l20261119_…`）只在舊位置。
 > - 清冊、官方檔案清單、語音表的網址都沒變；清冊本身仍在 `Assets/LocalizePatch/`。
 > - 壓縮檔的內容格式沒變：頂層一樣是 `LocalizeTemp_<lang>/`，檔數與檔名和清冊完全一致（KR 2,464、EN 2,421、JP 2,481），每個檔的大小也和清冊相同。
-> - 新位置正好是 `TextAssetPatchConfig` 的 `_localizeDataPath`（`Assets/Resources_moved/Localize`），舊位置是 `_localizePatchInfoFilePath` 所在的資料夾；舊版程式（2026-11-12）用字串常值 `/localize_{0}.zip` 接在其中一個後面。推定新版程式改成接在 `_localizeDataPath` 後面，沒有讀新版程式確認。
+> - 新位置正好是 `TextAssetPatchConfig` 的 `_localizeDataPath`（`Assets/Resources_moved/Localize`），舊位置是 `_localizePatchInfoFilePath` 所在的資料夾；舊版程式（2026-11-12）用字串常值 `/localize_{0}.zip` 接在其中一個後面。推定新版程式改成接在 `_localizeDataPath` 後面；2027-01-01 讀 12-31 版的程式確認是這樣（[15](15-2026-12-31.md) 第 7 節）。
 > - 這次的官方文字檔換行從 CRLF 改成 LF：KR 有 2,108 個檔只差換行與縮排位置、內容相同，真正改了內容的是 27 個。`raw` 的快照照原樣保存，所以位元組層級幾乎每個檔都不同；以內容比較的 `lct rawdiff` 與建置不受影響。
 > - 清冊的 `Hash` 不一定是檔案的 MD5：同名的檔在兩版之間大小變了、`Hash` 卻沒變，這一版 KR 有 47 個檔的 `Hash` 和內容的 MD5 不同。比對檔案要用大小或下載後自己算。
 
@@ -140,6 +140,8 @@ Addressables 目錄也印證這一點：裡面沒有官方文字檔。
 - 字寬是估的，語言包字型的實際寬度沒有量。
 - 2,402 個標籤的寬度跟著上層物件伸縮，2,247 個會自動換行，這兩類沒有估（換行的要看高度）。
 - 只涵蓋靜態標籤。程式動態設定的文字（技能說明、提示框）不在內；氣泡與劇情對話框見下一節。
+
+> 2026-12-31 版加讀 `level9`～`level15` 後共 5,785 個標籤、1,546 個 `key`，可能超出框的仍是這 3 個（[15](15-2026-12-31.md) 第 8 節）。
 
 ## 6. 戰鬥與劇情的文字框（場景檔）
 

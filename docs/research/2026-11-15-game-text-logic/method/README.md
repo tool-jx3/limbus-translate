@@ -9,6 +9,7 @@
 | [`md_decrypt.py`](md_decrypt.py) | 把加密的 `global-metadata.dat` 還原成標準格式。種子、替換表、位移常數是從 `GameAssembly.dll` 的載入函式自動讀出來的，沒有寫死 |
 | [`lift.sh`](lift.sh) | 呼叫 il2csharp：輸出全部型別的宣告，或反編譯指定的型別 |
 | [`who.py`](who.py) | 誰呼叫某個方法、某個方法依序呼叫了什麼、哪些方法用到某個字串常值 |
+| [`fieldreaders.py`](fieldreaders.py) | 誰讀某一張文字表：getter 被編譯器內嵌、`who.py` 查不到時，用欄位位移找 |
 | [`disasm.py`](disasm.py) | 反組譯，標出呼叫目標的方法名稱 |
 | [`lit.py`](lit.py) | 在全部字串常值裡搜尋 |
 | [`cond.py`](cond.py) | 把反編譯輸出去掉執行期雜訊，方便閱讀 |
@@ -21,10 +22,10 @@
 | [`barenumbers.py`](barenumbers.py) | KR 技能文字裡沒寫名稱的數字，和靜態資料比對是第一個數字還是回數（[12-buff-quantities.md](../12-buff-quantities.md) 第 6 節第 4 項）；需要靜態資料包解出的 JSON 與 `raw` 分支的資料 |
 | [`shortnames.py`](shortnames.py) | 名稱表裡 2 個字的名稱在內文是不是當名稱用、譯文有沒有用既有譯名（[14-short-names.md](../14-short-names.md)）；需要 `raw`、`tw` 分支的資料與詞彙表 |
 | [`staticdata.py`](staticdata.py) | 讀遊戲的靜態資料包（`static_s1` bundle，沒有加密）：把裡面的 JSON 寫成檔案；從劇情劇場清單與載入設定產生劇情檔的順序表 `rules/story-order.yaml`（[11-story-order.md](../11-story-order.md)） |
-| [`unityres.py`](unityres.py) | 讀遊戲本體的 `resources.assets` 與場景檔（`level*`、`sharedassets*.assets`）：文字資源（啟動用清單與文字、換行規則）、樣式表、下載設定、靜態標籤對應的文字 id、任一個文字元件的字級／縮字／換行／框的大小（戰鬥氣泡、劇情對話框） |
+| [`unityres.py`](unityres.py) | 讀遊戲本體的 `resources.assets` 與場景檔（`level*`、`sharedassets*.assets`）：文字資源（啟動用清單與文字、換行規則）、樣式表、下載設定、靜態標籤對應的文字 id、任一個文字元件的字級／縮字／換行／框的大小（戰鬥氣泡、劇情對話框）；劇情 ruby 元件的設定（`ruby`） |
 | `re_common.py` | 共用：工作目錄、PE 檔讀取、方法位址索引 |
 
-前六個與 `fingerprint.py` 的 `watch`、`make` 需要遊戲檔案與 `pip install iced-x86 numpy`；`kwsim.py`、`packcheck.py` 只需要 `raw`、`tw` 分支的資料；`filelist.py`、`catalog.py`、`staticdata.py` 各需要一份遊戲下載的資料，`unityres.py` 需要遊戲安裝資料夾 `LimbusCompany_Data` 裡的 `globalgamemanagers.assets`，加上要讀的 `resources.assets`、`level*` 或 `sharedassets*.assets`（腳本開頭寫了用法），都不需要額外的套件。腳本一律用 `python3 -I` 執行。遊戲的檔案與下載的資料都不放進版控。
+前七個與 `fingerprint.py` 的 `watch`、`make` 需要遊戲檔案與 `pip install iced-x86 numpy`；`kwsim.py`、`packcheck.py` 只需要 `raw`、`tw` 分支的資料；`filelist.py`、`catalog.py`、`staticdata.py` 各需要一份遊戲下載的資料，`unityres.py` 需要遊戲安裝資料夾 `LimbusCompany_Data` 裡的 `globalgamemanagers.assets`，加上要讀的 `resources.assets`、`level*` 或 `sharedassets*.assets`（腳本開頭寫了用法），都不需要額外的套件。腳本一律用 `python3 -I` 執行。遊戲的檔案與下載的資料都不放進版控。
 
 沒有 Windows 版的遊戲檔案時，字串常值與下載設定可以改從 APKPure 上的 Android 安裝檔讀（不用安裝、不用帳號，每次抓不到 1 MB），見 [從 APKPure 的 Android 安裝檔取得遊戲檔案](../../2026-12-01-apkpure-game-files/README.md)。反編譯、資源檔、靜態資料包仍然需要 Windows 版。
 
@@ -50,7 +51,7 @@ python3 -I md_decrypt.py          # → $RE_WORK/global-metadata.std.dat（約 1
 ln -s global-metadata.dat $RE_WORK/global-metadata.std.dat
 ```
 
-之後的版本要先看檔頭：`head -c 8 global-metadata.dat | od -An -tx1` 是 `af 1b b1 fa 27 00 00 00` 就是沒加密。
+之後的版本要先看檔頭：`head -c 8 global-metadata.dat | od -An -tx1` 是 `af 1b b1 fa 27 00 00 00` 就是沒加密。2026-12-31 版又加密了，檔頭的配置也換了（0x474 bytes、95 組）；`md_decrypt.py` 依檔頭大小挑配置，兩版都能讀（改寫後只用 12-31 版重跑過，手邊沒有 11-12 版的檔案）。
 
 ```bash
 ./lift.sh decls                   # → $RE_WORK/decls：25,318 個型別的宣告、script.json、stringliteral.json（約 1.5 分鐘）
@@ -98,7 +99,7 @@ python3 -I fingerprint.py diff fingerprints/2026-11-12.json fingerprints/2026-11
 - 別的類別多了欄位會讓位移改變，機器碼雜湊就不同；呼叫、字串、常數都沒變時多半不影響結論，所以另外列一節。
 - 虛擬呼叫與委派不在「呼叫」裡。
 - 報告新增了引用之後，用舊版的工作目錄重跑 `python3 -I fingerprint.py watch` 更新清單。
-- 這套比對只在 2026-11-12 這一版上測試過（自己比自己、以及人為修改過的指紋），還沒有真的比過兩個版本。
+- 已經比過三個版本（11-12、11-26、12-31）。il2csharp 換版後型別的寫法可能不同（`Nullable<bool>` 變成 `bool?`），會被列成型別改變、方法找不到或呼叫增減，不是遊戲真的改了。
 
 資料面的變化（新的檔案種類、新檔案、新的 JSON 欄位、新的條目 id、第一次出現的文字標記）不需要遊戲程式，由 `lct` 從 `raw` 分支的快照算：`bin/lct rawdiff [--from <raw tag>] [--to <raw tag>] [--lang kr|jp|en]`，網站的「資料變化」頁（`#/d`）列出每個快照的結果（JP、EN 另外列出和 KR 不同的變化）。兩邊互相對照著看：資料多了一個欄位（例如 2026-11-12 的 `excludeAutoLink`），指紋的類別欄位通常也會多一個，這時就要回頭讀那個類別的程式。
 
@@ -112,7 +113,7 @@ python3 -I fingerprint.py diff fingerprints/2026-11-12.json fingerprints/2026-11
 - 沒有加密的表，位移常數散在各個讀取函式裡，不必逐一找：各表在檔案裡仍照標準順序緊接排列（4 bytes 對齊），用 7 張加密表當定位點，其餘依大小推算，再用內容檢查（名稱索引是否都落在字串開頭）確認。這一版只有「欄位封送大小」那張表前面多 4 bytes。
 - 解密後依標準 v39 的順序重寫檔頭，就得到一般工具能讀的 metadata：51,653 個型別、322,172 個方法、32,350 個字串常值。
 
-**改版後可能要手動調整的**是 `md_decrypt.py` 裡的兩個常數：`TABLES`（哪一組檔頭欄位是哪一張表）與 `GAPS`（表之間多出來的 bytes）。腳本發現對不上時會停下來說明；`python3 -I md_decrypt.py probe` 會印出解密後的檔頭，每組的「大小÷筆數」與位移順序足以重新對應（做法寫在腳本開頭）。如果連載入函式的形狀都變了（找不到那道指令、或加密方式換了），就要重新讀那個函式。
+**改版後可能要手動調整的**是 `md_decrypt.py` 的 `LAYOUTS`：每個版本一組，以檔頭大小區分，內容是 `TABLES`（哪一組檔頭欄位是哪一張表）與 `GAPS`（表之間多出來的 bytes）。腳本發現對不上時會停下來說明；`python3 -I md_decrypt.py probe` 會印出解密後的檔頭，每組的「大小÷筆數」與位移順序足以重新對應（做法寫在腳本開頭）。如果連載入函式的形狀都變了（找不到那道指令、或加密方式換了），就要重新讀那個函式。
 
 ## 2. 反編譯
 

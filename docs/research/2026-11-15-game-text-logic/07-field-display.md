@@ -404,11 +404,13 @@
 | `SynergyKeyword` | 1 | 1 | 見下 |
 | `ChapterBannerConfig`、`Items-BossRaid`、`Skills_Enemy-a1c9p2`、`UserTicket-{L,R,EGOBg}-a1c9p3` | 0 | 0 | 空檔 |
 
+**2026-12-31 版**：`SynergyKeyword` 已列入清單，不再屬於這張表；其餘 16 個檔仍不載入（[15](15-2026-12-31.md) 第 1 節）。
+
 合計 594 個字串，譯文已翻 581 個。這些檔翻不翻都不影響畫面；[06-families.md](06-families.md) 提到的 `mirror`↔`stage` 93 句跨族群相同（人格故事標題）就是前兩個檔之間的。
 
 `HellsChickenDungeonNode`、`MirrorDungeonNode1-1`、`LobbyBGMCategory` 在清單裡，會被載入；前兩個是載入之後沒有人讀。
 
-`SynergyKeyword.json`（2026-11-12 新增，一筆：`MAGICAL_GIRL`／「마법 소녀」）的依據：
+`SynergyKeyword.json`（2026-11-12 新增，一筆：`MAGICAL_GIRL`／「마법 소녀」）的依據。**以下是 11-12 版的情形；之後的版本會載入，顯示在單位資訊的協同效果框**（[15](15-2026-12-31.md) 第 3 節）：
 
 - 文字表與檔案清單的 77 個欄位裡沒有共鳴關鍵字的表（確認）；程式的字串常值裡也沒有這個檔名。2026-11-12 版的官方檔案清單沒有把它列進任何一張表（確認），所以它不會被載入。
 - 程式裡的共鳴關鍵字是列舉 `SYNERGY_KEYWORD`（`NONE`、`MAGICAL_GIRL`），由單位與 E.G.O 的靜態資料帶著。讀它的函式都在 `SynergyAbilityManager`、`SynergyPassiveAbilityBase.CheckActiveCondition`（0x3222C50）、`SynergyUIDataBuilder`（`GetGroupList` 0xF4FF00、`GetUnsatisfiedConditionValue` 0xF4F970、`CollectActiveMember` 0xF4F630），用途是數人數、判斷條件；沒有一個把它轉成字串去查文字表（確認這些函式的呼叫；經由虛擬函式的讀取不能完全排除）。

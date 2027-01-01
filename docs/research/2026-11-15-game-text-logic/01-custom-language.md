@@ -78,6 +78,7 @@
 - 77 張表、1,259 個檔名（不重複 1,255 個）。劇情（`StoryData/` 1,001 個檔）與 RPG（`RPGSystem/` 189 個檔）由各自的載入器讀，不在清單裡。
 - **KR 有 17 個檔不在任何一張表裡，遊戲不會載入**：`StoryTheaterPersonality`（292 筆）、`StoryTheaterMirrorWorldStoryTitle`（183 筆）、`StoryTheaterMirrorWorld`（26 筆）、`DungeonStartBuffs`（25 筆）、`DungeonStartBuffs_MD6`（44 筆）、`SynergyKeyword`（1 筆）、`Announcer-a1c9p1`、`Announcer-a1c10p1`、六個 `UserTicket-{L,R,EGOBg}-{a1c9p3,a1c10p1}`，以及三個空檔（`ChapterBannerConfig`、`Items-BossRaid`、`Skills_Enemy-a1c9p2`）。合計 594 個有內容的字串。細節見 [07-field-display.md](07-field-display.md) 第 6 節。
 - 清單裡有 17 個檔名 KR 沒有對應的檔（例如 `Egos-a1c9p2`、`UserBanner-a1c7p3`）；沒有檔就跳過，沒有影響。EN 少 18 個、JP 少 7 個。
+- **2026-12-31 版**：79 張表、1,297 個檔名；多了 `synergyKeyword` 與 `uiSkin`，所以 `SynergyKeyword` 現在會載入，KR 不載入的檔是 16 個（[15](15-2026-12-31.md) 第 1 節）。
 - `BattlePass_Banner`、`EventLCBCheckupText` 在介面表裡各列了兩次；`DungeonArea1-1`、`DungeonArea1-2` 同時列在介面表與地牢區域表，兩張表各讀一次。
 - 同一張表裡不同檔案的重複 id 只有 3 個（`Announcer` 與 `Announcer-a1c10p3`，內容相同）。語言包以清單裡排在後面的檔為準。
 
@@ -155,7 +156,7 @@
 ## 語言包改不了的東西
 
 - 做成圖片的文字（橫幅、標誌、部分按鈕）：只有 KR／EN／JP 三種，照遊戲內選的語言顯示。
-- 依語言調整的字級、邊界、物件顯示（`TextSizeByLocalize`、`TextMarginByLocalize`、`ShowObjectByLocalize`）：照遊戲內選的語言。數值在 prefab 裡，讀不到。
+- 依語言調整的字級、邊界、物件顯示（`TextSizeByLocalize`、`TextMarginByLocalize`、`ShowObjectByLocalize`）：照遊戲內選的語言。2026-12-31 版的遊戲本體裡只有 3 個這種元件，都在第 8 賽季通行證（[15](15-2026-12-31.md) 第 6 節）；下載的 bundle 沒有讀。
 - 伺服器傳來的訊息只有 KR／EN／JP 的字串（推定）。
 - 語言包沒有的內容一律是英文。
 

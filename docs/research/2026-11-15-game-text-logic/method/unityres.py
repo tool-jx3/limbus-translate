@@ -6,8 +6,9 @@ r"""讀遊戲本體的 resources.assets（Unity 6000.3，沒有型別資訊）�
   python3 -I unityres.py <LimbusCompany_Data 資料夾> config               下載設定（TextAssetPatchConfig）；加密金鑰不印
   python3 -I unityres.py <LimbusCompany_Data 資料夾> labels [檔案…]      靜態標籤（UITextDataLoader）：文字 id、物件路徑、字級、縮字、換行、溢出、寬度（TSV）
   python3 -I unityres.py <LimbusCompany_Data 資料夾> tmp <檔案> [正規表示式]  某個檔裡的文字元件：物件路徑、字級、縮字範圍、換行、溢出、框的寬高（TSV）
+  python3 -I unityres.py <LimbusCompany_Data 資料夾> ruby [檔案…]        劇情 ruby 元件的設定，與依遊戲內語言改字級、邊界、顯示的元件（TSV）
 
-檔案是資料夾裡的檔名：resources.assets（預設）、level0～level8（場景）、sharedassets0～8.assets。戰鬥場景是 level3、
+檔案是資料夾裡的檔名：resources.assets（預設）、level0～level15（場景）、sharedassets0～15.assets（2026-11-12 版只取得到 8）。戰鬥場景是 level3、
 劇情場景是 level4；例如戰鬥氣泡是 `tmp level3 'Dialog/\[Text\]Dialog$'`，劇情台詞是 `tmp level4 'rect_texts/\[Text\]Serif$'`。
 需要資料夾裡的 globalgamemanagers.assets（元件的類別名稱在裡面）。物件的欄位順序是照這一版的類別寫死的，
 遊戲或 Unity 改版後要重新核對（每個指令解析完都會檢查是否剛好讀到物件結尾或數值是否合理）。
@@ -256,6 +257,34 @@ def cmd_labels(res, header=True):
         print(f"{res.name}\t{key}\t{local}\t{path(game_object)}\t{size}\t{auto}\t{low}\t{high}\t{wrap}\t{overflow}\t{width}")
 
 
+def ruby_settings(b):
+    """CustomRubyTextMeshProUGUI 自己的欄位在資料的最後：上移高度、大小、行高、原文、對齊方式、邊距。
+    從後往前找第一個剛好讀到結尾的位置。"""
+    for start in range(len(b) - 24, 0, -4):
+        r = Reader(b, start)
+        try:
+            out = r.string(), r.f32(), r.string(), r.string(), r.i32(), r.f32()
+        except (struct.error, IndexError):
+            continue
+        if r.p == len(b) and out[0].endswith("em") and 0 < out[1] <= 2:
+            return out
+    return None
+
+
+def cmd_ruby(res):
+    path = text_components(res)[0]
+    wanted = ("TMPro.CustomRubyTextMeshProUGUI", "UtilityUI.TextSizeByLocalize", "UtilityUI.TextMarginByLocalize", "UtilityUI.ShowObjectByLocalize")
+    for _, cls, game_object, r in res.behaviours(*wanted):
+        name, detail = cls.split(".")[-1], ""
+        if name == "CustomRubyTextMeshProUGUI":
+            s = ruby_settings(r.b)
+            detail = "上移 %s、大小 %g、行高 %r、對齊 %d、邊距 %g" % (s[0], s[1], s[2], s[4], s[5]) if s else "讀不出設定"
+        elif name == "TextSizeByLocalize":
+            r.pptr()
+            detail = " ".join("%s=%g" % (("KR", "EN", "JP")[r.i32()], r.f32()) for _ in range(r.i32()))
+        print(f"{res.name}\t{name}\t{path(game_object)}\t{detail}")
+
+
 def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__)
@@ -269,6 +298,9 @@ def main():
     elif command == "labels":
         for i, name in enumerate(rest or ["resources.assets"]):
             cmd_labels(Resources(folder, name), header=i == 0)
+    elif command == "ruby":
+        for name in rest or ["resources.assets"]:
+            cmd_ruby(Resources(folder, name))
     elif command == "tmp" and rest:
         cmd_tmp(Resources(folder, rest[0]), rest[1] if len(rest) > 1 else "")
     else:

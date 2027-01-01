@@ -11,7 +11,7 @@
 - **這個模式的介面文字不做關鍵字連結**：`[재개]`、`[{0}]` 這類方括號照原樣顯示，`(과/와)` 也不會被處理（第 2 節）。
 - **文字空白或錯誤時會變成韓文**：程式為約 60 個 id 準備了寫死的韓文備用句；譯文空白、等於 id、`{n}` 超出範圍時就顯示韓文（第 2 節）。
 - **有一段韓文是程式寫死、語言包翻不到的**：事件選項的代價框會用「 또는 」（或）把兩行苦難文字接起來。另一段寫死的「적 체력 +N%…」依這一版的設定不會出現（第 2 節）。
-- 這一版有幾項功能被設定關掉（協同效果一行、菁英房轉換等），對應的文字目前看不到，但仍要翻（第 4 節）。
+- 這一版有幾項功能被設定關掉（協同效果一行、菁英房轉換等），對應的文字目前看不到，但仍要翻（第 4 節）。**12-31 版已打開協同效果一行與略過的懲罰**（[15](15-2026-12-31.md) 第 2 節）。
 - 現行譯文全部是本專案翻的（另有少量人工調整與數字複本），沒有暫用英文或韓文的單位；但**同一個詞有好幾種譯法**，也有和其他檔或詞彙表衝突的譯名（第 5 節）。
 - `LimtochessUI` 目前歸 `ui` 族群，但其中約 250 句是戰鬥效果文字，沒有帶到戰鬥文字的指引（第 6 節）。
 
@@ -26,7 +26,7 @@
 | `Enemies-schema`、`Skills_Enemy-schema`、`Passives_Enemy-schema` | 1、13、11 | 敵人、技能、被動 | 一般戰鬥介面 | 同 [07](07-field-display.md) |
 | `Bufs-schema`、`BattleKeywords-schema`、`PanicInfo-schema` | 7、7、1 | 狀態、關鍵字、恐慌 | 一般戰鬥介面 | 同 [07](07-field-display.md)、[03](03-keywords.md) |
 | `Bufs_Synergy`、`BattleKeywords_Synergy` | 1、1 | 狀態、關鍵字 | 一般戰鬥介面 | 同 `Bufs`、`BattleKeywords` |
-| `SynergyKeyword` | 2 | **新表** `synergyKeyword`（`TextData_SynergyKeyword`，欄位 `name`） | 沒找到讀它的程式 | — |
+| `SynergyKeyword` | 2 | **新表** `synergyKeyword`（`TextData_SynergyKeyword`，欄位 `name`） | 單位資訊的協同效果框 `UnitInformationSynergyBox`（12-31 版查到，[15](15-2026-12-31.md) 第 3 節） | `name` |
 
 - `-schema` 檔的內容是這個模式的頭目：黑雲會副會長俊（6002）、電線桿與巷弄惡犬（6011）、清道夫等。
 - `_Synergy`、`SynergyKeyword` 是一般戰鬥的「協同效果」，給新人格「第 4 根火柴」系列用，和這個模式無關。
@@ -149,7 +149,7 @@
 
 **菁英效果**：13 種全部使用 `limtochess_elite_fx_<id>`（名稱）與 `_desc`（說明），26 個 id KR 都有、沒有多餘。數值依圖式（第 1～5 圖式）代入 `{0}`、`{1}`，KR 文字裡自己寫的數字（例如「50%」）和資料相符。
 
-**協同效果**：46 個組合名稱與 KR 的 `synergy_set_*` 完全對應。組合名稱是成員人格稱號的共同部分，所以要和那些人格的稱號一致（第 5 節）。**這一版把協同效果一行關掉了**（`SynergyTags = false`），54 句 `synergy_*` 目前都不顯示；只是設定，之後可能打開，仍要翻。
+**協同效果**：46 個組合名稱與 KR 的 `synergy_set_*` 完全對應。組合名稱是成員人格稱號的共同部分，所以要和那些人格的稱號一致（第 5 節）。**這一版把協同效果一行關掉了**（`SynergyTags = false`），54 句 `synergy_*` 目前都不顯示；只是設定，之後可能打開，仍要翻。12-31 版的設定已改成 `true`（[15](15-2026-12-31.md) 第 2 節）。
 
 **部位卡**：兩條規則。6011（巷弄惡犬的電線桿）用 `limtochess_part_focus_6011_pole`，計數狀態是 `ElectricPolePower`；6002（美音）的文字 id 是空的。結果文字 `_broken`、`_failed`、`_imminent` 資料與程式裡都找不到字面，推定是程式在 id 後面接上的。
 
@@ -159,7 +159,7 @@
 
 **跨檔的依賴**：入口鎖定的條件文字借用 `MirrorDungeonUI_8` 的 `mirrordungeon_theme_pack_blocked_short_110`（「通關9.5-26與第十章」），推定代入 `limtochess_entrance_locked`「{0}後可進入」。那一句要維持「條件」的寫法。
 
-**這一版關掉的功能**（設定值確認，影響推定）：協同效果一行；表象的 SP 獎勵（`BonusEnabled = false`）；超額擲骰轉菁英戰（`EliteConversionOverRoll = 0`，但 `map_elite_conversion_warning` 仍說「第 3 次起」）；休息的 SP 選項；略過的懲罰（`PenaltyEnabled = false`，資訊面板仍列出）；E.G.O 飾品相關（`EgoGiftsEnabled = false`）。圖式扭曲目前只有「敵人等級」一種。對應的文字目前大多看不到。
+**這一版關掉的功能**（11-26 版；設定值確認，影響推定；12-31 版協同效果一行與略過的懲罰已打開，見 [15](15-2026-12-31.md) 第 2 節）：協同效果一行；表象的 SP 獎勵（`BonusEnabled = false`）；超額擲骰轉菁英戰（`EliteConversionOverRoll = 0`，但 `map_elite_conversion_warning` 仍說「第 3 次起」）；休息的 SP 選項；略過的懲罰（`PenaltyEnabled = false`，資訊面板仍列出）；E.G.O 飾品相關（`EgoGiftsEnabled = false`）。圖式扭曲目前只有「敵人等級」一種。對應的文字目前大多看不到。
 
 **KR 文字裡寫死的數字**和目前的設定一致（碎片 2/3/3、通用碎片 4/6/6、同步上限 3、+40%、每週 1,000、重試 2 次）。設定一改，所有語言的這些句子都會過時。
 
@@ -224,4 +224,4 @@
 
 1. 事件選項的代價框多常走寫死「 또는 」的那條路（取決於伺服器給的選項資料），要在遊戲裡看。
 2. 下載的介面 bundle（`UI/LIMTOCHESS_ENTRANCE.prefab`、`Limtochess/UI/PanelRegistry` 等）：其餘畫面的文字框寬度與縮字、程式畫的 `*Screen` 介面是否在正式版出現、E.G.O 飾品相關文字是否真的隱藏。
-3. 誰讀 `SynergyKeyword` 這張新表；`LimtoOnlineRun.DescribeError` 的韓文錯誤訊息會不會出現；KR 還沒有的 7 個 id、`mission_category_title_*`、通行證經驗道具 20051 的名稱何時補上。
+3. （2027-01-01 已查到：`SynergyKeyword` 由單位資訊的協同效果框讀；`LimtoOnlineRun.DescribeError` 的韓文只寫進記錄檔，不會出現在畫面上。見 [15](15-2026-12-31.md)。）KR 還沒有的 7 個 id、`mission_category_title_*`、通行證經驗道具 20051 的名稱何時補上。
