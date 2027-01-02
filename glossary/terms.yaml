@@ -399,10 +399,10 @@
   en: The Chaplain
   zh: 牧師
   forbidden: [神父]
-  files: ["*a1c10*", "StoryData/S10[0-9][0-9]*", "RPGSystem/**", "Enemies-a1c10*", "*Mirror8*", "UI_Mission_MirrorDungeon8Event.json"]
+  files: ["*a1c10*", "StoryData/S10[0-9][0-9]*", "RPGSystem/**", "Enemies-a1c10*", "*Mirror8*", "UI_Mission_MirrorDungeon8Event.json", "*-mr8.json", "StoryTheaterDanteNoteDetail_15.json", "Bufs.json", "BattleKeywords.json"]
   status: approved
   category: [general]
-  notes: 第十章（莫梭的劇情、Enemies-a1c10*、S1034B、RPGSystem 百貨公司、*-a1c10* 狀態與技能）的「신부」是牧師莫里斯，譯「牧師」；其他檔譯「神父」（見下一條）。2026-12-24 加上鏡牢 8（第十章的主題卡包）：Skills_Abnormality_Mirror8-extreme 與 UI_Mission_MirrorDungeon8Event 的 2 個「신부」都是莫里斯（EN Chaplain），譯者兩次都要寫 note 才能不照「神父」
+  notes: 第十章（莫梭的劇情、Enemies-a1c10*、S1034B、RPGSystem 百貨公司、*-a1c10* 狀態與技能）的「신부」是牧師莫里斯，譯「牧師」；其他檔譯「神父」（見下一條）。2026-12-24 加上鏡牢 8（第十章的主題卡包）：Skills_Abnormality_Mirror8-extreme 與 UI_Mission_MirrorDungeon8Event 的 2 個「신부」都是莫里斯（EN Chaplain），譯者兩次都要寫 note 才能不照「神父」。2027-01-02 加上 *-mr8、但丁筆記第 15 則、Bufs.json 與 BattleKeywords.json（「망치의 신부」的狀態說明），都是第十章的牧師（使用者確認）
   sources: ["game:Enemies-a1c10p3.json#/dataList/4/name"]
 
 - kr: 신부
@@ -5956,23 +5956,33 @@
   status: approved
   match: word
   category: [general]
-  notes: 2026-11-12 劇情單獨出現的「개화」（E.G.O 的綻放）用既有的 綻放（既有 92/115），與「개화 E.G.O → 綻放E.G.O」一致；花真的開了的描寫不在此限
+  notes: 異想體技能施加的同名狀態譯「開花」，見下一條（2027-01-02）。2026-11-12 劇情單獨出現的「개화」（E.G.O 的綻放）用既有的 綻放（既有 92/115），與「개화 E.G.O → 綻放E.G.O」一致；花真的開了的描寫不在此限
+
+- kr: 개화
+  zh: 開花
+  files: ["Skills_Abnormality.json", "Bufs.json", "BattleKeywords.json"]
+  status: approved
+  match: word
+  category: [combat]
+  notes: 2027-01-02 異想體技能施加的狀態「개화」，狀態名稱與 16 個技能說明都寫「開花」（使用者確認）；E.G.O 的「개화」譯「綻放」，見上一條
+  sources: ["game:Bufs.json#/dataList/207/name"]
 
 - kr: 회피
   jp: 回避
   en: Evade
   zh: 閃避
+  not_files: ["RPGSystem/**"]
   status: approved
   match: word
   category: [combat]
-  notes: 2026-11-12 既有 92/121 寫 閃避（另 21 處 迴避）
+  notes: 2026-11-12 既有 92/121 寫 閃避（另 21 處 迴避）。2027-01-02 RPG（RPGSystem）全部寫「迴避」，不套用（使用者確認）
 
 - kr: 기본 스킬
   zh: 基礎技能
   status: approved
   match: word
   category: [combat]
-  notes: 2026-11-12 既有 230/260 寫 基礎技能（與「기본 공격 스킬 → 基礎攻擊技能」一致）
+  notes: 2026-11-12 既有 230/260 寫 基礎技能（與「기본 공격 스킬 → 基礎攻擊技能」一致）。2027-01-02 KR、EN 都分成兩個詞（Base Skill、Base Attack Skill），기본 스킬 不一定是攻擊，所以不寫「基礎攻擊技能」；舊譯已統一
 
 - kr: 감정 단계
   jp: 感情レベル

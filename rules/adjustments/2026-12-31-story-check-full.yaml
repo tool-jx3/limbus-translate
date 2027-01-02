@@ -6511,8 +6511,8 @@
 - key: StoryData/P11213.json|/dataList/121/content
   raw: raw-20261231
   kr_sha: 00df74be36a09de9aa5dfe64cfeed83e99a862ac2e61da21d0b464c17f4b7210
-  zh: 很好，進展不錯！再稍微集中精神一下吧。
-  reason: 比對 KR 找出的舊譯錯誤：KR 後半句是「再稍微集中精神一下吧」，譯文寫成「現在高興還太早了」，與 KR 不符
+  zh: 很好，進行得很順利！再集中一點吧。
+  reason: 比對 KR 找出的舊譯錯誤：KR 後半句是「再稍微集中精神一下吧」，譯文寫成「現在高興還太早了」，與 KR 不符；2027-01-02 檢查警告：同一句台詞兩種譯法擇一
   rule: one-off
 - key: StoryData/P11213.json|/dataList/122/content
   raw: raw-20261231

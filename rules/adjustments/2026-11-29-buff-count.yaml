@@ -85,16 +85,16 @@
   kr_sha: b3e687007ba1e42983e15771eff058253918dc80b511a64902d9cd8c91db0c43
   zh: |-
     [StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得3回 [TimeRentalTwoPersonality] (每回合最多1次)
-    [WhenUse] 本回合內受到敵方單位攻擊時，使目標增加2級 [Vibration] 強度(每回合最多2次)
-  reason: 12-buff-quantities：KR「[TimeRentalTwoPersonality] 3 얻음」沒寫量詞，靜態資料給的是 turn 3、stack 0，是回數（時間租賃獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29
+    [WhenUse] 本回合內受到敵方單位攻擊時，下回合使目標增加2級 [Vibration] 強度(每回合最多2次)
+  reason: 12-buff-quantities：KR「[TimeRentalTwoPersonality] 3 얻음」沒寫量詞，靜態資料給的是 turn 3、stack 0，是回數（時間租賃獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29；2027-01-02 檢查警告：漏了「下回合」
   rule: guides/shared/skill-text.md
 - key: Skills_personality-09.json|/dataList/11/levelList/1/coinlist/0/coindescs/0/desc
   raw: raw-20261126
   kr_sha: eaaa6139d1b6a6715cc884fb9c4faf9e89de8d16551ee8e4324adbd047746e31
   zh: |-
     [StartBattle] 若自身未帶有 [TimeRentalTwoPersonality]，則回合結束時使自身獲得3回 [TimeRentalTwoPersonality] (每回合最多1次)
-    [WhenUse] 本回合內受到敵方單位攻擊時，使目標增加2級 [Vibration] 強度(每回合最多<style="highlight">6</style>次)
-  reason: 12-buff-quantities：KR「[TimeRentalTwoPersonality] 3 얻음」沒寫量詞，靜態資料給的是 turn 3、stack 0，是回數（時間租賃獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29
+    [WhenUse] 本回合內受到敵方單位攻擊時，下回合使目標增加2級 [Vibration] 強度(每回合最多<style="highlight">6</style>次)
+  reason: 12-buff-quantities：KR「[TimeRentalTwoPersonality] 3 얻음」沒寫量詞，靜態資料給的是 turn 3、stack 0，是回數（時間租賃獲得時強度為 0，每回合強度+1、回數-1）。使用者同意修正 2026-11-29；2027-01-02 檢查警告：漏了「下回合」
   rule: guides/shared/skill-text.md
 - key: Skills_personality-11.json|/dataList/35/levelList/0/desc
   raw: raw-20261126

@@ -362,13 +362,13 @@
   raw: raw-20261231
   kr_sha: 7d391993162facb028e25dfc77432a4bb0f5a1c4c92b33698e37c45300eacb77
   zh: |-
-    若成功躲避了一個技能的所有硬幣，則自身將使用技能「肢解兔軀」對攻擊者施展單方面攻擊
+    若成功閃避了一個技能的所有硬幣，則自身將使用技能「肢解兔軀」對攻擊者施展單方面攻擊
     [WhenUse] <color=#ff6000><mark=#ff000040><b><u>自身每帶有2層 [FutureEyeOn]，則使本技能的基礎威力+1</u></b></mark></color>
     [WhenUse] [FullReload] (每回合最多1次)
     [OnSucceedEvade] 使自身獲得3級 [Breath] 強度 (每回合最多2次)
     [OnSucceedEvade] 使自身恢復2點理智值 (每回合最多5次)
     [OnDefeatEvade] 使自身失去5點理智值
-  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反；2027-01-02 檢查警告：회피＝閃避
   rule: one-off
 - key: Skills_personality-02.json|/dataList/33/levelList/0/coinlist/1/coindescs/1/desc
   raw: raw-20261231
@@ -435,12 +435,12 @@
   raw: raw-20261231
   kr_sha: a236facac7f0aecd9497d480dcecd47a0dba9b390964f90b94ee6d43d0f12ea1
   zh: |-
-    若成功躲避了一個技能的所有硬幣，則自身將使用技能「肢解兔軀」對攻擊者施展單方面攻擊
+    若成功閃避了一個技能的所有硬幣，則自身將使用技能「肢解兔軀」對攻擊者施展單方面攻擊
     [WhenUse] <color=#ff6000><mark=#ff000040><b><u>自身每帶有3層 [FutureEyeOn]，則使本技能的基礎威力+1</u></b></mark></color>
     [WhenUse] [FullReload] (每回合最多1次)
     [OnSucceedEvade] 使自身獲得3級 [Breath] 強度 (每回合最多2次)
     [OnDefeatEvade] 使自身失去5點理智值
-  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反
+  reason: 比對 KR 找出的舊譯錯誤：強度與回數寫反；2027-01-02 檢查警告：회피＝閃避
   rule: one-off
 - key: Skills_Abnormality_Mirror7-extreme.json|/dataList/9/levelList/0/coinlist/0/coindescs/1/desc
   raw: raw-20261231
