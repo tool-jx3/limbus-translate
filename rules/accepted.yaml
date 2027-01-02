@@ -373,3 +373,1350 @@
 - id: "warning/term-missing/8b9dbe42/c9466d09"
   reason: 譯文省略或改寫了名稱（以代名詞或上下文帶過，例如「他反而從座位上起身」「我是來救你的」），不是譯名錯誤（研究報告 14-short-names.md）
   date: 2026-11-29
+- id: "warning/ascii-ellipsis/8e519591/8e519591"
+  reason: 原文就是一串點點，刻意保留
+  date: 2027-01-02
+- id: "warning/cross-group/bfa079ba/2f159819"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/777896f1/5e25074e"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/9da8f90e/fc6a7d5e"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/27ad3657/6cb2e31b"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/14c95b13/92caa59a"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/5f6df099/b7a39334"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/c977195a/6bc50b66"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/9da8f90e/8b27aab8"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/14c95b13/cdb7d997"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/777896f1/0cdcf32c"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/27ad3657/4e76f970"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/6240ffe5/8b4340e0"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/9039aefa/b0cbe41d"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/5f6df099/0cac149c"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/c977195a/5b6c74af"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/9039aefa/405fb6d8"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/bfa079ba/7650e528"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/6240ffe5/4a15e099"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/4414ea0a/dd600197"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/cross-group/4414ea0a/8e84b852"
+  reason: 說話的人或場合不同，語氣不一樣，兩種譯法都對
+  date: 2027-01-02
+- id: "warning/kana/7379d76f/87af084e"
+  reason: 角色用日文說話的狀態名稱，刻意保留
+  date: 2027-01-02
+- id: "warning/kana/42c75050/5a608559"
+  reason: 角色用日文說話的狀態名稱，刻意保留
+  date: 2027-01-02
+- id: "warning/keyword-link/43092529/e05a8823"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/8ff0e337/ba97d329"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/fca09682/08280876"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/d8f17275/3967f590"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/efdcc963/7511e57d"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/c54653c5/cb8d4c21"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/2f6d36ee/a22f35b8"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/6abe0156/4f79d735"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/698f42a1/566b80db"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/a0848885/5991a79a"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/be397d84/99016530"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/6570a172/ec90bd83"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/c19b7f25/be4929aa"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/1898fb93/cb789403"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/keyword-link/45fc92ae/5b546d8c"
+  reason: 連到的狀態就是這句要講的那個狀態，或是「丟棄」這類固定用語，連結沒有誤導
+  date: 2027-01-02
+- id: "warning/length-ratio/4584e47e/facefd41"
+  reason: 名稱是固定譯名，韓文本來就比較長
+  date: 2027-01-02
+- id: "warning/length-ratio/e780378f/facefd41"
+  reason: 名稱是固定譯名，韓文本來就比較長
+  date: 2027-01-02
+- id: "warning/number-mismatch/80bf890c/a13de790"
+  reason: '上次數值檢查（PR #59）已決定不改'
+  date: 2027-01-02
+- id: "warning/threshold-mismatch/9122413d/e6bcbed8"
+  reason: '上次數值檢查（PR #59）已決定不改'
+  date: 2027-01-02
+- id: "warning/shared-line/78e3398a/0607481b"
+  reason: 韓文只差敬語或寫法，中文本來就一樣
+  date: 2027-01-02
+- id: "warning/shared-line/83815261/ddeda605"
+  reason: 韓文只差敬語或寫法，中文本來就一樣
+  date: 2027-01-02
+- id: "warning/shared-line/94b8a865/c53e49dc"
+  reason: 韓文只差敬語或寫法，中文本來就一樣
+  date: 2027-01-02
+- id: "warning/shared-line/8ac22ff3/0607481b"
+  reason: 韓文只差敬語或寫法，中文本來就一樣
+  date: 2027-01-02
+- id: "warning/shared-line/df32972f/ddeda605"
+  reason: 韓文只差敬語或寫法，中文本來就一樣
+  date: 2027-01-02
+- id: "warning/shared-line/1bfa469c/c53e49dc"
+  reason: 韓文只差敬語或寫法，中文本來就一樣
+  date: 2027-01-02
+- id: "warning/term-missing/5ca0711d/75b612c2"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/480717c9/462c7835"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/2165e36f/780fee68"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/72c21dde/77b9eaa3"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/02fca8be/dcbc39ff"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/d0c353f0/d4fb2aca"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/b2a096f9/77b9eaa3"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0464dddb/be749af1"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/23d49173/552b9ad3"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/64d896d3/a010e034"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/375de67a/bffd4846"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/a00b0b98/18c7e2e4"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/e185c055/367bcfb6"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/ec2c7485/1cc0e8e4"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0ce849a4/5ee9fb30"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/49a48189/74920253"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/7d8ac741/5c58e98e"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/62f7f444/b114e4fd"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/cb58ae0a/d10d16a4"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/1511ba49/99b9d2da"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0b2da365/97a889cb"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/3c771bab/7eda3785"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/3f4badae/7abf6309"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/9e7d3bc1/63203bbb"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0e81ed3b/288ac34d"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/910a8ef3/bb26f384"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/66435126/d3748af4"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/7cd8bd32/db5e21a5"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/28c73ad0/a08141ba"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/74c85e05/c785b343"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/4e8a2994/04532708"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/42457406/364229f9"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/e3a2455b/95a3f530"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/fa620ed6/669013f7"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/66c2e0dc/57281e8a"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/8beb6283/55c99cf5"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/31a2a5df/54a316b6"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0af2fcf0/afe0501d"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/3c58e143/35dd5f26"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/a62a7955/4d93a422"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/48445f89/2df68956"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/422a74c8/57679fbd"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/2a87e258/31c4e209"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/e491bca4/5e757b50"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/84927187/f06cf064"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/ecd9d795/34aed079"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/5e031217/e54179a5"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/bec3a4dd/3951ea94"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/b9e63348/2c4bdf03"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/d59e9f66/54bfb643"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/622e7696/a0d3fcf5"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/538321c4/af2294fa"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/44a48c2c/69a1e19f"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/a997872e/160053a5"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/97727938/0ca0edb8"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/deb5531c/d5ebb62e"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/2d2f02e0/aa41cf2d"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/6fbb5cb5/064036c5"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/704f5166/557b1b4d"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/ce512739/6a99a3fc"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/909fc64a/62f36522"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/331507c2/692ec183"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/69477d6c/4be36d24"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/160f2e71/8ea8efe9"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/3b3f76fc/8e3ec9a1"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/050fef69/ed8767c2"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/57d5e695/0c9b1e1a"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/86904604/b88ef4e0"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/a8069087/a6ce2117"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/1296db69/95268b30"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0e4c8a00/d0458760"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/67b966af/c41d4017"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/9775f0cc/490a25dd"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/7a2817ed/4825a6ba"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/e58d17fd/2e5c337b"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/3e1ed030/a19f920c"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/ca0c981c/24899f8c"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/37b627a6/b514ce1a"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/43031e96/50f2a221"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/6bc68dc3/293b62cd"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/00442a49/7a66f8a9"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/95e715cd/85d5fe90"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/4cf7a57f/2a02c2fa"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/ec2165f0/33613249"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/5f3cf5ec/cb1ea9c5"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/5835c931/804f96a2"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/2c104a33/5c856e82"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/106d3cb2/cd9fd327"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/d007f379/cb5030be"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0da909f4/d1451986"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/424b5877/c1e2ab49"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/86d41172/590ded26"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/6cbe7a71/1c5a1b2a"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/6ed5f159/b28d3d57"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/b7ebb443/91cd1f1c"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/a39ed0ef/2ae6c7f3"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/a95af668/04fa778a"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/df559be7/1ecf4620"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/c6acddcf/13f49948"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/12da0229/f7466474"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0702fb73/90a6e0d3"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/2b84b584/b7e13d77"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/79c74a8c/452b834a"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/e427811b/5d069a0e"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/1a436a9e/420cb71c"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/c3bd1143/f4adcfc5"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/cb8bef54/154a0e16"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/d3359415/04424211"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/48663648/e3f7a8c8"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/a9edc2f7/529d5283"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/775347c7/6ba6eaa6"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/582f376f/b157cd34"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/4a2a8c82/d4a20859"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/b79bf14c/61895a4c"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/71d33110/858833fd"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/506705e5/507223c8"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/7dd24eb0/05e81716"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/21e62541/64ea8d3f"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/454234be/4933277a"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/956fef3f/4933277a"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/faa3b941/8333bd0d"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/8c8c2766/6359b6f4"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/90c6aa3a/96d7b48f"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/48374b60/1821a485"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/4c191130/5392f0df"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/9ca10d90/d05d59d2"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/39d8fe69/d67cd304"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/23aebb6f/6d10b34c"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/01238253/373a9b54"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/7d2bdf0f/cde7c25d"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/25d8aec6/5496103d"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/85cc60ce/74fd59bc"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/36583a44/de6314c5"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/c6da3ada/5b7a4608"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/a895fd44/ce9a88cd"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/8d3a7c67/c16948e1"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/83c86f95/e2012b86"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/3731df56/6a9d80b9"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/492f59a8/1bcbd326"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/8833a6df/da9252db"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0848d57a/8d388d0b"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/3bc7bcb1/ec951c69"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/11d70b83/73b8cdf6"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/9090ad52/154773e1"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/c580bb30/fe089a94"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/28f4f31a/1af32265"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/b1460cc7/aa77e45f"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/f10b43c1/1af32265"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/382f212a/7d68d900"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/f899f8b7/04bbcfef"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/4c25ee75/95485366"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/3aaf93c8/4edbf415"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/874baa6c/4b5c2035"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0062213b/26633548"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/80da8a41/c9050cf4"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/7a57afdc/917abb6d"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/6a284a4e/a4ddfa32"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/ff270870/22d9c2dc"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/e30b921f/7a8338d0"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/9453efd9/5e4d584c"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/d5ee0770/37df52a5"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/8e60aa6c/37968c11"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/8b330d53/31f66f31"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/7278131f/7133cb3c"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/851aee3b/f8ac48b8"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/4bdad4f1/3d39a31a"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/83c02404/8168ce41"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/bba73b8b/e6f36288"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/eda13c31/95116166"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/cd51b382/ccfc6e06"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/d85ea4e8/10cafb8a"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/bcdc8f9e/22ee9ef2"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/3b9fb733/2a30b16f"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/06b913c0/ab8d7235"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/c888937c/38065991"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0b6b6bc9/5e2af525"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/1c77f197/5a3dd73c"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/c8fec7f7/cf890028"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/8d2a084d/f8ea2452"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/476fd240/2eb46650"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/bdd6028f/801c4afe"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/fa3426ba/b5812f8a"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/83227a08/f12de6fe"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/54c80cf1/744ff48c"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/43399edf/7f1874e6"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/8711b78f/e3b58ea6"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/3b16c0cb/f4176c43"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/a5a40c47/d814cc58"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/6756b85d/ed846e9d"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/f1466b2f/267425bf"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/7f47c280/e938ba32"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/f2ead184/94ffc8bd"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/a819577b/c30ffd9e"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0d284148/7ba371bc"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/432d6076/8f855abb"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/4da31e24/5fc4e40f"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0f04e83a/02933c03"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/b35c3b6b/394583b4"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/c2478781/d9d1f08f"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/ab22d8d0/f9acc211"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/104d62ba/e9331b9d"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/ccce88ca/2d6855ba"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/f7b2b1d7/c282c379"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/823ad2b4/6923201c"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/b0b21bdb/f1ab5892"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/d5352e4a/a8500b01"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/4b0a6cf0/f3eacd85"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/ca223665/825dfee5"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/60e62a24/5011a0ab"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/1b1add03/ec3d95e6"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/e083b0d4/3dd40441"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/bc44d5f8/931ecdce"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/647d72e8/71f378e9"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/367ec016/49ac9a35"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/e2b4c18d/ed920950"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/f2f383f0/2ec3ec8f"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/c74d07cc/fc80b188"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/f20173a7/9d176db9"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/04d55ce3/970d8f18"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/a25244db/5a30609c"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/5810d31f/d0dc0c03"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/70a2979b/79d381d0"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/7da69e6f/1ef61ab0"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/896d40ec/0b47b608"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/eef817ec/bfdf1feb"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/c9a40426/362e0e6e"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/f9c8aa99/af05e698"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/7e486580/a0a51fed"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/54a18ccd/44b07782"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/8335bf42/e3dab6d2"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/bbcc65f6/0d9d833d"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/e1676a2d/e5f07b9a"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/f002cb94/a0a51fed"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/85d35129/da854e90"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/0d6982ca/24476e84"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/43962dda/24476e84"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/81b16529/a09c1e5d"
+  reason: 這裡是一般詞義、換句話說或省略，意思和 KR 相符，不是詞彙表指的那個名稱
+  date: 2027-01-02
+- id: "warning/term-missing/40ee82e9/9fccff7d"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/2e4f6010/2fcbebe9"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/fb1777fd/af07ab08"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/cf71feff/fb7c6314"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/23a4e7ff/24628c7f"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/f5392b9f/3eab4b57"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/9dcba0d6/8f270695"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/56b2d973/8a4ce73b"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/74953de4/d0bd3be9"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/0e80bdba/182dd934"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/0542c1dc/129ec6ce"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/36459f22/235d4d8d"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/1bbdd77e/caff705f"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/e9ab6dd3/f47cbb63"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/58175c2f/361fd669"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/e62ccd60/0b68eb49"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/6f56f934/07edd781"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/993d7e65/627076be"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/88a4b73e/e101e8a6"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/1aba121e/c204d0b0"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/72d7e934/e14b2ff1"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/8b4496bc/326d90c0"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/bdaee494/c8cf112a"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/10311b86/500b6a4d"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/679c4394/8c3360c6"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/cea8259f/cf6c7932"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/e6061e39/7098619a"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/ea4383fd/414b84b7"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/3a73a565/30b99c7e"
+  reason: 譯文用代名詞或名字代替，或是 RPG 裡的囚犯
+  date: 2027-01-02
+- id: "warning/term-missing/f979d6d2/1ea0a609"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/88b6a464/94a15687"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/f7735c14/1206416f"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/4990e718/0e5e2886"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/2647eac3/0cd050ca"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/2cab53e4/f4d1158a"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/cdc3c1c1/31c4b098"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/ecb555a8/a2802edb"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/e5b05212/c3fb666f"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/66344b85/eeb50eee"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/0a9f76af/f726579b"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/98865c0c/7d60b900"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/2978a5a3/5eba7bd2"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/ac710491/745f4123"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/24e4c585/68ff216f"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/f14ccade/cf5ef8ef"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/50a91071/f200e284"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/c9cdbf57/02621684"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/587d4161/8e439747"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/f1f986a9/b5097e43"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/7f21ee66/6ff2c1ed"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/bce3d59d/32c9f58f"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/3865990d/60ba25ab"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/4fab0f2a/2960414c"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/dfdd67f0/64e23161"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/70432702/15c56ec1"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/9e7eabd4/3deaf5f1"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/89c69822/7812ffbb"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/cbbcb92d/b3918471"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/38ddba3f/6e84389f"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/9dbc9fef/15a5194c"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/0a2bc721/934f628c"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/a7fdaa48/9ef792ae"
+  reason: 譯文用「你」代稱，或指其他設施的管理者
+  date: 2027-01-02
+- id: "warning/term-missing/93338991/d9508f99"
+  reason: 劇情或說明裡的一般動作，不是技能類型
+  date: 2027-01-02
+- id: "warning/term-missing/90d429c2/e7c2b44d"
+  reason: 劇情或說明裡的一般動作，不是技能類型
+  date: 2027-01-02
+- id: "warning/term-missing/29271bcd/681d6479"
+  reason: 劇情或說明裡的一般動作，不是技能類型
+  date: 2027-01-02
+- id: "warning/term-missing/94362bcc/530b48d4"
+  reason: 劇情或說明裡的一般動作，不是技能類型
+  date: 2027-01-02
+- id: "warning/term-missing/1f01fd2c/3ae4f404"
+  reason: 劇情或說明裡的一般動作，不是技能類型
+  date: 2027-01-02
+- id: "warning/term-missing/1cb47960/700c90cb"
+  reason: 劇情或說明裡的一般動作，不是技能類型
+  date: 2027-01-02
+- id: "warning/term-missing/be51baa9/09461177"
+  reason: 劇情或說明裡的一般動作，不是技能類型
+  date: 2027-01-02
+- id: "warning/term-missing/4e6505ab/cfc5ddd9"
+  reason: 劇情或說明裡的一般動作，不是技能類型
+  date: 2027-01-02
+- id: "warning/term-missing/11db8a1b/ac95c42d"
+  reason: 劇情或說明裡的一般動作，不是技能類型
+  date: 2027-01-02
+- id: "warning/term-missing/f60f9f13/f17599a2"
+  reason: 劇情或說明裡的一般動作，不是技能類型
+  date: 2027-01-02
+- id: "warning/term-missing/69348b46/67d09ac2"
+  reason: 劇情或說明裡的一般動作，不是技能類型
+  date: 2027-01-02
+- id: "warning/term-missing/cab79b7f/e052bcaf"
+  reason: 劇情或說明裡的一般動作，不是技能類型
+  date: 2027-01-02
+- id: "warning/term-missing/0d285a57/611cdbf0"
+  reason: 角色嘴裡有食物、口齒不清的「扁魚公司」是刻意的，另一句用「貴公司」代稱
+  date: 2027-01-02
+- id: "warning/term-missing/451fa6d5/9423f3ef"
+  reason: 角色嘴裡有食物、口齒不清的「扁魚公司」是刻意的，另一句用「貴公司」代稱
+  date: 2027-01-02
+- id: "warning/term-missing/e9b001de/c49ed508"
+  reason: 抵抗是等級標籤，或是一般的「耐性」
+  date: 2027-01-02
+- id: "warning/term-missing/8eb9dfc5/24adda9b"
+  reason: 抵抗是等級標籤，或是一般的「耐性」
+  date: 2027-01-02
+- id: "warning/term-missing/cf43f89c/121bcca8"
+  reason: 抵抗是等級標籤，或是一般的「耐性」
+  date: 2027-01-02
+- id: "warning/term-missing/3ee01bd1/0d401731"
+  reason: 抵抗是等級標籤，或是一般的「耐性」
+  date: 2027-01-02
+- id: "warning/term-missing/01a730cc/71f378e9"
+  reason: 抵抗是等級標籤，或是一般的「耐性」
+  date: 2027-01-02
+- id: "warning/term-missing/b986e63e/09461177"
+  reason: 一般的「受到攻擊、打擊」，不是打擊屬性
+  date: 2027-01-02
+- id: "warning/term-missing/91a9b121/596bde3f"
+  reason: 一般的「受到攻擊、打擊」，不是打擊屬性
+  date: 2027-01-02
+- id: "warning/term-missing/1f106b59/7de1cbbe"
+  reason: 一般的「受到攻擊、打擊」，不是打擊屬性
+  date: 2027-01-02
+- id: "warning/term-missing/b249947a/48e70ac0"
+  reason: 一般的「受到攻擊、打擊」，不是打擊屬性
+  date: 2027-01-02
+- id: "warning/term-missing/e7080f70/d9f56304"
+  reason: 一般的「受到攻擊、打擊」，不是打擊屬性
+  date: 2027-01-02
+- id: "warning/term-missing/6d29373e/2709d443"
+  reason: 一般的「受到攻擊、打擊」，不是打擊屬性
+  date: 2027-01-02
+- id: "warning/term-missing/61b5cf66/ea1084cf"
+  reason: 一般的「受到攻擊、打擊」，不是打擊屬性
+  date: 2027-01-02
+- id: "warning/term-missing/b35b2613/a11f416e"
+  reason: 一般的「受到攻擊、打擊」，不是打擊屬性
+  date: 2027-01-02
+- id: "warning/term-missing/4178d0bf/5c322077"
+  reason: 一般的「受到攻擊、打擊」，不是打擊屬性
+  date: 2027-01-02
+- id: "warning/term-missing/76af8457/40b3f5d4"
+  reason: 旁白、台詞或道具故事裡的一般「速度」，不是戰鬥數值
+  date: 2027-01-02
+- id: "warning/term-missing/9f51b4c7/a9ba18b2"
+  reason: 旁白、台詞或道具故事裡的一般「速度」，不是戰鬥數值
+  date: 2027-01-02
+- id: "warning/term-missing/5036f3ab/adfc43a6"
+  reason: 旁白、台詞或道具故事裡的一般「速度」，不是戰鬥數值
+  date: 2027-01-02
+- id: "warning/term-missing/96656f72/0ae8ab9b"
+  reason: 旁白、台詞或道具故事裡的一般「速度」，不是戰鬥數值
+  date: 2027-01-02
+- id: "warning/term-missing/e775ae31/f679863f"
+  reason: 旁白、台詞或道具故事裡的一般「速度」，不是戰鬥數值
+  date: 2027-01-02
+- id: "warning/term-missing/45c70a1c/1abcc7ca"
+  reason: 旁白、台詞或道具故事裡的一般「速度」，不是戰鬥數值
+  date: 2027-01-02
+- id: "warning/term-missing/5d4f5a86/782ef796"
+  reason: 旁白、台詞或道具故事裡的一般「速度」，不是戰鬥數值
+  date: 2027-01-02
+- id: "warning/term-missing/0ec85f5e/ec6ff412"
+  reason: 旁白、台詞或道具故事裡的一般「速度」，不是戰鬥數值
+  date: 2027-01-02
+- id: "warning/term-missing/6f82d64a/0e77dbb0"
+  reason: 旁白、台詞或道具故事裡的一般「速度」，不是戰鬥數值
+  date: 2027-01-02
+- id: "warning/term-missing/b3a51353/326dd1a4"
+  reason: 旁白、台詞或道具故事裡的一般「速度」，不是戰鬥數值
+  date: 2027-01-02
+- id: "warning/term-missing/1bc79d7a/e4f054fe"
+  reason: 旁白、台詞或道具故事裡的一般「速度」，不是戰鬥數值
+  date: 2027-01-02
+- id: "warning/term-missing/29f30f45/f3618f22"
+  reason: 旁白、台詞或道具故事裡的一般「速度」，不是戰鬥數值
+  date: 2027-01-02
+- id: "warning/term-missing/d283ef0e/26f02a14"
+  reason: 句子已寫明是攻擊，只是沒有逐字寫「攻擊技能」
+  date: 2027-01-02
+- id: "warning/term-missing/44ee174d/1e67635c"
+  reason: 句子已寫明是攻擊，只是沒有逐字寫「攻擊技能」
+  date: 2027-01-02
+- id: "warning/term-missing/1ea6f899/e40209b7"
+  reason: 句子已寫明是攻擊，只是沒有逐字寫「攻擊技能」
+  date: 2027-01-02
+- id: "warning/term-missing/e4f54cd1/4a8317ad"
+  reason: 句子已寫明是攻擊，只是沒有逐字寫「攻擊技能」
+  date: 2027-01-02
+- id: "warning/term-missing/6ce8db10/843cde99"
+  reason: 句子已寫明是攻擊，只是沒有逐字寫「攻擊技能」
+  date: 2027-01-02
+- id: "warning/term-missing/4ab7a399/66534c11"
+  reason: 句子已寫明是攻擊，只是沒有逐字寫「攻擊技能」
+  date: 2027-01-02
+- id: "warning/term-missing/42224a2e/c4f9b8a1"
+  reason: 句子已寫明是攻擊，只是沒有逐字寫「攻擊技能」
+  date: 2027-01-02
+- id: "warning/term-missing/7039fe3a/da240edd"
+  reason: 句子已寫明是攻擊，只是沒有逐字寫「攻擊技能」
+  date: 2027-01-02
+- id: "warning/term-missing/dcfd550a/9968217f"
+  reason: 句子已寫明是攻擊，只是沒有逐字寫「攻擊技能」
+  date: 2027-01-02
+- id: "warning/term-missing/8a2731d9/eb3a82c9"
+  reason: 句子已寫明是攻擊，只是沒有逐字寫「攻擊技能」
+  date: 2027-01-02
+- id: "warning/term-missing/2b1bff84/c2672789"
+  reason: 句子已寫明是攻擊，只是沒有逐字寫「攻擊技能」
+  date: 2027-01-02
+- id: "warning/term-missing/22f04365/ecc8035c"
+  reason: 句子已寫明是攻擊，只是沒有逐字寫「攻擊技能」
+  date: 2027-01-02
+- id: "warning/term-missing/f88de232/f049fe06"
+  reason: 句子已寫明是攻擊，只是沒有逐字寫「攻擊技能」
+  date: 2027-01-02
+- id: "warning/term-missing/7b9a086f/8ead1703"
+  reason: 句子已寫成儀錶盤或省略，意思相同
+  date: 2027-01-02
+- id: "warning/term-missing/634ec7d3/61bbc5a7"
+  reason: 句子已寫成儀錶盤或省略，意思相同
+  date: 2027-01-02
+- id: "warning/term-missing/a09fca32/c8ef5ca3"
+  reason: 句子已寫成儀錶盤或省略，意思相同
+  date: 2027-01-02
+- id: "warning/term-missing/c4047525/f823f4eb"
+  reason: 句子已寫成儀錶盤或省略，意思相同
+  date: 2027-01-02
+- id: "warning/term-missing/a94bb19b/eb1dc9bd"
+  reason: 句子已寫成儀錶盤或省略，意思相同
+  date: 2027-01-02
+- id: "warning/term-missing/b1ee8ebe/90f07a21"
+  reason: 句子已寫成儀錶盤或省略，意思相同
+  date: 2027-01-02
+- id: "warning/term-missing/66372935/1e881624"
+  reason: 句子已寫成儀錶盤或省略，意思相同
+  date: 2027-01-02
+- id: "warning/term-missing/d7e2b6ae/cd0fe704"
+  reason: 句子已寫成儀錶盤或省略，意思相同
+  date: 2027-01-02
+- id: "warning/term-missing/6336763a/da2774a1"
+  reason: 句子已寫成儀錶盤或省略，意思相同
+  date: 2027-01-02
+- id: "warning/term-missing/80462a6c/14a44677"
+  reason: 句子已寫成儀錶盤或省略，意思相同
+  date: 2027-01-02
+- id: "warning/term-missing/f9a64073/41feccb4"
+  reason: 句子已寫成儀錶盤或省略，意思相同
+  date: 2027-01-02
+- id: "warning/term-missing/ca3db940/fbe3a6c9"
+  reason: 句子已寫成儀錶盤或省略，意思相同
+  date: 2027-01-02
+- id: "warning/term-missing/44332557/dc8c06b6"
+  reason: 固定的商品或公告寫法，或是一般的「季」
+  date: 2027-01-02
+- id: "warning/term-missing/16fb7427/d099d2ae"
+  reason: 固定的商品或公告寫法，或是一般的「季」
+  date: 2027-01-02
+- id: "warning/term-missing/5162a29a/a9965232"
+  reason: 固定的商品或公告寫法，或是一般的「季」
+  date: 2027-01-02
+- id: "warning/term-missing/36c95b5b/dddbb3f8"
+  reason: 固定的商品或公告寫法，或是一般的「季」
+  date: 2027-01-02
+- id: "warning/term-missing/390b004a/3f82cefb"
+  reason: 固定的商品或公告寫法，或是一般的「季」
+  date: 2027-01-02
+- id: "warning/term-missing/b975e1b3/ec395db8"
+  reason: 內容是精神狀態或標籤，不是「狂氣」這種貨幣
+  date: 2027-01-02
+- id: "warning/term-missing/d091e250/dc9fee33"
+  reason: 內容是精神狀態或標籤，不是「狂氣」這種貨幣
+  date: 2027-01-02
+- id: "warning/term-missing/a4b1a707/2f146956"
+  reason: 內容是精神狀態或標籤，不是「狂氣」這種貨幣
+  date: 2027-01-02
+- id: "warning/term-missing/ea2b810b/bd19ceb8"
+  reason: 內容是精神狀態或標籤，不是「狂氣」這種貨幣
+  date: 2027-01-02
+- id: "warning/term-missing/46ebdaab/4bf9d48f"
+  reason: 內容是精神狀態或標籤，不是「狂氣」這種貨幣
+  date: 2027-01-02
+- id: "warning/term-missing/58283748/cabbc681"
+  reason: 內容是精神狀態或標籤，不是「狂氣」這種貨幣
+  date: 2027-01-02
+- id: "warning/term-missing/5d126098/15a5194c"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/84be3a2a/3efbed80"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/55a8a7cb/424f42fe"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/bcaf7c27/41894f18"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/9204a4dd/d0b58f8e"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/281c62db/11020148"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/3b6e90f8/4b4baebb"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/b09e8ff6/8f016ef5"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/42441591/a57d9055"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/7f8da03d/5ad53556"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/5d8f84ff/74be57a0"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/b4095a8f/aa279204"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/58319631/60cbc8bb"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/dee50c78/d0d0ed97"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/aaa7ed9d/992d4305"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/945c8d9a/79862baa"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/415dc229/15d537b4"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/8f8f06b3/afcc9872"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/4be5eedf/5049a93a"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/a97ca8b5/d9789af2"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/85e6bdc7/bf295398"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/3ddc57cc/bfc58577"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/78c2c49f/da160ff2"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/efb616c2/236c9d09"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/0c0389d6/4540b384"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02
+- id: "warning/term-missing/f0489863/abe2aefc"
+  reason: 和其他教學的「主線」寫法一致，沒有逐字寫「主線劇情」
+  date: 2027-01-02

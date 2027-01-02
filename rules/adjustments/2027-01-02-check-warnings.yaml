@@ -1,0 +1,3605 @@
+- key: AbEvents-pilgrimage.json|/dataList/3/successDesc/0
+  raw: raw-20261231
+  kr_sha: 7d7837804bd66d498c49cb127c7b2664a7f606a3de357018bb6253f142fc030e
+  zh: |-
+    罪人{0}阻止了騎士的步伐。
+    然後……海浪洶湧而至。
+
+    一次、兩次、三次。
+    與後巷深宵相異，這個週期不會止於三次。
+
+    <i>他抵抗著浪潮，為命中注定，未來仍會如此。
+    直至他沉入大海，都將掀起無數次波浪。</i>
+  reason: 檢查警告：半形「...」改「……」
+  rule: one-off
+- key: AbEvents-tktRe.json|/dataList/3/successDesc/0
+  raw: raw-20261231
+  kr_sha: a065fe01dcef8019d8b29c5e41783b3786cb979519924d9f7ecc5123f6e09905
+  zh: |-
+    罪人{0}向我點頭示意後，邁步向前。
+
+    「明智的選擇！我馬上就取出你的大腦，和我們融為一體吧。」
+
+    「現在時間緊迫。先把這給……」
+
+    罪人{0}拿到了東西後便頭也不回地朝我們大步流星。
+
+    「……哦？」
+
+    「嘛，你先把話聽完啊！你……」
+
+    「一群蠢貨！還不懂嗎？我們被騙了！」
+
+    我們毫不在意，朝原路返回。
+  reason: 檢查警告：半形「...」改「……」
+  rule: one-off
+- key: AbEventsResultLog-a1c7p3.json|/dataList/1/content
+  raw: raw-20261231
+  kr_sha: 12246aeb7f8fdfc46f87a0540ce5acf4797434f66934be29dff9fb2fcc36b008
+  zh: <color=#ebcaa2>罪人[{0}]</color>受到了<color=#e30000>{1}點體力傷害</color>，恢復了<color=#80c9ff>{2}點理智值</color>
+  reason: 檢查警告：半形標點改全形
+  rule: one-off
+- key: AbEventsResultLog_Refraction3.json|/dataList/13/content
+  raw: raw-20261231
+  kr_sha: 1fed97e09bf6f949035141eb1f2958b579c1aa3117e6c28a4253a6ac2d8a7115
+  zh: <color=#ebcaa2>{0}的{1}</color> <color=#ebcaa2>抗性變為1.5</color>
+  reason: 檢查警告：내성＝抗性（「耐性」是其中一級）
+  rule: glossary/terms.yaml
+- key: AbEventsResultLog_Refraction3.json|/dataList/16/content
+  raw: raw-20261231
+  kr_sha: 1fed97e09bf6f949035141eb1f2958b579c1aa3117e6c28a4253a6ac2d8a7115
+  zh: <color=#ebcaa2>{0}的{1}</color> <color=#ebcaa2>抗性變為1.5</color>
+  reason: 檢查警告：내성＝抗性（「耐性」是其中一級）
+  rule: glossary/terms.yaml
+- key: AbEvents_Mirror6.json|/dataList/7/successDesc/0
+  raw: raw-20261231
+  kr_sha: a065fe01dcef8019d8b29c5e41783b3786cb979519924d9f7ecc5123f6e09905
+  zh: |-
+    罪人{0}向我點頭示意後，邁步向前。
+
+    「明智的選擇！我馬上就取出你的大腦，和我們融為一體吧。」
+
+    「現在時間緊迫。先把這給……」
+
+    罪人{0}拿到了東西後便頭也不回地朝我們大步流星。
+
+    「……哦？」
+
+    「嘛，你先把話聽完啊！你……」
+
+    「一群蠢貨！還不懂嗎？我們被騙了！」
+
+    我們毫不在意，朝原路返回。
+  reason: 檢查警告：半形「...」改「……」
+  rule: one-off
+- key: AbEvents_Refraction2.json|/dataList/0/failureDesc/0
+  raw: raw-20261231
+  kr_sha: 24a6a72d65d69b786f06ed6dd5be43e701a5036917c646dfedd6119f5b9172a3
+  zh: |-
+    罪人[{0}]向狐狸走去，走進了一把破舊的雨傘下。
+
+    雖然叫做傘，但在裡面還是會淋到雨。
+
+    冰冷的風和潮溼的感覺沖刷著傘下的罪人。
+
+    「……哈啊。」
+
+    罪人[{0}]深深地長嘆了一口氣，低下了頭。
+
+    從遠處看的人是無法明白的。
+
+    在傘下面的人只會感覺到憂鬱和沉淪。
+  reason: 檢查警告：少了兩處換頁（KR 7 頁、現譯 5 頁）
+  rule: one-off
+- key: AbnormalityGuides-walpu6.json|/dataList/0/storyList/1/story
+  raw: raw-20261231
+  kr_sha: 37b3ea3ec81f4ae88dbf0e18a7e06a1fe5dfccd032b9cdb75eb49656f392c40d
+  zh: |-
+    記錄與該實體戰鬥時獲得的情報。
+
+    下文將描述其在戰鬥中所表現的特徵。
+
+    其主要攻擊方式為投射數把刺劍。刺劍數量似乎沒有上限，只要其有攻擊意圖便會持續生成。
+
+    在鎮壓過程中，需要格外注意投射的劍以及其他巨大的刺劍漂浮在空中……這些刺劍或許是鎮壓該異想體的關鍵。
+
+    確認與這些刺劍交手可以瓦解該異想體強大的防禦能力。
+
+    ……這並非過去本部中所記載的模式。
+
+    這一時期的腦葉公司，比起鎮壓出逃的異想體，更注重防範異想體出逃。
+
+    而在過去以對抗考驗為主的瓦爾普吉斯之夜當中，並沒有彰顯這一點……
+
+    個人判斷，今後如果有訪問過去本部並需要鎮壓異想體的劇本時，應該以遭遇新異想體一般的態度謹慎研究其鎮壓方法。
+
+    對於忽視這一點而評級其危險等級的LCE，希望可以在近期內重新審視評級方式。
+
+    此外，對於突然作為友方出現的異想體O-01-04 憎惡女王，預計對其進行觀察後另外紀錄……
+
+    對於能否在該劇本中獲得有效訊息存疑。將盡可能地進行觀察。
+
+    報告結束。
+
+    → 我曾瀏覽過去的紀錄，對於這隻異想體的紀錄中，情感部分的占比有點多。
+
+    → 異想體似乎會授予員工「加護」……被授予加護的員工若是死亡或是發狂，便會刺激異想體進而出逃……這麼說來，這次它與我們戰鬥難道是因為……
+
+    → 死了吧，嘛。
+
+    → ……那個，幫了我們的魔法少女……不對，異想體也是一樣……實際上，這個異想體不也是想幫助員……員工嗎？
+
+    → 妳說的話和被人魚魅惑的人一樣。異想體就是異想體。即使表面上幫助了我們，但還是危險的存在。
+
+    → 其或許使用了足以迷惑感情的某種力量。若執筆時理性的判斷已經遭到蒙蔽……或許他們早已被侵蝕。
+  reason: 檢查警告：漏了異想體名稱
+  rule: one-off
+- key: AbnormalityGuides.json|/dataList/95/storyList/0/story
+  raw: raw-20261231
+  kr_sha: 7cddba6046c547ca12aee55dc45a706687e70741b8651d91350bd216084b772c
+  zh: |-
+    [以下是我們在K公司中的舊L公司分部裡一份文檔上發現的「詳細描述」]
+
+    ……一把可能曾經用於擋雨的雨傘，現在它已經破爛不堪，不再能使用了。
+
+    這把傘一定是被遺棄之人的溫暖，然而它已經變得愈發空洞。
+
+    虛偽，虛榮，不負責任。這把傘在不知不覺間有了這些情感。
+
+    技術解放聯盟……據說這是一個由各個公司的前任研究員所組成的組織。
+
+    即使是那些我們還未曾見過的人，他們必然也在都市的某處。
+
+    冬柏似乎引領著其中一個小組。
+
+    他們拋棄了這個世界……世界同樣拋棄了他們。
+
+    她總是善於吸引志同道合的人，並鼓動他們，所以對她來說，感召那些被遺棄之人是件輕而易舉的事情。
+
+    那麼，他們是如何接受她的提議的呢？我想我知道答案了。
+
+    她的手就像處於無處容身的暴雨中時，滿懷溫情地撐開的一把雨傘。
+
+    一個溫暖又舒適的邀請。
+
+    ……唉，這把傘一定是一把破了洞的傘，就像我們現在看見的這把一樣。
+
+    冬柏可能為他們撐了一把傘……但那無非是她為了自己的利益而體現出的虛偽罷了。
+
+    她自己很清楚這一點。
+
+    看看吧。看她是如何被雨淋得手足無措的。她一定沒有避雨的意思。
+
+    她只是讓自己和其他人一起暴露於雨中……
+
+    就像一把生鏽的傘，與所有人一起生鏽。
+  reason: 檢查警告：KR 도시＝都市，不是巢
+  rule: one-off
+- key: AbnormalityGuides_Refraction6.json|/dataList/0/storyList/1/story
+  raw: raw-20261231
+  kr_sha: 284e1efba6292f8f3693d12d289e6c67511176bcbde443acfa758f0a3d9a6dbd
+  zh: |-
+    哈啊……
+
+    這樣的鬼抓人，已經不想再玩了。
+
+    明明只是罪種，卻像真正的中指一樣大喊著「復仇執行」然後飛身靠近……
+
+    還有隨著玩的時間而增加的鬼，和被巨大人偶揮動的手再一次打倒的李箱先生……
+
+    侵蝕了的唐吉訶德小姐的荊棘，刺穿大家的那個時候……
+
+    哈啊，已經不想再回想起來了。
+
+    ……而且在戰鬥途中，也不是一直在玩鬼抓人。
+
+    跟罪種戰鬥的中途，那個小孩，會突然說來猜拳吧這種話。
+
+    在這種慌忙的情況，主要是奧提斯小姐或是以實瑪利小姐做應對的……
+
+    啊，這次是羅佳小姐呢。
+
+    當然，現在還有能出「布」的手的人，就只有我和羅佳小姐了……
+
+    撇除負責記錄的我，已經沒有其他人選了。
+
+    不過，羅佳小姐的話在賭博跟決勝負上都很強……
+
+    欸？
+
+    等、等等……！
+
+    （整張紙沾滿了厚厚的血跡，因為底部被剪刀剪斷，令其餘的內容難以辨認。）
+
+
+    → 羅佳小姐……妳在那裡真的贏了的話……
+
+    → 不是不是～真要說的話那個是我贏的吧！說到底……
+
+    → 該異想體的處理難度相當簡單。
+
+    → 喂……只要出布就可以贏的話，是怎樣才會失敗的啊？
+
+    → 啊……那個啊？當、當然記得的！沒錯，對吧？來到勝負一刻……你知道的吧？你會不加思索地布！這樣出的啊～
+
+    → ……然後在慶祝的途中就這樣被切成兩半呢。
+
+    → 即使是想請求經理撥回時鐘這種荒唐的要求，我也會親自向經理提出的吧。
+  reason: 檢查警告：多出假名「も」；KR 是「真的贏了的話…」（贏了才糟），現譯寫成「要是有贏的話」
+  rule: one-off
+- key: ActionEvents.json|/dataList/16/options/0/result/0
+  raw: raw-20261231
+  kr_sha: 6a35a03d4bcac9f8b9ec111a3ae430cb848167e908af5b37dc541761a0cea8de
+  zh: |-
+    「我們不是已經證明過我們自己了嗎？」
+
+    一名罪人說。
+    這提醒了我，我們應該已經有了能夠證明自己的物品。
+
+    「對了……N公司的印章！」
+
+    把印章放在告示牌前方。瞬間，灼熱的道路就冷卻了下來。
+    我們可以順利通過了。
+  reason: 檢查警告：換頁的空行多一個空格，遊戲不會換頁
+  rule: one-off
+- key: ActionEvents.json|/dataList/54/desc
+  raw: raw-20261231
+  kr_sha: a1fa2dd2ae0014548fc73b4dc371a1ee047f914e436eb8dbdafb8576a8fcbb33
+  zh: |-
+    心像迷宮的起始點。
+
+    空無一物的房間內，不知為何有一台自動販賣機佇立著。
+
+    電是從哪來的呢……？
+
+    而且，這份既視感是……？
+
+    我們站在自動販賣機面前，看見上面分布著各種按鈕。
+  reason: 檢查警告：KR 심상 던전＝心像迷宮
+  rule: one-off
+- key: ActionEvents_Mirror.json|/dataList/15/options/2/result/0
+  raw: raw-20261231
+  kr_sha: d0706637a2de61c9dd30d49be32a12c9db03fcdde440b413d4eee9f78c0b82e2
+  zh: |-
+    那裡有一堆磨損、撕裂的雨傘。它們不再能阻止下落的雨水。
+
+    不知為何那隻狐狸仍然停留在雨傘下，但也許移走它們能夠促使它去到其他地方。
+
+    狐狸把那把又舊又破的傘輕輕地叼在嘴裡，對著我們尖叫著，好像不想讓我們把它拿走似的。
+
+    該怎麼做呢？
+
+    經過深思熟慮，我們做好了被狐狸咬的準備，把破舊的傘帶走了。
+  reason: 檢查警告：KR、JP 是冒著被咬的風險把傘拿走，現譯照 EN 寫成放回去
+  rule: one-off
+- key: ActionEvents_Mirror.json|/dataList/29/options/2/result/0
+  raw: raw-20261231
+  kr_sha: cfcf35d899cb52603a00e15c27018fc14a1fb35f72bf22d3e4fd6c09588d7097
+  zh: |-
+    「執行經理，您沒事吧？」
+
+    <……沒事啊？>
+
+    「因為腦袋是時鐘才沒事的吧！」
+
+    即使摀住耳朵，腦中也依然迴響著蟾蜍的鳴叫聲，害得罪人們十分痛苦。
+
+    似乎是終於忍不住了，有人舉起武器揮向蟾蜍。
+  reason: 檢查警告：漏了一句台詞「대가리가 시계라서 괜찮은 거겠지!」
+  rule: one-off
+- key: BattleKeywords-BossRaid.json|/dataList/32/desc
+  raw: raw-20261231
+  kr_sha: 3e3a4f7ed780697e80a59700f75d0ecde060bae11b50f57d3380e9d715a504ca
+  zh: |-
+    - <color=#ff0000>最大體力值</color> +80%
+    - 理智值不會降低至0點以下
+    - 對帶有<color=#ff0000>獵物</color>的目標造成的傷害 +50% (若目標裝備了守備技能，則此效果不會生效)；此外，受到該目標造成的傷害 -50%
+    - 使用「爆碎斬」時，若本單位<color=#ff0000>持有的虎標彈為3發以上</color>，則造成的傷害 +100%
+    - [第2階段限定效果]
+    ．使用技能時，<color=#ff0000>若主要目標帶有獵物</color>，則<color=#ff0000>基礎威力 +5，並且造成的傷害 +200%</color> (若目標裝備了守備技能，則此效果不會生效)；並且將該技能的所有硬幣轉變為<color=#ff0000>無法被破壞的硬幣</color>
+    ．若與帶有<color=#ff0000>獵物</color>的目標拚點失敗，則對自身施加1層<color=#ff0000>切斬</color>
+  reason: 檢查警告：파괴 불가 코인＝無法被破壞的硬幣
+  rule: glossary/terms.yaml
+- key: BattleKeywords-BossRaid.json|/dataList/35/desc
+  raw: raw-20261231
+  kr_sha: 3e3a4f7ed780697e80a59700f75d0ecde060bae11b50f57d3380e9d715a504ca
+  zh: |-
+    - <color=#ff0000>最大體力值</color> +80%
+    - 理智值不會降低至0點以下
+    - 對帶有<color=#ff0000>獵物</color>的目標造成的傷害 +50% (若目標裝備了守備技能，則此效果不會生效)；此外，受到該目標造成的傷害 -50%
+    - 使用「爆碎斬」時，若本單位<color=#ff0000>持有的虎標彈為3發以上</color>，則造成的傷害 +100%
+    - [第2階段限定效果]
+    ．使用技能時，<color=#ff0000>若主要目標帶有獵物</color>，則<color=#ff0000>基礎威力 +5，並且造成的傷害 +200%</color> (若目標裝備了守備技能，則此效果不會生效)；並且將該技能的所有硬幣轉變為<color=#ff0000>無法被破壞的硬幣</color>
+    ．若與帶有<color=#ff0000>獵物</color>的目標拚點失敗，則對自身施加1層<color=#ff0000>切斬</color>
+  reason: 檢查警告：파괴 불가 코인＝無法被破壞的硬幣
+  rule: glossary/terms.yaml
+- key: BattleKeywords-a1c9p1.json|/dataList/19/desc
+  raw: raw-20261231
+  kr_sha: a1553a76221a64f47f047b2bb5c75904cde31bb8c77c71b75a1aa301ade24801
+  zh: "- 使本單位儀錶盤中的一個基礎攻擊技能獲得指令之印"
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能；조작 슬롯＝儀錶盤
+  rule: glossary/terms.yaml
+- key: BattleKeywords-a1c9p2.json|/dataList/49/desc
+  raw: raw-20261231
+  kr_sha: 23517bb6953823868fce63001d6fd800eb1040abf6772d8d3b567a8e0464008f
+  zh: |-
+    - 自身的最小與最大速度值+1
+    - 攻擊等級+2，防禦等級+2
+    - 自身透過基礎技能效果獲得的呼吸法強度額外+1
+    - 自身的理智值不會因基礎攻擊技能效果降至-15以下
+    - 最大值：1
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: BattleKeywords-a1c9p2.json|/dataList/50/desc
+  raw: raw-20261231
+  kr_sha: fd0d5bb9aad0e001db77e3440f9423e08d061801b0f3587e469ad4a0c3d3cba0
+  zh: |-
+    - 自身的最小與最大速度值+2
+    - 攻擊等級+1，防禦等級+1
+    - 自身透過基礎技能效果獲得的呼吸法強度與回數額外+1
+    - 自身的基礎技能造成的傷害+(自身失去的體力百分比÷2)%(最多+40%)
+    - 最大值：1
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: BattleKeywords-a1c9p3.json|/dataList/5/desc
+  raw: raw-20261231
+  kr_sha: 848662df0041391432dfec37b6b2c1d801a8dd31b1bb8a6b102507f1fc84ec03
+  zh: |-
+    - 攻擊等級+5
+    - 基礎技能的拚點威力+5
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: BattleKeywords-exme.json|/dataList/19/desc
+  raw: raw-20261231
+  kr_sha: fddfa35e19c474d4e036e7d594d4ea434a8df37fa64a38fab84d90cec6599561
+  zh: |-
+    - 最小層數：1；最大層數：9
+    - 使用技能時，若本效果層數為最小或最大層數，則使本單位使用的所有硬幣轉化為<color=#ff6000><mark color=#ff000040><b><u>無法被破壞的硬幣</color></mark></b></u>
+    - <color=#ff6000><mark color=#ff000040><b><u>技能的基礎威力以及硬幣威力將隨著本效果層數產生變化</color></mark></b></u>
+    ．1~2層：基礎威力 -6，硬幣威力 +4
+    ．3~4層：基礎威力 -3，硬幣威力 +2
+    ．5層：無效果
+    ．6~7層：基礎威力 +4，硬幣威力 -2
+    ．8~9層：基礎威力 +8，硬幣威力 -3
+  reason: 檢查警告：파괴 불가 코인＝無法被破壞的硬幣
+  rule: glossary/terms.yaml
+- key: BattleKeywords-walpu6.json|/dataList/16/name
+  raw: raw-20261231
+  kr_sha: 31fb2225e9615d03ff2d95e5e1728620eaaa76dfb7998bdf483eaef16b773628
+  zh: 魔法阿爾卡那
+  reason: 檢查警告：同名兩種寫法（2 比 2），「魔法．」的間隔點不需要
+  rule: one-off
+- key: BattleKeywords-walpu6.json|/dataList/19/desc
+  raw: raw-20261231
+  kr_sha: 201aaeb3ad8c3bcc20f48ae01fb15acb15c298b07e9cefd0be33434429554d2e
+  zh: |-
+    - 回合開始時，自身每帶有8點理智值，則使自身獲得1層守護之劍 (最多5層)
+    - 拚點結束時，使目標增加2級沉淪 強度(每回合最多1次)
+    - 受到攻擊時，使攻擊者增加2級沉淪 強度(每回合最多1次)
+    - 自身每帶有20點理智值，則使以上效果增加的沉淪 強度額外+1級(最多+2級)
+    - 自身使用加算硬幣技能作為基礎技能
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: BattleKeywords-walpu6.json|/dataList/21/desc
+  raw: raw-20261231
+  kr_sha: 202043b26740bc0f7a3d5c8615491edfb5b85955b50b4c11a97a5c7e82c41eb3
+  zh: |-
+    - 回合開始時，自身每帶有-8點理智值，則使自身獲得1層穿刺之劍 (最多5層)
+    - 拚點結束時，使目標增加1回沉淪 (每回合最多1次)
+    - 自身基礎攻擊技能的首枚硬幣攻擊命中時，使目標增加1回沉淪 (每回合最多1次)
+    - 自身每帶有-20點理智值，則使以上效果增加的沉淪 回數額外+1回(最多+2)
+    - 自身使用減算硬幣技能作為基礎技能
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: BattleKeywords-walpu6.json|/dataList/9/desc
+  raw: raw-20261231
+  kr_sha: 345c9f8556d2fdb285e6522d8be039308e3b47e2a9bbd0fbe88f4cc6700f1bca
+  zh: |-
+    - 該人格的行動槽 +1，將該人格的一個1技能替換為3技能
+    - 透過自身技能增加的燒傷 、流血 、破裂 、沉淪 與震顫 強度額外+1級(特殊異常狀態同樣適用)
+    - 透過自身技能獲得的呼吸法 強度與充能 回數(包含特殊充能)額外+1
+    - 不會陷入恐慌或侵蝕狀態，改為下回合使自身理智值重置為0點(每場戰鬥最多1次)
+    - 攻擊容量不低於2的基礎技能造成的傷害+30%
+    - 擊殺敵方時，獲得2個擊殺目標的技能屬性所對應的罪孽碎片及獲得所有屬性的罪孽碎片各1個
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: BattleKeywords.json|/dataList/281/desc
+  raw: raw-20261231
+  kr_sha: 73238a8e8df767da94dfac2ce0df63bc76c8cd2a76406c939270d93af2809f24
+  zh: |-
+    - 最大值：6
+    - 本效果每有1層，使消耗充能 回數的攻擊技能造成的傷害+2.5%(最多+15%)
+    - 若受影響的單位屬於W公司職員，則改為使造成的傷害+5%(最多+30%)
+    - 回合結束時，解除本效果
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: BattleKeywords.json|/dataList/30/desc
+  raw: raw-20261231
+  kr_sha: 103b14bed4a36196eba0dcc5d0e9630dab52f255398bc3fb954b3f0211c661bc
+  zh: 一回合內使硬幣威力固定為0。每層影響1枚硬幣。
+  reason: 檢查警告：KR 코인 위력＝硬幣威力，不是變動值
+  rule: one-off
+- key: BattleKeywords.json|/dataList/422/desc
+  raw: raw-20261231
+  kr_sha: 6a3993b2ec89915afb89ba40e80e33cd0ec3ae304685794f17265416367bf6c5
+  zh: |-
+    - 最大值：3
+    - 與帶有流血或特殊流血的敵方單位拚點時，使自身拚點威力+1
+    - 使用消耗血宴的攻擊技能時，若需要的血宴層數不足，則消耗等同於缺少層數的體力值來生成缺少的血宴，之後消耗生成的血宴(該效果不會令自身陷入混亂或使自身體力值降至1以下)
+    - 回合結束時，使本效果減少1層
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: BattleKeywords.json|/dataList/443/desc
+  raw: raw-20261231
+  kr_sha: a25f70921352b83e0cab67d00c992b313a3a159ce77b4637d6526d592d0d4b4d
+  zh: |-
+    - 最大值：2
+    - 基礎技能命中帶有燒傷的目標時，使自身恢復3點理智值 (每回合最多2次)
+    - 特定技能硬幣施加流血時，額外施加燒傷
+    - 回合結束時，使本效果層數減少1層
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: BattleKeywords.json|/dataList/457/desc
+  raw: raw-20261231
+  kr_sha: 6861a1e63701aced123449509f577c8bc3696a381b3f7e9786e57dca3d3ab4d0
+  zh: |-
+    - 最小、最大速度值 +1
+    - 透過基礎技能獲得的呼吸法強度與回數 +1
+    - 當自身的理智值高於目標單位時，每相差3點理智值將使自身對其造成的傷害 +1%
+    (最多+15%；不具有理智值的單位將視為帶有0點理智值)
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: BattleKeywords.json|/dataList/515/desc
+  raw: raw-20261231
+  kr_sha: 347edeb1f560daca465626d93f370048d4674692066ed0eb698b49c7b1b61438
+  zh: |-
+    - 最小與最大速度值+2
+    - 使用基礎攻擊技能時，使自身獲得2級呼吸法強度與1回呼吸法
+    - 使自身基礎攻擊技能暴擊時造成的傷害+10%
+    - 使自身受到來自單方面攻擊與無法被破壞的硬幣的傷害-20%
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: BattleKeywords.json|/dataList/536/desc
+  raw: raw-20261231
+  kr_sha: 108cdad102bd53cf5976b50bb6fce7a89a6dcc6966763d1c91d6c51be8341709
+  zh: |-
+    - 最大值：20
+    - 每回合最多獲得10層本效果
+    - 每有1層本效果，使自身的斬擊基礎攻擊技能造成的傷害+1%(最多+10%)
+    - 每有2層本效果，使自身守備技能的拚點威力-1(最多-5)
+    - 回合結束時，下回合每有5層本效果，則使自身獲得1層迅捷(最多3層)
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: BattleKeywords.json|/dataList/540/desc
+  raw: raw-20261231
+  kr_sha: eac4772cbc3f11a28b7c34aa2f5e91e005f20719c85dc71a84edfa9fb6cda76d
+  zh: |-
+    - 自身或友方單位受到體力傷害時，使自身獲得層數等同於自身受到的傷害量的鬱積的怨念
+    - 被動追慕可無視條件以最大效果觸發
+    - 觸發傲慢共鳴時，使除自身以外屬於劍契組的友方單位獲得本國劍 - 傳授真傳
+    - 使用「肉斬」時，直到該技能結束時
+    ．自身的體力不會低於10點 (每回合最多1次)
+    ．使自身的拚點威力-(自身的呼吸法強度÷2)(無條件捨去)
+    - 使用「骨斷」時，使自身獲得4級呼吸法強度
+
+    ※ 本國劍 - 傳授真傳效果
+    - 基礎攻擊技能的最終威力+(戰場上屬於劍契組的友方單位數量÷3)(最多+2，無條件捨去)
+    - 若自身為劍契組 殺手，則使自身基礎技能的最終威力+1、造成的傷害+(120÷硬幣數)%
+    - 回合結束時，下回合使自身獲得1層迅捷並解除本效果
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: BattleKeywords.json|/dataList/541/desc
+  raw: raw-20261231
+  kr_sha: eb154994b1b0b79a34aef404f1cdce2b79751bb669b42010d1d1a7a0e9820aa2
+  zh: |-
+    - 基礎攻擊技能的最終威力+(戰場上屬於劍契組的友方單位數量÷3) (最多+2，無條件捨去)
+    - 若自身為劍契組 殺手，則使基礎技能的最終威力+1、造成的傷害+(120÷硬幣數)%
+    - 回合結束時，下回合使自身獲得1層迅捷並解除本效果
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: BattleKeywords.json|/dataList/546/desc
+  raw: raw-20261231
+  kr_sha: 86d196b38d009cd40896ac1a6508d19b09e4070cc8549be7e80d772c1724797e
+  zh: |-
+    - 最小與最大速度值+1
+    - 透過基礎技能施加的震顫與燒傷強度與回數+1
+    - 自身每帶有3級呼吸法強度，則造成的傷害+3% (最多+15%)
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: BattleKeywords_Mirror3.json|/dataList/18/name
+  raw: raw-20261231
+  kr_sha: 75794b3365e4082ef26c53c1bf0a12777ccc3b40e9f76ce9dd3c0278e3fa3cd2
+  zh: 速度值增加
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: BattleKeywords_Refraction3.json|/dataList/4/desc
+  raw: raw-20261231
+  kr_sha: 820821806ac5f77fbe09738116c84e9aa3097a8fa9879b3745d2d5b12b0e70fb
+  zh: "戰鬥開始時，以速度值為基準，使位於自身兩側的友方單位增加自身燒傷 強度的燒傷 強度\n帶有點燃 時無法獲得火種 \n回合結束時，本效果的層數減少1層"
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: BattleResultHint-a1c10p2.json|/dataList/18/content
+  raw: raw-20261231
+  kr_sha: 755ebe8b1af7f10133623f4775aab9d7d3dcdf9590c080eb3b66478ba491c8e9
+  zh: |-
+    古老之海的黑線的技能「無底深淵之口」在目標陷入混亂或糾纏不低於20層時，會對目標造成即死級的傷害。
+    此技能無論速度值如何都能拚點，因此請將罪人們的糾纏層數控制在20層以下，危險時務必以拚點擋下。
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: BattleResultHint-a1c10p2.json|/dataList/19/content
+  raw: raw-20261231
+  kr_sha: 95c386d9f5f3b8c23c6736f876e86334043e787f61718ee9368f37ef2c593503
+  zh: 控制補土的速度值是很重要的。
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: BattleResultHint-a1c10p3.json|/dataList/8/content
+  raw: raw-20261231
+  kr_sha: 87bf302905897dcadd2dfd6fa895c9eca2607de64859e3e30ffc2c2e8992b8c3
+  zh: |-
+    「卑賤之物（l'abject）」累積後，速度值會降低，受到的流血傷害也會增加。
+    請注意，累積達5層以上的罪人會成為丹紅之神[成熟]強力追加攻擊的目標。
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: BattleResultHint-a1c10p3.json|/dataList/9/content
+  raw: raw-20261231
+  kr_sha: 5df1f42703a4c468ac7555bc17d7c6a962af33c51dc60fe35de8e58af9a82928
+  zh: 請注意，速度值為1的罪人與獄卒的技能拚點時，獄卒技能的威力與傷害會大幅增加，就算贏得拚點也會受到重創。
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: BattleResultHint-a1c9p3.json|/dataList/11/content
+  raw: raw-20261231
+  kr_sha: e2988276de19678afd474fea9582c065d30e1da222d5f698cfe4924b7be35c02
+  zh: |-
+    拇指父輩受到攻擊時會使用預知眼來發動閃避技能。
+    最好讓支援單位來幫忙消耗她的「預知眼」層數。
+  reason: 檢查警告：회피＝閃避、조력자＝支援單位
+  rule: glossary/terms.yaml
+- key: BattleResultHint-a1c9p3.json|/dataList/18/content
+  raw: raw-20261231
+  kr_sha: 11b97917641039605f5b93a44c6242659e8d178cd9080d9a10220ac51dd7f8ca
+  zh: 蜚蠊帝王帶有摘除硬幣的技能，面對保有無法被破壞的硬幣的技能時非常強力。
+  reason: 檢查警告：파괴 불가 코인＝無法被破壞的硬幣
+  rule: glossary/terms.yaml
+- key: BattleSpeechBubbleDlg-a1c9p3.json|/dataList/258/dlg
+  raw: raw-20261231
+  kr_sha: 2855b04fa2f04f55e6e08dba57f43f0b055fad513f47e3b86065ba5c30b8d1b0
+  zh: 那麼早點習慣比較好吧。
+  reason: 檢查警告：貼成另一句台詞；同一句在 S950I2 已有正確譯文
+  rule: one-off
+- key: BattleUIText.json|/dataList/49/content
+  raw: raw-20261231
+  kr_sha: 6707a374874dd04e5aae6776728ca4d3de57a8e3b7e8ccdda7e6783561dfd587
+  zh: 成功率：{0}
+  reason: 檢查警告：半形標點改全形
+  rule: one-off
+- key: BuffAbilities.json|/dataList/115/desc
+  raw: raw-20261231
+  kr_sha: b4f44a4dc1798fd2af43cef56fa473ab8b2cf9ebf1df4e30f5456767da603718
+  zh: 蜘蛛巢 中指 弟子 以實瑪利：防禦等級+2、基礎技能增加的燒傷 強度額外+1級
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: BuffAbilities.json|/dataList/118/desc
+  raw: raw-20261231
+  kr_sha: f06e6b9b668c3305715f956d22bdeb45fa1ce199a21c161ac8482652f583a331
+  zh: "蜘蛛巢 小指 弟子 辛克萊：回合開始時，使自身獲得1回呼吸法 與1層暴擊時造成的傷害增加 "
+  reason: 檢查警告：狀態名稱是「暴擊時造成的傷害增加」
+  rule: glossary/terms.yaml
+- key: BuffAbilities.json|/dataList/29/desc
+  raw: raw-20261231
+  kr_sha: 59ae38264f0bbab6c714161927cc0c5e67e28df8540e8ea4d7c53c37eec4e1a1
+  zh: "回合結束時，下回合使自身獲得{1}層迅捷 、拚點威力提升 並對自身施加易損 \n若本效果的回數為1層，則回合結束時改為下回合對自身施加{0}層束縛"
+  reason: 檢查警告：漏了「回合結束時」
+  rule: one-off
+- key: Bufs-BossRaid.json|/dataList/32/desc
+  raw: raw-20261231
+  kr_sha: 3e3a4f7ed780697e80a59700f75d0ecde060bae11b50f57d3380e9d715a504ca
+  zh: |-
+    - <color=#ff0000>最大體力值</color> +80%
+    - 理智值不會降低至0點以下
+    - 對帶有<color=#ff0000>獵物</color>的目標造成的傷害 +50% (若目標裝備了守備技能，則此效果不會生效)；此外，受到該目標造成的傷害 -50%
+    - 使用「爆碎斬」時，若本單位<color=#ff0000>持有的虎標彈為3發以上</color>，則造成的傷害 +100%
+    - [第2階段限定效果]
+    ．使用技能時，<color=#ff0000>若主要目標帶有獵物</color>，則<color=#ff0000>基礎威力 +5，並且造成的傷害 +200%</color> (若目標裝備了守備技能，則此效果不會生效)；並且將該技能的所有硬幣轉變為<color=#ff0000>無法被破壞的硬幣</color>
+    ．若與帶有<color=#ff0000>獵物</color>的目標拚點失敗，則對自身施加1層<color=#ff0000>切斬</color>
+  reason: 檢查警告：파괴 불가 코인＝無法被破壞的硬幣
+  rule: glossary/terms.yaml
+- key: Bufs-BossRaid.json|/dataList/35/desc
+  raw: raw-20261231
+  kr_sha: 3e3a4f7ed780697e80a59700f75d0ecde060bae11b50f57d3380e9d715a504ca
+  zh: |-
+    - <color=#ff0000>最大體力值</color> +80%
+    - 理智值不會降低至0點以下
+    - 對帶有<color=#ff0000>獵物</color>的目標造成的傷害 +50% (若目標裝備了守備技能，則此效果不會生效)；此外，受到該目標造成的傷害 -50%
+    - 使用「爆碎斬」時，若本單位<color=#ff0000>持有的虎標彈為3發以上</color>，則造成的傷害 +100%
+    - [第2階段限定效果]
+    ．使用技能時，<color=#ff0000>若主要目標帶有獵物</color>，則<color=#ff0000>基礎威力 +5，並且造成的傷害 +200%</color> (若目標裝備了守備技能，則此效果不會生效)；並且將該技能的所有硬幣轉變為<color=#ff0000>無法被破壞的硬幣</color>
+    ．若與帶有<color=#ff0000>獵物</color>的目標拚點失敗，則對自身施加1層<color=#ff0000>切斬</color>
+  reason: 檢查警告：파괴 불가 코인＝無法被破壞的硬幣
+  rule: glossary/terms.yaml
+- key: Bufs-a1c9p1.json|/dataList/21/desc
+  raw: raw-20261231
+  kr_sha: a1553a76221a64f47f047b2bb5c75904cde31bb8c77c71b75a1aa301ade24801
+  zh: "- 使本單位儀錶盤中的一個基礎攻擊技能獲得指令之印"
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能；조작 슬롯＝儀錶盤
+  rule: glossary/terms.yaml
+- key: Bufs-a1c9p2.json|/dataList/49/desc
+  raw: raw-20261231
+  kr_sha: 23517bb6953823868fce63001d6fd800eb1040abf6772d8d3b567a8e0464008f
+  zh: |-
+    - 自身的最小與最大速度值+1
+    - 攻擊等級+2，防禦等級+2
+    - 自身透過基礎技能效果獲得的呼吸法強度額外+1
+    - 自身的理智值不會因基礎攻擊技能效果降至-15以下
+    - 最大值：1
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: Bufs-a1c9p2.json|/dataList/50/desc
+  raw: raw-20261231
+  kr_sha: fd0d5bb9aad0e001db77e3440f9423e08d061801b0f3587e469ad4a0c3d3cba0
+  zh: |-
+    - 自身的最小與最大速度值+2
+    - 攻擊等級+1，防禦等級+1
+    - 自身透過基礎技能效果獲得的呼吸法強度與回數額外+1
+    - 自身的基礎技能造成的傷害+(自身失去的體力百分比÷2)%(最多+40%)
+    - 最大值：1
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Bufs-a1c9p3.json|/dataList/5/desc
+  raw: raw-20261231
+  kr_sha: 848662df0041391432dfec37b6b2c1d801a8dd31b1bb8a6b102507f1fc84ec03
+  zh: |-
+    - 攻擊等級+5
+    - 基礎技能的拚點威力+5
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Bufs-exme.json|/dataList/19/desc
+  raw: raw-20261231
+  kr_sha: fddfa35e19c474d4e036e7d594d4ea434a8df37fa64a38fab84d90cec6599561
+  zh: |-
+    - 最小層數：1；最大層數：9
+    - 使用技能時，若本效果層數為最小或最大層數，則使本單位使用的所有硬幣轉化為<color=#ff6000><mark color=#ff000040><b><u>無法被破壞的硬幣</color></mark></b></u>
+    - <color=#ff6000><mark color=#ff000040><b><u>技能的基礎威力以及硬幣威力將隨著本效果層數產生變化</color></mark></b></u>
+    ．1~2層：基礎威力 -6，硬幣威力 +4
+    ．3~4層：基礎威力 -3，硬幣威力 +2
+    ．5層：無效果
+    ．6~7層：基礎威力 +4，硬幣威力 -2
+    ．8~9層：基礎威力 +8，硬幣威力 -3
+  reason: 檢查警告：파괴 불가 코인＝無法被破壞的硬幣
+  rule: glossary/terms.yaml
+- key: Bufs-walpu6.json|/dataList/16/name
+  raw: raw-20261231
+  kr_sha: 31fb2225e9615d03ff2d95e5e1728620eaaa76dfb7998bdf483eaef16b773628
+  zh: 魔法阿爾卡那
+  reason: 檢查警告：同名兩種寫法（2 比 2），「魔法．」的間隔點不需要
+  rule: one-off
+- key: Bufs-walpu6.json|/dataList/19/desc
+  raw: raw-20261231
+  kr_sha: 201aaeb3ad8c3bcc20f48ae01fb15acb15c298b07e9cefd0be33434429554d2e
+  zh: |-
+    - 回合開始時，自身每帶有8點理智值，則使自身獲得1層守護之劍 (最多5層)
+    - 拚點結束時，使目標增加2級沉淪 強度(每回合最多1次)
+    - 受到攻擊時，使攻擊者增加2級沉淪 強度(每回合最多1次)
+    - 自身每帶有20點理智值，則使以上效果增加的沉淪 強度額外+1級(最多+2級)
+    - 自身使用加算硬幣技能作為基礎技能
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Bufs-walpu6.json|/dataList/21/desc
+  raw: raw-20261231
+  kr_sha: 202043b26740bc0f7a3d5c8615491edfb5b85955b50b4c11a97a5c7e82c41eb3
+  zh: |-
+    - 回合開始時，自身每帶有-8點理智值，則使自身獲得1層穿刺之劍 (最多5層)
+    - 拚點結束時，使目標增加1回沉淪 (每回合最多1次)
+    - 自身基礎攻擊技能的首枚硬幣攻擊命中時，使目標增加1回沉淪 (每回合最多1次)
+    - 自身每帶有-20點理智值，則使以上效果增加的沉淪 回數額外+1回(最多+2)
+    - 自身使用減算硬幣技能作為基礎技能
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Bufs-walpu6.json|/dataList/9/desc
+  raw: raw-20261231
+  kr_sha: 345c9f8556d2fdb285e6522d8be039308e3b47e2a9bbd0fbe88f4cc6700f1bca
+  zh: |-
+    - 該人格的行動槽 +1，將該人格的一個1技能替換為3技能
+    - 透過自身技能增加的燒傷 、流血 、破裂 、沉淪 與震顫 強度額外+1級(特殊異常狀態同樣適用)
+    - 透過自身技能獲得的呼吸法 強度與充能 回數(包含特殊充能)額外+1
+    - 不會陷入恐慌或侵蝕狀態，改為下回合使自身理智值重置為0點(每場戰鬥最多1次)
+    - 攻擊容量不低於2的基礎技能造成的傷害+30%
+    - 擊殺敵方時，獲得2個擊殺目標的技能屬性所對應的罪孽碎片及獲得所有屬性的罪孽碎片各1個
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Bufs.json|/dataList/230/desc
+  raw: raw-20261231
+  kr_sha: 6095271cc91f3d8079b26d700ba4fa0307a37a41ed771666a8d0ee1fa8a63ee2
+  zh: |-
+    李箱的技能最終威力+2
+    友方單位被擊殺且回合結束時，下回合使剩餘友方單位獲得1層迅捷 與1層強壯 (每回合最多1次)
+    在本場戰鬥中，若有1名以上其他友方單位存活，則李箱不會陣亡。
+  reason: 檢查警告：漏了「回合結束時」，照同類說明的寫法
+  rule: one-off
+- key: Bufs.json|/dataList/340/name
+  raw: raw-20261231
+  kr_sha: 4fc437cbdc2b82919ccc03141af5364217692932e09e69c6b5cc2f907648f9ff
+  zh: 難以饜足
+  reason: 檢查警告：同名兩種譯法（1 比 1）
+  rule: one-off
+- key: Bufs.json|/dataList/351/desc
+  raw: raw-20261231
+  kr_sha: 99b7c02aff20c5f48fa81c826a3e948f5eec0baf40bfc7556d848026a0c000c5
+  zh: |-
+    - 最大值：6
+    - 本效果每有1層，使消耗充能 回數的攻擊技能造成的傷害+({0} × 2.5)%(最多+15%)
+    - 若受影響的單位屬於W公司職員，則改為使造成的傷害+({0} × 5)%(最多+30%)
+    - 回合結束時，解除本效果
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: Bufs.json|/dataList/498/desc
+  raw: raw-20261231
+  kr_sha: 6a3993b2ec89915afb89ba40e80e33cd0ec3ae304685794f17265416367bf6c5
+  zh: |-
+    - 最大值：3
+    - 與帶有流血或特殊流血的敵方單位拚點時，使自身拚點威力+1
+    - 使用消耗血宴的攻擊技能時，若需要的血宴層數不足，則消耗等同於缺少層數的體力值來生成缺少的血宴，之後消耗生成的血宴(該效果不會令自身陷入混亂或使自身體力值降至1以下)
+    - 回合結束時，使本效果減少1層
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: Bufs.json|/dataList/527/desc
+  raw: raw-20261231
+  kr_sha: a25f70921352b83e0cab67d00c992b313a3a159ce77b4637d6526d592d0d4b4d
+  zh: |-
+    - 最大值：2
+    - 基礎技能命中帶有燒傷的目標時，使自身恢復3點理智值 (每回合最多2次)
+    - 特定技能硬幣施加流血時，額外施加燒傷
+    - 回合結束時，使本效果層數減少1層
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Bufs.json|/dataList/541/desc
+  raw: raw-20261231
+  kr_sha: 6861a1e63701aced123449509f577c8bc3696a381b3f7e9786e57dca3d3ab4d0
+  zh: |-
+    - 最小、最大速度值 +1
+    - 透過基礎技能獲得的呼吸法強度與回數 +1
+    - 當自身的理智值高於目標單位時，每相差3點理智值將使自身對其造成的傷害 +1%
+    (最多+15%；不具有理智值的單位將視為帶有0點理智值)
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Bufs.json|/dataList/599/desc
+  raw: raw-20261231
+  kr_sha: 347edeb1f560daca465626d93f370048d4674692066ed0eb698b49c7b1b61438
+  zh: |-
+    - 最小與最大速度值+2
+    - 使用基礎攻擊技能時，使自身獲得2級呼吸法強度與1回呼吸法
+    - 使自身基礎攻擊技能暴擊時造成的傷害+10%
+    - 使自身受到來自單方面攻擊與無法被破壞的硬幣的傷害-20%
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Bufs.json|/dataList/620/desc
+  raw: raw-20261231
+  kr_sha: 108cdad102bd53cf5976b50bb6fce7a89a6dcc6966763d1c91d6c51be8341709
+  zh: |-
+    - 最大值：20
+    - 每回合最多獲得10層本效果
+    - 每有1層本效果，使自身的斬擊基礎攻擊技能造成的傷害+1%(最多+10%)
+    - 每有2層本效果，使自身守備技能的拚點威力-1(最多-5)
+    - 回合結束時，下回合每有5層本效果，則使自身獲得1層迅捷(最多3層)
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: Bufs.json|/dataList/624/desc
+  raw: raw-20261231
+  kr_sha: eac4772cbc3f11a28b7c34aa2f5e91e005f20719c85dc71a84edfa9fb6cda76d
+  zh: |-
+    - 自身或友方單位受到體力傷害時，使自身獲得層數等同於自身受到的傷害量的鬱積的怨念
+    - 被動追慕可無視條件以最大效果觸發
+    - 觸發傲慢共鳴時，使除自身以外屬於劍契組的友方單位獲得本國劍 - 傳授真傳
+    - 使用「肉斬」時，直到該技能結束時
+    ．自身的體力不會低於10點 (每回合最多1次)
+    ．使自身的拚點威力-(自身的呼吸法強度÷2)(無條件捨去)
+    - 使用「骨斷」時，使自身獲得4級呼吸法強度
+
+    ※ 本國劍 - 傳授真傳效果
+    - 基礎攻擊技能的最終威力+(戰場上屬於劍契組的友方單位數量÷3)(最多+2，無條件捨去)
+    - 若自身為劍契組 殺手，則使自身基礎技能的最終威力+1、造成的傷害+(120÷硬幣數)%
+    - 回合結束時，下回合使自身獲得1層迅捷並解除本效果
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Bufs.json|/dataList/625/desc
+  raw: raw-20261231
+  kr_sha: eb154994b1b0b79a34aef404f1cdce2b79751bb669b42010d1d1a7a0e9820aa2
+  zh: |-
+    - 基礎攻擊技能的最終威力+(戰場上屬於劍契組的友方單位數量÷3) (最多+2，無條件捨去)
+    - 若自身為劍契組 殺手，則使基礎技能的最終威力+1、造成的傷害+(120÷硬幣數)%
+    - 回合結束時，下回合使自身獲得1層迅捷並解除本效果
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Bufs.json|/dataList/630/desc
+  raw: raw-20261231
+  kr_sha: 86d196b38d009cd40896ac1a6508d19b09e4070cc8549be7e80d772c1724797e
+  zh: |-
+    - 最小與最大速度值+1
+    - 透過基礎技能施加的震顫與燒傷強度與回數+1
+    - 自身每帶有3級呼吸法強度，則造成的傷害+3% (最多+15%)
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Bufs_Mirror3.json|/dataList/18/name
+  raw: raw-20261231
+  kr_sha: 75794b3365e4082ef26c53c1bf0a12777ccc3b40e9f76ce9dd3c0278e3fa3cd2
+  zh: 速度值增加
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Bufs_Refraction3.json|/dataList/4/desc
+  raw: raw-20261231
+  kr_sha: 820821806ac5f77fbe09738116c84e9aa3097a8fa9879b3745d2d5b12b0e70fb
+  zh: "戰鬥開始時，以速度值為基準，使位於自身兩側的友方單位增加自身燒傷 強度的燒傷 強度\n帶有點燃 時無法獲得火種 \n回合結束時，本效果的層數減少1層"
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: ChoiceEventEffect.json|/dataList/29/content
+  raw: raw-20261231
+  kr_sha: 19ee138e5daecdfa49eb031b0e71c9fc651e7ddc1112e66393fccdd372fe3d34
+  zh: <color=#ebcaa2>本場戰鬥中，</color><color=#f8c200>速度值+1</color>
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: ChoiceEventEffect.json|/dataList/34/content
+  raw: raw-20261231
+  kr_sha: 90f5b56d8d8422940a0d7e33d007cfccaa588664c22a7183eead186cdec79a08
+  zh: <color=#ebcaa2>戰鬥開始時，</color><color=#e30000>速度值-2</color>
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: ChoiceEventEffect.json|/dataList/35/content
+  raw: raw-20261231
+  kr_sha: 47360a022f646a7125888ee258a1929dbb9fa4d2b9430109f374106264fd7eea
+  zh: <color=#ebcaa2>本場戰鬥中，</color><color=#f8c200>速度值+2</color>
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: DungeonStartBuffs_MD6.json|/dataList/30/description
+  raw: raw-20261231
+  kr_sha: 266b36b7dce0ec8eda32f6147b9c4333ad905b232aa50f042645d10b94479d31
+  zh: <color=#5bffde>最大速度值</color> +{0}
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: DungeonStartBuffs_MD6.json|/dataList/32/description
+  raw: raw-20261231
+  kr_sha: 279ba268f281da4b2aeacce3b51a5401b8e25606fe712e70553fda73ed96df25
+  zh: <color=#5bffde>最大速度值</color> <color=#f8c200>+{0}</color>
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: DungeonStartBuffs_MD7.json|/dataList/30/description
+  raw: raw-20261231
+  kr_sha: 3c4e1599342f61841f141b374eb14ac93b6bce81d72fe356501b4b781a6869a4
+  zh: <color=#627eff>最大速度值</color> +{0}
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: DungeonStartBuffs_MD7.json|/dataList/32/description
+  raw: raw-20261231
+  kr_sha: fba526e8f4994aa2a22a4f9d90d1ffe2fc941b0262c78d5ad9c31dac7f3933f0
+  zh: <color=#627eff>最大速度值</color> <color=#f8c200>+{0}</color>
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: EGOgift_MirrorDungeon-EventTheme_2.json|/dataList/12/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: 4775dd08e50999800901441f49258bf7e4e9e291a61679c2b3ae1a0254323ae4
+  zh: 根據指定自身的敵方單位的攻擊技能數相應使造成的傷害增加，造成固定傷害
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: EGOgift_MirrorDungeon-EventTheme_2.json|/dataList/13/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: 4775dd08e50999800901441f49258bf7e4e9e291a61679c2b3ae1a0254323ae4
+  zh: 根據指定自身的敵方單位的攻擊技能數相應使造成的傷害增加，造成固定傷害
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: EGOgift_MirrorDungeon-EventTheme_2.json|/dataList/14/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: 4775dd08e50999800901441f49258bf7e4e9e291a61679c2b3ae1a0254323ae4
+  zh: 根據指定自身的敵方單位的攻擊技能數相應使造成的傷害增加，造成固定傷害
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: EGOgift_MirrorDungeon-EventTheme_2.json|/dataList/42/desc
+  raw: raw-20261231
+  kr_sha: 183de08d5c4af445a2a02325a6b7420ed7d77553ab9385b8232745a17d3d9eee
+  zh: |-
+    屬於邊獄公司的友方單位的2技能的<noparse>攻擊等級+</noparse>2、造成的傷害+20%；3技能的<noparse>攻擊等級+</noparse>3、造成的傷害+40%
+
+    回合開始時，每有1名屬於邊獄公司的友方單位陣亡或待命，隨機使1名友方單位獲得2層 [AttackUp]
+
+    戰鬥中友方單位陣亡或撤退時，下回合開始時隨機使全體友方單位獲得共計3層 [AttackUp] (平均分配，每回合最多2次)
+    - 若陣亡或撤退的友方單位數不低於3名，則改為下回合開始時隨機使全體友方單位獲得共計6層 [AttackUp]
+    - 若陣亡或撤退的屬於邊獄公司的友方單位數不低於3名，則改為下回合開始時隨機使全體友方單位獲得共計8層 [AttackUp]
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: EGOgift_MirrorDungeon-EventTheme_2.json|/dataList/54/simpleDesc/2/simpleDesc
+  raw: raw-20261231
+  kr_sha: e3762230051fb653c76788c784dc9d93fc48842237ad6833619114d1947d4074
+  zh: 最小與最大速度值提升
+  reason: 檢查警告：狀態改名「速度值增加」後這裡會被誤連，改用「提升」
+  rule: one-off
+- key: EGOgift_MirrorDungeon-mowe.json|/dataList/4/desc
+  raw: raw-20261231
+  kr_sha: 83f5e8e4a2cd74277928aeef395f5c318bcc53b8d569b1e9276090ca1cddcab1
+  zh: |-
+    帶有 [Charge] 回數或特殊充能的友方單位每次拚點時，使其<noparse>攻擊等級+</noparse>1。(最多6級，攻擊後重置)
+
+    回合結束時，使 [Charge] 回數與特殊充能(固定強度)之和不低於10點的友方單位在下回合獲得1層 [Agility]。若 [Charge] 回數與特殊充能(固定強度)之和不低於18點，則額外獲得3層 [AttackUp]。
+
+    ※ 擁有強度與回數的特殊充能以其回數計算
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: EGOgift_MirrorDungeon.json|/dataList/203/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: e1ba0774391950565bb5d9d250fff7681b429c6ea769c09767f4906755f590db
+  zh: 符合條件時，使增加 [Combustion] 強度、[Combustion] 回數或施加特殊燒傷的攻擊技能造成的傷害+50%
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: EGOgift_MirrorDungeon.json|/dataList/296/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: b8cc1c0673298b27d8d8dea41554e5321e7327873edcdcf10220a78d48412f74
+  zh: 突刺攻擊技能威力增加
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: EGOgift_MirrorDungeon.json|/dataList/340/desc
+  raw: raw-20261231
+  kr_sha: 0d8738ce17738b6a0b63e1f270160129c8abb357b81b4402fd6c7e95d5bd598b
+  zh: |-
+    [第3順位友方單位專屬]
+
+    斬擊技能的攻擊等級 +(該友方單位擁有的斬擊基礎攻擊技能數)(同技能不重複計數，最多+3)。
+
+    攻擊斬擊抗性為脆弱(抗性高於1.0，陷入混亂的單位不計入)的敵方單位時，造成的斬擊傷害 +(5+目標的斬擊抗性×10)%(最多+25%)。
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: EGOgift_MirrorDungeon.json|/dataList/348/desc
+  raw: raw-20261231
+  kr_sha: dd56143aee88558ec13755f240c237734c4aff194c9632cf6bfb628fa93d2379
+  zh: |-
+    [第3順位友方單位專屬]
+
+    突刺技能的攻擊等級 +(該友方單位擁有的突刺基礎攻擊技能數)(同技能不重複計數，最多+3)。
+
+    帶有的 [Agility] 層數不低於3層時，攻擊敵方單位時造成的突刺傷害 +(10+自身的 [Agility] 層數×3)%(最多25%)。
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: EGOgift_MirrorDungeon.json|/dataList/348/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: c58e11a61bb3eb49d40c217f8bcb48c19195ef5fe7bcb00d6d559dd2ee8aa033
+  zh: 突刺技能的攻擊等級 +(該友方單位擁有的突刺基礎攻擊技能數)(同技能不重複計數，最多+3)。
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: EGOgift_MirrorDungeon.json|/dataList/355/desc
+  raw: raw-20261231
+  kr_sha: 06a1f60043047f52ab01b763253a8a4892bfd3c0758dc3f899ad3238d51a1c90
+  zh: |-
+    突刺基礎攻擊技能的拚點威力+2。戰鬥開始時，本回合除自身以外每有1名友方單位使用了突刺基礎攻擊技能，使自身獲得1層 [AttackUp] 。(最多3層)
+
+    回合開始時，使擁有的基礎攻擊技能全部為突刺技能的友方單位獲得2層 [PenetrateDamageUp] 。(不包括強化技能或需要特殊條件的技能)
+
+    閃避技能的威力+2。 單個回合內，友方單位每閃避成功2次，下回合使該友方單位獲得1層 [AttackDmgUp]  (最多3層)
+
+    回合開始時，使屬於Cinq協會的友方單位獲得1層 [PenetrateResultUp] 與2層 [PenetrateDamageUp] ，屬於Cinq協會的友方單位使用基礎技能攻擊命中帶有其施加的決鬥宣告，點穴或集中攻擊的敵方單位時，在下回合使該友方單位獲得2層 [PenetrateDamageUp] 與1層 [Agility] (每回合每名友方單位最多1次)。
+  reason: 檢查警告：漏了「基礎技能」，範圍寫成所有技能
+  rule: glossary/terms.yaml
+- key: EGOgift_MirrorDungeon.json|/dataList/356/desc
+  raw: raw-20261231
+  kr_sha: 77030cbbcc29b495c73514092efbefff5a37e9f8a13a7f6b58880511eff70bcc
+  zh: |-
+    [第3順位友方單位專屬]
+
+    打擊技能的攻擊等級 +(該友方單位擁有的打擊基礎攻擊技能數)(同技能不重複計數，最多+3)。
+
+    使用技能攻擊敵方單位時，若 [Discard] 了其他技能，則使造成的打擊傷害 +(10+被丟棄技能的級別×5)%(以最高級別計算，最多+25%)。
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: EGOgift_MirrorDungeon_2.json|/dataList/12/desc
+  raw: raw-20261231
+  kr_sha: 6f75f2fdf36c92494193fd4641b56c8d6ca6bc7785eca68e47bb811309886045
+  zh: 回合結束時，若理智值為-45點的敵方單位不低於3名，則下回合使全體友方單位獲得2層 [AttackUp]
+  reason: 檢查警告：半形標點改全形
+  rule: one-off
+- key: EGOgift_StoryDungeon-a1c5p3.json|/dataList/9/desc
+  raw: raw-20261231
+  kr_sha: 9fecfba58e584ad59bbf184809358b493a4848fdb85b7295d756f7dca792bd22
+  zh: |-
+    以實瑪利技能的最終威力+2
+    友方單位陣亡且回合結束時，下回合使剩餘友方單位獲得1層迅捷 與1層強壯 (每回合最多1次)
+  reason: 檢查警告：漏了「回合結束時」，照同類說明的寫法
+  rule: one-off
+- key: EGOgift_StoryDungeon.json|/dataList/3/desc
+  raw: raw-20261231
+  kr_sha: ed779dfad5c3e86ec29a0a82d249ce457093d548c04b0832c828e694b1c2e068
+  zh: 全體友方單位的<noparse>攻擊等級+</noparse>5、防禦等級+5
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: EGOgift_StoryDungeon.json|/dataList/3/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: dafa4e95d87cc24b39f9d83939309ee5bc50508cb86ce209a100311d8f0e28c9
+  zh: <noparse>攻擊等級+</noparse>5、防禦等級+5
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: EGOgift_StoryDungeon.json|/dataList/52/desc
+  raw: raw-20261231
+  kr_sha: 4e854e47f8701624250236152a57efe3be12db4f8a99fa3ac4786bbef6b53a91
+  zh: |-
+    李箱的技能最終威力+2
+    友方單位陣亡且回合結束時，下回合使剩餘友方單位獲得1層迅捷 與1層強壯 。(每回合最多1次)
+
+    <i>「回首過去的行跡……我們都曾失去了很多東西。」</i>
+  reason: 檢查警告：漏了「回合結束時」，照同類說明的寫法
+  rule: one-off
+- key: EGOgift_StoryDungeon.json|/dataList/52/simpleDesc/1/simpleDesc
+  raw: raw-20261231
+  kr_sha: bddfc445e97b724a5ff83adb8aaef874027d5b2cac4d2b9cb6ee4fa85a5cdccf
+  zh: 友方單位陣亡且回合結束時，下回合使剩餘友方單位獲得1層迅捷 與1層強壯 。(每回合最多1次)
+  reason: 檢查警告：漏了「回合結束時」，照同類說明的寫法
+  rule: one-off
+- key: EGOgift_a1c8p2.json|/dataList/15/desc
+  raw: raw-20261231
+  kr_sha: 81789fda83de9755ed16ab3ba3b3e670812a40f140cf53ec5bde5f7f1217908c
+  zh: |-
+    [第1、第8順位友方單位專屬]
+    攻擊結束後，若目標陣亡則使自身獲得2級 [Breath] 強度與2回 [Breath]。
+    本場戰鬥期間，每有1名敵方單位在自身攻擊結束後陣亡則使自身<noparse>攻擊等級+</noparse>1(最多+3)。
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: EGOgift_a1c8p2.json|/dataList/15/simpleDesc/1/simpleDesc
+  raw: raw-20261231
+  kr_sha: 6e82ce17e88d469fecc5ec30d4d1c3e3728e2c0fafa11edbcfd0450b965263ce
+  zh: 每有1名敵方單位陣亡則<noparse>攻擊等級+</noparse>1
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: EGOgift_cultivation-BokGak.json|/dataList/5/simpleDesc/1/simpleDesc
+  raw: raw-20261231
+  kr_sha: 4c129724d3c2325c9fef098e099b8e0893bde53ecb86bdc3b3e5c015f5e214b0
+  zh: 對抗性為「致命」的敵方單位<noparse>造成的傷害增加</noparse>
+  reason: 檢查警告：警告以外順便發現：抗性「취약」是「致命」，「易損」是另一個狀態
+  rule: one-off
+- key: EGOgift_walpu10.json|/dataList/4/name
+  raw: raw-20261231
+  kr_sha: 500805c1640d7b279d4698b301bd2dc289bf33652fe69aa6459142e9afb907d9
+  zh: 悲慟之劍
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: EGOgift_walpu10.json|/dataList/6/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: 8913c1a68397994037adcb51d3a638405f10eca6662e504b7c4d186d7657dfeb
+  zh: "進行拚點時施加震顫 \n滿足條件時觸發震顫引爆 ，技能暴擊時造成的傷害提升"
+  reason: 檢查警告：會被遊戲讀成狀態名稱，改成一般寫法
+  rule: one-off
+- key: EGOgift_walpu4.json|/dataList/6/simpleDesc/0/simpleDesc
+  raw: raw-20261231
+  kr_sha: 0cf661e2a27a3508fee60d2160c6eccc6c96290d433a2ae8204139e503132521
+  zh: 基礎攻擊技能使自身失去理智值時，使失去量減少1點
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: Enemies-walpu6.json|/dataList/2/name
+  raw: raw-20261231
+  kr_sha: d8c65cdbab2134b0bbe9c397fa30d9c09bf1915008e6725c0f613a2aff3fabe0
+  zh: 被遺忘的騎士之劍
+  reason: 檢查警告：同一把劍的名稱；狀態名是「被遺忘的騎士之劍」
+  rule: one-off
+- key: FAQ.json|/dataList/35/content
+  raw: raw-20261231
+  kr_sha: b0f3061132ed4422f0ee9a3bcdc3f14f5247997999b06c6fc82bb50fbe6fde94
+  zh: |-
+    由於無法確保該進程中是否存在欺詐行為，我們無法就與遊戲帳號相關的外部帳號進行綁定的問題提供幫助。該情況下請聯繫相應平臺的客服尋求幫助。
+
+    Google客服：<color=#F8C200><u><link="https://support.google.com/accounts/#topic=3382296">https://support.google.com/accounts/#topic=3382296</link></u></color>
+    蘋果客服：<color=#F8C200><u><link="https://support.apple.com/ko-kr">https://support.apple.com/ko-kr</link></u></color>
+    Steam客服：<color=#F8C200><u><link="https://help.steampowered.com/ko/wizard/HelpWithPurchase.Vender+cromos+raacutepidamente+con+Steam+In">https://help.steampowered.com/ko/wizard/HelpWithPurchase.Vender+cromos+raacutepidamente+con+Steam+In</link></u></color>
+  reason: 檢查警告：半形標點改全形
+  rule: one-off
+- key: FAQ.json|/dataList/7/content
+  raw: raw-20261231
+  kr_sha: fb84167a35f9553146de53a4280ec97cdbf914a9d5b25c4e7c00434fb2f7c182
+  zh: |-
+    各類組合包、週期性商品、包含獎勵的商品，以及其他購買後立即生效的商品可能會難以退款。
+    此外，只要您未曾使用這些商品內所包含的物品，便可在購買後14天內申請退款。
+  reason: 檢查警告：패키지＝組合包
+  rule: glossary/terms.yaml
+- key: HellsChicken.json|/dataList/0/content
+  raw: raw-20261231
+  kr_sha: e9adc2ff75860e21e507ad5188a040e6769cd763b13649901402872040e20206
+  zh: 活動期間，編隊內存在下列人格與E.G.O時<color=#f8c200>[小鳳玩偶]獲取量提升</color>。
+  reason: 檢查警告：半形標點改全形
+  rule: one-off
+- key: HellsChickenDungeonNode.json|/dataList/1/desc
+  raw: raw-20261231
+  kr_sha: 1aad6420c1d9501f756611168447534cae28e61209822ee38d23cc49c313cebd
+  zh: |-
+    在忽明忽暗的心像之中，
+    我們看到了近乎凍結的蒼藍晚巷。
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: IAPProduct.json|/dataList/72/desc
+  raw: raw-20261231
+  kr_sha: 52bb07db194b5e9f63c1a37fc5cfe41306b3d8ce306c64049e2a584a9c10d5ac
+  zh: |-
+    「新人格特定提取 R公司 第四集團軍 馴鹿隊 鴻璐」發布紀念組合包，內含以下物品。
+
+    ．跳躍成長模組 - 人格同步×1
+    ．人格訓練券IV × 50
+    ．人格訓練券III × 20
+  reason: 檢查警告：和其他商品的「新人格特定提取」統一
+  rule: glossary/terms.yaml
+- key: IntroductionPreset.json|/dataList/492/content
+  raw: raw-20261231
+  kr_sha: fa77190c72d581a66abcd9082a84969e9f1b6244ac0d7ba0d75b0bea42f9cacc
+  zh: 我無法獲得自由。若不斬斷{0}的話……
+  reason: 檢查警告：半形「...」改「……」
+  rule: one-off
+- key: LoginUIText.json|/dataList/44/content
+  raw: raw-20261231
+  kr_sha: db9cf95e053f186db8a29b0545179e00e485ba705be326bc7c6715cdb97e9a6b
+  zh: 本劇情包含主線第{0}章以後的內容。請問是否繼續？
+  reason: 檢查警告：漏了「章」
+  rule: one-off
+- key: MainUIText.json|/dataList/267/content
+  raw: raw-20261231
+  kr_sha: 578414b3987cf324fe50babf00b00e366f2c6f349b89e92b0eacddc33b12600d
+  zh: 最小速度值提升
+  reason: 檢查警告：漏了「速度值」，看不出是什麼提升
+  rule: one-off
+- key: MainUIText.json|/dataList/268/content
+  raw: raw-20261231
+  kr_sha: e4d5afa010cdf34cf6652d6b58638dcce85eb2f512557dd4ad9f9ff40945d9ae
+  zh: 最大速度值提升
+  reason: 檢查警告：漏了「速度值」，看不出是什麼提升
+  rule: one-off
+- key: MainUIText.json|/dataList/269/content
+  raw: raw-20261231
+  kr_sha: 6585767cede433cc50e053606957dc551371c0bbb61a9449d8ad962fe394d120
+  zh: 最小、最大速度值提升
+  reason: 檢查警告：漏了「速度值」，看不出是什麼提升
+  rule: one-off
+- key: MainUIText.json|/dataList/404/content
+  raw: raw-20261231
+  kr_sha: db9cf95e053f186db8a29b0545179e00e485ba705be326bc7c6715cdb97e9a6b
+  zh: 本劇情包含主線第{0}章以後的內容。請問是否繼續？
+  reason: 檢查警告：漏了「章」
+  rule: one-off
+- key: PanicInfo-a1c10p1.json|/dataList/0/lowMoraleDescription
+  raw: raw-20261231
+  kr_sha: 1ce166da91e53e00848d100494f492da6967148dfc861243a11897470487d902
+  zh: 防禦等級-3、<noparse>攻擊等級+</noparse>1
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: PanicInfo-a1c10p1.json|/dataList/0/panicDescription
+  raw: raw-20261231
+  kr_sha: 8a66020f86bc4609786b871e2dcd234cfffa99a256fd0050b14460d6479ae8e4
+  zh: 防禦等級-5、<noparse>攻擊等級+</noparse>2
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: PanicInfo-a1c10p1.json|/dataList/2/lowMoraleDescription
+  raw: raw-20261231
+  kr_sha: 747f89dde448671e40d1341f1146962fdaf836df64a5d321adafacb7e304fb97
+  zh: 自身每帶有1層 [SapsareeHungry]，使<noparse>攻擊等級+</noparse>1、受到的傷害+3%
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: PanicInfo-a1c10p1.json|/dataList/2/panicDescription
+  raw: raw-20261231
+  kr_sha: 4ed5c186ae4909e2243aa9ac766e32ce6d862d98b3aaf1ca3a728ef0d6f76b13
+  zh: 自身每帶有1層 [SapsareeHungry]，使<noparse>攻擊等級+</noparse>2、受到的傷害+5%
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: PanicInfo-a1c10p1.json|/dataList/3/lowMoraleDescription
+  raw: raw-20261231
+  kr_sha: d3cb858080c222647c1ba1d48867bd4c56cd4a31541c071cd5dfffbd74989846
+  zh: |-
+    自身每失去20%體力，使<noparse>攻擊等級+</noparse>1(最多+2)
+    對自身施加1層 [Vulnerable]
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: PanicInfo-a1c10p1.json|/dataList/3/panicDescription
+  raw: raw-20261231
+  kr_sha: d3cb858080c222647c1ba1d48867bd4c56cd4a31541c071cd5dfffbd74989846
+  zh: |-
+    自身每失去20%體力，使<noparse>攻擊等級+</noparse>1(最多+2)
+    對自身施加1層 [Vulnerable]
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: PanicInfo-a1c10p1.json|/dataList/5/lowMoraleDescription
+  raw: raw-20261231
+  kr_sha: 804bff78db73a665354bf418fc07635d0a775d4a4c8edb42d71dc04f84620708
+  zh: |-
+    防禦等級-3、<noparse>攻擊等級+</noparse>3
+    與帶有5層 [BloodyMucus] 的目標進行拚點時，拚點威力+2
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: PanicInfo-a1c10p1.json|/dataList/5/panicDescription
+  raw: raw-20261231
+  kr_sha: d1fc7adb7ffaec069a12ac2c2a31d92bb019467a897f0bf2694ddd68c35db213
+  zh: |-
+    防禦等級-5、<noparse>攻擊等級+</noparse>3
+    造成的傷害+10%
+    與帶有不低於3層 [BloodyMucus] 的目標進行拚點時，拚點威力+3
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: PanicInfo-a1c10p3.json|/dataList/0/lowMoraleDescription
+  raw: raw-20261231
+  kr_sha: cedb2baad09984292926f3d5b7f3a782b603038a1704d9a08fb224e49f7d2141
+  zh: <noparse>攻擊等級+</noparse>3、防禦等級+3
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: PanicInfo-a1c10p3.json|/dataList/0/panicDescription
+  raw: raw-20261231
+  kr_sha: dafa4e95d87cc24b39f9d83939309ee5bc50508cb86ce209a100311d8f0e28c9
+  zh: <noparse>攻擊等級+</noparse>5、防禦等級+5
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: PanicInfo-a1c10p3.json|/dataList/4/lowMoraleDescription
+  raw: raw-20261231
+  kr_sha: 2758a9040dfbc385c8895ed0a1d583b3cf4f0d3eda99247b115eb9ebea9f4f42
+  zh: 防禦等級-2、<noparse>攻擊等級+</noparse>2
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: PanicInfo-a1c10p3.json|/dataList/4/panicDescription
+  raw: raw-20261231
+  kr_sha: 91ca04d3bc156f31fc9c70b547365952444588cd69b56c372e53e0f96aa5d494
+  zh: 防禦等級-5、<noparse>攻擊等級+</noparse>3
+  reason: 檢查警告：KR 방어 레벨 -5，現譯正負號寫反；「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: one-off
+- key: PanicInfo.json|/dataList/19/lowMoraleDescription
+  raw: raw-20261231
+  kr_sha: 5701adb80638de694853200ce83db0ea8ad1517bd7f928175d124a22add7d939
+  zh: 自身的拚點威力-1、防禦等級-2
+  reason: 檢查警告：會被遊戲讀成狀態名稱，改成一般寫法
+  rule: one-off
+- key: PanicInfo.json|/dataList/19/panicDescription
+  raw: raw-20261231
+  kr_sha: f41ee8aea23b55eb350343c8f4196c11198055dd9c2e579015e9ebebf9291f72
+  zh: 自身的拚點威力-2、防禦等級-3
+  reason: 檢查警告：會被遊戲讀成狀態名稱，改成一般寫法
+  rule: one-off
+- key: Passive_Ego.json|/dataList/123/desc
+  raw: raw-20261231
+  kr_sha: c3cfe9668c5372a3f9f1497acd88ef26a7c5fcdb50a349a314fdef06b20f7e39
+  zh: |-
+    自身高於1.5的物理抗性調整為1.5 (混亂狀態除外)
+    若自身處於混亂狀態，則使自身受到的傷害-30% (包括強制混亂)
+
+    若自身的 [DespairKnightEGOMind] 為999，則使用「淚鋒之劍」E.G.O技能(覺醒、侵蝕)時不消耗罪孽碎片
+
+    使自身獲得等同於包括自身在內的友方單位所受傷害的 [DespairKnightEGOMind] (包括護盾受到的傷害)
+    友方單位陣亡時，使自身獲得1層 [DespairKnightEGOSword] (每回合最多1次)
+    帶有 [DespairKnightEGOProtect] 的友方單位陣亡時，使自身獲得1層 [DespairKnightEGOSword] (每回合最多1次)
+
+    每有2名處於陣亡狀態的友方單位，使自身<noparse>攻擊等級+</noparse>1、防禦等級-1 (最多5)
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: Passives-BossRaid.json|/dataList/11/desc
+  raw: raw-20261231
+  kr_sha: e52f703f1ad6f8ecd54cfcce205bf4b841b1ba0063c45b5786f94222aba268e1
+  zh: |-
+    關卡開始時，獲得5層 [ChoiSwordsmanship]
+
+    <color=#ff6000><mark color=#ff000040><b><u>每經過3回合，改變自身的本國架勢</color></mark></b></u>
+
+    回合結束時，若自身帶有護盾，則下回合使自身獲得5級 [Breath] 強度以及2回 [Breath]
+
+    當下列條件遭到觸發時，林慶業將改變自身行動模式，並使用技能「本國弓術 - 有的放矢」
+    - 自身連續2個回合所有技能拚點均失敗時 (無視單方面攻擊)
+    - 自身陷入混亂狀態的下回合
+    - 自身陷入士氣低落或恐慌時
+  reason: 檢查警告：KR 這裡沒有 [살]，被動說明裡的 [肉] 會顯示成 Unknown
+  rule: one-off
+- key: Passives-BossRaid.json|/dataList/46/desc
+  raw: raw-20261231
+  kr_sha: 5bf01e438e74b9787ae6147d23f5627ba05561207f294d4956b5ce91e97fc7f8
+  zh: |-
+    首次登場於關卡時，速度值的最小值與最大值增加15，並額外<color=#ff6000><mark color=#ff000040><b><u>裝備「<noparse>調息</noparse>」</color></mark></b></u>
+
+    若醉掌之夜客裝備了獲得<color=#ff6000><mark color=#ff000040><b><u>護盾</color></mark></b></u>的技能，或醉掌之夜客帶有<color=#ff6000><mark color=#ff000040><b><u>護盾</color></mark></b></u>，則<color=#ff6000><mark color=#ff000040><b><u>裝備「破解」</color></mark></b></u>
+
+    醉掌之夜客<color=#ff6000><mark color=#ff000040><b><u>裝備「真 - 真鎮終斬」時</color></mark></b></u>，速度值固定為1，並<color=#ff6000><mark color=#ff000040><b><u>裝備「醉睡浪浪」</color></mark></b></u>
+  reason: 檢查警告：招式名會被遊戲當成同名狀態的連結（依 docs/research/2026-11-15-game-text-logic/03-keywords.md 的比對規則），用 <noparse> 包住
+  rule: guides/shared/skill-text.md
+- key: Passives.json|/dataList/100/desc
+  raw: raw-20261231
+  kr_sha: d422ac7149c6457f49cfc54607117e2dfb863b44d11984d0c147ca60de18c472
+  zh: 若自身的理智值不低於30點，則令自身透過攻擊技能的技能效果或硬幣效果施加的燒傷 回數額外+1回
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: Passives.json|/dataList/101/desc
+  raw: raw-20261231
+  kr_sha: 2081df0481f1b795202902ab7e693e9b3fd4a77fb8e8db1501c244589b283ecd
+  zh: 令理智值最高的1名友方單位透過攻擊技能的技能效果或硬幣效果施加的燒傷 回數額外+1回
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: Passives.json|/dataList/324/desc
+  raw: raw-20261231
+  kr_sha: 5da9a712369d7078ea824c3ccd5b048cfd77918a37128a55299f4cf6e4f1afef
+  zh: |-
+    回合結束時，自身每帶有3級 [Breath] 強度，下回合使自身獲得1層 [Agility] (最多2層)
+    基礎技能命中時，下回合對目標施加 [ConcentratedAttackMeursault]。(每個技能最多1次)
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/325/desc
+  raw: raw-20261231
+  kr_sha: 7b3a5127780921afce5ad668293d7bf46ada5146b028beafd6210244f938e450
+  zh: |-
+    回合結束時，自身每帶有3級 [Breath] 強度，下回合使自身獲得1層 [Agility] (最多2層)
+    基礎技能命中時，下回合對目標施加 [ConcentratedAttackMeursault]。(每個技能最多1次)
+    <style="highlight">若自身攻擊帶有 [ConcentratedAttackMeursault] 的行動槽並擊殺其擁有者或破壞部位，則使自身恢復7點理智值</style>
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/407/summary
+  raw: raw-20261231
+  kr_sha: 469e07ee3fd818f5b2902adcc47124d421fccb6c50d5c88cf17205634474fbc7
+  zh: 自身解除待命或重返戰鬥之回合的戰鬥開始時，作為技能順序中最優先的技能，對隨機目標使用「赤擊 - <noparse>始</noparse>」
+  reason: 檢查警告：招式名會被遊戲當成同名狀態的連結（依 docs/research/2026-11-15-game-text-logic/03-keywords.md 的比對規則），用 <noparse> 包住
+  rule: guides/shared/skill-text.md
+- key: Passives.json|/dataList/445/desc
+  raw: raw-20261231
+  kr_sha: 356d085466b4d64afb9f8b46626b06322b17f616852c46ca547fe23174ecdfe0
+  zh: |-
+    自身命中敵方單位時，對該敵方單位施加1層 [GazeRyoshu] (每回合每名敵方單位最多1次)
+    - 若自身帶有 [GazePersonality]，則額外施加1層 [GazeRyoshu]
+
+    自身受到敵方單位攻擊時，對攻擊者施加1層 [GazeRyoshu] (每個技能最多1次，每回合最多3次)
+    - 若自身帶有 [ContemptPersonality]，則自身受到攻擊者最後一枚硬幣攻擊時，對攻擊者造成(該硬幣造成傷害量10%)點怠惰傷害(每個技能最多10點，每回合最多30點)
+
+    自身以基礎攻擊技能消耗敵方單位的 [GazeRyoshu] 或 [ContemptRyoshu] 時，
+    下回合使自身獲得((消耗敵方單位的 [GazeRyoshu] 層數/2)+(消耗敵方單位的 [ContemptRyoshu] 層數×3))層 [GazePersonality] (每回合最多6層，無條件捨去)
+  reason: 檢查警告：漏了「基礎攻擊技能」，現譯連其他技能都算
+  rule: one-off
+- key: Passives.json|/dataList/446/desc
+  raw: raw-20261231
+  kr_sha: 3dfa1747b62a46b494c2b8afac1ca39bcfa7b5d5d7899fd84fc280f20f282d3b
+  zh: |-
+    自身命中敵方單位時，對該敵方單位施加<style="highlight">2</style>層 [GazeRyoshu] (每回合每名敵方單位最多1次)
+    - 若自身帶有 [GazePersonality]，則額外施加1層 [GazeRyoshu]
+
+    自身受到敵方單位攻擊時，對攻擊者施加1層 [GazeRyoshu] (每個技能最多1次，每回合最多3次)
+    - 若自身帶有 [ContemptPersonality]，則自身受到攻擊者最後一枚硬幣攻擊時，對攻擊者造成(該硬幣造成傷害量<style="highlight">20</style>%)點怠惰傷害(每個技能最多<style="highlight">20</style>點，每回合最多<style="highlight">60</style>點)
+
+    自身以基礎攻擊技能消耗敵方單位的 [GazeRyoshu] 或 [ContemptRyoshu] 時，
+    下回合使自身獲得((消耗敵方單位的 [GazeRyoshu] 層數/2)+(消耗敵方單位的 [ContemptRyoshu] 層數×3))層 [GazePersonality] (每回合最多6層，無條件捨去)
+  reason: 檢查警告：漏了「基礎攻擊技能」，現譯連其他技能都算
+  rule: one-off
+- key: Passives.json|/dataList/450/desc
+  raw: raw-20261231
+  kr_sha: 880195059070fe47cde9a11d9dfdb448a36758c071d9283d32c9968f4e7177cd
+  zh: |-
+    當自身帶有4層 [ArrowShiFau] 且自身透過基礎攻擊技能獲得 [Breath] 強度時，使自身額外獲得1回 [Breath] (每場戰鬥最多2次，每次自身 [ArrowShiFau] 層數減少至3層時，重置本計數)
+    若自身在使用「閃弓」時，帶有不低於2層的 [AimForTheGoal]，則下回合使自身獲得1層 [SlashDamageUp]
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/451/desc
+  raw: raw-20261231
+  kr_sha: 0290373ff5c3f27b9caeed4d8fc895b2892cfe6e1a584def30c04efdffa322c1
+  zh: |-
+    當自身帶有4層 [ArrowShiFau] 且自身透過基礎攻擊技能獲得 [Breath] 強度時，使自身額外獲得1回 [Breath] (每場戰鬥最多<style="highlight">3</style>次，每次自身 [ArrowShiFau] 層數減少至3層時，重置本計數)
+    若自身在使用「閃弓」時，帶有不低於2層的 [AimForTheGoal]，則下回合使自身獲得<style="highlight">2</style>層 [SlashDamageUp]
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/452/desc
+  raw: raw-20261231
+  kr_sha: e2e64bb9e239649ebc6a07f3da59022c99d999008a51e68cf5a00426b8d56d8c
+  zh: |-
+    若自身處於 [SnipingArrowMode] 狀態，則戰鬥開始時，使儀錶盤上自身裝備位於最左側的基礎攻擊技能變更為「閃弓」，並於戰鬥開始時使用。
+    - 若觸發該效果時，自身帶有的 [AimForTheGoal] 層數為最大值，且儀錶盤上與預備行動槽上未擁有3技能，
+    則使自身位於儀錶盤最左側的守備技能於使用時變更為3技能來發動「閃弓」
+
+    根據變更的基礎攻擊技能，相應獲得以下效果 (罪孽屬性保留技能變更前的屬性)
+    - 1技能： 基礎威力+1、造成的傷害+11%
+    - 2技能： 基礎威力+1、硬幣威力+1、造成的傷害+22%
+    - 3技能： 基礎威力+4、硬幣威力+4、造成的傷害+44%
+
+    ※ 若戰鬥開始時，自身使用了E.G.O技能，則解除自身的 [SnipingArrowMode] 且取消使用「閃弓」
+  reason: 檢查警告：「儀表盤」寫錯字，統一「儀錶盤」；기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/470/desc
+  raw: raw-20261231
+  kr_sha: 28ada1639ff08dede73639c29b076db856af6a90a2b6ab140aa989fa763432d5
+  zh: |-
+    戰鬥開始時，自身每失去20%體力值，則使自身獲得1層攻擊等級提升 與1層防禦等級提升(最多3層)
+
+    每次滿足以下條件時，使自身獲得 [ChickenFightlust] 層數(每回合最多10層)
+    - 自身開始拚點時：獲得3層
+    - 自身基礎攻擊技能命中時；自身受到 [Combustion] 傷害時：獲得1層
+    若自身體力值少於50%，則額外再獲得1層
+    - 自身擊殺敵方單位時：獲得5層
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/475/summary
+  raw: raw-20261231
+  kr_sha: 5ab6ae91dff7a8fe7a1e13c4b701fa8238adf1a0e41f58137303d54fb5b309ff
+  zh: 使用基礎攻擊技能命中帶有 [Burst] 或 [Sinking] 的敵人時，對其施加1層 [DefenseDown]
+  reason: 檢查警告：漏了「基礎攻擊技能」，範圍寫成所有技能
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/487/desc
+  raw: raw-20261231
+  kr_sha: 379a55b24622a68c93e3d71536a1bab6dfaac503be8502bfa02879e5bbc6f233
+  zh: |-
+    回合開始時
+    - 根據自身帶有的 [BlessingOfIndexPrescriptAlly] 層數，使自身獲得 [IndexPrescriptFaust_0] / [IndexPrescriptFaust_1] / [IndexPrescriptFaust_2] / [IndexPrescriptFaust_3]
+    - 對隨機1名敵方單位施加 [IndexPrescriptTargetToEnemy] (集中遭遇戰時，則改為隨機部位)
+    - 使自身儀錶盤中的基礎攻擊技能獲得 [IndexPrescriptTargetMarkToEnemy] (每格最多1個；最多2個技能)
+    ．自身帶有至少6層 [BlessingOfIndexPrescriptAlly] 時，則使上列效果優先指定3技能
+    - 當自身處於陷入混亂、無法行動[TabExplain]、陷入恐慌或E.G.O侵蝕狀態時，使上述所有效果以及 [IndexPrescript_Base] 達成判定失效
+  reason: 檢查警告：조작 슬롯＝儀錶盤
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/489/desc
+  raw: raw-20261231
+  kr_sha: adc078538fe6f270664fab1e4cb0efea4532f4a59a5988c0430512c0d829f1fa
+  zh: |-
+    自身每帶有1層 [BlessingOfIndexPrescriptAlly] 時，則使帶有 [IndexPrescriptTargetMarkToEnemy] 的技能造成的傷害+2%(最多+16%)
+    - 當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，則改為基礎技能造成的傷害+20%
+
+    基礎技能命中帶有 [IndexPrescriptTargetToEnemy] 的敵方目標時：
+    使其獲得1級 [Sinking] 強度並使自身獲得1級 [Breath] 強度(每回合最多1次)
+    - 自身每帶有3層 [BlessingOfIndexPrescriptAlly]，則使該效果的每回合可發動次數+1(最多+2)
+
+    當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，使基礎技能增加的 [Sinking] 強度+1、自身獲得的 [Breath] 強度+1
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/491/desc
+  raw: raw-20261231
+  kr_sha: 5f2508e3c9b50c0452a5b2315d61b95f97ade8b94ba248f6fbdcd1e53faf68c7
+  zh: |-
+    回合開始時：
+    - 根據自身的 [UnlockBuff_Base] 階段，使自身獲得 [IndexPrescriptDon_0] / [IndexPrescriptDon_1] / [IndexPrescriptDon_2] / [IndexPrescriptDon_3]
+    - 對隨機1名敵方單位施加 [IndexPrescriptTargetToEnemy] (集中遭遇戰時，則改為隨機部位)
+    - 使自身儀錶盤中的基礎攻擊技能獲得 [IndexPrescriptTargetMarkToEnemy] (每格最多1個；最多2個技能)
+    ．自身至少處在 [UnlockBuffAlly_2] 或以上的階段，則使上列效果優先指定3技能
+    - 當自身處於陷入混亂、無法行動[TabExplain]、陷入恐慌或E.G.O侵蝕狀態時，使上述所有效果以及 [IndexPrescript_Base_2nd] 達成判定失效
+
+    回合開始時，若自身帶有 [UnlockBuffAlly_3]，則使自身獲得 [Blandishment_Shin]
+  reason: 檢查警告：조작 슬롯＝儀錶盤
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/494/desc
+  raw: raw-20261231
+  kr_sha: f96cf23c8ed95b05367fe4e7265e24435d741b95907168ff250eca27c625decb
+  zh: |-
+    自身每帶有1層 [BlessingOfIndexPrescriptAlly]，則使帶有 [IndexPrescriptTargetMarkToEnemy] 的技能造成的傷害+2%(最多+16%)
+    - 當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，則改為基礎技能造成的傷害+20%
+
+    自身的基礎技能命中帶有 [IndexPrescriptTargetToEnemy] 的目標時
+    將使自身恢復3點理智值(每個技能最多1次；每回合最多2次)
+    - 根據自身的 [UnlockBuff_Base] 階段，額外增加恢復的理智值
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/500/desc
+  raw: raw-20261231
+  kr_sha: a4f18ded6b1199b3c7773de88633b0b1808684f0e8b97642156e2d29fa785774
+  zh: |-
+    回合開始時，使自身獲得1層 [LanternGregBigBird]
+
+    自身的最小與最大速度值不會受到外部效果影響而改變
+
+    指定技能目標時，自身可無視速度值將技能目標改變為自身 (僅限集中遭遇戰)
+
+    當自身獲得 [Agility] 時，改為使自身獲得1層 [ParryingResultUp] (每回合最多1次)
+    - 該效果發動後，自身直到下回合前無法再獲得 [Agility]
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Passives.json|/dataList/508/desc
+  raw: raw-20261231
+  kr_sha: e0616e3c358c40df983da4337116043012ed73f87e3e5f24769a5b32b0af2fff
+  zh: |-
+    回合開始時：
+    - 根據自身的 [UnlockBuff_Base] 階段，使自身獲得 [IndexPrescriptYi_0] / [IndexPrescriptYi_1] / [IndexPrescriptYi_2] / [IndexPrescriptYi_3]
+    - 對隨機1名敵方單位施加 [IndexPrescriptTargetToEnemy] (集中遭遇戰時，則改為隨機部位)
+    - 使自身儀錶盤中的基礎攻擊技能獲得 [IndexPrescriptTargetMarkToEnemy] (每格最多1個；最多2個技能)
+    ．自身至少處在 [UnlockBuffAlly_2] 或以上的階段，則使上列效果優先指定3技能 (更優先指定強力技能)
+    - 當自身處於混亂、無法行動[TabExplain]、陷入恐慌或E.G.O侵蝕狀態時，使上述所有效果以及 [IndexPrescript_Base_2nd] 達成判定失效
+  reason: 檢查警告：조작 슬롯＝儀錶盤
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/513/desc
+  raw: raw-20261231
+  kr_sha: 1e79f8f5ced22a33227e2578a48d490a716d819f089634e4d2e5b9107ff196f7
+  zh: |-
+    自身每帶有1層 [BlessingOfIndexPrescriptAlly]，則使帶有 [IndexPrescriptTargetMarkToEnemy] 的技能造成的傷害 +2% (最多+16%)
+    - 當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，則改為基礎技能造成的傷害 +20%
+
+    自身基礎攻擊技能的 [SuperCoin] 命中時，使自身獲得1層 [StackYisangSpecialSkill]
+    - 攻擊結束時，若還有殘留的 [SuperCoin]，則根據殘留硬幣數，使自身獲得等量的 [StackYisangSpecialSkill] 層數
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/514/desc
+  raw: raw-20261231
+  kr_sha: 8a9081414a10d4f67b6e963285961177e54a9fc8f9a705567e3abeb1558d1214
+  zh: |-
+    自身每帶有1層 [BlessingOfIndexPrescriptAlly]，則使帶有 [IndexPrescriptTargetMarkToEnemy] 的技能造成的傷害 +2% (最多+16%)
+    - 當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，則改為基礎技能造成的傷害 +20%
+
+    自身基礎攻擊技能的 [SuperCoin] 命中時，使自身獲得1層 [StackYisangSpecialSkill]
+    - 攻擊結束時，若還有殘留的 [SuperCoin]，則根據殘留硬幣數，使自身獲得等量的 [StackYisangSpecialSkill] 層數
+    <style="highlight">- 「Furioso-Replica」攻擊結束時，根據技能殘留的 [SuperCoin] 數量，下回合使自身獲得(殘留的硬幣數 ÷ 2)層 [StackYisangSpecialSkill] (無條件捨去)</style>
+
+    <style="highlight">回合結束時，若自身帶有9層 [StackYisangSpecialSkill]
+    但儀錶盤中直至下回合開始前沒有3技能，則將自身1個基礎技能轉變為3技能 (優先指定位於儀錶盤最左下的技能)</style>
+  reason: 檢查警告：「儀表盤」寫錯字，統一「儀錶盤」；기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/515/desc
+  raw: raw-20261231
+  kr_sha: 33bec8b30d810a577968b589be0b70f324464ba94e7dcc6b5a140c6219509482
+  zh: |-
+    每回合使全體友方單位中首個使用的斬擊、突刺以及打擊3種類型的1個基礎攻擊技能造成的傷害 +5%(每種類型各1次)
+    - 若受益人格隸屬於食指，則改為使造成的傷害 +10%
+    - 該效果於交戰開始時判定並適用
+  reason: 檢查警告：기본 공격 스킬＝基礎攻擊技能
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/531/desc
+  raw: raw-20261231
+  kr_sha: 15c4c9f74646f6f8c02d7501badbd5f42eb24565fe420e071f683b41e7aac96f
+  zh: |-
+    戰鬥中首次登場時，使自身獲得21層 [GoldenOpportunity]
+
+    屬於環指的友方人格使用技能時，使自身的 [GoldenOpportunity] 層數減少1層(每回合每名人格最多1次)
+
+    回合結束時，若自身未帶有 [GoldenOpportunity]，則下回合開始時使自身的1個基礎技能轉換為「閉幕 - 裝置藝術1號『各位四處散落的骨與肉將化作客席』」(每場戰鬥最多1次，優先轉換位於儀錶盤最左側行動槽下方一行的技能)
+    - 若被轉換的技能因轉換為其他技能而無法使用，則再次觸發以上效果
+
+    回合結束時，若自身在本場戰鬥中首次陷入混亂，則解除自身的混亂(不包括強制混亂)
+  reason: 檢查警告：「儀表盤」寫錯字，統一「儀錶盤」
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/552/desc
+  raw: raw-20261231
+  kr_sha: 70ee4026a7db930d2f26fa9b2966b80ab51e8a20a04e0f251df5dee645370404
+  zh: |-
+    戰鬥中首次登場時，使自身獲得0層 [SojiRyoshuEchoPast] 與0層 [SojiRyoshuEntangle]
+
+    戰鬥中首次登場時，每編入3名屬於蜘蛛巢的友方人格(包括自身)，使自身 [SojiRyoshuEchoPast] 的最小與最大值+1(最多+3)
+
+    若有屬於蜘蛛巢的人格在場，則自身受到體力傷害時，將受到的體力傷害轉移至屬於蜘蛛巢的友方人格中現存體力比例最低的友方人格
+
+    自身受到使自身體力降至0點的傷害時，本回合自身的體力不會低於1點(每場戰鬥最多1次)
+
+    屬於蜘蛛巢的友方人格陣亡時，觸發以下效果
+    - 使自身獲得1層 [SojiRyoshuEchoPast]
+    - 根據陣亡的人格，本場戰鬥中使自身獲得以下相應的額外效果
+    ．蜘蛛巢 食指 父輩 李箱：使用基礎攻擊技能時，使最後一枚硬幣轉變為 [SuperCoin]。基礎攻擊技能的 [SuperCoin] 造成的傷害+10%
+    ．食指 代行者 - 綻放[TabExplain]E.G.O::代行 唐吉訶德：使用基礎攻擊技能時，使自身獲得2級 [Breath] 強度。基礎攻擊技能暴擊時，使目標增加1級 [Sinking] 強度
+    ．蜘蛛巢 中指 弟子 以實瑪利：防禦等級+2、基礎技能增加的 [Combustion] 強度額外+1級
+    ．蜘蛛巢 環指 父輩 鴻璐：使自身獲得 [MelodyBodyArt]
+    ．蜘蛛巢 環指 弟子 浮士德：回合開始時，使自身獲得體力上限10%的護盾
+    ．蜘蛛巢 小指 弟子 辛克萊：回合開始時，使自身獲得1回 [Breath] 與1層 [CriticalDamageUp]
+
+    若沒有解除待命或重返戰鬥的人格，則每有3名屬於蜘蛛巢的友方人格陣亡，使蜘蛛巢之刀 良秀的行動槽+1(最多+3)
+    - 該效果不能將行動槽增加至本場戰鬥最大行動槽數量以上
+    - 對於部分遊戲內容，該效果可無視關於行動槽增加的限制生效
+
+    自身僅視作增加 [Combustion]、[Laceration] 與獲得 [Breath] 的人格
+
+    滿足特定條件時，本場戰鬥中改變戰鬥BGM(不包括特定戰鬥)
+  reason: 檢查警告：기본 스킬＝基礎技能，和 기본 공격 스킬＝基礎攻擊技能 分開（KR、EN 都分成兩個詞）
+  rule: glossary/terms.yaml
+- key: Passives.json|/dataList/620/desc
+  raw: raw-20261231
+  kr_sha: cd2695ded55ef5d81d07e3fbb08bb2814376c1a8a342fd306f9226150f471c54
+  zh: |-
+    根據以下條件，使自身獲得 [HungrySinclair] (每回合最多50層)
+    - 自身消耗 [ChargeRougeAlly] 回數時，獲得等同於消耗回數的層數
+    - 自身透過基礎技能恢復除自身以外友方單位的體力時，獲得等同於實際恢復量的層數
+    - 友方單位的體力每累計減少10點，獲得1層
+    - 除自身以外屬於丹紅派的友方人格基礎攻擊命中時，獲得2層
+    - 回合結束時，除自身以外每有1名屬於丹紅派的友方人格，獲得5層
+
+    回合結束時，若自身未帶有 [TransformSinclair] 且 [HungrySinclair] 不低於100層，
+    則下回合開始時，將最左側行動槽下方的技能變更為「貪求（la voracité）」
+
+    本場戰鬥中首次裝備「貪求（la voracité）」或「閹割（la castration）」的戰鬥開始時，使自身獲得 [BuffetThirst] 與 [TransformSinclair]，並移除自身的混亂閾值
+    - 將已裝備的基礎技能變更為高貴的品性專用技能
+    - 指定友方單位的基礎技能改為對隨機敵方單位進行單方面攻擊
+    - 透過本效果發動的技能攻擊結束時，消耗所有 [HungrySinclair]
+
+    回合結束時，若自身帶有 [TransformSinclair] 且 [HungrySinclair] 為150層，
+    則下回合開始時，若儀錶盤中沒有「貪求（la voracité）」，則將1個基礎技能變更為「貪求（la voracité）」(優先變更最左側行動槽下方的技能)
+  reason: 檢查警告：조작 슬롯＝儀錶盤
+  rule: glossary/terms.yaml
+- key: Passives_Abnormality-a1c10p1.json|/dataList/16/desc
+  raw: raw-20261231
+  kr_sha: 0be208ffab733c3be92a09d53282d25477f69be7f7614046202cf8e0f2f116a6
+  zh: 若自身帶有的狀態效果不低於5種，則使自身<noparse>攻擊等級+</noparse>3、防禦等級+3
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: Passives_Abnormality-a1c10p2.json|/dataList/6/desc
+  raw: raw-20261231
+  kr_sha: 3b17a938332c55951deadbb5d0d15569e6ad41fa5df90589090a1588199099de
+  zh: |-
+    若敵方單位陷入混亂，則對其造成20點理智值傷害
+
+    回合開始時，<color=#ff6000><mark color=#ff000040><b><u>若有陷入恐慌或侵蝕狀態的目標，則對該目標使用「與一切求生之物同歸於墳墓」</color></mark></b></u>(每回合最多2次，依速度值由低至高的順序使用，不包括支援單位)
+
+    若該目標因此技能陣亡，則下回合生成1名自土誕生者
+    - 若戰鬥中已有4名自土誕生者，則不會生成
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Passives_Abnormality-a1c10p2.json|/dataList/8/desc
+  raw: raw-20261231
+  kr_sha: 76baef10ef39bfadad6c86c80531c43fdd4c9cc4ec174ae6de3b8c27bb4c3238
+  zh: |-
+    若自身攻擊的目標<color=#ff6000><mark color=#ff000040><b><u>速度值低於自身，則使拚點威力+3</color></mark></b></u>
+
+    <color=#ff6000><mark color=#ff000040><b><u>於使用消耗 [ChargeKhaki] 回數之技能的回合結束時，若自身的 [ChargeKhaki] 回數不低於11回，</color></mark></b></u>則使用強力技能
+
+    若自身體力不高於50%，則使用強力技能(每場戰鬥最多1次)
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Passives_Abnormality-a1c10p2.json|/dataList/8/summary
+  raw: raw-20261231
+  kr_sha: dce6a584393f69e3a546a68be40849d0ca1a6cc817d9c463048a86eafacedaae
+  zh: 若目標速度值低於自身，則拚點威力增加
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Passives_Abnormality-a1c10p3.json|/dataList/2/desc
+  raw: raw-20261231
+  kr_sha: 4b62a6835521dca609fe210b8d63323878a5e14c9726be7ea87c4b0fb4d44263
+  zh: |-
+    回合開始時，<color=#ff6000><mark=#ff000040><b><u>召喚2支刑罰的燭台</u></b></mark></color>
+    - 每經過1回合，回合開始時召喚的<color=#ff6000><mark=#ff000040><b><u>刑罰的燭台數量+1</u></b></mark></color>
+    - 戰場上最多可同時存在4支刑罰的燭台
+
+    每當戰場上的刑罰的燭台被破壞，使獄卒獲得1層 [Vulnerable]
+
+    使用技能時
+    - 若主要目標的<color=#ff6000><mark=#ff000040><b><u>速度值為1</u></b></mark></color>，則使該技能的<color=#ff6000><mark=#ff000040><b><u>所有硬幣
+    變為 [SuperCoin]，最終威力+2，造成的傷害+100%</u></b></mark></color>
+    - 若戰場上沒有刑罰的燭台，則使拚點威力-1
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Passives_Abnormality-a1c10p3.json|/dataList/2/summary
+  raw: raw-20261231
+  kr_sha: 65915a112395c0a46198bc6a3047bd256b0575ec2c2574b1433a1be0e4ec9637
+  zh: |-
+    每回合召喚刑罰的燭台，燭台被破壞時獲得 [Vulnerable]
+    若主要目標的速度值為1，則強化技能
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Passives_Abnormality-a1c10p3.json|/dataList/41/desc
+  raw: raw-20261231
+  kr_sha: 0cab140cc4cc0b9e86ebb318696bfef6ddffbe81ee467d6bebe014dff1243337
+  zh: |-
+    本場戰鬥中，自身每累計消耗10回 [ChargeRouge]，使自身增加1級 [ChargeRouge] 強度
+    使用技能時，若 [ChargeRouge] 強度不低於3級，則硬幣威力+1
+
+    每失去20%體力，<noparse>攻擊等級+</noparse>1(最多+3)，造成的傷害+20%(最多+60%)
+  reason: 檢查警告：「攻擊等級+」會被遊戲讀成狀態（已在遊戲確認），加 <noparse>（畫面看不到）
+  rule: guides/shared/skill-text.md
+- key: Passives_Abnormality-a1c10p3.json|/dataList/42/desc
+  raw: raw-20261231
+  kr_sha: 58ada91c5f76af653cbc20926ec987b5b33a933753e0a2a8b6f8d61517ed5b20
+  zh: |-
+    優先指定速度值低於自身的目標
+    使用技能時，若速度值高於目標，則攻擊等級增加自身與目標的速度值之差
+    回合開始時，若自身的 [ChargeRouge] 強度不低於3級，則使用強力技能
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Passives_Abnormality-a1c5p3.json|/dataList/14/desc
+  raw: raw-20261231
+  kr_sha: f3161a8897af5af1a7b29694777fc889c05798f1af66b588870001b028831cbc
+  zh: 噬夢的濁流使用盲目後，回合結束時若自身未被破壞，則對1名隨機人格造成20點傷害。
+  reason: 檢查警告：漏了「回合結束時」
+  rule: one-off
+- key: Passives_Abnormality-a1c5p3.json|/dataList/48/desc
+  raw: raw-20261231
+  kr_sha: f3161a8897af5af1a7b29694777fc889c05798f1af66b588870001b028831cbc
+  zh: 噬夢的濁流使用盲目後，回合結束時若自身未被破壞，則對1名隨機人格造成20點傷害。
+  reason: 檢查警告：漏了「回合結束時」
+  rule: one-off
+- key: Passives_Abnormality-a1c6p3.json|/dataList/25/desc
+  raw: raw-20261231
+  kr_sha: 79e50ebfcd1182e66f4ce0ec5442854d624f1b8e157ea8b695484975c1d9d9b3
+  zh: |-
+    與希斯克利夫進行拚點時，拚點威力-3，對希斯克利夫造成的傷害-50%。
+    希斯克利夫陣亡時，戰鬥失敗。
+  reason: 檢查警告：KR 사망하면 전투 패배＝陣亡就輸，現譯寫反
+  rule: one-off
+- key: Passives_Abnormality-a1c9p1.json|/dataList/10/desc
+  raw: raw-20261231
+  kr_sha: 993c7d59bb179284e61f0223db8f063a70524f1407a452402007b9a7b10ea2e8
+  zh: |-
+    自身不處於混亂狀態時，被攻擊者的最後一枚硬幣命中時，觸發以下效果：
+    - 對攻擊者造成與該硬幣造成的傷害20%等量的突刺傷害，並使其增加2級流血強度(每個技能最多造成100點傷害)
+    - 此效果造成的傷害無法使目標陷入混亂
+  reason: 檢查警告：관통＝突刺
+  rule: glossary/terms.yaml
+- key: Passives_Abnormality-a1c9p3.json|/dataList/15/desc
+  raw: raw-20261231
+  kr_sha: 114072962183c53f559d8b176c87c18c2926dfcc244ce0593e744e3c795a45bb
+  zh: |-
+    回合結束時，若自身帶有的 [HumanFleshTheRings] 層數為2，則下回合消耗所有 [HumanFleshTheRings] 層數來使自身獲得 [BoneBladeTheRings]
+
+    回合開始時，若自身帶有 [BoneBladeTheRings]，則本回合將使用強力攻擊
+
+    <color=#ff6000><mark=#ff000040><b><u>自身準備使用強力攻擊時，在實際發動前每被攻擊技能擊中1次，則對自身施加1層 [PlusCoinValueDown] 以及1層 [ResultReduction]</u></b></mark></color>(每個技能最多1次；每回合最多3次)
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: Passives_Abnormality-exme.json|/dataList/15/desc
+  raw: raw-20261231
+  kr_sha: 0e6905d562a25bde523b24161b1b0775f73850ed60a6b69e3f21a0af95a49280
+  zh: |-
+    關卡開始時，使自身獲得5層 [ChoiSwordsmanship]
+
+    每經過3回合，改變自身的本國架勢
+
+    自身的斬擊技能命中時，使自身獲得1級 [Breath] 強度 (每個技能最多1次)
+
+    當下列條件遭到觸發時，使自身改變至包含技能「本國弓術 - 有的放矢」的行動模式
+    - 自身連續2個回合所有技能拚點均失敗時 (無視單方面攻擊)
+    - 自身陷入混亂狀態的下回合
+    - 自身陷入士氣低落或恐慌時
+
+    回合開始時，若自身的 [ChoiSwordsmanship] 層數為最小值或最大值，則發動強力技能
+    若自身於上回合使用了技能「本國弓術 - 有的放矢」，則無視自身 [ChoiSwordsmanship] 層數，發動強力技能
+    自身體力值減少至55%以下時，將無視自身 [ChoiSwordsmanship] 層數，發動強力技能(每場戰鬥最多1次)
+  reason: 檢查警告：KR 這裡沒有 [살]，被動說明裡的 [肉] 會顯示成 Unknown
+  rule: one-off
+- key: Passives_Abnormality-exme.json|/dataList/9/desc
+  raw: raw-20261231
+  kr_sha: 6d460e4b473082e7c3ef1c85f86de0ce9fce7fdae8a43c4b7358abd3142c7160
+  zh: |-
+    關卡開始時，獲得5層 [ChoiSwordsmanship]
+
+    <color=#ff6000><mark color=#ff000040><b><u>每經過3回合，改變自身的本國架勢</color></mark></b></u>
+
+    回合結束時，若自身帶有護盾，則下回合使自身獲得5級 [Breath] 強度以及2回 [Breath]
+
+    當下列條件遭到觸發時，使自身改變至包含技能「本國弓術 - 有的放矢」的行動模式
+    - 自身連續2個回合所有技能拚點均失敗時 (無視單方面攻擊)
+    - 自身陷入混亂狀態的下回合
+    - 自身陷入士氣低落或恐慌時
+  reason: 檢查警告：KR 這裡沒有 [살]，被動說明裡的 [肉] 會顯示成 Unknown
+  rule: one-off
+- key: Passives_Abnormality-mowe.json|/dataList/1/desc
+  raw: raw-20261231
+  kr_sha: 2285a45795ab820faae016c712de449b99e14c21f176116a6c5abad0a62056d9
+  zh: |-
+    自身的 [KeptBlood] 的層數首次降至0層時改變模式
+    使用「我就是……這場遊行的……王子！」時，自身的速度值固定為10
+  reason: 檢查警告：半形「...」改「……」
+  rule: one-off
+- key: Passives_Abnormality-mr8.json|/dataList/40/desc
+  raw: raw-20261231
+  kr_sha: 3b17a938332c55951deadbb5d0d15569e6ad41fa5df90589090a1588199099de
+  zh: |-
+    若敵方單位陷入混亂，則對其造成20點理智值傷害
+
+    回合開始時，<color=#ff6000><mark color=#ff000040><b><u>若有陷入恐慌或侵蝕狀態的目標，則對該目標使用「與一切求生之物同歸於墳墓」</color></mark></b></u>(每回合最多2次，依速度值由低至高的順序使用，不包括支援單位)
+
+    若該目標因此技能陣亡，則下回合生成1名自土誕生者
+    - 若戰鬥中已有4名自土誕生者，則不會生成
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Passives_Abnormality-mr8.json|/dataList/53/desc
+  raw: raw-20261231
+  kr_sha: 4b62a6835521dca609fe210b8d63323878a5e14c9726be7ea87c4b0fb4d44263
+  zh: |-
+    回合開始時，<color=#ff6000><mark=#ff000040><b><u>召喚2支刑罰的燭台</u></b></mark></color>
+    - 每經過1回合，回合開始時召喚的<color=#ff6000><mark=#ff000040><b><u>刑罰的燭台數量+1</u></b></mark></color>
+    - 戰場上最多可同時存在4支刑罰的燭台
+
+    每當戰場上的刑罰的燭台被破壞，使獄卒獲得1層 [Vulnerable]
+
+    使用技能時
+    - 若主要目標的<color=#ff6000><mark=#ff000040><b><u>速度值為1</u></b></mark></color>，則使該技能的<color=#ff6000><mark=#ff000040><b><u>所有硬幣
+    變為 [SuperCoin]，最終威力+2，造成的傷害+100%</u></b></mark></color>
+    - 若戰場上沒有刑罰的燭台，則使拚點威力-1
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Passives_Abnormality-mr8.json|/dataList/53/summary
+  raw: raw-20261231
+  kr_sha: 65915a112395c0a46198bc6a3047bd256b0575ec2c2574b1433a1be0e4ec9637
+  zh: |-
+    每回合召喚刑罰的燭台，燭台被破壞時獲得 [Vulnerable]
+    若主要目標的速度值為1，則強化技能
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Passives_Abnormality-walpu10.json|/dataList/16/flavor
+  raw: raw-20261231
+  kr_sha: b863116996cbec3d857b2a2e4c15b72a787a91bf86948f615d87586549bbb786
+  zh: |-
+    都市的夜晚街道上，總是擠滿了卑劣而野蠻的傢伙。
+    從企圖翻轉人生的老鼠，到夢想復仇的後巷居民、爭奪利權的組織與指，乃至清道夫。
+    因此，夜間進行的委託雖然報酬大多很高，卻不受歡迎。
+    然而，也有人將這種深夜的委託視為機會。
+    卓越的狀況判斷能力，以及不留後患、迅速而滴水不漏的收尾。
+    楔事務所以這兩者為武器，每次都存活下來，賺取了高額的報酬。
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Passives_Abnormality-walpu10.json|/dataList/18/flavor
+  raw: raw-20261231
+  kr_sha: b863116996cbec3d857b2a2e4c15b72a787a91bf86948f615d87586549bbb786
+  zh: |-
+    都市的夜晚街道上，總是擠滿了卑劣而野蠻的傢伙。
+    從企圖翻轉人生的老鼠，到夢想復仇的後巷居民、爭奪利權的組織與指，乃至清道夫。
+    因此，夜間進行的委託雖然報酬大多很高，卻不受歡迎。
+    然而，也有人將這種深夜的委託視為機會。
+    卓越的狀況判斷能力，以及不留後患、迅速而滴水不漏的收尾。
+    楔事務所以這兩者為武器，每次都存活下來，賺取了高額的報酬。
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Passives_Abnormality-walpu6.json|/dataList/3/desc
+  raw: raw-20261231
+  kr_sha: 327d8e7a2eec356bd75ab07995060eb89ac2a7dcabc3f036dbde3dde1bb8d72c
+  zh: "自身首次陷入混亂時，下回合解除自身的混亂，每回合使自身獲得10層 [Protection] 與500點護盾\n下回合召喚被遺忘的騎士之劍 "
+  reason: 檢查警告：同一把劍的名稱，一起統一
+  rule: one-off
+- key: Passives_Abnormality-walpu6.json|/dataList/9/name
+  raw: raw-20261231
+  kr_sha: d8c65cdbab2134b0bbe9c397fa30d9c09bf1915008e6725c0f613a2aff3fabe0
+  zh: 被遺忘的騎士之劍
+  reason: 檢查警告：同一把劍的名稱；狀態名是「被遺忘的騎士之劍」
+  rule: one-off
+- key: Passives_Abnormality-walpu8.json|/dataList/0/desc
+  raw: raw-20261231
+  kr_sha: 1de0d690eaf8551718245925e08f21c55c3a378ee5a12a411889958e15ec87a8
+  zh: |-
+    入場時，使自身獲得1~3層的 [RunHallway]
+    回合開始時，若自身的 [RunHallway] 層數為0，則使用技能「<noparse>群體遷徙</noparse>」
+    (本效果發動時，將使自身解除混亂)
+
+    當「大軟QQ」在戰場上時，該被動不會生效
+  reason: 檢查警告：招式名會被遊戲當成同名狀態的連結（依 docs/research/2026-11-15-game-text-logic/03-keywords.md 的比對規則），用 <noparse> 包住
+  rule: guides/shared/skill-text.md
+- key: Passives_Abnormality-walpu8.json|/dataList/3/desc
+  raw: raw-20261231
+  kr_sha: 42e97f5bffac335b7ba0aa4a38b4786c1dffc66d556cc496dc6b99bdc2b9ada1
+  zh: |-
+    關卡開始時，獲得3層 [RunHallway]
+    回合開始時，若 [RunHallway] 層數為0，則使用技能「<noparse>群體遷徙</noparse>」
+    (本效果發動時，將使自身解除混亂)
+
+    當場上除了「自身召喚的軟QQ」以外，不存在其他「軟QQ」時：
+    則使「<noparse>群體遷徙</noparse>」的效果失效，並使自身於下回合獲得3層 [RunHallway]
+  reason: 檢查警告：招式名會被遊戲當成同名狀態的連結（依 docs/research/2026-11-15-game-text-logic/03-keywords.md 的比對規則），用 <noparse> 包住
+  rule: guides/shared/skill-text.md
+- key: Passives_Abnormality.json|/dataList/37/desc
+  raw: raw-20261231
+  kr_sha: 6b90c4b2ea4bf422dc440724a1c290288fc950d5ca3d4496eb8e2bd92c312d91
+  zh: 手臂被破壞後，每回合開始時對自身施加5層易損 。
+  reason: 檢查警告：漏了「開始時」
+  rule: one-off
+- key: Passives_Abnormality_Refraction.json|/dataList/11/desc
+  raw: raw-20261231
+  kr_sha: 7753bd57f67f984a95ea584bc416e9b0e70533f53c2008001ac6b4c851494295
+  zh: 回合開始時，若佛像被破壞，則對除自身以外的1名友方單位施加30層業報 和3層易損 ，並進入無我狀態。(無我：改變攻擊模式。所有攻擊將不分敵我。)
+  reason: 檢查警告：「無我」後面的空格會讓它連到同名的另一個狀態，刪掉空格
+  rule: guides/shared/skill-text.md
+- key: Passives_Abnormality_Refraction2.json|/dataList/3/desc
+  raw: raw-20261231
+  kr_sha: cb42dfcac253bdf7f9f363447eaeae90d2533266abbbd81a20fa595a0b1e57a6
+  zh: |-
+    首個回合開始時，獲得2層<sprite name="WaveFoxUmbrella"><color=#f8c200><u><link="WaveFoxUmbrella">保護傘</color></link></u>。(最多6層)
+    獲得<sprite name="WaveFoxUmbrella"><color=#f8c200><u><link="WaveFoxUmbrella">保護傘</color></link></u>時，額外獲得與「巡迴數」等量的層數。
+    根據帶有的<sprite name="WaveFoxUmbrella"><color=#f8c200><u><link="WaveFoxUmbrella">保護傘</color></link></u>層數，獲得相應層數的<sprite name="Protection"><color=#f8c200><u><link="Protection">守護</color></link></u>
+    「<noparse>等待</noparse>」技能位於行動槽時，根據<sprite name="WaveFoxUmbrella"><color=#f8c200><u><link="WaveFoxUmbrella">保護傘</color></link></u>層數，召喚相應數量的舊傘
+  reason: 檢查警告：招式名會被遊戲當成同名狀態的連結（依 docs/research/2026-11-15-game-text-logic/03-keywords.md 的比對規則），用 <noparse> 包住
+  rule: guides/shared/skill-text.md
+- key: Passives_Abnormality_Refraction2BokGak.json|/dataList/13/desc
+  raw: raw-20261231
+  kr_sha: faebef9fbc843820205b8beb498b61ded23f3de2e62e605fc3e6745089c01909
+  zh: |-
+    第一個回合開始時，獲得2層 [WaveFoxUmbrella] (最多6層)
+    獲得 [WaveFoxUmbrella] 時，額外獲得與「巡迴數」等量的層數
+    根據帶有的 [WaveFoxUmbrella] 層數，獲得相應層數的 [Protection]
+    「<noparse>等待</noparse>」位於行動槽時，根據 [WaveFoxUmbrella] 層數，召喚相應數量的舊傘
+  reason: 檢查警告：招式名會被遊戲當成同名狀態的連結（依 docs/research/2026-11-15-game-text-logic/03-keywords.md 的比對規則），用 <noparse> 包住
+  rule: guides/shared/skill-text.md
+- key: Passives_Abnormality_Refraction4.json|/dataList/20/desc
+  raw: raw-20261231
+  kr_sha: fd3c65ee010e3c6e65b76473ca780c99b7a5bd58916bdc2a333060efa05d1fb5
+  zh: |-
+    本場戰鬥中，獲得 [BandageOfTheBoundKing] 與 [BigWelcome]。
+    每回合開始時，受縛之王會護佑自身。
+    每回合受縛之王的護佑以獲得 [Enhancement]、恢復理智值、恢復體力的順序切換。若存活的受縛之王侍從(嫉妒罪種)低於6名，則強化護佑效果。
+  reason: 檢查警告：漏了「(嫉妒罪種)」
+  rule: one-off
+- key: Passives_Abnormality_Refraction5.json|/dataList/20/desc
+  raw: raw-20261231
+  kr_sha: bb44c3eefbb839d798353d18cc1efd81074fa812b6f5b19d7b5a1d17f7701c14
+  zh: 自身登場經過9回合後，從下回合（第10回合）起，每經過1回合，使自身獲得1層 [AttackUp] (最多10層)
+  reason: 檢查警告：現譯「每超過10回合1回合」看不懂；KR 是第10回合起每回合得1層
+  rule: one-off
+- key: Passives_Assist-a1c10p2.json|/dataList/9/desc
+  raw: raw-20261231
+  kr_sha: 83ceeca8e3600b3aeb0656199746cadbeb97517cfc0efa58aaf6712aff70266a
+  zh: |-
+    關卡開始時，使自身獲得5級 [ChargeRouge] 強度
+
+    回合結束時，若自身的 [ChargeRouge] 回數不低於15回，則裝備技能「<noparse>嘔吐（la nausée）</noparse>」
+    每回合開始時，使自身的 [Aggro] +20
+  reason: 檢查警告：招式名會被遊戲當成同名狀態的連結（依 docs/research/2026-11-15-game-text-logic/03-keywords.md 的比對規則），用 <noparse> 包住
+  rule: guides/shared/skill-text.md
+- key: Passives_Assist-a1c8p2.json|/dataList/1/desc
+  raw: raw-20261231
+  kr_sha: 8ec453326c2e27c70e0beeb206626eb1898f4134a0a6ae089430c249eea0760b
+  zh: 敵方單位攻擊除了自身以外的友方單位後，若該友方單位的體力低於25%，則對攻擊者使用「<noparse>加斥我援</noparse>」進行單方面攻擊(每場戰鬥最多1次)
+  reason: 檢查警告：「援」是狀態名，招式名裡的「援」會被誤連成狀態
+  rule: guides/shared/skill-text.md
+- key: Passives_Assist-a1c9p3.json|/dataList/9/desc
+  raw: raw-20261231
+  kr_sha: b341b7a659333eb16baccf4cb58e9a742b3505867003d8287c9558883e127810
+  zh: |-
+    自身將優先攻擊最大速度值最高的敵人
+
+    下達技能命令的期間，可無視速度值使敵人的攻擊目標改為自身 (集中遭遇戰限定)
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Personalities.json|/dataList/137/title
+  raw: raw-20261231
+  kr_sha: 98150772ab1799f2d2d2168ac16e941e288221cca9965f43dc257adf5835b1f9
+  zh: |-
+    R公司
+    第四集團軍
+    馴鹿隊
+  reason: 檢查警告：換行前多一個空格
+  rule: one-off
+- key: Personalities.json|/dataList/160/title
+  raw: raw-20261231
+  kr_sha: 98150772ab1799f2d2d2168ac16e941e288221cca9965f43dc257adf5835b1f9
+  zh: |-
+    R公司
+    第四集團軍
+    馴鹿隊
+  reason: 檢查警告：換行前多一個空格
+  rule: one-off
+- key: Personalities.json|/dataList/167/title
+  raw: raw-20261231
+  kr_sha: 1a67c4b70b0ad122448001cdda2cbf921812909b6e466f86b866aeabf7b6b14a
+  zh: |-
+    蜘蛛巢
+    食指 父輩
+  reason: 檢查警告：換行前多一個空格
+  rule: one-off
+- key: Personalities.json|/dataList/187/title
+  raw: raw-20261231
+  kr_sha: 452da4687aa4f242210d6944fe936ba60bb62a8d169938d9a37402eeb40d1175
+  zh: |-
+    高級訂製服::
+    漆黑派
+    名品鞋室
+  reason: 檢查警告：換行前多一個空格
+  rule: one-off
+- key: Personalities.json|/dataList/188/title
+  raw: raw-20261231
+  kr_sha: 76999ff23d075b9a5b9bc751a08b411a604a73e5959f1d43505a7bdbde370858
+  zh: |-
+    高級訂製服::
+    丹紅派
+    精品專櫃
+  reason: 檢查警告：換行前多一個空格
+  rule: one-off
+- key: Personalities.json|/dataList/19/title
+  raw: raw-20261231
+  kr_sha: 98150772ab1799f2d2d2168ac16e941e288221cca9965f43dc257adf5835b1f9
+  zh: |-
+    R公司
+    第四集團軍
+    馴鹿隊
+  reason: 檢查警告：換行前多一個空格
+  rule: one-off
+- key: Personalities.json|/dataList/193/title
+  raw: raw-20261231
+  kr_sha: 702e5a2a7b9f341fd9f6eacb6878b1c3333e314685d52446910b59c1c51388a3
+  zh: |-
+    高級訂製服::
+    漆黑派
+    3F 廣播室
+  reason: 檢查警告：換行前多一個空格
+  rule: one-off
+- key: Personalities.json|/dataList/29/title
+  raw: raw-20261231
+  kr_sha: 976672d1995d0ef5696fd545e15fb8b3fcab5ca5f348cb16f72898f8e0455888
+  zh: |-
+    R公司
+    第四集團軍
+    兔子隊
+  reason: 檢查警告：換行前多一個空格
+  rule: one-off
+- key: Personalities.json|/dataList/57/title
+  raw: raw-20261231
+  kr_sha: 458f70bff0d88d2268e02e38506cddfec899f615a390efb8c4fd967857a176bd
+  zh: |-
+    R公司
+    第四集團軍
+    犀牛隊
+  reason: 檢查警告：換行前多一個空格
+  rule: one-off
+- key: PersonalityVoiceDlg/Voice_Ishmael_LEGO_10805.json|/dataList/7/dlg
+  raw: raw-20261231
+  kr_sha: 8eeb8cc49e334d3159399bea0f6374b396f24f59352e644c822edd9580f8e0fd
+  zh: 唔……再來杯精靈酒……呃！我為什麼一直在說這種話？主管！你知道原因的吧？！
+  reason: 檢查警告：腦葉公司裝備人格稱「主管」
+  rule: glossary/terms.yaml
+- key: RPGSystem/rpg-loc-dialogue-floor-1-b.json|/dataList/24/texts/2/text
+  raw: raw-20261231
+  kr_sha: 7e287f204a29e3653914f9fd07256a504b0fac5cf70e8c3989dbc1aca7439b55
+  zh: 那名專櫃人員是認為我能作為布料利用的卡其派就把我帶走了。在卡其派之中偶而會有並非為了購買或穿著衣服而來的存在，我也同樣如此。
+  reason: 檢查警告：派系名稱是「卡其派」
+  rule: glossary/terms.yaml
+- key: RPGSystem/rpg-loc-dialogue-floor-1-b.json|/dataList/53/texts/1/text
+  raw: raw-20261231
+  kr_sha: 48e1395f2f2935d9ffadfbdcf03ff022eba16110b8050e3bf66cb8bb8541c42b
+  zh: 耐心等待的話，卡其派就會把全部都撿光吧。
+  reason: 檢查警告：派系名稱是「卡其派」
+  rule: glossary/terms.yaml
+- key: RPGSystem/rpg-loc-quest-floor-4-b.json|/dataList/29/description
+  raw: raw-20261231
+  kr_sha: 615299af4f2def5060a13b9942c73bb621e32a61c797699f8e8daf5918975194
+  zh: 名品鞋室的事告一段落了。朝通往5樓的手扶梯前進吧。
+  reason: 檢查警告：KR 신발관＝名品鞋室（EN 也寫錯成 Handbags Hall）
+  rule: one-off
+- key: RailwayDungeonUI.json|/dataList/17/content
+  raw: raw-20261231
+  kr_sha: 0c751bc0fa419cf7512db608482271d257dac742b1e5b4fee6080f9b705cae03
+  zh: "※活動期間額外獲得的獎勵，無需再消耗腦啡肽模組，隨時都能領取。"
+  reason: 檢查警告：漏了「不需再消耗腦啡肽模組」
+  rule: one-off
+- key: RailwayDungeonUI.json|/dataList/18/content
+  raw: raw-20261231
+  kr_sha: b246d4a8598890458b17e7bb495246f84d63eaae6d4602e89d3d12b84d1d089d
+  zh: |-
+    目前正在挑戰<color=#990000>{0}-{1}</color>。
+    是否繼續進行？
+  reason: 檢查警告：KR 問「要不要繼續」，現譯問「要不要返回」
+  rule: one-off
+- key: RailwayDungeonUI.json|/dataList/6/content
+  raw: raw-20261231
+  kr_sha: 43e53c00b70d150e7b36900ed45edc36370b78ead221738f51c39e053df659c3
+  zh: 行進線路：{0}
+  reason: 檢查警告：半形標點改全形
+  rule: one-off
+- key: ReturnPolicy.json|/dataList/21/content
+  raw: raw-20261231
+  kr_sha: 4e8028044816efeaf7703773bd39cd0f699abde9de04ae4babb963b9299d8d48
+  zh: "[※包含裝飾橫幅、裝飾票、播報員，或無法透過進行遊戲獲得之特殊物品的組合包]"
+  reason: 檢查警告：退款說明漏了「組合包」
+  rule: one-off
+- key: Skills.json|/dataList/130/levelList/1/coinlist/0/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: 3f08b7f893bb18bc6f52722df6f5799c993c820bd530cb5334e35e68cedcbe6c
+  zh: "[OnSucceedAttack] 使自身混亂閾值後移本硬幣傷害量的50%"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills.json|/dataList/86/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 1452544a10328b7587a780083fe2bc5b3ec98bb66a71f205d2733d3aebe27683
+  zh: "[WhenUse] 使自身獲得1回充能 "
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Abnormality-a1c10p2.json|/dataList/55/levelList/0/coinlist/0/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: e695fc02507b766b73a3796c31db2dc60be20168005e42f69a7aa615a810c3bc
+  zh: 本硬幣造成的傷害+100%
+  reason: 檢查警告：硬幣說明要寫「本硬幣」
+  rule: one-off
+- key: Skills_Abnormality-a1c8p3.json|/dataList/15/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 0019a1a15a2a02ee339f19b172b68af9b09e9b12749c607a6714db81f2684337
+  zh: "[BeforeAttack] 每有1名 [GazeReplica] 層數不低於4層的罪人，則使本技能的攻擊容量+1"
+  reason: 檢查警告：會被遊戲讀成狀態名稱，改成一般寫法
+  rule: one-off
+- key: Skills_Abnormality-a1c9p1.json|/dataList/29/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: c139acbdec66e869415f7d9c0a7635a37e91c3c4472e53f75ac1f4e1a801f4cb
+  zh: |-
+    可無視速度值與本技能拚點
+    自身每帶有1層 [DicipleLittleFinger]，則使本技能造成的傷害+1%
+    [WhenUse] 自身每帶有10層 [DicipleLittleFinger]，則使本技能的硬幣威力+1
+    [DefeatDuel] 使本技能造成的傷害-80%，且本技能無法使目標陷入混亂
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Skills_Abnormality-a1c9p1.json|/dataList/46/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 155762122289f2c0a2f5deaffa82a28cc548a097d67db19cc7d6634fd25fd078
+  zh: |-
+    可無視速度值與本技能拚點，在本技能發動前自身無法陷入混亂
+    [DefeatDuel]
+    - 對自身施加2層 [ResultReduction] 與1層 [Paralysis]
+    - 使本技能造成的傷害-90%，且本技能造成的傷害無法使目標陷入混亂
+    根據自身帶有的層數最高的次元效果，相應使本技能的拚點威力增加
+    自身每帶有1種次元效果，則使本技能造成的傷害+10%
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Skills_Abnormality-a1c9p2.json|/dataList/20/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: f95ed6d47d3a943c17b7f290bb27417496dca9083e1670f5563649a3c14b5898
+  zh: |-
+    [WideAreaRampage]
+    可無視速度值與本技能拚點；自身在完整施放技能前無法陷入混亂
+    [DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Skills_Abnormality-a1c9p2.json|/dataList/21/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 84bd109ab6152068fc70ff01cb19124b3bd940873a3269de36b371780260cc0a
+  zh: |-
+    可無視速度值與本技能拚點；自身在完整施放技能前無法陷入混亂
+    [DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂
+    [EndSkill] 結束本回合
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Skills_Abnormality-a1c9p2.json|/dataList/29/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 6d4675ef55721eb50519f2feca27318c122f12e3dcc956610dca68a781628235
+  zh: |-
+    <color=#ff6000><mark=#ff000040><b><u>可無視速度值與本技能拚點</u></b></mark></color>
+    [DefeatDuel] 對自身施加3層 [ResultReduction]，與4層 [Paralysis]
+    [DefeatDuel] 使本技能造成的傷害-90%；本技能命中目標時不會使其陷入混亂，也不會觸發其帶有的 [Sinking]
+    [EndSkill] 解除自身帶有的 [PressureOfPrescript]
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Skills_Abnormality-a1c9p2.json|/dataList/33/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 5c5b2fe02de96174b9c9cbe98b2afa343078300fc49b60254944fb4d2cf7591d
+  zh: |-
+    <color=#ff6000><mark=#ff000040><b><u>可無視速度值與本技能拚點</u></b></mark></color>
+    [WhenUse]<color=#ff6000><mark=#ff000040><b><u>若目標帶有 [IndexPrescriptTargetToPersonality]，則使本技能造成的傷害+100%</u></b></mark></color>
+    [DefeatDuel] 對自身施加3層 [ResultReduction] 與4層 [Paralysis]
+    [DefeatDuel] 使本技能造成的傷害-90%；本技能命中目標時不會使其陷入混亂，也不會觸發其帶有的 [Sinking]
+    [EndSkill] 使自身失去15點理智值
+    [EndSkill] 解除自身帶有的 [PressureOfPrescript]
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Skills_Abnormality-a1c9p2.json|/dataList/36/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 82ec9674049262ef03c248f7334d7e1289e4abc062db923b7687bb5a6dc8a17b
+  zh: |-
+    根據紅焰蛾本回合會使用的暴怒技能數量，使本技能的拚點威力+(技能數量×2)
+    [WhenUse] 使全體敵方單位增加(等同於紅焰蛾本回合會使用的暴怒技能數量×2)級的 [Combustion] 強度
+    [DefeatDuel] 對自身施加以下效果：
+    - 本攻擊技能造成的傷害變為0
+    - 解除所有目標帶有的 [Combustion]
+    - 由本技能增加的 [Combustion] 強度與 [Combustion] 回數減半
+  reason: 檢查警告：字句重複，文意不通
+  rule: one-off
+- key: Skills_Abnormality-a1c9p2.json|/dataList/4/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 82ec9674049262ef03c248f7334d7e1289e4abc062db923b7687bb5a6dc8a17b
+  zh: |-
+    根據紅焰蛾本回合會使用的暴怒技能數量，使本技能的拚點威力+(技能數量×2)
+    [WhenUse] 使全體敵方單位增加(等同於紅焰蛾本回合會使用的暴怒技能數量×2)級的 [Combustion] 強度
+    [DefeatDuel] 對自身施加以下效果：
+    - 本攻擊技能造成的傷害變為0
+    - 解除所有目標帶有的 [Combustion]
+    - 由本技能增加的 [Combustion] 強度與 [Combustion] 回數減半
+  reason: 檢查警告：字句重複，文意不通
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/12/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: e7e0870685134bbaecb54ca3752ab110cf7e32b07a89d154d87d2001d3e5dabf
+  zh: |-
+    當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被攻擊技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)
+    自身在使用此技能前無法陷入混亂
+    本技能每擊殺1個目標，將使自身恢復15點理智值
+    [StartBattle] 使自身獲得4層 [Protection]
+    [WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)
+    [DefeatDuel] 使本技能造成的傷害-60%；並且本技能造成的傷害無法使目標陷入混亂
+    [EndSkill] 消除自身帶有的 [MineTheRings]
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/19/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 250e45058663ae303af4a86c7097fa53ccaa5dc9e4e67831f5a49acbf7447fba
+  zh: "[WhenUse] 目標每帶有4級 [Laceration] 強度，則使本技能的硬幣威力+1(最多+2)"
+  reason: 檢查警告：照技能文字的固定句型
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/21/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 12960cf233be9667d6da25295cc71392cb67ef10dd7178ae8d23801357b3af95
+  zh: |-
+    當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被攻擊技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)
+    自身在使用此技能前無法陷入混亂
+    本技能每擊殺1個目標，將使自身恢復15點理智值
+    [StartBattle] 使自身獲得4層 [Protection]
+    [WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)
+    [DefeatDuel] 使本技能造成的傷害-60%；並且本技能造成的傷害無法使目標陷入混亂
+    [EndSkill] 消除自身帶有的 [BoneBladeTheRings]
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/67/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: e17c5e9eb11d52c3e1469cac999be26a1058bdaed65931c85bf372a4cd523a3b
+  zh: |-
+    可無視速度值與本技能拚點；自身在完整施放技能前無法陷入混亂
+    [WhenUse] 若自身的理智值不低於20點，則生成3望。最終威力+10
+    [EndSkill] 若本技能生成了望，則使自身失去20點理智值
+    [WinDuel] 使自身獲得2層 [SlashDamageUp]
+    [DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/69/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: a5af75a06fab5de36d52f6a96b9050ab6693f35665f92a0517dab51a51c083ef
+  zh: |-
+    可無視速度值與本技能拚點；自身在完整施放技能前無法陷入混亂
+    [StartBattle] 本回合內，每有1名敵人裝備了守備技能，則對自身施加1層 [AttackDmgDown] (最多5層)
+    [DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/76/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 5c5b2fe02de96174b9c9cbe98b2afa343078300fc49b60254944fb4d2cf7591d
+  zh: |-
+    <color=#ff6000><mark=#ff000040><b><u>可無視速度值與本技能拚點</u></b></mark></color>
+    [WhenUse]<color=#ff6000><mark=#ff000040><b><u>若目標帶有 [IndexPrescriptTargetToPersonality]，則使本技能造成的傷害+100%</u></b></mark></color>
+    [DefeatDuel] 對自身施加3層 [ResultReduction] 與4層 [Paralysis]
+    [DefeatDuel] 使本技能造成的傷害-90%；本技能命中目標時不會使其陷入混亂，也不會觸發其帶有的 [Sinking]
+    [EndSkill] 使自身失去15點理智值
+    [EndSkill] 解除自身帶有的 [PressureOfPrescript]
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Skills_Abnormality-a1c9p3.json|/dataList/85/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: c139acbdec66e869415f7d9c0a7635a37e91c3c4472e53f75ac1f4e1a801f4cb
+  zh: |-
+    可無視速度值與本技能拚點
+    自身每帶有1層 [DicipleLittleFinger]，則使本技能造成的傷害+1%
+    [WhenUse] 自身每帶有10層 [DicipleLittleFinger]，則使本技能的硬幣威力+1
+    [DefeatDuel] 使本技能造成的傷害-80%，且本技能無法使目標陷入混亂
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Skills_Abnormality-walpu10.json|/dataList/17/levelList/0/coinlist/2/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: 6a831b54b31141728bd807936a129ccd48a7d4e5cf7d984a58fc11aa1e3a1e5d
+  zh: "[CriticalOnSucceedAttack] 使目標增加1回 [Vibration]"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Abnormality-walpu10.json|/dataList/18/levelList/0/coinlist/1/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: e6007986a5d35b80cbf5e48fe19136281cad581dd4554a79a1a20f626224aef1
+  zh: "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度與1回 [Vibration]"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Abnormality-walpu10.json|/dataList/19/levelList/0/coinlist/0/coindescs/4/desc
+  raw: raw-20261231
+  kr_sha: 3cdb5b1a49eb85b53430c067000b1c1e75f27b4acfcfcf4665e9fe669c2048d5
+  zh: "[OnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Abnormality-walpu10.json|/dataList/25/levelList/0/coinlist/3/coindescs/3/desc
+  raw: raw-20261231
+  kr_sha: 3cdb5b1a49eb85b53430c067000b1c1e75f27b4acfcfcf4665e9fe669c2048d5
+  zh: "[OnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Abnormality-walpu10.json|/dataList/26/levelList/0/coinlist/2/coindescs/3/desc
+  raw: raw-20261231
+  kr_sha: b78808cb2956f7c85a0282b7eae150b7dc140565c0834436cf8d618a49d462f7
+  zh: "[OnSucceedAttack] 重複使用本硬幣1次 (每個技能最多1次)"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Abnormality-walpu10.json|/dataList/26/levelList/0/coinlist/2/coindescs/4/desc
+  raw: raw-20261231
+  kr_sha: e990a237c04cc24708abe8d6f4294cbb2abac542d281ffd51c8ff2720907b59d
+  zh: "[ReUseOnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]"
+  reason: 檢查警告：和同句型的 [OnSucceedAttack] 統一
+  rule: one-off
+- key: Skills_Abnormality-walpu10.json|/dataList/26/levelList/0/coinlist/2/coindescs/6/desc
+  raw: raw-20261231
+  kr_sha: 8d899d15233b47a621c16a75ba554417d856c2ed10a1cbafd6bed1e2d2ea1105
+  zh: "[ReUseOnSucceedAttack] 觸發2次 [VibrationExplosion]。使目標的 [Vibration] 回數減少2回"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Abnormality-walpu10.json|/dataList/26/levelList/0/name
+  raw: raw-20261231
+  kr_sha: 7cb8d96e59cc1d7f86b813e26dd7022dbf9a41246d02a4c4bc29f08ffe9620fa
+  zh: 迅速確實地貫穿你
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Abnormality-walpu10.json|/dataList/30/levelList/0/coinlist/2/coindescs/2/desc
+  raw: raw-20261231
+  kr_sha: 3cdb5b1a49eb85b53430c067000b1c1e75f27b4acfcfcf4665e9fe669c2048d5
+  zh: "[OnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Abnormality-walpu10.json|/dataList/31/levelList/0/coinlist/2/coindescs/2/desc
+  raw: raw-20261231
+  kr_sha: 3cdb5b1a49eb85b53430c067000b1c1e75f27b4acfcfcf4665e9fe669c2048d5
+  zh: "[OnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Abnormality-walpu8.json|/dataList/3/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 250e45058663ae303af4a86c7097fa53ccaa5dc9e4e67831f5a49acbf7447fba
+  zh: "[WhenUse] 目標每帶有4級 [Laceration] 強度，則使本技能的硬幣威力+1(最多+2)"
+  reason: 檢查警告：照技能文字的固定句型
+  rule: one-off
+- key: Skills_Abnormality_Mirror7.json|/dataList/27/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 2f237fe240ee6b50bc7bec3b4a7ae50a543904988a86cc479f519abb026a80df
+  zh: |-
+    當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被攻擊技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)
+    自身在使用此技能前無法陷入混亂
+    本技能每擊殺1個目標，將使自身恢復15點理智值
+    [StartBattle] 使自身獲得4層 [Protection]
+    [WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)
+    [DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂
+    [EndSkill] 消除自身帶有的 [MineTheRings]
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: Skills_Abnormality_Mirror7.json|/dataList/32/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: b5ed518627f3d81d731e8051e31b5910c40b87c65fa3f3af0b0d0efbc8e9de3a
+  zh: |-
+    當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被攻擊技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)
+    自身在使用此技能前無法陷入混亂
+    本技能每擊殺1個目標，將使自身恢復15點理智值
+    [StartBattle] 使自身獲得4層 [Protection]
+    [WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)
+    [DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂
+    [EndSkill] 消除自身帶有的 [BoneBladeTheRings]
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: Skills_Abnormality_Mirror8-extreme.json|/dataList/17/levelList/0/coinlist/0/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: e695fc02507b766b73a3796c31db2dc60be20168005e42f69a7aa615a810c3bc
+  zh: 本硬幣造成的傷害+100%
+  reason: 檢查警告：硬幣說明要寫「本硬幣」
+  rule: one-off
+- key: Skills_Abnormality_Refraction.json|/dataList/11/levelList/0/name
+  raw: raw-20261231
+  kr_sha: be88ef9244af3d07bcef9a0a175d8afc5e81e1400773bc75ef51ba546d48ca57
+  zh: 處理小鎮移居申請
+  reason: 檢查警告：「新移居」是另一招「신규 전입 신고 처리」
+  rule: one-off
+- key: Skills_Abnormality_Refraction1_bokgak.json|/dataList/76/levelList/0/name
+  raw: raw-20261231
+  kr_sha: be88ef9244af3d07bcef9a0a175d8afc5e81e1400773bc75ef51ba546d48ca57
+  zh: 處理小鎮移居申請
+  reason: 檢查警告：「新移居」是另一招「신규 전입 신고 처리」
+  rule: one-off
+- key: Skills_Abnormality_Refraction2_bokgak.json|/dataList/61/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 5521a971db313032efba149e3fdb9d607c40abb69f005c048e3fddd1efc20359
+  zh: |-
+    可無視速度值與本技能拚點，在本技能發動前自身無法陷入混亂
+    [DefeatDuel]
+    - 對自身施加2層 [Reduction] 與1層 [Paralysis]
+    - 使本技能造成的傷害-90%，且本技能造成的傷害無法使目標陷入混亂
+    根據自身帶有的層數最高的次元效果，相應使本技能的拚點威力增加[TabExplain]
+    自身每帶有1種次元效果，則使本技能造成的傷害+10%
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Skills_Abnormality_Refraction6.json|/dataList/5/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: aca29599ef016f4620675a4e6b880cbd8ac24bf62c4b14d0d68b76aeb4d80445
+  zh: |-
+    與本技能進行拚點的技能的<color=#ff6000><mark=#ff000040><b><u>攻擊類型和罪孽屬性</u></b></mark></color>將對即將到來的未來產生影響
+    - 關卡4的敵方單位將獲得 [RustedWingScalesExplain]
+  reason: 檢查警告：會被遊戲讀成狀態名稱，改成一般寫法
+  rule: one-off
+- key: Skills_Abnormality_Refraction6.json|/dataList/53/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 90d9f5778bfe8c895d2d54530025fc1c8a55ba4bb551ce08bf9eec53bd410051
+  zh: |-
+    當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被攻擊技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)
+    自身在使用此技能前無法陷入混亂
+    本技能每擊殺1個目標，將使自身恢復15點理智值
+    [StartBattle] 使自身獲得4層 [Protection]
+    [WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)
+    [DefeatDuel] 使本技能造成的傷害-90%；並且本技能造成的傷害無法使目標陷入混亂
+    [EndSkill] 消除自身帶有的 [MineTheRings]
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: Skills_Abnormality_Refraction6.json|/dataList/55/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 910dba118ebc499d09e220909b228ef4675f6ea64bb7dfa078cabbf11de16862
+  zh: |-
+    當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被攻擊技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)
+    自身在使用此技能前無法陷入混亂
+    本技能每擊殺1個目標，將使自身恢復15點理智值
+    [StartBattle] 使自身獲得4層 [Protection]
+    [WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)
+    [DefeatDuel] 使本技能造成的傷害-90%；並且本技能造成的傷害無法使目標陷入混亂
+    [EndSkill] 消除自身帶有的 [BoneBladeTheRings]
+  reason: 檢查警告：漏了「攻擊」，範圍寫成所有技能
+  rule: one-off
+- key: Skills_Assist-a1c9p3.json|/dataList/21/levelList/0/coinlist/0/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 92b7d42d69192e1b18a7342c723ef1b2e582f5b80945f65d7357a09d79c83ced
+  zh: "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Assist-a1c9p3.json|/dataList/47/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 98e484bc6d25398c8adf66b74ee770abc358ae6b817f6408d04b834ccbb24739
+  zh: |-
+    若自身帶有 [WillAwakenSinclair]，則直到攻擊結束前，使目標的斬擊抗性+1
+    可無視速度值使攻擊指定自身為目標
+    [WhenUse] 自身的 [Breath] 每有3級，使本技能的基礎威力+1 (最多+2)
+    [WhenUse] 目標每帶有1種負面效果，使本技能的基礎威力+2 (最多+4)
+    [WhenUse] 下回合使自身獲得5層 [Agility]
+    [WhenUse] 使自身獲得10級 [Breath] 強度與2回 [Breath]
+    [WhenUse] 若自身的理智值不低於10點，則生成2望；基礎威力+6
+    [EndSkill] 若本技能生成了望，則使自身失去10點理智值
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: Skills_Assist-twth.json|/dataList/1/levelList/0/coinlist/0/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 7a37a77381346c6683277ad2dbf1e82f1d70c20fcb4117a0e498fd62317539c6
+  zh: "[OnSucceedAttack] 使目標的混亂閾值前移5點"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Assist-twth.json|/dataList/1/levelList/0/coinlist/1/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 7a37a77381346c6683277ad2dbf1e82f1d70c20fcb4117a0e498fd62317539c6
+  zh: "[OnSucceedAttack] 使目標的混亂閾值前移5點"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Assist-twth.json|/dataList/4/levelList/0/coinlist/3/coindescs/2/desc
+  raw: raw-20261231
+  kr_sha: 7a37a77381346c6683277ad2dbf1e82f1d70c20fcb4117a0e498fd62317539c6
+  zh: "[OnSucceedAttack] 使目標的混亂閾值前移5點"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Assist-walpu6.json|/dataList/5/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: c510527e8d112b8812cdf837228be7a957a2a3136518267df5872e602604ff36
+  zh: |-
+    [CantDuel]
+    不會對被遺忘的騎士之劍造成傷害
+    命中帶有 [WornOutKnight] 的敵方單位時，結束回合
+    [EndBattle] 對自身施加 [UsedTooMuchPower]
+  reason: 檢查警告：同一把劍的名稱，一起統一
+  rule: one-off
+- key: Skills_Assist.json|/dataList/0/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: b0a30f4bad8ef3c6f694a69c1fb6e4c012745c611bf252a3b8f4e3bc5b3cfd68
+  zh: |-
+    [WhenUse] 若目標帶有的負面狀態不少於5種，則使本技能的拚點威力+1
+    [WhenUse] 目標每帶有3級 [Burst] 強度，則使本技能的基礎威力+1(最多+2)
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Assist.json|/dataList/1/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 48c54a6807af9cd10f5221d312a6f8449ec4ce91d53d0da6d3d7894b8a8874a6
+  zh: |-
+    [WhenUse] 若目標帶有的負面狀態不少於5種，則使本技能的硬幣威力+1
+    [WhenUse] 目標每帶有6級 [Burst] 強度，則使本技能的硬幣威力+1(最多+2)
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Assist.json|/dataList/2/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: a11a42a9a328ded60573c5045fb3f693fbe2471ea45c77b7253272fb2eff6076
+  zh: |-
+    [BeforeAttack] 目標每帶有3種負面狀態，則使本技能的攻擊容量+1(最多+2)
+    [WhenUse] 若目標帶有的負面狀態不低於5種，則使本技能的基礎威力+5
+    [WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有3點，使本技能的硬幣威力+1(最多+5)
+    [WinDuel] 使目標增加2回 [Burst]
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Assist.json|/dataList/2/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: a11a42a9a328ded60573c5045fb3f693fbe2471ea45c77b7253272fb2eff6076
+  zh: |-
+    [BeforeAttack] 目標每帶有3種負面狀態，則使本技能的攻擊容量+1(最多+2)
+    [WhenUse] 若目標帶有的負面狀態不低於5種，則使本技能的基礎威力+5
+    [WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有3點，使本技能的硬幣威力+1(最多+5)
+    [WinDuel] 使目標增加2回 [Burst]
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Assist.json|/dataList/2/levelList/3/desc
+  raw: raw-20261231
+  kr_sha: 02d417e0d89963b6d464d7b02b90d57afbefd14591affc6b497a2283b442bee1
+  zh: |-
+    [BeforeAttack] 目標每帶有3種負面狀態，則使本技能的攻擊容量+1(最多+2)
+    [WhenUse] 若目標帶有的負面狀態不低於5種，則使本技能的基礎威力+5
+    [WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有3點，使本技能的硬幣威力+1(最多+5)
+    [WinDuel] 使目標增加2回 [Burst]
+    [WhenUse] 使自身增加5級 [Breath] 強度並使自身獲得2回 [Breath]
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Assist.json|/dataList/2/levelList/4/desc
+  raw: raw-20261231
+  kr_sha: 02d417e0d89963b6d464d7b02b90d57afbefd14591affc6b497a2283b442bee1
+  zh: |-
+    [BeforeAttack] 目標每帶有3種負面狀態，則使本技能的攻擊容量+1(最多+2)
+    [WhenUse] 若目標帶有的負面狀態不低於5種，則使本技能的基礎威力+5
+    [WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有3點，使本技能的硬幣威力+1(最多+5)
+    [WinDuel] 使目標增加2回 [Burst]
+    [WhenUse] 使自身增加5級 [Breath] 強度並使自身獲得2回 [Breath]
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Ego.json|/dataList/55/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: fd95df889be23d1b4a122cbcdbe1635abf3ff6cefbc63a9a15debb7f3a0536b7
+  zh: |-
+    [CantIdentify]
+    攻擊現存體力最高的目標
+
+    [BeforeAttack] 根據當前色慾罪孽碎片數，使本技能造成的傷害增加(最多+25%)
+    隨後消耗(色慾共鳴數)的色慾罪孽碎片。每消耗1個碎片，則使本技能造成的傷害+5%
+  reason: 檢查警告：舊寫法，照現行技能文字改
+  rule: glossary/terms.yaml
+- key: Skills_Ego.json|/dataList/55/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 6a2ef8a26f0a09619f1584c5953ed03b13c29c135aadb05d267a35d32ca0d45f
+  zh: |-
+    [CantIdentify]
+    攻擊現存體力最高的目標
+
+    [BeforeAttack] 根據當前色慾罪孽碎片數，使本技能造成的傷害增加(最多+50%)
+    隨後消耗(色慾共鳴數)的色慾罪孽碎片。每消耗1個碎片，則使本技能造成的傷害+10%
+  reason: 檢查警告：舊寫法，照現行技能文字改
+  rule: glossary/terms.yaml
+- key: Skills_Ego.json|/dataList/55/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 6a2ef8a26f0a09619f1584c5953ed03b13c29c135aadb05d267a35d32ca0d45f
+  zh: |-
+    [CantIdentify]
+    攻擊現存體力最高的目標
+
+    [BeforeAttack] 根據當前色慾罪孽碎片數，使本技能造成的傷害增加(最多+50%)
+    隨後消耗(色慾共鳴數)的色慾罪孽碎片。每消耗1個碎片，則使本技能造成的傷害+10%
+  reason: 檢查警告：舊寫法，照現行技能文字改
+  rule: glossary/terms.yaml
+- key: Skills_Ego.json|/dataList/55/levelList/3/desc
+  raw: raw-20261231
+  kr_sha: cc3748f6c357d437324448a49c50fd82a5f8a2c082b3f4a83ae5c71c80637bd9
+  zh: |-
+    [CantIdentify]
+    攻擊現存體力最高的目標
+
+    <style="highlight">主要目標的 [Combustion] 強度與 [Laceration] 強度之和每有4級，使本技能的最終威力+1(最多+3)
+    [BeforeAttack] 每持有6個色慾罪孽碎片，下回合依編隊順序使1名友方單位獲得1層 [ScarletResultUp] 與1層 [ScarletDamageUp] (最多5名)
+    [BeforeAttack]
+    - 每持有1個色慾罪孽碎片，使本技能造成的傷害+5%(最多+100%)
+    - 消耗(色慾共鳴數×2)個色慾罪孽碎片(最多8個)
+    - 每消耗1個罪孽碎片，使本技能造成的傷害+20%(最多+160%)</style>
+  reason: 檢查警告：舊寫法，照現行技能文字改
+  rule: glossary/terms.yaml
+- key: Skills_Ego_Personality-01.json|/dataList/3/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 5943d757d02fb61e492023fa5c5b46182108531fac22128379dfb60e0b039944
+  zh: |-
+    [CantIdentify]
+    指定體力最低的目標(優先友方單位)
+    [BeforeAttack] 使自身獲得(最大共鳴數+1)層 [BoseProjektil] (最多7層)
+    [BeforeAttack] 自身每帶有1層 [BoseProjektil]，使本技能造成的傷害+2%(最多+14%)
+    [BeforeAttack] 自身每帶有1層 [BoseProjektil]，使自身增加1級 [Breath] 強度(最多7級)
+    [EndSkill] 消耗所有 [BoseProjektil]
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Ego_Personality-01.json|/dataList/4/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 7af05927db21ab2c89ecbeeee611c189ad87a7502d0041ed473de14852ca8a6c
+  zh: |-
+    [BeforeAttack] 主要目標帶有的 [Combustion] 強度與 [Sinking] 強度之和不低於<style="highlight">10</style>級，則使本技能的硬幣威力+1
+    [BeforeAttack] 使自身獲得(最大共鳴數)級的 [Breath] 強度 (最多7級)
+    - 若此共鳴為完全共鳴，則額外獲得(最大共鳴數÷3)回的 [Breath] (最多2回；無條件捨去)
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Ego_Personality-02.json|/dataList/2/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 6664fee1855ddd6616f61f1d27c0e049c4c23c9cef8764eba6ab593851b288f3
+  zh: |-
+    若目標的速度值低於自身，則使本技能造成的傷害+(<style="highlight">3.5</style>×速度值之差)%(最多+<style="highlight">35%</style>)
+    [BeforeAttack] 若最大共鳴數不低於3，則使目標增加(最大共鳴數)級 [Vibration] 強度(最多5級)
+    <style="highlight">- 若該最大共鳴為怠惰完全共鳴，則根據增加的 [Vibration] 強度，對目標施加相應回數的 [Vibration] (最多5回)</style>
+    [EndSkill] 3回合內，回合結束時使自身失去10點理智值
+  reason: 檢查警告：KR、JP、EN 都沒有「×2」，同技能其他等級也沒有
+  rule: one-off
+- key: Skills_Ego_Personality-03.json|/dataList/9/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 1badc3fa98ca3305d0163208a79d3fa541761e0db8b09bd92fc22b10ad97b783
+  zh: |-
+    [CantIdentify]
+    隨機指定目標
+    [BeforeAttack] 使本技能攻擊容量+(自身 [Charge] 強度)(最多+5)
+    - 自身帶有 [NoVillain] 時，改為使本技能攻擊容量+(自身 [Charge] 強度+1)(最多+5)
+
+    [BeforeAttack] 消耗自身所有 [Charge] 回數，每消耗1回 [Charge]，則使本技能造成的傷害<style="highlight">+2.5</style>%(最多+<style="highlight">50</style>%)
+
+    [BeforeAttack] 主要目標帶有 [VillainMark] 時，則自身每帶有1級 [Charge] 強度，使本技能造成的傷害+5%(最多+25%)
+    - 自身帶有 [HystericGauge] 時，則改為自身每帶有1級 [Charge] 強度，使本技能造成的傷害+<style="highlight">10</style>%(最多+<style="highlight">50</style>%)
+
+    [BeforeAttack] 每有2個嫉妒共鳴數，使本技能造成的傷害<style="highlight">+10</style>%(最多<style="highlight">+30</style>%，無條件捨去)
+
+    [BeforeAttack] 本技能每有1枚硬幣被破壞，使本技能的基礎威力-12(最多-24)
+
+    [EndSkill] 若自身為腦葉公司E.G.O:: 以愛與憎惡之名 唐吉訶德，則對自身施加1層 [HystericGauge]
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Ego_Personality-04.json|/dataList/8/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 8a016f91d7fdf300615a60b9dc011a9334b44ac10a95b0085ec742cf05e989d1
+  zh: |-
+    [BeforeAttack] 使自身獲得(最大共鳴數)級的 [Breath] 強度(最多7級)
+    <style="highlight">[BeforeAttack] 使自身獲得2回 [Breath]</style>
+
+    [EndSkill] 使自身獲得1層 [RyoshuEGOPF]
+    [EndSkill] 3回合內，每回合結束時使自身失去10點理智值
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Ego_Personality-06.json|/dataList/9/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 5530ea6a29c286f29981089e149bcb184cbff1a755309af284b11b767c88b3a7
+  zh: |-
+    本技能不會消耗罪孽碎片
+    [CantDuel]
+    自身每帶有1層 [DragonLance]，則使本技能造成的傷害<style="highlight">+3%(最多+9%)</style>
+    自身每帶有1層 [CondensedBlood]，則使本技能造成的傷害<style="highlight">+6%(最多+30%)</style>
+    <style="highlight">[WhenUse] 主要目標每帶有5級 [Burst] 強度，則使本技能的硬幣威力+1(最多+2)</style>
+    [WhenUse] 若自身的 [CondensedBlood] 層數不低於3層，則使本技能的攻擊容量+1、基礎威力+1
+    <style="highlight">- 若不低於4層，則改為使本技能的攻擊容量+2、基礎威力+2</style>
+    [EndSkill] 解除自身的 [DragonLance] 與 [CondensedBlood]，隨後自身陣亡
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Ego_Personality-06.json|/dataList/9/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: a72d45f37157a462ad05854bcc5c83a8b55871aec9fb49192dff7671b3fe2c27
+  zh: |-
+    本技能不會消耗罪孽碎片
+    [CantDuel]
+    自身每帶有1層 [DragonLance]，則使本技能造成的傷害+3%(最多+9%)
+    自身每帶有1層 [CondensedBlood]，則使本技能造成的傷害+6%(最多+30%)
+    [WhenUse] 主要目標每帶有5級 [Burst] 強度，則使本技能的硬幣威力+1(最多<style="highlight">+3</style>)
+    [WhenUse] 若自身的 [CondensedBlood] 層數不低於3層，則使本技能的攻擊容量+1、基礎威力+1
+    - 若不低於4層，則改為使本技能的攻擊容量+2、基礎威力+2
+    <style="highlight">- 若不低於5層，則改為使本技能的攻擊容量+3、基礎威力+3</style>
+    [EndSkill] 解除自身的 [DragonLance] 與 [CondensedBlood]，隨後自身陣亡
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Ego_Personality-09.json|/dataList/13/levelList/0/coinlist/2/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: cf80edb15d22fc8bbed29b040717ef5e9d76980910ae991c2515a5de84460459
+  zh: "[OnSucceedAttack] 對目標施加3層 [AttackDown]"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Ego_Personality-09.json|/dataList/8/levelList/0/coinlist/0/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: 70c97b2553033511f4cef670c2b01e6feca3367370c17ab6f29440f901dd30bd
+  zh: "[OnSucceedAttack] 使目標增加6級 [Combustion] 強度"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_Ego_Personality-09.json|/dataList/8/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: b56b73e29d8c0091f2b54a11343f001ed085e7242bfad4271e10a392fadb9309
+  zh: |-
+    [EndSkill] 使現存體力比例最低的(1+最大共鳴數)名友方恢復其體力上限15%的體力 (最多3名)
+    [EndSkill] 3回合內，回合結束時使自身失去10點理智值
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Ego_Personality-09.json|/dataList/8/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: ea01349e4d47612252d7b944aa9ebb4ecb4d01a3832626f6ddd286f6268f9566
+  zh: |-
+    <style="highlight">[BeforeAttack] 使本技能的攻擊容量+(最大共鳴數÷2)(最多+3，無條件捨去)</style>
+    [EndSkill] 使現存體力比例最低的(1+最大共鳴數)名友方恢復其體力上限<style="highlight">18</style>%的體力 (最多3名)
+    [EndSkill] 3回合內，回合結束時使自身失去10點理智值
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Ego_Personality-10.json|/dataList/11/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 6ca64fd930500bc0337f94fac239c88c764b0b2819b60b1ef875eb2bb8c92e55
+  zh: |-
+    [CantIdentify]
+    隨機指定目標
+    主要目標帶有的 [Laceration] 強度與 [Combustion] 強度之和每有2級，則使本技能的拚點威力+1(最多+6)
+    根據自身失去的體力值，使本技能造成的<noparse>傷害增加</noparse>(最多+10%)
+    對次要目標造成的傷害-50%
+    [BeforeAttack] 使本技能的攻擊容量+(最大共鳴數÷2) (最多+2；無條件捨去)
+    [BeforeAttack] 每有1枚硬幣遭到破壞，則使本技能的基礎威力-2(最多-6)
+    [EndSkill] 使自身以外理智值最低的4名友方單位恢復10點理智值
+    [EndSkill] 下回合使全體友方單位獲得2層 [ThatIsRhythm]、1層 [CrimsonDamageUp]、1層 [ScarletDamageUp]、1層 [VioletDamageUp] 以及1層 [Vulnerable]
+    - 若有目標遭到擊殺，則使上述效果再次發動
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_Ego_Personality-12.json|/dataList/8/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: e084bec3f0cd621f05903aaa467f41eaa46022090dc636972af8a4bbc3fe2861
+  zh: |-
+    [CantDuel]
+    本場戰鬥中首次使用時，消耗的罪孽碎片減少1個暴怒、2個怠惰與1個傲慢
+    若自身的 [MlynarWaiting] 層數不低於1層，則改為發動未照耀的榮光 - <noparse>光輝</noparse>
+    本技能不會命中敵方單位、不會觸發守備技能，且不會因外部效果而重複使用
+    [EndSkill] 使自身獲得1層 [MlynarWaiting]
+    [EndSkill] 使自身恢復25點理智值
+    [EndSkill] 下回合使自身獲得1層 [AttackUp]
+  reason: 檢查警告：招式名會被遊戲當成同名狀態的連結（依 docs/research/2026-11-15-game-text-logic/03-keywords.md 的比對規則），用 <noparse> 包住
+  rule: guides/shared/skill-text.md
+- key: Skills_Ego_Personality-12.json|/dataList/8/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: ebca2cb425890820ac6d4f68b62d6c5dedd9794e8b7b02b8f96391fd3e03ee1a
+  zh: |-
+    [CantDuel]
+    本場戰鬥中首次使用時，消耗的罪孽碎片減少1個暴怒、2個怠惰與1個傲慢
+    若自身的 [MlynarWaiting] 層數不低於1層，則改為發動未照耀的榮光 - <noparse>光輝</noparse>
+    本技能不會命中敵方單位、不會觸發守備技能，且不會因外部效果而重複使用
+    [EndSkill] 使自身獲得1層 [MlynarWaiting]
+    [EndSkill] 使自身恢復25點理智值
+    [EndSkill] 下回合使自身獲得<style="highlight">2</style>層 [AttackUp]
+  reason: 檢查警告：招式名會被遊戲當成同名狀態的連結（依 docs/research/2026-11-15-game-text-logic/03-keywords.md 的比對規則），用 <noparse> 包住
+  rule: guides/shared/skill-text.md
+- key: Skills_Ego_Personality-12.json|/dataList/8/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 3a26bb368b84f31203519a0ec5c18bea59d4493cff605db3b8aab2e61487a2b7
+  zh: |-
+    [CantDuel]
+    本場戰鬥中首次使用時，消耗的罪孽碎片減少1個暴怒、2個怠惰與1個傲慢
+    若自身的 [MlynarWaiting] 層數不低於1層，則改為發動未照耀的榮光 - <noparse>光輝</noparse>
+    本技能不會命中敵方單位、不會觸發守備技能，且不會因外部效果而重複使用
+    [EndSkill] 使自身獲得1層 [MlynarWaiting]
+    [EndSkill] 使自身恢復25點理智值
+    [EndSkill] 下回合使自身獲得2層 [AttackUp] 與<style="highlight">1層 [AttackDmgUp]</style>
+  reason: 檢查警告：招式名會被遊戲當成同名狀態的連結（依 docs/research/2026-11-15-game-text-logic/03-keywords.md 的比對規則），用 <noparse> 包住
+  rule: guides/shared/skill-text.md
+- key: Skills_personality-01.json|/dataList/33/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: e8f337f6aa75f4dfdc35969423865998c27c910ff6e479de504e8ec5da074bbd
+  zh: |-
+    [WhenUse] 自身每帶有1層 [BoseProjektil]，則使本技能造成的傷害+10%(最多+70%)
+    [WhenUse] 使自身增加2級 [Breath] 強度
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-01.json|/dataList/34/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 313332ab6f4479cc8ab7184ffce265488d31b028458e250091ae0a507441da92
+  zh: |-
+    [StartBattle] 優先指定體力最低的目標
+    - 若自身的 [BoseProjektil] 層數為7層，則本技能主要目標優先指定友方單位
+    [StartBattle] 自身每帶有3層 [BoseProjektil]，則使本技能的攻擊容量+1(最多+2)
+    [WhenUse] 若自身的 [Breath] 強度不低於5級，則使本技能的硬幣威力+1
+    [WhenUse] 若自身的 [Breath] 回數不低於3回，則使本技能的基礎威力+1
+    [WhenUse] 自身每帶有1層 [BoseProjektil]，則使自身增加1級 [Breath] 強度(最多7級)
+    [EndSkill] 使自身失去(自身的 [BoseProjektil] 層數×2)點理智值(最多失去14點)
+    [EndSkill] 若戰鬥開始時自身的 [BoseProjektil] 層數為7層，則全部消耗
+    - 若已全部消耗且有友方單位陣亡，則使自身恢復20點理智值
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-01.json|/dataList/43/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 156cc62f1cf7b0b4f909f8bbb59d885fc2b4f3262c0bb673ae057635dc06b3e1
+  zh: |-
+    回合開始時，若自身的 [StackYisangSpecialSkill] 為9層，則使本技能轉化為「Furioso-Replica」(每回合最多1次)
+    - 儀錶盤上位於最左側行動槽下方一行的技能優先觸發
+    - [BeforeUse] 若自身的 [StackYisangSpecialSkill] 層數低於9層，則使用3技能
+    以(75-(自身的 [KarmaOfIndexAlly] 層數/2))%的機率使用斬擊武器
+    - 令使用斬擊武器的硬幣造成的傷害+12.5%
+    若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能造成的傷害+10%
+    若自身的 [Breath] 強度與目標的 [Sinking] 強度之和不低於6級，則使本技能的硬幣威力+1
+    [WhenUse] 從本技能的最後一枚硬幣起，使(自身的 [UnlockBuff_Base] 階段)枚硬幣轉化為 [SuperCoin]
+    [WhenUse] 使自身獲得3回 [Breath]
+  reason: 檢查警告：「儀表盤」寫錯字，統一「儀錶盤」；彎引號改「」
+  rule: glossary/terms.yaml
+- key: Skills_personality-01.json|/dataList/43/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 6fd66b75e49bcbcf4f4c6652b12dc52fc8e6a23ec4c260ffe1c57f826fdb9391
+  zh: |-
+    回合開始時，若自身的 [StackYisangSpecialSkill] 為9層，則使本技能轉化為「Furioso-Replica」(每回合最多1次)
+    - 儀錶盤上位於最左側行動槽下方一行的技能優先觸發
+    - [BeforeUse] 若自身的 [StackYisangSpecialSkill] 層數低於9層，則使用3技能
+    以(75-(自身的 [KarmaOfIndexAlly] 層數/2))%的機率使用斬擊武器
+    - 令使用斬擊武器的硬幣造成的傷害<style="highlight">+25%</style>
+    若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能造成的傷害<style="highlight">+20%</style>
+    自身的 [Breath] 強度與目標的 [Sinking] 強度之和<style="highlight">每有6級，使本技能的硬幣威力+1(最多+2)</style>
+    [WhenUse] 從本技能的最後一枚硬幣起，使(自身的 [UnlockBuff_Base] 階段<style="highlight">+1</style>)枚硬幣轉化為 [SuperCoin]
+    [WhenUse] 使自身獲得3回 [Breath]
+    <style="highlight">- 額外使自身增加相當於自身 [UnlockBuff_Base] 階段的 [Breath] 強度</style>
+  reason: 檢查警告：「儀表盤」寫錯字，統一「儀錶盤」；彎引號改「」
+  rule: glossary/terms.yaml
+- key: Skills_personality-01.json|/dataList/55/levelList/0/coinlist/0/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: e695fc02507b766b73a3796c31db2dc60be20168005e42f69a7aa615a810c3bc
+  zh: 本硬幣造成的傷害+100%
+  reason: 檢查警告：硬幣說明要寫「本硬幣」
+  rule: one-off
+- key: Skills_personality-02.json|/dataList/10/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: bd21f560db7815bc41153c50253a44b5aab1710c4209290f531a56e4dd6723f6
+  zh: |-
+    目標每帶有1層 [RedApricotBlossom]，則使本技能造成的傷害+3%
+    <style="highlight">自身每帶有7級 [Breath] 強度，使本技能的硬幣威力+1(最多+3)</style>
+    [WinDuel] 消耗自身一半的 [Breath] 回數並使自身增加相應的 [Breath] 強度(最多10級)
+    <style="highlight">本技能暴擊時不消耗目標的 [RedApricotBlossom] 層數</style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-02.json|/dataList/17/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: f6ec358c9c2273dd24b052331815d76a7e58721d7e7ceba1afd8df5e5ea25976
+  zh: |-
+    [WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限(2×(10-現存 [Charge] 回數))%的體力並使自身的 [Charge] 回數變為10回
+    [WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力+1<style="highlight"></style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-02.json|/dataList/17/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 3f340e01e7a7eea94ef96c8eaaf162db29596ba7897ae8ce1a24900f500b1bb3
+  zh: |-
+    [WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限(2×(10-現存 [Charge] 回數))%的體力並使自身的 [Charge] 回數變為10回
+    [WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力<style="highlight">+2</style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-02.json|/dataList/33/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 76799ba72181e95ad6f34d68c634f44fe424610b79739441620b6a0f0d034318
+  zh: |-
+    [WhenUse] 自身 [Breath] 強度與目標 [Laceration] 強度之和每有4級，則使本技能的硬幣威力+1(最多+2)
+    [WhenUse] 自身每帶有4級 [Breath] 強度，則使本技能造成的傷害+11%(最多+44%)
+    [WhenUse] 使自身獲得2回 [Breath]
+  reason: 檢查警告：KR 4당 +1（最多2）＝每4級加一次，現譯寫成達到4級才加
+  rule: one-off
+- key: Skills_personality-02.json|/dataList/33/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 1f943ef38970d30049b905e022ee8b2befe8d2f63b7d809ccddf7e59b6d2e1fa
+  zh: |-
+    [WhenUse] 自身 [Breath] 強度與目標 [Laceration] 強度之和每有4級，則使本技能的硬幣威力+1(最多+2)
+    [WhenUse] 自身每帶有4級 [Breath] 強度，則使本技能造成的傷害+11%(最多+44%)
+    <style="highlight">[WhenUse] 自身每消耗1層 [ArrowShiFau]，則使本技能造成的傷害+11%(最多+44%)</style>
+    [WhenUse] 使自身獲得2回 [Breath]
+  reason: 檢查警告：KR 4당 +1（最多2）＝每4級加一次，現譯寫成達到4級才加
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/19/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: f09e9a9e624c2ac07757d490a158c1fb13a3e25b0b45e213e7d173a7cbe50ff0
+  zh: |-
+    本技能命中時，使自身恢復造成體力傷害量50%的體力(最多10點)
+    [WhenUse] 自身每帶有10層 [BloodArmorPersonalityFirst]，使本技能的拚點威力+1(最多+2)
+    [WhenUse] 若目標的 [Laceration] 強度不低於10級，則使本技能的硬幣威力+1
+    [WhenUse] 消耗最多50層 [BloodDinner]，每消耗10層 [BloodDinner]，使自身獲得1層 [BloodArmorPersonalityFirst]
+    - 若未消耗 [BloodDinner]，則使自身增加10級 [Laceration] 強度
+    目標每帶有1級 [Laceration] 強度，則使本技能造成的傷害+5%(最多+50%)
+    自身每帶有100層 [BloodDinner_Accumulation]，使本技能造成的傷害+10%(最多+50%)
+    [EndSkill] 若擊殺目標，則獲得30層 [BloodDinner]，並使自身獲得10層 [BloodArmorPersonalityFirst] (每回合最多1次)
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/23/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 3d996475efbdb260912d011655033d865ad7504a8ec8e11a4bedfbba7ac6c64e
+  zh: |-
+    本技能命中時，使自身恢復造成體力傷害量50%的體力(最多20點)
+    [WhenUse] 自身每帶有10層 [BloodArmorPersonalityFirst]，使本技能的基礎威力+1(最多+2)
+    [WhenUse] 若目標的 [Laceration] 強度不低於10級，則使本技能的硬幣威力+1
+    目標每帶有1級 [Laceration] 強度，則使本技能造成的傷害+5%(最多+50%)
+    [WhenUse] 每有100層 [BloodDinner_Common_Accumulation]，則使本技能造成的傷害+20%(最多+100%)
+    [EndSkill] 自身每帶有10層 [BloodArmorPersonalityFirst]，消耗10層 [BloodArmorPersonalityFirst]
+    [EndSkill] 若擊殺目標，則獲得50層 [BloodDinner]，並使自身重新獲得本技能消耗量一半的 [BloodArmorPersonalityFirst] (每回合最多1次)
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/42/levelList/0/coinlist/1/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 8c1afb59dd44060730e75ce2f95b51a435b172c27eda5717d2bab840b7744d69
+  zh: "[OnSucceedAttack] 使目標增加2級 [Sinking] 強度與1回 [Sinking]"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/42/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 0124aacd4618f9b2ee4739ef4f62683cf2920175203452ae5810f5e7626f621e
+  zh: |-
+    若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能的<style="highlight">硬幣威力+1</style>，且暴擊時造成的傷害<style="highlight">+40%</style>
+    當自身帶有的 [Breath] 強度與目標帶有的 [Sinking] 強度之和每有4級，則使本技能的最終威力+1(最多<style="highlight">+4</style>)
+    [StartBattle] 若自身的 [UnlockBuff_Base] 階段在2階以上，則使本技能的所有硬幣轉化為 [SuperCoin]，<style="highlight">並且每到達1階段的 [UnlockBuff_Base]，則使本技能造成的傷害+20%(最多+60%)</style>
+    [WhenUse] 使自身獲得3回 [Breath]
+    <style="highlight">- 根據自身的 [UnlockBuff_Base] 階段，使自身獲得等量的 [Breath] 強度</style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/43/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 63fced84ea362855d7dbfdaa19c1ec70643c48ec7ac5aad216eac7b280a30d8b
+  zh: |-
+    自身每到達1階段的 [UnlockBuff_Base]，則使本技能的最終威力+1(最多+3)
+    [StartBattle] 使自身獲得等同於自身體力上限10%的護盾值(每回合最多1次)
+    - 自身每帶有5層 [KarmaOfIndexAlly]，則使獲得的護盾值-1%；帶有50層或以上的 [KarmaOfIndexAlly] 時，則不會獲得護盾
+    [WhenUse] 使自身獲得2回 [Breath]
+    [EndBattle] 若自身沒有 [UnlockBuff_Base]，則使自身獲得 [UnlockBuffAlly_1] (每回合最多1次)
+    - 將自身的 [BlessingOfIndexPrescriptAlly] 變更為3層
+    - 每增加1層 [BlessingOfIndexPrescriptAlly]，則在下回合開始時使自身獲得5層 [KarmaOfIndexAlly]
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/45/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 032ee5e6310528f298eb324b412d0adbc99fd8a926f383febffcd9acae71314d
+  zh: |-
+    若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能造成的傷害+5%
+    [WhenUse] 使自身獲得3級 [Breath] 強度
+    [EndSkill] 使自身失去6點理智值(每回合最多2次)
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/45/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 93723f9a7d18e48285b02eedb8cdb4899bf28ba01794a9fe61783c5809e07ee2
+  zh: |-
+    若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能造成的傷害+5%
+    <style="highlight">若自身帶有的 [Breath] 強度與目標帶有的 [Sinking] 強度之和不低於6級，則使本技能的硬幣威力+1</style>
+    [WhenUse] 使自身獲得3級 [Breath] 強度
+    [EndSkill] 使自身失去6點理智值(每回合最多2次)
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/58/levelList/0/coinlist/2/coindescs/1/summary
+  raw: raw-20261231
+  kr_sha: 69a449cde430021fa3e6d715db6df97bac46e11d393f23a726e56d704e2ee0aa
+  zh: 暴擊時造成的傷害提升
+  reason: 檢查警告：會被遊戲讀成狀態名稱，改成一般寫法
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/58/levelList/0/coinlist/2/coindescs/7/desc
+  raw: raw-20261231
+  kr_sha: 92b7d42d69192e1b18a7342c723ef1b2e582f5b80945f65d7357a09d79c83ced
+  zh: "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/58/levelList/1/coinlist/2/coindescs/1/summary
+  raw: raw-20261231
+  kr_sha: 69a449cde430021fa3e6d715db6df97bac46e11d393f23a726e56d704e2ee0aa
+  zh: 暴擊時造成的傷害提升
+  reason: 檢查警告：會被遊戲讀成狀態名稱，改成一般寫法
+  rule: one-off
+- key: Skills_personality-03.json|/dataList/58/levelList/1/coinlist/2/coindescs/7/desc
+  raw: raw-20261231
+  kr_sha: 92b7d42d69192e1b18a7342c723ef1b2e582f5b80945f65d7357a09d79c83ced
+  zh: "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_personality-04.json|/dataList/35/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 2e65d6278a7ca97c993f7bf17abc119fc2b7d6ee0bd08be2ba7186f125999590
+  zh: |-
+    <style="highlight">[WhenUse] 自身帶有的 [Breath] 強度與目標帶有的 [Burst] 強度之和每有6級，則使本技能的硬幣威力+1(最多+2)</style>
+    [WhenUse] 使自身獲得1回 [Breath]
+    [OnDirectAttack] 使目標增加1回 [Burst]
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-05.json|/dataList/17/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: a846422d9fed4942a45cffae0c6a7c6c59f87d891d0d4a6c6e8ef22e48a2fb0b
+  zh: |-
+    若自身的速度值高於目標，則根據速度值之差，相應使本技能的硬幣威力增加(速度值每相差3點，使本技能的硬幣威力+1。最多+2)
+    [WhenUse] 若目標的 [Burst] 強度不低於15級且 [Burst] 回數不低於3回，則本技能命中時不消耗目標的 [Burst] 回數，且本技能的效果不會增加 [Burst] 強度
+    [WhenUse] 使自身獲得2回 [Breath]
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-05.json|/dataList/26/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: e6e2f21f35cbff481c1537b3f7109c0296063b04eff05555450b8de67dc26728
+  zh: |-
+    [WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner]，使自身與體力上限最低的1名友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次，不包括層數已達最大值的友方單位)
+    - 優先使屬於<拉．曼查領>與<血魔>(上位眷屬)的友方單位獲得
+    - 若獲得狀態的友方單位屬於<拉．曼查領>，則使其額外獲得1層 [BloodArmorMeursault]
+    - 若未消耗 [BloodDinner]，則使自身增加10級 [Laceration] 強度
+    [WhenUse] 若指定敵方目標帶有的 [Laceration] 強度不低於4，使本技能的硬幣威力 +1
+    <style="highlight">[WhenUse] 若指定敵方目標帶有的 [Laceration] 回數不低於3，使本技能的最終威力 +1</style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-05.json|/dataList/27/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: b0131c3fb81c7c080317db3a1df9bb3e6bb03d9ef23eff49502a6f2af951df9d
+  zh: |-
+    [WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner] 使自身與另一名最大體力值最高的友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次；不包含帶有最大效果層數的友方)
+    - 優先指定隸屬為<拉．曼查領>和<血魔>(高等眷屬)的友方單位
+    - 若該效果指定的友方單位隸屬為<拉．曼查領>，則使其額外獲得1層 [BloodArmorMeursault]
+    - 若本技能未能消耗 [BloodDinner]，則使自身獲得10級 [Laceration] 強度
+  reason: 檢查警告：KR 只有被施加的友方多得1層，現譯連自身也算
+  rule: one-off
+- key: Skills_personality-05.json|/dataList/27/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 40b2fc58a28264aad238906d99223f41032f3bfff87eaab263ce40ac97df1b8b
+  zh: |-
+    [WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner] 使自身與另一名最大體力值最高的友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次；不包含帶有最大效果層數的友方)
+    - 優先指定隸屬為<拉．曼查領>和<血魔>(高等眷屬)的友方單位
+    - 若該效果指定的友方單位隸屬為<拉．曼查領>，則使其額外獲得1層 [BloodArmorMeursault]
+    - 若本技能未能消耗 [BloodDinner]，則使自身獲得10級 [Laceration] 強度
+    <style="highlight">[WhenUse] 指定的敵方目標每帶有4級 [Laceration] 強度，則使本技能的硬幣威力 +1 (最多+2)
+    [WhenUse] 若指定的敵方目標帶有的 [Laceration] 回數不低於3，使本技能的最終威力 +1</style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同；KR 只有被施加的友方多得1層，現譯連自身也算
+  rule: one-off
+- key: Skills_personality-05.json|/dataList/30/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: ce1a615f379cf0a066ec4e233b1607b01a594edb9b7e63d7a5f1e2b604806a1b
+  zh: |-
+    本技能命中目標時，使自身恢復造成傷害量50%的體力 (每次技能最多恢復85點體力)
+    [WhenUse] 主要目標每帶有3級 [Laceration] 強度，則使本技能的拚點威力+2 (最多+8)
+    [WhenUse] 主要目標每帶有2回 [Laceration]，則使本技能造成的傷害+5% (最多+20%)
+    [WhenUse] 使自身以外的(最大共鳴數)名友方單位獲得2層 [BloodArmorMeursault] (最多4名友方；優先指定隸屬<拉．曼查領>的友方，次要指定<血魔>(高等眷屬)；不包含已帶有最大效果層數的友方)
+    [EndSkill] 消耗自身帶有的所有 [BloodArmorMeursault] 層數
+    [EndSkill] 本技能每擊殺1名目標，獲得10層血宴  (每回合最多1次)
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-05.json|/dataList/8/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: d51eff116f69f0aaed93cb2e2a5cffd72da72f7953bfec8624df9490ba4635ca
+  zh: |-
+    <style="highlight">[BeforeAttack] 自身每帶有7級 [Breath] 強度，則使本技能的攻擊容量+1(最多+2)</style>
+    [WhenUse] 直到本技能結束，自身不會因為受到傷害而陷入混亂
+    [WhenUse] 自身每帶有1級呼吸法 強度，則使本技能暴擊時造成的傷害+2%(最多+50%)
+    使本技能暴擊時造成的傷害+<style="highlight">30</style>%
+    自身每失去1%的體力，使本技能造成的傷害+0.5%(最多+25%)
+    <style="highlight">若本技能僅指定1名單位，則使本技能造成的傷害+100%(若是集中遭遇戰，則改為1個部位)</style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-06.json|/dataList/28/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: a4080e35c841a6c841d28592c9e946303ac2e421d37269de9f31d4cc12249bf0
+  zh: |-
+    若自身的 [Charge] 強度不低於2級，則使本技能的硬幣威力+1
+    [WhenUse] 使自身獲得2回 [Charge]
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-06.json|/dataList/28/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 7452c7c8392bf7d268dfb47bc90c31bb8e10b2be34a17b60553be5173450ea45
+  zh: |-
+    <style="highlight">自身每帶有1級 [Charge] 強度，則使本技能造成的傷害+2%(最多+10%)</style>
+    若自身的 [Charge] 強度不低於2級，則使本技能的硬幣威力+1
+    [WhenUse] 使自身獲得2回 [Charge]
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同；照現行技能文字改
+  rule: one-off
+- key: Skills_personality-06.json|/dataList/28/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 82505173eb642e1202490139a0fe47828fa038273b74ecd7c5d8cc8b1cd05c15
+  zh: |-
+    自身每帶有1級 [Charge] 強度，則使本技能造成的傷害<style="highlight">+3%</style>(最多<style="highlight">+15%</style>)
+    若自身的 [Charge] 強度不低於2級，則使本技能的硬幣威力+1
+    <style="highlight">若自身的 [Charge] 回數不低於5回，則使本技能的硬幣威力+1</style>
+    [WhenUse] 使自身獲得2回 [Charge]
+  reason: 檢查警告：照現行技能文字改
+  rule: glossary/terms.yaml
+- key: Skills_personality-06.json|/dataList/32/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 0fd94d9b57e55c3bfef48df44aef400a6d15abec22632baa5a5bf5997efb4273
+  zh: "[StartBattle] 除自身以外的1+(最大共鳴數/3)友方單位獲得1層 [Endurance] (每回合最多1次、每次最多3名；優先使帶有 [SupportProtect] 的友方單位獲得，包含特殊掩護防禦[TabExplain])"
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-07.json|/dataList/45/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 07539b0bd42f0868ca61ec985724671d992c99a1c760e37308980b5f5ef1af50
+  zh: |-
+    [BeforeUse] 若目標帶有5層 [DuelEdgeAlly]，則改為使用「肢解鹿軀」(每回合最多1次)
+    [WhenUse] 若目標的 [Combustion] 強度與 [Vibration] 強度之和不低於6級，則使本技能的硬幣威力+1
+    [WhenUse] 根據目標的 [DuelEdgeAlly] 層數，相應使本技能獲得以下全部效果
+    - 不低於1層：增加的 [Vibration] 強度額外+1級
+    - 不低於2層：增加的 [Vibration] 回數額外+1回
+    - 不低於3層：增加的 [Combustion] 強度額外+1級
+    - 不低於4層：增加的 [Combustion] 回數額外+1回
+    [WhenUse] 若自身帶有 [EvolvingManual] 或目標帶有的 [DuelEdgeAlly] 層數不低於3層，則使本技能的所有硬幣轉變為 [SuperCoin]
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-07.json|/dataList/48/levelList/0/coinlist/3/coindescs/3/desc
+  raw: raw-20261231
+  kr_sha: 92b7d42d69192e1b18a7342c723ef1b2e582f5b80945f65d7357a09d79c83ced
+  zh: "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_personality-07.json|/dataList/9/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: f6ec358c9c2273dd24b052331815d76a7e58721d7e7ceba1afd8df5e5ea25976
+  zh: |-
+    [WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限(2×(10-現存 [Charge] 回數))%的體力並使自身的 [Charge] 回數變為10回
+    [WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力+1<style="highlight"></style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-07.json|/dataList/9/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 3f340e01e7a7eea94ef96c8eaaf162db29596ba7897ae8ce1a24900f500b1bb3
+  zh: |-
+    [WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限(2×(10-現存 [Charge] 回數))%的體力並使自身的 [Charge] 回數變為10回
+    [WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力<style="highlight">+2</style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-08.json|/dataList/28/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 9bb8f536f3cef926e0832d128ab344f591bfdb90c41e6e4560c5b992b57cac14
+  zh: |-
+    [DuelCounter]
+    [StartBattle] [Discard] 自身所有行動槽中級別最低的2個技能(每回合最多1次)
+    [StartBattle] 若本技能使用時位於儀錶盤最左側，下回合使自身帶有的花札變更為與自身基礎攻擊技能相應的隨機花色(每回合最多1次；不會與原有的牌堆相同)
+  reason: 檢查警告：「儀表盤」寫錯字，統一「儀錶盤」；同一技能升級前後，同一行 KR 的寫法不同
+  rule: glossary/terms.yaml
+- key: Skills_personality-09.json|/dataList/12/levelList/1/coinlist/0/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: 6f5955190a56fce552fbebe38d5b60e2b895e6f3304cbe8a9853406013f3b568
+  zh: |-
+    [OnSucceedAttack] 使自身獲得1層 [DevyatDimensionalSack]
+    <style="highlight">- 若自身的 [DevyatDimensionalSack] 層數低於15層，則使自身額外獲得1層 [DevyatDimensionalSack] </style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-09.json|/dataList/13/levelList/1/coinlist/0/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: 6f5955190a56fce552fbebe38d5b60e2b895e6f3304cbe8a9853406013f3b568
+  zh: |-
+    [OnSucceedAttack] 使自身獲得1層 [DevyatDimensionalSack]
+    <style="highlight">- 若自身的 [DevyatDimensionalSack] 層數低於15層，則使自身額外獲得1層 [DevyatDimensionalSack] </style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-09.json|/dataList/13/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 112de5a41c6aa0af5acf635c1a4526aa463e0a2401847da18bfa7192a45b5763
+  zh: |-
+    <style="highlight">自身每帶有10層 [DevyatDimensionalSack] 或目標每帶有6級 [Burst] 強度，則使本技能的硬幣威力+1(最多+2)</style>
+    [WhenUse] 若目標的 [Burst] 強度不低於15級且 [Burst] 回數不低於3回，則本技能命中時不消耗目標的 [Burst] 回數
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-09.json|/dataList/24/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: ce91be20784458714e0215257bb6eb688b425d2efcc3d8050c5abb7eaee07788
+  zh: "[WideAreaRampage]\n[WhenUse] 若自身的 [Breath] 強度與目標的 [Burst] 強度之和為10以上時，則使本技能的硬幣威力+1\n[WhenUse] 使本技能的拚點威力+(自身的 [SnakeStance] 層數)\n[WhenUse] 使自身獲得3層 [SnakeStance]\n[WinDuel] 使所有目標增加1回 [Burst] "
+  reason: 檢查警告：會被遊戲讀成狀態名稱，改成一般寫法
+  rule: one-off
+- key: Skills_personality-09.json|/dataList/24/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: cf80e2324d1fd3dced0ea13d763f11bc1e12940d093d892ecc42a950699b7392
+  zh: "[WideAreaRampage]\n<style=\"highlight\">[WhenUse] 若自身的 [Breath] 強度與目標的 [Burst] 強度之和每有10級，則使本技能的硬幣威力+1(最多+2)</style>\n[WhenUse] 使本技能的拚點威力+(自身的 [SnakeStance] 層數)\n[WhenUse] 使自身獲得3層 [SnakeStance]\n[WinDuel] 使所有目標增加1回 [Burst] "
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同；會被遊戲讀成狀態名稱，改成一般寫法
+  rule: one-off
+- key: Skills_personality-09.json|/dataList/31/levelList/1/coinlist/2/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 7ad7bfb98aae01bf0e43ee1d57f65f3acdbed9226c0f837f8f133a9e30b22a67
+  zh: |-
+    [OnSucceedAttack] 使自身獲得3層 [BlackTearsAlly]
+    <style="highlight">- 戰鬥開始時，自身每帶有2層 [PenetratingSword]，則使自身額外獲得1層 [BlackTearsAlly] (最多2層)</style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同；標籤位置跑到換行前面，照 KR 放回
+  rule: one-off
+- key: Skills_personality-09.json|/dataList/38/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 59e164b5a57cf1a6bdc4a081e5eee5b3d4f6b364e0773a960a79e8a834149519
+  zh: 若目標帶有 [IntenseColorsRodion]，則使本技能造成的傷害+20%
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-09.json|/dataList/39/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 59e164b5a57cf1a6bdc4a081e5eee5b3d4f6b364e0773a960a79e8a834149519
+  zh: 若目標帶有 [IntenseColorsRodion]，則使本技能造成的傷害+20%
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-09.json|/dataList/41/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: 937e648b1e5529d6e6f30e3d12845ef1c9fb1406a49463b8468ce90e2787c33e
+  zh: |-
+    [DuelCounter]
+    若目標帶有 [IntenseColorsRodion]，則使本技能造成的傷害+20%
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-09.json|/dataList/8/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: bce29f6015bff9794f145690faa6069bf3538a3a85a60bd6beada7cb16cb5451
+  zh: |-
+    [WhenUse] 對自身施加2回 [Vibration]
+    <style="highlight">[WhenUse] 若目標的 [Vibration] 強度不低於6級，則使本技能的拚點威力+1</style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-09.json|/dataList/9/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: bce29f6015bff9794f145690faa6069bf3538a3a85a60bd6beada7cb16cb5451
+  zh: |-
+    [WhenUse] 對自身施加2回 [Vibration]
+    <style="highlight">[WhenUse] 若目標的 [Vibration] 強度不低於6級，則使本技能的拚點威力+1</style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-09.json|/dataList/9/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 5e79ec1915d011f8ccb77a21a4e6bf968375b9d2ed4fc51d0d596c89f37d091e
+  zh: |-
+    <style="highlight">目標每帶有1層 [Binding]，使本技能造成的傷害+5%(最多+15%)</style>
+    [WhenUse] 對自身施加2回 [Vibration]
+    [WhenUse] 目標每帶有<style="highlight">6級 [Vibration] 強度，則使本技能的拚點威力+1(最多+2)</style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-10.json|/dataList/52/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: b9b58c57e962f77c77b7614aa65ec3b5c4f0bb85320b2458acb328f4647fab61
+  zh: |-
+    [DuelCounter]
+    [TransformSinclair] 專用技能
+    [StartBattle] 若自身未帶有 [BuffetSinclair] 且自身的 [ChargeRougeAlly] 回數低於15回，則消耗自身體力上限(15-自身目前的 [ChargeRougeAlly] 回數)%的體力，使自身的 [ChargeRougeAlly] 回數增加至15回(每回合最多1次)
+
+    [WhenUse] 目標每帶有4級 [Laceration] 強度，則使本技能的最終威力+1(最多+2)
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-10.json|/dataList/57/levelList/0/coinlist/2/coindescs/4/desc
+  raw: raw-20261231
+  kr_sha: e990a237c04cc24708abe8d6f4294cbb2abac542d281ffd51c8ff2720907b59d
+  zh: "[ReUseOnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]"
+  reason: 檢查警告：和同句型的 [OnSucceedAttack] 統一
+  rule: one-off
+- key: Skills_personality-10.json|/dataList/57/levelList/1/coinlist/2/coindescs/4/desc
+  raw: raw-20261231
+  kr_sha: e990a237c04cc24708abe8d6f4294cbb2abac542d281ffd51c8ff2720907b59d
+  zh: "[ReUseOnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]"
+  reason: 檢查警告：和同句型的 [OnSucceedAttack] 統一
+  rule: one-off
+- key: Skills_personality-10.json|/dataList/6/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: d027e485c7d0abd3e77c7d9ffa043a48de500d6ae32c04d3fa8bfba947bf4084
+  zh: |-
+    若自身的速度值高於目標，則每相差2點，使本技能的硬幣威力+1(最多+3)
+    [WinDuel] 消耗10回 [Breath]，使自身增加(消耗的 [Breath] 回數)級 [Breath] 強度。若目標帶有 [DuelDeclaration_Sinclair]，則改為增加(消耗的 [Breath] 回數×2)級 [Breath] 強度
+    [WinDuel] 若自身在指向目標行動槽中的攻擊技能時觸發了 [OneOnOneDuel]，則使本技能命中時對目標施加1層 [Vulnerable] (每回合最多2層)
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-10.json|/dataList/63/levelList/0/coinlist/2/coindescs/3/desc
+  raw: raw-20261231
+  kr_sha: 1258a58dc8c295e7fc06534a58c882d686cf8889bc4872a72c52f6f7cf25606f
+  zh: "[OnSucceedAttack] 下回合對目標施加1層 [Vulnerable]"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_personality-10.json|/dataList/63/levelList/1/coinlist/2/coindescs/3/desc
+  raw: raw-20261231
+  kr_sha: 1258a58dc8c295e7fc06534a58c882d686cf8889bc4872a72c52f6f7cf25606f
+  zh: "[OnSucceedAttack] 下回合對目標施加1層 [Vulnerable]"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_personality-11.json|/dataList/25/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: fadaf4846b3794128634d2a0961b3bf89ea5e650ab1ff4ac33473fbb5458c21d
+  zh: |-
+    本技能命中時，使自身恢復造成體力傷害量10%的體力(最多20點)
+    [WhenUse] 消耗最多60層 [BloodDinner]，每消耗6層 [BloodDinner]，使自身獲得1層 [BloodScissorPersonalityFirst]
+    - 若未消耗 [BloodDinner]，則使自身增加5級 [Laceration] 強度
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-11.json|/dataList/36/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 6519a6a7bd92f22ba8f5125e78f5775a374b17df3983fc9f843eb63532b0d9a9
+  zh: |-
+    [WhenUse] 下回合使本技能對應行動槽的 [Aggro] +3
+    [WhenUse] 目標的 [Sinking] 強度與 [Vibration] 強度之和每有6級，則使本技能硬幣威力+1(最多+2)
+    <style="highlight">[WhenUse] 若自身帶有 [TheUdjatOutis]，則使本技能拚點威力+1
+    [WinDuel] 對目標施加2層 [SheutFracture]</style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-11.json|/dataList/37/levelList/2/desc
+  raw: raw-20261231
+  kr_sha: 8fd04ec98f814d8d04e16eae6d02a0aca60ebe90dcfd261a631cb7746bdcc4eb
+  zh: |-
+    [WhenUse] 下回合使本技能對應行動槽的 [Aggro] +5
+    [WhenUse] 目標的 [Sinking] 強度與 [Vibration] 強度之和每有6級，則使本技能硬幣威力+1(最多+2)
+    <style="highlight">[WhenUse] 若自身帶有 [TheUdjatOutis]，則使本技能拚點威力+2且造成的傷害+30%
+    [WinDuel] 對目標施加2層 [SheutFracture]</style>
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-11.json|/dataList/43/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: 6381221561bb83f4e5cbbd13f82b5c0a28d27e83dcbe235514ed48e18d247a41
+  zh: |-
+    <style="highlight">[StartBattle] 若嫉妒完全共鳴數總計不低於6時，則改為使用技能「<noparse>仇怨</noparse>踏印」或「即刻處刑」反擊(優先從位於儀錶盤左側的行動槽觸發，每回合最多2次)</style>
+    [StartBattle] 使自身獲得失去體力值<style="highlight">30%</style>的護盾 (每回合最多1次)
+  reason: 檢查警告：슬롯＝行動槽
+  rule: glossary/terms.yaml
+- key: Skills_personality-11.json|/dataList/50/levelList/0/coinlist/1/coindescs/1/desc
+  raw: raw-20261231
+  kr_sha: 5166507ab94f70f2ac422bfa51f0f1da4b614b00fe328ecf33e6358c00688580
+  zh: "[CriticalOnSucceedAttack] 使目標 [VibrationExplosion]；隨後使目標的 [Vibration] 回數減少1回"
+  reason: 檢查警告：同一句 KR 有兩種譯法，統一成較多的那種
+  rule: one-off
+- key: Skills_personality-12.json|/dataList/26/levelList/0/coinlist/0/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: c7f5eeca8dcdc5a8d3a4b5c38b7f414fdf1358a9658461a921a5f7f8221a9529
+  zh: "(目標帶有的 [Burst] 強度+自身帶有的 [Breath] 強度)每有1級，則使本硬幣造成的傷害+5%(最多+150%)"
+  reason: 檢查警告：KR 是每1級 +5%，現譯看起來總共只有 +5%
+  rule: one-off
+- key: Skills_personality-12.json|/dataList/26/levelList/1/coinlist/0/coindescs/0/desc
+  raw: raw-20261231
+  kr_sha: 40c4332a89164e9a0b538cf1fe50c7083154dcbd8d748f51aec978d19a0ceb46
+  zh: "(目標帶有的 [Burst] 強度+自身帶有的 [Breath] 強度)每有1級，則使本硬幣造成的傷害<style=\"highlight\">+10%(最多+200%)</style>"
+  reason: 檢查警告：KR 是每1級 +10%，現譯看起來總共只有 +10%
+  rule: one-off
+- key: Skills_personality-12.json|/dataList/30/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: e114a8bbffb3b13cf8d4721b64c6cc9ee4fcba506612911a893f0dc83bc0a5a1
+  zh: |-
+    [BeforeUse] 若目標帶有 [CriHurtNightStiletto]，則改為使用「夜錐」(每回合最多1次)
+    [WhenUse] 若目標帶有的 [Laceration] 、 [Vibration] 強度合計不低於6級，則使本技能硬幣威力+1
+    [WinDuel] 使目標 [VibrationExplosion] 並減少1回 [Vibration]
+  reason: 檢查警告：同一技能升級前後，同一行 KR 的寫法不同
+  rule: one-off
+- key: Skills_personality-12.json|/dataList/40/levelList/0/desc
+  raw: raw-20261231
+  kr_sha: f4bea877cd79742fe1dd8920b747d8a7890239c34fcfd30f18f363e716982be4
+  zh: |-
+    [StartBattle] 使自身獲得層數相當於自身 [Charge] 強度的 [HighVoltageExoshell] (最多3層，每回合最多1次)
+    [BeforeUse] 若自身的 [Charge] 強度不低於3級，則使用「最大輸出 - 超高壓電流放電」(每回合最多1次)
+    [WhenUse] 若自身的 [Charge] 強度不低於3級，則使本技能的硬幣威力+1
+    - 若自身的 [Charge] 強度不低於3級，則使本技能最後一枚硬幣轉化為 [SuperCoin]
+    [WhenUse] 若自身的 [Charge] 回數不低於10回，則消耗10回 [Charge] 並使本技能的硬幣威力+2
+  reason: 檢查警告：彎引號改「」，兩個等級統一
+  rule: one-off
+- key: Skills_personality-12.json|/dataList/40/levelList/1/desc
+  raw: raw-20261231
+  kr_sha: d0fec9a92ca90c9aa5bee01c43e4b605990581bf57bdfaf30e5c11611abf8f4c
+  zh: |-
+    [StartBattle] 使自身獲得層數相當於自身 [Charge] 強度的 [HighVoltageExoshell] (最多<style="highlight">5</style>層，每回合最多1次)
+    [BeforeUse] 若自身的 [Charge] 強度不低於3級，則使用「最大輸出 - 超高壓電流放電」(每回合最多1次)
+    [WhenUse] 若自身的 [Charge] 強度不低於3<style="highlight">/5</style>級，則使本技能的硬幣威力+1<style="highlight">/+2</style>
+    - 若自身的 [Charge] 強度不低於3級，則使本技能最後一枚硬幣轉化為 [SuperCoin]
+    [WhenUse] 若自身的 [Charge] 回數不低於10回，則消耗10回 [Charge] 並使本技能的硬幣威力+2
+  reason: 檢查警告：彎引號改「」，兩個等級統一
+  rule: one-off
+- key: Skills_personality-x1p1c1.json|/dataList/45/levelList/0/name
+  raw: raw-20261231
+  kr_sha: b392e04c7b910acca135a3ce1c7e87c0ddbb9540caf697af72ce7e238c4c50ef
+  zh: 站鬥力……
+  reason: 檢查警告：半形「...」改「……」
+  rule: one-off
+- key: StoryData/4D304B.json|/dataList/67/content
+  raw: raw-20261231
+  kr_sha: 30b10ae3c23b9cb639528569cce1cdb0d022c629ac498a111e783362530e4732
+  zh: 在這個心像以物理形式呈現的空間內，阻止他誤入歧途。
+  reason: 檢查警告：심상＝心像
+  rule: glossary/terms.yaml
+- key: StoryData/5D101B.json|/dataList/44/content
+  raw: raw-20261231
+  kr_sha: 47a0a36994201f9be868afda51b017c215fc6398021f8b6c3948da055a4e76dc
+  zh: "……果然，沒有計畫這件事反而成為了計畫本身。"
+  reason: 檢查警告：臺灣用字（詞彙表禁用「計劃」）
+  rule: glossary/terms.yaml
+- key: StoryData/E091X.json|/dataList/33/content
+  raw: raw-20261231
+  kr_sha: e64c18f7c8f4ce16f0ebba32725d4072ffa59752d55db65d58783d4c6e6c13e3
+  zh: "……我嚐過這個。"
+  reason: 檢查警告：半形「...」改「……」
+  rule: one-off
+- key: StoryData/E100X.json|/dataList/62/content
+  raw: raw-20261231
+  kr_sha: 5f9865678308ea2f0bcb629383a57ff03ecb1bb60c2db3aaaa99767eaceb1d13
+  zh: 啊，對了！但丁。總有一天，去一趟圖書館吧。
+  reason: 檢查警告：同一句劇情重播，兩種譯法擇一
+  rule: one-off
+- key: StoryData/E301A.json|/dataList/31/place
+  raw: raw-20261231
+  kr_sha: 1ff632203992245f674897bc0ab654232c3606831987ab44ea4b7a5a94dd931c
+  zh: 銀鳳炸雞酒吧前
+  reason: 檢查警告：同一地點兩種寫法；其他地點「앞」都寫「…前」
+  rule: one-off
+- key: StoryData/E302B.json|/dataList/0/place
+  raw: raw-20261231
+  kr_sha: 1ff632203992245f674897bc0ab654232c3606831987ab44ea4b7a5a94dd931c
+  zh: 銀鳳炸雞酒吧前
+  reason: 檢查警告：同一地點兩種寫法；其他地點「앞」都寫「…前」
+  rule: one-off
+- key: StoryData/E626B.json|/dataList/128/content
+  raw: raw-20261231
+  kr_sha: bc23ce6aa3a15249a74193c0a23c7eb4f5bc7f03fed38e7e85c4ecb878dc661e
+  zh: 這樣啊……你就是那個約定的時鐘嗎……
+  reason: 檢查警告：同一句劇情重播，兩種譯法擇一
+  rule: one-off
+- key: StoryData/E714B.json|/dataList/56/content
+  raw: raw-20261231
+  kr_sha: a8227aead8775c0b58efdcdc68142f988657809a4406dc9d3d2d781356789d40
+  zh: 之後……將通過鏡像迷宮抵達我心像的最深處，就像至今為止對付其他扭曲一樣來對付變成扭曲的我。
+  reason: 檢查警告：漏了「心像」
+  rule: glossary/terms.yaml
+- key: StoryData/E723B.json|/dataList/63/content
+  raw: raw-20261231
+  kr_sha: ba64c4aa1dbbf78afdc8566df3253d525cad3ececb035f77fb5c51e737d9cf44
+  zh: 那樣的話，我們現在應該已經在他們的計畫之內了。恐怕之前持續不斷的襲擊也很可能是……計畫好的游擊戰……
+  reason: 檢查警告：臺灣用字（詞彙表禁用「計劃」）
+  rule: glossary/terms.yaml
+- key: StoryData/P10414.json|/dataList/50/content
+  raw: raw-20261231
+  kr_sha: b9e1fc3774e218d281daee38b43c8d4112f6aff8b59c76d8a96e5016b424b01b
+  zh: "……空．荒。"
+  reason: 檢查警告：半形「...」改「……」
+  rule: one-off
+- key: StoryData/P10612.json|/dataList/68/content
+  raw: raw-20261231
+  kr_sha: 12061297dc940d845106372462d5bcaa81806e8c744b34fdd5a25978cf3331ab
+  zh: 發現了鮮嫩的青草！
+  reason: 檢查警告：劇情裡重播的人格語音，照語音的譯法
+  rule: one-off
+- key: StoryData/P10612.json|/dataList/69/content
+  raw: raw-20261231
+  kr_sha: f267e45c9c819914484891bbceca6fb5edd55701829806ce028de3d47c312f4b
+  zh: 裝甲增壓……施行。
+  reason: 檢查警告：劇情裡重播的人格語音，照語音的譯法（被動名稱也是「裝甲增壓」）
+  rule: one-off
+- key: StoryData/P11102.json|/dataList/3/content
+  raw: raw-20261231
+  kr_sha: f07b7be8eb67e80b424de170fe413425379bb26e2c7df562463096f17dcbc634
+  zh: 多麼具有諷刺意義，你在你弟子的劍下喪命，被你教給她的技能打倒。
+  reason: 檢查警告：제자＝弟子
+  rule: glossary/terms.yaml
+- key: StoryData/P11215.json|/dataList/66/content
+  raw: raw-20261231
+  kr_sha: 9e5f98ca051e21489675a37039e3c1ba08d705dc5a0430eee4a1239edd34e006
+  zh: 無論是讓E.G.O綻放，還是變化成扭曲都做不到的殘渣。
+  reason: 檢查警告：E.G.O 的 개화＝綻放
+  rule: glossary/terms.yaml
+- key: StoryData/PC13B.json|/dataList/128/content
+  raw: raw-20261231
+  kr_sha: a5cad4cb2b69f036d0704ae9f401f6651734c752d7c24f8d349d99a0e56aff73
+  zh: "……恐怕，很有可能已經具備了綻放的條件。"
+  reason: 檢查警告：E.G.O 的 개화＝綻放
+  rule: glossary/terms.yaml
+- key: StoryData/S310B.json|/dataList/29/place
+  raw: raw-20261231
+  kr_sha: 67f340b17bae73f4c18d076d77ef70276a6fc649b1d01e6a970a03b813fcc302
+  zh: 通往卡爾夫鎮的路上
+  reason: 檢查警告：칼프 마을＝卡爾夫鎮
+  rule: glossary/terms.yaml
+- key: StoryData/S802B.json|/dataList/58/content
+  raw: raw-20261231
+  kr_sha: 1bf00716aa8f891a6e9cdc0c1c87f59529a9f62c6769f868e98940bf805cc437
+  zh: <……哦，索德不是沒被邀請嗎？>
+  reason: 檢查警告：半形「...」改「……」
+  rule: one-off
+- key: StoryData/S805B.json|/dataList/49/content
+  raw: raw-20261231
+  kr_sha: 71e10b289e7cd68ad31c3716e751095250e4f356fe004e979e862de76255ee3e
+  zh: 那是靠近金枝、與鴻璐的心像共鳴的景象。
+  reason: 檢查警告：심상＝心像
+  rule: glossary/terms.yaml
+- key: StoryData/S919B.json|/dataList/43/content
+  raw: raw-20261231
+  kr_sha: 433108ccaf1369d937caf2d313b2befe71ca0059321fe5cbeb7186b42fca1835
+  zh: 我……連外頭清爽的空氣都無法盡情呼吸。
+  reason: 檢查警告：同一句劇情重播，兩種譯法擇一
+  rule: one-off
+- key: StoryData/S919B.json|/dataList/45/content
+  raw: raw-20261231
+  kr_sha: 690c634a41406fac179a675d72a5e88e95a3f27859aec1ab34b31d9ef9e278e3
+  zh: 更不能隨性地穿梭於翼與後巷之間了啊。
+  reason: 檢查警告：同一句劇情重播，兩種譯法擇一
+  rule: one-off
+- key: StoryData/S919B.json|/dataList/65/content
+  raw: raw-20261231
+  kr_sha: 421ed8dd97b2d03f56f4043950153ccb60db2d421578a885da35dfd095492451
+  zh: 好像在向良秀展示一般，那個人擋下了環指弟子的攻擊。
+  reason: 檢查警告：제자＝弟子
+  rule: glossary/terms.yaml
+- key: StoryData/S919B.json|/dataList/71/content
+  raw: raw-20261231
+  kr_sha: 7c6af46f96bb8c180b2dc9149e51cad21604ad1de685bfd677a3f96a0f56775d
+  zh: 放著不管開始互相爭執的環指弟子和小指弟子，我們從另一條路撤離了。
+  reason: 檢查警告：제자＝弟子
+  rule: glossary/terms.yaml
+- key: StoryData/S945A.json|/dataList/0/content
+  raw: raw-20261231
+  kr_sha: 35f19f9a84c555731b382669a3d63554162036b42e3a00a89253329e183ad046
+  zh: "……恢復原狀了對吧？"
+  reason: 檢查警告：半形「...」改「……」
+  rule: one-off
+- key: StoryTheaterDanteNoteDetail.json|/dataList/10/desc
+  raw: raw-20261231
+  kr_sha: d3e71378291b9ed8cd2a598a475caa78b4267127ecaaaaf02a5676a8e28c49b0
+  zh: |-
+    - 其巢位於11區。
+    - 記憶中揮之不去的檢查站一役裡，就像那些不斷重傷而復愈的守衛……K公司的奇點能夠對使用者進行持續不斷的治療，或者更確切的說，賦予使用者再生的能力。
+    浮士德將其稱作 「海拉創生」，但其他都市居民們似乎將這種技術統稱為 「HP彈」或者 「HP安瓿」。
+    拜其所賜，罪人們全軍覆沒，而我在承受他們的痛苦的過程中也差點昏厥……
+    但就事論事，多虧了那叫做HP安瓿的東西我之前被融化的下半身才能復原。
+    - 據了解，K公司正在藉此之利開展各種業務。
+  reason: 檢查警告：KR 這行沒有「- 」
+  rule: one-off
+- key: StoryTheaterDanteNoteDetail.json|/dataList/5/desc
+  raw: raw-20261231
+  kr_sha: 6950cc2c453c7ca0918523a99482e77302bb7fe0cfa8c9d81c5b1c7dc235fc42
+  zh: |-
+    - LCB，看起來指代的就是跟我一起坐在巴士上的這十二個人。
+    - 根據其交流過程中我所聽到的內容進行推測，他們似乎以與我類似的方式「加入」了這家公司，但不知為何他們好像有著被囚禁之人的名謂。
+    - 我向維吉里烏斯詢問了這個稱謂的意思，但他並沒有給出明確的答覆。
+    已經有好幾個問題都被他用「反正你到時候就會明白……」之類的話給敷衍過去了。
+    ……看來除了把獲知的所有新資訊認真記錄下來之外我已別無選擇。
+  reason: 檢查警告：KR 這行沒有「- 」
+  rule: one-off
+- key: StoryTheaterDanteNoteDetail_3.json|/dataList/3/desc
+  raw: raw-20261231
+  kr_sha: 3fa2a821ea8f7bf63217f7f34173803775491aba30d2f59e09c0e095d7098a0f
+  zh: |-
+    - 其巢位於18區。
+    - 聽了與R公司有關的罪人們的說法，R公司與我所熟知的翼之間有些不同。
+    一家翼通常會利用奇點提供各式各樣的便利技術來豐富人們的生活，但R公司卻並非如此，而是致力於提供類似傭兵一樣的武力支援。
+    - R公司之所以能夠躋身翼的行列，似乎是得益於他們所提供的軍事服務的品質。
+    奧提斯補充道，戰鬥中士兵的數量固然重要，但士兵的實戰經驗以及精神狀態也同樣關鍵。
+    從這方面來看，R公司的戰鬥專員們（軍人？還是說員工？）雖然數量眾多，但每個人都堪稱是不會被戰鬥所動搖的殺人兵器。
+    格里高爾補充道，但凡不會因喪失戰意而從前線逃跑或是陷入恐慌，就已經是士兵中的佼佼者了。
+    他們是有類似於戰爭模擬訓練室一樣的地方嗎？
+  reason: 檢查警告：KR 是罪人們說的，不是人格
+  rule: one-off
+- key: StoryTheaterDanteNoteDetail_4.json|/dataList/9/desc
+  raw: raw-20261231
+  kr_sha: 79fcfc889466adbcadf34f171d08147848afa8e47a430acfba1782c841713fdb
+  zh: |-
+    - 與1號線的藍色不同，這裡的色調是綠色的。我想這些顏色的變化取決於線路的編號。
+    - 這次也遇到了曾在鏡像迷宮見過、但沒有交戰過的異想體。
+    - 大家在看到2號線的站點數量明顯比1號線少得多時都歡呼起來……直到李箱注意到牆上的一些符號，然後推測出我們應該多次通過這條線路。
+    - 每次新的循環都會增加一個新的站點，當然我們還是得先通過前面的站點。
+    - 大概在我們進行第四次循環的時候，希斯克利夫開始大聲抱怨說他已經厭倦了重複著一遍又一遍地做同樣的事。一些罪人看起來也同樣變得越來越焦躁不安，多虧了李箱說牌子上似乎寫著第五次循環就是最後一次必須完成的循環，這才避免了危機。
+    - 在完成第五次循環之後，我們在失物招領處找到了一大批各種各樣的資源。據我所知，每條線路都將會有不同的路線和需要達成的條件。
+  reason: 檢查警告：漏了「鏡像迷宮」
+  rule: one-off
+- key: StoryTheaterPersonality.json|/dataList/115/content
+  raw: raw-20261231
+  kr_sha: 4a2987fd8b38eb3c5dfdd3106de5316ea3d75d41244bfdbb4d0a60d47f9265bf
+  zh: 準執柄者：辛克萊的故事
+  reason: 檢查警告：其他故事標題都寫「：」
+  rule: one-off
+- key: TutorialDesc0-4.json|/dataList/49/content
+  raw: raw-20261231
+  kr_sha: 8a3b521555f5445c76afac07fe411484217a2dc16c1677ac24236776525a74af
+  zh: |-
+    一般遭遇戰中，只有已達成EX CLEAR的關卡才能使用自動選擇；集中遭遇戰則從一開始就能使用。
+    自動選擇無法考慮到各種戰況，使用時請多加留意。
+  reason: 檢查警告：漏了「集中遭遇戰一開始就能用」，現譯會讓人以為都要 EX CLEAR
+  rule: one-off
+- key: TutorialDesc0-4.json|/dataList/8/content
+  raw: raw-20261231
+  kr_sha: 16dc685a4ba9ece3b04b26844bce3f4ae88e74121eab557725cb4fc7c4739870
+  zh: 場下的人格透過其支援被動技能來輔助戰鬥。
+  reason: 檢查警告：KR 是人格，不是罪人
+  rule: one-off
+- key: TutorialMainUIText.json|/dataList/1172/content
+  raw: raw-20261231
+  kr_sha: 102e9edce490634b5a02ca741cbffd00d1f2108994a0cfde4a7c07426d86ecff
+  zh: 當戰鬥進行超過12回合或選擇戰鬥結束時，可保存BOSS當前階段、體力、理智值、剩餘的罪孽碎片，由下個編成繼承並接續戰鬥。
+  reason: 檢查警告：KR 정신력＝理智值，不是能力提升
+  rule: one-off
+- key: TutorialMainUIText.json|/dataList/273/content
+  raw: raw-20261231
+  kr_sha: f3a6b56e13fa86cb5e458dde07c575297abe0a46fefc5362e971c9d990456bce
+  zh: |-
+    參加戰鬥的人格的體力和理智值，在參加下一關卡的戰鬥時維持不變。
+    相反地，如果該人格不參加下一關卡的戰鬥而休息，則進入再下一個關卡時，體力將完全恢復，理智值將重置為0點。
+    但是，如果理智值不低於0點，則不會重置。
+  reason: 檢查警告：정신력＝理智值、스테이지＝關卡
+  rule: glossary/terms.yaml
+- key: TutorialMainUIText.json|/dataList/520/content
+  raw: raw-20261231
+  kr_sha: ab4e666c0aae100ff65dda1537897a2b795a0320aaa62861e3e8b87a3b91302d
+  zh: 可以消耗經費治療友方單位、追加編隊或強化E.G.O飾品。
+  reason: 檢查警告：兩處譯法不同，照 KR 統一
+  rule: one-off
+- key: TutorialMainUIText.json|/dataList/722/content
+  raw: raw-20261231
+  kr_sha: 79bb1b12bb3151db33db787da7fb945952fc9a4b414d19cf098cce5a5d01ddb2
+  zh: |-
+    出戰人員陣亡時，將由待命人員按照編隊順序進行補位。
+
+    待命人員參與戰鬥時，會依編隊順序對應的起始理智值，恢復該單位的理智值。
+
+    在一部分連續戰鬥中，待命人員參與戰鬥時將獲得額外效果。
+
+    請活用該機制，制定編隊順序。
+  reason: 檢查警告：漏了「待命人員上場時依順序恢復理智值」整段
+  rule: one-off
+- key: TutorialMainUIText.json|/dataList/912/content
+  raw: raw-20261231
+  kr_sha: 425890158ee6978278b68a3c1e434ff0d2dda74a555447758e0035481c428ff6
+  zh: 可以查看人格技能的攻擊類型、罪孽屬性、數值，以及抗性。
+  reason: 檢查警告：내성＝抗性（「耐性」是其中一級）
+  rule: glossary/terms.yaml
+- key: TutorialMirrorDungeon.json|/dataList/132/content
+  raw: raw-20261231
+  kr_sha: 1ad1421c1c84fa708d74e8738ee4e9824f8af2ac3bd0d45bd06cbf1271eacc6f
+  zh: 可以從遭遇戰獎勵卡中獲得各種資源，如經費、E.G.O飾品或罪孽碎片。
+  reason: 檢查警告：KR E.G.O 자원＝罪孽碎片
+  rule: one-off
+- key: TutorialMirrorDungeon.json|/dataList/58/content
+  raw: raw-20261231
+  kr_sha: ab4e666c0aae100ff65dda1537897a2b795a0320aaa62861e3e8b87a3b91302d
+  zh: 可以消耗經費治療友方單位、追加編隊或強化E.G.O飾品。
+  reason: 檢查警告：兩處譯法不同，照 KR 統一
+  rule: one-off
+- key: TutorialRenewalDesc.json|/dataList/173/content
+  raw: raw-20261231
+  kr_sha: 211c36e2627d7904a41911dbdffd60d96c3821282aabb9d4380e0709bf13dd46
+  zh: 成為敵方目標的友方將<color=#f8c200>無視速度值並進行拚點<color=#ebcaa2>。
+  reason: 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
+  rule: one-off
+- key: TutorialRenewalDesc.json|/dataList/51/content
+  raw: raw-20261231
+  kr_sha: 1580c69abbbd4e85d9b359a8c55a4b034faceb22315b2e832ab9203b2b1c8944
+  zh: |-
+    所有單位都有具有<color=#f8c200>抗性<color=#ebcaa2>。
+    在這個介面可以查看<color=#f8c200>弱點屬性<color=#ebcaa2>。
+  reason: 檢查警告：내성＝抗性（「耐性」是其中一級）
+  rule: glossary/terms.yaml
+- key: TutorialRenewalDesc.json|/dataList/70/content
+  raw: raw-20261231
+  kr_sha: 1879326bddf5d046df5749375721548f679dfb1039a114c90e3ba7d81b5a4959
+  zh: |-
+    觸發<color=#f8c200><共鳴><color=#ebcaa2>的技能會根據<color=#f8c200>共鳴技能的數量<color=#ebcaa2>而獲得一定程度的強化，<color=#f8c200>且參與順序越靠後的技能<color=#ebcaa2>，其效果會越顯著。
+
+    <color=#f8c200><完全共鳴><color=#ebcaa2>時，參與完全共鳴的<color=#f8c200>所有技能都會適用強化效果<color=#ebcaa2>。
+  reason: 檢查警告：多出假名「は」
+  rule: one-off
+- key: TutorialRenewalDesc.json|/dataList/88/content
+  raw: raw-20261231
+  kr_sha: 66fa69785c7a64b919d86750c6c3abaed68ef2e784b37ca824f078a2656e1afc
+  zh: 接著，點擊浮士德的頭像生成<color=#f8c200><閃避><color=#ebcaa2>技能。
+  reason: 檢查警告：회피＝閃避（遊戲內技能類型名稱）
+  rule: glossary/terms.yaml
+- key: TutorialRenewalDesc.json|/dataList/93/content
+  raw: raw-20261231
+  kr_sha: 1ee0212cc646e49416722bbce24d4434703b582707922ebf00d8ee9c6f614188
+  zh: |-
+    若<color=#f8c200><閃避><color=#ebcaa2>技能的最終威力不低於對手的攻擊技能，對方的攻擊將會完全<color=#f8c200>無效<color=#ebcaa2>。
+    迴避技能將根據對方的攻擊技能硬幣數進行判定，若最終威力低於對手的攻擊技能將會直接承受該傷害，請多加注意。
+  reason: 檢查警告：회피＝閃避（遊戲內技能類型名稱）
+  rule: glossary/terms.yaml
+- key: UI_Mission_MirrorDungeon6Event.json|/dataList/33/content
+  raw: raw-20261231
+  kr_sha: 184d2384516d1b3add204cb63665ca5e7b8c919fcd12287727523e820b5f18d9
+  zh: 選擇至少1項「理智衰弱」的制約並完成鏡像迷宮
+  reason: 檢查警告：制約名稱是「理智衰弱I／II」
+  rule: glossary/terms.yaml
+- key: Walpu6EventText.json|/dataList/3/content
+  raw: raw-20261231
+  kr_sha: 68dbeca55077102b423a3ee90c446226009b99d6ec0f089d4fb4466a17b737af
+  zh: 在單次戰鬥中，在被遺忘的騎士之劍召喚後沒有使其復活的條件下通關
+  reason: 檢查警告：同一把劍的名稱，一起統一
+  rule: one-off

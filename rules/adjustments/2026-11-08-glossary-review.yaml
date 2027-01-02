@@ -43,8 +43,8 @@
 - key: EGOgift_lcbcheckup-re.json|/dataList/4/simpleDesc/1/simpleDesc
   raw: raw-20261105
   kr_sha: 6fd2bc4dd4eca03f4f5167b7e7a430e7ff25d33330341f862c4a0644dc8eb759
-  zh: 與速度較低的敵人拚點時，增加最終威力[TabExplain]並使造成的傷害增加[TabExplain]
-  reason: 「최종 위력」寫「最終威力」（詞彙表；EN Final Power），不是拚點威力
+  zh: 與速度值較低的敵人拚點時，增加最終威力[TabExplain]並使造成的傷害增加[TabExplain]
+  reason: 「최종 위력」寫「最終威力」（詞彙表；EN Final Power），不是拚點威力；2027-01-02 檢查警告：戰鬥數值的 속도＝速度值（多數已這樣寫）
   rule: glossary/terms.yaml
 - key: StoryData/4D301B.json|/dataList/22/content
   raw: raw-20261105

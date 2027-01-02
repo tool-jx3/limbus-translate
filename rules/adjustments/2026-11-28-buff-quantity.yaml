@@ -58,8 +58,8 @@
 - key: Passives_Enemy-a1c8p1.json|/dataList/11/desc
   raw: raw-20261126
   kr_sha: b31c56f9d66cc331f9c5257b28208cb25aa298fce240319ca3c7933b18d20033
-  zh: "回合結束時，對全體敵方單位施加等同於自身登場後經過回合數的 [Poison] 層數(最多5層)\n若此單位自行死亡，則對全體敵方單位施加 (經過回合數×5) 層的 [Poison] (最多25層)及2回 [Burst] "
-  reason: 12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），[Poison] 只有層數。使用者同意依據明確者照改 2026-11-28
+  zh: "回合結束時，對全體敵方單位施加等同於自身登場後經過回合數的 [Poison] 層數(最多5層)\n若此單位自行死亡，則下回合對全體敵方單位施加 (經過回合數×5) 層的 [Poison] (最多25層)及2回 [Burst] "
+  reason: 12-buff-quantities：詳細框依靜態資料顯示強度／回數／層數（研究報告 12-buff-quantities.md），[Poison] 只有層數。使用者同意依據明確者照改 2026-11-28；2027-01-02 檢查警告：漏了「下回合」
   rule: guides/shared/skill-text.md
 - key: Skills_Abnormality-a1c7p3.json|/dataList/22/levelList/0/coinlist/0/coindescs/0/desc
   raw: raw-20261126
