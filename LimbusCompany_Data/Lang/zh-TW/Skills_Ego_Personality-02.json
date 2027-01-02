@@ -218,7 +218,7 @@
           "level": 3,
           "name": "永恆",
           "abName": "時間鴨",
-          "desc": "若目標的速度值低於自身，則使本技能造成的傷害+(<style=\"highlight\">3.5</style>×速度值之差)%(最多+<style=\"highlight\">35%</style>)\n[BeforeAttack] 若最大共鳴數不低於3，則使目標增加(最大共鳴數×2)級 [Vibration] 強度(最多5級)\n<style=\"highlight\">- 若該最大共鳴為怠惰完全共鳴，則根據增加的 [Vibration] 強度，對目標施加相應回數的 [Vibration] (最多5回)</style>\n[EndSkill] 3回合內，回合結束時使自身失去10點理智值",
+          "desc": "若目標的速度值低於自身，則使本技能造成的傷害+(<style=\"highlight\">3.5</style>×速度值之差)%(最多+<style=\"highlight\">35%</style>)\n[BeforeAttack] 若最大共鳴數不低於3，則使目標增加(最大共鳴數)級 [Vibration] 強度(最多5級)\n<style=\"highlight\">- 若該最大共鳴為怠惰完全共鳴，則根據增加的 [Vibration] 強度，對目標施加相應回數的 [Vibration] (最多5回)</style>\n[EndSkill] 3回合內，回合結束時使自身失去10點理智值",
           "coinlist": [
             {
               "coindescs": [

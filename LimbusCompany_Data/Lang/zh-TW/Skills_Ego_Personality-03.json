@@ -843,7 +843,7 @@
           "level": 4,
           "name": "極限逆位．阿爾卡那．光破斬 - 憎惡滅絕",
           "abName": "憎惡女王",
-          "desc": "[CantIdentify]\n隨機指定目標\n[BeforeAttack] 使本技能攻擊容量+(自身 [Charge] )強度(最多+5)\n- 自身帶有 [NoVillain] 時，改為使本技能攻擊容量+(自身 [Charge] 強度+1)(最多+5)\n\n[BeforeAttack] 消耗自身所有 [Charge] 回數，每消耗1回 [Charge]，則使本技能造成的傷害<style=\"highlight\">+2.5</style>%(最多+<style=\"highlight\">50</style>%)\n\n[BeforeAttack] 主要目標帶有 [VillainMark] 時，則自身每帶有1級 [Charge] 強度，使本技能造成的傷害+5%(最多+25%)\n- 自身帶有 [HystericGauge] 時，則改為自身每帶有1級 [Charge] 強度，使本技能造成的傷害+<style=\"highlight\">10</style>%(最多+<style=\"highlight\">50</style>%)\n\n[BeforeAttack] 每有2個嫉妒共鳴數，使本技能造成的傷害<style=\"highlight\">+10</style>%(最多<style=\"highlight\">+30</style>%，無條件捨去)\n\n[BeforeAttack] 本技能每有1枚硬幣被破壞，使本技能的基礎威力-12(最多-24)\n\n[EndSkill] 若自身為腦葉公司E.G.O:: 以愛與憎惡之名 唐吉訶德，則對自身施加1層 [HystericGauge]",
+          "desc": "[CantIdentify]\n隨機指定目標\n[BeforeAttack] 使本技能攻擊容量+(自身 [Charge] 強度)(最多+5)\n- 自身帶有 [NoVillain] 時，改為使本技能攻擊容量+(自身 [Charge] 強度+1)(最多+5)\n\n[BeforeAttack] 消耗自身所有 [Charge] 回數，每消耗1回 [Charge]，則使本技能造成的傷害<style=\"highlight\">+2.5</style>%(最多+<style=\"highlight\">50</style>%)\n\n[BeforeAttack] 主要目標帶有 [VillainMark] 時，則自身每帶有1級 [Charge] 強度，使本技能造成的傷害+5%(最多+25%)\n- 自身帶有 [HystericGauge] 時，則改為自身每帶有1級 [Charge] 強度，使本技能造成的傷害+<style=\"highlight\">10</style>%(最多+<style=\"highlight\">50</style>%)\n\n[BeforeAttack] 每有2個嫉妒共鳴數，使本技能造成的傷害<style=\"highlight\">+10</style>%(最多<style=\"highlight\">+30</style>%，無條件捨去)\n\n[BeforeAttack] 本技能每有1枚硬幣被破壞，使本技能的基礎威力-12(最多-24)\n\n[EndSkill] 若自身為腦葉公司E.G.O:: 以愛與憎惡之名 唐吉訶德，則對自身施加1層 [HystericGauge]",
           "coinlist": [
             {
               "coindescs": [

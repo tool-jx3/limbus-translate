@@ -1991,7 +1991,7 @@
         {
           "level": 1,
           "name": "貫穿",
-          "desc": "[WhenUse] 自身每帶有1層 [BoseProjektil]，使本技能造成的傷害+10%(最多+70%)\n[WhenUse] 使自身增加2級 [Breath] 強度",
+          "desc": "[WhenUse] 自身每帶有1層 [BoseProjektil]，則使本技能造成的傷害+10%(最多+70%)\n[WhenUse] 使自身增加2級 [Breath] 強度",
           "coinlist": [
             {
               "coindescs": [
@@ -2098,7 +2098,7 @@
         {
           "level": 3,
           "name": "調整目標射擊",
-          "desc": "[StartBattle] 優先指定體力最低的目標\n- 若自身的 [BoseProjektil] 層數為7層，則本技能主要目標優先指定友方單位\n[StartBattle] 自身每帶有3層 [BoseProjektil]，使本技能的攻擊容量+1(最多+2)\n[WhenUse] 若自身的 [Breath] 強度不低於5級，則使本技能的硬幣威力+1\n[WhenUse] 若自身的 [Breath] 回數不低於3回，則使本技能的基礎威力+1\n[WhenUse] 自身每帶有1層 [BoseProjektil]，則使自身增加1級 [Breath] 強度(最多7級)\n[EndSkill] 使自身失去(自身的 [BoseProjektil] 層數×2)點理智值(最多失去14點)\n[EndSkill] 若戰鬥開始時自身的 [BoseProjektil] 層數為7層，則全部消耗\n- 若已全部消耗且有友方單位陣亡，則使自身恢復20點理智值",
+          "desc": "[StartBattle] 優先指定體力最低的目標\n- 若自身的 [BoseProjektil] 層數為7層，則本技能主要目標優先指定友方單位\n[StartBattle] 自身每帶有3層 [BoseProjektil]，則使本技能的攻擊容量+1(最多+2)\n[WhenUse] 若自身的 [Breath] 強度不低於5級，則使本技能的硬幣威力+1\n[WhenUse] 若自身的 [Breath] 回數不低於3回，則使本技能的基礎威力+1\n[WhenUse] 自身每帶有1層 [BoseProjektil]，則使自身增加1級 [Breath] 強度(最多7級)\n[EndSkill] 使自身失去(自身的 [BoseProjektil] 層數×2)點理智值(最多失去14點)\n[EndSkill] 若戰鬥開始時自身的 [BoseProjektil] 層數為7層，則全部消耗\n- 若已全部消耗且有友方單位陣亡，則使自身恢復20點理智值",
           "coinlist": [
             {
               "coindescs": [
@@ -2799,7 +2799,7 @@
         {
           "level": 3,
           "name": "持劍使刀刃發笑吧；令像落葉的香氣、像瀑布的水花聲般地哭泣吧。",
-          "desc": "回合開始時，若自身的 [StackYisangSpecialSkill] 為9層，則使本技能轉化為“Furioso-Replica”(每回合最多1次)\n- 儀表盤上位於最左側行動槽下方一行的技能優先觸發\n- [BeforeUse] 若自身的 [StackYisangSpecialSkill] 層數低於9層，則使用3技能\n以(75-(自身的 [KarmaOfIndexAlly] 層數/2))%的機率使用斬擊武器\n- 令使用斬擊武器的硬幣造成的傷害+12.5%\n若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能造成的傷害+10%\n若自身的 [Breath] 強度與目標的 [Sinking] 強度之和不低於6級，則使本技能的硬幣威力+1\n[WhenUse] 從本技能的最後一枚硬幣起，使(自身的 [UnlockBuff_Base] 階段)枚硬幣轉化為 [SuperCoin]\n[WhenUse] 使自身獲得3回 [Breath]",
+          "desc": "回合開始時，若自身的 [StackYisangSpecialSkill] 為9層，則使本技能轉化為「Furioso-Replica」(每回合最多1次)\n- 儀錶盤上位於最左側行動槽下方一行的技能優先觸發\n- [BeforeUse] 若自身的 [StackYisangSpecialSkill] 層數低於9層，則使用3技能\n以(75-(自身的 [KarmaOfIndexAlly] 層數/2))%的機率使用斬擊武器\n- 令使用斬擊武器的硬幣造成的傷害+12.5%\n若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能造成的傷害+10%\n若自身的 [Breath] 強度與目標的 [Sinking] 強度之和不低於6級，則使本技能的硬幣威力+1\n[WhenUse] 從本技能的最後一枚硬幣起，使(自身的 [UnlockBuff_Base] 階段)枚硬幣轉化為 [SuperCoin]\n[WhenUse] 使自身獲得3回 [Breath]",
           "coinlist": [
             {},
             {
@@ -2834,7 +2834,7 @@
         {
           "level": 4,
           "name": "持劍使刀刃發笑吧；令像落葉的香氣、像瀑布的水花聲般地哭泣吧。",
-          "desc": "回合開始時，若自身的 [StackYisangSpecialSkill] 為9層，則使本技能轉化為“Furioso-Replica”(每回合最多1次)\n- 儀表盤上位於最左側行動槽下方一行的技能優先觸發\n- [BeforeUse] 若自身的 [StackYisangSpecialSkill] 層數低於9層，則使用3技能\n以(75-(自身的 [KarmaOfIndexAlly] 層數/2))%的機率使用斬擊武器\n- 令使用斬擊武器的硬幣造成的傷害<style=\"highlight\">+25%</style>\n若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能造成的傷害<style=\"highlight\">+20%</style>\n自身的 [Breath] 強度與目標的 [Sinking] 強度之和<style=\"highlight\">每有6級，使本技能的硬幣威力+1(最多+2)</style>\n[WhenUse] 從本技能的最後一枚硬幣起，使(自身的 [UnlockBuff_Base] 階段<style=\"highlight\">+1</style>)枚硬幣轉化為 [SuperCoin]\n[WhenUse] 使自身獲得3回 [Breath]\n<style=\"highlight\">- 額外使自身增加相當於自身 [UnlockBuff_Base] 階段的 [Breath] 強度</style>",
+          "desc": "回合開始時，若自身的 [StackYisangSpecialSkill] 為9層，則使本技能轉化為「Furioso-Replica」(每回合最多1次)\n- 儀錶盤上位於最左側行動槽下方一行的技能優先觸發\n- [BeforeUse] 若自身的 [StackYisangSpecialSkill] 層數低於9層，則使用3技能\n以(75-(自身的 [KarmaOfIndexAlly] 層數/2))%的機率使用斬擊武器\n- 令使用斬擊武器的硬幣造成的傷害<style=\"highlight\">+25%</style>\n若本技能被 [IndexPrescriptTargetMarkToEnemy] 標記，則使本技能造成的傷害<style=\"highlight\">+20%</style>\n自身的 [Breath] 強度與目標的 [Sinking] 強度之和<style=\"highlight\">每有6級，使本技能的硬幣威力+1(最多+2)</style>\n[WhenUse] 從本技能的最後一枚硬幣起，使(自身的 [UnlockBuff_Base] 階段<style=\"highlight\">+1</style>)枚硬幣轉化為 [SuperCoin]\n[WhenUse] 使自身獲得3回 [Breath]\n<style=\"highlight\">- 額外使自身增加相當於自身 [UnlockBuff_Base] 階段的 [Breath] 強度</style>",
           "coinlist": [
             {},
             {
@@ -3601,7 +3601,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "造成的傷害+100%"
+                  "desc": "本硬幣造成的傷害+100%"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使自身獲得4回 [ChargeNoirAlly]"

@@ -111,7 +111,7 @@
         {
           "level": 1,
           "name": "紅艷煞",
-          "desc": "根據紅焰蛾本回合會使用的暴怒技能數量，使本技能的拚點威力+(技能數量×2)\n[WhenUse] 使全體敵方單位增加(等同於紅焰蛾本回合會使用的暴怒技能數量×2)級的 [Combustion] 強度\n[DefeatDuel] 對自身施加以下效果：\n- 本技能造成的傷害造成的傷害減少至0\n- 解除所有目標帶有的 [Combustion]\n- 由本技能增加的 [Combustion] 強度與 [Combustion] 回數減半",
+          "desc": "根據紅焰蛾本回合會使用的暴怒技能數量，使本技能的拚點威力+(技能數量×2)\n[WhenUse] 使全體敵方單位增加(等同於紅焰蛾本回合會使用的暴怒技能數量×2)級的 [Combustion] 強度\n[DefeatDuel] 對自身施加以下效果：\n- 本攻擊技能造成的傷害變為0\n- 解除所有目標帶有的 [Combustion]\n- 由本技能增加的 [Combustion] 強度與 [Combustion] 回數減半",
           "coinlist": [
             {
               "coindescs": [
@@ -551,7 +551,7 @@
         {
           "level": 1,
           "name": "無形斬",
-          "desc": "[WideAreaRampage]\n可無視速度差距與本技能拚點；自身在完整施放技能前無法陷入混亂\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+          "desc": "[WideAreaRampage]\n可無視速度值與本技能拚點；自身在完整施放技能前無法陷入混亂\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
           "coinlist": [
             {
               "coindescs": [
@@ -582,7 +582,7 @@
         {
           "level": 1,
           "name": "空間斬",
-          "desc": "可無視速度差距與本技能拚點；自身在完整施放技能前無法陷入混亂\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂\n[EndSkill] 結束本回合",
+          "desc": "可無視速度值與本技能拚點；自身在完整施放技能前無法陷入混亂\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂\n[EndSkill] 結束本回合",
           "coinlist": [
             {
               "coindescs": [
@@ -791,7 +791,7 @@
         {
           "level": 1,
           "name": "請安分被碾碎吧",
-          "desc": "<color=#ff6000><mark=#ff000040><b><u>可無視速度差距與本技能拚點</u></b></mark></color>\n[DefeatDuel] 對自身施加3層 [ResultReduction]，與4層 [Paralysis]\n[DefeatDuel] 使本技能造成的傷害-90%；本技能命中目標時不會使其陷入混亂，也不會觸發其帶有的 [Sinking]\n[EndSkill] 解除自身帶有的 [PressureOfPrescript]",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>可無視速度值與本技能拚點</u></b></mark></color>\n[DefeatDuel] 對自身施加3層 [ResultReduction]，與4層 [Paralysis]\n[DefeatDuel] 使本技能造成的傷害-90%；本技能命中目標時不會使其陷入混亂，也不會觸發其帶有的 [Sinking]\n[EndSkill] 解除自身帶有的 [PressureOfPrescript]",
           "coinlist": [
             {
               "coindescs": [
@@ -928,7 +928,7 @@
         {
           "level": 1,
           "name": "代行：抹殺",
-          "desc": "<color=#ff6000><mark=#ff000040><b><u>可無視速度差距與本技能拚點</u></b></mark></color>\n[WhenUse]<color=#ff6000><mark=#ff000040><b><u>若目標帶有 [IndexPrescriptTargetToPersonality]，則使本技能造成的傷害+100%</u></b></mark></color>\n[DefeatDuel] 對自身施加3層 [ResultReduction] 與4層 [Paralysis]\n[DefeatDuel] 使本技能造成的傷害-90%；本技能命中目標時不會使其陷入混亂，也不會觸發其帶有的 [Sinking]\n[EndSkill] 使自身失去15點理智值\n[EndSkill] 解除自身帶有的 [PressureOfPrescript]",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>可無視速度值與本技能拚點</u></b></mark></color>\n[WhenUse]<color=#ff6000><mark=#ff000040><b><u>若目標帶有 [IndexPrescriptTargetToPersonality]，則使本技能造成的傷害+100%</u></b></mark></color>\n[DefeatDuel] 對自身施加3層 [ResultReduction] 與4層 [Paralysis]\n[DefeatDuel] 使本技能造成的傷害-90%；本技能命中目標時不會使其陷入混亂，也不會觸發其帶有的 [Sinking]\n[EndSkill] 使自身失去15點理智值\n[EndSkill] 解除自身帶有的 [PressureOfPrescript]",
           "coinlist": [
             {
               "coindescs": [
@@ -1061,7 +1061,7 @@
         {
           "level": 1,
           "name": "紅艷煞",
-          "desc": "根據紅焰蛾本回合會使用的暴怒技能數量，使本技能的拚點威力+(技能數量×2)\n[WhenUse] 使全體敵方單位增加(等同於紅焰蛾本回合會使用的暴怒技能數量×2)級的 [Combustion] 強度\n[DefeatDuel] 對自身施加以下效果：\n- 本技能造成的傷害造成的傷害減少至0\n- 解除所有目標帶有的 [Combustion]\n- 由本技能增加的 [Combustion] 強度與 [Combustion] 回數減半",
+          "desc": "根據紅焰蛾本回合會使用的暴怒技能數量，使本技能的拚點威力+(技能數量×2)\n[WhenUse] 使全體敵方單位增加(等同於紅焰蛾本回合會使用的暴怒技能數量×2)級的 [Combustion] 強度\n[DefeatDuel] 對自身施加以下效果：\n- 本攻擊技能造成的傷害變為0\n- 解除所有目標帶有的 [Combustion]\n- 由本技能增加的 [Combustion] 強度與 [Combustion] 回數減半",
           "coinlist": [
             {
               "coindescs": [

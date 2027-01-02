@@ -1070,15 +1070,15 @@
     },
     {
       "id": "min_speed_upgrade",
-      "content": "最小值提升"
+      "content": "最小速度值提升"
     },
     {
       "id": "max_speed_upgrade",
-      "content": "最大值提升"
+      "content": "最大速度值提升"
     },
     {
       "id": "min_max_speed_upgrade",
-      "content": "最大最小值提升"
+      "content": "最小、最大速度值提升"
     },
     {
       "id": "mailbox",
@@ -1618,7 +1618,7 @@
     },
     {
       "id": "login_scene_mini_story_warning_spoiler_format",
-      "content": "本劇情包含主線章節{0}以後的內容。請問是否繼續？"
+      "content": "本劇情包含主線第{0}章以後的內容。請問是否繼續？"
     },
     {
       "id": "notice_of_pity_point_already_have_announcer",

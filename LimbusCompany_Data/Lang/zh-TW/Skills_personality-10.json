@@ -352,7 +352,7 @@
         {
           "level": 4,
           "name": "反攻",
-          "desc": "若自身的速度值高於目標，則每相差2點，使本技能的硬幣威力+1(最多+3)\n[WinDuel] 消耗10回 [Breath]，使自身增加(消耗的 [Breath] 回數)級 [Breath] 強度。若目標帶有 [DuelDeclaration_Sinclair]，則改為增加(消耗的 [Breath] 回數×2)級 [Breath] 強度\n[WinDuel] 若自身指向在目標行動槽中的攻擊技能時觸發了 [OneOnOneDuel]，則使本技能命中時對目標施加1層 [Vulnerable] (每回合最多2層)",
+          "desc": "若自身的速度值高於目標，則每相差2點，使本技能的硬幣威力+1(最多+3)\n[WinDuel] 消耗10回 [Breath]，使自身增加(消耗的 [Breath] 回數)級 [Breath] 強度。若目標帶有 [DuelDeclaration_Sinclair]，則改為增加(消耗的 [Breath] 回數×2)級 [Breath] 強度\n[WinDuel] 若自身在指向目標行動槽中的攻擊技能時觸發了 [OneOnOneDuel]，則使本技能命中時對目標施加1層 [Vulnerable] (每回合最多2層)",
           "coinlist": [
             {
               "coindescs": [
@@ -2337,7 +2337,7 @@
         {
           "level": 1,
           "name": "守",
-          "desc": "[CanDuelGuard]\n回合開始時，若自身帶有的 [Breath] 強度不低於25級，則改為使用「回」\n\n[StartBattle] 使自身獲得6級 [Breath] 強度 (每回合最多1次)\n[StartBattle] 使自身獲得1回 [Breath] (每回合最多1次)",
+          "desc": "[CanDuelGuard]\n回合開始時，若自身的 [Breath] 強度不低於25級，則使本技能變更為「回」\n\n[StartBattle] 使自身獲得6級 [Breath] 強度 (每回合最多1次)\n[StartBattle] 使自身獲得1回 [Breath] (每回合最多1次)",
           "coinlist": [
             {
               "coindescs": [
@@ -3132,7 +3132,7 @@
         {
           "level": 3,
           "name": "獨一特徵（le trait unaire）",
-          "desc": "[DuelCounter]\n[TransformSinclair] 專用技能\n[StartBattle] 若自身未帶有 [BuffetSinclair] 且自身的 [ChargeRougeAlly] 回數低於15回，則消耗自身體力上限(15-自身目前的 [ChargeRougeAlly] 回數)%的體力，使自身的 [ChargeRougeAlly] 回數增加至15回 (每回合最多1次)\n\n[WhenUse] 目標每帶有4級 [Laceration] 強度，則使本技能的最終威力+1(最多+2)",
+          "desc": "[DuelCounter]\n[TransformSinclair] 專用技能\n[StartBattle] 若自身未帶有 [BuffetSinclair] 且自身的 [ChargeRougeAlly] 回數低於15回，則消耗自身體力上限(15-自身目前的 [ChargeRougeAlly] 回數)%的體力，使自身的 [ChargeRougeAlly] 回數增加至15回(每回合最多1次)\n\n[WhenUse] 目標每帶有4級 [Laceration] 強度，則使本技能的最終威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [
@@ -3503,7 +3503,7 @@
                   "desc": "[OnSucceedAttack] 重複使用本硬幣1次 (每個技能最多1次)"
                 },
                 {
-                  "desc": "[ReUseOnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則 [Switch_Vibration] 為 [VibrationCollapse]",
+                  "desc": "[ReUseOnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]",
                   "summary": "[ReUseOnSucceedAttack] [Switch_Vibration] 為 [VibrationCollapse]"
                 },
                 {
@@ -3559,7 +3559,7 @@
                   "desc": "[OnSucceedAttack] 重複使用本硬幣1次 (每個技能最多1次)"
                 },
                 {
-                  "desc": "[ReUseOnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則 [Switch_Vibration] 為 [VibrationCollapse]",
+                  "desc": "[ReUseOnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]",
                   "summary": "[ReUseOnSucceedAttack] [Switch_Vibration] 為 [VibrationCollapse]"
                 },
                 {
@@ -3935,7 +3935,7 @@
                   "desc": "[OnSucceedAttack] 造成等同於本硬幣最終傷害10%的傲慢傷害"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 下回合使目標獲得1層 [Vulnerable]"
+                  "desc": "[OnSucceedAttack] 下回合對目標施加1層 [Vulnerable]"
                 }
               ]
             }
@@ -3979,7 +3979,7 @@
                   "desc": "[OnSucceedAttack] 造成等同於本硬幣最終傷害<style=\"highlight\">20%</style>的傲慢傷害"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 下回合使目標獲得1層 [Vulnerable]"
+                  "desc": "[OnSucceedAttack] 下回合對目標施加1層 [Vulnerable]"
                 }
               ]
             }

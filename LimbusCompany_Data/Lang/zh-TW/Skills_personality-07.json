@@ -513,7 +513,7 @@
         {
           "level": 2,
           "name": "光電標記",
-          "desc": "[WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限2×(10-現存 [Charge] 回數)%的體力並使自身的 [Charge] 回數變為10回\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力+1<style=\"highlight\"></style>",
+          "desc": "[WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限(2×(10-現存 [Charge] 回數))%的體力並使自身的 [Charge] 回數變為10回\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力+1<style=\"highlight\"></style>",
           "coinlist": [
             {},
             {
@@ -538,7 +538,7 @@
         {
           "level": 4,
           "name": "光電標記",
-          "desc": "[WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限2×(10-現存 [Charge] 回數)%的體力並使自身的 [Charge] 回數變為10回\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力<style=\"highlight\">+2</style>",
+          "desc": "[WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限(2×(10-現存 [Charge] 回數))%的體力並使自身的 [Charge] 回數變為10回\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力<style=\"highlight\">+2</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2885,7 +2885,7 @@
         {
           "level": 3,
           "name": "獵人",
-          "desc": "[BeforeUse] 若目標帶有5層 [DuelEdgeAlly]，則改為使用「肢解鹿軀」(每回合最多1次)\n[WhenUse] 若目標的 [Combustion] 強度與 [Vibration] 強度之和不低於6級，則使本技能的硬幣威力+1\n[WhenUse] 根據目標的 [DuelEdgeAlly] 層數，相應使本技能獲得以下效果\n- 不低於1層：增加的 [Vibration] 強度額外+1級\n- 不低於2層：增加的 [Vibration] 回數額外+1回\n- 不低於3層：增加的 [Combustion] 強度額外+1級\n- 不低於4層：增加的 [Combustion] 回數額外+1回\n[WhenUse] 若自身帶有 [EvolvingManual] 或目標帶有的 [DuelEdgeAlly] 層數不低於3層，則使本技能的所有硬幣轉變為 [SuperCoin]",
+          "desc": "[BeforeUse] 若目標帶有5層 [DuelEdgeAlly]，則改為使用「肢解鹿軀」(每回合最多1次)\n[WhenUse] 若目標的 [Combustion] 強度與 [Vibration] 強度之和不低於6級，則使本技能的硬幣威力+1\n[WhenUse] 根據目標的 [DuelEdgeAlly] 層數，相應使本技能獲得以下全部效果\n- 不低於1層：增加的 [Vibration] 強度額外+1級\n- 不低於2層：增加的 [Vibration] 回數額外+1回\n- 不低於3層：增加的 [Combustion] 強度額外+1級\n- 不低於4層：增加的 [Combustion] 回數額外+1回\n[WhenUse] 若自身帶有 [EvolvingManual] 或目標帶有的 [DuelEdgeAlly] 層數不低於3層，則使本技能的所有硬幣轉變為 [SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -3085,7 +3085,7 @@
                   "desc": "[OnSucceedAttack] 使目標 [Switch_Vibration] 為 [VibrationIgnition]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次，並使其 [Vibration] 回數減少2回"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"
                 }
               ]
             }

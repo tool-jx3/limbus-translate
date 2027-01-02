@@ -53,7 +53,7 @@
                   "desc": "[OnSucceedAttack] 對目標額外造成5點打擊傷害"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標混亂閾值前移5點"
+                  "desc": "[OnSucceedAttack] 使目標的混亂閾值前移5點"
                 }
               ]
             },
@@ -63,7 +63,7 @@
                   "desc": "[OnSucceedAttack] 對目標額外造成5點打擊傷害"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標混亂閾值前移5點"
+                  "desc": "[OnSucceedAttack] 使目標的混亂閾值前移5點"
                 },
                 {
                   "desc": "[OnSucceedAttack] 若自身帶有的 [ResentmentSpiderDaughterTwo] 層數不低於3層，則重複使用本硬幣3次"
@@ -202,7 +202,7 @@
                   "desc": "[OnSucceedAttack] 對目標額外造成5點打擊傷害"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標混亂閾值前移5點"
+                  "desc": "[OnSucceedAttack] 使目標的混亂閾值前移5點"
                 }
               ]
             },

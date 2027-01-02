@@ -1740,7 +1740,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "處理小鎮新移居申請",
+          "name": "處理小鎮移居申請",
           "desc": "[WhenUse] 消耗自身帶有的全部 [Charge] 回數\n[DefeatDuel] 下回合使「市民之心」暴露在外",
           "coinlist": [
             {

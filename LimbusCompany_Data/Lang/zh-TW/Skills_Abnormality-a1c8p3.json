@@ -544,7 +544,7 @@
         {
           "level": 1,
           "name": "敬畏，輕蔑【潛能解放】",
-          "desc": "[BeforeAttack] 每有1名 [GazeReplica] 層數不低於4層的罪人，則使本技能的攻擊容量增加",
+          "desc": "[BeforeAttack] 每有1名 [GazeReplica] 層數不低於4層的罪人，則使本技能的攻擊容量+1",
           "coinlist": [
             {
               "coindescs": [

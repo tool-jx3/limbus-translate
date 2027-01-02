@@ -591,7 +591,7 @@
         {
           "level": 4,
           "name": "紅梅飄散",
-          "desc": "目標每帶有1層 [RedApricotBlossom] ，使本技能造成的傷害+3%\n<style=\"highlight\">自身每帶有7級 [Breath] 強度，使本技能的硬幣威力+1(最多+3)</style>\n[WinDuel] 消耗自身一半的 [Breath] 回數並使自身增加相應的 [Breath] 強度(最多10級)\n<style=\"highlight\">本技能暴擊時不消耗目標的 [RedApricotBlossom] 層數</style>",
+          "desc": "目標每帶有1層 [RedApricotBlossom]，則使本技能造成的傷害+3%\n<style=\"highlight\">自身每帶有7級 [Breath] 強度，使本技能的硬幣威力+1(最多+3)</style>\n[WinDuel] 消耗自身一半的 [Breath] 回數並使自身增加相應的 [Breath] 強度(最多10級)\n<style=\"highlight\">本技能暴擊時不消耗目標的 [RedApricotBlossom] 層數</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -888,7 +888,7 @@
         {
           "level": 2,
           "name": "充能逆流",
-          "desc": "[WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限2×(10-現存 [Charge] 回數)%的體力並使自身的 [Charge] 回數變為10回\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力+1<style=\"highlight\"></style>",
+          "desc": "[WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限(2×(10-現存 [Charge] 回數))%的體力並使自身的 [Charge] 回數變為10回\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力+1<style=\"highlight\"></style>",
           "coinlist": [
             {},
             {},
@@ -904,7 +904,7 @@
         {
           "level": 4,
           "name": "充能逆流",
-          "desc": "[WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限2×(10-現存 [Charge] 回數)%的體力並使自身的 [Charge] 回數變為10回\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力<style=\"highlight\">+2</style>",
+          "desc": "[WhenUse] 若自身的 [Charge] 回數在5～9回之間，則消耗體力上限(2×(10-現存 [Charge] 回數))%的體力並使自身的 [Charge] 回數變為10回\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力<style=\"highlight\">+2</style>",
           "coinlist": [
             {},
             {},
@@ -1428,7 +1428,7 @@
         {
           "level": 1,
           "name": "為您開路。主公。",
-          "desc": "[WhenUse] 若目標的 [Burst] 強度不低於4級，則使本技能的硬幣威力 +1\n[WinDuel] 使目標增加1回 [Burst]",
+          "desc": "[WhenUse] 若目標的 [Burst] 強度不低於4級，則使本技能的硬幣威力+1\n[WinDuel] 使目標增加1回 [Burst]",
           "coinlist": [
             {
               "coindescs": [
@@ -1912,7 +1912,7 @@
         {
           "level": 3,
           "name": "弓閃",
-          "desc": "[WhenUse] 若自身 [Breath] 強度與目標 [Laceration] 強度之和不低於4級，則使本技能硬幣威力+1(最多+2)\n[WhenUse] 自身每帶有4級 [Breath] 強度，則使本技能造成的傷害+11%(最多+44%)\n[WhenUse] 使自身獲得2回 [Breath]",
+          "desc": "[WhenUse] 自身 [Breath] 強度與目標 [Laceration] 強度之和每有4級，則使本技能的硬幣威力+1(最多+2)\n[WhenUse] 自身每帶有4級 [Breath] 強度，則使本技能造成的傷害+11%(最多+44%)\n[WhenUse] 使自身獲得2回 [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -1953,7 +1953,7 @@
         {
           "level": 4,
           "name": "弓閃",
-          "desc": "[WhenUse] 若自身 [Breath] 強度與目標 [Laceration] 強度之和不低於4，則使本技能硬幣威力+1(最多+2)\n[WhenUse] 自身每帶有4級 [Breath] 強度，則使本技能造成的傷害+11%(最多+44%)\n<style=\"highlight\">[WhenUse] 自身每消耗1層 [ArrowShiFau]，則使本技能造成的傷害+11%(最多+44%)</style>\n[WhenUse] 使自身獲得2回 [Breath]",
+          "desc": "[WhenUse] 自身 [Breath] 強度與目標 [Laceration] 強度之和每有4級，則使本技能的硬幣威力+1(最多+2)\n[WhenUse] 自身每帶有4級 [Breath] 強度，則使本技能造成的傷害+11%(最多+44%)\n<style=\"highlight\">[WhenUse] 自身每消耗1層 [ArrowShiFau]，則使本技能造成的傷害+11%(最多+44%)</style>\n[WhenUse] 使自身獲得2回 [Breath]",
           "coinlist": [
             {
               "coindescs": [

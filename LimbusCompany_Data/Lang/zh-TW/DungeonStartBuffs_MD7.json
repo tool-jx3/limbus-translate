@@ -122,7 +122,7 @@
     },
     {
       "id": "MaxSpeedUpAdder",
-      "description": "<color=#627eff>速度最大值</color> +{0}"
+      "description": "<color=#627eff>最大速度值</color> +{0}"
     },
     {
       "id": "GiveBuffOnRoundStart",
@@ -130,7 +130,7 @@
     },
     {
       "id": "MaxSpeedUpAdder_TEXT_HIGHLIGHT",
-      "description": "<color=#627eff>速度最大值</color> <color=#f8c200>+{0}</color>"
+      "description": "<color=#627eff>最大速度值</color> <color=#f8c200>+{0}</color>"
     },
     {
       "id": "GiveBuffOnRoundStart_TEXT_HIGHLIGHT",

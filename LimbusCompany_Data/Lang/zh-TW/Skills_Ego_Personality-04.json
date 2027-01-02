@@ -566,7 +566,7 @@
           "level": 3,
           "name": "三千大世界",
           "abName": "羅生蝶",
-          "desc": "[BeforeAttack] 使自身獲得(最大共鳴數)級的 [Breath] 強度(最多7級)\n<style=\"highlight\">[BeforeAttack] 使自身獲得2回 [Breath]</style>\n\n[EndSkill] 使自身獲得1層 [RyoshuEGOPF]\n[EndSkill] 回合結束時，使自身失去10點理智值，持續3回合",
+          "desc": "[BeforeAttack] 使自身獲得(最大共鳴數)級的 [Breath] 強度(最多7級)\n<style=\"highlight\">[BeforeAttack] 使自身獲得2回 [Breath]</style>\n\n[EndSkill] 使自身獲得1層 [RyoshuEGOPF]\n[EndSkill] 3回合內，每回合結束時使自身失去10點理智值",
           "coinlist": [
             {
               "coindescs": [

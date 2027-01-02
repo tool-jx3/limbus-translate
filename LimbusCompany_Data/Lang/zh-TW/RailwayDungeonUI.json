@@ -26,7 +26,7 @@
     },
     {
       "id": "progressing_railway_line",
-      "content": "行進線路: {0}"
+      "content": "行進線路：{0}"
     },
     {
       "id": "select_railway_line",
@@ -70,11 +70,11 @@
     },
     {
       "id": "able_to_acquire_rewards_without_using_enkephalin_module",
-      "content": "※解鎖後，您可以在活動期間免費獲取獎勵。"
+      "content": "※活動期間額外獲得的獎勵，無需再消耗腦啡肽模組，隨時都能領取。"
     },
     {
       "id": "railway_dungeon_ask_for_re_enter",
-      "content": "當前位於第<color=#990000>{0}站{1}</color>.\n是否返回站點？"
+      "content": "目前正在挑戰<color=#990000>{0}-{1}</color>。\n是否繼續進行？"
     },
     {
       "id": "railway_dungeon_current_running",

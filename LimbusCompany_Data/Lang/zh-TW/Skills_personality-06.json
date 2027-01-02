@@ -1751,7 +1751,7 @@
         {
           "level": 1,
           "name": "能量轟擊",
-          "desc": "若自身的 [Charge] 強度不低於2級，則使本技能硬幣威力+1\n[WhenUse] 使自身獲得2回 [Charge]",
+          "desc": "若自身的 [Charge] 強度不低於2級，則使本技能的硬幣威力+1\n[WhenUse] 使自身獲得2回 [Charge]",
           "coinlist": [
             {},
             {
@@ -1766,7 +1766,7 @@
         {
           "level": 2,
           "name": "能量轟擊",
-          "desc": "<style=\"highlight\">自身每帶有1級 [Charge] 強度，使本技能造成傷害+2% (最大10%)</style>\n自身的 [Charge] 強度不低於2級，則使本技能硬幣威力+1\n[WhenUse] 使自身獲得2回 [Charge]",
+          "desc": "<style=\"highlight\">自身每帶有1級 [Charge] 強度，則使本技能造成的傷害+2%(最多+10%)</style>\n若自身的 [Charge] 強度不低於2級，則使本技能的硬幣威力+1\n[WhenUse] 使自身獲得2回 [Charge]",
           "coinlist": [
             {
               "coindescs": [
@@ -1787,7 +1787,7 @@
         {
           "level": 4,
           "name": "能量轟擊",
-          "desc": "自身每帶有1級 [Charge] 強度，則使本技能造成傷害<style=\"highlight\">+3%</style>(最大<style=\"highlight\">15%</style>)\n若自身的 [Charge] 強度不低於2級，則使本技能的硬幣威力+1\n<style=\"highlight\">若自身的 [Charge] 回數不低於5回，則使本技能的硬幣威力+1</style>\n[WhenUse] 使自身獲得2回 [Charge]",
+          "desc": "自身每帶有1級 [Charge] 強度，則使本技能造成的傷害<style=\"highlight\">+3%</style>(最多<style=\"highlight\">+15%</style>)\n若自身的 [Charge] 強度不低於2級，則使本技能的硬幣威力+1\n<style=\"highlight\">若自身的 [Charge] 回數不低於5回，則使本技能的硬幣威力+1</style>\n[WhenUse] 使自身獲得2回 [Charge]",
           "coinlist": [
             {
               "coindescs": [
@@ -1813,7 +1813,7 @@
         {
           "level": 1,
           "name": "精神鞭撻",
-          "desc": "[WhenUse] 若自身的 [Charge] 回數在5～9回之間\n- 使自身增加15級 [Sinking] 強度，並使自身的 [Charge] 回數增加至10回\n- 此技能變更為 [CantIdentify]，且獲得 [WideAreaRampage]，使本技能攻擊容量 +1\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力 +1",
+          "desc": "[WhenUse] 若自身的 [Charge] 回數在5～9回之間\n- 使自身增加15級 [Sinking] 強度，並使自身的 [Charge] 回數增加至10回\n- 此技能變更為 [CantIdentify]，且獲得 [WideAreaRampage]，使本技能攻擊容量+1\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力 +1",
           "coinlist": [
             {
               "coindescs": [
@@ -1848,7 +1848,7 @@
         {
           "level": 2,
           "name": "精神鞭撻",
-          "desc": "<style=\"highlight\">自身每帶有1級 [Charge] 強度，則使本技能造成的傷害+2%(最多+10%)</style>\n[WhenUse] 若自身的 [Charge] 回數在5～9回之間\n- 使自身增加15級 [Sinking] 強度，並使自身的 [Charge] 回數增加至10回\n- 此技能變更為 [CantIdentify]，且獲得 [WideAreaRampage]，使本技能攻擊容量 +1\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力 +1",
+          "desc": "<style=\"highlight\">自身每帶有1級 [Charge] 強度，則使本技能造成的傷害+2%(最多+10%)</style>\n[WhenUse] 若自身的 [Charge] 回數在5～9回之間\n- 使自身增加15級 [Sinking] 強度，並使自身的 [Charge] 回數增加至10回\n- 此技能變更為 [CantIdentify]，且獲得 [WideAreaRampage]，使本技能攻擊容量+1\n[WhenUse] 消耗10回 [Charge] 並使本技能的硬幣威力 +1",
           "coinlist": [
             {
               "coindescs": [
@@ -2016,7 +2016,7 @@
         {
           "level": 1,
           "name": "希冀開闢新路",
-          "desc": "[StartBattle] 除自身以外的1+(最大共鳴數/3)友方單位獲得1層 [Endurance] (每回合最多1次、每次最多3名；優先使帶有 [SupportProtect] 的友方獲得，包含特殊掩護防禦[TabExplain])",
+          "desc": "[StartBattle] 除自身以外的1+(最大共鳴數/3)友方單位獲得1層 [Endurance] (每回合最多1次、每次最多3名；優先使帶有 [SupportProtect] 的友方單位獲得，包含特殊掩護防禦[TabExplain])",
           "coinlist": [
             {
               "coindescs": [

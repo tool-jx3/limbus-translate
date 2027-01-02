@@ -619,7 +619,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次，並使其 [Vibration] 回數減少2回"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標增加1回 [Vibration]"
@@ -1441,7 +1441,7 @@
         {
           "level": 1,
           "name": "醉睡浪浪",
-          "desc": "若自身帶有 [WillAwakenSinclair]，則直到攻擊結束前，使目標的斬擊抗性+1\n可無視速度差距使攻擊指定自身為目標\n[WhenUse] 自身的 [Breath] 每有3級，使本技能的基礎威力+1 (最多+2)\n[WhenUse] 目標每帶有1種負面效果，使本技能的基礎威力+2 (最多+4)\n[WhenUse] 下回合使自身獲得5層 [Agility]\n[WhenUse] 使自身獲得10級 [Breath] 強度與2回 [Breath]\n[WhenUse] 若自身的理智值不低於10點，則生成2望；基礎威力+6\n[EndSkill] 若本技能生成了望，則使自身失去10點理智值",
+          "desc": "若自身帶有 [WillAwakenSinclair]，則直到攻擊結束前，使目標的斬擊抗性+1\n可無視速度值使攻擊指定自身為目標\n[WhenUse] 自身的 [Breath] 每有3級，使本技能的基礎威力+1 (最多+2)\n[WhenUse] 目標每帶有1種負面效果，使本技能的基礎威力+2 (最多+4)\n[WhenUse] 下回合使自身獲得5層 [Agility]\n[WhenUse] 使自身獲得10級 [Breath] 強度與2回 [Breath]\n[WhenUse] 若自身的理智值不低於10點，則生成2望；基礎威力+6\n[EndSkill] 若本技能生成了望，則使自身失去10點理智值",
           "coinlist": [
             {
               "coindescs": [

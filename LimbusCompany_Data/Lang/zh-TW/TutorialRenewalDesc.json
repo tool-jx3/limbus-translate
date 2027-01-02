@@ -206,7 +206,7 @@
     },
     {
       "id": "tuto_00_04_01_05",
-      "content": "所有單位都有具有<color=#f8c200>耐性<color=#ebcaa2>。\n在這個介面可以查看<color=#f8c200>弱點屬性<color=#ebcaa2>。"
+      "content": "所有單位都有具有<color=#f8c200>抗性<color=#ebcaa2>。\n在這個介面可以查看<color=#f8c200>弱點屬性<color=#ebcaa2>。"
     },
     {
       "id": "tuto_00_04_01_06_title",
@@ -282,7 +282,7 @@
     },
     {
       "id": "tuto_01_02_02_04",
-      "content": "觸發<color=#f8c200><共鳴><color=#ebcaa2>的技能會根據は<color=#f8c200>共鳴技能的數量<color=#ebcaa2>而獲得一定程度的強化，<color=#f8c200>且參與順序越靠後的技能<color=#ebcaa2>，其效果會越顯著。\n\n<color=#f8c200><完全共鳴><color=#ebcaa2>時，參與完全共鳴的<color=#f8c200>所有技能都會適用強化效果<color=#ebcaa2>。"
+      "content": "觸發<color=#f8c200><共鳴><color=#ebcaa2>的技能會根據<color=#f8c200>共鳴技能的數量<color=#ebcaa2>而獲得一定程度的強化，<color=#f8c200>且參與順序越靠後的技能<color=#ebcaa2>，其效果會越顯著。\n\n<color=#f8c200><完全共鳴><color=#ebcaa2>時，參與完全共鳴的<color=#f8c200>所有技能都會適用強化效果<color=#ebcaa2>。"
     },
     {
       "id": "tuto_01_02_03_01",
@@ -354,7 +354,7 @@
     },
     {
       "id": "tuto_01_03_01_04",
-      "content": "接著，點擊浮士德的頭像生成<color=#f8c200><迴避><color=#ebcaa2>技能。"
+      "content": "接著，點擊浮士德的頭像生成<color=#f8c200><閃避><color=#ebcaa2>技能。"
     },
     {
       "id": "tuto_01_03_01_05",
@@ -374,7 +374,7 @@
     },
     {
       "id": "tuto_01_03_01_09",
-      "content": "若<color=#f8c200><迴避><color=#ebcaa2>技能的最終威力不低於對手的攻擊技能，對方的攻擊將會完全<color=#f8c200>無效<color=#ebcaa2>。\n迴避技能將根據對方的攻擊技能硬幣數進行判定，若最終威力低於對手的攻擊技能將會直接承受該傷害，請多加注意。"
+      "content": "若<color=#f8c200><閃避><color=#ebcaa2>技能的最終威力不低於對手的攻擊技能，對方的攻擊將會完全<color=#f8c200>無效<color=#ebcaa2>。\n迴避技能將根據對方的攻擊技能硬幣數進行判定，若最終威力低於對手的攻擊技能將會直接承受該傷害，請多加注意。"
     },
     {
       "id": "tuto_01_03_01_10_title",
@@ -694,7 +694,7 @@
     },
     {
       "id": "tuto_01_11_abbattle_02_14",
-      "content": "成為敵方目標的友方將<color=#f8c200>無視速度並進行拚點<color=#ebcaa2>。"
+      "content": "成為敵方目標的友方將<color=#f8c200>無視速度值並進行拚點<color=#ebcaa2>。"
     },
     {
       "id": "tuto_01_11_abbattle_02_15",

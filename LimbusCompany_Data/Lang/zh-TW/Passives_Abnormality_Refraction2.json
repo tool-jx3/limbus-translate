@@ -18,7 +18,7 @@
     {
       "id": 853904,
       "name": "虛榮心",
-      "desc": "首個回合開始時，獲得2層<sprite name=\"WaveFoxUmbrella\"><color=#f8c200><u><link=\"WaveFoxUmbrella\">保護傘</color></link></u>。(最多6層)\n獲得<sprite name=\"WaveFoxUmbrella\"><color=#f8c200><u><link=\"WaveFoxUmbrella\">保護傘</color></link></u>時，額外獲得與「巡迴數」等量的層數。\n根據帶有的<sprite name=\"WaveFoxUmbrella\"><color=#f8c200><u><link=\"WaveFoxUmbrella\">保護傘</color></link></u>層數，獲得相應層數的<sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">守護</color></link></u>\n「等待」技能位於行動槽時，根據<sprite name=\"WaveFoxUmbrella\"><color=#f8c200><u><link=\"WaveFoxUmbrella\">保護傘</color></link></u>層數，召喚相應數量的舊傘"
+      "desc": "首個回合開始時，獲得2層<sprite name=\"WaveFoxUmbrella\"><color=#f8c200><u><link=\"WaveFoxUmbrella\">保護傘</color></link></u>。(最多6層)\n獲得<sprite name=\"WaveFoxUmbrella\"><color=#f8c200><u><link=\"WaveFoxUmbrella\">保護傘</color></link></u>時，額外獲得與「巡迴數」等量的層數。\n根據帶有的<sprite name=\"WaveFoxUmbrella\"><color=#f8c200><u><link=\"WaveFoxUmbrella\">保護傘</color></link></u>層數，獲得相應層數的<sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">守護</color></link></u>\n「<noparse>等待</noparse>」技能位於行動槽時，根據<sprite name=\"WaveFoxUmbrella\"><color=#f8c200><u><link=\"WaveFoxUmbrella\">保護傘</color></link></u>層數，召喚相應數量的舊傘"
     },
     {
       "id": 853905,

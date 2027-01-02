@@ -1799,7 +1799,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "本技能造成的傷害+100%"
+                  "desc": "本硬幣造成的傷害+100%"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標增加10級 [Vibration] 強度"

@@ -3143,7 +3143,7 @@
           "level": 1,
           "name": "一生燉菜",
           "abName": "冠湯翼蜥",
-          "desc": "[CantIdentify]\n指定體力最高的單位\n\n[BeforeAttack] 根據當前色慾罪孽碎片數增加傷害(最多+25%)\n隨後消耗(色慾共鳴數)的色慾罪孽碎片。每消耗1個碎片增加5%傷害",
+          "desc": "[CantIdentify]\n攻擊現存體力最高的目標\n\n[BeforeAttack] 根據當前色慾罪孽碎片數，使本技能造成的傷害增加(最多+25%)\n隨後消耗(色慾共鳴數)的色慾罪孽碎片。每消耗1個碎片，則使本技能造成的傷害+5%",
           "coinlist": [
             {
               "coindescs": [
@@ -3158,7 +3158,7 @@
           "level": 3,
           "name": "一生燉菜",
           "abName": "冠湯翼蜥",
-          "desc": "[CantIdentify]\n指定體力最高的單位\n\n[BeforeAttack] 根據當前色慾罪孽碎片數增加傷害(最多+50%)\n隨後消耗(色慾共鳴數)的色慾罪孽碎片。每消耗1個碎片增加10%傷害",
+          "desc": "[CantIdentify]\n攻擊現存體力最高的目標\n\n[BeforeAttack] 根據當前色慾罪孽碎片數，使本技能造成的傷害增加(最多+50%)\n隨後消耗(色慾共鳴數)的色慾罪孽碎片。每消耗1個碎片，則使本技能造成的傷害+10%",
           "coinlist": [
             {
               "coindescs": [
@@ -3173,7 +3173,7 @@
           "level": 4,
           "name": "一生燉菜",
           "abName": "冠湯翼蜥",
-          "desc": "[CantIdentify]\n指定體力最高的單位\n\n[BeforeAttack] 根據當前色慾罪孽碎片數增加傷害(最多+50%)\n隨後消耗(色慾共鳴數)的色慾罪孽碎片。每消耗1個碎片增加10%傷害",
+          "desc": "[CantIdentify]\n攻擊現存體力最高的目標\n\n[BeforeAttack] 根據當前色慾罪孽碎片數，使本技能造成的傷害增加(最多+50%)\n隨後消耗(色慾共鳴數)的色慾罪孽碎片。每消耗1個碎片，則使本技能造成的傷害+10%",
           "coinlist": [
             {
               "coindescs": [
@@ -3188,7 +3188,7 @@
           "level": 5,
           "name": "一生燉菜",
           "abName": "冠湯翼蜥",
-          "desc": "[CantIdentify]\n指定體力最高的單位\n\n<style=\"highlight\">主要目標的 [Combustion] 強度與 [Laceration] 強度之和每有4級，使本技能的最終威力+1(最多+3)\n[BeforeAttack] 每持有6個色慾罪孽碎片，下回合依編隊順序使1名友方單位獲得1層 [ScarletResultUp] 與1層 [ScarletDamageUp] (最多5名)\n[BeforeAttack]\n- 每持有1個色慾罪孽碎片，使本技能造成的傷害+5%(最多+100%)\n- 消耗(色慾共鳴數×2)個色慾罪孽碎片(最多8個)\n- 每消耗1個罪孽碎片，使本技能造成的傷害+20%(最多+160%)</style>",
+          "desc": "[CantIdentify]\n攻擊現存體力最高的目標\n\n<style=\"highlight\">主要目標的 [Combustion] 強度與 [Laceration] 強度之和每有4級，使本技能的最終威力+1(最多+3)\n[BeforeAttack] 每持有6個色慾罪孽碎片，下回合依編隊順序使1名友方單位獲得1層 [ScarletResultUp] 與1層 [ScarletDamageUp] (最多5名)\n[BeforeAttack]\n- 每持有1個色慾罪孽碎片，使本技能造成的傷害+5%(最多+100%)\n- 消耗(色慾共鳴數×2)個色慾罪孽碎片(最多8個)\n- 每消耗1個罪孽碎片，使本技能造成的傷害+20%(最多+160%)</style>",
           "coinlist": [
             {
               "coindescs": [

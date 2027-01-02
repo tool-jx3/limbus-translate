@@ -724,7 +724,7 @@
           "level": 3,
           "name": "汙血泣淚 - 終",
           "abName": "應龍",
-          "desc": "本技能不會消耗罪孽碎片\n[CantDuel]\n自身每帶有1層 [DragonLance]，則使本技能造成的傷害<style=\"highlight\">+3%(最多+9%)</style>\n自身每帶有1層 [CondensedBlood]，則使本技能造成的傷害<style=\"highlight\">+6%(最多+30%)</style>\n<style=\"highlight\">[WhenUse] 主要目標每帶有5級 [Burst] 強度，則使本技能的硬幣威力+1(最多+2)</style>\n[WhenUse] 若自身的 [CondensedBlood] 不低於3層，則使本技能的攻擊容量+1、基礎威力+1\n<style=\"highlight\">- 若不低於4層，則改為使本技能的攻擊容量+2、基礎威力+2</style>\n[EndSkill] 解除自身的 [DragonLance] 與 [CondensedBlood]，隨後自身陣亡",
+          "desc": "本技能不會消耗罪孽碎片\n[CantDuel]\n自身每帶有1層 [DragonLance]，則使本技能造成的傷害<style=\"highlight\">+3%(最多+9%)</style>\n自身每帶有1層 [CondensedBlood]，則使本技能造成的傷害<style=\"highlight\">+6%(最多+30%)</style>\n<style=\"highlight\">[WhenUse] 主要目標每帶有5級 [Burst] 強度，則使本技能的硬幣威力+1(最多+2)</style>\n[WhenUse] 若自身的 [CondensedBlood] 層數不低於3層，則使本技能的攻擊容量+1、基礎威力+1\n<style=\"highlight\">- 若不低於4層，則改為使本技能的攻擊容量+2、基礎威力+2</style>\n[EndSkill] 解除自身的 [DragonLance] 與 [CondensedBlood]，隨後自身陣亡",
           "coinlist": [
             {
               "coindescs": [
@@ -760,7 +760,7 @@
           "level": 4,
           "name": "汙血泣淚 - 終",
           "abName": "應龍",
-          "desc": "本技能不會消耗罪孽碎片\n[CantDuel]\n自身每帶有1層 [DragonLance]，則使本技能造成的傷害+3%(最多+9%)\n自身每帶有1層 [CondensedBlood]，則使本技能造成的傷害+6%(最多+30%)\n[WhenUse] 主要目標每帶有5級 [Burst] 強度，則使本技能的硬幣威力+1(最多<style=\"highlight\">+3</style>)\n[WhenUse] 若自身的 [CondensedBlood] 不低於3層，則使本技能的攻擊容量+1、基礎威力+1\n- 若不低於4層，則改為使本技能的攻擊容量+2、基礎威力+2\n<style=\"highlight\">- 若不低於5層，則改為使本技能的攻擊容量+3、基礎威力+3</style>\n[EndSkill] 解除自身的 [DragonLance] 與 [CondensedBlood]，隨後自身陣亡",
+          "desc": "本技能不會消耗罪孽碎片\n[CantDuel]\n自身每帶有1層 [DragonLance]，則使本技能造成的傷害+3%(最多+9%)\n自身每帶有1層 [CondensedBlood]，則使本技能造成的傷害+6%(最多+30%)\n[WhenUse] 主要目標每帶有5級 [Burst] 強度，則使本技能的硬幣威力+1(最多<style=\"highlight\">+3</style>)\n[WhenUse] 若自身的 [CondensedBlood] 層數不低於3層，則使本技能的攻擊容量+1、基礎威力+1\n- 若不低於4層，則改為使本技能的攻擊容量+2、基礎威力+2\n<style=\"highlight\">- 若不低於5層，則改為使本技能的攻擊容量+3、基礎威力+3</style>\n[EndSkill] 解除自身的 [DragonLance] 與 [CondensedBlood]，隨後自身陣亡",
           "coinlist": [
             {
               "coindescs": [

@@ -560,12 +560,12 @@
           "level": 1,
           "name": "指定審判",
           "abName": "歡焰的公爵夫人",
-          "desc": "[EndSkill] 使現存體力比例最低的(1+最大共鳴數)名友方恢復其體力上限15%的體力 (最多3名)\n[EndSkill] 3回合內，回合結束時使自身失去10點理智值。",
+          "desc": "[EndSkill] 使現存體力比例最低的(1+最大共鳴數)名友方恢復其體力上限15%的體力 (最多3名)\n[EndSkill] 3回合內，回合結束時使自身失去10點理智值",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 施加6級 [Combustion] 強度"
+                  "desc": "[OnSucceedAttack] 使目標增加6級 [Combustion] 強度"
                 },
                 {
                   "desc": "[OnSucceedAttack] 若目標為主要目標，則下回合對其施加(1+(暴怒共鳴數/3))層 [BirdCage] (最多2層，無條件捨去) "
@@ -579,7 +579,7 @@
           "level": 3,
           "name": "指定審判",
           "abName": "歡焰的公爵夫人",
-          "desc": "<style=\"highlight\">[BeforeAttack] 使本技能的攻擊容量+(最大共鳴數÷2)(最多+3，無條件捨去)</style>\n[EndSkill] 使現存體力比例最低的(1+最大共鳴數)名友方恢復其體力上限<style=\"highlight\">18</style>%的體力 (最多3名)\n[EndSkill] 3回合內，回合結束時使自身失去10點理智值。",
+          "desc": "<style=\"highlight\">[BeforeAttack] 使本技能的攻擊容量+(最大共鳴數÷2)(最多+3，無條件捨去)</style>\n[EndSkill] 使現存體力比例最低的(1+最大共鳴數)名友方恢復其體力上限<style=\"highlight\">18</style>%的體力 (最多3名)\n[EndSkill] 3回合內，回合結束時使自身失去10點理智值",
           "coinlist": [
             {
               "coindescs": [
@@ -1057,7 +1057,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 對目標增加3層 [AttackDown]"
+                  "desc": "[OnSucceedAttack] 對目標施加3層 [AttackDown]"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"

@@ -596,7 +596,7 @@
           "level": 1,
           "name": "未照耀的榮光 - 流水",
           "abName": "瑪恩納",
-          "desc": "[CantDuel]\n本場戰鬥中首次使用時，消耗的罪孽碎片減少1個暴怒、2個怠惰與1個傲慢\n若自身的 [MlynarWaiting] 層數不低於1層，則改為發動未照耀的榮光 - 光輝\n本技能不會命中敵方單位、不會觸發守備技能，且不會因外部效果而重複使用\n[EndSkill] 使自身獲得1層 [MlynarWaiting]\n[EndSkill] 使自身恢復25點理智值\n[EndSkill] 下回合使自身獲得1層 [AttackUp]",
+          "desc": "[CantDuel]\n本場戰鬥中首次使用時，消耗的罪孽碎片減少1個暴怒、2個怠惰與1個傲慢\n若自身的 [MlynarWaiting] 層數不低於1層，則改為發動未照耀的榮光 - <noparse>光輝</noparse>\n本技能不會命中敵方單位、不會觸發守備技能，且不會因外部效果而重複使用\n[EndSkill] 使自身獲得1層 [MlynarWaiting]\n[EndSkill] 使自身恢復25點理智值\n[EndSkill] 下回合使自身獲得1層 [AttackUp]",
           "coinlist": [
             {
               "coindescs": [
@@ -611,7 +611,7 @@
           "level": 3,
           "name": "未照耀的榮光 - 流水",
           "abName": "瑪恩納",
-          "desc": "[CantDuel]\n本場戰鬥中首次使用時，消耗的罪孽碎片減少1個暴怒、2個怠惰與1個傲慢\n若自身的 [MlynarWaiting] 層數不低於1層，則改為發動未照耀的榮光 - 光輝\n本技能不會命中敵方單位、不會觸發守備技能，且不會因外部效果而重複使用\n[EndSkill] 使自身獲得1層 [MlynarWaiting]\n[EndSkill] 使自身恢復25點理智值\n[EndSkill] 下回合使自身獲得<style=\"highlight\">2</style>層 [AttackUp]",
+          "desc": "[CantDuel]\n本場戰鬥中首次使用時，消耗的罪孽碎片減少1個暴怒、2個怠惰與1個傲慢\n若自身的 [MlynarWaiting] 層數不低於1層，則改為發動未照耀的榮光 - <noparse>光輝</noparse>\n本技能不會命中敵方單位、不會觸發守備技能，且不會因外部效果而重複使用\n[EndSkill] 使自身獲得1層 [MlynarWaiting]\n[EndSkill] 使自身恢復25點理智值\n[EndSkill] 下回合使自身獲得<style=\"highlight\">2</style>層 [AttackUp]",
           "coinlist": [
             {
               "coindescs": [
@@ -626,7 +626,7 @@
           "level": 4,
           "name": "未照耀的榮光 - 流水",
           "abName": "瑪恩納",
-          "desc": "[CantDuel]\n本場戰鬥中首次使用時，消耗的罪孽碎片減少1個暴怒、2個怠惰與1個傲慢\n若自身的 [MlynarWaiting] 層數不低於1層，則改為發動未照耀的榮光 - 光輝\n本技能不會命中敵方單位、不會觸發守備技能，且不會因外部效果而重複使用\n[EndSkill] 使自身獲得1層 [MlynarWaiting]\n[EndSkill] 使自身恢復25點理智值\n[EndSkill] 下回合使自身獲得2層 [AttackUp] 與<style=\"highlight\">1層 [AttackDmgUp]</style>",
+          "desc": "[CantDuel]\n本場戰鬥中首次使用時，消耗的罪孽碎片減少1個暴怒、2個怠惰與1個傲慢\n若自身的 [MlynarWaiting] 層數不低於1層，則改為發動未照耀的榮光 - <noparse>光輝</noparse>\n本技能不會命中敵方單位、不會觸發守備技能，且不會因外部效果而重複使用\n[EndSkill] 使自身獲得1層 [MlynarWaiting]\n[EndSkill] 使自身恢復25點理智值\n[EndSkill] 下回合使自身獲得2層 [AttackUp] 與<style=\"highlight\">1層 [AttackDmgUp]</style>",
           "coinlist": [
             {
               "coindescs": [

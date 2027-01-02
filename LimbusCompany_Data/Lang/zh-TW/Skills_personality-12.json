@@ -1584,7 +1584,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "根據(目標帶有的 [Burst] 強度 + 自身帶有的 [Breath] 強度)使對目標的傷害+5%(最多+150%)"
+                  "desc": "(目標帶有的 [Burst] 強度+自身帶有的 [Breath] 強度)每有1級，則使本硬幣造成的傷害+5%(最多+150%)"
                 },
                 {
                   "desc": "若自身帶有 [SnakeStance]，則使暴擊時造成的傷害+75%"
@@ -1610,7 +1610,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "根據(目標帶有的 [Burst] 強度 + 自身帶有的 [Breath] 強度)使對目標的傷害<style=\"highlight\">+10%(最多+200%)</style>"
+                  "desc": "(目標帶有的 [Burst] 強度+自身帶有的 [Breath] 強度)每有1級，則使本硬幣造成的傷害<style=\"highlight\">+10%(最多+200%)</style>"
                 },
                 {
                   "desc": "若自身帶有 [SnakeStance]，則使暴擊時造成的傷害<style=\"highlight\">+100%</style>"
@@ -1846,7 +1846,7 @@
         {
           "level": 3,
           "name": "處決",
-          "desc": "[BeforeUse] 若目標帶有 [CriHurtNightStiletto]，則改為使用「夜錐」(每回合1次)\n[WhenUse] 若目標帶有的 [Laceration] 、 [Vibration] 強度合計不低於6級，則使本技能硬幣威力+1\n[WinDuel] 使目標 [VibrationExplosion] 並減少1回 [Vibration]",
+          "desc": "[BeforeUse] 若目標帶有 [CriHurtNightStiletto]，則改為使用「夜錐」(每回合最多1次)\n[WhenUse] 若目標帶有的 [Laceration] 、 [Vibration] 強度合計不低於6級，則使本技能硬幣威力+1\n[WinDuel] 使目標 [VibrationExplosion] 並減少1回 [Vibration]",
           "coinlist": [
             {
               "coindescs": [
@@ -2620,7 +2620,7 @@
         {
           "level": 3,
           "name": "高壓電流放電",
-          "desc": "[StartBattle] 使自身獲得層數相當於自身 [Charge] 強度的 [HighVoltageExoshell] (最多3層，每回合最多1次)\n[BeforeUse] 若自身的 [Charge] 強度不低於3級，則使用“最大輸出 - 超高壓電流放電”(每回合最多1次)\n[WhenUse] 若自身的 [Charge] 強度不低於3級，則使本技能的硬幣威力+1\n- 若自身的 [Charge] 強度不低於3級，則使本技能最後一枚硬幣轉化為 [SuperCoin]\n[WhenUse] 若自身的 [Charge] 回數不低於10回，則消耗10回 [Charge] 並使本技能的硬幣威力+2",
+          "desc": "[StartBattle] 使自身獲得層數相當於自身 [Charge] 強度的 [HighVoltageExoshell] (最多3層，每回合最多1次)\n[BeforeUse] 若自身的 [Charge] 強度不低於3級，則使用「最大輸出 - 超高壓電流放電」(每回合最多1次)\n[WhenUse] 若自身的 [Charge] 強度不低於3級，則使本技能的硬幣威力+1\n- 若自身的 [Charge] 強度不低於3級，則使本技能最後一枚硬幣轉化為 [SuperCoin]\n[WhenUse] 若自身的 [Charge] 回數不低於10回，則消耗10回 [Charge] 並使本技能的硬幣威力+2",
           "coinlist": [
             {
               "coindescs": [
@@ -2648,7 +2648,7 @@
         {
           "level": 4,
           "name": "高壓電流放電",
-          "desc": "[StartBattle] 使自身獲得層數相當於自身 [Charge] 強度的 [HighVoltageExoshell] (最多<style=\"highlight\">5</style>層，每回合最多1次)\n[BeforeUse] 若自身的 [Charge] 強度不低於3級，則使用“最大輸出-超高壓電流放電”(每回合最多1次)\n[WhenUse] 若自身的 [Charge] 強度不低於3<style=\"highlight\">/5</style>級，則使本技能的硬幣威力+1<style=\"highlight\">/+2</style>\n- 若自身的 [Charge] 強度不低於3級，則使本技能最後一枚硬幣轉化為 [SuperCoin]\n[WhenUse] 若自身的 [Charge] 回數不低於10回，則消耗10回 [Charge] 並使本技能的硬幣威力+2",
+          "desc": "[StartBattle] 使自身獲得層數相當於自身 [Charge] 強度的 [HighVoltageExoshell] (最多<style=\"highlight\">5</style>層，每回合最多1次)\n[BeforeUse] 若自身的 [Charge] 強度不低於3級，則使用「最大輸出 - 超高壓電流放電」(每回合最多1次)\n[WhenUse] 若自身的 [Charge] 強度不低於3<style=\"highlight\">/5</style>級，則使本技能的硬幣威力+1<style=\"highlight\">/+2</style>\n- 若自身的 [Charge] 強度不低於3級，則使本技能最後一枚硬幣轉化為 [SuperCoin]\n[WhenUse] 若自身的 [Charge] 回數不低於10回，則消耗10回 [Charge] 並使本技能的硬幣威力+2",
           "coinlist": [
             {
               "coindescs": [

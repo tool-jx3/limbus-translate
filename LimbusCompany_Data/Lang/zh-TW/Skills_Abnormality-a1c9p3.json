@@ -357,7 +357,7 @@
         {
           "level": 1,
           "name": "預知",
-          "desc": "若成功躲避了一個技能的所有硬幣，則自身將使用技能「肢解兔軀」對攻擊者施展單方面攻擊\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>自身每帶有2層 [FutureEyeOn]，則使本技能的基礎威力+1</u></b></mark></color>\n[WhenUse] [FullReload] (每回合最多1次)\n[OnSucceedEvade] 使自身獲得3級 [Breath] 強度 (每回合最多2次)\n[OnSucceedEvade] 使自身恢復2點理智值 (每回合最多5次)\n[OnDefeatEvade] 使自身失去5點理智值",
+          "desc": "若成功閃避了一個技能的所有硬幣，則自身將使用技能「肢解兔軀」對攻擊者施展單方面攻擊\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>自身每帶有2層 [FutureEyeOn]，則使本技能的基礎威力+1</u></b></mark></color>\n[WhenUse] [FullReload] (每回合最多1次)\n[OnSucceedEvade] 使自身獲得3級 [Breath] 強度 (每回合最多2次)\n[OnSucceedEvade] 使自身恢復2點理智值 (每回合最多5次)\n[OnDefeatEvade] 使自身失去5點理智值",
           "coinlist": [
             {
               "coindescs": [
@@ -496,7 +496,7 @@
         {
           "level": 1,
           "name": "緹比雅之律 - 解體之物解體未解體之物",
-          "desc": "當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)\n自身在使用此技能前無法陷入混亂\n本技能每擊殺1個目標，將使自身恢復15點理智值\n[StartBattle] 使自身獲得4層 [Protection]\n[WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的傷害-60%；並且本技能造成的傷害無法使目標陷入混亂\n[EndSkill] 消除自身帶有的 [MineTheRings]",
+          "desc": "當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被攻擊技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)\n自身在使用此技能前無法陷入混亂\n本技能每擊殺1個目標，將使自身恢復15點理智值\n[StartBattle] 使自身獲得4層 [Protection]\n[WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的傷害-60%；並且本技能造成的傷害無法使目標陷入混亂\n[EndSkill] 消除自身帶有的 [MineTheRings]",
           "coinlist": [
             {
               "coindescs": [
@@ -710,7 +710,7 @@
         {
           "level": 1,
           "name": "腱斷裂",
-          "desc": "[WhenUse] 目標帶有的 [Laceration] 強度每有4級，則使本技能的硬幣威力+1(最多+2)",
+          "desc": "[WhenUse] 目標每帶有4級 [Laceration] 強度，則使本技能的硬幣威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [
@@ -794,7 +794,7 @@
         {
           "level": 1,
           "name": "解放受抑的肉體",
-          "desc": "當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)\n自身在使用此技能前無法陷入混亂\n本技能每擊殺1個目標，將使自身恢復15點理智值\n[StartBattle] 使自身獲得4層 [Protection]\n[WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的傷害-60%；並且本技能造成的傷害無法使目標陷入混亂\n[EndSkill] 消除自身帶有的 [BoneBladeTheRings]",
+          "desc": "當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被攻擊技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)\n自身在使用此技能前無法陷入混亂\n本技能每擊殺1個目標，將使自身恢復15點理智值\n[StartBattle] 使自身獲得4層 [Protection]\n[WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的傷害-60%；並且本技能造成的傷害無法使目標陷入混亂\n[EndSkill] 消除自身帶有的 [BoneBladeTheRings]",
           "coinlist": [
             {
               "coindescs": [
@@ -2633,7 +2633,7 @@
         {
           "level": 1,
           "name": "空間斬 - 絕緣",
-          "desc": "可無視速度差距與本技能拚點；自身在完整施放技能前無法陷入混亂\n[WhenUse] 若自身的理智值不低於20點，則生成3望。最終威力+10\n[EndSkill] 若本技能生成了望，則使自身失去20點理智值\n[WinDuel] 使自身獲得2層 [SlashDamageUp]\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+          "desc": "可無視速度值與本技能拚點；自身在完整施放技能前無法陷入混亂\n[WhenUse] 若自身的理智值不低於20點，則生成3望。最終威力+10\n[EndSkill] 若本技能生成了望，則使自身失去20點理智值\n[WinDuel] 使自身獲得2層 [SlashDamageUp]\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
           "coinlist": [
             {
               "coindescs": [
@@ -2677,7 +2677,7 @@
         {
           "level": 1,
           "name": "無法阻止未來 - 殘痕斬",
-          "desc": "可無視速度差距與本技能拚點；自身在完整施放技能前無法陷入混亂\n[StartBattle] 本回合內，每有1名敵人裝備了守備技能，則對自身施加1層 [AttackDmgDown] (最多5層)\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
+          "desc": "可無視速度值與本技能拚點；自身在完整施放技能前無法陷入混亂\n[StartBattle] 本回合內，每有1名敵人裝備了守備技能，則對自身施加1層 [AttackDmgDown] (最多5層)\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能造成的傷害不會使目標陷入混亂",
           "coinlist": [
             {
               "coindescs": [
@@ -2841,7 +2841,7 @@
         {
           "level": 1,
           "name": "代行：抹殺",
-          "desc": "<color=#ff6000><mark=#ff000040><b><u>可無視速度差距與本技能拚點</u></b></mark></color>\n[WhenUse]<color=#ff6000><mark=#ff000040><b><u>若目標帶有 [IndexPrescriptTargetToPersonality]，則使本技能造成的傷害+100%</u></b></mark></color>\n[DefeatDuel] 對自身施加3層 [ResultReduction] 與4層 [Paralysis]\n[DefeatDuel] 使本技能造成的傷害-90%；本技能命中目標時不會使其陷入混亂，也不會觸發其帶有的 [Sinking]\n[EndSkill] 使自身失去15點理智值\n[EndSkill] 解除自身帶有的 [PressureOfPrescript]",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>可無視速度值與本技能拚點</u></b></mark></color>\n[WhenUse]<color=#ff6000><mark=#ff000040><b><u>若目標帶有 [IndexPrescriptTargetToPersonality]，則使本技能造成的傷害+100%</u></b></mark></color>\n[DefeatDuel] 對自身施加3層 [ResultReduction] 與4層 [Paralysis]\n[DefeatDuel] 使本技能造成的傷害-90%；本技能命中目標時不會使其陷入混亂，也不會觸發其帶有的 [Sinking]\n[EndSkill] 使自身失去15點理智值\n[EndSkill] 解除自身帶有的 [PressureOfPrescript]",
           "coinlist": [
             {
               "coindescs": [
@@ -3137,7 +3137,7 @@
         {
           "level": 1,
           "name": "落星一殺",
-          "desc": "可無視速度差距與本技能拚點\n自身每帶有1層 [DicipleLittleFinger]，則使本技能造成的傷害+1%\n[WhenUse] 自身每帶有10層 [DicipleLittleFinger]，則使本技能的硬幣威力+1\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能無法使目標陷入混亂",
+          "desc": "可無視速度值與本技能拚點\n自身每帶有1層 [DicipleLittleFinger]，則使本技能造成的傷害+1%\n[WhenUse] 自身每帶有10層 [DicipleLittleFinger]，則使本技能的硬幣威力+1\n[DefeatDuel] 使本技能造成的傷害-80%，且本技能無法使目標陷入混亂",
           "coinlist": [
             {
               "coindescs": [

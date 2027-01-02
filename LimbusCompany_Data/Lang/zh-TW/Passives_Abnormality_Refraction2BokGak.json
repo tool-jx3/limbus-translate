@@ -68,7 +68,7 @@
     {
       "id": 962404,
       "name": "虛榮心",
-      "desc": "第一個回合開始時，獲得2層 [WaveFoxUmbrella] (最多6層)\n獲得 [WaveFoxUmbrella] 時，額外獲得與「巡迴數」等量的層數\n根據帶有的 [WaveFoxUmbrella] 層數，獲得相應層數的 [Protection]\n「等待」位於行動槽時，根據 [WaveFoxUmbrella] 層數，召喚相應數量的舊傘"
+      "desc": "第一個回合開始時，獲得2層 [WaveFoxUmbrella] (最多6層)\n獲得 [WaveFoxUmbrella] 時，額外獲得與「巡迴數」等量的層數\n根據帶有的 [WaveFoxUmbrella] 層數，獲得相應層數的 [Protection]\n「<noparse>等待</noparse>」位於行動槽時，根據 [WaveFoxUmbrella] 層數，召喚相應數量的舊傘"
     },
     {
       "id": 962405,

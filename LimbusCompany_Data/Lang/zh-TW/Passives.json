@@ -503,12 +503,12 @@
     {
       "id": 1060401,
       "name": "真火熱呢～",
-      "desc": "若自身的理智值不低於30點，則令自身透過技能或硬幣效果施加的燒傷 回數額外+1回"
+      "desc": "若自身的理智值不低於30點，則令自身透過攻擊技能的技能效果或硬幣效果施加的燒傷 回數額外+1回"
     },
     {
       "id": 1060421,
       "name": "很溫暖吧？",
-      "desc": "令理智值最高的1名友方單位透過技能或硬幣效果施加的燒傷 回數額外+1回"
+      "desc": "令理智值最高的1名友方單位透過攻擊技能的技能效果或硬幣效果施加的燒傷 回數額外+1回"
     },
     {
       "id": 1040401,
@@ -1705,13 +1705,13 @@
     {
       "id": 1051101,
       "name": "決鬥直播",
-      "desc": "回合結束時，自身每帶有3級 [Breath] 強度，下回合使自身獲得1層 [Agility] (最多2層)\n基礎攻擊技能命中時，下回合對目標施加 [ConcentratedAttackMeursault]。(每個技能最多1次)",
+      "desc": "回合結束時，自身每帶有3級 [Breath] 強度，下回合使自身獲得1層 [Agility] (最多2層)\n基礎技能命中時，下回合對目標施加 [ConcentratedAttackMeursault]。(每個技能最多1次)",
       "summary": "回合結束時，根據自身帶有的呼吸法 回數，相應使自身獲得迅捷 。基礎攻擊技能命中時，下回合對目標施加 [ConcentratedAttackMeursault]"
     },
     {
       "id": 1051111,
       "name": "決鬥直播",
-      "desc": "回合結束時，自身每帶有3級 [Breath] 強度，下回合使自身獲得1層 [Agility] (最多2層)\n基礎攻擊技能命中時，下回合對目標施加 [ConcentratedAttackMeursault]。(每個技能最多1次)\n<style=\"highlight\">若自身攻擊帶有 [ConcentratedAttackMeursault] 的行動槽並擊殺其擁有者或破壞部位，則使自身恢復7點理智值</style>",
+      "desc": "回合結束時，自身每帶有3級 [Breath] 強度，下回合使自身獲得1層 [Agility] (最多2層)\n基礎技能命中時，下回合對目標施加 [ConcentratedAttackMeursault]。(每個技能最多1次)\n<style=\"highlight\">若自身攻擊帶有 [ConcentratedAttackMeursault] 的行動槽並擊殺其擁有者或破壞部位，則使自身恢復7點理智值</style>",
       "summary": "回合結束時，根據自身帶有的呼吸法 回數，相應使自身獲得迅捷 。基礎攻擊技能命中時，下回合對目標施加 [ConcentratedAttackMeursault]。擊殺目標時恢復理智值。"
     },
     {
@@ -1938,7 +1938,7 @@
     {
       "id": 1021121,
       "name": "餘熱",
-      "desc": "理智值最低的1名友方單位透過基礎攻擊技能的命中時效果增加 [Combustion] 強度時，使其額外增加2級 [Combustion] 強度(最多3次)\n- 若該友方單位攻擊的目標的 [Combustion] 強度不低於30級，則改為施加1回 [Combustion] (最多3次)"
+      "desc": "理智值最低的1名友方單位透過基礎技能的命中時效果增加 [Combustion] 強度時，使其額外增加2級 [Combustion] 強度(最多3次)\n- 若該友方單位攻擊的目標的 [Combustion] 強度不低於30級，則改為施加1回 [Combustion] (最多3次)"
     },
     {
       "id": 1071201,
@@ -2151,7 +2151,7 @@
       "id": 1081202,
       "name": "始動",
       "desc": "撤退時，依編隊順序在下回合使友方單位獲得1層攻擊等級提升\n- 影響的友方單位數：自身的 [StartXichun] 層數\n- 若該友方單位屬於「賈氏家族」，則改為下回合獲得2層攻擊等級提升\n- 不對下回合重返戰鬥或解除待命的人格生效\n\n自身解除待命或重返戰鬥的回合，使自身獲得 [WaitingXichun]；戰鬥開始時，作為技能順序中最優先的技能，隨機對目標使用「赤擊 - 始」",
-      "summary": "自身解除待命或重返戰鬥之回合的戰鬥開始時，作為技能順序中最優先的技能，對隨機目標使用「赤擊 - 始」"
+      "summary": "自身解除待命或重返戰鬥之回合的戰鬥開始時，作為技能順序中最優先的技能，對隨機目標使用「赤擊 - <noparse>始</noparse>」"
     },
     {
       "id": 1081221,
@@ -2366,12 +2366,12 @@
     {
       "id": 1041201,
       "name": "沒能握住的@#$之手",
-      "desc": "自身命中敵方單位時，對該敵方單位施加1層 [GazeRyoshu] (每回合每名敵方單位最多1次)\n- 若自身帶有 [GazePersonality]，則額外施加1層 [GazeRyoshu]\n\n自身受到敵方單位攻擊時，對攻擊者施加1層 [GazeRyoshu] (每個技能最多1次，每回合最多3次)\n- 若自身帶有 [ContemptPersonality]，則自身受到攻擊者最後一枚硬幣攻擊時，對攻擊者造成(該硬幣造成傷害量10%)點怠惰傷害(每個技能最多10點，每回合最多30點)\n\n自身使用消耗敵方單位的 [GazeRyoshu] 或 [ContemptRyoshu] 的技能時，\n下回合使自身獲得((消耗敵方單位的 [GazeRyoshu] 層數/2)+(消耗敵方單位的 [ContemptRyoshu] 層數×3))層 [GazePersonality] (每回合最多6層，無條件捨去)"
+      "desc": "自身命中敵方單位時，對該敵方單位施加1層 [GazeRyoshu] (每回合每名敵方單位最多1次)\n- 若自身帶有 [GazePersonality]，則額外施加1層 [GazeRyoshu]\n\n自身受到敵方單位攻擊時，對攻擊者施加1層 [GazeRyoshu] (每個技能最多1次，每回合最多3次)\n- 若自身帶有 [ContemptPersonality]，則自身受到攻擊者最後一枚硬幣攻擊時，對攻擊者造成(該硬幣造成傷害量10%)點怠惰傷害(每個技能最多10點，每回合最多30點)\n\n自身以基礎攻擊技能消耗敵方單位的 [GazeRyoshu] 或 [ContemptRyoshu] 時，\n下回合使自身獲得((消耗敵方單位的 [GazeRyoshu] 層數/2)+(消耗敵方單位的 [ContemptRyoshu] 層數×3))層 [GazePersonality] (每回合最多6層，無條件捨去)"
     },
     {
       "id": 1041211,
       "name": "沒能握住的@#$之手",
-      "desc": "自身命中敵方單位時，對該敵方單位施加<style=\"highlight\">2</style>層 [GazeRyoshu] (每回合每名敵方單位最多1次)\n- 若自身帶有 [GazePersonality]，則額外施加1層 [GazeRyoshu]\n\n自身受到敵方單位攻擊時，對攻擊者施加1層 [GazeRyoshu] (每個技能最多1次，每回合最多3次)\n- 若自身帶有 [ContemptPersonality]，則自身受到攻擊者最後一枚硬幣攻擊時，對攻擊者造成(該硬幣造成傷害量<style=\"highlight\">20</style>%)點怠惰傷害(每個技能最多<style=\"highlight\">20</style>點，每回合最多<style=\"highlight\">60</style>點)\n\n自身使用消耗敵方單位的 [GazeRyoshu] 或 [ContemptRyoshu] 的技能時，\n下回合使自身獲得((消耗敵方單位的 [GazeRyoshu] 層數/2)+(消耗敵方單位的 [ContemptRyoshu] 層數×3))層 [GazePersonality] (每回合最多6層，無條件捨去)"
+      "desc": "自身命中敵方單位時，對該敵方單位施加<style=\"highlight\">2</style>層 [GazeRyoshu] (每回合每名敵方單位最多1次)\n- 若自身帶有 [GazePersonality]，則額外施加1層 [GazeRyoshu]\n\n自身受到敵方單位攻擊時，對攻擊者施加1層 [GazeRyoshu] (每個技能最多1次，每回合最多3次)\n- 若自身帶有 [ContemptPersonality]，則自身受到攻擊者最後一枚硬幣攻擊時，對攻擊者造成(該硬幣造成傷害量<style=\"highlight\">20</style>%)點怠惰傷害(每個技能最多<style=\"highlight\">20</style>點，每回合最多<style=\"highlight\">60</style>點)\n\n自身以基礎攻擊技能消耗敵方單位的 [GazeRyoshu] 或 [ContemptRyoshu] 時，\n下回合使自身獲得((消耗敵方單位的 [GazeRyoshu] 層數/2)+(消耗敵方單位的 [ContemptRyoshu] 層數×3))層 [GazePersonality] (每回合最多6層，無條件捨去)"
     },
     {
       "id": 1041202,
@@ -2392,17 +2392,17 @@
     {
       "id": 1021301,
       "name": "死弓",
-      "desc": "當自身帶有4層 [ArrowShiFau] 且自身透過基礎技能獲得 [Breath] 強度時，使自身額外獲得1回 [Breath] (每場戰鬥最多2次，每次自身 [ArrowShiFau] 層數減少至3層時，重置本計數)\n若自身在使用「閃弓」時，帶有不低於2層的 [AimForTheGoal]，則下回合使自身獲得1層 [SlashDamageUp]"
+      "desc": "當自身帶有4層 [ArrowShiFau] 且自身透過基礎攻擊技能獲得 [Breath] 強度時，使自身額外獲得1回 [Breath] (每場戰鬥最多2次，每次自身 [ArrowShiFau] 層數減少至3層時，重置本計數)\n若自身在使用「閃弓」時，帶有不低於2層的 [AimForTheGoal]，則下回合使自身獲得1層 [SlashDamageUp]"
     },
     {
       "id": 1021311,
       "name": "死弓",
-      "desc": "當自身帶有4層 [ArrowShiFau] 且自身透過基礎技能獲得 [Breath] 強度時，使自身額外獲得1回 [Breath] (每場戰鬥最多<style=\"highlight\">3</style>次，每次自身 [ArrowShiFau] 層數減少至3層時，重置本計數)\n若自身在使用「閃弓」時，帶有不低於2層的 [AimForTheGoal]，則下回合使自身獲得<style=\"highlight\">2</style>層 [SlashDamageUp]"
+      "desc": "當自身帶有4層 [ArrowShiFau] 且自身透過基礎攻擊技能獲得 [Breath] 強度時，使自身額外獲得1回 [Breath] (每場戰鬥最多<style=\"highlight\">3</style>次，每次自身 [ArrowShiFau] 層數減少至3層時，重置本計數)\n若自身在使用「閃弓」時，帶有不低於2層的 [AimForTheGoal]，則下回合使自身獲得<style=\"highlight\">2</style>層 [SlashDamageUp]"
     },
     {
       "id": 1021302,
       "name": "狙擊 - 弓",
-      "desc": "若自身處於 [SnipingArrowMode] 狀態，則戰鬥開始時，使儀錶盤上自身裝備位於最左側的基礎技能變更為「閃弓」，並於戰鬥開始時使用。\n- 若觸發該效果時，自身帶有的 [AimForTheGoal] 層數為最大值，且儀錶盤上與預備行動槽上未擁有3技能，\n則使自身位於儀表盤最左側的守備技能於使用時變更為3技能來發動「閃弓」\n\n根據變更的基礎攻擊技能，相應獲得以下效果 (罪孽屬性保留技能變更前的屬性)\n- 1技能： 基礎威力+1、造成的傷害+11%\n- 2技能： 基礎威力+1、硬幣威力+1、造成的傷害+22%\n- 3技能： 基礎威力+4、硬幣威力+4、造成的傷害+44%\n\n※ 若戰鬥開始時，自身使用了E.G.O技能，則解除自身的 [SnipingArrowMode] 且取消使用「閃弓」"
+      "desc": "若自身處於 [SnipingArrowMode] 狀態，則戰鬥開始時，使儀錶盤上自身裝備位於最左側的基礎攻擊技能變更為「閃弓」，並於戰鬥開始時使用。\n- 若觸發該效果時，自身帶有的 [AimForTheGoal] 層數為最大值，且儀錶盤上與預備行動槽上未擁有3技能，\n則使自身位於儀錶盤最左側的守備技能於使用時變更為3技能來發動「閃弓」\n\n根據變更的基礎攻擊技能，相應獲得以下效果 (罪孽屬性保留技能變更前的屬性)\n- 1技能： 基礎威力+1、造成的傷害+11%\n- 2技能： 基礎威力+1、硬幣威力+1、造成的傷害+22%\n- 3技能： 基礎威力+4、硬幣威力+4、造成的傷害+44%\n\n※ 若戰鬥開始時，自身使用了E.G.O技能，則解除自身的 [SnipingArrowMode] 且取消使用「閃弓」"
     },
     {
       "id": 1021321,
@@ -2507,7 +2507,7 @@
     {
       "id": 1071401,
       "name": "浴血奮鬥",
-      "desc": "戰鬥開始時，自身每失去20%體力值，則使自身獲得1層攻擊等級提升 與1層防禦等級提升(最多3層)\n\n每次滿足以下條件時，使自身獲得 [ChickenFightlust] 層數(每回合最多10層)\n- 自身開始拚點時：獲得3層\n- 自身基本攻擊技能命中時；自身受到 [Combustion] 傷害時：獲得1層\n若自身體力值少於50%，則額外再獲得1層\n- 自身擊殺敵方單位時：獲得5層",
+      "desc": "戰鬥開始時，自身每失去20%體力值，則使自身獲得1層攻擊等級提升 與1層防禦等級提升(最多3層)\n\n每次滿足以下條件時，使自身獲得 [ChickenFightlust] 層數(每回合最多10層)\n- 自身開始拚點時：獲得3層\n- 自身基礎攻擊技能命中時；自身受到 [Combustion] 傷害時：獲得1層\n若自身體力值少於50%，則額外再獲得1層\n- 自身擊殺敵方單位時：獲得5層",
       "summary": "獲得 [ChickenFightlust]"
     },
     {
@@ -2538,7 +2538,7 @@
       "id": 1031321,
       "name": "破肉而生的角",
       "desc": "速度值最高的友方單位使用基礎攻擊技能命中帶有 [Burst] 回數或 [Sinking] 回數不少於2回的敵方目標時，對其施加1層 [DefenseDown] (每回合最多2次)",
-      "summary": "命中帶有 [Burst] 或 [Sinking] 的敵人時，對其施加1層 [DefenseDown]"
+      "summary": "使用基礎攻擊技能命中帶有 [Burst] 或 [Sinking] 的敵人時，對其施加1層 [DefenseDown]"
     },
     {
       "id": 1031302,
@@ -2549,7 +2549,7 @@
     {
       "id": 1041301,
       "name": "俠客",
-      "desc": "當友方單位因敵方單位的攻擊而陣亡或體力降至低於25%時，在該攻擊結束後，鴻園 流浪武士 良秀將使用「加斥我<noparse>援</noparse>」對該敵方單位進行單方面攻擊(每場戰鬥最多1次)\n- 當觸發效果的友方單位為鴻園君主 鴻璐時，該效果可無視次數限制額外發動1次\n\n由被動「君．可．保．好」效果觸發的技能「喂，退下」在使用時，使該技能造成的暴擊傷害+30%；使除自身之外理智值最低的1名友方單位恢復2~4點理智值(每回合最多1次；理智值不高於-40的友方單位除外)",
+      "desc": "當友方單位因敵方單位的攻擊而陣亡或體力降至低於25%時，在該攻擊結束後，鴻園 流浪武士 良秀將使用「加斥我<noparse>援</noparse>」對該敵方單位進行單方面攻擊(每場戰鬥最多1次)\n- 當觸發效果的友方單位為鴻園君主 鴻璐時，該效果可無視次數限制額外發動1次\n\n由被動「君．可．保．好」效果觸發的技能「喂，退下」在使用時，使該技能暴擊時造成的傷害+30%；使除自身之外理智值最低的1名友方單位恢復2~4點理智值(每回合最多1次；理智值不高於-40的友方單位除外)",
       "summary": "當友方單位遭受致命攻擊傷害時，對攻擊者使用3技能；強化經由被動效果觸發而使用的1技能。"
     },
     {
@@ -2607,7 +2607,7 @@
     {
       "id": 1021402,
       "name": "由紙片傳達的指令",
-      "desc": "回合開始時\n- 根據自身帶有的 [BlessingOfIndexPrescriptAlly] 層數，使自身獲得 [IndexPrescriptFaust_0] / [IndexPrescriptFaust_1] / [IndexPrescriptFaust_2] / [IndexPrescriptFaust_3]\n- 對隨機1名敵方單位施加 [IndexPrescriptTargetToEnemy] (集中遭遇戰時，則改為隨機部位)\n- 使自身行動槽中的基礎攻擊技能獲得 [IndexPrescriptTargetMarkToEnemy] (每格最多1個；最多2個技能)\n．自身帶有至少6層 [BlessingOfIndexPrescriptAlly] 時，則使上列效果優先指定3技能\n- 當自身處於陷入混亂、無法行動[TabExplain]、陷入恐慌或E.G.O侵蝕狀態時，使上述所有效果以及 [IndexPrescript_Base] 達成判定失效",
+      "desc": "回合開始時\n- 根據自身帶有的 [BlessingOfIndexPrescriptAlly] 層數，使自身獲得 [IndexPrescriptFaust_0] / [IndexPrescriptFaust_1] / [IndexPrescriptFaust_2] / [IndexPrescriptFaust_3]\n- 對隨機1名敵方單位施加 [IndexPrescriptTargetToEnemy] (集中遭遇戰時，則改為隨機部位)\n- 使自身儀錶盤中的基礎攻擊技能獲得 [IndexPrescriptTargetMarkToEnemy] (每格最多1個；最多2個技能)\n．自身帶有至少6層 [BlessingOfIndexPrescriptAlly] 時，則使上列效果優先指定3技能\n- 當自身處於陷入混亂、無法行動[TabExplain]、陷入恐慌或E.G.O侵蝕狀態時，使上述所有效果以及 [IndexPrescript_Base] 達成判定失效",
       "summary": "獲得指令\n對隨機敵方目標施加指令對象\n隨機使自身的基礎攻擊技能獲得指令之印"
     },
     {
@@ -2619,19 +2619,19 @@
     {
       "id": 1021401,
       "name": "修行者之劍",
-      "desc": "自身每帶有1層 [BlessingOfIndexPrescriptAlly] 時，則使帶有 [IndexPrescriptTargetMarkToEnemy] 的技能造成的傷害+2%(最多+16%)\n- 當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，則改為基礎攻擊技能造成的傷害+20%\n\n基礎攻擊技能命中帶有 [IndexPrescriptTargetToEnemy] 的敵方目標時：\n使其獲得1級 [Sinking] 強度並使自身獲得1級 [Breath] 強度(每回合最多1次)\n- 自身每帶有3層 [BlessingOfIndexPrescriptAlly]，則使該效果的每回合可發動次數+1(最多+2)\n\n當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，使基礎攻擊技能增加的 [Sinking] 強度+1、自身獲得的 [Breath] 強度+1",
+      "desc": "自身每帶有1層 [BlessingOfIndexPrescriptAlly] 時，則使帶有 [IndexPrescriptTargetMarkToEnemy] 的技能造成的傷害+2%(最多+16%)\n- 當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，則改為基礎技能造成的傷害+20%\n\n基礎技能命中帶有 [IndexPrescriptTargetToEnemy] 的敵方目標時：\n使其獲得1級 [Sinking] 強度並使自身獲得1級 [Breath] 強度(每回合最多1次)\n- 自身每帶有3層 [BlessingOfIndexPrescriptAlly]，則使該效果的每回合可發動次數+1(最多+2)\n\n當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，使基礎技能增加的 [Sinking] 強度+1、自身獲得的 [Breath] 強度+1",
       "summary": "根據指令加護層數，使帶有指令之印的技能造成的傷害量增加\n命中目標時，使目標增加沉淪並使自身獲得呼吸法"
     },
     {
       "id": 1021421,
       "name": "遵循指令的引導……",
-      "desc": "效果將對編入順序最靠前的人格生效\n- 若有隸屬於食指的人格，則優先指定該人格\n\n戰鬥開始時，若自身位於儀表盤最左側的技能與友方單位指定了同一名敵方單位的行動槽，則每有1名除了自身以外的友方單位指定了相同行動槽時，使該技能造成的傷害+5%\n(最多+15%；僅在自身與該友方單位皆以基礎攻擊技能指定主要目標時適用)",
+      "desc": "效果將對編入順序最靠前的人格生效\n- 若有隸屬於食指的人格，則優先指定該人格\n\n戰鬥開始時，若自身位於儀錶盤最左側的技能與友方單位指定了同一名敵方單位的行動槽，則每有1名除了自身以外的友方單位指定了相同行動槽時，使該技能造成的傷害+5%\n(最多+15%；僅在自身與該友方單位皆以基礎攻擊技能指定主要目標時適用)",
       "summary": "根據自身以外指定本行動槽為目標的單位數量，增加造成的傷害量"
     },
     {
       "id": 1031402,
       "name": "由終端傳達的指令",
-      "desc": "回合開始時：\n- 根據自身的 [UnlockBuff_Base] 階段，使自身獲得 [IndexPrescriptDon_0] / [IndexPrescriptDon_1] / [IndexPrescriptDon_2] / [IndexPrescriptDon_3]\n- 對隨機1名敵方單位施加 [IndexPrescriptTargetToEnemy] (集中遭遇戰時，則改為隨機部位)\n- 使自身行動槽中的基礎攻擊技能獲得 [IndexPrescriptTargetMarkToEnemy] (每格最多1個；最多2個技能)\n．自身至少處在 [UnlockBuffAlly_2] 或以上的階段，則使上列效果優先指定3技能\n- 當自身處於陷入混亂、無法行動[TabExplain]、陷入恐慌或E.G.O侵蝕狀態時，使上述所有效果以及 [IndexPrescript_Base_2nd] 達成判定失效\n\n回合開始時，若自身帶有 [UnlockBuffAlly_3]，則使自身獲得 [Blandishment_Shin]",
+      "desc": "回合開始時：\n- 根據自身的 [UnlockBuff_Base] 階段，使自身獲得 [IndexPrescriptDon_0] / [IndexPrescriptDon_1] / [IndexPrescriptDon_2] / [IndexPrescriptDon_3]\n- 對隨機1名敵方單位施加 [IndexPrescriptTargetToEnemy] (集中遭遇戰時，則改為隨機部位)\n- 使自身儀錶盤中的基礎攻擊技能獲得 [IndexPrescriptTargetMarkToEnemy] (每格最多1個；最多2個技能)\n．自身至少處在 [UnlockBuffAlly_2] 或以上的階段，則使上列效果優先指定3技能\n- 當自身處於陷入混亂、無法行動[TabExplain]、陷入恐慌或E.G.O侵蝕狀態時，使上述所有效果以及 [IndexPrescript_Base_2nd] 達成判定失效\n\n回合開始時，若自身帶有 [UnlockBuffAlly_3]，則使自身獲得 [Blandishment_Shin]",
       "summary": "獲得指令\n對隨機敵方目標施加指令對象\n隨機使自身的基礎攻擊技能獲得指令之印"
     },
     {
@@ -2648,7 +2648,7 @@
     {
       "id": 1031401,
       "name": "果然魔法的嗶嗶大人知曉吾的願望！",
-      "desc": "自身每帶有1層 [BlessingOfIndexPrescriptAlly]，則使帶有 [IndexPrescriptTargetMarkToEnemy] 的技能造成的傷害+2%(最多+16%)\n- 當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，則改為基礎攻擊技能造成的傷害+20%\n\n自身的基礎攻擊技能命中帶有 [IndexPrescriptTargetToEnemy] 的目標時\n將使自身恢復3點理智值(每個技能最多1次；每回合最多2次)\n- 根據自身的 [UnlockBuff_Base] 階段，額外增加恢復的理智值",
+      "desc": "自身每帶有1層 [BlessingOfIndexPrescriptAlly]，則使帶有 [IndexPrescriptTargetMarkToEnemy] 的技能造成的傷害+2%(最多+16%)\n- 當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，則改為基礎技能造成的傷害+20%\n\n自身的基礎技能命中帶有 [IndexPrescriptTargetToEnemy] 的目標時\n將使自身恢復3點理智值(每個技能最多1次；每回合最多2次)\n- 根據自身的 [UnlockBuff_Base] 階段，額外增加恢復的理智值",
       "summary": "根據指令加護層數，使帶有指令之印的技能造成的傷害量增加\n命中目標時，使自身恢復理智值"
     },
     {
@@ -2680,7 +2680,7 @@
     {
       "id": 1121402,
       "name": "誘惑的目燈",
-      "desc": "回合開始時，使自身獲得1層 [LanternGregBigBird]\n\n自身的最小與最大速度值不會受到外部效果影響而改變\n\n指定技能目標時，自身可無視速度差距將技能目標改變為自身 (僅限集中遭遇戰)\n\n當自身獲得 [Agility] 時，改為使自身獲得1層 [ParryingResultUp] (每回合最多1次)\n- 該效果發動後，自身直到下回合前無法再獲得 [Agility]"
+      "desc": "回合開始時，使自身獲得1層 [LanternGregBigBird]\n\n自身的最小與最大速度值不會受到外部效果影響而改變\n\n指定技能目標時，自身可無視速度值將技能目標改變為自身 (僅限集中遭遇戰)\n\n當自身獲得 [Agility] 時，改為使自身獲得1層 [ParryingResultUp] (每回合最多1次)\n- 該效果發動後，自身直到下回合前無法再獲得 [Agility]"
     },
     {
       "id": 1121403,
@@ -2720,7 +2720,7 @@
     {
       "id": 1011502,
       "name": "由終端傳達的指令",
-      "desc": "回合開始時：\n- 根據自身的 [UnlockBuff_Base] 階段，使自身獲得 [IndexPrescriptYi_0] / [IndexPrescriptYi_1] / [IndexPrescriptYi_2] / [IndexPrescriptYi_3]\n- 對隨機1名敵方單位施加 [IndexPrescriptTargetToEnemy] (集中遭遇戰時，則改為隨機部位)\n- 使自身行動槽中的基礎攻擊技能獲得 [IndexPrescriptTargetMarkToEnemy] (每格最多1個；最多2個技能)\n．自身至少處在 [UnlockBuffAlly_2] 或以上的階段，則使上列效果優先指定3技能 (更優先指定強力技能)\n- 當自身處於混亂、無法行動[TabExplain]、陷入恐慌或E.G.O侵蝕狀態時，使上述所有效果以及 [IndexPrescript_Base_2nd] 達成判定失效",
+      "desc": "回合開始時：\n- 根據自身的 [UnlockBuff_Base] 階段，使自身獲得 [IndexPrescriptYi_0] / [IndexPrescriptYi_1] / [IndexPrescriptYi_2] / [IndexPrescriptYi_3]\n- 對隨機1名敵方單位施加 [IndexPrescriptTargetToEnemy] (集中遭遇戰時，則改為隨機部位)\n- 使自身儀錶盤中的基礎攻擊技能獲得 [IndexPrescriptTargetMarkToEnemy] (每格最多1個；最多2個技能)\n．自身至少處在 [UnlockBuffAlly_2] 或以上的階段，則使上列效果優先指定3技能 (更優先指定強力技能)\n- 當自身處於混亂、無法行動[TabExplain]、陷入恐慌或E.G.O侵蝕狀態時，使上述所有效果以及 [IndexPrescript_Base_2nd] 達成判定失效",
       "summary": "成功執行指令時，恢復理智值並獲得指令加護\n未能執行指令時，獲得業報"
     },
     {
@@ -2750,19 +2750,19 @@
     {
       "id": 1011501,
       "name": "仿造的一生",
-      "desc": "自身每帶有1層 [BlessingOfIndexPrescriptAlly]，則使帶有 [IndexPrescriptTargetMarkToEnemy] 的技能造成的傷害 +2% (最多+16%)\n- 當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，則改為基礎攻擊技能造成的傷害 +20%\n\n自身基礎攻擊技能的 [SuperCoin] 命中時，使自身獲得1層 [StackYisangSpecialSkill]\n- 攻擊結束時，若還有殘留的 [SuperCoin]，則根據殘留硬幣數，使自身獲得等量的 [StackYisangSpecialSkill] 層數",
+      "desc": "自身每帶有1層 [BlessingOfIndexPrescriptAlly]，則使帶有 [IndexPrescriptTargetMarkToEnemy] 的技能造成的傷害 +2% (最多+16%)\n- 當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，則改為基礎技能造成的傷害 +20%\n\n自身基礎攻擊技能的 [SuperCoin] 命中時，使自身獲得1層 [StackYisangSpecialSkill]\n- 攻擊結束時，若還有殘留的 [SuperCoin]，則根據殘留硬幣數，使自身獲得等量的 [StackYisangSpecialSkill] 層數",
       "summary": "帶有指令之印的技能\n將根據指令加護層數增加造成的傷害量\n命中目標時恢復理智值\n滿足條件時獲得 [StackYisangSpecialSkill]"
     },
     {
       "id": 1011511,
       "name": "仿造的一生",
-      "desc": "自身每帶有1層 [BlessingOfIndexPrescriptAlly]，則使帶有 [IndexPrescriptTargetMarkToEnemy] 的技能造成的傷害 +2% (最多+16%)\n- 當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，則改為基礎攻擊技能造成的傷害 +20%\n\n自身基礎攻擊技能的 [SuperCoin] 命中時，使自身獲得1層 [StackYisangSpecialSkill]\n- 攻擊結束時，若還有殘留的 [SuperCoin]，則根據殘留硬幣數，使自身獲得等量的 [StackYisangSpecialSkill] 層數\n<style=\"highlight\">- 「Furioso-Replica」攻擊結束時，根據技能殘留的 [SuperCoin] 數量，下回合使自身獲得(殘留的硬幣數 ÷ 2)層 [StackYisangSpecialSkill] (無條件捨去)</style>\n\n<style=\"highlight\">回合結束時，若自身帶有9層 [StackYisangSpecialSkill]\n但儀表盤中直至下回合開始前沒有3技能，則將自身1個基礎技能轉變為3技能 (優先指定位於儀錶盤最左下的技能)</style>",
+      "desc": "自身每帶有1層 [BlessingOfIndexPrescriptAlly]，則使帶有 [IndexPrescriptTargetMarkToEnemy] 的技能造成的傷害 +2% (最多+16%)\n- 當自身帶有9層 [BlessingOfIndexPrescriptAlly] 時，則改為基礎技能造成的傷害 +20%\n\n自身基礎攻擊技能的 [SuperCoin] 命中時，使自身獲得1層 [StackYisangSpecialSkill]\n- 攻擊結束時，若還有殘留的 [SuperCoin]，則根據殘留硬幣數，使自身獲得等量的 [StackYisangSpecialSkill] 層數\n<style=\"highlight\">- 「Furioso-Replica」攻擊結束時，根據技能殘留的 [SuperCoin] 數量，下回合使自身獲得(殘留的硬幣數 ÷ 2)層 [StackYisangSpecialSkill] (無條件捨去)</style>\n\n<style=\"highlight\">回合結束時，若自身帶有9層 [StackYisangSpecialSkill]\n但儀錶盤中直至下回合開始前沒有3技能，則將自身1個基礎技能轉變為3技能 (優先指定位於儀錶盤最左下的技能)</style>",
       "summary": "帶有指令之印的技能\n將根據指令加護層數增加造成的傷害量\n命中目標時恢復理智值\n滿足條件時獲得 [StackYisangSpecialSkill]"
     },
     {
       "id": 1011521,
       "name": "神諭加護",
-      "desc": "每回合使全體友方單位中首個使用的斬擊、突刺以及打擊3種類型的1個基礎技能造成的傷害 +5%(每種類型各1次)\n- 若受益人格隸屬於食指，則改為使造成的傷害 +10%\n- 該效果於交戰開始時判定並適用",
+      "desc": "每回合使全體友方單位中首個使用的斬擊、突刺以及打擊3種類型的1個基礎攻擊技能造成的傷害 +5%(每種類型各1次)\n- 若受益人格隸屬於食指，則改為使造成的傷害 +10%\n- 該效果於交戰開始時判定並適用",
       "summary": "每回合首個使用的斬擊、突刺、打擊技能造成的傷害增加"
     },
     {
@@ -2849,7 +2849,7 @@
     {
       "id": 1061405,
       "name": "身體克服",
-      "desc": "戰鬥中首次登場時，使自身獲得21層 [GoldenOpportunity]\n\n屬於環指的友方人格使用技能時，使自身的 [GoldenOpportunity] 層數減少1層(每回合每名人格最多1次)\n\n回合結束時，若自身未帶有 [GoldenOpportunity]，則下回合開始時使自身的1個基礎技能轉換為「閉幕 - 裝置藝術1號『各位四處散落的骨與肉將化作客席』」(每場戰鬥最多1次，優先轉換位於儀表盤最左側行動槽下方一行的技能)\n- 若被轉換的技能因轉換為其他技能而無法使用，則再次觸發以上效果\n\n回合結束時，若自身在本場戰鬥中首次陷入混亂，則解除自身的混亂(不包括強制混亂)",
+      "desc": "戰鬥中首次登場時，使自身獲得21層 [GoldenOpportunity]\n\n屬於環指的友方人格使用技能時，使自身的 [GoldenOpportunity] 層數減少1層(每回合每名人格最多1次)\n\n回合結束時，若自身未帶有 [GoldenOpportunity]，則下回合開始時使自身的1個基礎技能轉換為「閉幕 - 裝置藝術1號『各位四處散落的骨與肉將化作客席』」(每場戰鬥最多1次，優先轉換位於儀錶盤最左側行動槽下方一行的技能)\n- 若被轉換的技能因轉換為其他技能而無法使用，則再次觸發以上效果\n\n回合結束時，若自身在本場戰鬥中首次陷入混亂，則解除自身的混亂(不包括強制混亂)",
       "summary": "解除混亂"
     },
     {
@@ -2962,7 +2962,7 @@
     {
       "id": 1041502,
       "name": "再會",
-      "desc": "戰鬥中首次登場時，使自身獲得0層 [SojiRyoshuEchoPast] 與0層 [SojiRyoshuEntangle]\n\n戰鬥中首次登場時，每編入3名屬於蜘蛛巢的友方人格(包括自身)，使自身 [SojiRyoshuEchoPast] 的最小與最大值+1(最多+3)\n\n若有屬於蜘蛛巢的人格在場，則自身受到體力傷害時，將受到的體力傷害轉移至屬於蜘蛛巢的友方人格中現存體力比例最低的友方人格\n\n自身受到使自身體力降至0點的傷害時，本回合自身的體力不會低於1點(每場戰鬥最多1次)\n\n屬於蜘蛛巢的友方人格陣亡時，觸發以下效果\n- 使自身獲得1層 [SojiRyoshuEchoPast]\n- 根據陣亡的人格，本場戰鬥中使自身獲得以下相應的額外效果\n．蜘蛛巢 食指 父輩 李箱：使用基礎攻擊技能時，使最後一枚硬幣轉變為 [SuperCoin]。基礎攻擊技能的 [SuperCoin] 造成的傷害+10%\n．食指 代行者 - 綻放[TabExplain]E.G.O::代行 唐吉訶德：使用基礎攻擊技能時，使自身獲得2級 [Breath] 強度。基礎攻擊技能暴擊時，使目標增加1級 [Sinking] 強度\n．蜘蛛巢 中指 弟子 以實瑪利：防禦等級+2、基礎攻擊技能增加的 [Combustion] 強度額外+1級\n．蜘蛛巢 環指 父輩 鴻璐：使自身獲得 [MelodyBodyArt]\n．蜘蛛巢 環指 弟子 浮士德：回合開始時，使自身獲得體力上限10%的護盾\n．蜘蛛巢 小指 弟子 辛克萊：回合開始時，使自身獲得1回 [Breath] 與1層 [CriticalDamageUp]\n\n若沒有解除待命或重返戰鬥的人格，則每有3名屬於蜘蛛巢的友方人格陣亡，使蜘蛛巢之刀 良秀的行動槽+1(最多+3)\n- 該效果不能將行動槽增加至本場戰鬥最大行動槽數量以上\n- 對於部分遊戲內容，該效果可無視關於行動槽增加的限制生效\n\n自身僅視作增加 [Combustion]、[Laceration] 與獲得 [Breath] 的人格\n\n滿足特定條件時，本場戰鬥中改變戰鬥BGM(不包括特定戰鬥)",
+      "desc": "戰鬥中首次登場時，使自身獲得0層 [SojiRyoshuEchoPast] 與0層 [SojiRyoshuEntangle]\n\n戰鬥中首次登場時，每編入3名屬於蜘蛛巢的友方人格(包括自身)，使自身 [SojiRyoshuEchoPast] 的最小與最大值+1(最多+3)\n\n若有屬於蜘蛛巢的人格在場，則自身受到體力傷害時，將受到的體力傷害轉移至屬於蜘蛛巢的友方人格中現存體力比例最低的友方人格\n\n自身受到使自身體力降至0點的傷害時，本回合自身的體力不會低於1點(每場戰鬥最多1次)\n\n屬於蜘蛛巢的友方人格陣亡時，觸發以下效果\n- 使自身獲得1層 [SojiRyoshuEchoPast]\n- 根據陣亡的人格，本場戰鬥中使自身獲得以下相應的額外效果\n．蜘蛛巢 食指 父輩 李箱：使用基礎攻擊技能時，使最後一枚硬幣轉變為 [SuperCoin]。基礎攻擊技能的 [SuperCoin] 造成的傷害+10%\n．食指 代行者 - 綻放[TabExplain]E.G.O::代行 唐吉訶德：使用基礎攻擊技能時，使自身獲得2級 [Breath] 強度。基礎攻擊技能暴擊時，使目標增加1級 [Sinking] 強度\n．蜘蛛巢 中指 弟子 以實瑪利：防禦等級+2、基礎技能增加的 [Combustion] 強度額外+1級\n．蜘蛛巢 環指 父輩 鴻璐：使自身獲得 [MelodyBodyArt]\n．蜘蛛巢 環指 弟子 浮士德：回合開始時，使自身獲得體力上限10%的護盾\n．蜘蛛巢 小指 弟子 辛克萊：回合開始時，使自身獲得1回 [Breath] 與1層 [CriticalDamageUp]\n\n若沒有解除待命或重返戰鬥的人格，則每有3名屬於蜘蛛巢的友方人格陣亡，使蜘蛛巢之刀 良秀的行動槽+1(最多+3)\n- 該效果不能將行動槽增加至本場戰鬥最大行動槽數量以上\n- 對於部分遊戲內容，該效果可無視關於行動槽增加的限制生效\n\n自身僅視作增加 [Combustion]、[Laceration] 與獲得 [Breath] 的人格\n\n滿足特定條件時，本場戰鬥中改變戰鬥BGM(不包括特定戰鬥)",
       "summary": "受到的傷害轉移至屬於蜘蛛巢的人格",
       "flavor": "「不想再遇見的人事物，總會再次相遇；而想再見到的人事物，卻再也見不到了。」\n「因此每次重逢之刻，都必須讓自己鐵下心來。」"
     },
@@ -3372,7 +3372,7 @@
     {
       "id": 1101603,
       "name": "童年的終結（la Fin de l'enfance）",
-      "desc": "根據以下條件，使自身獲得 [HungrySinclair] (每回合最多50層)\n- 自身消耗 [ChargeRougeAlly] 回數時，獲得等同於消耗回數的層數\n- 自身透過基礎技能恢復除自身以外友方單位的體力時，獲得等同於實際恢復量的層數\n- 友方單位的體力每累計減少10點，獲得1層\n- 除自身以外屬於丹紅派的友方人格基礎攻擊命中時，獲得2層\n- 回合結束時，除自身以外每有1名屬於丹紅派的友方人格，獲得5層\n\n回合結束時，若自身未帶有 [TransformSinclair] 且 [HungrySinclair] 不低於100層，\n則下回合開始時，將最左側行動槽下方的技能變更為「貪求（la voracité）」\n\n本場戰鬥中首次裝備「貪求（la voracité）」或「閹割（la castration）」的戰鬥開始時，使自身獲得 [BuffetThirst] 與 [TransformSinclair]，並移除自身的混亂閾值\n- 將已裝備的基礎技能變更為高貴的品性專用技能\n- 指定友方單位的基礎技能改為對隨機敵方單位進行單方面攻擊\n- 透過本效果發動的技能攻擊結束時，消耗所有 [HungrySinclair]\n\n回合結束時，若自身帶有 [TransformSinclair] 且 [HungrySinclair] 為150層，\n則下回合開始時，若行動槽中沒有「貪求（la voracité）」，則將1個基礎技能變更為「貪求（la voracité）」(優先變更最左側行動槽下方的技能)",
+      "desc": "根據以下條件，使自身獲得 [HungrySinclair] (每回合最多50層)\n- 自身消耗 [ChargeRougeAlly] 回數時，獲得等同於消耗回數的層數\n- 自身透過基礎技能恢復除自身以外友方單位的體力時，獲得等同於實際恢復量的層數\n- 友方單位的體力每累計減少10點，獲得1層\n- 除自身以外屬於丹紅派的友方人格基礎攻擊命中時，獲得2層\n- 回合結束時，除自身以外每有1名屬於丹紅派的友方人格，獲得5層\n\n回合結束時，若自身未帶有 [TransformSinclair] 且 [HungrySinclair] 不低於100層，\n則下回合開始時，將最左側行動槽下方的技能變更為「貪求（la voracité）」\n\n本場戰鬥中首次裝備「貪求（la voracité）」或「閹割（la castration）」的戰鬥開始時，使自身獲得 [BuffetThirst] 與 [TransformSinclair]，並移除自身的混亂閾值\n- 將已裝備的基礎技能變更為高貴的品性專用技能\n- 指定友方單位的基礎技能改為對隨機敵方單位進行單方面攻擊\n- 透過本效果發動的技能攻擊結束時，消耗所有 [HungrySinclair]\n\n回合結束時，若自身帶有 [TransformSinclair] 且 [HungrySinclair] 為150層，\n則下回合開始時，若儀錶盤中沒有「貪求（la voracité）」，則將1個基礎技能變更為「貪求（la voracité）」(優先變更最左側行動槽下方的技能)",
       "summary": "根據條件獲得 [HungrySinclair]",
       "flavor": "童年的終點由誰決定？\n\n丹紅的孩子獨自踏上了旅程。他追溯著記憶、懷念著過往，獨自走下去，孤零零地送走了童年。"
     },

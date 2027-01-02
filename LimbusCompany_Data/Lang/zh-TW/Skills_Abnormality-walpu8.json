@@ -84,7 +84,7 @@
         {
           "level": 1,
           "name": "添加氣泡風味",
-          "desc": "[WhenUse] 目標帶有的 [Laceration] 強度每有4級，則使本技能的硬幣威力+1(最多+2)",
+          "desc": "[WhenUse] 目標每帶有4級 [Laceration] 強度，則使本技能的硬幣威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [

@@ -1,8 +1,8 @@
 {
   "raw_tag": "raw-20261231",
   "raw_token": "l20261231_y2ARPX1Ea7VxunTJnILX",
-  "rules_commit": "f4b001653ddfb08d7a5da954943192a4e9b592f2",
-  "built_at": "2027-01-01T03:38:34Z",
+  "rules_commit": "08a7491e13b4e98d14aed94ffdb48ccb608908e6",
+  "built_at": "2027-01-02T05:53:02Z",
   "upstream": {
     "llc": "LocalizeLimbusCompany/LocalizeLimbusCompany@2026103002",
     "ltm": "LimbusTraditionalMandarin/storyline@1792667238",
@@ -10,15 +10,15 @@
   },
   "notes_seen": 1440,
   "zips": {
-    "zh-TW_complete_raw-20261231.zip": "cb1b42783d02b993b19457bbf18b487e6a54cf3b5d54b4879938fdff93fdd436",
-    "zh-TW_text_raw-20261231.zip": "16abdf0fcb958cfebb87f32bb17f4ccf5d6656b699b4c1369593a6359765811a"
+    "zh-TW_complete_raw-20261231.zip": "8c56eb86509d558f94ead6cbea0a18d0decef15a22f013b4ea5f6396ae4c1712",
+    "zh-TW_text_raw-20261231.zip": "22167123e11ea0d7e9b1cd82dd3885636339cc02779408c92f29bd8f603e5fe5"
   },
   "report": {
     "origins": {
-      "claude": 24015,
+      "claude": 23956,
       "copy": 94977,
-      "human": 3927,
-      "paratranz": 160977
+      "human": 4315,
+      "paratranz": 160648
     },
     "pending": 0,
     "needs_review": 0,
@@ -26,172 +26,14 @@
     "frozen_fallback": [],
     "unaligned": 0,
     "field_rule_override": 0,
-    "warnings": {
-      "ascii-ellipsis": 11,
-      "bracket-text": 4,
-      "bullet-count": 2,
-      "cross-group": 224,
-      "curly-quotes": 4,
-      "forbidden-term": 2,
-      "halfwidth-punct": 9,
-      "kana": 6,
-      "keyword-link": 63,
-      "length-ratio": 2,
-      "level-diff": 57,
-      "newline-space": 9,
-      "number-mismatch": 1,
-      "page-count": 3,
-      "shared-line": 10,
-      "term-missing": 690,
-      "threshold-mismatch": 3
-    },
+    "warnings": {},
     "missing_glyphs": [],
     "copied": [
       "ErrorCodeMsgLocal.json"
     ],
     "stand_in": 0,
     "ruby_converted": 92,
-    "warning_samples": {
-      "ascii-ellipsis": [
-        "AbEvents-pilgrimage.json|/dataList/3/successDesc/0",
-        "AbEvents-tktRe.json|/dataList/3/successDesc/0",
-        "AbEvents_Mirror6.json|/dataList/7/successDesc/0",
-        "IntroductionPreset.json|/dataList/492/content",
-        "Passives_Abnormality-mowe.json|/dataList/1/desc",
-        "Skills_personality-x1p1c1.json|/dataList/45/levelList/0/name",
-        "StoryData/2D306B.json|/dataList/55/content",
-        "StoryData/E091X.json|/dataList/33/content",
-        "StoryData/P10414.json|/dataList/50/content",
-        "StoryData/S802B.json|/dataList/58/content"
-      ],
-      "bracket-text": [
-        "Passives-BossRaid.json|/dataList/11/desc",
-        "Passives-BossRaid.json|/dataList/18/desc",
-        "Passives_Abnormality-exme.json|/dataList/15/desc",
-        "Passives_Abnormality-exme.json|/dataList/9/desc"
-      ],
-      "bullet-count": [
-        "StoryTheaterDanteNoteDetail.json|/dataList/10/desc",
-        "StoryTheaterDanteNoteDetail.json|/dataList/5/desc"
-      ],
-      "cross-group": [
-        "BattleAnnouncerDlg/Announcer_Walpu10_90008.json|/dataList/5/dlg",
-        "BattleHint.json|/dataList/24/content",
-        "BattleKeywords-walpu6.json|/dataList/16/name",
-        "BattleKeywords.json|/dataList/625/name",
-        "BattleSpeechBubbleDlg-a1c9p3.json|/dataList/258/dlg",
-        "Bufs-walpu6.json|/dataList/16/name",
-        "Bufs.json|/dataList/340/name",
-        "Bufs.json|/dataList/709/name",
-        "DungeonNode91-15.json|/dataList/0/stageList/0/desc",
-        "DungeonNode91-15.json|/dataList/0/stageList/1/desc"
-      ],
-      "curly-quotes": [
-        "Skills_personality-01.json|/dataList/43/levelList/0/desc",
-        "Skills_personality-01.json|/dataList/43/levelList/1/desc",
-        "Skills_personality-12.json|/dataList/40/levelList/0/desc",
-        "Skills_personality-12.json|/dataList/40/levelList/1/desc"
-      ],
-      "forbidden-term": [
-        "StoryData/5D101B.json|/dataList/44/content",
-        "StoryData/E723B.json|/dataList/63/content"
-      ],
-      "halfwidth-punct": [
-        "AbEventsResultLog-a1c7p3.json|/dataList/1/content",
-        "BattleKeywords.json|/dataList/355/desc",
-        "BattleUIText.json|/dataList/49/content",
-        "Bufs.json|/dataList/431/desc",
-        "EGOgift_MirrorDungeon_2.json|/dataList/12/desc",
-        "FAQ.json|/dataList/35/content",
-        "HellsChicken.json|/dataList/0/content",
-        "RailwayDungeonUI.json|/dataList/18/content",
-        "RailwayDungeonUI.json|/dataList/6/content"
-      ],
-      "kana": [
-        "AbnormalityGuides_Refraction6.json|/dataList/0/storyList/1/story",
-        "BattleKeywords-a1c9p3.json|/dataList/125/name",
-        "BattleKeywords-a1c9p3.json|/dataList/126/name",
-        "Bufs-a1c9p3.json|/dataList/125/name",
-        "Bufs-a1c9p3.json|/dataList/126/name",
-        "TutorialRenewalDesc.json|/dataList/70/content"
-      ],
-      "keyword-link": [
-        "EGOgift_MirrorDungeon-EventTheme_2.json|/dataList/42/desc",
-        "EGOgift_MirrorDungeon-EventTheme_2.json|/dataList/54/simpleDesc/0/simpleDesc",
-        "EGOgift_MirrorDungeon-mowe.json|/dataList/4/desc",
-        "EGOgift_MirrorDungeon.json|/dataList/360/simpleDesc/1/simpleDesc",
-        "EGOgift_MirrorDungeon.json|/dataList/59/desc",
-        "EGOgift_StoryDungeon.json|/dataList/3/desc",
-        "EGOgift_StoryDungeon.json|/dataList/3/simpleDesc/0/simpleDesc",
-        "EGOgift_a1c8p2.json|/dataList/15/desc",
-        "EGOgift_a1c8p2.json|/dataList/15/simpleDesc/1/simpleDesc",
-        "EGOgift_cultivation-BokGak.json|/dataList/5/desc"
-      ],
-      "length-ratio": [
-        "BattleKeywords.json|/dataList/98/name",
-        "Bufs.json|/dataList/101/name"
-      ],
-      "level-diff": [
-        "Skills_Assist.json|/dataList/0/levelList/1/desc",
-        "Skills_Assist.json|/dataList/1/levelList/1/desc",
-        "Skills_Assist.json|/dataList/2/levelList/1/desc",
-        "Skills_Ego_Personality-01.json|/dataList/3/levelList/1/desc",
-        "Skills_Ego_Personality-01.json|/dataList/4/levelList/2/desc",
-        "Skills_Ego_Personality-02.json|/dataList/2/levelList/1/desc",
-        "Skills_Ego_Personality-03.json|/dataList/9/levelList/2/desc",
-        "Skills_Ego_Personality-04.json|/dataList/8/levelList/2/desc",
-        "Skills_Ego_Personality-06.json|/dataList/9/levelList/1/desc",
-        "Skills_Ego_Personality-09.json|/dataList/8/levelList/2/desc"
-      ],
-      "newline-space": [
-        "Personalities.json|/dataList/137/title",
-        "Personalities.json|/dataList/160/title",
-        "Personalities.json|/dataList/167/title",
-        "Personalities.json|/dataList/187/title",
-        "Personalities.json|/dataList/188/title",
-        "Personalities.json|/dataList/19/title",
-        "Personalities.json|/dataList/193/title",
-        "Personalities.json|/dataList/29/title",
-        "Personalities.json|/dataList/57/title"
-      ],
-      "number-mismatch": [
-        "EGOgift_a1c8p2.json|/dataList/13/simpleDesc/1/simpleDesc"
-      ],
-      "page-count": [
-        "AbEvents_Refraction2.json|/dataList/0/failureDesc/0",
-        "ActionEvents.json|/dataList/16/options/0/result/0",
-        "ActionEvents_Mirror.json|/dataList/29/options/2/result/0"
-      ],
-      "shared-line": [
-        "BattleSpeechBubbleDlg-a1c9p1.json|/dataList/6/dlg",
-        "BattleSpeechBubbleDlg-a1c9p3.json|/dataList/202/dlg",
-        "BattleSpeechBubbleDlg-a1c9p3.json|/dataList/212/dlg",
-        "BattleSpeechBubbleDlg-a1c9p3.json|/dataList/253/dlg",
-        "BattleSpeechBubbleDlg-a1c9p3.json|/dataList/254/dlg",
-        "BattleSpeechBubbleDlg-a1c9p3.json|/dataList/258/dlg",
-        "BattleSpeechBubbleDlg.json|/dataList/543/dlg",
-        "BattleSpeechBubbleDlg.json|/dataList/547/dlg",
-        "BattleSpeechBubbleDlg.json|/dataList/548/dlg",
-        "BattleSpeechBubbleDlg.json|/dataList/549/dlg"
-      ],
-      "term-missing": [
-        "AbEvents-a1c5p3.json|/dataList/9/successDesc/0",
-        "AbEvents-a1c6p2.json|/dataList/0/successDesc/0",
-        "AbEvents-a1c6p3.json|/dataList/4/failureDesc/0",
-        "AbEvents-a1c6p3.json|/dataList/4/successDesc/0",
-        "AbEvents-a1c9p2.json|/dataList/0/successDesc/0",
-        "AbEvents-a1c9p2.json|/dataList/3/eventDesc",
-        "AbEvents-walpu4.json|/dataList/0/eventDesc",
-        "AbEvents-walpu4.json|/dataList/0/failureDesc/0",
-        "AbEvents-walpu4.json|/dataList/0/successDesc/0",
-        "AbEvents.json|/dataList/0/behaveDesc"
-      ],
-      "threshold-mismatch": [
-        "BattleKeywords.json|/dataList/379/desc",
-        "Bufs.json|/dataList/455/desc",
-        "Passives_Abnormality_Refraction5.json|/dataList/20/desc"
-      ]
-    },
+    "warning_samples": {},
     "new_warnings": {},
     "inconsistent": [
       {
@@ -255,10 +97,10 @@
     "notes": [],
     "new_translated": 22,
     "shown": {
-      "claude": 24015,
+      "claude": 23956,
       "copy": 94977,
-      "human": 3927,
-      "paratranz": 160977
+      "human": 4315,
+      "paratranz": 160648
     },
     "misaligned": [
       {

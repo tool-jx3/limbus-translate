@@ -603,7 +603,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[CriticalOnSucceedAttack] 使目標增加1回 [Vibration] "
+                  "desc": "[CriticalOnSucceedAttack] 使目標增加1回 [Vibration]"
                 }
               ]
             }
@@ -629,7 +629,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度，並使目標增加1回 [Vibration] "
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度與1回 [Vibration]"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] 使目標 [VibrationExplosion]；隨後使目標的 [Vibration] 回數減少1回"
@@ -663,7 +663,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加2層 [PenetrateTakeDamageUp] (每回合最多1次)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，使目標 [Switch_Vibration] 為 [VibrationCollapse] "
+                  "desc": "[OnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]"
                 },
                 {
                   "desc": "[OnSucceedAttack] 觸發 [VibrationExplosion]。使目標減少1回 [Vibration] (每個技能最多1次)"
@@ -885,7 +885,7 @@
                   "desc": "<color=#ff6000><mark color=#ff000040><b><u>目標處於 [Switch_Vibration] 或 [FusionVibration] 狀態時</color></mark></b></u>，造成的傷害+30%"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，使目標 [Switch_Vibration] 為 [VibrationCollapse] "
+                  "desc": "[OnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"
@@ -901,7 +901,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "就讓我迅速而確實地貫穿你",
+          "name": "迅速確實地貫穿你",
           "desc": "目標每有1層 [WalpuTenWedgeMarkSilver] ，拚點威力+1 (最多5)\n[WhenUse] 若自身的 [Breath] 強度與目標的 [Vibration] 強度總和不低於6，硬幣威力+1\n[WhenUse] 使自身獲得2級 [Breath] 強度\n[WhenUse] 所有硬幣變為 [SuperCoin] \n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]：楔事務所 收尾人 帕梅拉</color></mark></b></u> (每回合最多1次)\n- 使自身獲得1層 [WalpuTenBattleFieldKnow] \n- 造成的傷害+30%\n[EndSkill] 消耗目標所有的 [WalpuTenWedgeMarkSilver] ",
           "coinlist": [
             {
@@ -930,16 +930,16 @@
                   "desc": "<color=#ff6000><mark color=#ff000040><b><u>目標處於 [Switch_Vibration] 或 [FusionVibration] 狀態時</color></mark></b></u>，造成的傷害+30%"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 重複使用本硬幣 (每個技能最多1次)"
+                  "desc": "[OnSucceedAttack] 重複使用本硬幣1次 (每個技能最多1次)"
                 },
                 {
-                  "desc": "[ReUseOnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，使目標 [Switch_Vibration] 為 [VibrationCollapse] "
+                  "desc": "[ReUseOnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]"
                 },
                 {
                   "desc": "[ReUseOnSucceedAttack] 造成相當於本硬幣最終傷害(目標的 [WalpuTenWedgeMarkSilver] 層數 x 10)%的突刺傷害 (最多50%)"
                 },
                 {
-                  "desc": "[ReUseOnSucceedAttack] 觸發2次 [VibrationExplosion]。使目標減少2回 [Vibration] "
+                  "desc": "[ReUseOnSucceedAttack] 觸發2次 [VibrationExplosion]。使目標的 [Vibration] 回數減少2回"
                 }
               ]
             }
@@ -1039,7 +1039,7 @@
                   "desc": "<color=#ff6000><mark color=#ff000040><b><u>目標處於 [Switch_Vibration] 或 [FusionVibration] 狀態時</color></mark></b></u>，造成的傷害+30%"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，使目標 [Switch_Vibration] 為 [VibrationCollapse] "
+                  "desc": "[OnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion]，並使其減少1回 [Vibration]"
@@ -1081,7 +1081,7 @@
                   "desc": "<color=#ff6000><mark color=#ff000040><b><u>目標處於 [Switch_Vibration] 或 [FusionVibration] 狀態時</color></mark></b></u>，造成的傷害+30%"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，使目標 [Switch_Vibration] 為 [VibrationCollapse] "
+                  "desc": "[OnSucceedAttack] 若目標未處於 [Switch_Vibration] 狀態，則使目標 [Switch_Vibration] 為 [VibrationCollapse]"
                 },
                 {
                   "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"

@@ -238,7 +238,7 @@
           "level": 1,
           "name": "凶彈",
           "abName": "凶彈射手",
-          "desc": "[CantIdentify]\n指定體力最低的目標(優先友方單位)\n[BeforeAttack] 使自身獲得(最大共鳴數+1)層 [BoseProjektil] (最多7層)\n[BeforeAttack] 自身每帶有1層 [BoseProjektil]，使本技能造成的傷害+2%(最多+14%)\n[BeforeAttack] 自身每帶有1層 [BoseProjektil]，使自身增加1級 [Breath] 強度(最多7級)\n[EndSkill] 消耗所有 [BoseProjektil] ",
+          "desc": "[CantIdentify]\n指定體力最低的目標(優先友方單位)\n[BeforeAttack] 使自身獲得(最大共鳴數+1)層 [BoseProjektil] (最多7層)\n[BeforeAttack] 自身每帶有1層 [BoseProjektil]，使本技能造成的傷害+2%(最多+14%)\n[BeforeAttack] 自身每帶有1層 [BoseProjektil]，使自身增加1級 [Breath] 強度(最多7級)\n[EndSkill] 消耗所有 [BoseProjektil]",
           "coinlist": [
             {
               "coindescs": [
@@ -492,7 +492,7 @@
           "level": 4,
           "name": "三千大世界",
           "abName": "羅生蝶",
-          "desc": "[BeforeAttack] 主要目標帶有的 [Combustion] 強度與 [Sinking] 強度之和不低於<style=\"highlight\">10</style>級，則使本技能的硬幣威力+1\n[BeforeAttack] 使自身獲得(最大共鳴數)級的 [Breath] 強度 (最多7級)\n- 若此共鳴為完全共鳴，則額外獲得(最大共鳴數÷3)回的 [Breath] (最多2回；無條件捨去) ",
+          "desc": "[BeforeAttack] 主要目標帶有的 [Combustion] 強度與 [Sinking] 強度之和不低於<style=\"highlight\">10</style>級，則使本技能的硬幣威力+1\n[BeforeAttack] 使自身獲得(最大共鳴數)級的 [Breath] 強度 (最多7級)\n- 若此共鳴為完全共鳴，則額外獲得(最大共鳴數÷3)回的 [Breath] (最多2回；無條件捨去)",
           "coinlist": [
             {
               "coindescs": [

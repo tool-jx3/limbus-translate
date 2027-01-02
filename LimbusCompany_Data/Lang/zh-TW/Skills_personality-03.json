@@ -1177,7 +1177,7 @@
         {
           "level": 3,
           "name": "將由我來刺穿",
-          "desc": "本技能命中時，使自身恢復造成體力傷害量50%的體力(最多10點)\n[WhenUse] 自身每帶有10層 [BloodArmorPersonalityFirst]，使本技能的拚點威力+1(最多+2)\n[WhenUse] 若目標的 [Laceration] 強度不低於10級，則使本技能的硬幣威力+1\n[WhenUse] 消耗最多50層 [BloodDinner]，每消耗10層 [BloodDinner]，使自身獲得1層 [BloodArmorPersonalityFirst]\n- 若未消耗 [BloodDinner]，則使自身增加10級 [Laceration] 強度\n目標每帶有1級 [Laceration] 強度，使本技能造成的傷害+5%(最多+50%)\n自身每帶有100層 [BloodDinner_Accumulation]，使本技能造成的傷害+10%(最多+50%)\n[EndSkill] 若擊殺目標，則獲得30層 [BloodDinner]，並使自身獲得10層 [BloodArmorPersonalityFirst] (每回合最多1次)",
+          "desc": "本技能命中時，使自身恢復造成體力傷害量50%的體力(最多10點)\n[WhenUse] 自身每帶有10層 [BloodArmorPersonalityFirst]，使本技能的拚點威力+1(最多+2)\n[WhenUse] 若目標的 [Laceration] 強度不低於10級，則使本技能的硬幣威力+1\n[WhenUse] 消耗最多50層 [BloodDinner]，每消耗10層 [BloodDinner]，使自身獲得1層 [BloodArmorPersonalityFirst]\n- 若未消耗 [BloodDinner]，則使自身增加10級 [Laceration] 強度\n目標每帶有1級 [Laceration] 強度，則使本技能造成的傷害+5%(最多+50%)\n自身每帶有100層 [BloodDinner_Accumulation]，使本技能造成的傷害+10%(最多+50%)\n[EndSkill] 若擊殺目標，則獲得30層 [BloodDinner]，並使自身獲得10層 [BloodArmorPersonalityFirst] (每回合最多1次)",
           "coinlist": [
             {},
             {},
@@ -1454,7 +1454,7 @@
         {
           "level": 3,
           "name": "桑丘派硬血奧義 - La Sangre",
-          "desc": "本技能命中時，使自身恢復造成體力傷害量50%的體力(最多20點)\n[WhenUse] 自身每帶有10層 [BloodArmorPersonalityFirst]，使本技能的基礎威力+1(最多+2)\n[WhenUse] 若目標的 [Laceration] 強度不低於10級，則使本技能的硬幣威力+1\n目標每帶有1級 [Laceration] 強度，則使本技能造成的傷害+5%(最多+50%)\n[WhenUse] 每有100層 [BloodDinner_Common_Accumulation]，使本技能造成的傷害+20%(最多+100%)\n[EndSkill] 自身每帶有10層 [BloodArmorPersonalityFirst]，消耗10層 [BloodArmorPersonalityFirst]\n[EndSkill] 若擊殺目標，則獲得50層 [BloodDinner]，並使自身重新獲得本技能消耗量一半的 [BloodArmorPersonalityFirst] (每回合最多1次)",
+          "desc": "本技能命中時，使自身恢復造成體力傷害量50%的體力(最多20點)\n[WhenUse] 自身每帶有10層 [BloodArmorPersonalityFirst]，使本技能的基礎威力+1(最多+2)\n[WhenUse] 若目標的 [Laceration] 強度不低於10級，則使本技能的硬幣威力+1\n目標每帶有1級 [Laceration] 強度，則使本技能造成的傷害+5%(最多+50%)\n[WhenUse] 每有100層 [BloodDinner_Common_Accumulation]，則使本技能造成的傷害+20%(最多+100%)\n[EndSkill] 自身每帶有10層 [BloodArmorPersonalityFirst]，消耗10層 [BloodArmorPersonalityFirst]\n[EndSkill] 若擊殺目標，則獲得50層 [BloodDinner]，並使自身重新獲得本技能消耗量一半的 [BloodArmorPersonalityFirst] (每回合最多1次)",
           "coinlist": [
             {
               "coindescs": [
@@ -2823,7 +2823,7 @@
                   "desc": "自身每到達1階段的 [UnlockBuff_Base]，則使本硬幣造成的傷害+20%(最多+60%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標增加2級 [Sinking] 強度，與1回 [Sinking]"
+                  "desc": "[OnSucceedAttack] 使目標增加2級 [Sinking] 強度與1回 [Sinking]"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] 使目標增加1級 [Sinking] 強度"
@@ -2835,7 +2835,7 @@
         {
           "level": 4,
           "name": "得、得趕快執行指令才行……",
-          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能的<style=\"highlight\">硬幣威力+1</style>，且暴擊時造成的傷害<style=\"highlight\">+40%</style>\n當自身帶有的 [Breath] 強度與目標帶有的 [Sinking] 強度之和每有4級，則使本技能的最終威力+1(最多<style=\"highlight\">+4</style>)\n[StartBattle] 若自身的 [UnlockBuff_Base] 階段在2階以上，則使本技能的所有硬幣轉化為 [SuperCoin]，<style=\"highlight\">並且每到達1階段的 [UnlockBuff_Base]，則使本技能造成的傷害+20%(最多+60%)</style>\n[WhenUse] 使自身獲得3回 [Breath] \n<style=\"highlight\">- 根據自身的 [UnlockBuff_Base] 階段，使自身獲得等量的 [Breath] 強度</style>",
+          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能的<style=\"highlight\">硬幣威力+1</style>，且暴擊時造成的傷害<style=\"highlight\">+40%</style>\n當自身帶有的 [Breath] 強度與目標帶有的 [Sinking] 強度之和每有4級，則使本技能的最終威力+1(最多<style=\"highlight\">+4</style>)\n[StartBattle] 若自身的 [UnlockBuff_Base] 階段在2階以上，則使本技能的所有硬幣轉化為 [SuperCoin]，<style=\"highlight\">並且每到達1階段的 [UnlockBuff_Base]，則使本技能造成的傷害+20%(最多+60%)</style>\n[WhenUse] 使自身獲得3回 [Breath]\n<style=\"highlight\">- 根據自身的 [UnlockBuff_Base] 階段，使自身獲得等量的 [Breath] 強度</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2867,7 +2867,7 @@
         {
           "level": 1,
           "name": "指令所賜、以指令織成之布",
-          "desc": "自身每到達1階段的 [UnlockBuff_Base]，則使本技能的最終威力+1(最多+3)\n[StartBattle] 使自身獲得等同於自身體力上限10%的護盾值(每回合最多1次)\n- 自身每帶有5層 [KarmaOfIndexAlly]，則使獲得的護盾值-1%；帶有50層或以上的 [KarmaOfIndexAlly] 時，則不會獲得護盾\n[WhenUse] 使自身獲得2回 [Breath]\n[EndBattle] 若自身沒有 [UnlockBuff_Base]，則使自身獲得 [UnlockBuffAlly_1] (每回合最多1次)\n- 將自身帶有的 [BlessingOfIndexPrescriptAlly] 變更為3層\n- 透過該效果獲得的 [BlessingOfIndexPrescriptAlly] 每有1層，則在下回合對自身施加5層的 [KarmaOfIndexAlly]",
+          "desc": "自身每到達1階段的 [UnlockBuff_Base]，則使本技能的最終威力+1(最多+3)\n[StartBattle] 使自身獲得等同於自身體力上限10%的護盾值(每回合最多1次)\n- 自身每帶有5層 [KarmaOfIndexAlly]，則使獲得的護盾值-1%；帶有50層或以上的 [KarmaOfIndexAlly] 時，則不會獲得護盾\n[WhenUse] 使自身獲得2回 [Breath]\n[EndBattle] 若自身沒有 [UnlockBuff_Base]，則使自身獲得 [UnlockBuffAlly_1] (每回合最多1次)\n- 將自身的 [BlessingOfIndexPrescriptAlly] 變更為3層\n- 每增加1層 [BlessingOfIndexPrescriptAlly]，則在下回合開始時使自身獲得5層 [KarmaOfIndexAlly]",
           "coinlist": [
             {
               "coindescs": [
@@ -2993,7 +2993,7 @@
         {
           "level": 1,
           "name": "代行：銘刻",
-          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能造成的傷害+5%\n[WhenUse] 使自身獲得3級 [Breath]\n[EndSkill] 使自身失去6點理智值(每回合最多2次)",
+          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能造成的傷害+5%\n[WhenUse] 使自身獲得3級 [Breath] 強度\n[EndSkill] 使自身失去6點理智值(每回合最多2次)",
           "coinlist": [
             {},
             {
@@ -3015,7 +3015,7 @@
         {
           "level": 2,
           "name": "代行：銘刻",
-          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能造成的傷害+5%\n<style=\"highlight\">若自身帶有的 [Breath] 強度與目標帶有的 [Sinking] 強度之和不低於6級，則使本技能的硬幣威力+1</style>\n[WhenUse] 使自身獲得3級 [Breath]\n[EndSkill] 使自身失去6點理智值(每回合最多2次)",
+          "desc": "若本技能刻有 [IndexPrescriptTargetMarkToEnemy]，則使本技能造成的傷害+5%\n<style=\"highlight\">若自身帶有的 [Breath] 強度與目標帶有的 [Sinking] 強度之和不低於6級，則使本技能的硬幣威力+1</style>\n[WhenUse] 使自身獲得3級 [Breath] 強度\n[EndSkill] 使自身失去6點理智值(每回合最多2次)",
           "coinlist": [
             {
               "coindescs": [
@@ -3967,7 +3967,7 @@
                 },
                 {
                   "desc": "使本技能暴擊時造成的傷害+20%",
-                  "summary": "暴擊時造成的傷害增加"
+                  "summary": "暴擊時造成的傷害提升"
                 },
                 {
                   "desc": "造成的傷害+(40/目標的突刺抗性)% (最多80%，小數點以下捨去)",
@@ -3990,7 +3990,7 @@
                   "summary": "[OnSucceedAttack] 依目標的 [WedgeMarkGreen] 層數造成突刺傷害"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次，並使其 [Vibration] 回數減少2回"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"
                 }
               ]
             }
@@ -4028,7 +4028,7 @@
                 },
                 {
                   "desc": "暴擊時造成的傷害+<style=\"highlight\">40%</style>",
-                  "summary": "暴擊時造成的傷害增加"
+                  "summary": "暴擊時造成的傷害提升"
                 },
                 {
                   "desc": "造成的傷害+(40/目標的突刺抗性)% (最多80%，小數點以下捨去)",
@@ -4051,7 +4051,7 @@
                   "summary": "[OnSucceedAttack] 依目標的 [WedgeMarkGreen] 層數造成突刺傷害"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次，並使其 [Vibration] 回數減少2回"
+                  "desc": "[OnSucceedAttack] 使目標 [VibrationExplosion] 2次；隨後使目標的 [Vibration] 回數減少2回"
                 }
               ]
             }

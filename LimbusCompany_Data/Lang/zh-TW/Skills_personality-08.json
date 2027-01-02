@@ -1884,7 +1884,7 @@
         {
           "level": 1,
           "name": "洗混花札",
-          "desc": "[DuelCounter]\n[StartBattle] [Discard] 自身所有行動槽中級別最低的2個技能(每回合最多1次)\n[StartBattle] 若本技能使用時位於儀表盤最左側，下回合使自身帶有的花札隨機變更為與自身基礎攻擊技能相應的花色(每回合最多1次；不會與原有的牌堆相同)",
+          "desc": "[DuelCounter]\n[StartBattle] [Discard] 自身所有行動槽中級別最低的2個技能(每回合最多1次)\n[StartBattle] 若本技能使用時位於儀錶盤最左側，下回合使自身帶有的花札變更為與自身基礎攻擊技能相應的隨機花色(每回合最多1次；不會與原有的牌堆相同)",
           "coinlist": [
             {
               "coindescs": [
@@ -1905,7 +1905,7 @@
         {
           "level": 4,
           "name": "洗混花札",
-          "desc": "[DuelCounter]\n[StartBattle] [Discard] 自身所有行動槽中級別最低的2個技能(每回合最多1次)\n[StartBattle] 若本技能使用時位於儀表盤最左側，下回合使自身帶有的花札變更為與自身基礎攻擊技能相應的隨機花色(每回合最多1次；不會與原有的牌堆相同)\n<style=\"highlight\">[StartBattle] 以50%的機率使自身獲得1級 [HanafudaCombo] 強度(每回合最多1次)</style>\n<style=\"highlight\">[WhenUse] 自身每帶有2級 [HanafudaCombo] 強度，使本技能硬幣威力+1(最多+2)</style>",
+          "desc": "[DuelCounter]\n[StartBattle] [Discard] 自身所有行動槽中級別最低的2個技能(每回合最多1次)\n[StartBattle] 若本技能使用時位於儀錶盤最左側，下回合使自身帶有的花札變更為與自身基礎攻擊技能相應的隨機花色(每回合最多1次；不會與原有的牌堆相同)\n<style=\"highlight\">[StartBattle] 以50%的機率使自身獲得1級 [HanafudaCombo] 強度(每回合最多1次)</style>\n<style=\"highlight\">[WhenUse] 自身每帶有2級 [HanafudaCombo] 強度，使本技能硬幣威力+1(最多+2)</style>",
           "coinlist": [
             {
               "coindescs": [

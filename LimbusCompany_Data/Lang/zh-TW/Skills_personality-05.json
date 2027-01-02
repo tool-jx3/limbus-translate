@@ -502,7 +502,7 @@
         {
           "level": 4,
           "name": "骨斷",
-          "desc": "<style=\"highlight\">[BeforeAttack] 自身每帶有7級 [Breath] 強度，則使本技能的攻擊容量+1(最多+2)</style>\n[WhenUse] 直到本技能結束，自身不會因為受到傷害而陷入混亂\n[WhenUse] 自身每帶有1級呼吸法 強度，使本技能暴擊時造成的傷害+2%(最多+50%)\n使本技能暴擊時造成的傷害+<style=\"highlight\">30</style>%\n自身每失去1%的體力，使本技能造成的傷害+0.5%(最多+25%)\n<style=\"highlight\">若本技能僅指定1名單位，則使本技能造成的傷害+100%(若是集中遭遇戰，則改為1個部位)</style>",
+          "desc": "<style=\"highlight\">[BeforeAttack] 自身每帶有7級 [Breath] 強度，則使本技能的攻擊容量+1(最多+2)</style>\n[WhenUse] 直到本技能結束，自身不會因為受到傷害而陷入混亂\n[WhenUse] 自身每帶有1級呼吸法 強度，則使本技能暴擊時造成的傷害+2%(最多+50%)\n使本技能暴擊時造成的傷害+<style=\"highlight\">30</style>%\n自身每失去1%的體力，使本技能造成的傷害+0.5%(最多+25%)\n<style=\"highlight\">若本技能僅指定1名單位，則使本技能造成的傷害+100%(若是集中遭遇戰，則改為1個部位)</style>",
           "coinlist": [
             {},
             {},
@@ -917,7 +917,7 @@
         {
           "level": 4,
           "name": "來吧",
-          "desc": "若自身的速度值高於目標，則根據速度值之差，相應使本技能的硬幣威力增加(速度值每相差3點，使本技能的硬幣威力+1。最多+2)\n[WhenUse] 若目標的 [Burst] 強度不低於15級且 [Burst] 回數不低於3回，則本技能命中時不消耗目標的 [Burst] 回數，且本技能的效果不會增加 [Burst] 強度 \n[WhenUse] 使自身獲得2回 [Breath]",
+          "desc": "若自身的速度值高於目標，則根據速度值之差，相應使本技能的硬幣威力增加(速度值每相差3點，使本技能的硬幣威力+1。最多+2)\n[WhenUse] 若目標的 [Burst] 強度不低於15級且 [Burst] 回數不低於3回，則本技能命中時不消耗目標的 [Burst] 回數，且本技能的效果不會增加 [Burst] 強度\n[WhenUse] 使自身獲得2回 [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -1662,7 +1662,7 @@
         {
           "level": 4,
           "name": "指揮列隊",
-          "desc": "[WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner] 使自身與另一名最大體力值最低的友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次；不包含帶有最大效果層數的友方)\n- 優先指定隸屬為<拉．曼查領>和<血魔>(高等眷屬) 的友方單位\n- 若該效果指定的友方單位隸屬為<拉．曼查領>，則使自身與友方額外獲得1層 [BloodArmorMeursault]\n- 若本技能未能消耗 [BloodDinner]，則使自身獲得10級 [Laceration] 強度\n[WhenUse] 若指定敵方目標帶有的 [Laceration] 強度不低於4，使本技能的硬幣威力 +1\n<style=\"highlight\">[WhenUse] 若指定敵方目標帶有的 [Laceration] 回數不低於3，使本技能的最終威力 +1</style>",
+          "desc": "[WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner]，使自身與體力上限最低的1名友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次，不包括層數已達最大值的友方單位)\n- 優先使屬於<拉．曼查領>與<血魔>(上位眷屬)的友方單位獲得\n- 若獲得狀態的友方單位屬於<拉．曼查領>，則使其額外獲得1層 [BloodArmorMeursault]\n- 若未消耗 [BloodDinner]，則使自身增加10級 [Laceration] 強度\n[WhenUse] 若指定敵方目標帶有的 [Laceration] 強度不低於4，使本技能的硬幣威力 +1\n<style=\"highlight\">[WhenUse] 若指定敵方目標帶有的 [Laceration] 回數不低於3，使本技能的最終威力 +1</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1695,7 +1695,7 @@
         {
           "level": 1,
           "name": "重鑄的義務",
-          "desc": "[WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner] 使自身與另一名最大體力值最高的友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次；不包含帶有最大效果層數的友方)\n- 優先指定隸屬為<拉．曼查領>和<血魔>(高等眷屬)的友方單位\n- 若該效果指定的友方單位隸屬為<拉．曼查領>，則使自身與友方額外獲得1層 [BloodArmorMeursault]\n- 若本技能未能消耗 [BloodDinner]，則使自身獲得10級 [Laceration] 強度",
+          "desc": "[WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner] 使自身與另一名最大體力值最高的友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次；不包含帶有最大效果層數的友方)\n- 優先指定隸屬為<拉．曼查領>和<血魔>(高等眷屬)的友方單位\n- 若該效果指定的友方單位隸屬為<拉．曼查領>，則使其額外獲得1層 [BloodArmorMeursault]\n- 若本技能未能消耗 [BloodDinner]，則使自身獲得10級 [Laceration] 強度",
           "coinlist": [
             {
               "coindescs": [
@@ -1719,7 +1719,7 @@
         {
           "level": 2,
           "name": "重鑄的義務",
-          "desc": "[WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner] 使自身與另一名最大體力值最高的友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次；不包含帶有最大效果層數的友方)\n- 優先指定隸屬為<拉．曼查領>和<血魔>(高等眷屬) 的友方單位\n- 若該效果指定的友方單位隸屬為<拉．曼查領>，則使自身與友方額外獲得1層 [BloodArmorMeursault]\n- 若本技能未能消耗 [BloodDinner]，則使自身獲得10級 [Laceration] 強度\n<style=\"highlight\">[WhenUse] 指定的敵方目標每帶有4級 [Laceration] 強度，則使本技能的硬幣威力 +1 (最多+2)\n[WhenUse] 若指定的敵方目標帶有的 [Laceration] 回數不低於3，使本技能的最終威力 +1</style>",
+          "desc": "[WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner] 使自身與另一名最大體力值最高的友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次；不包含帶有最大效果層數的友方)\n- 優先指定隸屬為<拉．曼查領>和<血魔>(高等眷屬)的友方單位\n- 若該效果指定的友方單位隸屬為<拉．曼查領>，則使其額外獲得1層 [BloodArmorMeursault]\n- 若本技能未能消耗 [BloodDinner]，則使自身獲得10級 [Laceration] 強度\n<style=\"highlight\">[WhenUse] 指定的敵方目標每帶有4級 [Laceration] 強度，則使本技能的硬幣威力 +1 (最多+2)\n[WhenUse] 若指定的敵方目標帶有的 [Laceration] 回數不低於3，使本技能的最終威力 +1</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1743,7 +1743,7 @@
         {
           "level": 4,
           "name": "重鑄的義務",
-          "desc": "[WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner] 使自身與另一名最大體力值最高的友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次；不包含已帶有最大效果層數的友方)\n- 優先指定隸屬為<拉．曼查領>和<血魔>(高等眷屬) 的友方單位\n- 若該效果指定的友方單位隸屬為<拉．曼查領>，則使自身與友方額外獲得1層 [BloodArmorMeursault]\n- 若本技能未能消耗 [BloodDinner]，則使自身獲得10級 [Laceration] 強度\n[WhenUse] 指定的敵方目標每帶有4級 [Laceration] 強度，則使本技能的硬幣威力 +1 (最多+2)\n<style=\"highlight\">[WhenUse] 指定的敵方目標每帶有3回 [Laceration]，使本技能的最終威力 +1 (最多+2)</style>\n<style=\"highlight\">[WhenUse] 根據自身擁有的 [BloodArmorMeursault]，每1層使本技能造成的傷害 +10% (最多+30%)</style>",
+          "desc": "[WhenUse] 消耗最多10層 [BloodDinner]，每消耗5層 [BloodDinner] 使自身與另一名最大體力值最高的友方單位獲得1層 [BloodArmorMeursault] (每回合最多1次；不包含帶有最大效果層數的友方)\n- 優先指定隸屬為<拉．曼查領>和<血魔>(高等眷屬)的友方單位\n- 若該效果指定的友方單位隸屬為<拉．曼查領>，則使其額外獲得1層 [BloodArmorMeursault]\n- 若本技能未能消耗 [BloodDinner]，則使自身獲得10級 [Laceration] 強度\n[WhenUse] 指定的敵方目標每帶有4級 [Laceration] 強度，則使本技能的硬幣威力 +1 (最多+2)\n<style=\"highlight\">[WhenUse] 指定的敵方目標每帶有3回 [Laceration]，使本技能的最終威力 +1 (最多+2)</style>\n<style=\"highlight\">[WhenUse] 根據自身擁有的 [BloodArmorMeursault]，每1層使本技能造成的傷害 +10% (最多+30%)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1927,7 +1927,7 @@
         {
           "level": 3,
           "name": "序曲",
-          "desc": "本技能命中目標時，使自身恢復造成傷害量50%的體力 (每次技能最多恢復85點體力)\n[WhenUse] 主要目標每帶有3級 [Laceration] 強度，則使本技能的拚點威力+2 (最多+8)\n[WhenUse] 主要目標每帶有2回 [Laceration]，則使本技能造成的傷害+5% (最多+20%)\n[WhenUse] 使自身除外的(最大共鳴數)名友方單位獲得2層 [BloodArmorMeursault] (最多4名友方單位；優先指定隸屬<拉．曼查領>，次先指定<血魔>(高等眷屬)；已帶有最大層數的友方除外)\n[EndSkill] 消耗自身帶有的所有 [BloodArmorMeursault] 層數\n[EndSkill] 本技能每擊殺1名目標，獲得10層血宴  (每回合最多1次)",
+          "desc": "本技能命中目標時，使自身恢復造成傷害量50%的體力 (每次技能最多恢復85點體力)\n[WhenUse] 主要目標每帶有3級 [Laceration] 強度，則使本技能的拚點威力+2 (最多+8)\n[WhenUse] 主要目標每帶有2回 [Laceration]，則使本技能造成的傷害+5% (最多+20%)\n[WhenUse] 使自身以外的(最大共鳴數)名友方單位獲得2層 [BloodArmorMeursault] (最多4名友方；優先指定隸屬<拉．曼查領>的友方，次要指定<血魔>(高等眷屬)；不包含已帶有最大效果層數的友方)\n[EndSkill] 消耗自身帶有的所有 [BloodArmorMeursault] 層數\n[EndSkill] 本技能每擊殺1名目標，獲得10層血宴  (每回合最多1次)",
           "coinlist": [
             {
               "coindescs": [

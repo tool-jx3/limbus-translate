@@ -81,7 +81,7 @@
     {
       "id": 133603,
       "name": "珍貴的作品：法希雅",
-      "desc": "回合結束時，若自身帶有的 [HumanFleshTheRings] 層數為2，則下回合消耗所有 [HumanFleshTheRings] 層數來使自身獲得 [BoneBladeTheRings]\n\n回合開始時，若自身帶有 [BoneBladeTheRings]，則本回合將使用強力攻擊\n\n<color=#ff6000><mark=#ff000040><b><u>自身準備使用強力攻擊時，在實際發動前每受到技能命中1次，則對自身施加1層 [PlusCoinValueDown] 以及1層 [ResultReduction]</u></b></mark></color>(每個技能最多1次；每回合最多3次)"
+      "desc": "回合結束時，若自身帶有的 [HumanFleshTheRings] 層數為2，則下回合消耗所有 [HumanFleshTheRings] 層數來使自身獲得 [BoneBladeTheRings]\n\n回合開始時，若自身帶有 [BoneBladeTheRings]，則本回合將使用強力攻擊\n\n<color=#ff6000><mark=#ff000040><b><u>自身準備使用強力攻擊時，在實際發動前每被攻擊技能擊中1次，則對自身施加1層 [PlusCoinValueDown] 以及1層 [ResultReduction]</u></b></mark></color>(每個技能最多1次；每回合最多3次)"
     },
     {
       "id": 133604,

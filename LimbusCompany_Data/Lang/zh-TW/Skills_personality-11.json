@@ -1339,7 +1339,7 @@
         {
           "level": 1,
           "name": "剪斷",
-          "desc": "本技能命中時，使自身恢復造成體力傷害量10%的體力(最多20點)\n[WhenUse] 消耗最多60層 [BloodDinner]，每消耗6層 [BloodDinner]，使自身獲得1層 [BloodScissorPersonalityFirst]\n- 若未消耗 [BloodDinner]，則對自身施加5級 [Laceration] 強度",
+          "desc": "本技能命中時，使自身恢復造成體力傷害量10%的體力(最多20點)\n[WhenUse] 消耗最多60層 [BloodDinner]，每消耗6層 [BloodDinner]，使自身獲得1層 [BloodScissorPersonalityFirst]\n- 若未消耗 [BloodDinner]，則使自身增加5級 [Laceration] 強度",
           "coinlist": [
             {
               "coindescs": [
@@ -2135,7 +2135,7 @@
         {
           "level": 4,
           "name": "鐮狀劍術",
-          "desc": "[WhenUse] 下回合使本技能對應的行動槽 [Aggro] +3\n[WhenUse] 目標的 [Sinking] 強度與 [Vibration] 強度之和每有6級，則使本技能硬幣威力+1(最多+2)\n<style=\"highlight\">[WhenUse] 若自身帶有 [TheUdjatOutis]，則使本技能拚點威力+1\n[WinDuel] 對目標施加2層 [SheutFracture]</style>",
+          "desc": "[WhenUse] 下回合使本技能對應行動槽的 [Aggro] +3\n[WhenUse] 目標的 [Sinking] 強度與 [Vibration] 強度之和每有6級，則使本技能硬幣威力+1(最多+2)\n<style=\"highlight\">[WhenUse] 若自身帶有 [TheUdjatOutis]，則使本技能拚點威力+1\n[WinDuel] 對目標施加2層 [SheutFracture]</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2226,7 +2226,7 @@
         {
           "level": 4,
           "name": "蜃景切割",
-          "desc": "[WhenUse] 下回合使本技能對應的行動槽 [Aggro] +5\n[WhenUse] 目標的 [Sinking] 強度與 [Vibration] 強度之和每有6級，則使本技能硬幣威力+1(最多+2)\n<style=\"highlight\">[WhenUse] 若自身帶有 [TheUdjatOutis]，則使本技能拚點威力+2且造成的傷害+30%\n[WinDuel] 對目標施加2層 [SheutFracture]</style>",
+          "desc": "[WhenUse] 下回合使本技能對應行動槽的 [Aggro] +5\n[WhenUse] 目標的 [Sinking] 強度與 [Vibration] 強度之和每有6級，則使本技能硬幣威力+1(最多+2)\n<style=\"highlight\">[WhenUse] 若自身帶有 [TheUdjatOutis]，則使本技能拚點威力+2且造成的傷害+30%\n[WinDuel] 對目標施加2層 [SheutFracture]</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2739,7 +2739,7 @@
         {
           "level": 4,
           "name": "犯規",
-          "desc": "<style=\"highlight\">[StartBattle] 若嫉妒完全共鳴數總計不低於6時，則改為使用技能「<noparse>仇怨</noparse>踏印」或「即刻處刑」反擊(優先從位於儀錶盤左側的技能槽觸發，每回合最多2次)</style>\n[StartBattle] 使自身獲得失去體力值<style=\"highlight\">30%</style>的護盾 (每回合最多1次)",
+          "desc": "<style=\"highlight\">[StartBattle] 若嫉妒完全共鳴數總計不低於6時，則改為使用技能「<noparse>仇怨</noparse>踏印」或「即刻處刑」反擊(優先從位於儀錶盤左側的行動槽觸發，每回合最多2次)</style>\n[StartBattle] 使自身獲得失去體力值<style=\"highlight\">30%</style>的護盾 (每回合最多1次)",
           "coinlist": [
             {
               "coindescs": [
@@ -3320,7 +3320,7 @@
                   "desc": "[OnSucceedAttack] 使目標增加2級 [Vibration] 強度與1回 [Vibration]"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] 觸發 [VibrationExplosion]。使目標的 [Vibration] 回數減少1回"
+                  "desc": "[CriticalOnSucceedAttack] 使目標 [VibrationExplosion]；隨後使目標的 [Vibration] 回數減少1回"
                 }
               ]
             }

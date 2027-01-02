@@ -127,7 +127,7 @@
         {
           "level": 1,
           "name": "羅生 - 到來",
-          "desc": "與本技能進行拚點的技能的<color=#ff6000><mark=#ff000040><b><u>攻擊類型和罪孽屬性</u></b></mark></color>將影響即將到來的未來\n- 關卡4的敵方單位將獲得 [RustedWingScalesExplain]",
+          "desc": "與本技能進行拚點的技能的<color=#ff6000><mark=#ff000040><b><u>攻擊類型和罪孽屬性</u></b></mark></color>將對即將到來的未來產生影響\n- 關卡4的敵方單位將獲得 [RustedWingScalesExplain]",
           "coinlist": [
             {
               "coindescs": [
@@ -1658,7 +1658,7 @@
         {
           "level": 1,
           "name": "緹比雅之律 - 解體之物解體未解體之物",
-          "desc": "當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)\n自身在使用此技能前無法陷入混亂\n本技能每擊殺1個目標，將使自身恢復15點理智值\n[StartBattle] 使自身獲得4層 [Protection]\n[WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的傷害-90%；並且本技能造成的傷害無法使目標陷入混亂\n[EndSkill] 消除自身帶有的 [MineTheRings]",
+          "desc": "當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被攻擊技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)\n自身在使用此技能前無法陷入混亂\n本技能每擊殺1個目標，將使自身恢復15點理智值\n[StartBattle] 使自身獲得4層 [Protection]\n[WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的傷害-90%；並且本技能造成的傷害無法使目標陷入混亂\n[EndSkill] 消除自身帶有的 [MineTheRings]",
           "coinlist": [
             {
               "coindescs": [
@@ -1745,7 +1745,7 @@
         {
           "level": 1,
           "name": "解放受抑的肉體",
-          "desc": "當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)\n自身在使用此技能前無法陷入混亂\n本技能每擊殺1個目標，將使自身恢復15點理智值\n[StartBattle] 使自身獲得4層 [Protection]\n[WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的傷害-90%；並且本技能造成的傷害無法使目標陷入混亂\n[EndSkill] 消除自身帶有的 [BoneBladeTheRings]",
+          "desc": "當自身裝備本技能時，<color=#ff6000><mark=#ff000040><b><u>每被攻擊技能擊中1次</u></b></mark></color>，將對自身施加1層 [PlusCoinValueDown] 和1層 [ResultReduction] (每個技能最多1次；每回合最多3次)\n自身在使用此技能前無法陷入混亂\n本技能每擊殺1個目標，將使自身恢復15點理智值\n[StartBattle] 使自身獲得4層 [Protection]\n[WhenUse] 主要目標與次要目標帶有的 [Laceration] 強度之和每有6級，則使本技能造成的傷害+3%(最多+30%)\n[DefeatDuel] 使本技能造成的傷害-90%；並且本技能造成的傷害無法使目標陷入混亂\n[EndSkill] 消除自身帶有的 [BoneBladeTheRings]",
           "coinlist": [
             {
               "coindescs": [

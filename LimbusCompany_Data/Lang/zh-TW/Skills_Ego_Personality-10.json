@@ -896,7 +896,7 @@
           "level": 1,
           "name": "諧律和聲",
           "abName": "歌唱機",
-          "desc": "[CantIdentify]\n隨機指定目標\n主要目標帶有的 [Laceration] 強度與 [Combustion] 強度之和每有2級，則使本技能的拚點威力+1(最多+6)\n根據自身失去的體力值，使本技能造成的<noparse>傷害增加</noparse>(最多+10%)\n對次要目標造成的傷害-50%\n[BeforeAttack] 使本技能的攻擊容量+(最大共鳴數÷2) (最多+2；無條件捨去)\n[BeforeAttack] 每有1枚硬幣遭到破壞，則使本技能的基礎威力-2 (最多-6)\n[EndSkill] 使自身以外理智值最低的4名友方單位恢復10點理智值\n[EndSkill] 下回合使全體友方單位獲得2層 [ThatIsRhythm]、1層 [CrimsonDamageUp]、1層 [ScarletDamageUp]、1層 [VioletDamageUp] 以及1層 [Vulnerable]\n- 若有目標遭到擊殺，則使上述效果再次發動",
+          "desc": "[CantIdentify]\n隨機指定目標\n主要目標帶有的 [Laceration] 強度與 [Combustion] 強度之和每有2級，則使本技能的拚點威力+1(最多+6)\n根據自身失去的體力值，使本技能造成的<noparse>傷害增加</noparse>(最多+10%)\n對次要目標造成的傷害-50%\n[BeforeAttack] 使本技能的攻擊容量+(最大共鳴數÷2) (最多+2；無條件捨去)\n[BeforeAttack] 每有1枚硬幣遭到破壞，則使本技能的基礎威力-2(最多-6)\n[EndSkill] 使自身以外理智值最低的4名友方單位恢復10點理智值\n[EndSkill] 下回合使全體友方單位獲得2層 [ThatIsRhythm]、1層 [CrimsonDamageUp]、1層 [ScarletDamageUp]、1層 [VioletDamageUp] 以及1層 [Vulnerable]\n- 若有目標遭到擊殺，則使上述效果再次發動",
           "coinlist": [
             {
               "coindescs": [

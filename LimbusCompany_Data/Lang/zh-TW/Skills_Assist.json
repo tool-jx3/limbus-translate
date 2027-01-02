@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "赤擊",
-          "desc": "[WhenUse] 若目標帶有的負面狀態不少於5種，則使本技能的拚點威力+1\n[WhenUse] 目標每帶有3級 [Burst] 強度，使本技能的基礎威力+1(最多+2)",
+          "desc": "[WhenUse] 若目標帶有的負面狀態不少於5種，則使本技能的拚點威力+1\n[WhenUse] 目標每帶有3級 [Burst] 強度，則使本技能的基礎威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [
@@ -158,7 +158,7 @@
         {
           "level": 1,
           "name": "赤鳳",
-          "desc": "[WhenUse] 若目標帶有的負面狀態不少於5種，則使本技能的硬幣威力+1\n[WhenUse] 目標每帶有6級 [Burst] 強度，使本技能的硬幣威力+1(最多+2)",
+          "desc": "[WhenUse] 若目標帶有的負面狀態不少於5種，則使本技能的硬幣威力+1\n[WhenUse] 目標每帶有6級 [Burst] 強度，則使本技能的硬幣威力+1(最多+2)",
           "coinlist": [
             {
               "coindescs": [
@@ -478,7 +478,7 @@
         {
           "level": 2,
           "name": "赤春貳型 - 熱",
-          "desc": "[BeforeAttack] 目標每帶有3種負面狀態，則使本技能的攻擊容量+1(最多+2)\n[WhenUse] 若目標帶有的負面狀態不少於5種，則使本技能的基礎威力+5\n[WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有3點，使本技能的硬幣威力+1(最多+5)\n[WinDuel] 使目標增加2回 [Burst]",
+          "desc": "[BeforeAttack] 目標每帶有3種負面狀態，則使本技能的攻擊容量+1(最多+2)\n[WhenUse] 若目標帶有的負面狀態不低於5種，則使本技能的基礎威力+5\n[WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有3點，使本技能的硬幣威力+1(最多+5)\n[WinDuel] 使目標增加2回 [Burst]",
           "coinlist": [
             {
               "coindescs": [
@@ -501,7 +501,7 @@
         {
           "level": 3,
           "name": "赤春參型 - 斬",
-          "desc": "[BeforeAttack] 目標每帶有3種負面狀態，則使本技能的攻擊容量+1(最多+2)\n[WhenUse] 若目標帶有的負面狀態不少於5種，則使本技能的基礎威力+5\n[WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有3點，使本技能的硬幣威力+1(最多+5)\n[WinDuel] 使目標增加2回 [Burst]",
+          "desc": "[BeforeAttack] 目標每帶有3種負面狀態，則使本技能的攻擊容量+1(最多+2)\n[WhenUse] 若目標帶有的負面狀態不低於5種，則使本技能的基礎威力+5\n[WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有3點，使本技能的硬幣威力+1(最多+5)\n[WinDuel] 使目標增加2回 [Burst]",
           "coinlist": [
             {
               "coindescs": [
@@ -537,7 +537,7 @@
         {
           "level": 4,
           "name": "赤春肆型 - 巡",
-          "desc": "[BeforeAttack] 目標每帶有3種負面狀態，則使本技能的攻擊容量+1(最多+2)\n[WhenUse] 若目標帶有的負面狀態不少於5種，則使本技能的基礎威力+5\n[WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有3點，使本技能的硬幣威力+1(最多+5)\n[WinDuel] 使目標增加2回 [Burst]\n[WhenUse] 使自身增加5級 [Breath] 強度並使自身獲得2回 [Breath]",
+          "desc": "[BeforeAttack] 目標每帶有3種負面狀態，則使本技能的攻擊容量+1(最多+2)\n[WhenUse] 若目標帶有的負面狀態不低於5種，則使本技能的基礎威力+5\n[WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有3點，使本技能的硬幣威力+1(最多+5)\n[WinDuel] 使目標增加2回 [Burst]\n[WhenUse] 使自身增加5級 [Breath] 強度並使自身獲得2回 [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -573,7 +573,7 @@
         {
           "level": 5,
           "name": "赤春伍型 - 花",
-          "desc": "[BeforeAttack] 目標每帶有3種負面狀態，則使本技能的攻擊容量+1(最多+2)\n[WhenUse] 若目標帶有的負面狀態不少於5種，則使本技能的基礎威力+5\n[WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有3點，使本技能的硬幣威力+1(最多+5)\n[WinDuel] 使目標增加2回 [Burst]\n[WhenUse] 使自身增加5級 [Breath] 強度並使自身獲得2回 [Breath]",
+          "desc": "[BeforeAttack] 目標每帶有3種負面狀態，則使本技能的攻擊容量+1(最多+2)\n[WhenUse] 若目標帶有的負面狀態不低於5種，則使本技能的基礎威力+5\n[WhenUse] 目標的 [Burst] 強度與 [Burst] 回數之和每有3點，使本技能的硬幣威力+1(最多+5)\n[WinDuel] 使目標增加2回 [Burst]\n[WhenUse] 使自身增加5級 [Breath] 強度並使自身獲得2回 [Breath]",
           "coinlist": [
             {
               "coindescs": [

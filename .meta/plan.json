@@ -1,7 +1,7 @@
 {
   "raw_tag": "raw-20261231",
   "prev_raw_tag": "raw-20261224",
-  "rules_commit": "f4b001653ddfb08d7a5da954943192a4e9b592f2",
+  "rules_commit": "08a7491e13b4e98d14aed94ffdb48ccb608908e6",
   "changes": {
     "unchanged": 283849,
     "moved": 0,
@@ -23,7 +23,7 @@
   "reused": 0,
   "number_patched": 0,
   "adjustments": {
-    "applied": 3926,
+    "applied": 4314,
     "moved": [],
     "expired": []
   },

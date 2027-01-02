@@ -3415,7 +3415,7 @@
         {
           "level": 4,
           "name": "閃避",
-          "desc": "[WhenUse]  使自身獲得1回充能 ",
+          "desc": "[WhenUse] 使自身獲得1回充能 ",
           "coinlist": [
             {}
           ]
@@ -5409,7 +5409,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] 使自身的混亂閾值後移本硬幣傷害量的50%"
+                  "desc": "[OnSucceedAttack] 使自身混亂閾值後移本硬幣傷害量的50%"
                 }
               ]
             }

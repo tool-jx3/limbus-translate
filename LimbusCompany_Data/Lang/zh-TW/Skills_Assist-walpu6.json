@@ -130,7 +130,7 @@
         {
           "level": 1,
           "name": "阿爾卡那．光破斬",
-          "desc": "[CantDuel]\n不會對被忘卻的騎士之劍造成傷害\n命中帶有 [WornOutKnight] 的敵方單位時，結束回合\n[EndBattle] 對自身施加 [UsedTooMuchPower]",
+          "desc": "[CantDuel]\n不會對被遺忘的騎士之劍造成傷害\n命中帶有 [WornOutKnight] 的敵方單位時，結束回合\n[EndBattle] 對自身施加 [UsedTooMuchPower]",
           "coinlist": [
             {
               "coindescs": [

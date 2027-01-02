@@ -117,8 +117,8 @@
     {
       "id": 1065,
       "panicName": "破碎痕",
-      "lowMoraleDescription": "自身的拚點威力-1、防禦等級降低2級",
-      "panicDescription": "自身的拚點威力-2、防禦等級降低3級"
+      "lowMoraleDescription": "自身的拚點威力-1、防禦等級-2",
+      "panicDescription": "自身的拚點威力-2、防禦等級-3"
     },
     {
       "id": 1085,
